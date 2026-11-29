@@ -102,26 +102,36 @@ def questions(r):
     q = []
     f = r.get("flags") or {}
     if r.get("temperature_K") is None:
-        q.append("At what temperature was this measured or calculated?")
+        q.append("Temperature?")
     if r.get("uncertainty") in (None, {}) and r.get("property") not in ("PHASE_ASSEMBLAGE",):
-        q.append("Do you know its uncertainty? If not, we will record it as not stated.")
+        q.append("Uncertainty?")
     note = json.dumps(r.get("origin") or {})
     if "AI inference" in note or "inferred" in note.lower():
-        q.append("We had to infer which phase this refers to (shown above); is that right?")
+        q.append("Phase correct?")
     if r.get("pressure_Pa") is None:
-        q.append("At what pressure? If it was ambient, we will record 1 atm.")
+        q.append("Pressure?")
     if r.get("observation_type") == "equilibrium_property" and not r.get("overall_composition") and not r.get("phase_compositions"):
-        q.append("What was the composition?")
+        q.append("Composition?")
     if r.get("property", "").endswith(("_FORM", "_MIX")) and not r.get("reference_state"):
-        q.append("Relative to which states of the pure elements is this value given?")
+        q.append("Reference states of the elements?")
     return q
+
+
+def ranges(nums):
+    out, start = [], None
+    for i, n in enumerate(nums):
+        if start is None:
+            start = n
+        if i + 1 == len(nums) or nums[i + 1] != n + 1:
+            out.append(str(start) if start == n else f"{start}\u2013{n}")
+            start = None
+    return ", ".join(out)
 
 
 def card(records, name=None):
     out = [f"Dear {name}," if name else "Hello,", "",
-           "Thank you for your contribution. Below is how we read it, one line per value. Please check each line and",
-           "reply with \"all correct\" or with the line numbers that need a change. Lines marked with a question need an",
-           "answer before they can be released.", ""]
+           "Thank you. This is how we read your data, one line per value. Please reply \"all correct\" or give the",
+           "line numbers to change, and answer the questions if you can.", ""]
     qs = [questions(r) for r in records]
     count = {}
     for ql in qs:
@@ -129,8 +139,8 @@ def card(records, name=None):
             count[q] = count.get(q, 0) + 1
     common = [q for q, n in count.items() if n > COMMON]
     if common:
-        out += ["Questions that apply to many lines:"]
-        out += [f"- {q} (lines: {', '.join(str(i) for i, ql in enumerate(qs, 1) if q in ql) if count[q] < len(records) else 'all'})"
+        out += ["Questions:"]
+        out += [(f"- {q} (lines {ranges([i for i, ql in enumerate(qs, 1) if q in ql])})" if count[q] < len(records) else f"- {q} (all lines)")
                 for q in common]
         out.append("")
     open_q = len(common)
@@ -138,10 +148,9 @@ def card(records, name=None):
         out.append(f"{i}. {sentence(r)}")
         for q in ql:
             if q not in common:
-                out.append(f"   Question: {q}")
+                out.append(f"   {q}")
                 open_q += 1
-    out += ["", f"{len(records)} values; {open_q} questions.",
-            "Nothing is released until you have answered. You will be credited by name in the release."]
+    out += ["", "Nothing is released before you reply. You will be credited by name."]
     return "\n".join(out) + "\n"
 
 
