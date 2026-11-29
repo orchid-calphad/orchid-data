@@ -3,7 +3,26 @@
 ORCHID gets better when the people who use it tell us where it is wrong and what it is missing. Every contribution
 is checked against its source before it reaches a release, and every accepted contribution is credited.
 
-## Ways to help
+## The easiest way: e-mail us what you have
+
+You do not need GitHub or any knowledge of the ORCHID schema. Send what you have, in the form in which you already
+have it (a spreadsheet or CSV file in any layout, a table from a thesis or report, a TDB file, a list of corrections
+or a short note), to [contribute@orchid-project.org](mailto:contribute@orchid-project.org), and answer four questions
+in the message:
+
+1. the name you would like to be credited under, and your ORCID iD if you have one;
+2. where the data are published (the DOI), or that they are unpublished;
+3. whether we may release them under CC BY 4.0, or, for a TDB file, under the open licence you name;
+4. anything we should know: the system, what was measured or calculated, the units.
+
+We turn what you send into ORCHID records and send you back a confirmation in plain language, with every value
+written as a sentence and the few questions we could not settle ourselves; nothing is released until you have
+answered. A TDB file also gets a check report (loading in pycalphad, pure-element melting points, the calculated
+phase diagram and its invariant reactions, and a comparison with the measurements ORCHID holds for the system).
+Unpublished measurements are welcome: before release we help you deposit them on Zenodo so that they have a DOI.
+Please send DOIs, never PDFs of published papers. The routes below are for those who prefer to work in GitHub.
+
+## Ways to help through GitHub
 
 **Report a wrong value.** Every value on [data.orchid-project.org](https://data.orchid-project.org) has a
 **report** link that opens a pre-filled issue ([Report an error in a value](https://github.com/orchid-calphad/orchid-data/issues/new?template=report-value-error.yml)).
