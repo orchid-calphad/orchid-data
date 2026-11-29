@@ -192,7 +192,21 @@ def ranges(nums):
     return ", ".join(out)
 
 
+def system_name(r):
+    return "\u2013".join(e.title() for e in sorted(r.get("elements") or str(r.get("chemical_system", "")).split("-")) if e) or "other"
+
+
+def source_name(r):
+    paper = str(r.get("paper") or "")
+    if paper.startswith("doi:"):
+        return paper
+    return where(r).split(",")[0] or "your file"
+
+
 def card(records, name=None):
+    # group by system, then by source (DOI, or the table of the contributor's file); numbering follows the groups
+    order = sorted(range(len(records)), key=lambda i: (system_name(records[i]), source_name(records[i]), i))
+    records = [records[i] for i in order]
     out = [f"Dear {name}," if name else "Hello,", "",
            "Thank you. This is how we read your data, one line per value. Please reply \"all correct\" or give the",
            "line numbers to change, and answer the questions if you can.", ""]
@@ -211,7 +225,14 @@ def card(records, name=None):
                 for q in common]
         out.append("")
     open_q = len(common)
+    head = (None, None)
     for i, (r, ql) in enumerate(zip(records, qs), 1):
+        sysn, src = system_name(r), source_name(r)
+        if sysn != head[0]:
+            out += ["", sysn, "=" * len(sysn)]
+        if (sysn, src) != head:
+            out += ["", f"From {src}:"]
+        head = (sysn, src)
         out.append(f"{i}. {sentence(r)}")
         for q in ql:
             if q not in common:
