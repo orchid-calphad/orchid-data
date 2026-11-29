@@ -6,7 +6,7 @@ is checked against its source before it reaches a release, and every accepted co
 ## Send us your data by e-mail
 
 We welcome TDB files and thermodynamic data of every kind: phase equilibria (phase boundaries, invariant reactions,
-phase compositions) and thermodynamic measurements (enthalpies, heat capacities, activities, vapour pressures).
+phase compositions) and thermodynamic measurements (enthalpies, entropies, heat capacities, chemical potentials, activities, partial and vapour pressures).
 E-mail [contribute@orchid-project.org](mailto:contribute@orchid-project.org) with your files attached, in whatever
 form you have them: a spreadsheet, a table, a TDB file, a list of corrections. No GitHub and no templates.
 
