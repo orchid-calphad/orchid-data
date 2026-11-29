@@ -13,7 +13,13 @@ in the message:
 1. the name you would like to be credited under, and your ORCID iD if you have one;
 2. where the data are published (the DOI), or that they are unpublished;
 3. whether we may release them under CC BY 4.0, or, for a TDB file, under the open licence you name;
-4. anything we should know: the system, what was measured or calculated, the units.
+4. anything we should know: the system, what was measured or calculated, how, and the units.
+
+If you send data, please tell us as much as you know about the state of the material behind each value, because
+ORCHID stores every value as an observation of a thermodynamic state, not as a bare number: the phases present, the
+temperature, the pressure, the overall composition and the composition of each phase, and, for enthalpies or Gibbs
+energies of formation or mixing, the states of the pure elements they refer to, as well as the method and the
+uncertainty. Whatever you do not know, simply leave out; we will ask about it rather than guess.
 
 We turn what you send into ORCHID records and send you back a confirmation in plain language, with every value
 written as a sentence and the few questions we could not settle ourselves; nothing is released until you have
