@@ -9,6 +9,7 @@ Standard library only. Reads ORCHID records (one JSON object per line) as writte
 """
 import argparse
 import json
+import re
 import sys
 
 PROPERTY = {
@@ -67,35 +68,98 @@ def source(r):
     return where or "your file"
 
 
+SHORT = {"HM_FORM": "\u0394Hf", "HM_MIX": "\u0394Hmix", "SM_FORM": "\u0394Sf", "SM": "S", "CPM": "Cp",
+         "GM_FORM": "\u0394Gf", "ACR": "activity", "MU": "\u03bc", "LATTICE_A": "a", "LATTICE_C": "c"}
+
+
+def short_comp(c):
+    """x of every element but the first (alphabetical): one number for a binary."""
+    if not c:
+        return ""
+    els = sorted(c)
+    return ", ".join(f"x({el.title()}) = {num(c[el])}" for el in (els[1:] if len(els) > 1 else els))
+
+
+def where(r):
+    loc = r.get("locator") or {}
+    label = re.split(r" \(|;", str(loc.get("label") or ""))[0].strip()
+    bits = [b for b in (label, f"p. {loc['page']}" if loc.get("page") else None) if b]
+    return ", ".join(bits)
+
+
+def their_value(r):
+    """The value as the contributor wrote it; our conversion is not shown."""
+    vp, up = r.get("value_printed"), r.get("unit_printed")
+    if vp not in (None, ""):
+        vp = str(vp).replace("+-", "\u00b1")
+        unit = up or ""
+        if unit and (unit in vp or (unit.lower().replace("\u00b0", "").replace("deg", "") in ("c", "k") and re.search(r"[CK]", vp))):
+            unit = ""
+        return f"{vp} {unit}".strip()
+    return f"{num(r.get('value'))}{uncertainty(r)} {r.get('unit', '')}".strip()
+
+
+def temp(r):
+    t = r.get("temperature_K")
+    return f"{round(t):d} K" if isinstance(t, (int, float)) else "T not given"
+
+
 def sentence(r):
     prop = r.get("property")
-    what = PROPERTY.get(prop, (prop or "value").lower().replace("_", " "))
-    phases = [phase_name(p) for p in r.get("phases") or []]
-    at = conditions(r)
-    ev = EVIDENCE.get(r.get("evidence_class"), r.get("evidence_class") or "of unstated origin")
-    method = f", {r['method']}" if r.get("method") else ""
-    tail = f" ({ev}{method}; {source(r)})"
+    labels = [p.get("label") or p.get("model_phase") or "?" for p in r.get("phases") or []]
+    T = temp(r)
+    p = r.get("pressure_Pa")
+    if p is not None and abs(p - 101325) > 1 and abs(p - 1e5) > 1:
+        T += f", {num(p)} Pa"
+    ref = f" ({where(r)})" if where(r) else ""
     if prop == "PHASE_COMPOSITION":
         pcs = r.get("phase_compositions") or []
-        desc = "; ".join(f"{pc.get('phase')} has {comp(pc.get('composition'))}" for pc in pcs) or "no composition given"
-        if len(phases) > 1:
-            return f"At {at}, {' and '.join(phases)} are in equilibrium, and {desc}.{tail}"
-        return f"At {at}, {phases[0] if phases else 'the phase'} has the limiting composition {comp((pcs or [{}])[0].get('composition'))}.{tail}"
+        desc = "; ".join(f"{pc.get('phase')} at {short_comp(pc.get('composition'))}" for pc in pcs)
+        if len(labels) == 1:
+            return f"{T}: {labels[0]} limit at {short_comp((pcs or [{}])[0].get('composition'))}{ref}"
+        return f"{T}, {' + '.join(labels)}: {desc}{ref}"
     if prop == "PHASE_ASSEMBLAGE":
-        c = comp(r.get("overall_composition"))
-        return f"At {at}{', for ' + c if c else ''}, the phases present are {', '.join(phases) or 'not given'}.{tail}"
+        return f"{T}, {short_comp(r.get('overall_composition'))}: {' + '.join(labels)}{ref}"
     if prop in ("INVARIANT_TEMPERATURE", "TRANSITION_TEMPERATURE"):
-        rx = (r.get("reaction") or {}).get("printed") or " + ".join(phases)
-        return f"The {what} ({rx}) is {num(r.get('value'))}{uncertainty(r)} {r.get('unit', '')}.{tail}"
-    c = comp(r.get("overall_composition"))
-    ref = r.get("reference_state") or {}
-    refs = ", ".join(f"{el.title()} as {v.get('phase')}" for el, v in sorted(ref.items()) if isinstance(v, dict))
-    s = f"The {what} of {' + '.join(phases) or 'the alloy'}"
-    s += f" ({c})" if c else ""
-    s += f" at {at}" if at else ""
-    s += f", relative to {refs}," if refs else ""
-    s += f" is {num(r.get('value'))}{uncertainty(r)} {r.get('unit', '')}."
-    return s + tail
+        rx = (r.get("reaction") or {}).get("printed") or " + ".join(labels)
+        return f"{rx}: {their_value(r)}{ref}"
+    what = SHORT.get(prop, PROPERTY.get(prop, (prop or "value").lower().replace("_", " ")))
+    who = " + ".join(labels) or short_comp(r.get("overall_composition")) or "alloy"
+    if not labels and r.get("overall_composition"):
+        who = short_comp(r.get("overall_composition"))
+    return f"{who}, {T}: {what} = {their_value(r)}{ref}"
+
+
+CAP = 8  # longer lists go to the attached file
+
+
+def capped(items):
+    items = sorted(items)
+    if len(items) <= CAP:
+        return ", ".join(items)
+    return ", ".join(items[:CAP]) + f" and {len(items) - CAP} more (attached list)"
+
+
+def assumptions(records):
+    """What we assumed for all lines, to be checked once: pressure, element reference states, phase names."""
+    out = []
+    if all(abs((r.get("pressure_Pa") or 0) - 101325) < 1 for r in records):
+        out.append("Pressure 1 atm throughout.")
+    refs = {}
+    for r in records:
+        for el, v in (r.get("reference_state") or {}).items():
+            if isinstance(v, dict) and v.get("phase"):
+                refs.setdefault(el.title(), set()).add(v["phase"])
+    if refs:
+        out.append("Reference states of the elements: " + capped(f"{el} {'/'.join(sorted(ph)) if len(ph) < 3 else 'stable form at each temperature'}" for el, ph in refs.items()) + ".")
+    names = {}
+    for r in records:
+        for p in r.get("phases") or []:
+            if p.get("label") and p.get("model_phase") and p["label"].upper() != p["model_phase"].upper():
+                names.setdefault(p["label"], p["model_phase"])
+    if names:
+        out.append("Phase names in CALPHAD databases: " + capped(f"{k} = {v}" for k, v in names.items()) + ".")
+    return out
 
 
 def questions(r):
@@ -132,6 +196,9 @@ def card(records, name=None):
     out = [f"Dear {name}," if name else "Hello,", "",
            "Thank you. This is how we read your data, one line per value. Please reply \"all correct\" or give the",
            "line numbers to change, and answer the questions if you can.", ""]
+    asm = assumptions(records)
+    if asm:
+        out += ["We assumed (please check):"] + [f"- {x}" for x in asm] + [""]
     qs = [questions(r) for r in records]
     count = {}
     for ql in qs:
@@ -164,6 +231,11 @@ def main():
     text = card(recs, a.name)
     if a.out:
         open(a.out, "w").write(text)
+        if "(attached list)" in text:
+            global CAP
+            CAP = 10 ** 9
+            full = "Full lists of what we assumed:\n\n" + "\n\n".join(f"- {x}" for x in assumptions(recs)) + "\n"
+            open(a.out.rsplit(".", 1)[0] + "-assumptions.txt", "w").write(full)
     else:
         sys.stdout.write(text)
 
