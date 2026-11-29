@@ -24,7 +24,7 @@ uncertainty. Whatever you do not know, simply leave out; we will ask about it ra
 We turn what you send into ORCHID records and send you back a confirmation in plain language, with every value
 written as a sentence and the few questions we could not settle ourselves; nothing is released until you have
 answered. A TDB file also gets a check report (loading in pycalphad, pure-element melting points, the calculated
-phase diagram and its invariant reactions, and a comparison with the measurements ORCHID holds for the system).
+phase diagram, and a comparison with the measurements ORCHID holds for the system).
 Unpublished measurements are welcome: before release we help you deposit them on Zenodo so that they have a DOI.
 Please send DOIs, never PDFs of published papers. The routes below are for those who prefer to work in GitHub.
 
