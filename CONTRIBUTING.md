@@ -3,30 +3,21 @@
 ORCHID gets better when the people who use it tell us where it is wrong and what it is missing. Every contribution
 is checked against its source before it reaches a release, and every accepted contribution is credited.
 
-## The easiest way: e-mail us what you have
+## Send us your data by e-mail
 
-You do not need GitHub or any knowledge of the ORCHID schema. Send what you have, in the form in which you already
-have it (a spreadsheet or CSV file in any layout, a table from a thesis or report, a TDB file, a list of corrections
-or a short note), to [contribute@orchid-project.org](mailto:contribute@orchid-project.org), and answer four questions
-in the message:
+E-mail [contribute@orchid-project.org](mailto:contribute@orchid-project.org) with your files attached, in whatever
+form you have them: a spreadsheet, a table, a TDB file, a list of corrections. No GitHub and no templates. Please tell us:
 
-1. the name you would like to be credited under, and your ORCID iD if you have one;
-2. where the data are published (the DOI), or that they are unpublished;
-3. whether we may release them under CC BY 4.0, or, for a TDB file, under the open licence you name;
-4. anything we should know: the system, what was measured or calculated, how, and the units.
+- your name for the credit, and your ORCID iD if you have one;
+- the DOI of the source, or that the data are unpublished;
+- that we may release the data under CC BY 4.0 (a TDB file under its own open licence);
+- what you know of the state behind each value: phases, temperature, pressure, compositions, reference states,
+  method, uncertainty. Leave out what you do not know; we will ask.
 
-If you send data, please tell us as much as you know about the state of the material behind each value, because
-ORCHID stores every value as an observation of a thermodynamic state, not as a bare number: the phases present, the
-temperature, the pressure, the overall composition and the composition of each phase, and, for enthalpies or Gibbs
-energies of formation or mixing, the states of the pure elements they refer to, as well as the method and the
-uncertainty. Whatever you do not know, simply leave out; we will ask about it rather than guess.
-
-We turn what you send into ORCHID records and send you back a confirmation in plain language, with every value
-written as a sentence and the few questions we could not settle ourselves; nothing is released until you have
-answered. A TDB file also gets a check report (loading in pycalphad, pure-element melting points, the calculated
-phase diagram, and a comparison with the measurements ORCHID holds for the system).
-Unpublished measurements are welcome: before release we help you deposit them on Zenodo so that they have a DOI.
-Please send DOIs, never PDFs of published papers. The routes below are for those who prefer to work in GitHub.
+We do the rest. You get back a short list of your values, one per line, to confirm, and for a TDB file a check report
+with its calculated phase diagram drawn against the measurements ORCHID holds. Nothing is released before you reply,
+and you are credited by name. Unpublished data are welcome; we help you give them a DOI on Zenodo. Please send DOIs
+rather than PDFs of papers. The routes below are for those who prefer to work in GitHub.
 
 ## Ways to help through GitHub
 
