@@ -1,0 +1,113 @@
+{
+  "contribution_type": "E",
+  "system": "AL-CA-O",
+  "tdb_file": "CaO-Al2O3.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "9925fc08fcfdea5131f42cb29e3b8751d22e80ee75c99be0a8347ab8e36fd5c0",
+  "companion_files": [
+    {
+      "file": "CaO-Al2O3.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "e19e45ac94a97265b6209d7020dc0f7a216e9a90d1470639b2bfcbb616ac5ea5",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "CAO-ALO1.5-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "CaO: CODATA dHf and S298, Haas-Fisher Cp, Tm 2845 K (CRC), fusion 79.5 kJ (JANAF); AlO1.5: dHf TKV/JANAF/CODATA, S298 CODATA, Cp Kelley, fusion Barin 1995 / JANAF",
+      "parameters": "fitted here: five a + bT excess terms",
+      "data": [
+        "Jerebtsov and Mikhailov 2001 dry DTA invariants and fusion heats, doi:10.1016/S0272-8842(00)00037-7",
+        "Shepherd, Rankin and Wright 1909 liquidus"
+      ]
+    },
+    {
+      "phase": "CAO_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "AL2O3_CORUNDUM",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "CA3AL2O6",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "measured dHf from oxides (Coughlin 1956), S298 Barin, Maier-Kelley Cp",
+      "parameters": "dHf shifted in the fit (fitted, not measured)"
+    },
+    {
+      "phase": "CAAL2O4",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "measured dHf from oxides (Coughlin 1956), S298 Barin, Cp Bonnickson 1955",
+      "parameters": "dHf shifted in the fit (fitted, not measured)"
+    },
+    {
+      "phase": "CAAL4O7",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "measured dHf from oxides (Geiger 1988), S298 Barin, Maier-Kelley Cp",
+      "parameters": "dHf shifted in the fit (fitted, not measured)"
+    },
+    {
+      "phase": "CAAL12O19",
+      "model": "stoichiometric (hibonite)",
+      "end_member_gibbs_energies": "oxide sum, Geiger 1988",
+      "parameters": "dHf and dS fitted"
+    }
+  ],
+  "caveats": [
+    "dry slags only: Ca12Al14O33 is left out",
+    "hibonite melts 65 K high with too small a fusion heat; CaAl2O4 breaks down 41 K low"
+  ],
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "f55eb67057981f2ac2bc527b0eff8d1c7b44842b614a25526170570794969b16",
+        "release_path": "data/cao-al2o3/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/cao-al2o3/PROVENANCE.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      1644,
+      2125
+    ],
+    "temperature_K_recommended": [
+      298.15,
+      2150
+    ],
+    "composition": "Data span 16.5-58 wt% CaO, x(AlO1.5) approximately 0.44-0.85. Dry slags only. Ca12Al14O33 is left out because it is stable only when the solid holds water or oxygen, so the file does not describe moist or oxidizing conditions.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give."
+  }
+}

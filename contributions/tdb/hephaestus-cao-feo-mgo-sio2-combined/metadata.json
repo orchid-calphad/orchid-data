@@ -1,0 +1,164 @@
+{
+  "contribution_type": "E",
+  "system": "CA-FE-MG-O-SI",
+  "tdb_file": "CaO-FeO-MgO-SiO2-combined.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "4cf0ad0d425b4432445ed4d03d6365ed5674ffdf1cba67614e471548c24bdc0c",
+  "companion_files": [
+    {
+      "file": "CaO-FeO-MgO-SiO2-combined.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "36f919ae781951c06d392d7d19d638f5517fe076b01820f8bbab3149c5a6c7a8",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "CAO-FEO-MGO-SIO2-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "FeO: Robie and Hemingway wustite with SGTE Fe, JANAF fusion, FeO(l) slope fitted below 1650 K; MgO: CODATA dHf and S298, Cp fitted to JANAF, JANAF fusion, liquid dCp prior from de Koker and Stixrude 2009; SiO2: Robie and Hemingway beta-cristobalite; CaO as in the CaO-SiO2 assessment",
+      "parameters": "FeO-MgO-SiO2 liquid as in FeO-MgO-SiO2-combined, plus CaO-SiO2 (fitted here), CaO-MgO and two CaO-MgO-SiO2 ternary terms (fitted here); CaO-FeO ideal; no quaternary term",
+      "data": [
+        "ternary terms: Bowen and Schairer 1935 Table I; Nafziger and Muan 1967 solidus",
+        "MgO-SiO2: Bowen and Andersen 1914, Greig 1927, Ol'shanskii 1951, Hageman and Oonk 1986, Belmonte 2017; forsterite fusion Richet, Leclerc and Benoist 1993 (doi:10.1029/93GL01836); mixing enthalpy from the MatterSim MLIP, bias-corrected to Charlu, Newton and Kleppa 1975",
+        "FeO-SiO2: Bowen and Schairer 1932, Greig 1927; a(FeO) points digitized from Bjorkman 1985 Fig. 3 (doi:10.1016/0364-5916(85)90012-4; data points and method only, not its parameters), which replots Bodsworth 1959, Schuhmann and Ensio 1951 (doi:10.1007/BF03397323) and Distin 1971",
+        "CaO-MgO-SiO2 terms: Bowen 1914, 40 liquidus points",
+        "CaO-SiO2: Abdul et al. 2023 invariants, Greig 1927, Kay and Taylor 1960 (doi:10.1039/tf9605601372), Stolyarova 1991 (doi:10.1149/1.2085485), a low-weight MLIP anchor"
+      ]
+    },
+    {
+      "phase": "OLIVINE",
+      "model": "CEF",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131 (forsterite, fayalite)",
+      "parameters": "Wood and Kleppa 1981 subregular solution, adopted",
+      "data": [
+        "doi:10.1016/0016-7037(81)90185-X"
+      ]
+    },
+    {
+      "phase": "ORTHOPYROXENE",
+      "model": "CEF, two sites, four end-members",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131 (enstatite, ferrosilite); enstatite Cp above 800 K from Thieblot, Tequi and Richet 1999 (doi:10.2138/am-1999-5-618)",
+      "parameters": "fitted here: W(M1), W(M2), exchange and reciprocal terms",
+      "data": [
+        "Saxena and Ghose 1971",
+        "Nafziger and Muan 1967",
+        "Bohlen, Essene and Boettcher 1980",
+        "Chatillon-Colinet 1983",
+        "cross-check only: von Seckendorff and O'Neill 1993, doi:10.1007/BF00283228"
+      ]
+    },
+    {
+      "phase": "CLINOPYROXENE",
+      "model": "CEF",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131 (diopside, hedenbergite)",
+      "parameters": "ideal mixing",
+      "data": [
+        "cross-check only: Navrotsky and Coons 1976, doi:10.1016/0016-7037(76)90162-9"
+      ]
+    },
+    {
+      "phase": "MAGNESIOWUSTITE",
+      "model": "CEF",
+      "end_member_gibbs_energies": "wustite and periclase as for the liquid",
+      "parameters": "fitted here: L0, L1",
+      "data": [
+        "Nafziger and Muan 1967 Table 9 (activities from Hahn and Muan 1962), 1473 K"
+      ]
+    },
+    {
+      "phase": "CRISTOBALITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "LIME",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "WOLLASTONITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131",
+      "parameters": "none"
+    },
+    {
+      "phase": "RANKINITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131",
+      "parameters": "dHf shifted -1.77 kJ in the fit"
+    },
+    {
+      "phase": "LARNITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131",
+      "parameters": "none"
+    },
+    {
+      "phase": "HATRURITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131",
+      "parameters": "none"
+    }
+  ],
+  "caveats": [
+    "CaO-FeO is ideal, which gives a spurious two-liquid region on the CaO-FeO-SiO2 face",
+    "the quaternary interior is a prediction",
+    "forsterite melts 83 K low"
+  ],
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "e7443f3d447cc675771ac1215bd311fccfa495d4bc8b5eae4fba1ba4f19e7ea8",
+        "release_path": "data/cao-feo-mgo-sio2/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/cao-feo-mgo-sio2/PROVENANCE.md"
+      },
+      {
+        "file": "PROVENANCE_combined_v0.8.1.md",
+        "sha256": "296c0cade13dd350bef3e4c85f03ba257607458a0dad0230861f9ff108f35f37",
+        "release_path": "data/cao-feo-mgo-sio2/PROVENANCE_combined.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/cao-feo-mgo-sio2/PROVENANCE_combined.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      773,
+      1893
+    ],
+    "temperature_K_recommended": [
+      800,
+      1900
+    ],
+    "composition": "Supported near the FeO-MgO-SiO2 face and along the CaMgSi2O6-MgSiO3 join with up to 30 wt% SiO2 or Mg2SiO4 added. CaO-FeO is ideal and the CaO-FeO-SiO2 face has no ternary term, which gives that face a two-liquid region no measurement supports. Do not use the file for CaO- and FeO-rich melts. The quaternary interior is a prediction. Iron saturation only, with no Fe3+.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase. Volatilization of SiO2 above approximately 2000-2200 K is not modeled.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give.",
+    "superseded": "a refitted version is on the Hephaestus website and replaces this one in the next tagged release"
+  }
+}

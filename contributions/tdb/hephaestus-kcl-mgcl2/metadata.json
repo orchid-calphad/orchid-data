@@ -1,0 +1,95 @@
+{
+  "contribution_type": "E",
+  "system": "CL-K-MG",
+  "tdb_file": "KCl-MgCl2.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "3231ec96e8cdadea419b1b7ab9488a911bea23317e467106b58cb2144695e7a7",
+  "companion_files": [
+    {
+      "file": "KCl-MgCl2.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "0e4df81eb205f80ffbb51a318afa85fed889ab1ff845ea892cf50bfd6c233870",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "KCL-MGCL2-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points; MgCl2 Cp Robie and Hemingway",
+      "parameters": "fitted here with KMgCl3: one constant and one chi term",
+      "data": [
+        "Perry and Fletcher 1993",
+        "Xu 2018"
+      ]
+    },
+    {
+      "phase": "KCL_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "none"
+    },
+    {
+      "phase": "MGCL2_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "TKV evaluation; Cp the Robie and Hemingway Maier-Kelley model",
+      "parameters": "none"
+    },
+    {
+      "phase": "KMGCL3",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "from KCl and MgCl2",
+      "parameters": "dHf and dS relative to KCl and MgCl2, fitted here with the liquid"
+    }
+  ],
+  "caveats": [
+    "K2MgCl4 and K3Mg2Cl7 are not resolved",
+    "the Mg-side eutectic is about 17 K off (not fitted)"
+  ],
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "a88a886447d8936481b33537c483905d02b7f578c782572ad2f554fe00f40c15",
+        "release_path": "data/kcl-mgcl2/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/kcl-mgcl2/PROVENANCE.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      697.55,
+      761.65
+    ],
+    "temperature_K_recommended": [
+      298.15,
+      1100
+    ],
+    "composition": "Full binary. The MgCl2-side eutectic is not fitted and lies approximately 17 K from published diagrams. K2MgCl4 and K3Mg2Cl7 are not included.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase. Vaporization of the chlorides is not modeled.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "contribution_type": "E",
+  "system": "AL-O-SI",
+  "tdb_file": "Al2O3-SiO2.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "e79e0b71e52ed03284c451a60eebbb2023f8cb47766ffae7846cc7a4f160dc22",
+  "companion_files": [
+    {
+      "file": "Al2O3-SiO2.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "5d10271995f2826ce3006780fa9dda0a3d6866d2beb7646d41f570eb17725749",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "SIO2-ALO1.5-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "SiO2 and AlO1.5 as in the CaO-SiO2 and CaO-Al2O3 assessments",
+      "parameters": "fitted here: three excess terms",
+      "data": [
+        "Bowen and Greig 1924 quench brackets, Tables Ia and Ib"
+      ]
+    },
+    {
+      "phase": "SIO2_CRISTOBALITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "AL2O3_CORUNDUM",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "AL6SI2O13",
+      "model": "stoichiometric (mullite)",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131, Haas-Fisher Cp with the T^-0.5 term",
+      "parameters": "none"
+    }
+  ],
+  "caveats": [
+    "model eutectic 1846 K against 1818 K measured",
+    "mullite melts congruently at 2140 K in the model; the literature is split (peritectic or congruent)",
+    "Al2SiO5 polymorphs not included"
+  ],
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "4b42e9469737e6a87c3c3bca50de315dffe3257cdefec65c737ca11bd3bd450e",
+        "release_path": "data/al2o3-sio2/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/al2o3-sio2/PROVENANCE.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      1818,
+      2185
+    ],
+    "temperature_K_recommended": [
+      298.15,
+      2200
+    ],
+    "composition": "Liquidus data span 5-70.6 wt% Al2O3, x(AlO1.5) approximately 0.06-0.74. Between that and pure Al2O3 only the corundum end member constrains the liquidus.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase. Volatilization of SiO2 above approximately 2000-2200 K is not modeled.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "contribution_type": "E",
+  "system": "CL-K-MG-NA",
+  "tdb_file": "NaCl-KCl-MgCl2.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "498f8ba2cb15927b29f3b75d7b61df30fbeeaec78dd5957572b7e3e3f133bc5a",
+  "companion_files": [
+    {
+      "file": "NaCl-KCl-MgCl2.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "053fb161463a5838819eaa5998c3926c13501a2c9d1861227d8a38d95a0b26f9",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "NACL-KCL-MGCL2-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "as in the three binaries",
+      "parameters": "the three binaries combined (Muggianu), plus one ternary term fitted here",
+      "data": [
+        "Mohan et al. 2018 DSC melting point, 387 degC, doi:10.1016/j.enconman.2018.04.100"
+      ]
+    },
+    {
+      "phase": "HALITE",
+      "model": "CEF",
+      "end_member_gibbs_energies": "as in NaCl-KCl",
+      "parameters": "as in NaCl-KCl"
+    },
+    {
+      "phase": "MGCL2_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as in NaCl-MgCl2",
+      "parameters": "none"
+    },
+    {
+      "phase": "KMGCL3",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as in KCl-MgCl2",
+      "parameters": "as in KCl-MgCl2"
+    }
+  ],
+  "caveats": [
+    "one ternary datum",
+    "liquid Cp about 20% low"
+  ],
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "e9f3d9ab077bb5316123acecb630b58e398b97e0e407373c6e177c665e6507fe",
+        "release_path": "data/nacl-kcl-mgcl2/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/nacl-kcl-mgcl2/PROVENANCE.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      660,
+      660
+    ],
+    "temperature_K_recommended": [
+      298.15,
+      1150
+    ],
+    "composition": "The ternary interior is the three binaries combined with one fitted ternary term. Only the one melting point checks it.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase. Vaporization of the chlorides is not modeled.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give."
+  }
+}
