@@ -261,10 +261,10 @@ def test_tdb_contribution(repo):
 # These DATs are synthetic parser inputs, not assessed thermodynamics. Their
 # zero coefficients and encoded interval are test literals, not validity claims.
 # No publisher or Hephaestus database is copied into the test suite.
-SYNTHETIC_DAT = ("Synthetic Cu-Zr parser fixture\n2 0 2\nCU ZR\n63.546 91.224\n"
+SYNTHETIC_DAT = ("Synthetic Cu-Zr parser fixture\n2 1 0 2\nCU ZR\n63.546 91.224\n"
                  "1 1\n1 1\nCU_SOLID\n1 1 1 0\n6000 0\n"
                  "ZR_SOLID\n1 1 0 1\n6000 0\n")
-EMPTY_DAT = "Synthetic empty phase fixture\n2 0 0\nCU ZR\n63.546 91.224\n1 1\n1 1\n"
+EMPTY_DAT = "Synthetic empty phase fixture\n2 1 0 0\nCU ZR\n63.546 91.224\n1 1\n1 1\n"
 
 
 def dat_contribution(repo, content=SYNTHETIC_DAT, filename="example.dat", **kw):
