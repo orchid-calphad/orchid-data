@@ -11,17 +11,18 @@
   ],
   "flags": [
     "gas_on_hull",
-    "has_intermediate_phases"
+    "has_intermediate_phases",
+    "solution_phases"
   ],
   "isotherms": [
     {
       "element_reference": {
         "CE": {
-          "energy": -20707.768389538596,
+          "energy": -20707.716474054898,
           "phase": "FCC_A1"
         },
         "O": {
-          "energy": -30549.075177885374,
+          "energy": -30548.98977103056,
           "phase": "O2GAS"
         }
       },
@@ -29,11 +30,11 @@
         {
           "enthalpy": {
             "intercept": 0.0,
-            "slope": -596597.388325538
+            "slope": -597459.9230163248
           },
           "entropy": {
             "intercept": 0.0,
-            "slope": -99.16578349239045
+            "slope": -99.1640545552985
           },
           "intercept": 0.0,
           "kind": "two_phase",
@@ -42,114 +43,147 @@
             "x": 0.0
           },
           "mu_a_rel": 0.0,
-          "mu_b_rel": -567031.1099772818,
+          "mu_b_rel": -567894.1601506625,
           "right": {
-            "phase": "X_R2O3",
-            "x": 0.5000000000089032
+            "phase": "A_R2O3_D52",
+            "x": 0.5999997189236165
           },
-          "slope": -567031.1099772818,
-          "x_hi": 0.5000000000089032,
+          "slope": -567894.1601506625,
+          "x_hi": 0.5999997189236165,
           "x_lo": 0.0
         },
         {
           "enthalpy": {
-            "intercept": -30111.855521383113,
-            "slope": -536373.6772838441
+            "intercept": -267628.1807717972,
+            "slope": -151412.74610778387
           },
           "entropy": {
-            "intercept": -13.991543559356892,
-            "slope": -71.18269637417494
+            "intercept": 100.16540241838612,
+            "slope": -266.1064701252261
           },
-          "intercept": -25940.276809161063,
+          "intercept": -297492.49550283817,
           "kind": "two_phase",
           "left": {
-            "phase": "X_R2O3",
-            "x": 0.5000000000089032
+            "phase": "A_R2O3_D52",
+            "x": 0.5999997189236165
           },
-          "mu_a_rel": -25940.276809161063,
-          "mu_b_rel": -541090.8331690445,
-          "right": {
-            "phase": "H_R2O3",
-            "x": 0.5999996454997499
-          },
-          "slope": -515150.55635988346,
-          "x_hi": 0.5999996454997499,
-          "x_lo": 0.5000000000089032
-        },
-        {
-          "enthalpy": {
-            "intercept": -136833.06114057061,
-            "slope": -358504.896160986
-          },
-          "entropy": {
-            "intercept": 156.109475893636,
-            "slope": -354.6845629649674
-          },
-          "intercept": -183377.1013782571,
-          "kind": "two_phase",
-          "left": {
-            "phase": "H_R2O3",
-            "x": 0.5999996454997499
-          },
-          "mu_a_rel": -183377.1013782571,
-          "mu_b_rel": -436132.79509123985,
+          "mu_a_rel": -297492.49550283817,
+          "mu_b_rel": -369565.5975427873,
           "right": {
             "phase": "CE7O12",
             "x": 0.631578947368421
           },
-          "slope": -252755.69371298273,
+          "slope": -72073.10203994912,
           "x_hi": 0.631578947368421,
-          "x_lo": 0.5999996454997499
+          "x_lo": 0.5999997189236165
         },
         {
           "enthalpy": {
-            "intercept": -377939.09293458797,
-            "slope": 23246.32084620819
+            "intercept": -359514.28566672385,
+            "slope": -5926.4133574832895
           },
           "entropy": {
-            "intercept": -61.67515316423007,
-            "slope": -9.858900290012798
+            "intercept": -17.738342564653287,
+            "slope": -79.42554056874701
           },
-          "intercept": -359550.6460186735,
+          "intercept": -354225.5988310729,
           "kind": "two_phase",
           "left": {
             "phase": "CE7O12",
             "x": 0.631578947368421
           },
-          "mu_a_rel": -359550.6460186735,
-          "mu_b_rel": -333364.89405099687,
+          "mu_a_rel": -354225.5988310729,
+          "mu_b_rel": -336471.28726798366,
           "right": {
-            "phase": "CE11O20",
-            "x": 0.6451612903225806
+            "phase": "FLUORITE_C1",
+            "x": 0.6666594267026695
           },
-          "slope": 26185.751967676613,
-          "x_hi": 0.6451612903225806,
+          "slope": 17754.311563089283,
+          "x_hi": 0.6666594267026695,
           "x_lo": 0.631578947368421
         },
         {
           "enthalpy": {
-            "intercept": -1022835.0421861876,
-            "slope": 1022835.0421861876
+            "entropy_form": null,
+            "hermite": [
+              [
+                -363465.1849980267,
+                -1.438876615600038,
+                -0.0019103801302813306,
+                0.001282198513505639
+              ]
+            ],
+            "knots": [
+              0.6666594267026695,
+              0.6666666666666645
+            ],
+            "max_abs_error": 0.00018308981088921428
           },
           "entropy": {
-            "intercept": -191.73706853558073,
-            "slope": 191.73706853558073
+            "entropy_form": {
+              "R": 8.31446261815324,
+              "kind": "ideal_mixing_entropy"
+            },
+            "hermite": [
+              [
+                -75.9804428879672,
+                -0.005215363336001564,
+                0.0014643300536489184,
+                -0.0020062335184275887
+              ]
+            ],
+            "knots": [
+              0.6666594267026695,
+              0.6666666666666645
+            ],
+            "max_abs_error": 0.00022164383678102695
           },
-          "intercept": -965668.6352023042,
+          "entropy_form": {
+            "RT": 2478.957029602388,
+            "kind": "ideal_mixing"
+          },
+          "hermite": [
+            [
+              -340811.6159509793,
+              0.116083944571962,
+              -0.43850036071298293,
+              0.599440715519354
+            ]
+          ],
+          "kind": "single_phase",
+          "knots": [
+            0.6666594267026695,
+            0.6666666666666645
+          ],
+          "max_abs_error": 0.06626477686222643,
+          "phase": "FLUORITE_C1",
+          "x_hi": 0.6666666666666645,
+          "x_lo": 0.6666594267026695
+        },
+        {
+          "enthalpy": {
+            "intercept": -1090399.873508465,
+            "slope": 1090399.873508465
+          },
+          "entropy": {
+            "intercept": -212.0817806896663,
+            "slope": 212.08178068966626
+          },
+          "intercept": -1027167.690595841,
           "kind": "two_phase",
           "left": {
-            "phase": "CE11O20",
-            "x": 0.6451612903225806
+            "phase": "FLUORITE_C1",
+            "x": 0.6666666666666645
           },
-          "mu_a_rel": -965668.6352023042,
-          "mu_b_rel": -1.1641532182693481e-10,
+          "mu_a_rel": -1027167.690595841,
+          "mu_b_rel": 0.0,
           "right": {
             "phase": "O2GAS",
             "x": 1.0
           },
-          "slope": 965668.6352023041,
+          "slope": 1027167.690595841,
           "x_hi": 1.0,
-          "x_lo": 0.6451612903225806
+          "x_lo": 0.6666666666666645
         }
       ],
       "temperature_K": 298.15,
@@ -174,45 +208,28 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -283515.5549936893,
-          "energy_per_atom": -283515.5549936893,
-          "enthalpy": -298298.69416808063,
+          "energy": -340736.33646876074,
+          "energy_per_atom": -340736.33646876074,
+          "enthalpy": -358475.7858779204,
           "entries_at_x": 1,
-          "entropy": -49.582891747078115,
+          "entropy": -59.498404860505275,
           "formula": "",
           "nsites": null,
-          "phase": "X_R2O3",
+          "phase": "A_R2O3_D52",
           "phase_kind": "solution",
           "spacegroup_number": null,
           "spacegroup_symbol": "",
           "theoretical": false,
-          "x": 0.5000000000089032
+          "x": 0.5999997189236165
         },
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -335030.4280040901,
-          "energy_per_atom": -335030.4280040901,
-          "enthalpy": -351935.8717470869,
+          "energy": -343012.349422806,
+          "energy_per_atom": -343012.349422806,
+          "enthalpy": -363257.2835767133,
           "entries_at_x": 1,
-          "entropy": -56.70113614957819,
-          "formula": "",
-          "nsites": null,
-          "phase": "H_R2O3",
-          "phase_kind": "solution",
-          "spacegroup_number": null,
-          "spacegroup_symbol": "",
-          "theoretical": false,
-          "x": 0.5999996454997499
-        },
-        {
-          "collinear": false,
-          "degenerate": [],
-          "energy": -343012.27635487774,
-          "energy_per_atom": -343012.27635487774,
-          "enthalpy": -363257.20608435123,
-          "entries_at_x": 1,
-          "entropy": -67.90182703160657,
+          "entropy": -67.90184187123035,
           "formula": "",
           "nsites": null,
           "phase": "CE7O12",
@@ -225,19 +242,36 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -342656.6124911402,
-          "energy_per_atom": -342656.6124911402,
-          "enthalpy": -362941.4665821956,
+          "energy": -342389.51966292324,
+          "energy_per_atom": -342389.51966292324,
+          "enthalpy": -363465.1849980267,
           "entries_at_x": 1,
-          "entropy": -68.03573399649639,
+          "entropy": -70.68812790576379,
           "formula": "",
           "nsites": null,
-          "phase": "CE11O20",
+          "phase": "FLUORITE_C1",
           "phase_kind": "solution",
           "spacegroup_number": null,
           "spacegroup_symbol": "",
           "theoretical": false,
-          "x": 0.6451612903225806
+          "x": 0.6666594267026695
+        },
+        {
+          "collinear": false,
+          "degenerate": [],
+          "energy": -342389.2301986159,
+          "energy_per_atom": -342389.2301986159,
+          "enthalpy": -363466.624502824,
+          "entries_at_x": 1,
+          "entropy": -70.69392689655588,
+          "formula": "",
+          "nsites": null,
+          "phase": "FLUORITE_C1",
+          "phase_kind": "solution",
+          "spacegroup_number": null,
+          "spacegroup_symbol": "",
+          "theoretical": false,
+          "x": 0.6666666666666645
         },
         {
           "collinear": false,
@@ -271,12 +305,12 @@
     "assessment": "CeO-08Dju",
     "builder_version": 1,
     "engine": {
-      "numpy": "2.5.1",
+      "numpy": "2.2.6",
       "pycalphad": "0.11.2",
       "python": "3.13.15"
     },
     "fit_tol": 1.0,
-    "observed_at": "2026-09-03T00:26:30Z",
+    "observed_at": "2026-12-06T07:04:17Z",
     "phase_families": {},
     "sample_conditions": {
       "endpoint_tol": 1.0,

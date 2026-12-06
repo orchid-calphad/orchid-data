@@ -1,28 +1,26 @@
 {
   "counts": {
     "above_hull": 0,
-    "entries": 4,
-    "intervals": 3,
-    "vertices": 4
+    "entries": 3,
+    "intervals": 2,
+    "vertices": 3
   },
   "elements": [
     "TE",
     "ZN"
   ],
   "flags": [
-    "has_intermediate_phases",
-    "liquid_on_hull",
-    "solution_phases"
+    "has_intermediate_phases"
   ],
   "isotherms": [
     {
       "element_reference": {
         "TE": {
-          "energy": -14675.240613847092,
+          "energy": -14675.24065941885,
           "phase": "HEXAGONAL_A8"
         },
         "ZN": {
-          "energy": -12411.984264420218,
+          "energy": -12411.984309834601,
           "phase": "HCP_A3"
         }
       },
@@ -30,11 +28,11 @@
         {
           "enthalpy": {
             "intercept": 0.0,
-            "slope": -67497.4165968164
+            "slope": -119879.04043802257
           },
           "entropy": {
             "intercept": 0.0,
-            "slope": 9.160217440018315
+            "slope": -14.559916874857748
           },
           "intercept": 0.0,
           "kind": "two_phase",
@@ -43,97 +41,39 @@
             "x": 0.0
           },
           "mu_a_rel": 0.0,
-          "mu_b_rel": -70228.5354265579,
+          "mu_b_rel": -115538.00122178374,
           "right": {
-            "phase": "LIQUID",
-            "x": 0.49999854360910156
+            "phase": "ZNTE_B3",
+            "x": 0.5
           },
-          "slope": -70228.5354265579,
-          "x_hi": 0.49999854360910156,
+          "slope": -115538.00122178374,
+          "x_hi": 0.5,
           "x_lo": 0.0
         },
         {
           "enthalpy": {
-            "entropy_form": null,
-            "hermite": [
-              [
-                -33748.609995785,
-                -0.22057240767817982,
-                -0.14838893711546797,
-                0.14908642601201672
-              ]
-            ],
-            "knots": [
-              0.49999854360910156,
-              0.5000000020761509
-            ],
-            "max_abs_error": 0.021777697758807335
+            "intercept": -119879.04043802257,
+            "slope": 119879.04043802257
           },
           "entropy": {
-            "entropy_form": {
-              "R": 8.31446261815324,
-              "kind": "ideal_mixing_entropy"
-            },
-            "hermite": [
-              [
-                -1.183050942456858,
-                -0.00039626126571215174,
-                -0.00024926274634129827,
-                0.00022643768447938969
-              ]
-            ],
-            "knots": [
-              0.49999854360910156,
-              0.5000000020761509
-            ],
-            "max_abs_error": 3.638951061057938e-05
+            "intercept": -14.559916874857748,
+            "slope": 14.559916874857748
           },
-          "entropy_form": {
-            "RT": 2478.957029602388,
-            "kind": "ideal_mixing"
-          },
-          "hermite": [
-            [
-              -33395.88335729151,
-              -0.10242711097202789,
-              -0.07407124963047301,
-              0.08157403037749084
-            ]
-          ],
-          "kind": "single_phase",
-          "knots": [
-            0.49999854360910156,
-            0.5000000020761509
-          ],
-          "max_abs_error": 0.010940534259134438,
-          "phase": "LIQUID",
-          "x_hi": 0.5000000020761509,
-          "x_lo": 0.49999854360910156
-        },
-        {
-          "enthalpy": {
-            "intercept": -67497.66002167824,
-            "slope": 67497.66002167824
-          },
-          "entropy": {
-            "intercept": 9.159352623751488,
-            "slope": -9.159352623751488
-          },
-          "intercept": -70228.52100644978,
+          "intercept": -115538.00122178374,
           "kind": "two_phase",
           "left": {
-            "phase": "LIQUID",
-            "x": 0.5000000020761509
+            "phase": "ZNTE_B3",
+            "x": 0.5
           },
-          "mu_a_rel": -70228.52100644978,
+          "mu_a_rel": -115538.00122178374,
           "mu_b_rel": 0.0,
           "right": {
             "phase": "HCP_A3",
             "x": 1.0
           },
-          "slope": 70228.52100644978,
+          "slope": 115538.00122178374,
           "x_hi": 1.0,
-          "x_lo": 0.5000000020761509
+          "x_lo": 0.5
         }
       ],
       "temperature_K": 298.15,
@@ -158,36 +98,19 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -35114.16543307914,
-          "energy_per_atom": -35114.16543307914,
-          "enthalpy": -33748.609995785,
+          "energy": -57769.00061089187,
+          "energy_per_atom": -57769.00061089187,
+          "enthalpy": -59939.52021901128,
           "entries_at_x": 1,
-          "entropy": 4.5800953791518495,
+          "entropy": -7.279958437428874,
           "formula": "",
           "nsites": null,
-          "phase": "LIQUID",
+          "phase": "ZNTE_B3",
           "phase_kind": "solution",
           "spacegroup_number": null,
           "spacegroup_symbol": "",
           "theoretical": false,
-          "x": 0.49999854360910156
-        },
-        {
-          "collinear": false,
-          "degenerate": [],
-          "energy": -35114.26035741988,
-          "energy_per_atom": -35114.26035741988,
-          "enthalpy": -33748.82987070379,
-          "entries_at_x": 1,
-          "entropy": 4.579676292859546,
-          "formula": "",
-          "nsites": null,
-          "phase": "LIQUID",
-          "phase_kind": "solution",
-          "spacegroup_number": null,
-          "spacegroup_symbol": "",
-          "theoretical": false,
-          "x": 0.5000000020761509
+          "x": 0.5
         },
         {
           "collinear": false,
@@ -221,12 +144,12 @@
     "assessment": "ZnTe-97Feu-LB",
     "builder_version": 1,
     "engine": {
-      "numpy": "2.5.1",
+      "numpy": "2.2.6",
       "pycalphad": "0.11.2",
       "python": "3.13.15"
     },
     "fit_tol": 1.0,
-    "observed_at": "2026-09-03T01:28:50Z",
+    "observed_at": "2026-12-06T07:06:12Z",
     "phase_families": {},
     "sample_conditions": {
       "endpoint_tol": 1.0,

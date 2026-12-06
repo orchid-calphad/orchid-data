@@ -1,28 +1,26 @@
 {
   "counts": {
     "above_hull": 0,
-    "entries": 5,
-    "intervals": 4,
-    "vertices": 5
+    "entries": 3,
+    "intervals": 2,
+    "vertices": 3
   },
   "elements": [
     "C",
     "ND"
   ],
   "flags": [
-    "has_intermediate_phases",
-    "liquid_on_hull",
-    "solution_phases"
+    "has_intermediate_phases"
   ],
   "isotherms": [
     {
       "element_reference": {
         "C": {
-          "energy": -1712.0722452781345,
+          "energy": -1712.0732526096529,
           "phase": "GRAPHITE_A9"
         },
         "ND": {
-          "energy": -21194.350779328986,
+          "energy": -21194.351161820912,
           "phase": "DHCP"
         }
       },
@@ -30,11 +28,11 @@
         {
           "enthalpy": {
             "intercept": 0.0,
-            "slope": -42917.99988749676
+            "slope": -89627.49805764518
           },
           "entropy": {
             "intercept": 0.0,
-            "slope": 28.19999986575368
+            "slope": -4.375000231743806
           },
           "intercept": 0.0,
           "kind": "two_phase",
@@ -43,122 +41,39 @@
             "x": 0.0
           },
           "mu_a_rel": 0.0,
-          "mu_b_rel": -51325.82984747124,
+          "mu_b_rel": -88323.0917385508,
           "right": {
-            "phase": "NDC2_C11A",
-            "x": 0.3333333333430647
+            "phase": "ND2C3_D5C",
+            "x": 0.4
           },
-          "slope": -51325.82984747124,
-          "x_hi": 0.3333333333430647,
+          "slope": -88323.0917385508,
+          "x_hi": 0.4,
           "x_lo": 0.0
         },
         {
           "enthalpy": {
-            "intercept": -21307.77177736946,
-            "slope": 21005.31544274544
+            "intercept": -59751.66537176346,
+            "slope": 59751.66537176346
           },
           "entropy": {
-            "intercept": 8.880129024362928,
-            "slope": 1.5596127934426356
+            "intercept": -2.9166668211625377,
+            "slope": 2.9166668211625377
           },
-          "intercept": -23955.382245983288,
+          "intercept": -58882.06115903387,
           "kind": "two_phase",
           "left": {
-            "phase": "NDC2_C11A",
-            "x": 0.3333333333430647
+            "phase": "ND2C3_D5C",
+            "x": 0.4
           },
-          "mu_a_rel": -23955.382245983288,
-          "mu_b_rel": -3415.065357602729,
-          "right": {
-            "phase": "LIQUID",
-            "x": 0.6536184388183297
-          },
-          "slope": 20540.31688838056,
-          "x_hi": 0.6536184388183297,
-          "x_lo": 0.3333333333430647
-        },
-        {
-          "enthalpy": {
-            "entropy_form": null,
-            "hermite": [
-              [
-                -7578.3102907956345,
-                659.9965793798665,
-                280.2920757861432,
-                -21.404302427087032
-              ]
-            ],
-            "knots": [
-              0.6536184388183297,
-              0.700321802381357
-            ],
-            "max_abs_error": 0.0292176242937785
-          },
-          "entropy": {
-            "entropy_form": {
-              "R": 8.31446261815324,
-              "kind": "ideal_mixing_entropy"
-            },
-            "hermite": [
-              [
-                4.535213493452556,
-                -0.757341441283573,
-                0.048479604859744674,
-                1.8358674955809562e-06
-              ]
-            ],
-            "knots": [
-              0.6536184388183297,
-              0.700321802381357
-            ],
-            "max_abs_error": 5.301353298570177e-07
-          },
-          "entropy_form": {
-            "RT": 2478.957029602388,
-            "kind": "ideal_mixing"
-          },
-          "hermite": [
-            [
-              -8930.484193868508,
-              885.7979300986766,
-              265.837881595947,
-              -21.40484978983227
-            ]
-          ],
-          "kind": "single_phase",
-          "knots": [
-            0.6536184388183297,
-            0.700321802381357
-          ],
-          "max_abs_error": 0.029133095253200736,
-          "phase": "LIQUID",
-          "x_hi": 0.700321802381357,
-          "x_lo": 0.6536184388183297
-        },
-        {
-          "enthalpy": {
-            "intercept": -22221.92335303351,
-            "slope": 22221.92335303351
-          },
-          "entropy": {
-            "intercept": 29.708843938169707,
-            "slope": -29.708843938169707
-          },
-          "intercept": -31079.61517319879,
-          "kind": "two_phase",
-          "left": {
-            "phase": "LIQUID",
-            "x": 0.700321802381357
-          },
-          "mu_a_rel": -31079.61517319879,
+          "mu_a_rel": -58882.06115903387,
           "mu_b_rel": 0.0,
           "right": {
             "phase": "DHCP",
             "x": 1.0
           },
-          "slope": 31079.61517319879,
+          "slope": 58882.06115903387,
           "x_hi": 1.0,
-          "x_lo": 0.700321802381357
+          "x_lo": 0.4
         }
       ],
       "temperature_K": 298.15,
@@ -183,53 +98,19 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -17108.60994965655,
-          "energy_per_atom": -17108.60994965655,
-          "enthalpy": -14305.99996291657,
+          "energy": -35329.23669542032,
+          "energy_per_atom": -35329.23669542032,
+          "enthalpy": -35850.999223058076,
           "entries_at_x": 1,
-          "entropy": 9.39999995552565,
+          "entropy": -1.7500000926975225,
           "formula": "",
           "nsites": null,
-          "phase": "NDC2_C11A",
+          "phase": "ND2C3_D5C",
           "phase_kind": "solution",
           "spacegroup_number": null,
           "spacegroup_symbol": "",
           "theoretical": false,
-          "x": 0.3333333333430647
-        },
-        {
-          "collinear": false,
-          "degenerate": [],
-          "energy": -10529.852388566216,
-          "energy_per_atom": -10529.852388566216,
-          "enthalpy": -7578.3102907956345,
-          "entries_at_x": 1,
-          "entropy": 9.899520703573998,
-          "formula": "",
-          "nsites": null,
-          "phase": "LIQUID",
-          "phase_kind": "solution",
-          "spacegroup_number": null,
-          "spacegroup_symbol": "",
-          "theoretical": false,
-          "x": 0.6536184388183297
-        },
-        {
-          "collinear": false,
-          "degenerate": [],
-          "energy": -9313.883057785242,
-          "energy_per_atom": -9313.883057785242,
-          "enthalpy": -6659.425938056715,
-          "entries_at_x": 1,
-          "entropy": 8.903092804724245,
-          "formula": "",
-          "nsites": null,
-          "phase": "LIQUID",
-          "phase_kind": "solution",
-          "spacegroup_number": null,
-          "spacegroup_symbol": "",
-          "theoretical": false,
-          "x": 0.700321802381357
+          "x": 0.4
         },
         {
           "collinear": false,
@@ -263,12 +144,12 @@
     "assessment": "NdC-15Bia",
     "builder_version": 1,
     "engine": {
-      "numpy": "2.5.1",
+      "numpy": "2.2.6",
       "pycalphad": "0.11.2",
       "python": "3.13.15"
     },
     "fit_tol": 1.0,
-    "observed_at": "2026-09-03T00:51:35Z",
+    "observed_at": "2026-12-06T07:02:32Z",
     "phase_families": {},
     "sample_conditions": {
       "endpoint_tol": 1.0,

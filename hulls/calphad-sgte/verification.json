@@ -297,17 +297,9 @@
     },
     {
       "assessment": "AgCd-19Fis",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.014259486941227806,
-        "entropy": 2.3980164565173823e-06,
-        "gibbs": 0.014434152182730031
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name AGCD_A3; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "AG-CD"
     },
     {
@@ -994,32 +986,21 @@
       "system_id": "AG-MG"
     },
     {
-      "assessment": "AgMg-97Lim-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.01412074787003803,
-        "entropy": 0.00013621378603367873,
-        "gibbs": 0.039528843477455666
+        "enthalpy": 0.02000481512686747,
+        "entropy": 0.00013620837409833442,
+        "gibbs": 0.03953434745562845
       },
       "mismatch_count": 0,
       "mismatches": [
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.02416692
-        },
         {
           "fresh": [
             "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.041291556
         },
@@ -1029,7 +1010,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.045680409
         },
@@ -1040,7 +1021,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "FCC_4SL",
             "FCC_4SL"
           ],
           "x": 0.058708809
@@ -1052,7 +1033,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "FCC_4SL",
             "FCC_4SL"
           ],
           "x": 0.059782249
@@ -1064,13 +1045,13 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "FCC_4SL",
             "FCC_4SL"
           ],
           "x": 0.060564006
         }
       ],
-      "order_disorder_label_flips": 6,
+      "order_disorder_label_flips": 5,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "AG-MG"
@@ -2276,39 +2257,17 @@
       "system_id": "AL-AS"
     },
     {
-      "assessment": "AlAu-04Li",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.01407818128427607,
-        "entropy": 0.001844762178032866,
-        "gibbs": 0.5359376619053364
+        "enthalpy": 0.0021155669751351525,
+        "entropy": 0.0011369773456468835,
+        "gibbs": 0.33898979575315025
       },
-      "mismatch_count": 2,
-      "mismatches": [
-        {
-          "fresh": [
-            "ALAU2_ALPHA"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "ALAU2_BETA"
-          ],
-          "x": 0.666046809
-        },
-        {
-          "fresh": [
-            "ALAU2_ALPHA"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "ALAU2_BETA"
-          ],
-          "x": 0.666487479
-        }
-      ],
+      "mismatch_count": 0,
+      "mismatches": [],
       "order_disorder_label_flips": 0,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "AL-AU"
     },
     {
@@ -2792,12 +2751,11 @@
       "system_id": "AL-CE"
     },
     {
-      "assessment": "AlCo-13Ste",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.010322271409677342,
-        "entropy": 1.0427802280332799e-05,
-        "gibbs": 0.007213222190330271
+        "enthalpy": 0.03173746348329587,
+        "entropy": 3.5875437786714315e-05,
+        "gibbs": 0.02104120171861723
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -2807,12 +2765,11 @@
       "system_id": "AL-CO"
     },
     {
-      "assessment": "AlCo-15Liu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00011646607708826195,
-        "entropy": 1.2309556085554618e-07,
-        "gibbs": 0.00010675023986550514
+        "enthalpy": 0.00010053943151433486,
+        "entropy": 1.2309555552647566e-07,
+        "gibbs": 0.00010073985140479635
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -2901,12 +2858,11 @@
       "system_id": "AL-CO"
     },
     {
-      "assessment": "AlCo-17Wan",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0018130857934011146,
-        "entropy": 5.071129248079842e-06,
-        "gibbs": 0.0011050327293560258
+        "enthalpy": 0.0011400464682083111,
+        "entropy": 1.6543892655818127e-07,
+        "gibbs": 0.0010982625290125725
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -2916,12 +2872,11 @@
       "system_id": "AL-CO"
     },
     {
-      "assessment": "AlCo-18Wan",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00043942778575001284,
-        "entropy": 2.1042813180827125e-06,
-        "gibbs": 0.0001879636911326088
+        "enthalpy": 0.0008575812171329744,
+        "entropy": 1.1294705046793752e-06,
+        "gibbs": 0.0005208295915508643
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -2976,12 +2931,11 @@
       "system_id": "AL-CO"
     },
     {
-      "assessment": "AlCo-98Dup-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00022516391618410125,
-        "entropy": 1.3106575700305712e-06,
-        "gibbs": 0.00016560863878112286
+        "enthalpy": 9.862816114036832e-05,
+        "entropy": 7.680366707063513e-07,
+        "gibbs": 0.00021006819588365033
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -3036,16 +2990,52 @@
       "system_id": "AL-CR"
     },
     {
-      "assessment": "AlCr-13Hu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.11636775410488553,
-        "entropy": 0.0003911591969050221,
-        "gibbs": 0.0958828094189812
+        "enthalpy": 0.11636489259353766,
+        "entropy": 0.00039116255493221175,
+        "gibbs": 0.01486918192495068
       },
       "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
+      "mismatches": [
+        {
+          "fresh": [
+            "ALCR2_C11B",
+            "B2_BCC"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A2_BCC",
+            "ALCR2_C11B"
+          ],
+          "x": 0.863521626
+        },
+        {
+          "fresh": [
+            "ALCR2_C11B",
+            "B2_BCC"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A2_BCC",
+            "ALCR2_C11B"
+          ],
+          "x": 0.877944765
+        },
+        {
+          "fresh": [
+            "ALCR2_C11B",
+            "B2_BCC"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A2_BCC",
+            "ALCR2_C11B"
+          ],
+          "x": 0.890861522
+        }
+      ],
+      "order_disorder_label_flips": 3,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "AL-CR"
@@ -3422,79 +3412,17 @@
       "system_id": "AL-ER"
     },
     {
-      "assessment": "AlFe-07Zha",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00761489103842905,
-        "entropy": 5.2938278851666354e-05,
-        "gibbs": 0.008168656800080498
+        "enthalpy": 0.0018260149518027902,
+        "entropy": 4.0054399723654655e-05,
+        "gibbs": 0.007236949291836936
       },
-      "mismatch_count": 6,
-      "mismatches": [
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.963098857
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.982169303
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.98567582
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_A2"
-          ],
-          "x": 0.997165978
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_A2"
-          ],
-          "x": 0.997515665
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_A2"
-          ],
-          "x": 0.998804698
-        }
-      ],
+      "mismatch_count": 0,
+      "mismatches": [],
       "order_disorder_label_flips": 0,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "AL-FE"
     },
     {
@@ -3584,94 +3512,44 @@
       "system_id": "AL-FE"
     },
     {
-      "assessment": "AlFe-09Sun",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 2.178284303685359,
-        "entropy": 0.00644800687615632,
-        "gibbs": 0.2558110535655942
+        "enthalpy": 0.08158868605642056,
+        "entropy": 0.0013234706673612706,
+        "gibbs": 0.27197711044937023
       },
-      "mismatch_count": 3,
+      "mismatch_count": 0,
       "mismatches": [
         {
           "fresh": [
-            "B2_BCC"
+            "BCC_A2"
           ],
-          "kind": "phase_set",
+          "kind": "phase_set_order_disorder",
           "stored": [
             "BCC_4SL"
           ],
-          "x": 0.999984249
+          "x": 0.890861522
         },
         {
           "fresh": [
-            "B2_BCC"
+            "BCC_A2"
           ],
-          "kind": "phase_set",
+          "kind": "phase_set_order_disorder",
           "stored": [
             "BCC_4SL"
           ],
-          "x": 0.999994816
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999996759
+          "x": 0.955311388
         }
       ],
-      "order_disorder_label_flips": 0,
+      "order_disorder_label_flips": 2,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "AL-FE"
     },
     {
       "assessment": "AlFe-09Sun-no-option-F",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 2.1782843036089616,
-        "entropy": 0.00644800687610636,
-        "gibbs": 0.2558110534992011
-      },
-      "mismatch_count": 3,
-      "mismatches": [
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999984249
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999994816
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999996759
-        }
-      ],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
+      "detail": "source TDB defines parameters on an undefined phase name HCP_A3; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
       "status": "failed",
       "system_id": "AL-FE"
     },
@@ -3691,41 +3569,25 @@
       "system_id": "AL-FE"
     },
     {
-      "assessment": "AlFe-17Zhe",
-      "checked": 25,
+      "checked": 61,
       "max_abs_delta": {
-        "enthalpy": 0.82403670779604,
-        "entropy": 0.04154374459954857,
-        "gibbs": 0.2588311541258008
+        "enthalpy": 0.258181252876966,
+        "entropy": 0.0008367643699616067,
+        "gibbs": 0.13473967112440732
       },
-      "mismatch_count": 1,
+      "mismatch_count": 0,
       "mismatches": [
         {
-          "delta": 0.04154374459954857,
-          "fresh": -0.9041967825599784,
-          "kind": "entropy_deviation",
-          "stored": -0.945740527159527,
-          "x": 0.909786986
-        },
-        {
           "fresh": [
-            "B2_BCC"
+            "BCC_4SL",
+            "BCC_4SL"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
+            "B2_BCC",
             "BCC_4SL"
           ],
-          "x": 0.974282334
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.982249456
+          "x": 0.777682274
         },
         {
           "fresh": [
@@ -3735,7 +3597,87 @@
           "stored": [
             "B2_BCC"
           ],
-          "x": 0.990783237
+          "x": 0.798375061
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.811033685
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.816360327
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.820590049
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.823426658
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.826723166
+        },
+        {
+          "fresh": [
+            "B2_BCC"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.832771337
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.839280716
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.842276354
         },
         {
           "fresh": [
@@ -3745,7 +3687,17 @@
           "stored": [
             "B2_BCC"
           ],
-          "x": 0.9949841
+          "x": 0.849896114
+        },
+        {
+          "fresh": [
+            "BCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.854414216
         },
         {
           "fresh": [
@@ -3755,7 +3707,7 @@
           "stored": [
             "BCC_4SL"
           ],
-          "x": 0.999996932
+          "x": 0.858436337
         },
         {
           "fresh": [
@@ -3765,21 +3717,196 @@
           "stored": [
             "BCC_4SL"
           ],
-          "x": 0.999998469
+          "x": 0.863571833
+        },
+        {
+          "fresh": [
+            "B2_BCC"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.868763598
+        },
+        {
+          "fresh": [
+            "B2_BCC"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.879949803
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.885328511
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.890175158
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.897612883
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.899531561
         }
       ],
-      "order_disorder_label_flips": 6,
+      "order_disorder_label_flips": 37,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "AL-FE"
     },
     {
-      "assessment": "AlFe-18Zie",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.8894427096074651,
-        "entropy": 0.00253846388077017,
-        "gibbs": 0.4837437980604591
+        "enthalpy": 0.49411875941405015,
+        "entropy": 0.0031890275763730713,
+        "gibbs": 0.9508031232799112
+      },
+      "mismatch_count": 0,
+      "mismatches": [
+        {
+          "fresh": [
+            "B2_BCC",
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A2_BCC",
+            "B2_BCC"
+          ],
+          "x": 0.634854015
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A2_BCC",
+            "B2_BCC"
+          ],
+          "x": 0.698650448
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A2_BCC",
+            "B2_BCC"
+          ],
+          "x": 0.710380814
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.90969121
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.961910582
+        }
+      ],
+      "order_disorder_label_flips": 5,
+      "spot_check_failures": [],
+      "status": "ok",
+      "system_id": "AL-FE"
+    },
+    {
+      "checked": 25,
+      "max_abs_delta": {
+        "enthalpy": 0.6921745316467423,
+        "entropy": 0.002620644344640599,
+        "gibbs": 0.285756586563366
+      },
+      "mismatch_count": 0,
+      "mismatches": [
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.890861522
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.96512492
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.982594647
+        }
+      ],
+      "order_disorder_label_flips": 3,
+      "spot_check_failures": [],
+      "status": "ok",
+      "system_id": "AL-FE"
+    },
+    {
+      "checked": 25,
+      "max_abs_delta": {
+        "enthalpy": 0.26231880315754097,
+        "entropy": 0.0013576027185910888,
+        "gibbs": 0.6670880540041253
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -3789,15 +3916,50 @@
       "system_id": "AL-FE"
     },
     {
-      "assessment": "AlFe-19Ran",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 7.380840766965775,
-        "entropy": 0.02041695202010163,
-        "gibbs": 1.2935265221713053
+        "enthalpy": 0.3049377827828721,
+        "entropy": 0.0007469213566366761,
+        "gibbs": 0.3849495889953687
       },
       "mismatch_count": 0,
       "mismatches": [
+        {
+          "fresh": [
+            "B2_BCC",
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC",
+            "B2_BCC"
+          ],
+          "x": 0.63457462
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC",
+            "B2_BCC"
+          ],
+          "x": 0.69887649
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC",
+            "B2_BCC"
+          ],
+          "x": 0.710699791
+        },
         {
           "fresh": [
             "BCC_A2"
@@ -3806,149 +3968,36 @@
           "stored": [
             "B2_BCC"
           ],
-          "x": 0.931919542
+          "x": 0.909849726
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC"
+          ],
+          "x": 0.961977439
         }
       ],
-      "order_disorder_label_flips": 1,
+      "order_disorder_label_flips": 5,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "AL-FE"
     },
     {
-      "assessment": "AlFe-21Mur",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 2.2071686710596623,
-        "entropy": 0.0065176088538834165,
-        "gibbs": 0.26394359128062206
-      },
-      "mismatch_count": 3,
-      "mismatches": [
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999984249
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999994816
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_4SL"
-          ],
-          "x": 0.999996759
-        }
-      ],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "failed",
-      "system_id": "AL-FE"
-    },
-    {
-      "assessment": "AlFe-23Ila",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.8845788193648332,
-        "entropy": 0.0025275386541827594,
-        "gibbs": 0.13099316962689045
+        "enthalpy": 0.012518719777290244,
+        "entropy": 4.0060865054147854e-05,
+        "gibbs": 0.007322370121983113
       },
       "mismatch_count": 0,
       "mismatches": [],
       "order_disorder_label_flips": 0,
       "spot_check_failures": [],
       "status": "ok",
-      "system_id": "AL-FE"
-    },
-    {
-      "assessment": "AlFe-93Sei-LB",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.011944856538320892,
-        "entropy": 3.0504842897016715e-05,
-        "gibbs": 0.009733265593240503
-      },
-      "mismatch_count": 6,
-      "mismatches": [
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.954030084
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.962703491
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.963664444
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_A2"
-          ],
-          "x": 0.976265964
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_A2"
-          ],
-          "x": 0.992188347
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set",
-          "stored": [
-            "BCC_A2"
-          ],
-          "x": 0.995116025
-        }
-      ],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "failed",
       "system_id": "AL-FE"
     },
     {
@@ -4268,32 +4317,16 @@
     },
     {
       "assessment": "AlLa-00Yin",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 7.914825346233556e-05,
-        "entropy": 1.512397773684171e-07,
-        "gibbs": 7.106060365913436e-05
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name HCP_A3; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "AL-LA"
     },
     {
       "assessment": "AlLa-01Cac",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.00010857193046831526,
-        "entropy": 2.7110292499799016e-07,
-        "gibbs": 0.00010561299313849304
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name HCP_A3; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "AL-LA"
     },
     {
@@ -4327,12 +4360,11 @@
       "system_id": "AL-LA"
     },
     {
-      "assessment": "AlLi-07Hal-condensed",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.05688815195389907,
-        "entropy": 0.00010998398968364853,
-        "gibbs": 0.024096425448078662
+        "enthalpy": 0.2782986910533509,
+        "entropy": 0.0024645383151371547,
+        "gibbs": 0.7899666131852427
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -4342,7 +4374,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.000852872
         },
@@ -4352,7 +4384,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.001457215
         },
@@ -4362,7 +4394,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.001612102
         },
@@ -4373,8 +4405,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.14111606
         },
@@ -4385,8 +4417,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.205715644
         },
@@ -4397,8 +4429,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.252761805
         },
@@ -4409,8 +4441,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.472699861
         }
@@ -4436,12 +4468,11 @@
       "system_id": "AL-LI"
     },
     {
-      "assessment": "AlLi-20Lon",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0012045349503750913,
-        "entropy": 1.4886816545711667e-05,
-        "gibbs": 0.0038944720108702313
+        "enthalpy": 0.28460687389815575,
+        "entropy": 2.17284457688649e-05,
+        "gibbs": 0.006482616372522898
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -4451,7 +4482,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.001457215
         },
@@ -4461,7 +4492,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.001612102
         },
@@ -4472,8 +4503,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.14111606
         },
@@ -4484,8 +4515,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.212633809
         },
@@ -4496,8 +4527,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.313944618
         },
@@ -4508,8 +4539,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.472699861
         }
@@ -4520,12 +4551,11 @@
       "system_id": "AL-LI"
     },
     {
-      "assessment": "AlLi-23Cui-reg2",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0002531229893623088,
-        "entropy": 4.556442795067284e-05,
-        "gibbs": 0.01376280895601667
+        "enthalpy": 0.45911845724185696,
+        "entropy": 5.355396199746565e-05,
+        "gibbs": 0.0159772608858475
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -4535,7 +4565,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.004460033
         },
@@ -4545,7 +4575,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.004934087
         },
@@ -4556,8 +4586,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.143471427
         },
@@ -4568,8 +4598,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.214091667
         },
@@ -4580,8 +4610,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.313944618
         },
@@ -4592,8 +4622,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.472699861
         }
@@ -4604,12 +4634,11 @@
       "system_id": "AL-LI"
     },
     {
-      "assessment": "AlLi-23Cui-reg3",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0002847129690053407,
-        "entropy": 4.2351043750166184e-05,
-        "gibbs": 0.01291167662384396
+        "enthalpy": 0.38408812581110396,
+        "entropy": 5.192605220027957e-05,
+        "gibbs": 0.015471765880647581
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -4619,7 +4648,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.005640526
         },
@@ -4629,7 +4658,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.006240054
         },
@@ -4640,8 +4669,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.144626913
         },
@@ -4652,8 +4681,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.215012304
         },
@@ -4664,8 +4693,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.313944618
         },
@@ -4676,8 +4705,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "BCC_4SL"
+            "BCC_4SL",
+            "FCC_4SL"
           ],
           "x": 0.472699861
         }
@@ -4688,12 +4717,11 @@
       "system_id": "AL-LI"
     },
     {
-      "assessment": "AlLi-24Liu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00167741786208353,
-        "entropy": 4.315915479935484e-05,
-        "gibbs": 0.014545319871103857
+        "enthalpy": 0.31583027407396,
+        "entropy": 0.0003962818796967582,
+        "gibbs": 0.22971576993222698
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -4703,7 +4731,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.004132158
         },
@@ -4713,7 +4741,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.007060197
         },
@@ -4723,7 +4751,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.007810621
         },
@@ -4734,8 +4762,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "ALLI_B32"
+            "ALLI_B32",
+            "L12_FCC"
           ],
           "x": 0.142503097
         },
@@ -4746,8 +4774,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "ALLI_B32"
+            "ALLI_B32",
+            "L12_FCC"
           ],
           "x": 0.204193383
         },
@@ -4758,8 +4786,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "ALLI_B32"
+            "ALLI_B32",
+            "L12_FCC"
           ],
           "x": 0.24912078
         },
@@ -4770,8 +4798,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "ALLI_B32"
+            "ALLI_B32",
+            "L12_FCC"
           ],
           "x": 0.472699861
         }
@@ -4782,12 +4810,11 @@
       "system_id": "AL-LI"
     },
     {
-      "assessment": "AlLi-89Sau-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0015083988073456567,
-        "entropy": 3.821030689188376e-05,
-        "gibbs": 0.012900801801151829
+        "enthalpy": 0.3473328790132655,
+        "entropy": 0.0006414693285652362,
+        "gibbs": 0.22907581179970293
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -4887,12 +4914,11 @@
       "system_id": "AL-MG"
     },
     {
-      "assessment": "AlMg-90Sau",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 4.7721884728471196,
-        "entropy": 0.016623871512762456,
-        "gibbs": 0.2624821643375981
+        "enthalpy": 3.7956491945558355,
+        "entropy": 0.013072084609055068,
+        "gibbs": 0.5989269300907836
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -4902,12 +4928,11 @@
       "system_id": "AL-MG"
     },
     {
-      "assessment": "AlMg-93Zuo",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 4.758390963862894,
-        "entropy": 0.01662167039933049,
-        "gibbs": 0.11869565933193371
+        "enthalpy": 3.4807933269744353,
+        "entropy": 0.012713822338473513,
+        "gibbs": 0.3621196433264231
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -5044,12 +5069,11 @@
       "system_id": "AL-MN"
     },
     {
-      "assessment": "AlMn-99Liu-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0174874144649948,
-        "entropy": 0.000809155048969501,
-        "gibbs": 0.24223768713272875
+        "enthalpy": 0.4160020913768676,
+        "entropy": 0.0010912285414637068,
+        "gibbs": 0.6360300981359615
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -5465,12 +5489,11 @@
       "system_id": "AL-NI"
     },
     {
-      "assessment": "AlNi-01Dup-4sl-old",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.40622004598844796,
-        "entropy": 0.0016625549122535332,
-        "gibbs": 0.60873147991515
+        "enthalpy": 0.0026485411530075,
+        "entropy": 0.0018817037833498418,
+        "gibbs": 0.5609552484384039
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -5480,12 +5503,11 @@
       "system_id": "AL-NI"
     },
     {
-      "assessment": "AlNi-01Dup-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.406220047014358,
-        "entropy": 0.001662554912132741,
-        "gibbs": 0.6087314801989123
+        "enthalpy": 0.002648537319259958,
+        "entropy": 0.0018817037804650383,
+        "gibbs": 0.5609552481619176
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -5520,7 +5542,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.890861522
@@ -5532,7 +5554,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.933914461
@@ -5544,7 +5566,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.953446908
@@ -5555,7 +5577,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.990628722
         },
@@ -5565,7 +5587,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.995904996
         }
@@ -5576,12 +5598,11 @@
       "system_id": "AL-NI"
     },
     {
-      "assessment": "AlNi-01Dup-orig",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.628552557209332,
-        "entropy": 0.00019020122955382135,
-        "gibbs": 0.056704777634877246
+        "enthalpy": 0.04467519286845345,
+        "entropy": 0.0022727649980733844,
+        "gibbs": 0.6777371726784622
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -5616,7 +5637,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.890861522
@@ -5628,7 +5649,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.955057055
@@ -5640,7 +5661,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.970572594
@@ -5651,7 +5672,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.996915573
         },
@@ -5661,7 +5682,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.998071565
         }
@@ -5717,12 +5738,11 @@
       "system_id": "AL-NI"
     },
     {
-      "assessment": "AlNi-11Che",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.628557677155186,
-        "entropy": 0.00014823939275299125,
-        "gibbs": 0.04420637249859283
+        "enthalpy": 0.019801539587206207,
+        "entropy": 0.00044949057614562804,
+        "gibbs": 0.1340323700933368
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -5757,7 +5777,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.890861522
@@ -5769,7 +5789,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.955057055
@@ -5781,7 +5801,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.970572594
@@ -5792,7 +5812,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.996915573
         },
@@ -5802,7 +5822,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.998071565
         }
@@ -5813,12 +5833,11 @@
       "system_id": "AL-NI"
     },
     {
-      "assessment": "AlNi-14Zhu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.12572612649819348,
-        "entropy": 0.0005152622522173189,
-        "gibbs": 0.1563378103383002
+        "enthalpy": 0.010975921039062086,
+        "entropy": 0.0005212703727819346,
+        "gibbs": 0.15535116241517244
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -5853,7 +5872,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.890861522
@@ -5865,7 +5884,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.960437286
@@ -5877,33 +5896,13 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.976359948
-        },
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.99828301
-        },
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.998926509
         }
       ],
-      "order_disorder_label_flips": 7,
+      "order_disorder_label_flips": 5,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "AL-NI"
@@ -5939,12 +5938,11 @@
       "system_id": "AL-NI"
     },
     {
-      "assessment": "AlNi-97Ans",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.7623564291570801,
-        "entropy": 0.0013331687608646448,
-        "gibbs": 0.3648721630888758
+        "enthalpy": 0.017983263910082314,
+        "entropy": 0.0031359989453534354,
+        "gibbs": 0.22088220332807396
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -5979,7 +5977,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.890861522
@@ -5991,7 +5989,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.931651929
@@ -6003,7 +6001,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.945396428
@@ -6014,7 +6012,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.99096695
         },
@@ -6024,7 +6022,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.994352387
         }
@@ -6291,17 +6289,9 @@
     },
     {
       "assessment": "AlPt-00Wu",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.008000047927453124,
-        "entropy": 1.1566406552532271e-06,
-        "gibbs": 0.008181373290426563
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name A1_FCC, A2_BCC; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "AL-PT"
     },
     {
@@ -6785,12 +6775,11 @@
       "system_id": "AL-SR"
     },
     {
-      "assessment": "AlTa-10Wit",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.5410728636088606,
-        "entropy": 0.0016680450547488235,
-        "gibbs": 0.20578974755699164
+        "enthalpy": 0.9787317926238757,
+        "entropy": 0.0027552516325828336,
+        "gibbs": 0.15725351860601222
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -9042,12 +9031,11 @@
       "system_id": "B-C"
     },
     {
-      "assessment": "BC-14Rog",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0019400213793074883,
-        "entropy": 4.577753923085126e-05,
-        "gibbs": 0.01364862268746947
+        "enthalpy": 0.5712835524573165,
+        "entropy": 3.963572672471827e-05,
+        "gibbs": 0.012443833991710562
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -9072,42 +9060,25 @@
       "system_id": "B-C"
     },
     {
-      "assessment": "BC-94Kas",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 14.971607942017727,
-        "entropy": 0.011928012209561079,
-        "gibbs": 11.415271101737744
+        "enthalpy": 0.001116181176257669,
+        "entropy": 0.0025966407178348305,
+        "gibbs": 0.7741882829759561
       },
-      "mismatch_count": 2,
-      "mismatches": [
-        {
-          "delta": 11.415271101737744,
-          "fresh": -18073.801996489,
-          "kind": "gibbs_deviation",
-          "stored": -18085.21726759074,
-          "x": 0.134533603
-        },
-        {
-          "delta": 14.971607942017727,
-          "fresh": -18058.900802652555,
-          "kind": "enthalpy_deviation",
-          "stored": -18073.872410594573,
-          "x": 0.134533603
-        }
-      ],
+      "mismatch_count": 0,
+      "mismatches": [],
       "order_disorder_label_flips": 0,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "B-C"
     },
     {
-      "assessment": "BC-98Kas-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0019400217126479546,
-        "entropy": 4.577753922019312e-05,
-        "gibbs": 0.013648622603795957
+        "enthalpy": 0.5712835524536786,
+        "entropy": 3.9635726720277376e-05,
+        "gibbs": 0.012443833991710562
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -11982,61 +11953,26 @@
       "system_id": "CD-IN"
     },
     {
-      "assessment": "CdMg-12Ren",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 3.891396862371039,
-        "entropy": 0.011647318462291167,
-        "gibbs": 0.7560088899281254
+        "enthalpy": 0.42816551135001646,
+        "entropy": 0.001883496670326057,
+        "gibbs": 0.497071071242317
       },
       "mismatch_count": 0,
       "mismatches": [
-        {
-          "fresh": [
-            "HCP_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A3_HCP"
-          ],
-          "x": 0.130376066
-        },
         {
           "fresh": [
             "HCP_A3"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "HCP_4SL"
           ],
           "x": 0.144233654
-        },
-        {
-          "fresh": [
-            "HCP_4SL",
-            "HCP_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A3_HCP",
-            "HCP_4SL"
-          ],
-          "x": 0.197753687
-        },
-        {
-          "fresh": [
-            "HCP_4SL",
-            "HCP_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A3_HCP",
-            "HCP_4SL"
-          ],
-          "x": 0.207871743
         }
       ],
-      "order_disorder_label_flips": 4,
+      "order_disorder_label_flips": 1,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "CD-MG"
@@ -12627,12 +12563,11 @@
       "system_id": "CE-GD"
     },
     {
-      "assessment": "CeH-24Han-mod1",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0037617153648170643,
-        "entropy": 5.063893376444639e-05,
-        "gibbs": 0.01710904539504554
+        "enthalpy": 0.05916420673020184,
+        "entropy": 0.00013159531749806774,
+        "gibbs": 0.03928326509776525
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -12642,33 +12577,17 @@
       "system_id": "CE-H"
     },
     {
-      "assessment": "CeH-24Han-mod2",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 15.422531518197502,
-        "entropy": 0.04449248958128749,
-        "gibbs": 2.157095749549626
+        "enthalpy": 7.802499963043374,
+        "entropy": 0.026354576347699776,
+        "gibbs": 4.15166915156442
       },
-      "mismatch_count": 2,
-      "mismatches": [
-        {
-          "delta": 15.422531518197502,
-          "fresh": -67029.32326070323,
-          "kind": "enthalpy_deviation",
-          "stored": -67044.74579222142,
-          "x": 0.668153394
-        },
-        {
-          "delta": 0.04449248958128749,
-          "fresh": -50.78690410357349,
-          "kind": "entropy_deviation",
-          "stored": -50.83139659315478,
-          "x": 0.668153394
-        }
-      ],
+      "mismatch_count": 0,
+      "mismatches": [],
       "order_disorder_label_flips": 0,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "CE-H"
     },
     {
@@ -12883,26 +12802,17 @@
     },
     {
       "assessment": "CeO-06Zin",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.0878638195572421,
-        "entropy": 6.569096261443974e-05,
-        "gibbs": 0.08210771033918718
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name B_R2O3; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "CE-O"
     },
     {
-      "assessment": "CeO-08Dju",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.10048485588049516,
-        "entropy": 0.0001351672330827114,
-        "gibbs": 0.08210771030280739
+        "enthalpy": 0.12931474356446415,
+        "entropy": 0.00018156787388079465,
+        "gibbs": 0.09081469994271174
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -13497,12 +13407,11 @@
       "system_id": "CO-ER"
     },
     {
-      "assessment": "CoFe-02Ohn",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.14413828016040497,
-        "entropy": 0.0015265395425987371,
-        "gibbs": 0.10768064983312797
+        "enthalpy": 0.6189192004549113,
+        "entropy": 0.006343082379093978,
+        "gibbs": 2.510109211787494
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -13514,70 +13423,10 @@
           "stored": [
             "B2_BCC"
           ],
-          "x": 0.472699861
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.50946665
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.755478508
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.785649747
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.838549318
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.904046743
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.952111929
+          "x": 0.961264303
         }
       ],
-      "order_disorder_label_flips": 7,
+      "order_disorder_label_flips": 1,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "CO-FE"
@@ -13598,12 +13447,11 @@
       "system_id": "CO-FE"
     },
     {
-      "assessment": "CoFe-17Wan",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.6122730739643885,
-        "entropy": 0.0003907115339720768,
-        "gibbs": 0.7287637178023942
+        "enthalpy": 0.04009091613261262,
+        "entropy": 0.00036368289297339373,
+        "gibbs": 0.44447545898401586
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -13615,40 +13463,10 @@
           "stored": [
             "B2_BCC"
           ],
-          "x": 0.472699861
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.749453318
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.834571055
-        },
-        {
-          "fresh": [
-            "BCC_A2"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "B2_BCC"
-          ],
-          "x": 0.950931931
+          "x": 0.957433528
         }
       ],
-      "order_disorder_label_flips": 4,
+      "order_disorder_label_flips": 1,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "CO-FE"
@@ -13669,12 +13487,11 @@
       "system_id": "CO-FE"
     },
     {
-      "assessment": "CoGa-05Su",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 4.067021149930952,
-        "entropy": 0.0074896791781045025,
-        "gibbs": 1.8339733029715717
+        "enthalpy": 0.9964785530028166,
+        "entropy": 0.0033675789701410608,
+        "gibbs": 3.3820624492436764
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -13684,12 +13501,11 @@
       "system_id": "CO-GA"
     },
     {
-      "assessment": "CoGa-10Cha",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.006786743302654941,
-        "entropy": 0.001476389446134263,
-        "gibbs": 0.4469722566718701
+        "enthalpy": 0.2133812358661089,
+        "entropy": 0.0005934101149049908,
+        "gibbs": 0.19176726139266975
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14149,12 +13965,11 @@
       "system_id": "CO-O"
     },
     {
-      "assessment": "CoPd-04Fra-LB",
       "checked": 24,
       "max_abs_delta": {
-        "enthalpy": 7.188386089323103,
-        "entropy": 0.02299656447052878,
-        "gibbs": 0.7751662447535637
+        "enthalpy": 3.4047125023535045,
+        "entropy": 0.008264493085857527,
+        "gibbs": 0.49079052331762796
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14335,12 +14150,11 @@
       "system_id": "CO-RE"
     },
     {
-      "assessment": "CoRe-18Guo",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.6855302358681001,
-        "entropy": 0.001882066148325423,
-        "gibbs": 0.3174665139795252
+        "enthalpy": 1.7072485809321734,
+        "entropy": 0.005213921211865591,
+        "gibbs": 0.3999038306365037
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14695,12 +14509,11 @@
       "system_id": "CO-TH"
     },
     {
-      "assessment": "CoTi-00Cac",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.006327447990770452,
-        "entropy": 1.4090631811569665e-05,
-        "gibbs": 0.0021263261187414173
+        "enthalpy": 0.014147246314678341,
+        "entropy": 2.2027208975927692e-05,
+        "gibbs": 0.009835045988438651
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14710,12 +14523,11 @@
       "system_id": "CO-TI"
     },
     {
-      "assessment": "CoTi-01Dav-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0010791016147777555,
-        "entropy": 5.445908666157351e-05,
-        "gibbs": 0.01623743646632647
+        "enthalpy": 0.002069018708425574,
+        "entropy": 6.956341914143849e-05,
+        "gibbs": 0.02074064869520953
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14740,12 +14552,11 @@
       "system_id": "CO-TI"
     },
     {
-      "assessment": "CoTi-20Wu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.011244979876209982,
-        "entropy": 1.0028086015800852e-05,
-        "gibbs": 0.00825510604045121
+        "enthalpy": 0.0019424429119681008,
+        "entropy": 3.086368170812648e-06,
+        "gibbs": 0.0013782764508505352
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14770,12 +14581,11 @@
       "system_id": "CO-TI"
     },
     {
-      "assessment": "CoTi-24Tur",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.004270147554052528,
-        "entropy": 1.3809456669733322e-05,
-        "gibbs": 0.004121117694012355
+        "enthalpy": 0.0012312629696680233,
+        "entropy": 0.0005627919302568785,
+        "gibbs": 0.16779896329535404
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -14800,12 +14610,11 @@
       "system_id": "CO-U"
     },
     {
-      "assessment": "CoV-03Bra-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.07184121456702997,
-        "entropy": 0.00015464131664577607,
-        "gibbs": 0.02573490605209372
+        "enthalpy": 0.005405006633736775,
+        "entropy": 8.396905004515176e-05,
+        "gibbs": 0.030440379059655243
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -14815,7 +14624,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "HCP_4SL"
           ],
           "x": 0.00099432
         },
@@ -14825,7 +14634,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "HCP_4SL"
           ],
           "x": 0.001505451
         },
@@ -14835,7 +14644,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "HCP_4SL"
           ],
           "x": 0.00257221
         },
@@ -14845,7 +14654,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "HCP_4SL"
           ],
           "x": 0.002845609
         },
@@ -14856,7 +14665,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
+            "HCP_4SL",
             "HCP_4SL"
           ],
           "x": 0.083116488
@@ -14868,7 +14677,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
+            "HCP_4SL",
             "HCP_4SL"
           ],
           "x": 0.105657906
@@ -14880,7 +14689,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
+            "HCP_4SL",
             "HCP_4SL"
           ],
           "x": 0.129246119
@@ -14892,7 +14701,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
+            "HCP_4SL",
             "HCP_4SL"
           ],
           "x": 0.189696711
@@ -15249,12 +15058,11 @@
       "system_id": "CO-ZR"
     },
     {
-      "assessment": "CoZr-10Dur",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.35164450093361665,
-        "entropy": 0.0009127725689603849,
-        "gibbs": 0.27529276549830684
+        "enthalpy": 0.7148098285615561,
+        "entropy": 0.0019239533021853106,
+        "gibbs": 0.14118315531959524
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -15309,12 +15117,11 @@
       "system_id": "CO-ZR"
     },
     {
-      "assessment": "CoZr-23Sun",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.35164450105366996,
-        "entropy": 0.0009127725690349919,
-        "gibbs": 0.27529276544737513
+        "enthalpy": 0.7148098184552509,
+        "entropy": 0.0019239533080535054,
+        "gibbs": 0.14118313578001107
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -15748,12 +15555,11 @@
       "system_id": "CR-FE"
     },
     {
-      "assessment": "CrFe-87And-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 1.2643443767288134,
-        "entropy": 0.004569882543311211,
-        "gibbs": 0.09816610356123995
+        "enthalpy": 0.0004290196956803216,
+        "entropy": 2.8206855926700414e-06,
+        "gibbs": 0.0004563350891961804
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -16153,12 +15959,11 @@
       "system_id": "CR-NB"
     },
     {
-      "assessment": "CrNi-06Hal",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.16395910232756705,
-        "entropy": 0.00043996284134273367,
-        "gibbs": 0.0327841812816132
+        "enthalpy": 0.16335591013103112,
+        "entropy": 0.00043823607949455834,
+        "gibbs": 0.032695823011636094
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -16228,7 +16033,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.888178864
         },
@@ -16238,7 +16043,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.892644813
         },
@@ -16248,7 +16053,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.894923031
         },
@@ -16258,7 +16063,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.897677266
         },
@@ -16268,7 +16073,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.900729569
         },
@@ -16279,7 +16084,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.929182448
@@ -16291,7 +16096,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.9758121
@@ -16303,7 +16108,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.98347237
@@ -16315,7 +16120,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.984103887
@@ -16327,7 +16132,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.990188803
@@ -16389,12 +16194,11 @@
       "system_id": "CR-NI"
     },
     {
-      "assessment": "CrNi-16Tan",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.041481055368194575,
-        "entropy": 0.00011134217017350068,
-        "gibbs": 0.00828438724249736
+        "enthalpy": 0.04135288593238329,
+        "entropy": 0.00011101965409032744,
+        "gibbs": 0.008252376104792347
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -16437,69 +16241,9 @@
             "FCC_4SL"
           ],
           "x": 0.892087337
-        },
-        {
-          "fresh": [
-            "FCC_4SL",
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC",
-            "FCC_4SL"
-          ],
-          "x": 0.924676086
-        },
-        {
-          "fresh": [
-            "FCC_4SL",
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC",
-            "FCC_4SL"
-          ],
-          "x": 0.975390795
-        },
-        {
-          "fresh": [
-            "FCC_4SL",
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC",
-            "FCC_4SL"
-          ],
-          "x": 0.983722154
-        },
-        {
-          "fresh": [
-            "FCC_4SL",
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC",
-            "FCC_4SL"
-          ],
-          "x": 0.984408996
-        },
-        {
-          "fresh": [
-            "FCC_4SL",
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC",
-            "FCC_4SL"
-          ],
-          "x": 0.991026989
         }
       ],
-      "order_disorder_label_flips": 9,
+      "order_disorder_label_flips": 4,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "CR-NI"
@@ -16565,12 +16309,11 @@
       "system_id": "CR-NI"
     },
     {
-      "assessment": "CrNi-92Lee-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.22164912115863444,
-        "entropy": 0.0005949396428528431,
-        "gibbs": 0.044267866909308395
+        "enthalpy": 0.22080355201421753,
+        "entropy": 0.0005925445481196334,
+        "gibbs": 0.04413639496010546
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -16640,7 +16383,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.888488737
         },
@@ -16650,7 +16393,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.893217865
         },
@@ -16660,7 +16403,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.895630338
         },
@@ -16670,7 +16413,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.898546881
         },
@@ -16680,7 +16423,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.901779057
         },
@@ -16691,8 +16434,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "A1_FCC"
+            "L12_FCC",
+            "L12_FCC"
           ],
           "x": 0.929947355
         },
@@ -16703,8 +16446,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "A1_FCC"
+            "L12_FCC",
+            "L12_FCC"
           ],
           "x": 0.975738149
         },
@@ -16715,8 +16458,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "A1_FCC"
+            "L12_FCC",
+            "L12_FCC"
           ],
           "x": 0.983260612
         },
@@ -16727,8 +16470,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "A1_FCC"
+            "L12_FCC",
+            "L12_FCC"
           ],
           "x": 0.983880768
         },
@@ -16739,8 +16482,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
-            "A1_FCC"
+            "L12_FCC",
+            "L12_FCC"
           ],
           "x": 0.989856217
         },
@@ -16750,7 +16493,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.99718883
         },
@@ -16760,7 +16503,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.997799765
         },
@@ -16770,7 +16513,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.998598685
         },
@@ -16780,7 +16523,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.998771592
         },
@@ -16790,7 +16533,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999408969
         }
@@ -16921,12 +16664,11 @@
       "system_id": "CR-PT"
     },
     {
-      "assessment": "CrPt-09Pre",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.03059902617314947,
-        "entropy": 0.0015994515116659613,
-        "gibbs": 0.47698956649765023
+        "enthalpy": 0.5207763285761757,
+        "entropy": 0.0033002923594551703,
+        "gibbs": 0.5765803079593752
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -18931,12 +18673,11 @@
       "system_id": "CU-PD"
     },
     {
-      "assessment": "CuPr-96Zhu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.000637831545645895,
-        "entropy": 3.5310603696547815e-07,
-        "gibbs": 0.0007242652704917418
+        "enthalpy": 6.382120727721485e-05,
+        "entropy": 3.941510318128394e-08,
+        "gibbs": 7.246973609653651e-05
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -18946,12 +18687,11 @@
       "system_id": "CU-PR"
     },
     {
-      "assessment": "CuPt-06Abe",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.4060506857358632,
-        "entropy": 0.0018207350755616858,
-        "gibbs": 0.5463404244765115
+        "enthalpy": 0.40605168021011195,
+        "entropy": 0.0011604215859399858,
+        "gibbs": 0.08805524567742395
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -18961,7 +18701,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.008797861
         },
@@ -18971,7 +18711,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.00973298
         },
@@ -18982,7 +18722,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "FCC_4SL",
             "FCC_4SL"
           ],
           "x": 0.029777097
@@ -18994,13 +18734,61 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "FCC_4SL",
             "FCC_4SL"
           ],
           "x": 0.03890704
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.890861522
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.894122631
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.918456867
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.953169142
         }
       ],
-      "order_disorder_label_flips": 4,
+      "order_disorder_label_flips": 8,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "CU-PT"
@@ -21976,12 +21764,11 @@
       "system_id": "FE-NB"
     },
     {
-      "assessment": "FeNb-23Pan",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.02348164198519953,
-        "entropy": 0.00010039717169352258,
-        "gibbs": 0.029956635893540806
+        "enthalpy": 0.0011471675011307525,
+        "entropy": 9.421575211909783e-05,
+        "gibbs": 0.02811240713344887
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -22081,12 +21868,11 @@
       "system_id": "FE-ND"
     },
     {
-      "assessment": "FeNi-00Ans-2SL",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0003309189560023462,
-        "entropy": 1.179713720489417e-05,
-        "gibbs": 0.0035173131836927496
+        "enthalpy": 0.036309322031229385,
+        "entropy": 0.0026317674750462317,
+        "gibbs": 0.797484459781117
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -22097,7 +21883,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.820424042
@@ -22109,7 +21895,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.945116082
@@ -22121,7 +21907,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.965600359
@@ -22133,7 +21919,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.967289095
@@ -22145,7 +21931,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.983560726
@@ -22156,7 +21942,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999847309
         },
@@ -22166,7 +21952,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999880493
         },
@@ -22176,7 +21962,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999923887
         },
@@ -22186,7 +21972,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999933278
         },
@@ -22196,7 +21982,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999967898
         }
@@ -22363,59 +22149,218 @@
       "system_id": "FE-NI"
     },
     {
-      "assessment": "FeNi-10Cac",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.025443483210551676,
-        "entropy": 7.747142235614568e-05,
-        "gibbs": 0.017556545601109974
+        "enthalpy": 0.043226679144027,
+        "entropy": 0.00017751414511302244,
+        "gibbs": 0.05337071467147325
       },
-      "mismatch_count": 4,
+      "mismatch_count": 0,
       "mismatches": [
         {
           "fresh": [
             "BCC_A2"
           ],
-          "kind": "phase_set",
+          "kind": "phase_set_order_disorder",
           "stored": [
-            "B2_BCC"
+            "BCC_4SL"
           ],
-          "x": 0.002956752
+          "x": 0.002183789
         },
         {
           "fresh": [
             "BCC_A2"
           ],
-          "kind": "phase_set",
+          "kind": "phase_set_order_disorder",
           "stored": [
-            "B2_BCC"
+            "BCC_4SL"
           ],
-          "x": 0.003791836
+          "x": 0.003306368
         },
         {
           "fresh": [
             "BCC_A2"
           ],
-          "kind": "phase_set",
+          "kind": "phase_set_order_disorder",
           "stored": [
-            "B2_BCC"
+            "BCC_4SL"
           ],
-          "x": 0.004665699
+          "x": 0.003936237
         },
         {
           "fresh": [
             "BCC_A2"
           ],
-          "kind": "phase_set",
+          "kind": "phase_set_order_disorder",
           "stored": [
-            "B2_BCC"
+            "BCC_4SL"
           ],
-          "x": 0.006905189
+          "x": 0.005649254
+        },
+        {
+          "fresh": [
+            "BCC_A2"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL"
+          ],
+          "x": 0.00624971
+        },
+        {
+          "fresh": [
+            "BCC_A2",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL",
+            "FCC_4SL"
+          ],
+          "x": 0.208124148
+        },
+        {
+          "fresh": [
+            "BCC_A2",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL",
+            "FCC_4SL"
+          ],
+          "x": 0.264874135
+        },
+        {
+          "fresh": [
+            "BCC_A2",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL",
+            "FCC_4SL"
+          ],
+          "x": 0.30489389
+        },
+        {
+          "fresh": [
+            "BCC_A2",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL",
+            "FCC_4SL"
+          ],
+          "x": 0.364527507
+        },
+        {
+          "fresh": [
+            "BCC_A2",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "BCC_4SL",
+            "FCC_4SL"
+          ],
+          "x": 0.476449163
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.931148074
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.948704493
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.951588643
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.951826414
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.954117431
+        },
+        {
+          "fresh": [
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "FCC_4SL"
+          ],
+          "x": 0.977106883
+        },
+        {
+          "fresh": [
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "FCC_4SL"
+          ],
+          "x": 0.985419531
+        },
+        {
+          "fresh": [
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "FCC_4SL"
+          ],
+          "x": 0.987218599
         }
       ],
-      "order_disorder_label_flips": 0,
+      "order_disorder_label_flips": 18,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "FE-NI"
     },
     {
@@ -22434,27 +22379,64 @@
       "system_id": "FE-NI"
     },
     {
-      "assessment": "FeNi-19Ohn",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 1.4282548391211094,
-        "entropy": 0.0034534876672429604,
-        "gibbs": 0.6118804775223907
+        "enthalpy": 0.42875779369023803,
+        "entropy": 0.0008474810997549653,
+        "gibbs": 0.907797160136397
       },
       "mismatch_count": 0,
       "mismatches": [
         {
           "fresh": [
+            "FCC_4SL",
             "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
+            "A1_FCC",
             "FCC_4SL"
           ],
-          "x": 0.963086733
+          "x": 0.890861522
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.904178872
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.954049848
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_A1"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.959575207
         }
       ],
-      "order_disorder_label_flips": 1,
+      "order_disorder_label_flips": 4,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "FE-NI"
@@ -22475,12 +22457,11 @@
       "system_id": "FE-NI"
     },
     {
-      "assessment": "FeNi-23Wit",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00038175948103003066,
-        "entropy": 3.7859475296997402e-06,
-        "gibbs": 0.003748906923647155
+        "enthalpy": 0.08787619197391905,
+        "entropy": 1.2537057529904416e-05,
+        "gibbs": 0.0037489068799914094
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -22490,12 +22471,11 @@
       "system_id": "FE-NI"
     },
     {
-      "assessment": "FeNi-23Zha",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0004932223490161647,
-        "entropy": 5.812828149487359e-06,
-        "gibbs": 0.001733091246933327
+        "enthalpy": 0.003209987125956104,
+        "entropy": 0.002693100553045724,
+        "gibbs": 0.8045136536311475
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -22565,7 +22545,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999518086
         },
@@ -22575,7 +22555,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999622818
         },
@@ -22585,7 +22565,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999759775
         },
@@ -22595,7 +22575,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999789416
         },
@@ -22605,7 +22585,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999898681
         }
@@ -22631,12 +22611,11 @@
       "system_id": "FE-NI"
     },
     {
-      "assessment": "FeNi-95Ans",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00032513172715775696,
-        "entropy": 0.00010824555417165982,
-        "gibbs": 0.03227336422969529
+        "enthalpy": 0.08321855978829262,
+        "entropy": 0.0017795820183295064,
+        "gibbs": 0.5452230602586496
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -22706,7 +22685,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999762908
         },
@@ -22716,7 +22695,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999814434
         },
@@ -22726,7 +22705,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999881814
         },
@@ -22736,7 +22715,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999896397
         },
@@ -22746,7 +22725,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.999950153
         }
@@ -22997,12 +22976,11 @@
       "system_id": "FE-PB"
     },
     {
-      "assessment": "FePd-99Gho-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.46416803630381764,
-        "entropy": 0.0012444332913603695,
-        "gibbs": 0.09314025044704977
+        "enthalpy": 0.4641680370459653,
+        "entropy": 0.0015985405857170676,
+        "gibbs": 0.4771661911836418
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -23042,22 +23020,14 @@
       "system_id": "FE-PR"
     },
     {
-      "assessment": "FePt-01Fre-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 10.639376520077349,
-        "entropy": 0.01937393309268387,
-        "gibbs": 2.574368543246237
+        "enthalpy": 0.2473379075381672,
+        "entropy": 0.0014034341146746954,
+        "gibbs": 0.42212253101024544
       },
-      "mismatch_count": 1,
+      "mismatch_count": 0,
       "mismatches": [
-        {
-          "delta": 10.639376520077349,
-          "fresh": -67572.68234588705,
-          "kind": "enthalpy_deviation",
-          "stored": -67562.04296936697,
-          "x": 0.472699861
-        },
         {
           "fresh": [
             "FCC_4SL",
@@ -23081,50 +23051,22 @@
             "FCC_4SL"
           ],
           "x": 0.956185629
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.995180997
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.997594946
         }
       ],
-      "order_disorder_label_flips": 4,
+      "order_disorder_label_flips": 2,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "FE-PT"
     },
     {
-      "assessment": "FePt-01Fre-orig",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 10.813724968378665,
-        "entropy": 0.01765200100573594,
-        "gibbs": 2.7833118296257453
+        "enthalpy": 0.12511610180081334,
+        "entropy": 0.0015811992718184342,
+        "gibbs": 0.47446630107879173
       },
-      "mismatch_count": 1,
+      "mismatch_count": 0,
       "mismatches": [
-        {
-          "delta": 10.813724968378665,
-          "fresh": -67679.3926925487,
-          "kind": "enthalpy_deviation",
-          "stored": -67668.57896758032,
-          "x": 0.472699861
-        },
         {
           "fresh": [
             "FCC_4SL",
@@ -23148,31 +23090,11 @@
             "FCC_4SL"
           ],
           "x": 0.957218245
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.995108281
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.997558655
         }
       ],
-      "order_disorder_label_flips": 4,
+      "order_disorder_label_flips": 2,
       "spot_check_failures": [],
-      "status": "failed",
+      "status": "ok",
       "system_id": "FE-PT"
     },
     {
@@ -23206,12 +23128,11 @@
       "system_id": "FE-PU"
     },
     {
-      "assessment": "FeRh-09Ohn",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.2956488792760865,
-        "entropy": 0.0004494179265948084,
-        "gibbs": 0.1616549244813541
+        "enthalpy": 0.678345883633483,
+        "entropy": 0.0010330649518561774,
+        "gibbs": 0.370337568249397
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -23221,112 +23142,82 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC"
+            "B2_BCC"
           ],
-          "x": 0.046958183
+          "x": 0.057891757
         },
         {
           "fresh": [
-            "B2_BCC"
+            "BCC_A2"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC"
-          ],
-          "x": 0.071097087
-        },
-        {
-          "fresh": [
             "B2_BCC"
           ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A2_BCC"
-          ],
-          "x": 0.08464122
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A2_BCC"
-          ],
-          "x": 0.121476354
-        },
-        {
-          "fresh": [
-            "B2_BCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A2_BCC"
-          ],
-          "x": 0.134387997
+          "x": 0.087651077
         },
         {
           "fresh": [
             "B2_BCC",
-            "B2_BCC"
+            "BCC_A2"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "B2_BCC"
           ],
-          "x": 0.192879556
+          "x": 0.237794192
         },
         {
           "fresh": [
             "B2_BCC",
-            "B2_BCC"
+            "BCC_A2"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "B2_BCC"
           ],
-          "x": 0.200515083
+          "x": 0.247209035
         },
         {
           "fresh": [
             "B2_BCC",
-            "B2_BCC"
+            "BCC_A2"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "B2_BCC"
           ],
-          "x": 0.205899612
+          "x": 0.253848327
         },
         {
           "fresh": [
             "B2_BCC",
-            "B2_BCC"
+            "BCC_A2"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "B2_BCC"
           ],
-          "x": 0.213923122
+          "x": 0.263741566
         },
         {
           "fresh": [
             "B2_BCC",
-            "B2_BCC"
+            "BCC_A2"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "B2_BCC"
           ],
-          "x": 0.228981818
+          "x": 0.282309409
         }
       ],
-      "order_disorder_label_flips": 10,
+      "order_disorder_label_flips": 7,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "FE-RH"
@@ -23512,12 +23403,11 @@
       "system_id": "FE-SI"
     },
     {
-      "assessment": "FeSi-23Wit",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0026562153125269106,
-        "entropy": 0.0001884437192156696,
-        "gibbs": 0.05618894721555989
+        "enthalpy": 0.43800453974836273,
+        "entropy": 0.0006709616060571744,
+        "gibbs": 0.2259904819120493
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -23767,12 +23657,11 @@
       "system_id": "FE-TH"
     },
     {
-      "assessment": "FeTi-09Key",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.003715221508173272,
-        "entropy": 1.2579563422043805e-05,
-        "gibbs": 0.002356899669393897
+        "enthalpy": 0.005258749552012887,
+        "entropy": 9.879940568779944e-06,
+        "gibbs": 0.0023130452682380565
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -23812,12 +23701,11 @@
       "system_id": "FE-TI"
     },
     {
-      "assessment": "FeTi-12Guo",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.013168445362680359,
-        "entropy": 4.179317901176205e-05,
-        "gibbs": 0.005933907330472721
+        "enthalpy": 0.018746920992271043,
+        "entropy": 3.282951904814979e-05,
+        "gibbs": 0.008958799895481206
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -23842,12 +23730,11 @@
       "system_id": "FE-TI"
     },
     {
-      "assessment": "FeTi-21San",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0031258886883733794,
-        "entropy": 1.3897733303736004e-05,
-        "gibbs": 0.0016719120503694285
+        "enthalpy": 0.00431831510286429,
+        "entropy": 8.115903971095406e-06,
+        "gibbs": 0.0018985583337780554
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -23857,12 +23744,11 @@
       "system_id": "FE-TI"
     },
     {
-      "assessment": "FeTi-21Zha",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.005147540472535184,
-        "entropy": 1.8403869311178767e-05,
-        "gibbs": 0.0010646679403121945
+        "enthalpy": 0.026022048372396966,
+        "entropy": 9.427047089793916e-05,
+        "gibbs": 0.002084692521748366
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -24044,12 +23930,11 @@
       "system_id": "FE-TI"
     },
     {
-      "assessment": "FeTi-98Har-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.003715404018294066,
-        "entropy": 1.3297825961267051e-05,
-        "gibbs": 0.0026164998635067604
+        "enthalpy": 0.005258196772047086,
+        "entropy": 9.880685780672138e-06,
+        "gibbs": 0.0034579242674226407
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -24989,12 +24874,11 @@
       "system_id": "GA-NB"
     },
     {
-      "assessment": "GaNi-15Cao",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.5400282016253186,
-        "entropy": 0.001723832331022912,
-        "gibbs": 0.5139606066150009
+        "enthalpy": 0.5669012309535901,
+        "entropy": 0.0017236947425400828,
+        "gibbs": 0.5141513101116288
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -25005,10 +24889,10 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
-          "x": 0.887458785
+          "x": 0.887442534
         },
         {
           "fresh": [
@@ -25017,7 +24901,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.890861522
@@ -25029,33 +24913,13 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
-          "x": 0.902055029
-        },
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.950627264
-        },
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.978425405
+          "x": 0.902037055
         }
       ],
-      "order_disorder_label_flips": 5,
+      "order_disorder_label_flips": 3,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "GA-NI"
@@ -25566,12 +25430,11 @@
       "system_id": "GA-U"
     },
     {
-      "assessment": "GaV-15Lin",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.4467462608408823,
-        "entropy": 0.001554926948989177,
-        "gibbs": 0.5350078450901492
+        "enthalpy": 0.446428245442803,
+        "entropy": 0.0015530746868712697,
+        "gibbs": 0.534925113501231
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -25746,16 +25609,128 @@
       "system_id": "GD-MG"
     },
     {
-      "assessment": "GdMg-20Wu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0017099784963647835,
-        "entropy": 0.00023752030571344562,
-        "gibbs": 0.07081667915736034
+        "enthalpy": 0.05364088294300018,
+        "entropy": 0.0002788469225389889,
+        "gibbs": 0.14344796811201377
       },
       "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
+      "mismatches": [
+        {
+          "fresh": [
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG7"
+          ],
+          "x": 0.000307389
+        },
+        {
+          "fresh": [
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG7"
+          ],
+          "x": 0.000340062
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC",
+            "GDMG7"
+          ],
+          "x": 0.141813552
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC",
+            "GDMG7"
+          ],
+          "x": 0.214497144
+        },
+        {
+          "fresh": [
+            "B2_BCC",
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "B2_BCC",
+            "GDMG7"
+          ],
+          "x": 0.472699861
+        },
+        {
+          "fresh": [
+            "D019",
+            "GDMG5"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG5",
+            "GDMG7"
+          ],
+          "x": 0.890861522
+        },
+        {
+          "fresh": [
+            "D019",
+            "GDMG5"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG5",
+            "GDMG7"
+          ],
+          "x": 0.963477622
+        },
+        {
+          "fresh": [
+            "D019",
+            "GDMG5"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG5",
+            "GDMG7"
+          ],
+          "x": 0.97715453
+        },
+        {
+          "fresh": [
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG7"
+          ],
+          "x": 0.999980183
+        },
+        {
+          "fresh": [
+            "D019"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "GDMG7"
+          ],
+          "x": 0.999991341
+        }
+      ],
+      "order_disorder_label_flips": 10,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "GD-MG"
@@ -27295,12 +27270,11 @@
       "system_id": "HF-MO"
     },
     {
-      "assessment": "HfN-18Pan",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.07645942164526787,
-        "entropy": 0.0002777341088666674,
-        "gibbs": 0.1592658461886458
+        "enthalpy": 0.20423706565634347,
+        "entropy": 0.0002777340998534328,
+        "gibbs": 0.15926582856627647
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -28757,12 +28731,11 @@
       "system_id": "C-IR"
     },
     {
-      "assessment": "IrMo-20Hua",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0015935529520447744,
-        "entropy": 7.932221455497768e-05,
-        "gibbs": 0.02364978204059298
+        "enthalpy": 0.0023746260267216712,
+        "entropy": 3.6594155889524416e-05,
+        "gibbs": 0.010910559481999371
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -29102,12 +29075,11 @@
       "system_id": "C-LA"
     },
     {
-      "assessment": "LaH-09Pal",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0017008174945658538,
-        "entropy": 8.923061535170973e-05,
-        "gibbs": 0.01121305326523725
+        "enthalpy": 0.6112789090984734,
+        "entropy": 8.92305304134311e-05,
+        "gibbs": 0.027189131586055737
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -30122,12 +30094,11 @@
       "system_id": "LI-V"
     },
     {
-      "assessment": "LiZn-08Lia",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.1626774147607648,
-        "entropy": 0.0003766262398876563,
-        "gibbs": 0.12424219558670302
+        "enthalpy": 0.1625930285499635,
+        "entropy": 0.00037654894549987716,
+        "gibbs": 0.124211917822322
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -30137,7 +30108,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC"
+            "LIZN_B32"
           ],
           "x": 0.003596082
         },
@@ -30147,7 +30118,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC"
+            "LIZN_B32"
           ],
           "x": 0.003978307
         },
@@ -30229,7 +30200,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "LIZN4_BETA"
           ],
           "x": 0.999994553
         },
@@ -30239,7 +30210,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "LIZN4_BETA"
           ],
           "x": 0.99999762
         }
@@ -30366,12 +30337,11 @@
       "system_id": "LI-ZN"
     },
     {
-      "assessment": "LiZn-24Liu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00417707382075605,
-        "entropy": 0.00021816411299369065,
-        "gibbs": 0.0692227041508886
+        "enthalpy": 0.004177074022663874,
+        "entropy": 0.00021816411430108928,
+        "gibbs": 0.06922270471659431
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -30381,7 +30351,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC"
+            "LIZN_B32"
           ],
           "x": 0.000802376
         },
@@ -30391,7 +30361,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC"
+            "LIZN_B32"
           ],
           "x": 0.00088766
         },
@@ -30402,7 +30372,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "LIZN_B32",
             "LIZN_B32"
           ],
           "x": 0.14228705
@@ -30414,7 +30384,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "LIZN_B32",
             "LIZN_B32"
           ],
           "x": 0.214866511
@@ -30426,7 +30396,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "LIZN_B32",
             "LIZN_B32"
           ],
           "x": 0.472699861
@@ -31578,12 +31548,11 @@
       "system_id": "MG-Y"
     },
     {
-      "assessment": "MgY-20Wu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.8010565063541435,
-        "entropy": 0.0014747632115694742,
-        "gibbs": 0.3613558549150184
+        "enthalpy": 0.004769124665472191,
+        "entropy": 0.000608639180456727,
+        "gibbs": 0.18623489632045676
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -31593,7 +31562,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "MG7Y"
           ],
           "x": 0.000291621
         },
@@ -31603,7 +31572,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "MG7Y"
           ],
           "x": 0.000322617
         },
@@ -31614,8 +31583,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "MG24Y5_A12"
+            "MG24Y5_A12",
+            "MG7Y"
           ],
           "x": 0.046192582
         },
@@ -31626,8 +31595,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "MG24Y5_A12"
+            "MG24Y5_A12",
+            "MG7Y"
           ],
           "x": 0.069733182
         },
@@ -31638,8 +31607,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
           "x": 0.63652975
         },
@@ -31650,8 +31619,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
           "x": 0.680304253
         },
@@ -31662,8 +31631,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
           "x": 0.725235113
         },
@@ -31674,10 +31643,10 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
-          "x": 0.800627208
+          "x": 0.800627207
         },
         {
           "fresh": [
@@ -31686,8 +31655,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
           "x": 0.804012891
         },
@@ -31698,8 +31667,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
           "x": 0.890861522
         },
@@ -31710,8 +31679,8 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP",
-            "B2_BCC"
+            "B2_BCC",
+            "MG7Y"
           ],
           "x": 0.894122631
         },
@@ -31721,7 +31690,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "MG7Y"
           ],
           "x": 0.999429014
         },
@@ -31731,7 +31700,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A3_HCP"
+            "MG7Y"
           ],
           "x": 0.999715034
         }
@@ -32147,12 +32116,11 @@
       "system_id": "MN-NI"
     },
     {
-      "assessment": "MnNi-07Fra",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0024718594895034585,
-        "entropy": 0.00013636248942017204,
-        "gibbs": 0.6907913933100644
+        "enthalpy": 0.6329936221427488,
+        "entropy": 0.00037312390939447937,
+        "gibbs": 0.5574161762615404
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -32203,50 +32171,19 @@
             "FCC_4SL"
           ],
           "x": 0.965375028
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.984949599
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.995046417
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.996902938
         }
       ],
-      "order_disorder_label_flips": 7,
+      "order_disorder_label_flips": 4,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "MN-NI"
     },
     {
-      "assessment": "MnNi-07Fra-2SL",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0024718595357740014,
-        "entropy": 9.866808033720531e-06,
-        "gibbs": 0.001418363741322537
+        "enthalpy": 0.33633750907029025,
+        "entropy": 0.0023091807849491275,
+        "gibbs": 0.08311101899471396
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -32304,50 +32241,29 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.984949599
-        },
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.995046417
-        },
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.996902938
         }
       ],
-      "order_disorder_label_flips": 7,
+      "order_disorder_label_flips": 5,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "MN-NI"
     },
     {
-      "assessment": "MnNi-07Fra-no-wildcards",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0024718593422790036,
-        "entropy": 0.00013636248946768958,
-        "gibbs": 0.6907913932027441
+        "enthalpy": 0.633181320859876,
+        "entropy": 0.0003738482659354503,
+        "gibbs": 0.5573802331855404
       },
       "mismatch_count": 0,
       "mismatches": [
         {
           "fresh": [
             "FCC_4SL",
-            "FCC_4SL"
+            "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
@@ -32359,7 +32275,7 @@
         {
           "fresh": [
             "FCC_4SL",
-            "FCC_4SL"
+            "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
@@ -32371,7 +32287,7 @@
         {
           "fresh": [
             "FCC_4SL",
-            "FCC_4SL"
+            "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
@@ -32383,7 +32299,7 @@
         {
           "fresh": [
             "FCC_4SL",
-            "FCC_4SL"
+            "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
@@ -32394,36 +32310,16 @@
         },
         {
           "fresh": [
-            "FCC_4SL"
+            "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "FCC_4SL"
           ],
           "x": 0.984949599
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.995046417
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.996902938
         }
       ],
-      "order_disorder_label_flips": 7,
+      "order_disorder_label_flips": 5,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "MN-NI"
@@ -32621,16 +32517,76 @@
       "system_id": "MN-NI"
     },
     {
-      "assessment": "MnNi-19Wal-4sl",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.2898463817236916,
-        "entropy": 0.0007580275138163728,
-        "gibbs": 0.06384047852043295
+        "enthalpy": 0.05928878478880506,
+        "entropy": 0.0001692669208903652,
+        "gibbs": 0.008821852157780086
       },
       "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
+      "mismatches": [
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.804012891
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.819681962
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.890861522
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.894122631
+        },
+        {
+          "fresh": [
+            "FCC_4SL",
+            "FCC_4SL"
+          ],
+          "kind": "phase_set_order_disorder",
+          "stored": [
+            "A1_FCC",
+            "FCC_4SL"
+          ],
+          "x": 0.896625827
+        }
+      ],
+      "order_disorder_label_flips": 5,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "MN-NI"
@@ -32772,17 +32728,9 @@
     },
     {
       "assessment": "MnS-15Dil",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.00020965201565559255,
-        "entropy": 1.140387873022064e-08,
-        "gibbs": 0.00021071986520837527
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name LIQUID; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "MN-S"
     },
     {
@@ -36255,12 +36203,11 @@
       "system_id": "B-ND"
     },
     {
-      "assessment": "NdC-15Bia",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.03792413964038133,
-        "entropy": 0.00013765398620968483,
-        "gibbs": 0.0270762975596881
+        "enthalpy": 0.025494787867501145,
+        "entropy": 9.16909743668981e-05,
+        "gibbs": 0.0018428761286486406
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -37020,12 +36967,11 @@
       "system_id": "NI-PR"
     },
     {
-      "assessment": "NiPt-09Lu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.7119812474884384,
-        "entropy": 0.0020640422462605557,
-        "gibbs": 0.096587051761162
+        "enthalpy": 2.2871833590997994,
+        "entropy": 0.0025277505675194156,
+        "gibbs": 0.5706555633587413
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -37132,29 +37078,9 @@
             "FCC_4SL"
           ],
           "x": 0.896757723
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.998678715
-        },
-        {
-          "fresh": [
-            "FCC_4SL"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.999340577
         }
       ],
-      "order_disorder_label_flips": 11,
+      "order_disorder_label_flips": 9,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "NI-PT"
@@ -37280,12 +37206,11 @@
       "system_id": "NI-RU"
     },
     {
-      "assessment": "NiSb-08Cao",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0010769175028144673,
-        "entropy": 4.9663316632475585e-06,
-        "gibbs": 0.0016750707322898961
+        "enthalpy": 0.285816709343635,
+        "entropy": 0.0002564338410069311,
+        "gibbs": 0.0766998758626869
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -37295,12 +37220,11 @@
       "system_id": "NI-SB"
     },
     {
-      "assessment": "NiSb-08Zha",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0961410031432024,
-        "entropy": 9.457086904030021e-06,
-        "gibbs": 0.09332137275487185
+        "enthalpy": 0.5312696370820049,
+        "entropy": 9.457086329378583e-06,
+        "gibbs": 0.09332137342971691
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -37325,12 +37249,11 @@
       "system_id": "NI-SB"
     },
     {
-      "assessment": "NiSb-14Kro",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0961410031432024,
-        "entropy": 9.457086904030021e-06,
-        "gibbs": 0.09332137275487185
+        "enthalpy": 0.5312696151449927,
+        "entropy": 9.45708632582587e-06,
+        "gibbs": 0.09332137344790681
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -37778,32 +37701,21 @@
       "system_id": "NI-SI"
     },
     {
-      "assessment": "NiSi-99Du",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.013379257659835275,
-        "entropy": 1.6669562377114033e-05,
-        "gibbs": 0.010020335619628895
+        "enthalpy": 0.014043259991012746,
+        "entropy": 1.667784418435403e-05,
+        "gibbs": 0.01058714224564028
       },
       "mismatch_count": 0,
       "mismatches": [
-        {
-          "fresh": [
-            "L12_FCC"
-          ],
-          "kind": "phase_set_order_disorder",
-          "stored": [
-            "A1_FCC"
-          ],
-          "x": 0.084032018
-        },
         {
           "fresh": [
             "FCC_A1"
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC"
+            "L12_FCC"
           ],
           "x": 0.092963727
         },
@@ -37814,7 +37726,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.153035471
@@ -37826,13 +37738,13 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A1_FCC",
+            "L12_FCC",
             "L12_FCC"
           ],
           "x": 0.17270438
         }
       ],
-      "order_disorder_label_flips": 4,
+      "order_disorder_label_flips": 3,
       "spot_check_failures": [],
       "status": "ok",
       "system_id": "NI-SI"
@@ -38444,12 +38356,11 @@
       "system_id": "NI-TI"
     },
     {
-      "assessment": "NiTi-15San",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.012427776465983698,
-        "entropy": 0.0015487537803595686,
-        "gibbs": 0.4617611344619945
+        "enthalpy": 0.012427776106619604,
+        "entropy": 0.0011497608922024227,
+        "gibbs": 0.34280143778960337
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -39959,12 +39870,11 @@
       "system_id": "PD-SN"
     },
     {
-      "assessment": "PdTb-00Du-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.02124072284459544,
-        "entropy": 6.2364163131434225e-06,
-        "gibbs": 0.023100110391169437
+        "enthalpy": 0.021240722757283947,
+        "entropy": 6.236416878691031e-06,
+        "gibbs": 0.023100110362065607
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -40034,12 +39944,11 @@
       "system_id": "PD-YB"
     },
     {
-      "assessment": "PdZn-06Viz",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.7843224454227311,
-        "entropy": 0.0010275102082477616,
-        "gibbs": 0.7543263230327284
+        "enthalpy": 0.7843226238837815,
+        "entropy": 0.001027510230765749,
+        "gibbs": 0.754326495611167
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -40049,12 +39958,11 @@
       "system_id": "PD-ZN"
     },
     {
-      "assessment": "PdZn-22Gon",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.9697156455731601,
-        "entropy": 0.0014221834093155472,
-        "gibbs": 0.928256172388501
+        "enthalpy": 0.16894683863938553,
+        "entropy": 0.0013454987637118165,
+        "gibbs": 0.4011542032385478
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -41202,12 +41110,11 @@
       "system_id": "RU-SN"
     },
     {
-      "assessment": "RuTi-09Gao",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.0025307044816145208,
-        "entropy": 2.0182520860945186e-06,
-        "gibbs": 0.002620340178253855
+        "enthalpy": 0.002492880423233146,
+        "entropy": 2.0182506390020727e-06,
+        "gibbs": 0.0026203378213551787
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -41266,12 +41173,11 @@
       "system_id": "RU-TI"
     },
     {
-      "assessment": "RuTi-21Liu",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.004167890667304164,
-        "entropy": 2.0375027617383634e-06,
-        "gibbs": 0.004152853078267071
+        "enthalpy": 0.004147077070228988,
+        "entropy": 2.0375023032578876e-06,
+        "gibbs": 0.004132557754928712
       },
       "mismatch_count": 0,
       "mismatches": [
@@ -41322,7 +41228,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "HCP_A3"
           ],
           "x": 0.9741235
@@ -41334,7 +41240,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "HCP_A3"
           ],
           "x": 0.983264125
@@ -41346,7 +41252,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "HCP_A3"
           ],
           "x": 0.984017683
@@ -41358,7 +41264,7 @@
           ],
           "kind": "phase_set_order_disorder",
           "stored": [
-            "A2_BCC",
+            "B2_BCC",
             "HCP_A3"
           ],
           "x": 0.991278514
@@ -42166,17 +42072,9 @@
     },
     {
       "assessment": "ScZn-12Tan",
-      "checked": 25,
-      "max_abs_delta": {
-        "enthalpy": 0.001219050966483337,
-        "entropy": 2.834148631336575e-07,
-        "gibbs": 0.0011345508373779012
-      },
-      "mismatch_count": 0,
-      "mismatches": [],
-      "order_disorder_label_flips": 0,
-      "spot_check_failures": [],
-      "status": "ok",
+      "detail": "source TDB defines parameters on an undefined phase name YZN_B2; the v2026.10 hull was built from a parse that ignored those parameters; the corrected builder refuses this file",
+      "reason": "source_defect",
+      "status": "failed",
       "system_id": "SC-ZN"
     },
     {
@@ -43200,12 +43098,11 @@
       "system_id": "B-SM"
     },
     {
-      "assessment": "SmH-02Zin",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.017495306965429336,
-        "entropy": 0.00047715673925097235,
-        "gibbs": 0.14816926855564816
+        "enthalpy": 1.9499383169968496,
+        "entropy": 0.0014096634551847842,
+        "gibbs": 0.7492729227888049
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -45218,12 +45115,11 @@
       "system_id": "P-TI"
     },
     {
-      "assessment": "TiS-17Hir",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.009865554820862599,
-        "entropy": 0.0004560304584835251,
-        "gibbs": 0.1359663145558443
+        "enthalpy": 0.009865559462923557,
+        "entropy": 0.00045603045816733356,
+        "gibbs": 0.13596631574910134
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -46874,12 +46770,11 @@
       "system_id": "P-ZN"
     },
     {
-      "assessment": "ZnSe-14Che",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.00010933760722764418,
-        "entropy": 0.0005661195986554901,
-        "gibbs": 0.16878887001803378
+        "enthalpy": 0.0001648525676500867,
+        "entropy": 1.1871811977925972e-08,
+        "gibbs": 0.00016131299889821094
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -46889,12 +46784,11 @@
       "system_id": "SE-ZN"
     },
     {
-      "assessment": "ZnTe-97Feu-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 0.021321119529602583,
-        "entropy": 3.5575619331318364e-05,
-        "gibbs": 0.010782596807985101
+        "enthalpy": 0.00011228719222344807,
+        "entropy": 1.5918431905959096e-08,
+        "gibbs": 0.00011034099225071259
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -47129,12 +47023,11 @@
       "system_id": "N-ZR"
     },
     {
-      "assessment": "ZrO-01Lia-LB",
       "checked": 25,
       "max_abs_delta": {
-        "enthalpy": 1.3233062378130853,
-        "entropy": 0.004452878070679844,
-        "gibbs": 0.08798130575451069
+        "enthalpy": 1.3233043562213425,
+        "entropy": 0.004452892480653503,
+        "gibbs": 0.4175389083684422
       },
       "mismatch_count": 0,
       "mismatches": [],
@@ -47252,13 +47145,13 @@
   "schema_version": 1,
   "summary": {
     "documents": 2695,
-    "failed": 28,
+    "failed": 24,
     "max_abs_delta": {
       "enthalpy": 91.75012504610277,
       "entropy": 0.30157860250991586,
       "gibbs": 15.34059189283289
     },
-    "order_disorder_label_flips": 550,
-    "passed": 2667
+    "order_disorder_label_flips": 599,
+    "passed": 2671
   }
 }

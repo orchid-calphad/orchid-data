@@ -1,9 +1,9 @@
 {
   "counts": {
     "above_hull": 0,
-    "entries": 6,
-    "intervals": 5,
-    "vertices": 6
+    "entries": 7,
+    "intervals": 6,
+    "vertices": 7
   },
   "elements": [
     "CU",
@@ -16,11 +16,11 @@
     {
       "element_reference": {
         "CU": {
-          "energy": -9883.672520768112,
+          "energy": -9883.671611676993,
           "phase": "FCC_A1"
         },
         "PR": {
-          "energy": -22042.617168639335,
+          "energy": -22042.617020309215,
           "phase": "DHCP"
         }
       },
@@ -28,11 +28,11 @@
         {
           "enthalpy": {
             "intercept": 0.0,
-            "slope": -88955.99436691585
+            "slope": -88955.99942773241
           },
           "entropy": {
             "intercept": 0.0,
-            "slope": -0.3500020149391858
+            "slope": -0.3500001968601154
           },
           "intercept": 0.0,
           "kind": "two_phase",
@@ -41,114 +41,139 @@
             "x": 0.0
           },
           "mu_a_rel": 0.0,
-          "mu_b_rel": -88851.64126616177,
+          "mu_b_rel": -88851.6468690386,
           "right": {
             "phase": "CU6PR",
             "x": 0.14285714285714285
           },
-          "slope": -88851.64126616177,
+          "slope": -88851.6468690386,
           "x_hi": 0.14285714285714285,
           "x_lo": 0.0
         },
         {
           "enthalpy": {
-            "intercept": -6425.999110385128,
-            "slope": -43974.00059421996
+            "intercept": -6425.99991098542,
+            "slope": -43974.000050834475
           },
           "entropy": {
-            "intercept": 0.3099995956621271,
-            "slope": -2.5199991845740755
+            "intercept": 0.30999995954213233,
+            "slope": -2.5199999136550417
           },
-          "intercept": -6518.425489831832,
+          "intercept": -6518.426398922948,
           "kind": "two_phase",
           "left": {
             "phase": "CU6PR",
             "x": 0.14285714285714285
           },
-          "mu_a_rel": -6518.425489831832,
-          "mu_b_rel": -49741.088327170764,
+          "mu_a_rel": -6518.426398922948,
+          "mu_b_rel": -49741.08847550092,
           "right": {
             "phase": "CU5PR_D2D",
             "x": 0.16666666666666666
           },
-          "slope": -43222.66283733893,
+          "slope": -43222.662076577966,
           "x_hi": 0.16666666666666666,
           "x_lo": 0.14285714285714285
         },
         {
           "enthalpy": {
-            "intercept": -7234.999110385148,
-            "slope": -39120.00059421983
+            "intercept": -7234.999910985448,
+            "slope": -39120.00005083431
           },
           "entropy": {
-            "intercept": -0.06000040433793433,
-            "slope": -0.29999918457370695
+            "intercept": -0.06000004045792198,
+            "slope": -0.29999991365471584
           },
-          "intercept": -7217.109989831792,
+          "intercept": -7217.110898922915,
           "kind": "two_phase",
           "left": {
             "phase": "CU5PR_D2D",
             "x": 0.16666666666666666
           },
-          "mu_a_rel": -7217.109989831792,
-          "mu_b_rel": -46247.66582717097,
+          "mu_a_rel": -7217.110898922915,
+          "mu_b_rel": -46247.66597550108,
           "right": {
             "phase": "CU4PR",
             "x": 0.2
           },
-          "slope": -39030.555837339176,
+          "slope": -39030.55507657816,
           "x_hi": 0.2,
           "x_lo": 0.16666666666666666
         },
         {
           "enthalpy": {
-            "intercept": -8116.99911038513,
-            "slope": -34710.00059421993
+            "intercept": -8116.999910985431,
+            "slope": -34710.000050834395
           },
           "entropy": {
-            "intercept": 0.014999595662114756,
-            "slope": -0.6749991845739524
+            "intercept": 0.014999959542095126,
+            "slope": -0.6749999136548014
           },
-          "intercept": -8121.471239831788,
+          "intercept": -8121.472148922905,
           "kind": "two_phase",
           "left": {
             "phase": "CU4PR",
             "x": 0.2
           },
-          "mu_a_rel": -8121.471239831788,
-          "mu_b_rel": -42630.22082717098,
+          "mu_a_rel": -8121.472148922905,
+          "mu_b_rel": -42630.22097550111,
           "right": {
             "phase": "CU2PR",
             "x": 0.3333333333333333
           },
-          "slope": -34508.749587339196,
+          "slope": -34508.74882657821,
           "x_hi": 0.3333333333333333,
           "x_lo": 0.2
         },
         {
           "enthalpy": {
-            "intercept": -29530.498962687656,
-            "slope": 29530.498962687656
+            "intercept": -20968.99991098544,
+            "slope": 3845.999949165634
           },
           "entropy": {
-            "intercept": -0.31500019879380403,
-            "slope": 0.315000198793804
+            "intercept": 4.369999959542098,
+            "slope": -13.739999913654811
           },
-          "intercept": -29436.581653417277,
+          "intercept": -22271.915398922916,
           "kind": "two_phase",
           "left": {
             "phase": "CU2PR",
             "x": 0.3333333333333333
           },
-          "mu_a_rel": -29436.581653417277,
+          "mu_a_rel": -22271.915398922916,
+          "mu_b_rel": -14329.334475501091,
+          "right": {
+            "phase": "CUPR_B27",
+            "x": 0.5
+          },
+          "slope": 7942.580923421824,
+          "x_hi": 0.5,
+          "x_lo": 0.3333333333333333
+        },
+        {
+          "enthalpy": {
+            "intercept": -38091.999872805245,
+            "slope": 38091.999872805245
+          },
+          "entropy": {
+            "intercept": -4.999999994570615,
+            "slope": 4.999999994570615
+          },
+          "intercept": -36601.24987442401,
+          "kind": "two_phase",
+          "left": {
+            "phase": "CUPR_B27",
+            "x": 0.5
+          },
+          "mu_a_rel": -36601.24987442401,
           "mu_b_rel": 0.0,
           "right": {
             "phase": "DHCP",
             "x": 1.0
           },
-          "slope": 29436.581653417277,
+          "slope": 36601.24987442401,
           "x_hi": 1.0,
-          "x_lo": 0.3333333333333333
+          "x_lo": 0.5
         }
       ],
       "temperature_K": 298.15,
@@ -173,11 +198,11 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -12693.09160945168,
-          "energy_per_atom": -12693.09160945168,
-          "enthalpy": -12707.999195273693,
+          "energy": -12693.092409862656,
+          "energy_per_atom": -12693.092409862656,
+          "enthalpy": -12707.999918247488,
           "entries_at_x": 1,
-          "entropy": -0.050000287848455116,
+          "entropy": -0.05000002812287363,
           "formula": "",
           "nsites": null,
           "phase": "CU6PR",
@@ -190,11 +215,11 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -13722.202629388321,
-          "energy_per_atom": -13722.202629388321,
-          "enthalpy": -13754.999209421787,
+          "energy": -13722.203411685941,
+          "energy_per_atom": -13722.203411685941,
+          "enthalpy": -13754.999919457832,
           "entries_at_x": 1,
-          "entropy": -0.11000026843355215,
+          "entropy": -0.11000002606704129,
           "formula": "",
           "nsites": null,
           "phase": "CU5PR_D2D",
@@ -207,11 +232,11 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -15023.221157299628,
-          "energy_per_atom": -15023.221157299628,
-          "enthalpy": -15058.999229229115,
+          "energy": -15023.221914238547,
+          "energy_per_atom": -15023.221914238547,
+          "enthalpy": -15058.99992115231,
           "entries_at_x": 1,
-          "entropy": -0.12000024125267572,
+          "entropy": -0.12000002318886516,
           "formula": "",
           "nsites": null,
           "phase": "CU4PR",
@@ -224,11 +249,11 @@
         {
           "collinear": false,
           "degenerate": [],
-          "energy": -19624.387768944853,
-          "energy_per_atom": -19624.387768944853,
-          "enthalpy": -19686.99930845844,
+          "energy": -19624.388424448975,
+          "energy_per_atom": -19624.388424448975,
+          "enthalpy": -19686.99992793023,
           "entries_at_x": 1,
-          "entropy": -0.2100001325292027,
+          "entropy": -0.210000011676172,
           "formula": "",
           "nsites": null,
           "phase": "CU2PR",
@@ -237,6 +262,23 @@
           "spacegroup_symbol": "",
           "theoretical": false,
           "x": 0.3333333333333333
+        },
+        {
+          "collinear": false,
+          "degenerate": [],
+          "energy": -18300.624937212004,
+          "energy_per_atom": -18300.624937212004,
+          "enthalpy": -19045.999936402623,
+          "entries_at_x": 1,
+          "entropy": -2.4999999972853075,
+          "formula": "",
+          "nsites": null,
+          "phase": "CUPR_B27",
+          "phase_kind": "solution",
+          "spacegroup_number": null,
+          "spacegroup_symbol": "",
+          "theoretical": false,
+          "x": 0.5
         },
         {
           "collinear": false,
@@ -270,12 +312,12 @@
     "assessment": "CuPr-96Zhu",
     "builder_version": 1,
     "engine": {
-      "numpy": "2.5.1",
+      "numpy": "2.2.6",
       "pycalphad": "0.11.2",
       "python": "3.13.15"
     },
     "fit_tol": 1.0,
-    "observed_at": "2026-09-03T00:31:26Z",
+    "observed_at": "2026-12-06T07:04:49Z",
     "phase_families": {},
     "sample_conditions": {
       "endpoint_tol": 1.0,

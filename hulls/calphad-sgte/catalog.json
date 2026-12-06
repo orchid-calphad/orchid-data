@@ -437,15 +437,15 @@
   "summary": {
     "assessments": 2695,
     "flag_counts": {
-      "degenerate_boundary_phase": 40,
+      "degenerate_boundary_phase": 23,
       "gas_on_hull": 196,
-      "has_intermediate_phases": 1996,
-      "liquid_on_hull": 52,
-      "miscibility_gap": 181,
-      "no_intermediate_phases": 699,
-      "order_disorder_collapsed": 10,
+      "has_intermediate_phases": 1985,
+      "liquid_on_hull": 48,
+      "miscibility_gap": 198,
+      "no_intermediate_phases": 710,
+      "order_disorder_collapsed": 9,
       "redundant_phase_descriptions": 169,
-      "solution_phases": 1500
+      "solution_phases": 1498
     },
     "skipped": 79,
     "systems": 1223
@@ -2686,31 +2686,31 @@
       },
       "flags": [
         "has_intermediate_phases",
-        "order_disorder_collapsed",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.7274797398840747,
-        "entropy": 0.0026952119178882405,
-        "gibbs": 0.8929800854493806
+        "enthalpy": 0.7266293704706186,
+        "entropy": 0.0026950049189573555,
+        "gibbs": 0.8929895605451748
       },
       "path": "calphad-sgte/AG/AG-MG--AgMg-97Lim-LB.json",
       "preferred": false,
-      "sha256": "be8a98debf9f633c77020c0b341b807182d8c0ed27f8d15e663dfa2e3ef7fbd4",
+      "sha256": "3904b41a59c801bd4f8dff3cf4e3eb7633e7b5ca9ef45a798b07b19c81f09461",
       "solution_signature": {
-        "bow_J_per_mol_atom": 884.852924055358,
+        "bow_J_per_mol_atom": 884.852915202322,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.3696126551932039
+        "span_x": 0.3696126552466833
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
-        "FCC_4SL",
-        "FCC_4SL",
+        "FCC_4SL#1",
+        "FCC_4SL#1",
+        "FCC_4SL#2",
+        "FCC_4SL#2",
         "B2_BCC",
         "B2_BCC",
         "AG23MG77",
@@ -5798,31 +5798,30 @@
       "assessment": "AlAu-04Li",
       "counts": {
         "above_hull": 0,
-        "entries": 11,
-        "intervals": 10,
-        "vertices": 11
+        "entries": 12,
+        "intervals": 11,
+        "vertices": 12
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.5757988671321073,
-        "entropy": 0.003122596128081412,
-        "gibbs": 2.644796831533313
+        "enthalpy": 0.002351859266127576,
+        "entropy": 0.0012916618713258998,
+        "gibbs": 0.38510898702952545
       },
       "path": "calphad-sgte/AL/AL-AU.json",
       "preferred": true,
-      "sha256": "6d10a0719b71d92d981e04ca16445b48d1eea7f026f038003baa80b15fc771f4",
+      "sha256": "90d8dffd07d8584218f931972e682d5baf4d480592666abf32b707d7667fa091",
       "solution_signature": {
-        "bow_J_per_mol_atom": 278.3259372137991,
+        "bow_J_per_mol_atom": 278.32593721150624,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -36483.65901912922,
-            "delta_J": 4334.97821723474,
+            "calphad_enthalpy_J": -36489.463246524916,
+            "delta_J": 4329.173989839044,
             "dft_enthalpy_J": -40818.63723636396,
             "formula": "Al2Au",
             "theoretical": false,
@@ -5830,7 +5829,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.07957951805095309
+        "span_x": 0.07920841140652934
       },
       "stable_phases": [
         "FCC_A1#1",
@@ -5839,6 +5838,7 @@
         "ALAU",
         "ALAU2_BETA",
         "ALAU2_BETA",
+        "ALAU2_ALPHA",
         "ALAU2_ALPHA",
         "AL3AU8",
         "ALAU4_ALPHA",
@@ -7017,7 +7017,7 @@
       },
       "path": "calphad-sgte/AL/AL-CO--AlCo-13Ste.json",
       "preferred": false,
-      "sha256": "cc52834a5264ffa72fefb21ed312b752e82be58d65326fc54b902c5c18e2ad1d",
+      "sha256": "256f5c0a71e8fb42686c8682e6a24f2947842a8412c1d62da4e603cb03b3a822",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -7055,7 +7055,7 @@
       },
       "path": "calphad-sgte/AL/AL-CO--AlCo-15Liu.json",
       "preferred": false,
-      "sha256": "1078ecfccd9621df945eee978d9b920d8b613847608008c8bc1ec7029a024e8d",
+      "sha256": "702508c9f4286c72bc88d2d5b850b560ee9c82763906da872865e6a06bf22165",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -7171,7 +7171,7 @@
       },
       "path": "calphad-sgte/AL/AL-CO--AlCo-17Wan.json",
       "preferred": false,
-      "sha256": "425f5688333a26f5c959e610ceff18ebe06a8254796419461de623acb4ec8afc",
+      "sha256": "dea799f164fcf04d7a7df3dde37a3ffce1d8771ddd5919ace2dfe1e204602a53",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -7208,7 +7208,7 @@
       },
       "path": "calphad-sgte/AL/AL-CO--AlCo-18Wan.json",
       "preferred": false,
-      "sha256": "6aed7fdfd5887df2ac0f5629133b27acd4f4700b1f329f95e5eeea0a3fedf692",
+      "sha256": "8a179c42c8fd4c56a3534537141bb1d2fb5adb79b71ed20962247abff6ee59a0",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -7363,7 +7363,7 @@
       },
       "path": "calphad-sgte/AL/AL-CO--AlCo-98Dup-LB.json",
       "preferred": false,
-      "sha256": "6c8427d9d33cbadccccc85f1d0d2bf7ed2d0348b3ab10ca5b9e27b0e39662f3c",
+      "sha256": "c81dedde62f4dc94f243469f352a501e5fcff5286b0c1a85fd8d58e768102a56",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -7529,20 +7529,20 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.558467594522881,
-        "entropy": 0.0016817927781537234,
-        "gibbs": 0.1367387175851036
+        "enthalpy": 0.5584561274754378,
+        "entropy": 0.0016817958237577701,
+        "gibbs": 0.12840583598335797
       },
       "path": "calphad-sgte/AL/AL-CR--AlCr-13Hu.json",
       "preferred": false,
-      "sha256": "db2783847fa9b9c32617e8d3f0e84b361925138dea201a9c42eeefd06baf6e9b",
+      "sha256": "2b3d41fef9bc34efa71fec862101fd868f7c0758f5d1d571ce200876cfb3a242",
       "solution_signature": {
-        "bow_J_per_mol_atom": 274.16944852105007,
+        "bow_J_per_mol_atom": 274.0327277336255,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.23012203163766617
+        "span_x": 0.23012203163766512
       },
       "stable_phases": [
         "FCC_A1",
@@ -8381,39 +8381,38 @@
       "assessment": "AlFe-07Zha",
       "counts": {
         "above_hull": 0,
-        "entries": 9,
-        "intervals": 8,
-        "vertices": 9
+        "entries": 7,
+        "intervals": 6,
+        "vertices": 7
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.6127890405032304,
-        "entropy": 0.005166342114303557,
-        "gibbs": 0.9747737012330617
+        "enthalpy": 3.734411122937672,
+        "entropy": 0.011089422331523213,
+        "gibbs": 2.837385597616958
       },
       "path": "calphad-sgte/AL/AL-FE--AlFe-07Zha.json",
       "preferred": false,
-      "sha256": "da31a23796d611eb3881ea2dc47df0d3d50d45c2ee9fdc4b16497e0b6ceabef5",
+      "sha256": "b5bbc77b5360228f6deaee18cd89babe67d7faac7364ac2b6b7934cff397a963",
       "solution_signature": {
-        "bow_J_per_mol_atom": 4602.303812163285,
+        "bow_J_per_mol_atom": 5748.961646065225,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -28672.541892298843,
-            "delta_J": 2854.016767382829,
+            "calphad_enthalpy_J": -28672.54189230031,
+            "delta_J": 2854.016767381363,
             "dft_enthalpy_J": -31526.558659681672,
             "formula": "Al13Fe4",
             "theoretical": false,
             "x": 0.23529411764705882
           },
           {
-            "calphad_enthalpy_J": -21097.65337170099,
-            "delta_J": -1907.379325424772,
+            "calphad_enthalpy_J": -21097.653940671797,
+            "delta_J": -1907.3798943955771,
             "dft_enthalpy_J": -19190.27404627622,
             "formula": "AlFe3",
             "theoretical": true,
@@ -8421,7 +8420,7 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.5134942053165781
+        "span_x": 0.513494205316579
       },
       "stable_phases": [
         "FCC_A1",
@@ -8429,10 +8428,8 @@
         "AL13FE4",
         "AL5FE2",
         "AL2FE",
-        "B2_BCC#1",
-        "B2_BCC#1",
-        "BCC_A2",
-        "B2_BCC#2"
+        "B2_BCC",
+        "B2_BCC"
       ],
       "system_id": "AL-FE"
     },
@@ -8506,40 +8503,40 @@
       "assessment": "AlFe-09Sun",
       "counts": {
         "above_hull": 0,
-        "entries": 8,
-        "intervals": 7,
-        "vertices": 8
+        "entries": 11,
+        "intervals": 10,
+        "vertices": 11
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 9.304439369581814,
-        "entropy": 0.0245487109617617,
-        "gibbs": 1.985241196332936
+        "enthalpy": 0.9698989415155665,
+        "entropy": 0.0027106345018630407,
+        "gibbs": 0.8081752624602814
       },
       "path": "calphad-sgte/AL/AL-FE--AlFe-09Sun.json",
       "preferred": false,
-      "sha256": "fefe2466605455e45ba4169c7a902be6dac0009514a8882aebc7fa458dbfe025",
+      "sha256": "d52d813f9c8e2f1b4bea9ab7ace8d39f602ac38e9929862bc06fa2a48eb3aa5d",
       "solution_signature": {
-        "bow_J_per_mol_atom": 6690.622845627973,
+        "bow_J_per_mol_atom": 1714.8434228530386,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -28542.09787656642,
-            "delta_J": 2984.4607831152534,
+            "calphad_enthalpy_J": -28542.097876568187,
+            "delta_J": 2984.4607831134854,
             "dft_enthalpy_J": -31526.558659681672,
             "formula": "Al13Fe4",
             "theoretical": false,
             "x": 0.23529411764705882
           },
           {
-            "calphad_enthalpy_J": -23079.2496780704,
-            "delta_J": -3888.975631794179,
+            "calphad_enthalpy_J": -21011.758332109697,
+            "delta_J": -1821.4842858334778,
             "dft_enthalpy_J": -19190.27404627622,
             "formula": "AlFe3",
             "theoretical": true,
@@ -8547,7 +8544,7 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.4786584534455611
+        "span_x": 0.44445406047646796
       },
       "stable_phases": [
         "FCC_4SL",
@@ -8555,9 +8552,12 @@
         "AL13FE4",
         "AL5FE2",
         "AL2FE",
-        "BCC_4SL",
-        "BCC_4SL",
-        "B2_BCC"
+        "BCC_4SL#1",
+        "BCC_4SL#1",
+        "BCC_4SL#2",
+        "BCC_4SL#2",
+        "BCC_4SL#3",
+        "BCC_4SL#3"
       ],
       "system_id": "AL-FE"
     },
@@ -8671,40 +8671,41 @@
       "assessment": "AlFe-17Zhe",
       "counts": {
         "above_hull": 0,
-        "entries": 10,
-        "intervals": 9,
-        "vertices": 10
+        "entries": 62,
+        "intervals": 61,
+        "vertices": 62
       },
       "flags": [
         "degenerate_boundary_phase",
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 12.50197122705049,
-        "entropy": 0.048593463856202224,
-        "gibbs": 0.8968450282327467
+        "enthalpy": 0.6844395951156912,
+        "entropy": 0.002699753880255784,
+        "gibbs": 0.8510801222400914
       },
       "path": "calphad-sgte/AL/AL-FE--AlFe-17Zhe.json",
       "preferred": false,
-      "sha256": "8b8f1773a276e461da79bcdc19466e0f81e3d7480d5004f9eede9fd110f65673",
+      "sha256": "a1fc4a9c8e44dfc5a31dcb9f456e29d742f5338628f45d1fd410bc5ccb076069",
       "solution_signature": {
-        "bow_J_per_mol_atom": 5729.424021580016,
+        "bow_J_per_mol_atom": 531.5011537903483,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -28542.097899956323,
-            "delta_J": 2984.460759725349,
+            "calphad_enthalpy_J": -28542.09789995795,
+            "delta_J": 2984.4607597237227,
             "dft_enthalpy_J": -31526.558659681672,
             "formula": "Al13Fe4",
             "theoretical": false,
             "x": 0.23529411764705882
           },
           {
-            "calphad_enthalpy_J": -22955.973299929523,
-            "delta_J": -3765.6992536533035,
+            "calphad_enthalpy_J": -20872.897538614016,
+            "delta_J": -1682.623492337796,
             "dft_enthalpy_J": -19190.27404627622,
             "formula": "AlFe3",
             "theoretical": true,
@@ -8712,7 +8713,7 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.4818667889521676
+        "span_x": 0.4429233631238809
       },
       "stable_phases": [
         "FCC_4SL",
@@ -8722,14 +8723,252 @@
         "AL2FE",
         "BCC_4SL#1",
         "BCC_4SL#1",
-        "B2_BCC#1",
         "BCC_4SL#2",
-        "B2_BCC#2"
+        "BCC_4SL#2",
+        "B2_BCC#1",
+        "B2_BCC#1",
+        "BCC_4SL#3",
+        "B2_BCC#2",
+        "B2_BCC#3",
+        "BCC_4SL#5",
+        "BCC_4SL#5",
+        "B2_BCC#4",
+        "BCC_4SL#6",
+        "BCC_4SL#7",
+        "BCC_4SL#7",
+        "B2_BCC#6",
+        "BCC_4SL#8",
+        "BCC_4SL#9",
+        "BCC_4SL#9",
+        "B2_BCC#8",
+        "BCC_4SL#10",
+        "BCC_4SL#11",
+        "BCC_4SL#11",
+        "BCC_4SL#12",
+        "BCC_4SL#12",
+        "BCC_4SL#13",
+        "BCC_4SL#13",
+        "BCC_4SL#14",
+        "BCC_4SL#14",
+        "BCC_4SL#15",
+        "BCC_4SL#15",
+        "BCC_4SL#16",
+        "BCC_4SL#16",
+        "BCC_4SL#17",
+        "BCC_4SL#17",
+        "BCC_4SL#18",
+        "BCC_4SL#18",
+        "BCC_4SL#19",
+        "BCC_4SL#19",
+        "BCC_4SL#20",
+        "BCC_4SL#20",
+        "BCC_4SL#21",
+        "BCC_4SL#21",
+        "BCC_4SL#22",
+        "BCC_4SL#22",
+        "BCC_4SL#23",
+        "BCC_4SL#23",
+        "BCC_4SL#24",
+        "BCC_4SL#24",
+        "BCC_4SL#25",
+        "BCC_4SL#25",
+        "BCC_4SL#26",
+        "B2_BCC#25",
+        "BCC_4SL#27",
+        "BCC_4SL#27",
+        "BCC_4SL#28",
+        "BCC_4SL#28"
       ],
       "system_id": "AL-FE"
     },
     {
       "assessment": "AlFe-18Zie",
+      "counts": {
+        "above_hull": 0,
+        "entries": 9,
+        "intervals": 8,
+        "vertices": 9
+      },
+      "flags": [
+        "degenerate_boundary_phase",
+        "has_intermediate_phases",
+        "miscibility_gap",
+        "redundant_phase_descriptions",
+        "solution_phases"
+      ],
+      "max_abs_fit_error": {
+        "enthalpy": 1.431715266477113,
+        "entropy": 0.014149313589223667,
+        "gibbs": 1.3618288105571992
+      },
+      "path": "calphad-sgte/AL/AL-FE--AlFe-18Zie.json",
+      "preferred": false,
+      "sha256": "f0718fb54664304eddad968eaef5102a08c056ea6da2ac7141bf597b066cd758",
+      "solution_signature": {
+        "bow_J_per_mol_atom": 2988.024518476257,
+        "dft_available": true,
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -21764.009067514347,
+            "delta_J": 9762.549592167325,
+            "dft_enthalpy_J": -31526.558659681672,
+            "formula": "Al13Fe4",
+            "theoretical": false,
+            "x": 0.23529411764705882
+          },
+          {
+            "calphad_enthalpy_J": -27283.94181905101,
+            "delta_J": 4255.860388939374,
+            "dft_enthalpy_J": -31539.802207990386,
+            "formula": "AlFe",
+            "theoretical": false,
+            "x": 0.5
+          },
+          {
+            "calphad_enthalpy_J": -20192.054433646354,
+            "delta_J": -1001.7803873701341,
+            "dft_enthalpy_J": -19190.27404627622,
+            "formula": "AlFe3",
+            "theoretical": true,
+            "x": 0.75
+          }
+        ],
+        "n_theoretical_proxies": 1,
+        "span_x": 0.4390896778116619
+      },
+      "stable_phases": [
+        "FCC_A1",
+        "AL13FE4",
+        "AL13FE4",
+        "AL5FE2",
+        "AL5FE2",
+        "B2_BCC#1",
+        "B2_BCC#1",
+        "A2_BCC",
+        "B2_BCC#2"
+      ],
+      "system_id": "AL-FE"
+    },
+    {
+      "assessment": "AlFe-19Ran",
+      "counts": {
+        "above_hull": 0,
+        "entries": 10,
+        "intervals": 9,
+        "vertices": 10
+      },
+      "flags": [
+        "has_intermediate_phases",
+        "miscibility_gap",
+        "redundant_phase_descriptions",
+        "solution_phases"
+      ],
+      "max_abs_fit_error": {
+        "enthalpy": 2.3968466217083915,
+        "entropy": 0.008103814267714782,
+        "gibbs": 0.7103346237599908
+      },
+      "path": "calphad-sgte/AL/AL-FE--AlFe-19Ran.json",
+      "preferred": false,
+      "sha256": "e3ca24e24a75807b323f1902b11ac10af1927dbe14b52e25f33d6c38196f39f9",
+      "solution_signature": {
+        "bow_J_per_mol_atom": 2795.930070026834,
+        "dft_available": true,
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -20257.317331693856,
+            "delta_J": -1067.043285417636,
+            "dft_enthalpy_J": -19190.27404627622,
+            "formula": "AlFe3",
+            "theoretical": true,
+            "x": 0.75
+          }
+        ],
+        "n_theoretical_proxies": 1,
+        "span_x": 0.45307096012947135
+      },
+      "stable_phases": [
+        "FCC_A1",
+        "AL13FE4",
+        "AL5FE2",
+        "AL5FE2",
+        "AL2FE",
+        "AL2FE",
+        "B2_BCC#1",
+        "B2_BCC#1",
+        "B2_BCC#2",
+        "B2_BCC#2"
+      ],
+      "system_id": "AL-FE"
+    },
+    {
+      "assessment": "AlFe-21Mur",
+      "counts": {
+        "above_hull": 0,
+        "entries": 13,
+        "intervals": 12,
+        "vertices": 13
+      },
+      "flags": [
+        "has_intermediate_phases",
+        "miscibility_gap",
+        "redundant_phase_descriptions",
+        "solution_phases"
+      ],
+      "max_abs_fit_error": {
+        "enthalpy": 0.32520757173915626,
+        "entropy": 0.00306153608465376,
+        "gibbs": 0.8081752624020737
+      },
+      "path": "calphad-sgte/AL/AL-FE--AlFe-21Mur.json",
+      "preferred": false,
+      "sha256": "c5710d6652f01b588671226dc290df7ae5960bf9d94f2dc72c9e17d675b98d0d",
+      "solution_signature": {
+        "bow_J_per_mol_atom": 1693.0779394846995,
+        "dft_available": true,
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -28542.097876881333,
+            "delta_J": 2984.460782800339,
+            "dft_enthalpy_J": -31526.558659681672,
+            "formula": "Al13Fe4",
+            "theoretical": false,
+            "x": 0.23529411764705882
+          },
+          {
+            "calphad_enthalpy_J": -20759.550988034578,
+            "delta_J": -1569.2769417583586,
+            "dft_enthalpy_J": -19190.27404627622,
+            "formula": "AlFe3",
+            "theoretical": true,
+            "x": 0.75
+          }
+        ],
+        "n_theoretical_proxies": 1,
+        "span_x": 0.4269630929999444
+      },
+      "stable_phases": [
+        "FCC_4SL",
+        "AL13FE4",
+        "AL13FE4",
+        "AL5FE2",
+        "AL2FE",
+        "BCC_4SL#1",
+        "BCC_4SL#1",
+        "BCC_4SL#2",
+        "BCC_4SL#2",
+        "BCC_4SL#3",
+        "BCC_4SL#3",
+        "BCC_4SL#4",
+        "BCC_4SL#4"
+      ],
+      "system_id": "AL-FE"
+    },
+    {
+      "assessment": "AlFe-23Ila",
       "counts": {
         "above_hull": 0,
         "entries": 9,
@@ -8743,214 +8982,37 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 8.014163134763294,
-        "entropy": 0.02269227386139061,
-        "gibbs": 1.2484616829879087
-      },
-      "path": "calphad-sgte/AL/AL-FE--AlFe-18Zie.json",
-      "preferred": false,
-      "sha256": "aae21a7ffe43b2220cd66b1e2e3cf957c7bcb483aab67f84d5ac0737bfaa1718",
-      "solution_signature": {
-        "bow_J_per_mol_atom": 4514.3072365739245,
-        "dft_available": true,
-        "dft_flat_over_solution": false,
-        "dft_vertices_in_solution_spans": [
-          {
-            "calphad_enthalpy_J": -21764.009067512743,
-            "delta_J": 9762.549592168929,
-            "dft_enthalpy_J": -31526.558659681672,
-            "formula": "Al13Fe4",
-            "theoretical": false,
-            "x": 0.23529411764705882
-          },
-          {
-            "calphad_enthalpy_J": -29824.805344132797,
-            "delta_J": 1714.9968638575883,
-            "dft_enthalpy_J": -31539.802207990386,
-            "formula": "AlFe",
-            "theoretical": false,
-            "x": 0.5
-          },
-          {
-            "calphad_enthalpy_J": -21725.202114489548,
-            "delta_J": -2534.9280682133285,
-            "dft_enthalpy_J": -19190.27404627622,
-            "formula": "AlFe3",
-            "theoretical": true,
-            "x": 0.75
-          }
-        ],
-        "n_theoretical_proxies": 1,
-        "span_x": 0.41287242853731765
-      },
-      "stable_phases": [
-        "FCC_A1",
-        "AL13FE4",
-        "AL13FE4",
-        "AL5FE2",
-        "AL5FE2",
-        "B2_BCC#1",
-        "B2_BCC#1",
-        "B2_BCC#2",
-        "B2_BCC#2"
-      ],
-      "system_id": "AL-FE"
-    },
-    {
-      "assessment": "AlFe-19Ran",
-      "counts": {
-        "above_hull": 0,
-        "entries": 8,
-        "intervals": 7,
-        "vertices": 8
-      },
-      "flags": [
-        "has_intermediate_phases",
-        "redundant_phase_descriptions",
-        "solution_phases"
-      ],
-      "max_abs_fit_error": {
-        "enthalpy": 8.768164608828556,
-        "entropy": 0.024268317126689976,
-        "gibbs": 1.5325658575056877
-      },
-      "path": "calphad-sgte/AL/AL-FE--AlFe-19Ran.json",
-      "preferred": false,
-      "sha256": "5929e2f1394d61569fc98e2959aa77cc4cbb418858189897d88c19358611dbe0",
-      "solution_signature": {
-        "bow_J_per_mol_atom": 6770.881000892927,
-        "dft_available": true,
-        "dft_flat_over_solution": false,
-        "dft_vertices_in_solution_spans": [
-          {
-            "calphad_enthalpy_J": -21887.712395961546,
-            "delta_J": -2697.438349685326,
-            "dft_enthalpy_J": -19190.27404627622,
-            "formula": "AlFe3",
-            "theoretical": true,
-            "x": 0.75
-          }
-        ],
-        "n_theoretical_proxies": 1,
-        "span_x": 0.49394107894663647
-      },
-      "stable_phases": [
-        "FCC_A1",
-        "AL13FE4",
-        "AL5FE2",
-        "AL5FE2",
-        "AL2FE",
-        "AL2FE",
-        "B2_BCC",
-        "B2_BCC"
-      ],
-      "system_id": "AL-FE"
-    },
-    {
-      "assessment": "AlFe-21Mur",
-      "counts": {
-        "above_hull": 0,
-        "entries": 8,
-        "intervals": 7,
-        "vertices": 8
-      },
-      "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
-        "redundant_phase_descriptions",
-        "solution_phases"
-      ],
-      "max_abs_fit_error": {
-        "enthalpy": 8.845879703992978,
-        "entropy": 0.02354652350990527,
-        "gibbs": 1.8254837195127038
-      },
-      "path": "calphad-sgte/AL/AL-FE--AlFe-21Mur.json",
-      "preferred": false,
-      "sha256": "75613b3d58a1c585536d5c469df1bd60bc7af217deb057cee5cef659cdfb08ed",
-      "solution_signature": {
-        "bow_J_per_mol_atom": 6609.8197381913305,
-        "dft_available": true,
-        "dft_flat_over_solution": false,
-        "dft_vertices_in_solution_spans": [
-          {
-            "calphad_enthalpy_J": -28542.097876879605,
-            "delta_J": 2984.460782802067,
-            "dft_enthalpy_J": -31526.558659681672,
-            "formula": "Al13Fe4",
-            "theoretical": false,
-            "x": 0.23529411764705882
-          },
-          {
-            "calphad_enthalpy_J": -22827.46298548691,
-            "delta_J": -3637.1889392106896,
-            "dft_enthalpy_J": -19190.27404627622,
-            "formula": "AlFe3",
-            "theoretical": true,
-            "x": 0.75
-          }
-        ],
-        "n_theoretical_proxies": 1,
-        "span_x": 0.48016979874477184
-      },
-      "stable_phases": [
-        "FCC_4SL",
-        "AL13FE4",
-        "AL13FE4",
-        "AL5FE2",
-        "AL2FE",
-        "BCC_4SL",
-        "BCC_4SL",
-        "B2_BCC"
-      ],
-      "system_id": "AL-FE"
-    },
-    {
-      "assessment": "AlFe-23Ila",
-      "counts": {
-        "above_hull": 0,
-        "entries": 7,
-        "intervals": 6,
-        "vertices": 7
-      },
-      "flags": [
-        "has_intermediate_phases",
-        "miscibility_gap",
-        "redundant_phase_descriptions",
-        "solution_phases"
-      ],
-      "max_abs_fit_error": {
-        "enthalpy": 7.9548116720634425,
-        "entropy": 0.022550204770646953,
-        "gibbs": 1.2314681196949095
+        "enthalpy": 1.5122469581328915,
+        "entropy": 0.01024491912558112,
+        "gibbs": 0.5912769630194816
       },
       "path": "calphad-sgte/AL/AL-FE.json",
       "preferred": true,
-      "sha256": "45b82127a53442c27cd6704e4ea75d2469b6638c71a308bdcaf50871c6bf7511",
+      "sha256": "fdc2c184143dc04ae222d04f0426ef20997d5cb938f94c35889e673ee8014a7b",
       "solution_signature": {
-        "bow_J_per_mol_atom": 4465.730690240693,
+        "bow_J_per_mol_atom": 2959.246055923595,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -22801.0835329526,
-            "delta_J": 8725.47512672907,
+            "calphad_enthalpy_J": -22801.083533371606,
+            "delta_J": 8725.475126310066,
             "dft_enthalpy_J": -31526.558659681672,
             "formula": "Al13Fe4",
             "theoretical": false,
             "x": 0.23529411764705882
           },
           {
-            "calphad_enthalpy_J": -29484.68303204554,
-            "delta_J": 2055.1191759448448,
+            "calphad_enthalpy_J": -26942.41680287732,
+            "delta_J": 4597.385405113066,
             "dft_enthalpy_J": -31539.802207990386,
             "formula": "AlFe",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -21472.60205033282,
-            "delta_J": -2282.3280040566024,
+            "calphad_enthalpy_J": -19939.42407510649,
+            "delta_J": -749.1500288302705,
             "dft_enthalpy_J": -19190.27404627622,
             "formula": "AlFe3",
             "theoretical": true,
@@ -8958,12 +9020,14 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.38684055660703387
+        "span_x": 0.40079446314253697
       },
       "stable_phases": [
         "FCC_A1",
         "AL13FE4",
         "AL13FE4",
+        "AL2FE",
+        "AL2FE",
         "B2_BCC#1",
         "B2_BCC#1",
         "B2_BCC#2",
@@ -8975,39 +9039,38 @@
       "assessment": "AlFe-93Sei-LB",
       "counts": {
         "above_hull": 0,
-        "entries": 8,
-        "intervals": 7,
-        "vertices": 8
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.35674851298063,
-        "entropy": 0.004393562850935728,
-        "gibbs": 1.028215981375979
+        "enthalpy": 3.7075825373676707,
+        "entropy": 0.011009754015685047,
+        "gibbs": 3.006748735144356
       },
       "path": "calphad-sgte/AL/AL-FE--AlFe-93Sei-LB.json",
       "preferred": false,
-      "sha256": "5767da207a77e9cecc7f0b2be235d9dacf4e8865e0e60306553fa3312ecd5d68",
+      "sha256": "13d1468d18947da1cd8e5d789c9359fbeaeb7b9c94fd8dc86658c7a5cf4cbaf2",
       "solution_signature": {
-        "bow_J_per_mol_atom": 4612.009403989843,
+        "bow_J_per_mol_atom": 5738.366469607221,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -28573.327060418174,
-            "delta_J": 2953.2315992634976,
+            "calphad_enthalpy_J": -28573.327060411637,
+            "delta_J": 2953.231599270035,
             "dft_enthalpy_J": -31526.558659681672,
             "formula": "Al13Fe4",
             "theoretical": false,
             "x": 0.23529411764705882
           },
           {
-            "calphad_enthalpy_J": -21084.153591829123,
-            "delta_J": -1893.8795455529034,
+            "calphad_enthalpy_J": -21084.154230436496,
+            "delta_J": -1893.8801841602763,
             "dft_enthalpy_J": -19190.27404627622,
             "formula": "AlFe3",
             "theoretical": true,
@@ -9015,17 +9078,15 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.5133229905219597
+        "span_x": 0.5133229905219598
       },
       "stable_phases": [
         "FCC_A1",
         "AL13FE4",
         "AL13FE4",
         "AL5FE2",
-        "B2_BCC#1",
-        "B2_BCC#1",
-        "BCC_A2",
-        "B2_BCC#2"
+        "B2_BCC",
+        "B2_BCC"
       ],
       "system_id": "AL-FE"
     },
@@ -10012,21 +10073,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.7135072934106574,
-        "entropy": 0.001561995565570129,
-        "gibbs": 0.24779831554405973
+        "enthalpy": 0.28660616172419395,
+        "entropy": 0.0028698591157301223,
+        "gibbs": 0.9153809433992137
       },
       "path": "calphad-sgte/AL/AL-LI--AlLi-07Hal-condensed.json",
       "preferred": false,
-      "sha256": "0387cec899d4a9869948661f370a3a452be09471bc2b34f89f7138fb35111e81",
+      "sha256": "5547c2822d64eaf07aed84fd4e4a5281e8662ff7f5ddbf5940f2c3ed95f4b9f9",
       "solution_signature": {
-        "bow_J_per_mol_atom": 53.043353455934266,
+        "bow_J_per_mol_atom": 53.32336873902386,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -19991.76200670292,
-            "delta_J": -2852.231431749031,
+            "calphad_enthalpy_J": -19993.480226653945,
+            "delta_J": -2853.9496517000553,
             "dft_enthalpy_J": -17139.53057495389,
             "formula": "LiAl",
             "theoretical": false,
@@ -10034,11 +10095,11 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.01026429749113278
+        "span_x": 0.010264297477556986
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
+        "FCC_4SL",
+        "FCC_4SL",
         "BCC_4SL#1",
         "BCC_4SL#1",
         "AL2LI3",
@@ -10112,21 +10173,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.7135072934106574,
-        "entropy": 0.001561995565539931,
-        "gibbs": 0.24779831554224074
+        "enthalpy": 0.2861655786909978,
+        "entropy": 0.0028700631340718985,
+        "gibbs": 0.9153426497741748
       },
       "path": "calphad-sgte/AL/AL-LI--AlLi-20Lon.json",
       "preferred": false,
-      "sha256": "bb96793be7178fad65e63861b47b48703f9154ddfa99e745bbd065c16a758f06",
+      "sha256": "b943861669c94fd402d7cdb33f93febb6038a0e765dadee64753563511b975e4",
       "solution_signature": {
-        "bow_J_per_mol_atom": 53.043353455919714,
+        "bow_J_per_mol_atom": 53.32333591884526,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -19991.762006702935,
-            "delta_J": -2852.2314317490454,
+            "calphad_enthalpy_J": -19993.48023050083,
+            "delta_J": -2853.9496555469414,
             "dft_enthalpy_J": -17139.53057495389,
             "formula": "LiAl",
             "theoretical": false,
@@ -10134,11 +10195,11 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.01633317992658169
+        "span_x": 0.016333179912992102
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
+        "FCC_4SL",
+        "FCC_4SL",
         "BCC_4SL#1",
         "BCC_4SL#1",
         "AL2LI3",
@@ -10164,21 +10225,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 2.2263063531027,
-        "entropy": 0.0049616093857149934,
-        "gibbs": 0.7470025147413253
+        "enthalpy": 0.4646343969870941,
+        "entropy": 0.0025180197649756764,
+        "gibbs": 0.811394695781928
       },
       "path": "calphad-sgte/AL/AL-LI--AlLi-23Cui-reg2.json",
       "preferred": false,
-      "sha256": "4325141e963815d44ef49e3d928d5e7ccd64bc7c0943e0ec9daa680a451bdfd8",
+      "sha256": "0cd3a8e41637ef6a08e73c68fba3d7cee2e69fdc90166e80de94a7ac5ad206a9",
       "solution_signature": {
-        "bow_J_per_mol_atom": 102.94409879811064,
+        "bow_J_per_mol_atom": 103.9122953939077,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -20703.860360319646,
-            "delta_J": -3564.329785365757,
+            "calphad_enthalpy_J": -20708.47496108,
+            "delta_J": -3568.9443861261097,
             "dft_enthalpy_J": -17139.53057495389,
             "formula": "LiAl",
             "theoretical": false,
@@ -10186,11 +10247,11 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.025092086039112862
+        "span_x": 0.025092086039110093
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
+        "FCC_4SL",
+        "FCC_4SL",
         "BCC_4SL#1",
         "BCC_4SL#1",
         "AL2LI3",
@@ -10216,21 +10277,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.993751454858284,
-        "entropy": 0.0021112349108847184,
-        "gibbs": 0.5658647280542937
+        "enthalpy": 0.38858773361425847,
+        "entropy": 0.002732396114403457,
+        "gibbs": 0.8911541960078466
       },
       "path": "calphad-sgte/AL/AL-LI--AlLi-23Cui-reg3.json",
       "preferred": false,
-      "sha256": "78fe5d25aaa252d9856f95f88451882af0d5a97d52a3a349b2a09f9fab192c5f",
+      "sha256": "383f6f90012e039a659b444a0711c3e053bf70ffc66dc99df1051a9c4863233a",
       "solution_signature": {
-        "bow_J_per_mol_atom": 102.43355722433989,
+        "bow_J_per_mol_atom": 103.22193402548874,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -20704.778241500033,
-            "delta_J": -3565.2476665461436,
+            "calphad_enthalpy_J": -20708.474936311133,
+            "delta_J": -3568.944361357244,
             "dft_enthalpy_J": -17139.53057495389,
             "formula": "LiAl",
             "theoretical": false,
@@ -10238,11 +10299,11 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.026616771386999187
+        "span_x": 0.02661677138699496
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
+        "FCC_4SL",
+        "FCC_4SL",
         "BCC_4SL#1",
         "BCC_4SL#1",
         "AL2LI3",
@@ -10268,21 +10329,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 9.54541525251625,
-        "entropy": 0.02402452705639213,
-        "gibbs": 2.9227407073958602
+        "enthalpy": 1.3224839665999752,
+        "entropy": 0.005480111992365977,
+        "gibbs": 0.5722604531620163
       },
       "path": "calphad-sgte/AL/AL-LI.json",
       "preferred": true,
-      "sha256": "357862cbb64e821cb06999fb358fe5a1fb0f3d5314e8ef270d76cbcdc8f3dd66",
+      "sha256": "89a6fbccd0749cade0743f95ee3c1aae23668d13808d3600593a4a5c21dbb76c",
       "solution_signature": {
-        "bow_J_per_mol_atom": 277.7451951362491,
+        "bow_J_per_mol_atom": 278.0434993748895,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -20636.131928053295,
-            "delta_J": -3496.601353099406,
+            "calphad_enthalpy_J": -20648.59607578729,
+            "delta_J": -3509.0655008333997,
             "dft_enthalpy_J": -17139.53057495389,
             "formula": "LiAl",
             "theoretical": false,
@@ -10290,11 +10351,11 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.03864209011991974
+        "span_x": 0.038642090266629785
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
+        "L12_FCC",
+        "L12_FCC",
         "ALLI_B32",
         "ALLI_B32",
         "AL2LI3",
@@ -10318,21 +10379,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 10.919861082587886,
-        "entropy": 0.028067895356160832,
-        "gibbs": 3.2191913920105435
+        "enthalpy": 1.0068078848671576,
+        "entropy": 0.0027103647929749286,
+        "gibbs": 0.5103887762597878
       },
       "path": "calphad-sgte/AL/AL-LI--AlLi-89Sau-LB.json",
       "preferred": false,
-      "sha256": "8179aca106c837fb44a17fd944c7713654c48adf3033be1ab9af090d7366b028",
+      "sha256": "edac3100f165ed4d15a84ed9a66cb1f1cb0f75012bf4a53e5df8323b15b727be",
       "solution_signature": {
-        "bow_J_per_mol_atom": 278.2999835525152,
+        "bow_J_per_mol_atom": 278.60849143502855,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -20635.35554644548,
-            "delta_J": -3495.824971491591,
+            "calphad_enthalpy_J": -20648.596079322415,
+            "delta_J": -3509.0655043685256,
             "dft_enthalpy_J": -17139.53057495389,
             "formula": "LiAl",
             "theoretical": false,
@@ -10340,7 +10401,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.030931679177804282
+        "span_x": 0.030931679177804344
       },
       "stable_phases": [
         "FCC_A1",
@@ -10654,21 +10715,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 13.427461742794321,
-        "entropy": 0.046318715688808076,
-        "gibbs": 0.6139598590783635
+        "enthalpy": 9.379707978797569,
+        "entropy": 0.03322737678512233,
+        "gibbs": 0.9679408323034977
       },
       "path": "calphad-sgte/AL/AL-MG--AlMg-90Sau.json",
       "preferred": false,
-      "sha256": "61dfa83167bb5d0316222b10dfae01743d22fc78f6b9f6efcebd3ebe744b3b5e",
+      "sha256": "33390234b8513e43b8db2b0752bc1988b7ef3130ed245f5d31dc6b062a0ad615",
       "solution_signature": {
-        "bow_J_per_mol_atom": 54.41860995560637,
+        "bow_J_per_mol_atom": 54.76089249566394,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -2051.0515031299424,
-            "delta_J": 556.8781202382233,
+            "calphad_enthalpy_J": -2051.054654537957,
+            "delta_J": 556.8749688302087,
             "dft_enthalpy_J": -2607.9296233681657,
             "formula": "Mg17Al12",
             "theoretical": false,
@@ -10676,7 +10737,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.06132049949394098
+        "span_x": 0.06132049949393488
       },
       "stable_phases": [
         "FCC_A1",
@@ -10702,21 +10763,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 13.05611265637117,
-        "entropy": 0.04525630841526862,
-        "gibbs": 0.5417110594117958
+        "enthalpy": 2.670147444703616,
+        "entropy": 0.009208638172433226,
+        "gibbs": 0.7148211049259316
       },
       "path": "calphad-sgte/AL/AL-MG--AlMg-93Zuo.json",
       "preferred": false,
-      "sha256": "7e197e6a69573cfe7f7813caa99dd634abd03ef0953925af4b1553a02d0a565d",
+      "sha256": "867a45b07155f1de1478d12b6f0a3de0af7670d5ee3557c67357afbe3d988273",
       "solution_signature": {
-        "bow_J_per_mol_atom": 41.047116203711994,
+        "bow_J_per_mol_atom": 41.21462462945101,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -2363.000260049379,
-            "delta_J": 244.92936331878673,
+            "calphad_enthalpy_J": -2363.0019876909964,
+            "delta_J": 244.9276356771693,
             "dft_enthalpy_J": -2607.9296233681657,
             "formula": "Mg17Al12",
             "theoretical": false,
@@ -10724,7 +10785,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.05235946515931558
+        "span_x": 0.05235946515931693
       },
       "stable_phases": [
         "FCC_A1",
@@ -11060,21 +11121,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 17.25769505581411,
-        "entropy": 0.027803748722227795,
-        "gibbs": 8.968007374282024
+        "enthalpy": 0.6726290293372585,
+        "entropy": 0.0199311936322637,
+        "gibbs": 6.172552200096106
       },
       "path": "calphad-sgte/AL/AL-MN--AlMn-99Liu-LB.json",
       "preferred": false,
-      "sha256": "304459d389068df42a46d24ebedb6abca1e0dc26d883a06497e8564feb50e3fe",
+      "sha256": "a19300ed102309089cced02fa9281e52a1f5f2aa282bb2af5aa8bb87cc604d8e",
       "solution_signature": {
-        "bow_J_per_mol_atom": 4891.211316380635,
+        "bow_J_per_mol_atom": 4891.311129077512,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -34609.411128767635,
-            "delta_J": -8337.830690713366,
+            "calphad_enthalpy_J": -34675.92877597637,
+            "delta_J": -8404.3483379221,
             "dft_enthalpy_J": -26271.58043805427,
             "formula": "MnAl",
             "theoretical": false,
@@ -12127,29 +12188,29 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 7.614426212516264,
-        "entropy": 0.011555325474137845,
-        "gibbs": 4.16920592248789
+        "enthalpy": 0.0028614348975679604,
+        "entropy": 0.0030647490341273453,
+        "gibbs": 0.9140894706724794
       },
       "path": "calphad-sgte/AL/AL-NI--AlNi-01Dup-4sl-old.json",
       "preferred": false,
-      "sha256": "3bf4edd99b698a2ae724ba927d5d70d672188f61621119c6e24448d9145d473a",
+      "sha256": "5c71ecb089d18b97871b2ef464e9bf56bb8e8674e24b1de6342c29fd2d7e5470",
       "solution_signature": {
-        "bow_J_per_mol_atom": 192.1919639510379,
+        "bow_J_per_mol_atom": 193.86222155341238,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -66122.41081384126,
-            "delta_J": -2554.0150823271033,
+            "calphad_enthalpy_J": -66134.26886470008,
+            "delta_J": -2565.8731331859235,
             "dft_enthalpy_J": -63568.39573151415,
             "formula": "AlNi",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -42071.11818009666,
-            "delta_J": -187.27306778586353,
+            "calphad_enthalpy_J": -42071.16524161682,
+            "delta_J": -187.3201293060265,
             "dft_enthalpy_J": -41883.845112310795,
             "formula": "AlNi3",
             "theoretical": false,
@@ -12157,7 +12218,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.03393423100688697
+        "span_x": 0.03393423100688481
       },
       "stable_phases": [
         "FCC_4SL#1",
@@ -12185,33 +12246,34 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 7.614426212545368,
-        "entropy": 0.011555325474139622,
-        "gibbs": 4.1692059224587865
+        "enthalpy": 0.002861430739244497,
+        "entropy": 0.0030647490340687256,
+        "gibbs": 0.9140894704905804
       },
       "path": "calphad-sgte/AL/AL-NI--AlNi-01Dup-LB.json",
       "preferred": false,
-      "sha256": "167eed418e38ba0a1c17f05188139956fad41865b7886c238cca8955508b67fb",
+      "sha256": "f58df0d4947a1d2a05cd214ce4aa09cdd8eb540999c5a2611c0cd3b542a3ab58",
       "solution_signature": {
-        "bow_J_per_mol_atom": 192.1919639510961,
+        "bow_J_per_mol_atom": 193.86222155344876,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -66122.41081384124,
-            "delta_J": -2554.0150823270887,
+            "calphad_enthalpy_J": -66134.26886470013,
+            "delta_J": -2565.8731331859817,
             "dft_enthalpy_J": -63568.39573151415,
             "formula": "AlNi",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -42071.11818009664,
-            "delta_J": -187.2730677858417,
+            "calphad_enthalpy_J": -42071.16524161684,
+            "delta_J": -187.32012930604833,
             "dft_enthalpy_J": -41883.845112310795,
             "formula": "AlNi3",
             "theoretical": false,
@@ -12219,10 +12281,10 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.033934231006887305
+        "span_x": 0.03393423100700843
       },
       "stable_phases": [
-        "A1_FCC#1",
+        "A1_FCC",
         "AL3NI_D011",
         "AL3NI2_D513",
         "AL3NI2_D513",
@@ -12230,10 +12292,10 @@
         "B2_BCC",
         "B2_BCC",
         "AL3NI5",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC#2",
-        "A1_FCC#2"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "AL-NI"
     },
@@ -12247,41 +12309,42 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.1563901961635565,
-        "entropy": 0.004079082395868738,
-        "gibbs": 1.940211779830861
+        "enthalpy": 0.8083452191131073,
+        "entropy": 0.0048117326702019625,
+        "gibbs": 1.4347758200237877
       },
       "path": "calphad-sgte/AL/AL-NI--AlNi-01Dup-orig.json",
       "preferred": false,
-      "sha256": "876691e29f095bfdd0c199828be09dbd7f3ac79d5469e7e29e21eb66a1a1d334",
+      "sha256": "36a7ceb5e6cce62f2b8569c51bbeebd3725f44ffff736403a93b134e386c3233",
       "solution_signature": {
-        "bow_J_per_mol_atom": 773.5353220001052,
+        "bow_J_per_mol_atom": 773.146463734156,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -61272.46961334424,
-            "delta_J": -2105.4534784013304,
+            "calphad_enthalpy_J": -61273.5796716336,
+            "delta_J": -2106.5635366906863,
             "dft_enthalpy_J": -59167.01613494291,
             "formula": "Al3Ni2",
             "theoretical": false,
             "x": 0.4
           },
           {
-            "calphad_enthalpy_J": -66124.67255597789,
-            "delta_J": -2556.2768244637336,
+            "calphad_enthalpy_J": -66134.26886470003,
+            "delta_J": -2565.87313318588,
             "dft_enthalpy_J": -63568.39573151415,
             "formula": "AlNi",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -42071.11244681672,
-            "delta_J": -187.26733450592292,
+            "calphad_enthalpy_J": -42071.15950786667,
+            "delta_J": -187.31439555587713,
             "dft_enthalpy_J": -41883.845112310795,
             "formula": "AlNi3",
             "theoretical": false,
@@ -12289,20 +12352,20 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.04788055585090256
+        "span_x": 0.047880555851017415
       },
       "stable_phases": [
-        "A1_FCC#1",
+        "A1_FCC",
         "AL3NI_D011",
         "AL3NI2_D513",
         "AL3NI2_D513",
         "B2_BCC",
         "B2_BCC",
         "AL3NI5",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC#2",
-        "A1_FCC#2"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "AL-NI"
     },
@@ -12459,41 +12522,42 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.912848658801522,
-        "entropy": 0.0024929512317353186,
-        "gibbs": 1.1695752490632003
+        "enthalpy": 0.020284276055463124,
+        "entropy": 0.002578311532911215,
+        "gibbs": 0.7702428792181308
       },
       "path": "calphad-sgte/AL/AL-NI--AlNi-11Che.json",
       "preferred": false,
-      "sha256": "e881aff877c6f21182661523a11354c9d786d933d1d7c7bb6f9531143f6d3e2b",
+      "sha256": "a91a227b1456c91c4b8597a7edd7d83d1307ae6348bbfdb1db40995b1a79341c",
       "solution_signature": {
-        "bow_J_per_mol_atom": 548.605102446767,
+        "bow_J_per_mol_atom": 548.7854288330636,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -61466.445987157604,
-            "delta_J": -2299.429852214693,
+            "calphad_enthalpy_J": -61466.83562221155,
+            "delta_J": -2299.8194872686363,
             "dft_enthalpy_J": -59167.01613494291,
             "formula": "Al3Ni2",
             "theoretical": false,
             "x": 0.4
           },
           {
-            "calphad_enthalpy_J": -65838.8466626776,
-            "delta_J": -2270.450931163454,
+            "calphad_enthalpy_J": -65847.07120667704,
+            "delta_J": -2278.6754751628832,
             "dft_enthalpy_J": -63568.39573151415,
             "formula": "AlNi",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -42071.11247169881,
-            "delta_J": -187.2673593880172,
+            "calphad_enthalpy_J": -42071.1595149837,
+            "delta_J": -187.314402672906,
             "dft_enthalpy_J": -41883.845112310795,
             "formula": "AlNi3",
             "theoretical": false,
@@ -12501,20 +12565,20 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.04877426668377338
+        "span_x": 0.04877426668388973
       },
       "stable_phases": [
-        "A1_FCC#1",
+        "A1_FCC",
         "AL3NI_D011",
         "AL3NI2_D513",
         "AL3NI2_D513",
         "B2_BCC",
         "B2_BCC",
         "AL3NI5",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC#2",
-        "A1_FCC#2"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "AL-NI"
     },
@@ -12527,44 +12591,43 @@
         "vertices": 11
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.4783923735958524,
-        "entropy": 0.004540584320322338,
-        "gibbs": 2.124617158486217
+        "enthalpy": 0.01137086767994333,
+        "entropy": 0.0035090252166884994,
+        "gibbs": 1.0466108540058485
       },
       "path": "calphad-sgte/AL/AL-NI--AlNi-14Zhu.json",
       "preferred": false,
-      "sha256": "e651840a6d710bc77a60d5ecd7c587a908232756d73c911fcaf2737bc4c9ba59",
+      "sha256": "8ebd80736f8ea5e3c7d60e51babd1512595ba91fd9680fe124b1579b171d4f99",
       "solution_signature": {
-        "bow_J_per_mol_atom": 759.3411126822393,
+        "bow_J_per_mol_atom": 758.098027500062,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -61095.7273670815,
-            "delta_J": -1928.7112321385866,
+            "calphad_enthalpy_J": -61095.73616269256,
+            "delta_J": -1928.7200277496522,
             "dft_enthalpy_J": -59167.01613494291,
             "formula": "Al3Ni2",
             "theoretical": false,
             "x": 0.4
           },
           {
-            "calphad_enthalpy_J": -66017.58141954221,
-            "delta_J": -2449.185688028061,
+            "calphad_enthalpy_J": -66023.92122464425,
+            "delta_J": -2455.525493130095,
             "dft_enthalpy_J": -63568.39573151415,
             "formula": "AlNi",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -40054.83651906003,
-            "delta_J": 1829.0085932507645,
+            "calphad_enthalpy_J": -40054.83820522103,
+            "delta_J": 1829.0069070897662,
             "dft_enthalpy_J": -41883.845112310795,
             "formula": "AlNi3",
             "theoretical": false,
@@ -12572,10 +12635,10 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.036121510322967676
+        "span_x": 0.036121510322966954
       },
       "stable_phases": [
-        "A1_FCC#1",
+        "A1_FCC",
         "AL3NI_D011",
         "AL3NI2_D513",
         "AL3NI2_D513",
@@ -12584,7 +12647,7 @@
         "AL3NI5",
         "L12_FCC#1",
         "L12_FCC#1",
-        "A1_FCC#2",
+        "L12_FCC#2",
         "L12_FCC#2"
       ],
       "system_id": "AL-NI"
@@ -12723,41 +12786,42 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 4.039539217599668,
-        "entropy": 0.0032763354930551714,
-        "gibbs": 3.1041351761159603
+        "enthalpy": 0.7224660336505622,
+        "entropy": 0.0031381969100969798,
+        "gibbs": 0.5528080890653655
       },
       "path": "calphad-sgte/AL/AL-NI--AlNi-97Ans.json",
       "preferred": false,
-      "sha256": "dfb857eaee24d0eb265fd239696876ca4990242215ea365b1c092ea5ddb145e6",
+      "sha256": "c2a0be16b8d867c43cf153124618ba58b577fb1e5ef0499c902311937c520d89",
       "solution_signature": {
-        "bow_J_per_mol_atom": 670.7786103446415,
+        "bow_J_per_mol_atom": 677.0731381268561,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -61272.90669284802,
-            "delta_J": -2105.890557905106,
+            "calphad_enthalpy_J": -61273.57967163363,
+            "delta_J": -2106.5635366907227,
             "dft_enthalpy_J": -59167.01613494291,
             "formula": "Al3Ni2",
             "theoretical": false,
             "x": 0.4
           },
           {
-            "calphad_enthalpy_J": -65866.64564861213,
-            "delta_J": -2298.249917097979,
+            "calphad_enthalpy_J": -65880.0712131957,
+            "delta_J": -2311.6754816815446,
             "dft_enthalpy_J": -63568.39573151415,
             "formula": "AlNi",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -41069.263785567586,
-            "delta_J": 814.5813267432095,
+            "calphad_enthalpy_J": -41069.42545018873,
+            "delta_J": 814.4196621220617,
             "dft_enthalpy_J": -41883.845112310795,
             "formula": "AlNi3",
             "theoretical": false,
@@ -12765,20 +12829,20 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.06948066451639162
+        "span_x": 0.06948066451639218
       },
       "stable_phases": [
-        "A1_FCC#1",
+        "A1_FCC",
         "AL3NI_D011",
         "AL3NI2_D513",
         "AL3NI2_D513",
         "B2_BCC",
         "B2_BCC",
         "AL3NI5",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC#2",
-        "A1_FCC#2"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "AL-NI"
     },
@@ -14738,21 +14802,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 6.683838105422183,
-        "entropy": 0.015076931267202553,
-        "gibbs": 2.1886510481053847
+        "enthalpy": 1.8888142560863344,
+        "entropy": 0.0028273360113519885,
+        "gibbs": 3.497694877147296
       },
       "path": "calphad-sgte/AL/AL-TA.json",
       "preferred": true,
-      "sha256": "9e557bf889c78acfece8bf8dcac473adbaef6583fcca8bb81ce36f2196ab5fb8",
+      "sha256": "05b6a89ff9444cf199a116da61c2b4e916be4c57041699be6b23e524ed790f11",
       "solution_signature": {
-        "bow_J_per_mol_atom": 540.7285673745973,
+        "bow_J_per_mol_atom": 540.7550981308923,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -22033.738447301723,
-            "delta_J": 1867.5622270937565,
+            "calphad_enthalpy_J": -22046.387055833027,
+            "delta_J": 1854.913618562452,
             "dft_enthalpy_J": -23901.30067439548,
             "formula": "Ta2Al",
             "theoretical": false,
@@ -14760,7 +14824,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.1554415949693194
+        "span_x": 0.15544159496932128
       },
       "stable_phases": [
         "FCC_A1",
@@ -20766,29 +20830,29 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 8.76740709776277,
-        "entropy": 0.009058248542110903,
-        "gibbs": 6.066690294930595
+        "enthalpy": 0.9483190430873947,
+        "entropy": 0.005932446992891194,
+        "gibbs": 1.7692830482701538
       },
       "path": "calphad-sgte/B/B-C--BC-14Rog.json",
       "preferred": false,
-      "sha256": "a976a19021c707cde969190bf0943c81ecada6e13943e34faa69041cc6f3d92d",
+      "sha256": "0db6c56461605e41c61c2de60c1c4189da682b4763f9fbc46c72f993b7298efe",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2788.091201719366,
+        "bow_J_per_mol_atom": 2787.3122290047504,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -20245.83177989118,
-            "delta_J": -13340.716032983306,
+            "calphad_enthalpy_J": -20269.367468943856,
+            "delta_J": -13364.25172203598,
             "dft_enthalpy_J": -6905.115746907874,
             "formula": "B13C2",
             "theoretical": false,
             "x": 0.13333333333333333
           },
           {
-            "calphad_enthalpy_J": -23141.454557557707,
-            "delta_J": -13459.6445676055,
+            "calphad_enthalpy_J": -23141.454557557918,
+            "delta_J": -13459.64456760571,
             "dft_enthalpy_J": -9681.809989952208,
             "formula": "B4C",
             "theoretical": true,
@@ -20859,21 +20923,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 16.881790362411266,
-        "entropy": 0.011778348925231441,
-        "gibbs": 13.370075630355132
+        "enthalpy": 0.001004870435281191,
+        "entropy": 0.028410337639552807,
+        "gibbs": 8.470535912158084
       },
       "path": "calphad-sgte/B/B-C--BC-94Kas.json",
       "preferred": false,
-      "sha256": "566136da83e8e63161de0f6d6d79a9fb5dc126935693837da64a3eacbc4c0abd",
+      "sha256": "cf6121d2ccc31f1a4f5c38c35128bb80d9189662f94e6a8d582621ed55cdbcde",
       "solution_signature": {
-        "bow_J_per_mol_atom": 3908.658913012063,
+        "bow_J_per_mol_atom": 3903.528562945952,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -18030.85076922512,
-            "delta_J": -11125.735022317243,
+            "calphad_enthalpy_J": -18053.22552993339,
+            "delta_J": -11148.109783025513,
             "dft_enthalpy_J": -6905.115746907874,
             "formula": "B13C2",
             "theoretical": false,
@@ -20881,7 +20945,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.1256383379346067
+        "span_x": 0.1256383379346071
       },
       "stable_phases": [
         "BETA_RHOMBO_B",
@@ -20904,29 +20968,29 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 8.767407097766409,
-        "entropy": 0.009058248542110015,
-        "gibbs": 6.066690294934233
+        "enthalpy": 0.9483190430873947,
+        "entropy": 0.005932446992892082,
+        "gibbs": 1.7692830482701538
       },
       "path": "calphad-sgte/B/B-C--BC-98Kas-LB.json",
       "preferred": false,
-      "sha256": "06adfd94b7a506d6098bb9c153050e071d449514959578ba764c9eeb17ef3451",
+      "sha256": "4b4c4110a2aa736067e39719cbddd2efcf47e2e2a0cbf8ebdd3436ffb606c312",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2788.0912017193514,
+        "bow_J_per_mol_atom": 2787.3122290047504,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -20245.831779891174,
-            "delta_J": -13340.716032983299,
+            "calphad_enthalpy_J": -20269.367468943856,
+            "delta_J": -13364.25172203598,
             "dft_enthalpy_J": -6905.115746907874,
             "formula": "B13C2",
             "theoretical": false,
             "x": 0.13333333333333333
           },
           {
-            "calphad_enthalpy_J": -23141.45455755771,
-            "delta_J": -13459.644567605503,
+            "calphad_enthalpy_J": -23141.454557557925,
+            "delta_J": -13459.644567605717,
             "dft_enthalpy_J": -9681.809989952208,
             "formula": "B4C",
             "theoretical": true,
@@ -30504,36 +30568,32 @@
       "assessment": "NdC-15Bia",
       "counts": {
         "above_hull": 0,
-        "entries": 5,
-        "intervals": 4,
-        "vertices": 5
+        "entries": 3,
+        "intervals": 2,
+        "vertices": 3
       },
       "flags": [
-        "has_intermediate_phases",
-        "liquid_on_hull",
-        "solution_phases"
+        "has_intermediate_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0292176242937785,
-        "entropy": 5.301353298570177e-07,
-        "gibbs": 0.029133095253200736
+        "enthalpy": 0.0,
+        "entropy": 0.0,
+        "gibbs": 0.0
       },
       "path": "calphad-sgte/C/C-ND.json",
       "preferred": true,
-      "sha256": "aa4dac104d27596f4c18e8aeaadd844ee53454033afbe459599fdc6887ed551f",
+      "sha256": "45876e8b209f89ac355f4b05c1b991468399317442a6092d72a242dfe7ff79f7",
       "solution_signature": {
-        "bow_J_per_mol_atom": 61.52542069920855,
+        "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
-        "dft_flat_over_solution": true,
+        "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.04670336356302729
+        "span_x": 0.0
       },
       "stable_phases": [
         "GRAPHITE_A9",
-        "NDC2_C11A",
-        "LIQUID",
-        "LIQUID",
+        "ND2C3_D5C",
         "DHCP"
       ],
       "system_id": "C-ND"
@@ -34126,52 +34186,51 @@
         "vertices": 10
       },
       "flags": [
-        "degenerate_boundary_phase",
         "miscibility_gap",
         "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 8.151373347314802,
-        "entropy": 0.02269761264769876,
-        "gibbs": 1.4530756383610424
+        "enthalpy": 5.944131812901105,
+        "entropy": 0.012795014199364019,
+        "gibbs": 0.625967407609096
       },
       "path": "calphad-sgte/CD/CD-MG.json",
       "preferred": true,
-      "sha256": "cadb37e4d5195e1a5c84d48663adf1d4946732916f0c7d41b159b0908195a882",
+      "sha256": "ab86508884dd5992463b63d3f12756f6abcdabdf91134ead76107b23f5c56fb3",
       "solution_signature": {
-        "bow_J_per_mol_atom": 786.5824270662633,
+        "bow_J_per_mol_atom": 786.962836547299,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -4283.653061498544,
-            "delta_J": 2450.8426929063826,
+            "calphad_enthalpy_J": -4283.74754577197,
+            "delta_J": 2450.7482086329564,
             "dft_enthalpy_J": -6734.495754404927,
             "formula": "MgCd3",
             "theoretical": false,
             "x": 0.25
           },
           {
-            "calphad_enthalpy_J": -8856.927373379309,
-            "delta_J": 688.4369675447288,
+            "calphad_enthalpy_J": -8860.603627061913,
+            "delta_J": 684.7607138621242,
             "dft_enthalpy_J": -9545.364340924038,
             "formula": "MgCd",
             "theoretical": true,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -5493.561339573669,
-            "delta_J": 2494.5345652001697,
+            "calphad_enthalpy_J": -5494.47906733384,
+            "delta_J": 2493.6168374399986,
             "dft_enthalpy_J": -7988.095904773839,
             "formula": "Mg3Cd",
             "theoretical": false,
             "x": 0.75
           },
           {
-            "calphad_enthalpy_J": -97.7734157568926,
-            "delta_J": 2708.50008254942,
+            "calphad_enthalpy_J": -97.77321158517832,
+            "delta_J": 2708.500286721134,
             "dft_enthalpy_J": -2806.2734983063124,
             "formula": "Mg149Cd",
             "theoretical": true,
@@ -34179,11 +34238,9 @@
           }
         ],
         "n_theoretical_proxies": 2,
-        "span_x": 0.5826726465286449
+        "span_x": 0.582672646528642
       },
       "stable_phases": [
-        "A3_HCP",
-        "A3_HCP",
         "HCP_4SL#1",
         "HCP_4SL#1",
         "HCP_4SL#2",
@@ -34191,7 +34248,9 @@
         "HCP_4SL#3",
         "HCP_4SL#3",
         "HCP_4SL#4",
-        "HCP_4SL#4"
+        "HCP_4SL#4",
+        "HCP_4SL#5",
+        "HCP_4SL#5"
       ],
       "system_id": "CD-MG"
     },
@@ -35499,37 +35558,37 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 18.981896651006537,
-        "entropy": 0.0361484224528823,
-        "gibbs": 8.204244496628235
+        "enthalpy": 1.4704135908323224,
+        "entropy": 0.01776952889402139,
+        "gibbs": 6.586126562280697
       },
       "path": "calphad-sgte/CE/CE-H.json",
       "preferred": true,
-      "sha256": "2d8a8ab9d5c7d18adf0da6e887b66def964fe0dd8a7e0f52485db642b932c48b",
+      "sha256": "c2d4a2b7da215b90edeffadc0b66f0573c94b3ddf97ab659895459935fbb371e",
       "solution_signature": {
-        "bow_J_per_mol_atom": 1341.7981566619565,
+        "bow_J_per_mol_atom": 1341.7968163325058,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -62816.92965001928,
-            "delta_J": -2516.294644096459,
+            "calphad_enthalpy_J": -62857.715224493506,
+            "delta_J": -2557.0802185706852,
             "dft_enthalpy_J": -60300.63500592282,
             "formula": "CeH2",
             "theoretical": false,
             "x": 0.6666666666666666
           },
           {
-            "calphad_enthalpy_J": -60122.99799059236,
-            "delta_J": 1601.2099077931052,
+            "calphad_enthalpy_J": -60123.033204136555,
+            "delta_J": 1601.1746942489117,
             "dft_enthalpy_J": -61724.207898385466,
             "formula": "Ce2H5",
             "theoretical": true,
             "x": 0.7142857142857143
           },
           {
-            "calphad_enthalpy_J": -58721.43653988361,
-            "delta_J": 1537.954524353372,
+            "calphad_enthalpy_J": -58721.46691518128,
+            "delta_J": 1537.9241490557033,
             "dft_enthalpy_J": -60259.39106423698,
             "formula": "Ce4H11",
             "theoretical": true,
@@ -35537,7 +35596,7 @@
           }
         ],
         "n_theoretical_proxies": 2,
-        "span_x": 0.08938246076080052
+        "span_x": 0.08938246076080074
       },
       "stable_phases": [
         "FCC_A1",
@@ -35562,37 +35621,37 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 15.68344144099683,
-        "entropy": 0.042969878203400924,
-        "gibbs": 2.8719722546593403
+        "enthalpy": 5.434794632164994,
+        "entropy": 0.022040386201176432,
+        "gibbs": 5.315475916380819
       },
       "path": "calphad-sgte/CE/CE-H--CeH-24Han-mod2.json",
       "preferred": false,
-      "sha256": "974b7f11b202bc614eda7969707c023276335a768aa213d0dd77340af98cc49b",
+      "sha256": "ee890bed6e2d341d580565098b329be62a9670b2e6b23c49203678d94e2edd4c",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2968.0433376548535,
+        "bow_J_per_mol_atom": 2968.0318670440392,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -67063.57842391201,
-            "delta_J": -6762.9434179891905,
+            "calphad_enthalpy_J": -67093.57078110633,
+            "delta_J": -6792.935775183512,
             "dft_enthalpy_J": -60300.63500592282,
             "formula": "CeH2",
             "theoretical": false,
             "x": 0.6666666666666666
           },
           {
-            "calphad_enthalpy_J": -63987.721536805104,
-            "delta_J": -2263.5136384196376,
+            "calphad_enthalpy_J": -63987.7185144628,
+            "delta_J": -2263.5106160773357,
             "dft_enthalpy_J": -61724.207898385466,
             "formula": "Ce2H5",
             "theoretical": true,
             "x": 0.7142857142857143
           },
           {
-            "calphad_enthalpy_J": -62265.52519008604,
-            "delta_J": -2006.1341258490575,
+            "calphad_enthalpy_J": -62265.528169014986,
+            "delta_J": -2006.1371047780049,
             "dft_enthalpy_J": -60259.39106423698,
             "formula": "Ce4H11",
             "theoretical": true,
@@ -35600,7 +35659,7 @@
           }
         ],
         "n_theoretical_proxies": 2,
-        "span_x": 0.1129516302816616
+        "span_x": 0.11295163028166137
       },
       "stable_phases": [
         "FCC_A1",
@@ -36208,30 +36267,31 @@
       },
       "flags": [
         "gas_on_hull",
-        "has_intermediate_phases"
+        "has_intermediate_phases",
+        "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0,
-        "entropy": 0.0,
-        "gibbs": 0.0
+        "enthalpy": 0.00018308981088921428,
+        "entropy": 0.00022164383678102695,
+        "gibbs": 0.06626477686222643
       },
       "path": "calphad-sgte/CE/CE-O.json",
       "preferred": true,
-      "sha256": "e897ffd5edb3634c60dd0b030e661dd2212bb26832eede335bbeb891366903a0",
+      "sha256": "f0ec0cb80dadb52162559e8d88338b71e19378f3bc6440117f7693393e8104ce",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.0,
+        "bow_J_per_mol_atom": 0.12552916270215064,
         "dft_available": true,
-        "dft_flat_over_solution": false,
+        "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.0
+        "span_x": 7.239963994987164e-06
       },
       "stable_phases": [
         "FCC_A1",
-        "X_R2O3",
-        "H_R2O3",
+        "A_R2O3_D52",
         "CE7O12",
-        "CE11O20",
+        "FLUORITE_C1",
+        "FLUORITE_C1",
         "O2GAS"
       ],
       "system_id": "CE-O"
@@ -37691,51 +37751,50 @@
         "vertices": 4
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.17450742103665107,
-        "entropy": 0.0019215437771338273,
-        "gibbs": 0.1329925571444619
+        "enthalpy": 1.5654847950263502,
+        "entropy": 0.009880535590466977,
+        "gibbs": 4.304433948333099
       },
       "path": "calphad-sgte/CO/CO-FE--CoFe-02Ohn.json",
       "preferred": false,
-      "sha256": "6a8f941490d04e3669a8054073f473fed372f5b7cf19d0eaaccef54fda92d849",
+      "sha256": "28b6d157cc41e53d5c09cb38c42a86c75c3099cbfe13e053482d405f9b178340",
       "solution_signature": {
-        "bow_J_per_mol_atom": 4654.048586096787,
+        "bow_J_per_mol_atom": 3307.5921895314023,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -8137.617390644527,
-            "delta_J": -1583.9874919251306,
+            "calphad_enthalpy_J": -12300.603193028946,
+            "delta_J": -5746.97329430955,
             "dft_enthalpy_J": -6553.629898719397,
             "formula": "FeCo",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -8139.244910633252,
-            "delta_J": -1600.7786768614924,
+            "calphad_enthalpy_J": -11159.561168330136,
+            "delta_J": -4621.094934558376,
             "dft_enthalpy_J": -6538.46623377176,
             "formula": "Fe9Co7",
             "theoretical": true,
             "x": 0.5625
           },
           {
-            "calphad_enthalpy_J": -7120.489535319965,
-            "delta_J": -1618.2528532504639,
+            "calphad_enthalpy_J": -8437.249744501145,
+            "delta_J": -2935.0130624316434,
             "dft_enthalpy_J": -5502.2366820695015,
             "formula": "Fe11Co5",
             "theoretical": true,
             "x": 0.6875
           },
           {
-            "calphad_enthalpy_J": -6137.292175091926,
-            "delta_J": -1516.7665291364656,
+            "calphad_enthalpy_J": -6886.973913013152,
+            "delta_J": -2266.4482670576917,
             "dft_enthalpy_J": -4620.52564595546,
             "formula": "Fe3Co",
             "theoretical": true,
@@ -37743,13 +37802,13 @@
           }
         ],
         "n_theoretical_proxies": 3,
-        "span_x": 0.7414819492736567
+        "span_x": 0.5957367503820976
       },
       "stable_phases": [
         "HCP_A3",
         "HCP_A3",
         "B2_BCC",
-        "A2_BCC"
+        "B2_BCC"
       ],
       "system_id": "CO-FE"
     },
@@ -37836,45 +37895,45 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.6088859763772234,
-        "entropy": 0.00039114384658534007,
-        "gibbs": 0.7255055142159108
+        "enthalpy": 2.1758131084552588,
+        "entropy": 0.008805884157347066,
+        "gibbs": 2.0883566321654143
       },
       "path": "calphad-sgte/CO/CO-FE.json",
       "preferred": true,
-      "sha256": "4d0f85d41ad48e5a4802e180ce878ce04c32ebcbd21791cde923d9e551afdadb",
+      "sha256": "f3ed5857873b19a2f5c876ffdefa0fcd82252f7c6738d722375275f96dc1271f",
       "solution_signature": {
-        "bow_J_per_mol_atom": 4501.2506999840025,
+        "bow_J_per_mol_atom": 4258.4753737545725,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -6709.817835714914,
-            "delta_J": -156.1879369955168,
+            "calphad_enthalpy_J": -10597.62581770955,
+            "delta_J": -4043.995918990153,
             "dft_enthalpy_J": -6553.629898719397,
             "formula": "FeCo",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -6746.069619992769,
-            "delta_J": -207.6033862210088,
+            "calphad_enthalpy_J": -9784.902518042694,
+            "delta_J": -3246.4362842709343,
             "dft_enthalpy_J": -6538.46623377176,
             "formula": "Fe9Co7",
             "theoretical": true,
             "x": 0.5625
           },
           {
-            "calphad_enthalpy_J": -6040.515893546562,
-            "delta_J": -538.2792114770609,
+            "calphad_enthalpy_J": -7626.490399075589,
+            "delta_J": -2124.2537170060878,
             "dft_enthalpy_J": -5502.2366820695015,
             "formula": "Fe11Co5",
             "theoretical": true,
             "x": 0.6875
           },
           {
-            "calphad_enthalpy_J": -5304.272884885339,
-            "delta_J": -683.7472389298791,
+            "calphad_enthalpy_J": -6321.405986257043,
+            "delta_J": -1700.8803403015827,
             "dft_enthalpy_J": -4620.52564595546,
             "formula": "Fe3Co",
             "theoretical": true,
@@ -37882,7 +37941,7 @@
           }
         ],
         "n_theoretical_proxies": 3,
-        "span_x": 0.7572278915901681
+        "span_x": 0.6538164211964564
       },
       "stable_phases": [
         "HCP_A3",
@@ -37974,21 +38033,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.8097355288773542,
-        "entropy": 0.006103141002208545,
-        "gibbs": 1.9900840390691883
+        "enthalpy": 3.192934959064587,
+        "entropy": 0.004470474607327191,
+        "gibbs": 3.8466736609043437
       },
       "path": "calphad-sgte/CO/CO-GA--CoGa-05Su.json",
       "preferred": false,
-      "sha256": "1ab6eeed3e12e4529282fdc5816b44b867abf37eead63c690fefc38055863006",
+      "sha256": "14d4a2c389c8f3b5465a53bd4f870544422f23c0b7f33d1ec068ba649648ae5a",
       "solution_signature": {
-        "bow_J_per_mol_atom": 3658.863831175404,
+        "bow_J_per_mol_atom": 3660.5013588159964,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -38126.5396935842,
-            "delta_J": -10917.410580474174,
+            "calphad_enthalpy_J": -38155.02754940368,
+            "delta_J": -10945.898436293657,
             "dft_enthalpy_J": -27209.129113110026,
             "formula": "GaCo",
             "theoretical": false,
@@ -37996,7 +38055,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.3303731397512874
+        "span_x": 0.33037313975128735
       },
       "stable_phases": [
         "HCP_A3",
@@ -38023,21 +38082,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 10.715532943264407,
-        "entropy": 0.022626875180364436,
-        "gibbs": 3.9693301082297694
+        "enthalpy": 2.411069414964004,
+        "entropy": 0.0028219908079929468,
+        "gibbs": 4.537583702353004
       },
       "path": "calphad-sgte/CO/CO-GA.json",
       "preferred": true,
-      "sha256": "5464ad286ea0345a94378b42f76d6e650ed1a5456c72d4743c3142405ffdb52f",
+      "sha256": "16fb7f83c0fd4a9986a5112edff1a8350b75dffb8e06f668ac8d4646d0a165da",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2656.171259056602,
+        "bow_J_per_mol_atom": 2656.4144185306213,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -37841.12871444278,
-            "delta_J": -10631.99960133275,
+            "calphad_enthalpy_J": -37863.407156987734,
+            "delta_J": -10654.278043877708,
             "dft_enthalpy_J": -27209.129113110026,
             "formula": "GaCo",
             "theoretical": false,
@@ -38045,7 +38104,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.23072883091827714
+        "span_x": 0.23072883091827648
       },
       "stable_phases": [
         "HCP_A3",
@@ -39307,20 +39366,20 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 5.219179554597758,
-        "entropy": 0.019748781173548835,
-        "gibbs": 0.6689195522958471
+        "enthalpy": 7.336858119000226,
+        "entropy": 0.06052376890501465,
+        "gibbs": 0.9806540646650319
       },
       "path": "calphad-sgte/CO/CO-PD.json",
       "preferred": true,
-      "sha256": "cca3045efda8fec3ddd5cf9e66a644da597e0725b2bbd7723398858090da970a",
+      "sha256": "337dd299af447984d8cb9c2c6bf855fb85a5298bfbcf989839a11823982d6f41",
       "solution_signature": {
-        "bow_J_per_mol_atom": 7925.833383397217,
+        "bow_J_per_mol_atom": 7925.775316360556,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.7237297128743659
+        "span_x": 0.7237297128743657
       },
       "stable_phases": [
         "HCP_A3",
@@ -39664,21 +39723,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 12.047371376143019,
-        "entropy": 0.041057637831030724,
-        "gibbs": 2.864760081789427
+        "enthalpy": 2.0473909101065146,
+        "entropy": 0.005594755038483057,
+        "gibbs": 1.9748566351872796
       },
       "path": "calphad-sgte/CO/CO-RE--CoRe-18Guo.json",
       "preferred": false,
-      "sha256": "124bc9ca669dc88e64be2493c8202f7f0c8013fb588c3e0d1cc06cec109f6395",
+      "sha256": "b808bbbfa84924e6be7e77275d851d59d70e7c74958602b4402b7bf042b5d479",
       "solution_signature": {
-        "bow_J_per_mol_atom": 19949.55056633194,
+        "bow_J_per_mol_atom": 19949.556188904327,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -16177.842474960802,
-            "delta_J": -9682.427483802665,
+            "calphad_enthalpy_J": -16177.788440440401,
+            "delta_J": -9682.373449282266,
             "dft_enthalpy_J": -6495.414991158136,
             "formula": "CoRe3",
             "theoretical": true,
@@ -40620,9 +40679,9 @@
       "assessment": "CoTi-00Cac",
       "counts": {
         "above_hull": 0,
-        "entries": 8,
-        "intervals": 7,
-        "vertices": 8
+        "entries": 7,
+        "intervals": 6,
+        "vertices": 7
       },
       "flags": [
         "has_intermediate_phases",
@@ -40630,44 +40689,26 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0073212075694755185,
-        "entropy": 1.663458357370473e-05,
-        "gibbs": 0.0023741478653391823
+        "enthalpy": 0.00016955510363914073,
+        "entropy": 2.403673184758759e-05,
+        "gibbs": 0.007334370482567465
       },
       "path": "calphad-sgte/CO/CO-TI--CoTi-00Cac.json",
       "preferred": false,
-      "sha256": "9ccd7b76d20376853c2a4a546d11ed85055bdbddec8ad05742f62a340e92762a",
+      "sha256": "9958d1bc7191daee7f439f2a4d0189fa9a3b1df817ce5adca61c1403f333bf52",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.0037657878347090445,
+        "bow_J_per_mol_atom": 0.014985220979724545,
         "dft_available": true,
-        "dft_flat_over_solution": false,
-        "dft_vertices_in_solution_spans": [
-          {
-            "calphad_enthalpy_J": -28653.44295989165,
-            "delta_J": -3402.946470133411,
-            "dft_enthalpy_J": -25250.49648975824,
-            "formula": "TiCo3",
-            "theoretical": false,
-            "x": 0.25
-          },
-          {
-            "calphad_enthalpy_J": -41162.76939674582,
-            "delta_J": -2518.4579849012516,
-            "dft_enthalpy_J": -38644.31141184457,
-            "formula": "TiCo",
-            "theoretical": false,
-            "x": 0.5
-          }
-        ],
+        "dft_flat_over_solution": true,
+        "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 2.9867548303197378e-06
+        "span_x": 8.585353068996104e-06
       },
       "stable_phases": [
         "HCP_A3#1",
         "L12_FCC",
         "L12_FCC",
         "C15_LAVES",
-        "B2_BCC",
         "B2_BCC",
         "COTI2",
         "HCP_A3#2"
@@ -40678,9 +40719,9 @@
       "assessment": "CoTi-01Dav-LB",
       "counts": {
         "above_hull": 0,
-        "entries": 6,
-        "intervals": 5,
-        "vertices": 6
+        "entries": 9,
+        "intervals": 8,
+        "vertices": 9
       },
       "flags": [
         "has_intermediate_phases",
@@ -40688,21 +40729,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 4.6852801460772753e-07,
-        "entropy": 5.467354704791205e-05,
-        "gibbs": 0.016301382849633228
+        "enthalpy": 0.0007018134419922717,
+        "entropy": 0.00013060716477042433,
+        "gibbs": 0.03894101963669527
       },
       "path": "calphad-sgte/CO/CO-TI--CoTi-01Dav-LB.json",
       "preferred": false,
-      "sha256": "25a424a22c82b569ff1156b549d62d5431537b5c284025464a261842367bd00d",
+      "sha256": "c9e9bd43410304c2e24bb4af0b2f3d64254ba2df926a76c51cce3f3d621d609b",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.029966952970426064,
+        "bow_J_per_mol_atom": 0.08446731411459041,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -44216.510379993866,
-            "delta_J": -5572.1989681493,
+            "calphad_enthalpy_J": -43071.7244529832,
+            "delta_J": -4427.413041138636,
             "dft_enthalpy_J": -38644.31141184457,
             "formula": "TiCo",
             "theoretical": false,
@@ -40710,11 +40751,14 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 1.4990009681192795e-05
+        "span_x": 0.0012899862607373969
       },
       "stable_phases": [
         "HCP_A3#1",
         "L12_FCC",
+        "C36_LAVES",
+        "C36_LAVES",
+        "C15_LAVES",
         "B2_BCC",
         "B2_BCC",
         "COTI2",
@@ -40774,9 +40818,9 @@
       "assessment": "CoTi-20Wu",
       "counts": {
         "above_hull": 0,
-        "entries": 5,
-        "intervals": 4,
-        "vertices": 5
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
         "has_intermediate_phases",
@@ -40789,7 +40833,7 @@
       },
       "path": "calphad-sgte/CO/CO-TI--CoTi-20Wu.json",
       "preferred": false,
-      "sha256": "4e8999c5cb6928c277c45613328fb46f73ea74ef074e1148d259640c9ca54799",
+      "sha256": "451a39c9248fc15e82140d731bc34c00532fdedfba601fdec66f54310e3811af",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -40801,6 +40845,7 @@
       "stable_phases": [
         "HCP_A3#1",
         "L12_FCC",
+        "C15_LAVES",
         "B2_BCC",
         "COTI2",
         "HCP_A3#2"
@@ -40860,9 +40905,9 @@
       "assessment": "CoTi-24Tur",
       "counts": {
         "above_hull": 0,
-        "entries": 8,
-        "intervals": 7,
-        "vertices": 8
+        "entries": 11,
+        "intervals": 10,
+        "vertices": 11
       },
       "flags": [
         "has_intermediate_phases",
@@ -40870,21 +40915,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0021096792952448595,
-        "entropy": 0.0012771531389574875,
-        "gibbs": 0.38122894813568564
+        "enthalpy": 0.0013939091986685526,
+        "entropy": 0.0008016096913330273,
+        "gibbs": 0.238860916098929
       },
       "path": "calphad-sgte/CO/CO-TI.json",
       "preferred": true,
-      "sha256": "e460562db1f8d672fe85042f0de9761d021d8f765efd59606fb403a4085ca3d7",
+      "sha256": "8c73b88fb39357fc6bbdabefe1e6e4ff5af7c37e2365b363f390b2d7d6470341",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2.474011095258902,
+        "bow_J_per_mol_atom": 2.517708381979901,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -42468.61346949869,
-            "delta_J": -3824.302057654124,
+            "calphad_enthalpy_J": -42468.61347379078,
+            "delta_J": -3824.3020619462113,
             "dft_enthalpy_J": -38644.31141184457,
             "formula": "TiCo",
             "theoretical": false,
@@ -40892,12 +40937,15 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.0027182328602337325
+        "span_x": 0.0036719766715846147
       },
       "stable_phases": [
         "HCP_A3#1",
         "L12_FCC",
         "L12_FCC",
+        "C36_LAVES",
+        "C36_LAVES",
+        "C15_LAVES",
         "C15_LAVES",
         "B2_BCC",
         "B2_BCC",
@@ -40956,25 +41004,26 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.13191787382857,
-        "entropy": 0.00029790483878722185,
-        "gibbs": 0.04309754617497674
+        "enthalpy": 0.005446944795039599,
+        "entropy": 8.393820250951478e-05,
+        "gibbs": 0.030443127576290863
       },
       "path": "calphad-sgte/CO/CO-V--CoV-03Bra-LB.json",
       "preferred": false,
-      "sha256": "42e8a618b0c8ce80e0a8e92d416c5068815f596b2a9b6a1ad66ab73ea8208e3f",
+      "sha256": "5ba847428052aac6325cb85edd809f62dc0dcc62e603e882724b8c347ff7a4ce",
       "solution_signature": {
-        "bow_J_per_mol_atom": 3.3747354412201815,
+        "bow_J_per_mol_atom": 3.374735506987328,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -10109.893672456446,
-            "delta_J": 6532.352143986553,
+            "calphad_enthalpy_J": -10110.031606455957,
+            "delta_J": 6532.214209987042,
             "dft_enthalpy_J": -16642.245816443,
             "formula": "VCo3",
             "theoretical": false,
@@ -40982,13 +41031,13 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.003547349126501505
+        "span_x": 0.0035473491265015644
       },
       "stable_phases": [
-        "A3_HCP",
-        "A3_HCP",
-        "HCP_4SL",
-        "HCP_4SL",
+        "HCP_4SL#1",
+        "HCP_4SL#1",
+        "HCP_4SL#2",
+        "HCP_4SL#2",
         "COV3_A15",
         "BCC_A2",
         "BCC_A2"
@@ -41935,21 +41984,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.6779796296032146,
-        "entropy": 0.00187258857296424,
-        "gibbs": 0.36300769304216374
+        "enthalpy": 0.7309338154482248,
+        "entropy": 0.0019833564569218254,
+        "gibbs": 0.1728175446332898
       },
       "path": "calphad-sgte/CO/CO-ZR--CoZr-10Dur.json",
       "preferred": false,
-      "sha256": "831e3b6d5d1e526f5107d4defa57d6252de59fc39333ecde124bdcf0e7717941",
+      "sha256": "aa494eebed514d435cca8425ee0211153eeee8f261b2bed81ec361faf10b595c",
       "solution_signature": {
-        "bow_J_per_mol_atom": 579.3576996605079,
+        "bow_J_per_mol_atom": 579.4272906476144,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -22604.908648444634,
-            "delta_J": -2274.256009022123,
+            "calphad_enthalpy_J": -22605.586767192824,
+            "delta_J": -2274.9341277703134,
             "dft_enthalpy_J": -20330.65263942251,
             "formula": "Zr3Co",
             "theoretical": false,
@@ -41957,7 +42006,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.06992647300802618
+        "span_x": 0.06992880387798844
       },
       "stable_phases": [
         "HCP_A3#1",
@@ -42111,21 +42160,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.6779796297669236,
-        "entropy": 0.0018725885729482528,
-        "gibbs": 0.3630076930676296
+        "enthalpy": 0.7309338050908991,
+        "entropy": 0.001983356462937458,
+        "gibbs": 0.1416879598509695
       },
       "path": "calphad-sgte/CO/CO-ZR.json",
       "preferred": true,
-      "sha256": "5cc6771f0f0a5ae24f4159dbc93a6b55d95a86614a196736da90efb46664de26",
+      "sha256": "f5f4be35f42110c476e795a66b63316e18b99410e3ce6a4907f02a6cb6be84dc",
       "solution_signature": {
-        "bow_J_per_mol_atom": 215.03490560856153,
+        "bow_J_per_mol_atom": 215.03539558116609,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -22604.90864937681,
-            "delta_J": -2274.2560099543007,
+            "calphad_enthalpy_J": -22605.586768125137,
+            "delta_J": -2274.9341287026255,
             "dft_enthalpy_J": -20330.65263942251,
             "formula": "Zr3Co",
             "theoretical": false,
@@ -42133,7 +42182,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.038236921210446084
+        "span_x": 0.03823693800339617
       },
       "stable_phases": [
         "HCP_A3#1",
@@ -42573,9 +42622,9 @@
       "assessment": "CrFe-87And-LB",
       "counts": {
         "above_hull": 0,
-        "entries": 3,
-        "intervals": 2,
-        "vertices": 3
+        "entries": 4,
+        "intervals": 3,
+        "vertices": 4
       },
       "flags": [
         "miscibility_gap",
@@ -42583,22 +42632,23 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.00028453745150480714,
-        "entropy": 2.4851305184567067e-06,
-        "gibbs": 0.0004564041942041186
+        "enthalpy": 0.00042990564891276506,
+        "entropy": 2.826502294808763e-06,
+        "gibbs": 0.00045640438237093406
       },
       "path": "calphad-sgte/CR/CR-FE--CrFe-87And-LB.json",
       "preferred": false,
-      "sha256": "189fbb19d5c5e32baadc8eae3598d4792e538c9bc21a54f86c7ae61c07129fad",
+      "sha256": "6851650933aafb3f85a165f6690d4ef8fcb6b124901e4c27e24ee254ca83f3e3",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.48514790080002734,
+        "bow_J_per_mol_atom": 0.4851479006087319,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.0005338588538793543
+        "span_x": 0.00058914937423645
       },
       "stable_phases": [
+        "BCC_A2#1",
         "BCC_A2#1",
         "BCC_A2#2",
         "BCC_A2#2"
@@ -43571,22 +43621,21 @@
         "vertices": 6
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.1650855628923864,
-        "entropy": 0.000442981659223296,
-        "gibbs": 0.03301058130085721
+        "enthalpy": 0.16447985275885912,
+        "entropy": 0.0004412459166611704,
+        "gibbs": 0.03292238268829806
       },
       "path": "calphad-sgte/CR/CR-NI--CrNi-06Hal.json",
       "preferred": false,
-      "sha256": "6fa397c5ed04ee21c616ac2e74d18c216193dd5f80fb27d46f47dcbe8259b007",
+      "sha256": "43b64bd86756cc0cee427f915449a1e8be15f9682705cbd613ab598be03e2d96",
       "solution_signature": {
-        "bow_J_per_mol_atom": 9.055805553504797,
+        "bow_J_per_mol_atom": 9.055892806018619,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
@@ -43596,10 +43645,10 @@
       "stable_phases": [
         "B2_BCC",
         "CRNI2",
-        "A1_FCC#1",
-        "A1_FCC#1",
-        "L12_FCC",
-        "A1_FCC#2"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "CR-NI"
     },
@@ -43612,33 +43661,32 @@
         "vertices": 6
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.042020001903324555,
-        "entropy": 0.0001127319496503354,
-        "gibbs": 0.008408971033144308
+        "enthalpy": 0.041880136661234246,
+        "entropy": 0.00011238233230548289,
+        "gibbs": 0.00837334432275183
       },
       "path": "calphad-sgte/CR/CR-NI--CrNi-16Tan.json",
       "preferred": false,
-      "sha256": "8bcb5fef66002048a061e5cc7f717c3a5825c8e0ce30b7dcdcb90624fd5a4ba1",
+      "sha256": "859c8a8137b9a2dc5c6814197267db94d1925e6f78a700367e5383f3fc37ada8",
       "solution_signature": {
-        "bow_J_per_mol_atom": 5.165025361263247,
+        "bow_J_per_mol_atom": 5.1650645349435536,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.020382697918444603
+        "span_x": 0.02038269791844416
       },
       "stable_phases": [
         "B2_BCC",
         "CRNI2",
         "FCC_4SL#1",
-        "A1_FCC",
+        "FCC_4SL#1",
         "FCC_4SL#2",
         "FCC_4SL#2"
       ],
@@ -43803,34 +43851,35 @@
         "vertices": 6
       },
       "flags": [
+        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.2231394543426859,
-        "entropy": 0.0005989320819232979,
-        "gibbs": 0.044567854406949436
+        "enthalpy": 0.22230016500157035,
+        "entropy": 0.0005965521434028176,
+        "gibbs": 0.044438143414538445
       },
       "path": "calphad-sgte/CR/CR-NI--CrNi-92Lee-LB.json",
       "preferred": false,
-      "sha256": "385d37d402ad45b834c2b384231e1c9e13e81de5bbd523e531742ca633f6c3a6",
+      "sha256": "a1531d5fa4ff7393c179f5b99a92f94559c4b63cdebe182624bc0271d2f49985",
       "solution_signature": {
-        "bow_J_per_mol_atom": 10.318693626988193,
+        "bow_J_per_mol_atom": 10.318823941798883,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.027769484303523218
+        "span_x": 0.027769484303523106
       },
       "stable_phases": [
         "B2_BCC",
         "CRNI2",
-        "A1_FCC#1",
-        "A1_FCC#1",
-        "A1_FCC#2",
-        "A1_FCC#2"
+        "A1_FCC",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "CR-NI"
     },
@@ -44172,21 +44221,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 5.117352669367392,
-        "entropy": 0.001749621467187712,
-        "gibbs": 4.143357318997005
+        "enthalpy": 0.6248345416352095,
+        "entropy": 0.010909615859878041,
+        "gibbs": 3.252776021548925
       },
       "path": "calphad-sgte/CR/CR-PT.json",
       "preferred": true,
-      "sha256": "73c826c099ec558b2f53bb571db2653b0fd96209b5eb0c7c994df3aa647fc952",
+      "sha256": "3f65fc1f415baec66da7e3b7e68fa6507134e16c6cbe218caf6b20070008c684",
       "solution_signature": {
-        "bow_J_per_mol_atom": 425.95614180330085,
+        "bow_J_per_mol_atom": 423.2567433739132,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -22297.001407241747,
-            "delta_J": 1860.0881219886214,
+            "calphad_enthalpy_J": -22307.767953487564,
+            "delta_J": 1849.3215757428043,
             "dft_enthalpy_J": -24157.08952923037,
             "formula": "CrPt3",
             "theoretical": false,
@@ -44194,7 +44243,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.37427883898391234
+        "span_x": 0.37427883897906333
       },
       "stable_phases": [
         "BCC_A2",
@@ -49139,9 +49188,9 @@
       "assessment": "CuPr-96Zhu",
       "counts": {
         "above_hull": 0,
-        "entries": 6,
-        "intervals": 5,
-        "vertices": 6
+        "entries": 7,
+        "intervals": 6,
+        "vertices": 7
       },
       "flags": [
         "has_intermediate_phases"
@@ -49153,7 +49202,7 @@
       },
       "path": "calphad-sgte/CU/CU-PR.json",
       "preferred": true,
-      "sha256": "e54a64fff49077531f9806b48a38553811fe719bd4ba2068fc14dc958a73043b",
+      "sha256": "5f726a9e5b97d0d92db5bdfa84aa5e63a95361c1e9e5ca29efac7338c0cf98a4",
       "solution_signature": {
         "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
@@ -49168,6 +49217,7 @@
         "CU5PR_D2D",
         "CU4PR",
         "CU2PR",
+        "CUPR_B27",
         "DHCP"
       ],
       "system_id": "CU-PR"
@@ -49187,29 +49237,29 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 2.4007475323633116,
-        "entropy": 0.004504353186479015,
-        "gibbs": 1.0577746298149577
+        "enthalpy": 0.7138503016813047,
+        "entropy": 0.005591166987113816,
+        "gibbs": 2.5536964327748137
       },
       "path": "calphad-sgte/CU/CU-PT.json",
       "preferred": true,
-      "sha256": "d4595cbb2e56b6f285b51abe230449e08e1e6b401804c47430117455546b55de",
+      "sha256": "3ff292d9d698176bec333addbaaf6621c04cc98e708090df85fefb7da9c922fb",
       "solution_signature": {
-        "bow_J_per_mol_atom": 1305.2828795164169,
+        "bow_J_per_mol_atom": 1306.3793243070268,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -15819.623539398068,
-            "delta_J": -449.5342540151214,
+            "calphad_enthalpy_J": -15839.131861600406,
+            "delta_J": -469.04257621746,
             "dft_enthalpy_J": -15370.089285382946,
             "formula": "CuPt",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -4727.2769032090855,
-            "delta_J": -512.9835716851785,
+            "calphad_enthalpy_J": -4727.276899300027,
+            "delta_J": -512.9835677761203,
             "dft_enthalpy_J": -4214.293331523907,
             "formula": "CuPt7",
             "theoretical": false,
@@ -49217,19 +49267,19 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.3912174687312927
+        "span_x": 0.3912174687312989
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
         "FCC_4SL#1",
         "FCC_4SL#1",
-        "CUPT_L11",
-        "CUPT_L11",
         "FCC_4SL#2",
         "FCC_4SL#2",
+        "CUPT_L11",
+        "CUPT_L11",
         "FCC_4SL#3",
-        "FCC_4SL#3"
+        "FCC_4SL#3",
+        "FCC_4SL#4",
+        "FCC_4SL#4"
       ],
       "system_id": "CU-PT"
     },
@@ -56058,34 +56108,35 @@
       "assessment": "FeNb-23Pan",
       "counts": {
         "above_hull": 0,
-        "entries": 6,
-        "intervals": 5,
-        "vertices": 6
+        "entries": 7,
+        "intervals": 6,
+        "vertices": 7
       },
       "flags": [
         "has_intermediate_phases",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 8.645292102110735e-05,
-        "entropy": 0.00010249449650406861,
-        "gibbs": 0.03058285583028919
+        "enthalpy": 8.645318913366729e-05,
+        "entropy": 0.00010375577347798703,
+        "gibbs": 0.030959877447457984
       },
       "path": "calphad-sgte/FE/FE-NB--FeNb-23Pan.json",
       "preferred": false,
-      "sha256": "f37eb1b3ce154ee14cde095fda46d48b94acf4a69f55faad88236b9d9ff03933",
+      "sha256": "4276bb3863b5bef2249d3230059e99dbfbaa85652b9a2c5100c3f99366b921b3",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.06372648123300684,
+        "bow_J_per_mol_atom": 0.06372648070650344,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 9.937901909906621e-05
+        "span_x": 0.00010036911835759055
       },
       "stable_phases": [
         "BCC_A2#1",
         "C14_LAVES",
         "C14_LAVES",
+        "MU_D85",
         "MU_D85",
         "BCC_A2#2",
         "BCC_A2#2"
@@ -56328,26 +56379,27 @@
         "vertices": 6
       },
       "flags": [
-        "has_intermediate_phases",
+        "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.3891748615333199,
-        "entropy": 0.0008901751931347235,
-        "gibbs": 0.12376912770378112
+        "enthalpy": 0.03706948883518635,
+        "entropy": 0.0026452100528384648,
+        "gibbs": 0.8016721719559428
       },
       "path": "calphad-sgte/FE/FE-NI--FeNi-00Ans-2SL.json",
       "preferred": false,
-      "sha256": "10340d4352beccaf491ac59c0269dade5951e3a41f4bcda4cf11f0c1fe3245fd",
+      "sha256": "5c7adb04ab1a1094a764d7a5782f34990af5ea01cd67a8203e305559e05f1bee",
       "solution_signature": {
-        "bow_J_per_mol_atom": 21.333959612818944,
+        "bow_J_per_mol_atom": 21.525530661851008,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -13684.53851297089,
-            "delta_J": -5024.077334918908,
+            "calphad_enthalpy_J": -13685.45464350085,
+            "delta_J": -5024.993465448868,
             "dft_enthalpy_J": -8660.461178051983,
             "formula": "FeNi3",
             "theoretical": false,
@@ -56355,15 +56407,15 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.003070390837052966
+        "span_x": 0.0030703908370528473
       },
       "stable_phases": [
         "BCC_A2",
         "BCC_A2",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC",
-        "A1_FCC"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "FE-NI"
     },
@@ -56507,33 +56559,32 @@
       "assessment": "FeNi-10Cac",
       "counts": {
         "above_hull": 0,
-        "entries": 7,
-        "intervals": 6,
-        "vertices": 7
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 4.924643430922515,
-        "entropy": 0.008015520126040343,
-        "gibbs": 2.5348161053434524
+        "enthalpy": 1.0772893103148817,
+        "entropy": 0.01290474441292222,
+        "gibbs": 4.110164594118032
       },
       "path": "calphad-sgte/FE/FE-NI--FeNi-10Cac.json",
       "preferred": false,
-      "sha256": "6a8a95d13bb8688137004adc632a375cf9969d41eff4257950576ce73162d52b",
+      "sha256": "3cb6ba6ca9406de647caabca07026fb7f46e81f6f8fe7335ef5ad07755f344df",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2677.435627888295,
+        "bow_J_per_mol_atom": 2831.785378382756,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -9232.666096438974,
-            "delta_J": -572.2049183869913,
+            "calphad_enthalpy_J": -9866.280595141605,
+            "delta_J": -1205.8194170896222,
             "dft_enthalpy_J": -8660.461178051983,
             "formula": "FeNi3",
             "theoretical": false,
@@ -56541,16 +56592,15 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.36826156479097966
+        "span_x": 0.3446531952846663
       },
       "stable_phases": [
-        "B2_BCC",
-        "B2_BCC",
-        "BCC_A2",
+        "BCC_4SL",
+        "BCC_4SL",
         "FCC_4SL#1",
         "FCC_4SL#1",
         "FCC_4SL#2",
-        "A1_FCC"
+        "FCC_4SL#2"
       ],
       "system_id": "FE-NI"
     },
@@ -56603,9 +56653,9 @@
       "assessment": "FeNi-19Ohn",
       "counts": {
         "above_hull": 0,
-        "entries": 6,
-        "intervals": 5,
-        "vertices": 6
+        "entries": 8,
+        "intervals": 7,
+        "vertices": 8
       },
       "flags": [
         "miscibility_gap",
@@ -56614,21 +56664,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.852901000145721,
-        "entropy": 0.011105790524913672,
-        "gibbs": 0.9825278024345607
+        "enthalpy": 8.84129992123053,
+        "entropy": 0.022557060447002897,
+        "gibbs": 1.2590849271300613
       },
       "path": "calphad-sgte/FE/FE-NI--FeNi-19Ohn.json",
       "preferred": false,
-      "sha256": "0e94dc5b067867389039f6e05f3e50c00c572b96a62b76f8d76aef411cb8d3ad",
+      "sha256": "8f0399e6013bb4d9a5bc71a4615bc1c109c7d1c429e1b0ce315eb1640d280dc6",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2464.7109677880935,
+        "bow_J_per_mol_atom": 1303.876994377806,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -7413.5037677204255,
-            "delta_J": 1246.9574103315572,
+            "calphad_enthalpy_J": -8806.337644081004,
+            "delta_J": -145.87646602902169,
             "dft_enthalpy_J": -8660.461178051983,
             "formula": "FeNi3",
             "theoretical": false,
@@ -56636,7 +56686,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.44907148121628315
+        "span_x": 0.3560622121089513
       },
       "stable_phases": [
         "BCC_A2",
@@ -56644,7 +56694,9 @@
         "FCC_4SL#1",
         "FCC_4SL#1",
         "FCC_4SL#2",
-        "FCC_4SL#2"
+        "FCC_4SL#2",
+        "FCC_4SL#3",
+        "FCC_4SL#3"
       ],
       "system_id": "FE-NI"
     },
@@ -56706,21 +56758,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 2.3204972831517807,
-        "entropy": 0.004587085866722518,
-        "gibbs": 0.9528576319862623
+        "enthalpy": 0.0888139477083314,
+        "entropy": 0.0017352983988718762,
+        "gibbs": 0.5196492659342766
       },
       "path": "calphad-sgte/FE/FE-NI--FeNi-23Wit.json",
       "preferred": false,
-      "sha256": "320b6531f0b01a66150750b65d08a00552c87318467e441346c72c468265ce1f",
+      "sha256": "360a4d085c6013c8b032d890e43e53159f880895b32c28f663ece3f0465888b5",
       "solution_signature": {
-        "bow_J_per_mol_atom": 56.079750153194254,
+        "bow_J_per_mol_atom": 56.079750153159694,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -12720.655589762246,
-            "delta_J": -4060.194411710263,
+            "calphad_enthalpy_J": -12737.400723173472,
+            "delta_J": -4076.9395451214896,
             "dft_enthalpy_J": -8660.461178051983,
             "formula": "FeNi3",
             "theoretical": false,
@@ -56728,7 +56780,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.0673692715556165
+        "span_x": 0.06736927155561707
       },
       "stable_phases": [
         "BCC_A2",
@@ -56749,26 +56801,27 @@
         "vertices": 6
       },
       "flags": [
-        "has_intermediate_phases",
+        "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.25579601716708567,
-        "entropy": 0.0005722026081773635,
-        "gibbs": 0.8483882730652113
+        "enthalpy": 0.0033109014893852873,
+        "entropy": 0.002714783959788747,
+        "gibbs": 0.8109767156765884
       },
       "path": "calphad-sgte/FE/FE-NI--FeNi-23Zha.json",
       "preferred": false,
-      "sha256": "89e727abb23c0ff00b835102fd99c7056c6b193322f35514d78ca1e231141d75",
+      "sha256": "6d63eccbf99bed154e60e2959cdcdcd91f4686f29e3a15c6c653db8a365907f0",
       "solution_signature": {
-        "bow_J_per_mol_atom": 18.38390402456571,
+        "bow_J_per_mol_atom": 18.712592607336774,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -15540.792613432952,
-            "delta_J": -6880.331435380969,
+            "calphad_enthalpy_J": -15541.576829995445,
+            "delta_J": -6881.115651943463,
             "dft_enthalpy_J": -8660.461178051983,
             "formula": "FeNi3",
             "theoretical": false,
@@ -56776,15 +56829,15 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.004165136625054814
+        "span_x": 0.004165136625054931
       },
       "stable_phases": [
         "BCC_A2",
         "BCC_A2",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC",
-        "A1_FCC"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "FE-NI"
     },
@@ -56842,26 +56895,27 @@
         "vertices": 6
       },
       "flags": [
-        "has_intermediate_phases",
+        "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.7254217309782689,
-        "entropy": 0.0016111153510856013,
-        "gibbs": 0.24506768904939236
+        "enthalpy": 0.08431658199879166,
+        "entropy": 0.0021333602299318244,
+        "gibbs": 0.6549214533788472
       },
       "path": "calphad-sgte/FE/FE-NI--FeNi-95Ans.json",
       "preferred": false,
-      "sha256": "82fd932a41eb5b41df7fdf2ad6c407a860e34d9e0961139f3eccd18fbff18972",
+      "sha256": "f904d5bc0816d719e856cec15757afde4131394dd36d45e485b12087e78925fa",
       "solution_signature": {
-        "bow_J_per_mol_atom": 31.81809798656832,
+        "bow_J_per_mol_atom": 32.15431179928419,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -13194.248456366666,
-            "delta_J": -4533.787278314683,
+            "calphad_enthalpy_J": -13195.35836406893,
+            "delta_J": -4534.897186016948,
             "dft_enthalpy_J": -8660.461178051983,
             "formula": "FeNi3",
             "theoretical": false,
@@ -56869,15 +56923,15 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.004425053253406825
+        "span_x": 0.004425053253407035
       },
       "stable_phases": [
         "BCC_A2",
         "BCC_A2",
-        "L12_FCC",
-        "L12_FCC",
-        "A1_FCC",
-        "A1_FCC"
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2"
       ],
       "system_id": "FE-NI"
     },
@@ -57473,21 +57527,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 72.87373390049106,
-        "entropy": 0.09817292825055368,
-        "gibbs": 43.60347534259199
+        "enthalpy": 0.5511188216141818,
+        "entropy": 0.009299168942796143,
+        "gibbs": 2.7731422286087763
       },
       "path": "calphad-sgte/FE/FE-PD.json",
       "preferred": true,
-      "sha256": "543d2c2978353026f00059559aeb8b9043039a41964a64f84c5e56d2f3d1d454",
+      "sha256": "87dad5f27e00c39d576886c167daf29c6bea54b206985dc7256d485332ea1430",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2767.2390095066403,
+        "bow_J_per_mol_atom": 2812.8355307034,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -21913.361366053363,
-            "delta_J": -11468.695356144955,
+            "calphad_enthalpy_J": -22010.2397005961,
+            "delta_J": -11565.573690687692,
             "dft_enthalpy_J": -10444.666009908407,
             "formula": "FePd3",
             "theoretical": false,
@@ -57495,7 +57549,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.2044233347497092
+        "span_x": 0.2044233347497112
       },
       "stable_phases": [
         "BCC_A2",
@@ -57585,36 +57639,35 @@
         "vertices": 10
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 29.79739078390412,
-        "entropy": 0.02077847931213128,
-        "gibbs": 10.922351436289318
+        "enthalpy": 1.3391408652969403,
+        "entropy": 0.012174656118897786,
+        "gibbs": 3.6291107413271675
       },
       "path": "calphad-sgte/FE/FE-PT.json",
       "preferred": true,
-      "sha256": "fde2ec5b906eac11eae3d2084d5a56a43813c6d566448c92933f2597e9ab60d8",
+      "sha256": "5be426c516336043cd97d1d9c555474e2416672cdb153b4dee63d61dfa6c4655",
       "solution_signature": {
-        "bow_J_per_mol_atom": 16715.794184427643,
+        "bow_J_per_mol_atom": 16715.823095827393,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -69816.59249147159,
-            "delta_J": -47432.39199434657,
+            "calphad_enthalpy_J": -69892.60318338695,
+            "delta_J": -47508.402686261936,
             "dft_enthalpy_J": -22384.200497125017,
             "formula": "FePt",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -53200.18017927476,
-            "delta_J": -36442.06038362675,
+            "calphad_enthalpy_J": -53263.245287625854,
+            "delta_J": -36505.125491977844,
             "dft_enthalpy_J": -16758.11979564801,
             "formula": "FePt3",
             "theoretical": false,
@@ -57622,7 +57675,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.7628538266222735
+        "span_x": 0.7628538266221754
       },
       "stable_phases": [
         "BCC_A2",
@@ -57633,7 +57686,7 @@
         "FCC_4SL#2",
         "FCC_4SL#3",
         "FCC_4SL#3",
-        "A1_FCC",
+        "FCC_4SL#4",
         "FCC_4SL#4"
       ],
       "system_id": "FE-PT"
@@ -57647,36 +57700,35 @@
         "vertices": 10
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 29.322563987618196,
-        "entropy": 0.023122978042231068,
-        "gibbs": 11.117175471648807
+        "enthalpy": 1.3449624844215577,
+        "entropy": 0.011888992097752293,
+        "gibbs": 3.540617689533974
       },
       "path": "calphad-sgte/FE/FE-PT--FePt-01Fre-orig.json",
       "preferred": false,
-      "sha256": "66531826b5438ba5f194aecc0fa911f86a22f2d9de45baf3a5dcecf8bab6a113",
+      "sha256": "5a1ea48b5bc696c95add76ff4ae8964eeb3e60f8533631ce23229f23c4b3c108",
       "solution_signature": {
-        "bow_J_per_mol_atom": 16446.796873278792,
+        "bow_J_per_mol_atom": 16446.758700237886,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -69932.24556896211,
-            "delta_J": -47548.0450718371,
+            "calphad_enthalpy_J": -70013.47777365017,
+            "delta_J": -47629.27727652516,
             "dft_enthalpy_J": -22384.200497125017,
             "formula": "FePt",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -53705.76921100959,
-            "delta_J": -36947.64941536158,
+            "calphad_enthalpy_J": -53772.362512073945,
+            "delta_J": -37014.242716425935,
             "dft_enthalpy_J": -16758.11979564801,
             "formula": "FePt3",
             "theoretical": false,
@@ -57684,7 +57736,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.7624835919268739
+        "span_x": 0.7624835919274053
       },
       "stable_phases": [
         "BCC_A2",
@@ -57695,7 +57747,7 @@
         "FCC_4SL#2",
         "FCC_4SL#3",
         "FCC_4SL#3",
-        "A1_FCC",
+        "FCC_4SL#4",
         "FCC_4SL#4"
       ],
       "system_id": "FE-PT"
@@ -57782,50 +57834,41 @@
         "vertices": 6
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.3001937470564826,
-        "entropy": 0.0019065711388916995,
-        "gibbs": 0.6918963039461232
+        "enthalpy": 0.6905724665307389,
+        "entropy": 0.0016494849670962708,
+        "gibbs": 0.4914522688050056
       },
       "path": "calphad-sgte/FE/FE-RH.json",
       "preferred": true,
-      "sha256": "53fa761dcfdbbb3cf0b5a64510e07a02ce6d767287450b82c7a279504b3579c7",
+      "sha256": "9fdb7335c44128d64b38327b75c6190072c2cd9653c5879546bb2894ed2bc760",
       "solution_signature": {
-        "bow_J_per_mol_atom": 379.95188958309336,
+        "bow_J_per_mol_atom": 589.6003282176143,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -10159.358679534294,
-            "delta_J": -8016.857014130357,
-            "dft_enthalpy_J": -2142.5016654039377,
-            "formula": "Fe3Rh",
-            "theoretical": true,
-            "x": 0.25
-          },
-          {
-            "calphad_enthalpy_J": -19476.621127667568,
-            "delta_J": -15245.757163992035,
+            "calphad_enthalpy_J": -17941.421724540392,
+            "delta_J": -13710.55776086486,
             "dft_enthalpy_J": -4230.863963675532,
             "formula": "FeRh",
             "theoretical": false,
             "x": 0.5
           }
         ],
-        "n_theoretical_proxies": 1,
-        "span_x": 0.5185111953644231
+        "n_theoretical_proxies": 0,
+        "span_x": 0.524855632457496
       },
       "stable_phases": [
-        "A2_BCC",
-        "A2_BCC",
-        "B2_BCC",
-        "B2_BCC",
+        "B2_BCC#1",
+        "B2_BCC#1",
+        "B2_BCC#2",
+        "B2_BCC#2",
         "FCC_A1",
         "FCC_A1"
       ],
@@ -58293,21 +58336,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.1908349909435856,
-        "entropy": 0.0033617964859147254,
-        "gibbs": 0.18660474062016874
+        "enthalpy": 0.43848253707619733,
+        "entropy": 0.0006708759459919111,
+        "gibbs": 0.22759096349363972
       },
       "path": "calphad-sgte/FE/FE-SI.json",
       "preferred": true,
-      "sha256": "4c4e4d317168791352160cc02d12448d028cff183172cafdb2a22f844bc3f3f0",
+      "sha256": "7e4648baafeb1c0cbff2431ac171365f8ddc7b62023c66a69e48709cc4b12d5a",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2414.190159963193,
+        "bow_J_per_mol_atom": 2188.5038209813356,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -35940.337514310886,
-            "delta_J": 9984.68972058747,
+            "calphad_enthalpy_J": -35940.337514626764,
+            "delta_J": 9984.689720271592,
             "dft_enthalpy_J": -45925.027234898356,
             "formula": "FeSi",
             "theoretical": false,
@@ -58315,7 +58358,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.23861607581990943
+        "span_x": 0.22163021691700466
       },
       "stable_phases": [
         "B2_BCC",
@@ -58935,9 +58978,9 @@
       "assessment": "FeTi-09Key",
       "counts": {
         "above_hull": 0,
-        "entries": 5,
-        "intervals": 4,
-        "vertices": 5
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
         "has_intermediate_phases",
@@ -58945,25 +58988,35 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0004191309392671816,
-        "entropy": 2.4535526107371714e-06,
-        "gibbs": 0.0011506576582961253
+        "enthalpy": 0.0004190711742091263,
+        "entropy": 6.071149802444609e-06,
+        "gibbs": 0.0018115435814252123
       },
       "path": "calphad-sgte/FE/FE-TI--FeTi-09Key.json",
       "preferred": false,
-      "sha256": "c2056a69bc69f53a8414ca3bdb0e050eab07f62364a7ab3fbac2796de599de36",
+      "sha256": "286eaa671cdeb59f2d024ef6898f1aa51b48dcc2bbfb4f95770a9b4597f4ecdb",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.006063377158281119,
+        "bow_J_per_mol_atom": 0.006063524410737736,
         "dft_available": true,
-        "dft_flat_over_solution": true,
-        "dft_vertices_in_solution_spans": [],
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -24588.52280309917,
+            "delta_J": 16015.414146569019,
+            "dft_enthalpy_J": -40603.93694966819,
+            "formula": "TiFe",
+            "theoretical": false,
+            "x": 0.5
+          }
+        ],
         "n_theoretical_proxies": 0,
-        "span_x": 7.961946020307054e-06
+        "span_x": 9.127670936391298e-06
       },
       "stable_phases": [
         "B2_BCC#1",
         "B2_BCC#1",
         "C14_LAVES",
+        "B2_BCC#2",
         "B2_BCC#2",
         "HCP_A3"
       ],
@@ -59076,9 +59129,9 @@
       "assessment": "FeTi-12Guo",
       "counts": {
         "above_hull": 0,
-        "entries": 5,
-        "intervals": 4,
-        "vertices": 5
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
         "has_intermediate_phases",
@@ -59086,25 +59139,35 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0002987556500728128,
-        "entropy": 2.4940620869323303e-06,
-        "gibbs": 0.0010423602445347232
+        "enthalpy": 0.00029934717586914406,
+        "entropy": 1.4022731500418217e-05,
+        "gibbs": 0.004178801736998139
       },
       "path": "calphad-sgte/FE/FE-TI--FeTi-12Guo.json",
       "preferred": false,
-      "sha256": "fae6dd9a33f346121ed7d13a8bd40f03144df653f556f66fdb651fb3db7d3e9e",
+      "sha256": "f7845995d176fbedd1011a2f2ae668867a9b4750fb38f4e5fc886356986561fe",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.0006834809435550399,
+        "bow_J_per_mol_atom": 0.007473311652574921,
         "dft_available": true,
-        "dft_flat_over_solution": true,
-        "dft_vertices_in_solution_spans": [],
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -22117.645776259276,
+            "delta_J": 18486.291173408914,
+            "dft_enthalpy_J": -40603.93694966819,
+            "formula": "TiFe",
+            "theoretical": false,
+            "x": 0.5
+          }
+        ],
         "n_theoretical_proxies": 0,
-        "span_x": 1.8417204658955282e-06
+        "span_x": 5.455918709994815e-06
       },
       "stable_phases": [
         "B2_BCC#1",
         "B2_BCC#1",
         "C14_LAVES",
+        "B2_BCC#2",
         "B2_BCC#2",
         "HCP_A3"
       ],
@@ -59171,9 +59234,9 @@
       "assessment": "FeTi-21San",
       "counts": {
         "above_hull": 0,
-        "entries": 5,
-        "intervals": 4,
-        "vertices": 5
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
         "has_intermediate_phases",
@@ -59181,25 +59244,35 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.00041975379031686244,
-        "entropy": 2.4572224983165913e-06,
-        "gibbs": 0.0011523746380770333
+        "enthalpy": 0.0004197696461105682,
+        "entropy": 6.11603191202903e-06,
+        "gibbs": 0.0018240236495330464
       },
       "path": "calphad-sgte/FE/FE-TI--FeTi-21San.json",
       "preferred": false,
-      "sha256": "789088f403d797d934a0e8353e89d8cdde653754d565c03660442ffc320db9eb",
+      "sha256": "a9c2b8ec5f2de561c1e9d525b6d46529e6f9888f97eb4bb4660ad6eadfb0849c",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.004693803790597334,
+        "bow_J_per_mol_atom": 0.004693779034087964,
         "dft_available": true,
-        "dft_flat_over_solution": true,
-        "dft_vertices_in_solution_spans": [],
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -24575.272780695144,
+            "delta_J": 16028.664168973046,
+            "dft_enthalpy_J": -40603.93694966819,
+            "formula": "TiFe",
+            "theoretical": false,
+            "x": 0.5
+          }
+        ],
         "n_theoretical_proxies": 0,
-        "span_x": 6.461413734640449e-06
+        "span_x": 7.639233645739724e-06
       },
       "stable_phases": [
         "B2_BCC#1",
         "B2_BCC#1",
         "C14_LAVES",
+        "B2_BCC#2",
         "B2_BCC#2",
         "HCP_A3"
       ],
@@ -59219,20 +59292,20 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0003596628086325569,
-        "entropy": 2.4530348896356392e-06,
-        "gibbs": 0.0010910351942709645
+        "enthalpy": 0.00035947073232437884,
+        "entropy": 2.452091799651747e-06,
+        "gibbs": 0.0010905619301888048
       },
       "path": "calphad-sgte/FE/FE-TI--FeTi-21Zha.json",
       "preferred": false,
-      "sha256": "80a8e5da64f7e2866304260b6d43e0f5866fcdee151e41a2628e9857259c3520",
+      "sha256": "151166115fe5423d381c177ef64b0bd43de0315b8f14b32d88d406b8c4ece43e",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.001810370759993768,
+        "bow_J_per_mol_atom": 0.0018108925156480743,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 3.2162141206482133e-06
+        "span_x": 3.216214120516356e-06
       },
       "stable_phases": [
         "B2_BCC#1",
@@ -59448,34 +59521,44 @@
       "assessment": "FeTi-98Har-LB",
       "counts": {
         "above_hull": 0,
-        "entries": 5,
-        "intervals": 4,
-        "vertices": 5
+        "entries": 6,
+        "intervals": 5,
+        "vertices": 6
       },
       "flags": [
         "has_intermediate_phases",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0004189226975038485,
-        "entropy": 2.453047923684646e-06,
-        "gibbs": 0.001150298911000991
+        "enthalpy": 0.003900361276464537,
+        "entropy": 2.4542690467435434e-06,
+        "gibbs": 0.003643171330622863
       },
       "path": "calphad-sgte/FE/FE-TI--FeTi-98Har-LB.json",
       "preferred": false,
-      "sha256": "6bc4d6ff5c716ff929af846e051c440336d6a46d451189f2406beab01785f228",
+      "sha256": "4a23d57408319b5440b0cf40781f66a252e6012b8990bccee8f246ad83277cb0",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.006063763595832383,
+        "bow_J_per_mol_atom": 0.00606323003041942,
         "dft_available": true,
-        "dft_flat_over_solution": true,
-        "dft_vertices_in_solution_spans": [],
+        "dft_flat_over_solution": false,
+        "dft_vertices_in_solution_spans": [
+          {
+            "calphad_enthalpy_J": -24588.522885560044,
+            "delta_J": 16015.414064108147,
+            "dft_enthalpy_J": -40603.93694966819,
+            "formula": "TiFe",
+            "theoretical": false,
+            "x": 0.5
+          }
+        ],
         "n_theoretical_proxies": 0,
-        "span_x": 7.961947859380837e-06
+        "span_x": 9.467489514958556e-06
       },
       "stable_phases": [
         "B2_BCC#1",
         "B2_BCC#1",
         "C14_LAVES",
+        "B2_BCC#2",
         "B2_BCC#2",
         "HCP_A3"
       ],
@@ -61990,27 +62073,27 @@
         "vertices": 12
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.7577812171539335,
-        "entropy": 0.002451886875862286,
-        "gibbs": 0.7310300753597403
+        "enthalpy": 0.1850459813431371,
+        "entropy": 0.00245184514168173,
+        "gibbs": 0.7310831771610538
       },
       "path": "calphad-sgte/GA/GA-NI.json",
       "preferred": true,
-      "sha256": "9263fcb0fa86f27e52ae28abe59c60d7a0dbc39312bb288f352e837f2545c8b0",
+      "sha256": "54dd636434962d1dbf05c4acb386a8b464c864117c28d59545865f32326c4dd1",
       "solution_signature": {
-        "bow_J_per_mol_atom": 224.15998807997858,
+        "bow_J_per_mol_atom": 224.2582114011566,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -28293.893632833388,
-            "delta_J": -225.68511326333464,
+            "calphad_enthalpy_J": -28293.89467375542,
+            "delta_J": -225.68615418536865,
             "dft_enthalpy_J": -28068.208519570053,
             "formula": "GaNi3",
             "theoretical": false,
@@ -62018,7 +62101,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.07611782802190514
+        "span_x": 0.07613864905391243
       },
       "stable_phases": [
         "ORTHORHOMBIC_A11",
@@ -62031,7 +62114,7 @@
         "GA3NI5",
         "L12_FCC#1",
         "L12_FCC#1",
-        "A1_FCC",
+        "L12_FCC#2",
         "L12_FCC#2"
       ],
       "system_id": "GA-NI"
@@ -63143,21 +63226,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 9.104270042691496,
-        "entropy": 0.01028181737015288,
-        "gibbs": 6.038746193771658
+        "enthalpy": 0.4762233816909429,
+        "entropy": 0.008492870689160159,
+        "gibbs": 2.5467737652361393
       },
       "path": "calphad-sgte/GA/GA-V.json",
       "preferred": true,
-      "sha256": "53e1aef4bb7988e9293b7beaf28fab6a47724c69f59b1667b8cd718f8cdf7cff",
+      "sha256": "cca6085cd0317c0fb81d71efe2af8baf84d6551c1f0d2ac6317393964f22abeb",
       "solution_signature": {
-        "bow_J_per_mol_atom": 860.1617667338469,
+        "bow_J_per_mol_atom": 857.7009149316909,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -18233.06482774201,
-            "delta_J": -1434.7875353490053,
+            "calphad_enthalpy_J": -18247.242129554837,
+            "delta_J": -1448.9648371618314,
             "dft_enthalpy_J": -16798.277292393006,
             "formula": "V3Ga",
             "theoretical": false,
@@ -63165,7 +63248,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.12938769986617893
+        "span_x": 0.1293876998661787
       },
       "stable_phases": [
         "ORTHORHOMBIC_A11",
@@ -63611,21 +63694,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.7525244081152778,
-        "entropy": 0.001891571159061911,
-        "gibbs": 0.5639719410737598
+        "enthalpy": 0.20320610459020827,
+        "entropy": 0.002023804908715121,
+        "gibbs": 0.60464190024868
       },
       "path": "calphad-sgte/GD/GD-MG--GdMg-20Wu.json",
       "preferred": false,
-      "sha256": "bcf38e8f5aa03aebe5065b82b6a4097c9a110f3896714c32747e431612a60e1b",
+      "sha256": "3c5127ff11e509b1eda07ec4672a1fb45104baecbfd2dd3b2131b3f921f32d15",
       "solution_signature": {
-        "bow_J_per_mol_atom": 18.316093035653466,
+        "bow_J_per_mol_atom": 18.33722985035638,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -19897.22245443361,
-            "delta_J": -11874.099720753518,
+            "calphad_enthalpy_J": -19899.42392101975,
+            "delta_J": -11876.301187339657,
             "dft_enthalpy_J": -8023.122733680091,
             "formula": "GdMg3",
             "theoretical": false,
@@ -63633,11 +63716,11 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.024616110260264716
+        "span_x": 0.024616110325236543
       },
       "stable_phases": [
-        "D019#1",
-        "D019#1",
+        "GDMG7#1",
+        "GDMG7#1",
         "B2_BCC",
         "B2_BCC",
         "C15_LAVES",
@@ -63646,8 +63729,8 @@
         "GDMG3_D03",
         "GDMG5",
         "GDMG5",
-        "D019#2",
-        "D019#2"
+        "GDMG7#2",
+        "GDMG7#2"
       ],
       "system_id": "GD-MG"
     },
@@ -66688,37 +66771,37 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.945583169181191,
-        "entropy": 0.0026460669784285074,
-        "gibbs": 1.5322039226302877
+        "enthalpy": 0.6778561188257299,
+        "entropy": 0.00264606748025642,
+        "gibbs": 0.789947040095285
       },
       "path": "calphad-sgte/H/H-LA.json",
       "preferred": true,
-      "sha256": "242cf72d24669db86b9864eb4798fe2886645f6a63ac81eb53b78c198e743934",
+      "sha256": "a5ef741007be1319f5f619633f4c93a3b16527ef13179456ff3205991f1cf970",
       "solution_signature": {
-        "bow_J_per_mol_atom": 802.9833274158518,
+        "bow_J_per_mol_atom": 802.9930849445373,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -61642.15467186922,
-            "delta_J": 8946.235602349181,
+            "calphad_enthalpy_J": -61642.28683949765,
+            "delta_J": 8946.103434720753,
             "dft_enthalpy_J": -70588.3902742184,
             "formula": "La2H5",
             "theoretical": true,
             "x": 0.2857142857142857
           },
           {
-            "calphad_enthalpy_J": -62838.519819662935,
-            "delta_J": 8545.912047318037,
+            "calphad_enthalpy_J": -62839.03253247167,
+            "delta_J": 8545.399334509304,
             "dft_enthalpy_J": -71384.43186698097,
             "formula": "La4H9",
             "theoretical": true,
             "x": 0.3076923076923077
           },
           {
-            "calphad_enthalpy_J": -64037.80480702458,
-            "delta_J": 7799.9563668108385,
+            "calphad_enthalpy_J": -64060.10248529698,
+            "delta_J": 7777.658688538439,
             "dft_enthalpy_J": -71837.76117383542,
             "formula": "LaH2",
             "theoretical": false,
@@ -66726,7 +66809,7 @@
           }
         ],
         "n_theoretical_proxies": 2,
-        "span_x": 0.08345829639015784
+        "span_x": 0.08345829639015778
       },
       "stable_phases": [
         "GAS",
@@ -67418,21 +67501,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 10.051156103108951,
-        "entropy": 0.023983876686735073,
-        "gibbs": 2.9003632689564256
+        "enthalpy": 7.138462356080709,
+        "entropy": 0.00319710356104963,
+        "gibbs": 6.506872209283756
       },
       "path": "calphad-sgte/H/H-SM.json",
       "preferred": true,
-      "sha256": "c923aa141ddd6a1e9502bb194cc17aaecba65bc4e5af5f01dabe55a1b500beaa",
+      "sha256": "7cc9200095caea4f1edad56e924d9b979791bd29d7af9356e80bd7fb04e491e7",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2418.0229144088225,
+        "bow_J_per_mol_atom": 2417.6278085407757,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -64971.5388695375,
-            "delta_J": 9091.417527639846,
+            "calphad_enthalpy_J": -64995.05712400073,
+            "delta_J": 9067.89927317662,
             "dft_enthalpy_J": -74062.95639717735,
             "formula": "SmH2",
             "theoretical": false,
@@ -67440,7 +67523,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.09115213019330404
+        "span_x": 0.09115213019329665
       },
       "stable_phases": [
         "H2GAS",
@@ -68254,21 +68337,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.5099578008812387,
-        "entropy": 0.0026115427779878075,
-        "gibbs": 1.250826345931273
+        "enthalpy": 0.32796582381706685,
+        "entropy": 0.002611542778094389,
+        "gibbs": 0.8673464252933627
       },
       "path": "calphad-sgte/HF/HF-N.json",
       "preferred": true,
-      "sha256": "4d6b2f6abfba200078fe07a3abba8a37f6d5636d926d87e8db9ce4c851d73c62",
+      "sha256": "4936983d64e05a51f35b11292120b432d93e5b684801daefdbc9127e6178a0be",
       "solution_signature": {
-        "bow_J_per_mol_atom": 6250.917725749576,
+        "bow_J_per_mol_atom": 6250.9177257492265,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -189339.60210140215,
-            "delta_J": -3264.358365476626,
+            "calphad_enthalpy_J": -189355.30880556477,
+            "delta_J": -3280.0650696392404,
             "dft_enthalpy_J": -186075.24373592553,
             "formula": "HfN",
             "theoretical": false,
@@ -68276,7 +68359,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.33513129334215624
+        "span_x": 0.3351312933421561
       },
       "stable_phases": [
         "HCP_A3",
@@ -71635,21 +71718,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 20.42004720732075,
-        "entropy": 0.016150679983955918,
-        "gibbs": 15.604721970110404
+        "enthalpy": 0.0023953206109581515,
+        "entropy": 0.015060924026283118,
+        "gibbs": 4.490483838872024
       },
       "path": "calphad-sgte/IR/IR-MO.json",
       "preferred": true,
-      "sha256": "2198eabe32db075d6d6b96f94f4d674046afaaca6df3a48a8112af51e8ad10be",
+      "sha256": "8bdaa487be00eff6020c7c5d99adf22bd6cfbc3c8009466340696d36d0f86ac2",
       "solution_signature": {
-        "bow_J_per_mol_atom": 3988.3166823586253,
+        "bow_J_per_mol_atom": 3992.8635026684024,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -30511.042167700132,
-            "delta_J": 2441.9510306123084,
+            "calphad_enthalpy_J": -30565.27487478647,
+            "delta_J": 2387.718323525969,
             "dft_enthalpy_J": -32952.99319831244,
             "formula": "MoIr3",
             "theoretical": false,
@@ -71657,7 +71740,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.2392930560237217
+        "span_x": 0.23929305602372153
       },
       "stable_phases": [
         "FCC_A1",
@@ -74791,39 +74874,40 @@
         "vertices": 12
       },
       "flags": [
+        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.8350478226384439,
-        "entropy": 0.003337405932651194,
-        "gibbs": 0.5251022068805469
+        "enthalpy": 0.16465925051670638,
+        "entropy": 0.0016471699444764454,
+        "gibbs": 0.5249305075867596
       },
       "path": "calphad-sgte/LI/LI-ZN--LiZn-08Lia.json",
       "preferred": false,
-      "sha256": "9117152a5cf96574ec76e3a57d7214a05febb13388c6eecbdd2e5256861320a9",
+      "sha256": "f68618f8c7ac30968be2ef38d6f8feb222d3780d29b2a0138e5b424991c595c6",
       "solution_signature": {
-        "bow_J_per_mol_atom": 43.65756067252187,
+        "bow_J_per_mol_atom": 43.65734592885747,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.058060274411975046
+        "span_x": 0.05806027441197637
       },
       "stable_phases": [
-        "A2_BCC",
-        "A2_BCC",
-        "LIZN_B32",
-        "LIZN_B32",
+        "LIZN_B32#1",
+        "LIZN_B32#1",
+        "LIZN_B32#2",
+        "LIZN_B32#2",
         "LI2ZN3_ALPHA",
         "LI2ZN3_ALPHA",
         "LIZN2",
         "LI2ZN5_ALPHA",
         "LIZN4_ALPHA",
         "LIZN4_ALPHA",
-        "A3_HCP",
-        "A3_HCP"
+        "LIZN4_BETA",
+        "LIZN4_BETA"
       ],
       "system_id": "LI-ZN"
     },
@@ -74883,25 +74967,26 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.16274398210953223,
-        "entropy": 0.003265724880835208,
-        "gibbs": 0.3934371538434789
+        "enthalpy": 0.7044992020819336,
+        "entropy": 0.0021223245269244018,
+        "gibbs": 0.3934371537579864
       },
       "path": "calphad-sgte/LI/LI-ZN.json",
       "preferred": true,
-      "sha256": "a3b89fde5adcc78c6a0df8d968ab8b0f0d264abe7edb03e6865fd24cf56a8b8e",
+      "sha256": "46956a275fa3bfd409f3d1c3a6d833f91447b48ba3860c1decc013feb1a814d2",
       "solution_signature": {
-        "bow_J_per_mol_atom": 172.7404204211507,
+        "bow_J_per_mol_atom": 172.74042042105611,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -17168.55072421698,
-            "delta_J": 3930.906730272938,
+            "calphad_enthalpy_J": -17169.90670318568,
+            "delta_J": 3929.5507513042394,
             "dft_enthalpy_J": -21099.45745448992,
             "formula": "LiZn",
             "theoretical": false,
@@ -74909,13 +74994,13 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.07371064626901547
+        "span_x": 0.07371064626901516
       },
       "stable_phases": [
-        "A2_BCC",
-        "A2_BCC",
-        "LIZN_B32",
-        "LIZN_B32",
+        "LIZN_B32#1",
+        "LIZN_B32#1",
+        "LIZN_B32#2",
+        "LIZN_B32#2",
         "LI2ZN3_ALPHA",
         "LI2ZN3_ALPHA",
         "LIZN2",
@@ -77529,21 +77614,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.8316876775170385,
-        "entropy": 0.0015158611245507103,
-        "gibbs": 0.39373389216780197
+        "enthalpy": 0.004768002831042395,
+        "entropy": 0.0013206232562890108,
+        "gibbs": 0.39374393772504845
       },
       "path": "calphad-sgte/MG/MG-Y.json",
       "preferred": true,
-      "sha256": "080b6716b8b14b474f1fa70af9fc7d96b937173fd6b1d49efeda971c29960bc0",
+      "sha256": "c657fb6dcca3c6e6045abf1ab8539f3610757025d588af0f437a649b1b5ff42d",
       "solution_signature": {
-        "bow_J_per_mol_atom": 9.531899421412163,
+        "bow_J_per_mol_atom": 9.531899949088256,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -15541.058990553744,
-            "delta_J": -4852.157408125526,
+            "calphad_enthalpy_J": -15541.091526151049,
+            "delta_J": -4852.189943722831,
             "dft_enthalpy_J": -10688.901582428218,
             "formula": "YMg",
             "theoretical": false,
@@ -77551,19 +77636,19 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.023508598879129733
+        "span_x": 0.023508599266596472
       },
       "stable_phases": [
-        "A3_HCP#1",
-        "A3_HCP#1",
+        "MG7Y#1",
+        "MG7Y#1",
         "MG24Y5_A12",
         "MG24Y5_A12",
         "C14_LAVES",
         "C14_LAVES",
         "B2_BCC",
         "B2_BCC",
-        "A3_HCP#2",
-        "A3_HCP#2"
+        "MG7Y#2",
+        "MG7Y#2"
       ],
       "system_id": "MG-Y"
     },
@@ -78358,28 +78443,27 @@
         "vertices": 8
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.0065126763638546,
-        "entropy": 0.007726273316965848,
-        "gibbs": 0.702924286916641
+        "enthalpy": 1.3843715308894389,
+        "entropy": 0.010031200232461401,
+        "gibbs": 0.5615140663412603
       },
       "path": "calphad-sgte/MN/MN-NI--MnNi-07Fra.json",
       "preferred": false,
-      "sha256": "71b1b99c2896a42cafacc352da7affc8d26942b66ab3d0f377b055a8c6298d93",
+      "sha256": "6d334105ed07cc38e80db65fbf9a9cfc9735311dca00d8295cff33fae57e57c0",
       "solution_signature": {
-        "bow_J_per_mol_atom": 77.2602696298909,
+        "bow_J_per_mol_atom": 77.28335388805863,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -7787.519158001388,
-            "delta_J": 3367.7041055052387,
+            "calphad_enthalpy_J": -7790.243489807867,
+            "delta_J": 3364.9797736987593,
             "dft_enthalpy_J": -11155.223263506627,
             "formula": "MnNi3",
             "theoretical": false,
@@ -78387,7 +78471,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.0677388668464662
+        "span_x": 0.06773886684646696
       },
       "stable_phases": [
         "CBCC_A12",
@@ -78396,7 +78480,7 @@
         "FCC_4SL#1",
         "FCC_4SL#2",
         "FCC_4SL#2",
-        "A1_FCC",
+        "FCC_4SL#3",
         "FCC_4SL#3"
       ],
       "system_id": "MN-NI"
@@ -78410,27 +78494,27 @@
         "vertices": 8
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 8.046281876097055,
-        "entropy": 0.022447456900401175,
-        "gibbs": 1.3535726012405576
+        "enthalpy": 1.03766382867434,
+        "entropy": 0.0030481457473301443,
+        "gibbs": 0.5732465414448598
       },
       "path": "calphad-sgte/MN/MN-NI--MnNi-07Fra-2SL.json",
       "preferred": false,
-      "sha256": "d7784866a9cee81d5bb10ab9b6bfd893b21296ae708a354e5a862be15b3e1a0f",
+      "sha256": "fe6a1c922ab59a1f8311c6f906d8540fff58313ff6316ee4f1b64c01832d6443",
       "solution_signature": {
-        "bow_J_per_mol_atom": 97.25439633253518,
+        "bow_J_per_mol_atom": 97.26613983123752,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -7780.478518123292,
-            "delta_J": 3374.7447453833347,
+            "calphad_enthalpy_J": -7790.329882774729,
+            "delta_J": 3364.893380731897,
             "dft_enthalpy_J": -11155.223263506627,
             "formula": "MnNi3",
             "theoretical": false,
@@ -78438,7 +78522,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.06936565647752836
+        "span_x": 0.06936565647752864
       },
       "stable_phases": [
         "CBCC_A12",
@@ -78447,7 +78531,7 @@
         "L10_SOLO",
         "L12_FCC#1",
         "L12_FCC#1",
-        "A1_FCC",
+        "L12_FCC#2",
         "L12_FCC#2"
       ],
       "system_id": "MN-NI"
@@ -78461,28 +78545,27 @@
         "vertices": 8
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.0065126763565786,
-        "entropy": 0.00772627331693565,
-        "gibbs": 0.7029242868911751
+        "enthalpy": 1.3843720317054249,
+        "entropy": 0.01003120198678431,
+        "gibbs": 0.5614825331667816
       },
       "path": "calphad-sgte/MN/MN-NI--MnNi-07Fra-no-wildcards.json",
       "preferred": false,
-      "sha256": "af478b80281867907e7f7cf1d3ec29a8447073629cb8ad63e6850a5625be7574",
+      "sha256": "c271d3051202818358f55eb986ed2e0072d19cefba812e58eda34c4374424b24",
       "solution_signature": {
-        "bow_J_per_mol_atom": 77.26026962987089,
+        "bow_J_per_mol_atom": 77.28335424452598,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -7787.519158001377,
-            "delta_J": 3367.7041055052496,
+            "calphad_enthalpy_J": -7790.243489807873,
+            "delta_J": 3364.979773698754,
             "dft_enthalpy_J": -11155.223263506627,
             "formula": "MnNi3",
             "theoretical": false,
@@ -78490,7 +78573,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.06773886684646968
+        "span_x": 0.06773886684646316
       },
       "stable_phases": [
         "CBCC_A12",
@@ -78499,7 +78582,7 @@
         "FCC_4SL#1",
         "FCC_4SL#2",
         "FCC_4SL#2",
-        "A1_FCC",
+        "FCC_4SL#3",
         "FCC_4SL#3"
       ],
       "system_id": "MN-NI"
@@ -78603,26 +78686,27 @@
         "vertices": 10
       },
       "flags": [
+        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.702199126772939,
-        "entropy": 0.002019781164368961,
-        "gibbs": 0.5433563804208461
+        "enthalpy": 0.7021980138024446,
+        "entropy": 0.002019780041210728,
+        "gibbs": 0.5433443818355954
       },
       "path": "calphad-sgte/MN/MN-NI--MnNi-19Wal-4sl.json",
       "preferred": false,
-      "sha256": "3f16d09b3830c6055abb24cdff7e673d2252bb07b561b31aff0b58eb88f52d9b",
+      "sha256": "821ce6b0f44c0169841db7208e0fa431367a5daaf671a833de252271f88f2a70",
       "solution_signature": {
-        "bow_J_per_mol_atom": 12.728396877205853,
+        "bow_J_per_mol_atom": 12.728396285997775,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.028722310020665585
+        "span_x": 0.02872231002066524
       },
       "stable_phases": [
         "CBCC_A12",
@@ -78633,7 +78717,7 @@
         "MNNI2",
         "FCC_4SL#2",
         "FCC_4SL#2",
-        "FCC_4SL#3",
+        "A1_FCC",
         "FCC_4SL#3"
       ],
       "system_id": "MN-NI"
@@ -87090,44 +87174,43 @@
         "vertices": 10
       },
       "flags": [
-        "degenerate_boundary_phase",
-        "has_intermediate_phases",
         "miscibility_gap",
+        "no_intermediate_phases",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 6.775883701891871,
-        "entropy": 0.01832517751205298,
-        "gibbs": 1.3122320266647876
+        "enthalpy": 2.1814176604493696,
+        "entropy": 0.0031491325852459617,
+        "gibbs": 1.3409001519248704
       },
       "path": "calphad-sgte/NI/NI-PT.json",
       "preferred": true,
-      "sha256": "beb766a3f769d3c99c4b54966d2cc73ac1f60ab7fa33ff943d9c93f27f6c59cd",
+      "sha256": "96ca201d04e8d3fe1d253d81a4dda49bfde9fb0beb526b9b2ad00cdf39416bb6",
       "solution_signature": {
-        "bow_J_per_mol_atom": 526.2638830228752,
+        "bow_J_per_mol_atom": 526.397780959107,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -10520.692983095585,
-            "delta_J": -3829.866731221545,
+            "calphad_enthalpy_J": -10529.225313150888,
+            "delta_J": -3838.3990612768475,
             "dft_enthalpy_J": -6690.82625187404,
             "formula": "Ni3Pt",
             "theoretical": false,
             "x": 0.25
           },
           {
-            "calphad_enthalpy_J": -12813.134405879124,
-            "delta_J": -3635.8427923531126,
+            "calphad_enthalpy_J": -12821.85336248171,
+            "delta_J": -3644.561748955699,
             "dft_enthalpy_J": -9177.291613526011,
             "formula": "NiPt",
             "theoretical": false,
             "x": 0.5
           },
           {
-            "calphad_enthalpy_J": -7825.299252759946,
-            "delta_J": -1705.6389099300122,
+            "calphad_enthalpy_J": -7826.134955440501,
+            "delta_J": -1706.4746126105665,
             "dft_enthalpy_J": -6119.660342829934,
             "formula": "NiPt3",
             "theoretical": true,
@@ -87135,7 +87218,7 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.2104084469528526
+        "span_x": 0.21040844698920913
       },
       "stable_phases": [
         "FCC_4SL#1",
@@ -87146,7 +87229,7 @@
         "FCC_4SL#3",
         "FCC_4SL#4",
         "FCC_4SL#4",
-        "A1_FCC",
+        "FCC_4SL#5",
         "FCC_4SL#5"
       ],
       "system_id": "NI-PT"
@@ -87449,21 +87532,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 10.835469264900894,
-        "entropy": 0.018597971874234176,
-        "gibbs": 5.290483950600901
+        "enthalpy": 0.2867859916150337,
+        "entropy": 0.006281726020854528,
+        "gibbs": 1.8891091502373456
       },
       "path": "calphad-sgte/NI/NI-SB--NiSb-08Cao.json",
       "preferred": false,
-      "sha256": "202cdf2a5a07bfad758bdf8b6863a5531b4c70154d156024aef17801543063a5",
+      "sha256": "16508c3305585f9cea1815aa91c6551d77d9d3cce50acdbfed846b36a938fff9",
       "solution_signature": {
-        "bow_J_per_mol_atom": 328.1054797036195,
+        "bow_J_per_mol_atom": 328.1818777350636,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -37468.078855836386,
-            "delta_J": -2087.179173642253,
+            "calphad_enthalpy_J": -37488.81287911575,
+            "delta_J": -2107.913196921618,
             "dft_enthalpy_J": -35380.89968219413,
             "formula": "NiSb",
             "theoretical": false,
@@ -87471,7 +87554,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.0852497238060135
+        "span_x": 0.0852497238060132
       },
       "stable_phases": [
         "FCC_A1",
@@ -87498,21 +87581,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.2420115854547475,
-        "entropy": 0.0020191233424862176,
-        "gibbs": 0.6400099608908931
+        "enthalpy": 0.6666032301509404,
+        "entropy": 0.0018823386610646864,
+        "gibbs": 0.5938877325716021
       },
       "path": "calphad-sgte/NI/NI-SB--NiSb-08Zha.json",
       "preferred": false,
-      "sha256": "527655e66188c801562a1f261c552f01e8b5b6fef6748118ff0c9ce5edf6fa45",
+      "sha256": "6c1777fdd1443b5bb6728c3a613ebfebd5dcbeddbbf7dafae6c95c3dd9cf98d6",
       "solution_signature": {
-        "bow_J_per_mol_atom": 363.0559751002688,
+        "bow_J_per_mol_atom": 363.05597510210646,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -33473.60646620836,
-            "delta_J": 1907.2932159857737,
+            "calphad_enthalpy_J": -33484.21311401332,
+            "delta_J": 1896.6865681808122,
             "dft_enthalpy_J": -35380.89968219413,
             "formula": "NiSb",
             "theoretical": false,
@@ -87520,7 +87603,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.11921925252148914
+        "span_x": 0.1192192525214884
       },
       "stable_phases": [
         "FCC_A1",
@@ -87600,21 +87683,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 1.2420115843269741,
-        "entropy": 0.00201912333976928,
-        "gibbs": 0.640009960570751
+        "enthalpy": 0.6666031987551833,
+        "entropy": 0.0018823386651405372,
+        "gibbs": 0.5938877320186293
       },
       "path": "calphad-sgte/NI/NI-SB.json",
       "preferred": true,
-      "sha256": "a168412f9d628d060b825ce74e4db25ab66e381351efb3c23f1ee91eeb23e8c4",
+      "sha256": "f1b70ea269fe6abcb0fa94ccbc847851b48ab4a848bf9fa27b696829b509a31e",
       "solution_signature": {
-        "bow_J_per_mol_atom": 363.0559751002688,
+        "bow_J_per_mol_atom": 363.05597510210646,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -33473.606466223304,
-            "delta_J": 1907.293215970829,
+            "calphad_enthalpy_J": -33484.21311402878,
+            "delta_J": 1896.6865681653508,
             "dft_enthalpy_J": -35380.89968219413,
             "formula": "NiSb",
             "theoretical": false,
@@ -87622,7 +87705,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.11921925259281609
+        "span_x": 0.11921925259281535
       },
       "stable_phases": [
         "FCC_A1",
@@ -88224,25 +88307,26 @@
       },
       "flags": [
         "has_intermediate_phases",
+        "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.31849665597837884,
-        "entropy": 0.0004899753813916163,
-        "gibbs": 0.17241049602307612
+        "enthalpy": 0.014226490784494672,
+        "entropy": 0.0022807456770994605,
+        "gibbs": 0.6796586227646912
       },
       "path": "calphad-sgte/NI/NI-SI--NiSi-99Du.json",
       "preferred": false,
-      "sha256": "dfeffca85c57a18d418444f6d77eea720ca31034cbdd6edf0380ddc132c7af32",
+      "sha256": "ab7c55a4f4f3eb9a2a5617d60a7421d75660029e06d0047759668cd10cfe5371",
       "solution_signature": {
-        "bow_J_per_mol_atom": 1453.047713726366,
+        "bow_J_per_mol_atom": 1453.0482852312434,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -41072.64893840003,
-            "delta_J": 3177.6550091784957,
+            "calphad_enthalpy_J": -41073.4065582885,
+            "delta_J": 3176.897389290025,
             "dft_enthalpy_J": -44250.303947578526,
             "formula": "SiNi3",
             "theoretical": false,
@@ -88250,13 +88334,13 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.11760960549653607
+        "span_x": 0.11760960549653479
       },
       "stable_phases": [
-        "A1_FCC",
-        "A1_FCC",
-        "L12_FCC",
-        "L12_FCC",
+        "L12_FCC#1",
+        "L12_FCC#1",
+        "L12_FCC#2",
+        "L12_FCC#2",
         "NI5SI2",
         "NI2SI_C37",
         "NI3SI2",
@@ -89742,20 +89826,20 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.01426485389742993,
-        "entropy": 0.0015545536299677032,
-        "gibbs": 0.4634903620244586
+        "enthalpy": 0.014264853743156891,
+        "entropy": 0.0011540694648677352,
+        "gibbs": 0.34408604123746045
       },
       "path": "calphad-sgte/NI/NI-TI--NiTi-15San.json",
       "preferred": false,
-      "sha256": "f64dd61c2d7f40ffa811f4776d4545163c1e7be3b35af0f2c2e72488dfc7e66a",
+      "sha256": "3717ccb5e86966061966207d62531682994df5b3692f9bceada1c203d5117b9b",
       "solution_signature": {
-        "bow_J_per_mol_atom": 21.23064565466973,
+        "bow_J_per_mol_atom": 21.230645654497152,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.014485607935082983
+        "span_x": 0.014373804632164425
       },
       "stable_phases": [
         "FCC_A1",
@@ -92801,29 +92885,29 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 5.803486618926399,
-        "entropy": 0.018463803247936283,
-        "gibbs": 0.3916888793610269
+        "enthalpy": 9.868170438508969,
+        "entropy": 0.03427049348321631,
+        "gibbs": 0.48340309389459435
       },
       "path": "calphad-sgte/O/O-ZR--ZrO-01Lia-LB.json",
       "preferred": false,
-      "sha256": "244e86e7f23aeb044427f0ed103cee6a87a054f44e8bd581a32f58f9416f427b",
+      "sha256": "efa7932054e68f2ddd16f10d00292c7fdbd50b0346c4ecb5057616e2bffdbb47",
       "solution_signature": {
-        "bow_J_per_mol_atom": 2106.5584764919477,
+        "bow_J_per_mol_atom": 2106.52453959547,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -144774.95118667162,
-            "delta_J": 4320.079379551549,
+            "calphad_enthalpy_J": -144775.39713518525,
+            "delta_J": 4319.633431037917,
             "dft_enthalpy_J": -149095.03056622317,
             "formula": "Zr3O",
             "theoretical": false,
             "x": 0.75
           },
           {
-            "calphad_enthalpy_J": -116906.28481242293,
-            "delta_J": 2805.8936726068787,
+            "calphad_enthalpy_J": -116906.32202110777,
+            "delta_J": 2805.856463922042,
             "dft_enthalpy_J": -119712.17848502981,
             "formula": "Zr4O",
             "theoretical": true,
@@ -92831,7 +92915,7 @@
           }
         ],
         "n_theoretical_proxies": 1,
-        "span_x": 0.2667310640222865
+        "span_x": 0.2667310640222872
       },
       "stable_phases": [
         "O2GAS",
@@ -95419,29 +95503,29 @@
       "assessment": "PdTb-00Du-LB",
       "counts": {
         "above_hull": 0,
-        "entries": 10,
-        "intervals": 9,
-        "vertices": 10
+        "entries": 11,
+        "intervals": 10,
+        "vertices": 11
       },
       "flags": [
         "has_intermediate_phases",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0589445879777486,
-        "entropy": 1.7348347778556317e-05,
-        "gibbs": 0.06411699786804093
+        "enthalpy": 0.05894458750844933,
+        "entropy": 1.7348348438694927e-05,
+        "gibbs": 0.06411699756699818
       },
       "path": "calphad-sgte/PD/PD-TB.json",
       "preferred": true,
-      "sha256": "58feb8c494e031fdfb4980aa2204a3617ad013188e52dd84d735de23438fd600",
+      "sha256": "200757fd3b7742a3ea0733ae293540289c8fe659cf2d49bf12f53b9b394b3739",
       "solution_signature": {
-        "bow_J_per_mol_atom": 290.62521403819756,
+        "bow_J_per_mol_atom": 290.6252140382785,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.03947610357360139
+        "span_x": 0.03947610357360131
       },
       "stable_phases": [
         "FCC_A1",
@@ -95452,6 +95536,7 @@
         "PD3TB2_ALPHA",
         "PD4TB3",
         "PDTB_B33",
+        "PD2TB3_D5A",
         "PD2TB5",
         "HCP_A3"
       ],
@@ -95642,21 +95727,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 45.75544358465413,
-        "entropy": 0.044656375815328886,
-        "gibbs": 32.441145135286206
+        "enthalpy": 0.8027750073297284,
+        "entropy": 0.01419791085324107,
+        "gibbs": 4.233122048579389
       },
       "path": "calphad-sgte/PD/PD-ZN--PdZn-06Viz.json",
       "preferred": false,
-      "sha256": "b22f8553864c8a046bf3a86cd3730f4ad7a37b5ca3266274b01a3eab4eba6031",
+      "sha256": "9324b2c742ef6a076c6084d783c2e3b8a90333bd160545e5d32c7b75fe1fa582",
       "solution_signature": {
-        "bow_J_per_mol_atom": 6940.051142720447,
+        "bow_J_per_mol_atom": 7002.414635132234,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -67051.6776269489,
-            "delta_J": -11449.043857956145,
+            "calphad_enthalpy_J": -67159.99980110995,
+            "delta_J": -11557.366032117192,
             "dft_enthalpy_J": -55602.63376899276,
             "formula": "ZnPd",
             "theoretical": false,
@@ -95664,7 +95749,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.42235715342948943
+        "span_x": 0.4223571534294902
       },
       "stable_phases": [
         "FCC_A1",
@@ -95694,21 +95779,21 @@
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 203.9598397716618,
-        "entropy": 0.20039352701691726,
-        "gibbs": 144.2125096916352
+        "enthalpy": 0.4326851182086102,
+        "entropy": 0.018401986283695493,
+        "gibbs": 5.488583132100757
       },
       "path": "calphad-sgte/PD/PD-ZN.json",
       "preferred": true,
-      "sha256": "4f6ade9e8334f5f41938e3fca5e3308985b3b6058882f94d3ea45297fe35fd24",
+      "sha256": "f884c131a2f932528d3bc625b203d0d22f0f669fd285a09ccb805e32477c63fe",
       "solution_signature": {
-        "bow_J_per_mol_atom": 5620.637368341442,
+        "bow_J_per_mol_atom": 5665.722406413857,
         "dft_available": true,
         "dft_flat_over_solution": false,
         "dft_vertices_in_solution_spans": [
           {
-            "calphad_enthalpy_J": -66938.08033517784,
-            "delta_J": -11335.446566185085,
+            "calphad_enthalpy_J": -67159.99983205256,
+            "delta_J": -11557.366063059802,
             "dft_enthalpy_J": -55602.63376899276,
             "formula": "ZnPd",
             "theoretical": false,
@@ -95716,7 +95801,7 @@
           }
         ],
         "n_theoretical_proxies": 0,
-        "span_x": 0.4327035612952295
+        "span_x": 0.4327035612952286
       },
       "stable_phases": [
         "FCC_A1",
@@ -97897,27 +97982,26 @@
         "vertices": 7
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.002724519232288003,
-        "entropy": 2.0442173482501658e-06,
-        "gibbs": 0.002722415916650789
+        "enthalpy": 0.0026804395820363425,
+        "entropy": 2.0442159725311826e-06,
+        "gibbs": 0.00267934963630978
       },
       "path": "calphad-sgte/RU/RU-TI--RuTi-09Gao.json",
       "preferred": false,
-      "sha256": "8e15afe15e2a8e3e371c30bd948879be418e009a0b3c86d586afb843b85a84f8",
+      "sha256": "d300c32198a6beec78155b3d63db90d3b62e717d55755418b5b3dd44d99d6bac",
       "solution_signature": {
-        "bow_J_per_mol_atom": 69.82562887033419,
+        "bow_J_per_mol_atom": 69.82567129776362,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.037880430434098805
+        "span_x": 0.037880430434098306
       },
       "stable_phases": [
         "HCP_A3#1",
@@ -97939,34 +98023,33 @@
         "vertices": 7
       },
       "flags": [
-        "degenerate_boundary_phase",
         "has_intermediate_phases",
         "miscibility_gap",
         "redundant_phase_descriptions",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0044716375014104415,
-        "entropy": 2.0472946100982825e-06,
-        "gibbs": 0.00446936580556212
+        "enthalpy": 0.004443261947017163,
+        "entropy": 2.047294481749562e-06,
+        "gibbs": 0.0044416909986466635
       },
       "path": "calphad-sgte/RU/RU-TI.json",
       "preferred": true,
-      "sha256": "40635f20277d44df157e4744b8b3c3fe1cd1d92d271d758e45b3867837a8f359",
+      "sha256": "0be757173475eb510f71e69a1f95d13718bc20e4115609dfc2bbf0815f818cb6",
       "solution_signature": {
-        "bow_J_per_mol_atom": 92.02765438549613,
+        "bow_J_per_mol_atom": 92.02768242913226,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.03867952591148736
+        "span_x": 0.03867952591148644
       },
       "stable_phases": [
         "HCP_A3#1",
         "HCP_A3#1",
         "B2_BCC#1",
         "B2_BCC#2",
-        "A2_BCC",
+        "B2_BCC#2",
         "HCP_A3#2",
         "HCP_A3#2"
       ],
@@ -98303,27 +98386,26 @@
       },
       "flags": [
         "has_intermediate_phases",
-        "liquid_on_hull",
         "solution_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.0098624340898823,
-        "entropy": 0.00047141380750659323,
-        "gibbs": 0.1405528616742231
+        "enthalpy": 0.009862438804702833,
+        "entropy": 0.0004714138072152707,
+        "gibbs": 0.14055286289658397
       },
       "path": "calphad-sgte/S/S-TI.json",
       "preferred": true,
-      "sha256": "537b3d9d924056d91243d7984ea440b353112260c4052c7d07b982bf886a2157",
+      "sha256": "b7fea3d2d201ce182a894977d8feb7c1e6402288cc15be6283cdae2f134d1ea2",
       "solution_signature": {
-        "bow_J_per_mol_atom": 78.44101190434594,
+        "bow_J_per_mol_atom": 78.44101190891524,
         "dft_available": true,
         "dft_flat_over_solution": true,
         "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 0.009144503514430302
+        "span_x": 0.009144503514430358
       },
       "stable_phases": [
-        "LIQUID",
+        "ORTHORHOMBIC_A16",
         "TIS3",
         "TIS2_C6",
         "TIS2_C6",
@@ -100276,44 +100358,32 @@
       "assessment": "ZnSe-14Che",
       "counts": {
         "above_hull": 0,
-        "entries": 4,
-        "intervals": 3,
-        "vertices": 4
+        "entries": 3,
+        "intervals": 2,
+        "vertices": 3
       },
       "flags": [
-        "has_intermediate_phases",
-        "liquid_on_hull",
-        "solution_phases"
+        "has_intermediate_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 3.177774487994611e-07,
-        "entropy": 0.0005682559531643427,
-        "gibbs": 0.1694258274656022
+        "enthalpy": 0.0,
+        "entropy": 0.0,
+        "gibbs": 0.0
       },
       "path": "calphad-sgte/SE/SE-ZN.json",
       "preferred": true,
-      "sha256": "bffa1df0870e5e708c7c0e70ac0fe6a38fbc81a42a99a5a1d13d0519cdf0fb44",
+      "sha256": "134ffc873bd5cab1ac9618149cd9f76bb8ccaf4bf5a8f1415872eeaadfd60039",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.31347757358889794,
+        "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
         "dft_flat_over_solution": false,
-        "dft_vertices_in_solution_spans": [
-          {
-            "calphad_enthalpy_J": -58364.66477147054,
-            "delta_J": 33447.01735359751,
-            "dft_enthalpy_J": -91811.68212506805,
-            "formula": "ZnSe",
-            "theoretical": false,
-            "x": 0.5
-          }
-        ],
+        "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 7.905544137815079e-05
+        "span_x": 0.0
       },
       "stable_phases": [
         "HEXAGONAL_A8",
-        "LIQUID",
-        "LIQUID",
+        "ZNSE_B3",
         "HCP_A3"
       ],
       "system_id": "SE-ZN"
@@ -104177,44 +104247,32 @@
       "assessment": "ZnTe-97Feu-LB",
       "counts": {
         "above_hull": 0,
-        "entries": 4,
-        "intervals": 3,
-        "vertices": 4
+        "entries": 3,
+        "intervals": 2,
+        "vertices": 3
       },
       "flags": [
-        "has_intermediate_phases",
-        "liquid_on_hull",
-        "solution_phases"
+        "has_intermediate_phases"
       ],
       "max_abs_fit_error": {
-        "enthalpy": 0.021777697758807335,
-        "entropy": 3.638951061057938e-05,
-        "gibbs": 0.010940534259134438
+        "enthalpy": 0.0,
+        "entropy": 0.0,
+        "gibbs": 0.0
       },
       "path": "calphad-sgte/TE/TE-ZN.json",
       "preferred": true,
-      "sha256": "ec01c2aef7323a8491d059290c48a48b8e80fb3aa47e4003061379138dd9f4df",
+      "sha256": "6d9018ac4bc8f94b83e2b4a87003f55a5189f35bee1d76ce06e7b80d3a21f2d3",
       "solution_signature": {
-        "bow_J_per_mol_atom": 0.01376964476366993,
+        "bow_J_per_mol_atom": 0.0,
         "dft_available": true,
         "dft_flat_over_solution": false,
-        "dft_vertices_in_solution_spans": [
-          {
-            "calphad_enthalpy_J": -33748.82977032293,
-            "delta_J": 32262.867725070362,
-            "dft_enthalpy_J": -66011.6974953933,
-            "formula": "ZnTe",
-            "theoretical": false,
-            "x": 0.5
-          }
-        ],
+        "dft_vertices_in_solution_spans": [],
         "n_theoretical_proxies": 0,
-        "span_x": 1.4584670493533736e-06
+        "span_x": 0.0
       },
       "stable_phases": [
         "HEXAGONAL_A8",
-        "LIQUID",
-        "LIQUID",
+        "ZNTE_B3",
         "HCP_A3"
       ],
       "system_id": "TE-ZN"
