@@ -22,12 +22,12 @@
  ],
  "exclude": [],
  "n_files": 15,
- "total_bytes": 20430117,
+ "total_bytes": 20430554,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 52299,
-   "sha256": "ddee8517531631f31304fe11f441b96fce233efced98acf4b2736ff8e9d5c053"
+   "bytes": 52907,
+   "sha256": "e61f46b2d964f5ef5942254dc203275e060c6bde35d3c032dab7af4e73a844ad"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -76,13 +76,13 @@
   },
   {
    "path": "literature/kim2017_crosscheck.json",
-   "bytes": 7110,
-   "sha256": "ca6e94306874b5d6e412b63ec6f9bca63358f07baa7822fff9710ab0276999a7"
+   "bytes": 6954,
+   "sha256": "3a0385dc68453e02151ae6339649315fe3107508733db855f80e429794142021"
   },
   {
    "path": "literature/kim2017_crosscheck.md",
-   "bytes": 2547,
-   "sha256": "af2e769710ff5704f3d1b0afc7a05a8bbba137abe1d9ccee19a241a3bf4af864"
+   "bytes": 2532,
+   "sha256": "1cd90dbd876de994a42c5da7e6a05adf2d1ac5d9c50122a566c63bae7ca70521"
   },
   {
    "path": "parquet/MANIFEST.json",

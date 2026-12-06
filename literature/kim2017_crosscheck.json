@@ -9,12 +9,12 @@
  "inputs": {
   "literature": {
    "path": "data/literature/orchid-literature.jsonl.gz",
-   "sha256": "d41485314acb8b51cd828035082a3a839b56f4b88d8f9b8a0376635b35b4e606"
+   "sha256": "ab6d40065a8b2b71bc079d80ea994b6a168091c819b3cac5d92b59f2df0c2f2b"
   }
  },
  "orchid_candidates": {
-  "formulas": 606,
-  "records": 1436
+  "formulas": 611,
+  "records": 1454
  },
  "reference": {
   "citation": "G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162.",
@@ -57,7 +57,7 @@
      -85.63
     ],
     "orchid_ids": [
-     "ORC-V3S6RNGLPA.43a09d"
+     "ORC-V3S6RNGLPA.ecff83"
     ],
     "orchid_median": -118.0
    },
@@ -69,7 +69,7 @@
      -8.597
     ],
     "orchid_ids": [
-     "ORC-TJIYWZ3M2H.09ad89"
+     "ORC-TJIYWZ3M2H.ef9374"
     ],
     "orchid_median": -28.92
    },
@@ -81,12 +81,12 @@
      -90.001
     ],
     "orchid_ids": [
-     "ORC-2RGYOAFBJD.b01966",
-     "ORC-3FY37MU6YR.8b64fe",
-     "ORC-EDPRXRW4WL.c8079d",
-     "ORC-LLMXKPCYVE.1b1145",
-     "ORC-MKO4SURWL3.1e9813",
-     "ORC-QA4MPPXEHV.34fa39"
+     "ORC-2RGYOAFBJD.9b22b1",
+     "ORC-3FY37MU6YR.9a6ce6",
+     "ORC-EDPRXRW4WL.1de7e0",
+     "ORC-LLMXKPCYVE.18837e",
+     "ORC-MKO4SURWL3.0f3956",
+     "ORC-QA4MPPXEHV.54a858"
     ],
     "orchid_median": -108.2
    },
@@ -98,7 +98,7 @@
      -20.358
     ],
     "orchid_ids": [
-     "ORC-EQTOORKIKL.9c4590"
+     "ORC-EQTOORKIKL.be7d89"
     ],
     "orchid_median": -3.7
    },
@@ -111,7 +111,7 @@
      -92.095
     ],
     "orchid_ids": [
-     "ORC-5IECZBKP2B.a6b839"
+     "ORC-5IECZBKP2B.5e8675"
     ],
     "orchid_median": -111.8
    },
@@ -125,9 +125,9 @@
     "orchid_ids": [
      "ORC-33IFFGWUUH.08e033",
      "ORC-H6CHGHX5XI",
-     "ORC-MP75CMWX4X.7e46f8",
+     "ORC-MP75CMWX4X.5ac6a7",
      "ORC-VJ2BC6W776.4be015",
-     "ORC-ZI3WR77ALH.34226d"
+     "ORC-ZI3WR77ALH.fd9fe2"
     ],
     "orchid_median": -31.715
    },
@@ -139,7 +139,7 @@
      -18.496
     ],
     "orchid_ids": [
-     "ORC-YT6SCNYYX5.2a1cae"
+     "ORC-YT6SCNYYX5.0bc861"
     ],
     "orchid_median": -3.9
    },
@@ -152,8 +152,8 @@
      -50.404
     ],
     "orchid_ids": [
-     "ORC-DDUCGWQENM",
-     "ORC-MMSUJPXEYZ"
+     "ORC-DDUCGWQENM.993d97",
+     "ORC-MMSUJPXEYZ.32155d"
     ],
     "orchid_median": -65.65
    },
@@ -178,7 +178,7 @@
      -57.495
     ],
     "orchid_ids": [
-     "ORC-DHKTM2TLJO",
+     "ORC-DHKTM2TLJO.a43040",
      "ORC-FOOEYBCXYF.b7ce88",
      "ORC-MDDDPLJSRA",
      "ORC-PWC4XQVDFG",
@@ -196,7 +196,7 @@
     "orchid_ids": [
      "ORC-2OWPACNVAE",
      "ORC-GZV46W4OLK.30aa86",
-     "ORC-SB22WLDX3O.343415"
+     "ORC-SB22WLDX3O.af14e9"
     ],
     "orchid_median": -102.8
    },
@@ -208,22 +208,9 @@
      -64.404
     ],
     "orchid_ids": [
-     "ORC-ZACCS6JOUC"
+     "ORC-ZACCS6JOUC.e10a49"
     ],
     "orchid_median": -77.0
-   },
-   {
-    "difference": -12.12,
-    "formula": "DyB2",
-    "kim_median": -30.2,
-    "kim_values": [
-     -30.2
-    ],
-    "orchid_ids": [
-     "ORC-QXJEHWNYE2",
-     "ORC-RGYHX5NTA6"
-    ],
-    "orchid_median": -42.32
    },
    {
     "difference": -11.198,
@@ -249,7 +236,7 @@
      -1.901
     ],
     "orchid_ids": [
-     "ORC-H5OLRJ7EH6"
+     "ORC-H5OLRJ7EH6.7a06ef"
     ],
     "orchid_median": -12.5
    },
@@ -261,14 +248,14 @@
      -9.05
     ],
     "orchid_ids": [
-     "ORC-6KVB57WVNQ.3bf3a8",
+     "ORC-6KVB57WVNQ.5aca29",
      "ORC-BOQ5VV67YX.8db5c2",
      "ORC-CARTMZD2NZ",
      "ORC-DQ35XUMV5X",
      "ORC-KHVTE32LGI",
-     "ORC-OXE64SWUWN.758ad3",
-     "ORC-RPTAM6KOJB",
-     "ORC-ZY5COVKYWI"
+     "ORC-OXE64SWUWN.6b1f97",
+     "ORC-RPTAM6KOJB.273d66",
+     "ORC-ZY5COVKYWI.d07a19"
     ],
     "orchid_median": -19.59
    },
@@ -282,7 +269,7 @@
     "orchid_ids": [
      "ORC-6O6ZZDCLP2",
      "ORC-FBOT7E6AZD",
-     "ORC-RNRZJL6SW7",
+     "ORC-RNRZJL6SW7.40b5dd",
      "ORC-SYECQ5RETF",
      "ORC-YBJAFCOK4E"
     ],
@@ -297,20 +284,20 @@
     ],
     "orchid_ids": [
      "ORC-24JPYAVIYR",
-     "ORC-FRYS46X5X3",
-     "ORC-IB2ZSUZN3N",
+     "ORC-FRYS46X5X3.92b9bf",
+     "ORC-IB2ZSUZN3N.e0878e",
      "ORC-JTZAQ5DB2I.28d5ac",
-     "ORC-QFC2QRP2ZY.17b92e",
-     "ORC-Z7KH7YPIS3.2fcf39"
+     "ORC-QFC2QRP2ZY.7d8a23",
+     "ORC-Z7KH7YPIS3.24886d"
     ],
     "orchid_median": -14.225
    }
   ],
-  "mae": 3.759,
-  "median_abs_difference": 1.191,
-  "n_differ_more_than_10": 19,
-  "n_overlap_formulas": 160,
-  "sign_agreement": 0.9938
+  "mae": 3.597,
+  "median_abs_difference": 0.858,
+  "n_differ_more_than_10": 18,
+  "n_overlap_formulas": 161,
+  "sign_agreement": 1.0
  },
  "schema": "orchid-kim2017-crosscheck-v1",
  "search_note": "Searched on 2026-10-22 without a match: the CANDIDATES paths; every file named *formation_enthalpy* or *expt_formation* under $HOME (excluding [internal path redacted]; only an unrelated HEACalculator pair-enthalpy table was found); every *.csv / *.csv.gz / *.json.gz under [internal path redacted] and [internal path redacted] (depth 6) for the SHA-256 prefix 694ba240c2b45da9 of formation_enthalpy_expt.csv recorded in open-tdb's benchmark intake (examples/thermo-extraction-benchmark/real-paper/kim2018-figshare-formation-enthalpy-intake-v1.json); no matminer dataset cache. The intake names the source file but the bytes are not on this machine.",
