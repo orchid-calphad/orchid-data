@@ -20,7 +20,7 @@
  ],
  "exclude": [],
  "n_files": 2792,
- "total_bytes": 137993410,
+ "total_bytes": 137992571,
  "files": [
   {
    "path": "CHANGELOG.md",
@@ -59,28 +59,28 @@
   },
   {
    "path": "README.md",
-   "bytes": 9862,
-   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
+   "bytes": 9642,
+   "sha256": "8c2b133845f01c21b320bba994cb69c4f90c3fc6ce62e933ef23df7d39b836f7"
   },
   {
    "path": "parquet/MANIFEST.json",
-   "bytes": 26761,
-   "sha256": "c701e497f89860849f138f0eabb399743bffe1ee2e72455b3e2513a1257c3b58"
+   "bytes": 26159,
+   "sha256": "9a789207beaca9dbc3e841010bca2bab6e20d55d0022b194f7bb53ac6f7a424c"
   },
   {
    "path": "parquet/phase_diagram_index.parquet",
-   "bytes": 265208,
-   "sha256": "63267687be4c7549d5ccd373b6a373064e6e0ee969bc82a59b152dc99d59ad52"
+   "bytes": 265242,
+   "sha256": "679697a31ac5d81578b341c093e93a485bda7cdf87d3fb9b776560fb9e8c9d39"
   },
   {
    "path": "parquet/phase_diagram_invariants.parquet",
-   "bytes": 693060,
-   "sha256": "971687d74b279095363ba651899beaeb0cba9b5a86b7cb52df3f0218a90e9683"
+   "bytes": 693094,
+   "sha256": "dd843a924c608c21723a39a946d4234879aff323e6fca99a69f780ecdc807d13"
   },
   {
    "path": "phase-diagrams/CITATION.cff",
-   "bytes": 1314,
-   "sha256": "943567a406a9ee08d76e879b5ea73c9e22f57c9ca17e053004496e1c64c7bb95"
+   "bytes": 1318,
+   "sha256": "6c304c9363ce6415a9bc9b6cc4b21c0a0199fc36e09416abec428d16a8c1546e"
   },
   {
    "path": "phase-diagrams/EMPTY_OUTPUT_REVIEW.json",
@@ -99,8 +99,8 @@
   },
   {
    "path": "phase-diagrams/index.json",
-   "bytes": 850490,
-   "sha256": "02b70eb0eb41115777821081fdda0283d449ae9bf991194533fdb93735fe3333"
+   "bytes": 850501,
+   "sha256": "cc2eb04f673e99e0da093100ac636d7c1e52cc81edc3884ef96c6b307c98756d"
   },
   {
    "path": "phase-diagrams/sgte/AgAl-04Wit.json",
@@ -13979,8 +13979,8 @@
   },
   {
    "path": "zenodo/phase-diagrams.metadata.json",
-   "bytes": 12626,
-   "sha256": "7d91264f0a0763cb87177adf6f6f04b685236cae07988dad9ec79f1454b7a307"
+   "bytes": 12526,
+   "sha256": "2953ce416da881ea5e9c1d57342ea0380777ba45229c891bcdbe1d5f63b40178"
   }
  ]
 }

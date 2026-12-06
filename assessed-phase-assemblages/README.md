@@ -1,6 +1,6 @@
 # ORCHID assessed phase assemblages (binary systems)
 
-Status: **Version 1, machine-extracted.** Release v2026.10. Licence CC BY 4.0 (derived data and citations).
+Status: **Version 1, machine-extracted.** Release v2026.10.1. Licence CC BY 4.0 (derived data and citations).
 
 One record per named phase field of the expert-drawn (assessed) binary phase diagrams compiled in H. Okamoto,
 *Desk Handbook: Phase Diagrams for Binary Alloys*, 2nd ed. (ASM International, 2010): the thermodynamic coordinate
@@ -117,9 +117,9 @@ Traced boundary geometry, reader/adjudicator reasons and review pages are not pa
 Cite this dataset, the umbrella ORCHID data record, and, for every diagram you use, its **original evaluation**
 (`citations[role=original_evaluation]`, DOI where matched) followed by the Okamoto handbook as the compilation.
 
-R. Arróyave, J. Saal, D. Shin, ORCHID-Assemblages: assessed phase assemblages of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735996
+R. Arróyave, J. Saal, D. Shin, ORCHID-Assemblages: assessed phase assemblages of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.24909104
 
-Part of: R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+Part of: R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.24909111
 
 
 ## Dense field grid (derived points of the assessed-diagram class)

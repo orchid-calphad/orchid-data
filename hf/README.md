@@ -420,7 +420,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 73543
-  download_size: 8333429
+  download_size: 8333463
 - config_name: papers
   features:
   - name: id
@@ -456,7 +456,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 4882
-  download_size: 532016
+  download_size: 532050
 - config_name: experimental_context
   features:
   - name: paper_id
@@ -536,7 +536,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 1504
-  download_size: 160338
+  download_size: 160372
 - config_name: dft_parity
   features:
   - name: record_id
@@ -648,7 +648,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 7656
-  download_size: 299694
+  download_size: 299732
 - config_name: phase_diagram_invariants
   features:
   - name: system
@@ -690,7 +690,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 15411
-  download_size: 693060
+  download_size: 693094
 - config_name: phase_diagram_index
   features:
   - name: system
@@ -728,7 +728,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 2774
-  download_size: 265208
+  download_size: 265242
 - config_name: hull_vertices
   features:
   - name: system
@@ -776,7 +776,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 28143
-  download_size: 671421
+  download_size: 671455
 - config_name: phases
   features:
   - name: id
@@ -838,7 +838,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 10430
-  download_size: 451983
+  download_size: 452017
 - config_name: structure_types
   features:
   - name: id
@@ -870,7 +870,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 1563
-  download_size: 53460
+  download_size: 53482
 - config_name: assessed_phase_assemblages
   features:
   - name: id
@@ -974,7 +974,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 23129
-  download_size: 1721463
+  download_size: 1721501
 - config_name: bibliography_papers
   features:
   - name: id
@@ -1118,7 +1118,7 @@ format.
 
 - Release: **v2026.10.1** (version 2026.10; literature record store `orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v2.1.19r, text+context fixup-20261022)`)
 - Status: **Version 1, machine-extracted: values were read from papers by language-model readers constrained to quote their source and checked automatically (quote verification, field-placement rule, printed-page sign checks, DFT and Kim et al. 2017 cross-checks); a hand-checked precision sample is in progress.**
-- Zenodo: eight citable datasets plus the umbrella record *ORCHID data* (doi:10.5281/zenodo.PENDING-orchid-data), and a software record for the runnable examples (doi:10.5281/zenodo.23736043). Datasets: ORCHID-Values (doi:10.5281/zenodo.PENDING-literature), ORCHID-Values ESPEI datasets (doi:10.5281/zenodo.PENDING-espei), ORCHID-Diagrams (doi:10.5281/zenodo.PENDING-phase-diagrams), ORCHID-Hulls (doi:10.5281/zenodo.PENDING-hulls), ORCHID-Parity (doi:10.5281/zenodo.PENDING-dft-benchmark), ORCHID-Registry (doi:10.5281/zenodo.PENDING-phase-registry), ORCHID-Assemblages (doi:10.5281/zenodo.PENDING-assessed-phase-assemblages), ORCHID-Bibliography (doi:10.5281/zenodo.PENDING-bibliography)
+- Zenodo: eight citable datasets plus the umbrella record *ORCHID data* (doi:10.5281/zenodo.24909111), and a software record for the runnable examples (doi:10.5281/zenodo.23736043). Datasets: ORCHID-Values (doi:10.5281/zenodo.24909110), ORCHID-Values ESPEI datasets (doi:10.5281/zenodo.24909108), ORCHID-Diagrams (doi:10.5281/zenodo.24909113), ORCHID-Hulls (doi:10.5281/zenodo.24909109), ORCHID-Parity (doi:10.5281/zenodo.24909107), ORCHID-Registry (doi:10.5281/zenodo.24909114), ORCHID-Assemblages (doi:10.5281/zenodo.24909104), ORCHID-Bibliography (doi:10.5281/zenodo.24909106)
 - Homepage: <https://orchid-project.org> · data: <https://data.orchid-project.org>
 - Field reference: `literature/SCHEMA.md`, hull format: `hulls/` (interval schema v1)
 - Builder: `tools/build_parquet.py` in the `orchid-project.org` repository (deterministic, `--check`); the
@@ -1492,15 +1492,15 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
 
 | dataset | Parquet tables | DOI |
 |---|---|---|
-| ORCHID-Values | `literature_values`, `papers`, `experimental_context` | 10.5281/zenodo.PENDING-literature |
-| ORCHID-Diagrams | `phase_diagram_index`, `phase_diagram_invariants` | 10.5281/zenodo.PENDING-phase-diagrams |
-| ORCHID-Hulls | `hull_vertices` | 10.5281/zenodo.PENDING-hulls |
-| ORCHID-Parity | `dft_parity` | 10.5281/zenodo.PENDING-dft-benchmark |
-| ORCHID-Registry | `phases`, `structure_types` | 10.5281/zenodo.PENDING-phase-registry |
-| ORCHID-Assemblages | `assessed_phase_assemblages` | 10.5281/zenodo.PENDING-assessed-phase-assemblages |
-| ORCHID-Values ESPEI datasets | (ESPEI JSON in `espei/`; no Parquet table) | 10.5281/zenodo.PENDING-espei |
-| ORCHID-Bibliography | `bibliography_papers`, `bibliography_edges` | 10.5281/zenodo.PENDING-bibliography |
-| ORCHID data (umbrella) | all | 10.5281/zenodo.PENDING-orchid-data |
+| ORCHID-Values | `literature_values`, `papers`, `experimental_context` | 10.5281/zenodo.24909110 |
+| ORCHID-Diagrams | `phase_diagram_index`, `phase_diagram_invariants` | 10.5281/zenodo.24909113 |
+| ORCHID-Hulls | `hull_vertices` | 10.5281/zenodo.24909109 |
+| ORCHID-Parity | `dft_parity` | 10.5281/zenodo.24909107 |
+| ORCHID-Registry | `phases`, `structure_types` | 10.5281/zenodo.24909114 |
+| ORCHID-Assemblages | `assessed_phase_assemblages` | 10.5281/zenodo.24909104 |
+| ORCHID-Values ESPEI datasets | (ESPEI JSON in `espei/`; no Parquet table) | 10.5281/zenodo.24909108 |
+| ORCHID-Bibliography | `bibliography_papers`, `bibliography_edges` | 10.5281/zenodo.24909106 |
+| ORCHID data (umbrella) | all | 10.5281/zenodo.24909111 |
 
 ```bibtex
 @misc{orchid_literature_2026,
@@ -1509,8 +1509,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.PENDING-literature},
-  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
+  doi       = {10.5281/zenodo.24909110},
+  url       = {https://doi.org/10.5281/zenodo.24909110},
   note      = {Version 1, machine-extracted}
 }
 
@@ -1520,8 +1520,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
-  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
+  doi       = {10.5281/zenodo.24909113},
+  url       = {https://doi.org/10.5281/zenodo.24909113}
 }
 
 @misc{orchid_hulls_2026,
@@ -1530,8 +1530,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.PENDING-hulls},
-  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
+  doi       = {10.5281/zenodo.24909109},
+  url       = {https://doi.org/10.5281/zenodo.24909109}
 }
 
 @misc{orchid_dft_benchmark_2026,
@@ -1540,8 +1540,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
-  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
+  doi       = {10.5281/zenodo.24909107},
+  url       = {https://doi.org/10.5281/zenodo.24909107},
   note      = {Version 1, machine-extracted}
 }
 
@@ -1551,8 +1551,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.PENDING-orchid-data},
-  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
+  doi       = {10.5281/zenodo.24909111},
+  url       = {https://doi.org/10.5281/zenodo.24909111},
   note      = {Version 1, machine-extracted}
 }
 ```

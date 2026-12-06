@@ -1,16 +1,16 @@
 {
- "description": "Zenodo DOIs for ORCHID v2026.10.1 (umbrella and eight datasets); PENDING identifiers await reservation. The orchid-examples software record remains v2026.10.",
+ "description": "Zenodo DOIs for ORCHID v2026.10.1 (umbrella and eight datasets). The orchid-examples software record remains v2026.10.",
  "dois": {
-  "assessed-phase-assemblages": "10.5281/zenodo.PENDING-assessed-phase-assemblages",
-  "bibliography": "10.5281/zenodo.PENDING-bibliography",
-  "dft-benchmark": "10.5281/zenodo.PENDING-dft-benchmark",
-  "espei": "10.5281/zenodo.PENDING-espei",
-  "hulls": "10.5281/zenodo.PENDING-hulls",
-  "literature": "10.5281/zenodo.PENDING-literature",
-  "orchid-data": "10.5281/zenodo.PENDING-orchid-data",
+  "assessed-phase-assemblages": "10.5281/zenodo.24909104",
+  "bibliography": "10.5281/zenodo.24909106",
+  "dft-benchmark": "10.5281/zenodo.24909107",
+  "espei": "10.5281/zenodo.24909108",
+  "hulls": "10.5281/zenodo.24909109",
+  "literature": "10.5281/zenodo.24909110",
+  "orchid-data": "10.5281/zenodo.24909111",
   "orchid-examples": "10.5281/zenodo.23736043",
-  "phase-diagrams": "10.5281/zenodo.PENDING-phase-diagrams",
-  "phase-registry": "10.5281/zenodo.PENDING-phase-registry"
+  "phase-diagrams": "10.5281/zenodo.24909113",
+  "phase-registry": "10.5281/zenodo.24909114"
  },
  "release_tag": "v2026.10.1",
  "version": "2026.10.1"

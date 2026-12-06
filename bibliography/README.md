@@ -5,7 +5,7 @@ assessments behind its TDB files, the original evaluations behind the assessed (
 leads — with Crossref bibliographic metadata, the role each paper plays in ORCHID, counts of the evidence ORCHID
 released from it, and typed relations between papers, TDB files and handbook diagrams.
 
-Release `v2026.10` (bibliography 0.1). Built by `tools/build_bibliography.py` (orchid-project.org;
+Release `v2026.10.1` (bibliography 0.1). Built by `tools/build_bibliography.py` (orchid-project.org;
 deterministic, offline from a Crossref response cache; `--check` verifies these files).
 
 ## Counts
@@ -99,4 +99,4 @@ One record: `https://data.orchid-project.org/bibliography/papers/<key>.json` wit
 ## Licence
 
 Crossref bibliographic metadata: CC0 (as distributed by Crossref). ORCHID-derived fields (roles, evidence counts,
-relations, systems, checks): CC BY 4.0 — cite this bibliography: R. Arróyave, J. Saal, D. Shin, ORCHID-Bibliography: papers and typed citation relations (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736021.
+relations, systems, checks): CC BY 4.0 — cite this bibliography: R. Arróyave, J. Saal, D. Shin, ORCHID-Bibliography: papers and typed citation relations (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.24909106.

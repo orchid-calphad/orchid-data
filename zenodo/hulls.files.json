@@ -19,7 +19,7 @@
  ],
  "exclude": [],
  "n_files": 18202,
- "total_bytes": 129713138,
+ "total_bytes": 129712326,
  "files": [
   {
    "path": "CHANGELOG.md",
@@ -58,13 +58,13 @@
   },
   {
    "path": "README.md",
-   "bytes": 9862,
-   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
+   "bytes": 9642,
+   "sha256": "8c2b133845f01c21b320bba994cb69c4f90c3fc6ce62e933ef23df7d39b836f7"
   },
   {
    "path": "hulls/CITATION.cff",
-   "bytes": 1328,
-   "sha256": "61fdf1a29f40987531d86345604a1b2053901e615f320cac4eab03af7b5b9ee3"
+   "bytes": 1332,
+   "sha256": "857f114043c1cf814e3a56fa8a6880d6cc82ec7be1c84046170e574fea32e59b"
   },
   {
    "path": "hulls/calphad-sgte/AG/AG-AL--AgAl-04Wit.json",
@@ -13543,8 +13543,8 @@
   },
   {
    "path": "hulls/calphad-sgte/catalog.json",
-   "bytes": 2825801,
-   "sha256": "8fbb1613a1cdfa1683b766319d2774ea95423e6cc1997c151bcb56df6135bb77"
+   "bytes": 2825813,
+   "sha256": "54e583dde67fbe379e269cb5cd31defa59e4d42aba9951f4897f6deb30a88557"
   },
   {
    "path": "hulls/calphad-sgte/samples/samples.tar.gz",
@@ -32698,8 +32698,8 @@
   },
   {
    "path": "hulls/dft-mp/catalog.json",
-   "bytes": 2600099,
-   "sha256": "04ef6d7c00a599285947ceb0d0fe127ad0d89cce1d6bf37b88218b8a9be3e18e"
+   "bytes": 2600111,
+   "sha256": "371a2de1c18cca22b7992eef7592ff9647c2283e796823f75bb80a0c88888ae9"
   },
   {
    "path": "hulls/dft-mp/elements.json",
@@ -71428,8 +71428,8 @@
   },
   {
    "path": "hulls/dft-oqmd/catalog.json",
-   "bytes": 2981068,
-   "sha256": "7106ce19b9b0a2e6d4c8c1493b4512361ccf3e4acccb1ca2ca658d9c7af0e0eb"
+   "bytes": 2981080,
+   "sha256": "beeb0c097c60941805ba8b3c6d1674725aa9aa3d3d1acb536aaac6dcd2420170"
   },
   {
    "path": "hulls/dft-oqmd/elements.json",
@@ -91018,18 +91018,18 @@
   },
   {
    "path": "parquet/MANIFEST.json",
-   "bytes": 26761,
-   "sha256": "c701e497f89860849f138f0eabb399743bffe1ee2e72455b3e2513a1257c3b58"
+   "bytes": 26159,
+   "sha256": "9a789207beaca9dbc3e841010bca2bab6e20d55d0022b194f7bb53ac6f7a424c"
   },
   {
    "path": "parquet/hull_vertices.parquet",
-   "bytes": 671421,
-   "sha256": "a0c9376ed912d85223263eb6f5a509dff7c4621c9cbb8de86c4053ed1a0d09ad"
+   "bytes": 671455,
+   "sha256": "729364749b1d1543edac661a0b9091fcd1b34a5663e34eb0d563900ea8e202a8"
   },
   {
    "path": "zenodo/hulls.metadata.json",
-   "bytes": 13210,
-   "sha256": "9ffbd9f2798f9306ab0ca2d443253848bd8db0c2689c750f272a9d1275ca7693"
+   "bytes": 13146,
+   "sha256": "9ca22e8996495227c14036022eb1b29190959157b4932034aa243606fe274d69"
   }
  ]
 }

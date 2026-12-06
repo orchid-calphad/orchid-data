@@ -22,7 +22,7 @@
  ],
  "exclude": [],
  "n_files": 15,
- "total_bytes": 20529435,
+ "total_bytes": 20528552,
  "files": [
   {
    "path": "CHANGELOG.md",
@@ -61,8 +61,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9862,
-   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
+   "bytes": 9642,
+   "sha256": "8c2b133845f01c21b320bba994cb69c4f90c3fc6ce62e933ef23df7d39b836f7"
   },
   {
    "path": "literature/QUALITY_FIXES.md",
@@ -71,8 +71,8 @@
   },
   {
    "path": "literature/dft_parity.json",
-   "bytes": 6100259,
-   "sha256": "02143626f0bd2dff77e45e5b63ba5c2cb19f20412212ebf89bb8420cde34a17f"
+   "bytes": 6100271,
+   "sha256": "3ffc2587e0d02886d9c2db5d474db97bb01bc2372a79caad96842c7753c2ed55"
   },
   {
    "path": "literature/kim2017_crosscheck.json",
@@ -86,18 +86,18 @@
   },
   {
    "path": "parquet/MANIFEST.json",
-   "bytes": 26761,
-   "sha256": "c701e497f89860849f138f0eabb399743bffe1ee2e72455b3e2513a1257c3b58"
+   "bytes": 26159,
+   "sha256": "9a789207beaca9dbc3e841010bca2bab6e20d55d0022b194f7bb53ac6f7a424c"
   },
   {
    "path": "parquet/dft_parity.parquet",
-   "bytes": 299694,
-   "sha256": "f6135e120530fe040f4adac7dc430b2ace52757fc065558b3e65dc3e5e9ced53"
+   "bytes": 299732,
+   "sha256": "578358a0131095d117a101f5ca5fb8e4c958d42bb093e7af7883dc613ac040fa"
   },
   {
    "path": "zenodo/dft-benchmark.metadata.json",
-   "bytes": 15556,
-   "sha256": "9e90073f2f1f41d2062a143997381c4d8d9bbd7e4a72f200ad509871df101472"
+   "bytes": 15445,
+   "sha256": "31cd73a567f6cc4856f2d9350dbc4266dc40b409b323760f6a90e8daf2b7ac69"
   }
  ]
 }

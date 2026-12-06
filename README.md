@@ -54,15 +54,15 @@ source of every value (its paper and DOI).
 
 | Dataset | Content | DOI |
 |---|---|---|
-| ORCHID literature values | `literature/` (except the DFT benchmark files), Parquet `literature_values`, `papers`, `experimental_context` | [10.5281/zenodo.PENDING-literature](https://doi.org/10.5281/zenodo.PENDING-literature) |
-| ORCHID calculated binary phase diagrams | `phase-diagrams/`, Parquet `phase_diagram_index`, `phase_diagram_invariants` | [10.5281/zenodo.PENDING-phase-diagrams](https://doi.org/10.5281/zenodo.PENDING-phase-diagrams) |
-| ORCHID binary convex hulls (Materials Project, OQMD, assessed CALPHAD) | `hulls/`, Parquet `hull_vertices` | [10.5281/zenodo.PENDING-hulls](https://doi.org/10.5281/zenodo.PENDING-hulls) |
-| ORCHID DFT-vs-experiment formation-enthalpy benchmark | `literature/dft_parity.json`, `literature/kim2017_crosscheck.*`, Parquet `dft_parity` | [10.5281/zenodo.PENDING-dft-benchmark](https://doi.org/10.5281/zenodo.PENDING-dft-benchmark) |
-| ORCHID phase registry (binary systems) | `phases/` (registry JSON, CSV, Parquet, JSON-LD, structure types, review queue) | [10.5281/zenodo.PENDING-phase-registry](https://doi.org/10.5281/zenodo.PENDING-phase-registry) |
-| ORCHID assessed phase assemblages (binary systems) | `assessed-phase-assemblages/` (JSONL, CSV, Parquet, ESPEI ZPF datasets, exclusions) | [10.5281/zenodo.PENDING-assessed-phase-assemblages](https://doi.org/10.5281/zenodo.PENDING-assessed-phase-assemblages) |
-| ORCHID ESPEI datasets from the literature | `espei/` (ESPEI JSON per evidence class, index, references, validation, DFT calibration) | [10.5281/zenodo.PENDING-espei](https://doi.org/10.5281/zenodo.PENDING-espei) |
-| ORCHID bibliography | `bibliography/` (papers, edges, per-paper and per-system JSON, BibTeX, CSL-JSON, JSON-LD), Parquet `bibliography_papers`, `bibliography_edges` | [10.5281/zenodo.PENDING-bibliography](https://doi.org/10.5281/zenodo.PENDING-bibliography) |
-| ORCHID data | umbrella: documentation, licences, `DATASET_CARD.md`, Parquet manifest, Zenodo metadata | [10.5281/zenodo.PENDING-orchid-data](https://doi.org/10.5281/zenodo.PENDING-orchid-data) |
+| ORCHID literature values | `literature/` (except the DFT benchmark files), Parquet `literature_values`, `papers`, `experimental_context` | [10.5281/zenodo.24909110](https://doi.org/10.5281/zenodo.24909110) |
+| ORCHID calculated binary phase diagrams | `phase-diagrams/`, Parquet `phase_diagram_index`, `phase_diagram_invariants` | [10.5281/zenodo.24909113](https://doi.org/10.5281/zenodo.24909113) |
+| ORCHID binary convex hulls (Materials Project, OQMD, assessed CALPHAD) | `hulls/`, Parquet `hull_vertices` | [10.5281/zenodo.24909109](https://doi.org/10.5281/zenodo.24909109) |
+| ORCHID DFT-vs-experiment formation-enthalpy benchmark | `literature/dft_parity.json`, `literature/kim2017_crosscheck.*`, Parquet `dft_parity` | [10.5281/zenodo.24909107](https://doi.org/10.5281/zenodo.24909107) |
+| ORCHID phase registry (binary systems) | `phases/` (registry JSON, CSV, Parquet, JSON-LD, structure types, review queue) | [10.5281/zenodo.24909114](https://doi.org/10.5281/zenodo.24909114) |
+| ORCHID assessed phase assemblages (binary systems) | `assessed-phase-assemblages/` (JSONL, CSV, Parquet, ESPEI ZPF datasets, exclusions) | [10.5281/zenodo.24909104](https://doi.org/10.5281/zenodo.24909104) |
+| ORCHID ESPEI datasets from the literature | `espei/` (ESPEI JSON per evidence class, index, references, validation, DFT calibration) | [10.5281/zenodo.24909108](https://doi.org/10.5281/zenodo.24909108) |
+| ORCHID bibliography | `bibliography/` (papers, edges, per-paper and per-system JSON, BibTeX, CSL-JSON, JSON-LD), Parquet `bibliography_papers`, `bibliography_edges` | [10.5281/zenodo.24909106](https://doi.org/10.5281/zenodo.24909106) |
+| ORCHID data | umbrella: documentation, licences, `DATASET_CARD.md`, Parquet manifest, Zenodo metadata | [10.5281/zenodo.24909111](https://doi.org/10.5281/zenodo.24909111) |
 
 Machine-readable: a top-level `cite_as` object (text, BibTeX, DOI) in every index/catalog JSON and in each
 `literature/systems/*.json`; `orchid.cite_as` metadata in the Parquet files; `literature/CITATION.txt` beside the
