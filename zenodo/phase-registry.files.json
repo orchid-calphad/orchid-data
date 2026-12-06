@@ -19,17 +19,17 @@
   "phases/pages/**"
  ],
  "n_files": 1267,
- "total_bytes": 124476234,
+ "total_bytes": 124882874,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 49388,
-   "sha256": "05bf08161c0f19039784a3c966cda329a1c9e778ed85253e497059f8de92dc6a"
+   "bytes": 49715,
+   "sha256": "189555e94dcaf4aa20afbd59a44232e3214a9c870a0583c2afd6110cb77be10c"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 12742450,
-   "sha256": "82695f5897ca6f4cf903a5c77424acae5e584c3c371f7883728e2ad92ec6dbf4"
+   "bytes": 13147624,
+   "sha256": "6639bb8f312aaef46adae27710daca9ca36f090bc26beab6808f6cc37862c83b"
   },
   {
    "path": "CITATIONS.json",
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9412,
-   "sha256": "d1f817a27b1de99b8c14fc7ea3fa6db0f125e4641fe00a6414117128c1803202"
+   "bytes": 9413,
+   "sha256": "e173a0fba2f276a11d1a6a595ef2ba5508c6581eb537e2bd542a574711aa423f"
   },
   {
    "path": "phases/CITATION.cff",
@@ -74,7 +74,7 @@
   {
    "path": "phases/SCHEMA.md",
    "bytes": 18229,
-   "sha256": "9b68d78f7e221b1580f7025a7a9cac0a3bb09c681df2cfe93b72d5730ea33a78"
+   "sha256": "8b8abc56a6918c9d7347de9824911be0334b71aeae13c0ceaa7bf291313862f6"
   },
   {
    "path": "phases/TDB_PROVENANCE.md",
@@ -88,38 +88,38 @@
   },
   {
    "path": "phases/index.json",
-   "bytes": 1264421,
-   "sha256": "ec4fca9699b7f40e0db53c11648c1cd305310f51952951c03c57c003f054ff1b"
+   "bytes": 1264426,
+   "sha256": "f9b3b2c650afa11db96e5699b8c2465825afcf59b189a2c1608ae7dfe7d07f28"
   },
   {
    "path": "phases/parquet.json",
    "bytes": 584,
-   "sha256": "4ac66c40b88ef12f08db28065dcfb3663c8d08ac3242691a9394408767335ed5"
+   "sha256": "26f9f3725b9359ccb593243996f309a605dbbba433b911bf8021288aefc62321"
   },
   {
    "path": "phases/registry.csv",
-   "bytes": 3308389,
-   "sha256": "59c4759c8658c41e948d2feb2601eecb868091a21c73d073ac6b1c6965a48e9e"
+   "bytes": 3308443,
+   "sha256": "3e21e6978eab3d5ba30fa56d2a412f981a319a082c974a981456d459aa21a136"
   },
   {
    "path": "phases/registry.json",
-   "bytes": 7814452,
-   "sha256": "9f4a82aeacd3ee48e7cc8b50b197640cc3ee582e53808ef62bea29cfeff08ecc"
+   "bytes": 7814482,
+   "sha256": "58ac2d82fd167dbb48210b2da8a54878362252c7fa156b1f1b12afa9388cf695"
   },
   {
    "path": "phases/registry.jsonld",
-   "bytes": 26583911,
-   "sha256": "888a653319e0b0a1c91b5d87990b3984e3cf2af07adb78ee2e1f45cd6aea91a2"
+   "bytes": 26584364,
+   "sha256": "2625dec839ec1ac1f7889e3b4947c3b08c68bc00f9c5b75ae027ac9166a0035c"
   },
   {
    "path": "phases/registry.parquet",
-   "bytes": 451893,
-   "sha256": "d183ba2b267eaa96c84c56b3f744f23f7866bce22ad071ac66b7611518750301"
+   "bytes": 451948,
+   "sha256": "ba8ecb8625541b1e1ca57b9b7eff6851e285abb5e872bb6d3ebf1618cb1bea98"
   },
   {
    "path": "phases/review_queue.json",
    "bytes": 1794144,
-   "sha256": "d893e3367939d7aa130af010c31a96274e97e8eabe26ae9b593287d637f9e48b"
+   "sha256": "f6e75967da0dfea7c978f8e02fa2f42537309cacba3086137a394c1d9f4573ac"
   },
   {
    "path": "phases/structure_types.csv",
@@ -129,7 +129,7 @@
   {
    "path": "phases/structure_types.json",
    "bytes": 915849,
-   "sha256": "a89632f1ccecdc7dceee4702b6b0828fce73f43bd26e061d5f70592456929ea5"
+   "sha256": "3d4488166fe189f8564357598de09701bfb186fa42553074451ae638c11efa43"
   },
   {
    "path": "phases/structure_types.parquet",
@@ -178,8 +178,8 @@
   },
   {
    "path": "phases/systems/AG-CA.json",
-   "bytes": 86596,
-   "sha256": "918a9e578ac1b219275eb950de997910086cc3617fff429e270b8a53d52eb29e"
+   "bytes": 86572,
+   "sha256": "eb77552af09c5199990f6892b206633c45dd02e23cb6077bfd04fee2c0d7b269"
   },
   {
    "path": "phases/systems/AG-CD.json",
@@ -1609,7 +1609,7 @@
   {
    "path": "phases/systems/BI-TE.json",
    "bytes": 126362,
-   "sha256": "5b21d80a5223b9924d863cee90e0eb01637ed6fef4fdcd1b105fcd8543905513"
+   "sha256": "799f34e0c0e4735f6a49c7295890e890669a7f705dd2a67a18bdcd18522a2183"
   },
   {
    "path": "phases/systems/BI-TI.json",
@@ -3563,8 +3563,8 @@
   },
   {
    "path": "phases/systems/GA-SN.json",
-   "bytes": 42900,
-   "sha256": "b7ad691b39a56c717756c5190c6dadf1af3131294f9c41f75eb067af6273c912"
+   "bytes": 43515,
+   "sha256": "7f1dd3643d645e048187e70d68dee7606b8830ad5faa7ff0462c6c546ba762aa"
   },
   {
    "path": "phases/systems/GA-SR.json",
@@ -3754,7 +3754,7 @@
   {
    "path": "phases/systems/GE-LI.json",
    "bytes": 104496,
-   "sha256": "af1fab1615c625f608d56c70d4b98655f21975258189e7d14d44256648a8ec8b"
+   "sha256": "a77cc1cf59c4311ad8e8e7d759f08f70fa4c69f4941258b8f3af16e9dadf1be9"
   },
   {
    "path": "phases/systems/GE-LU.json",
@@ -4503,8 +4503,8 @@
   },
   {
    "path": "phases/systems/LI-SB.json",
-   "bytes": 48890,
-   "sha256": "71e4f8dad1ce3cd893312d4f847ad32bb080654291e4f5675422319094601495"
+   "bytes": 48881,
+   "sha256": "ed52b2a17525bbdf7b60a3d026ca7e8da65a3126d35faa51754d7b229dbb145a"
   },
   {
    "path": "phases/systems/LI-SC.json",
@@ -4649,7 +4649,7 @@
   {
    "path": "phases/systems/MG-SI.json",
    "bytes": 104291,
-   "sha256": "a967bd0625414619d442af7d44fe5c2b5fed3c1ea76bdd9dd500c87668ae0b15"
+   "sha256": "48cd2da98bc6db672fa0ed954a8a644c5793fa447e60a2a027d09ebc477f730e"
   },
   {
    "path": "phases/systems/MG-SM.json",
@@ -5288,8 +5288,8 @@
   },
   {
    "path": "phases/systems/NI-TB.json",
-   "bytes": 106463,
-   "sha256": "97fb2b04b680ecd0c850d4a9e5baea379a22f51763311a36e73ff67631a5911c"
+   "bytes": 106422,
+   "sha256": "ff32eb1f46cb307eeea4c13016e68b5db05e20048eac87b0ade177658b2e7d74"
   },
   {
    "path": "phases/systems/NI-TE.json",
@@ -6354,7 +6354,7 @@
   {
    "path": "zenodo/phase-registry.metadata.json",
    "bytes": 14310,
-   "sha256": "e8410feb51ac756d13ddf0493a69352f6c843a76c37ed185d92cddf1fad8a8a1"
+   "sha256": "defd6a9d001cbc6dabe31ab14a82f56b32ea4bb71abec82011b7c59942fd5e68"
   }
  ]
 }

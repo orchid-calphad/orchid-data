@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 15,
- "total_bytes": 19532991,
+ "total_bytes": 19943256,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 49388,
-   "sha256": "05bf08161c0f19039784a3c966cda329a1c9e778ed85253e497059f8de92dc6a"
+   "bytes": 49715,
+   "sha256": "189555e94dcaf4aa20afbd59a44232e3214a9c870a0583c2afd6110cb77be10c"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 12742450,
-   "sha256": "82695f5897ca6f4cf903a5c77424acae5e584c3c371f7883728e2ad92ec6dbf4"
+   "bytes": 13147624,
+   "sha256": "6639bb8f312aaef46adae27710daca9ca36f090bc26beab6808f6cc37862c83b"
   },
   {
    "path": "CITATIONS.json",
@@ -61,8 +61,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9412,
-   "sha256": "d1f817a27b1de99b8c14fc7ea3fa6db0f125e4641fe00a6414117128c1803202"
+   "bytes": 9413,
+   "sha256": "e173a0fba2f276a11d1a6a595ef2ba5508c6581eb537e2bd542a574711aa423f"
   },
   {
    "path": "literature/QUALITY_FIXES.md",
@@ -71,8 +71,8 @@
   },
   {
    "path": "literature/dft_parity.json",
-   "bytes": 6090051,
-   "sha256": "96107c7badce8abe7d39b684f1b4ee702fefbcdcfaa6846dd8a693671735a650"
+   "bytes": 6094560,
+   "sha256": "23c464bce61c32f601f0fb79ef55ee253d4bb31c79ca97714bed14cc8b5d1149"
   },
   {
    "path": "literature/kim2017_crosscheck.json",
@@ -87,17 +87,17 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "f034d49e3a77097c62e78b0de31a11422b703d8f3768dfb79b366b2321a5c01b"
+   "sha256": "cc01a0dd32bea63fbea91049840d4f947792585263c1b397a12116e2161337fb"
   },
   {
    "path": "parquet/dft_parity.parquet",
-   "bytes": 299255,
-   "sha256": "2f6024a97bd18f7d0a0ea6acd057cfd8d1aaa2222ce9d95d68b1891be51875c1"
+   "bytes": 299509,
+   "sha256": "1db9223ee9183f1b4fe4a69b16ea14a954c7ba141ac1ccc8572625bd056cf5d5"
   },
   {
    "path": "zenodo/dft-benchmark.metadata.json",
    "bytes": 14673,
-   "sha256": "e3ecaba65fdab134d95957d0793b7235b1c6a849e4f809ab70e40468a49ea0ef"
+   "sha256": "863d609e8eebfd1242dfecc2a73f146fdab81d1a48c5bde8fb9fec735841b788"
   }
  ]
 }

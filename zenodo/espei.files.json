@@ -17,17 +17,17 @@
  ],
  "exclude": [],
  "n_files": 8615,
- "total_bytes": 86259233,
+ "total_bytes": 86664735,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 49388,
-   "sha256": "05bf08161c0f19039784a3c966cda329a1c9e778ed85253e497059f8de92dc6a"
+   "bytes": 49715,
+   "sha256": "189555e94dcaf4aa20afbd59a44232e3214a9c870a0583c2afd6110cb77be10c"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 12742450,
-   "sha256": "82695f5897ca6f4cf903a5c77424acae5e584c3c371f7883728e2ad92ec6dbf4"
+   "bytes": 13147624,
+   "sha256": "6639bb8f312aaef46adae27710daca9ca36f090bc26beab6808f6cc37862c83b"
   },
   {
    "path": "CITATIONS.json",
@@ -56,8 +56,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9412,
-   "sha256": "d1f817a27b1de99b8c14fc7ea3fa6db0f125e4641fe00a6414117128c1803202"
+   "bytes": 9413,
+   "sha256": "e173a0fba2f276a11d1a6a595ef2ba5508c6581eb537e2bd542a574711aa423f"
   },
   {
    "path": "espei/BORIDE_EVIDENCE_REVIEW.json",

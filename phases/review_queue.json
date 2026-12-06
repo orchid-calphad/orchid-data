@@ -22559,7 +22559,7 @@
      "detail": "BiTe-24Zho.tdb: 'Prototype BiSe (hP12, P-3m1)'"
     }
    ],
-   "literature_values": 25
+   "literature_values": 55
   },
   {
    "id": "phase:bi-ti:bi2ti",
@@ -60067,7 +60067,7 @@
      "detail": "NiTb-24Rah.tdb: 'Prototype Ce2Ni7 (hP36, P6_3/mmc) and Co7Gd2 (hR18, R-3m)'"
     }
    ],
-   "literature_values": 21
+   "literature_values": 31
   },
   {
    "id": "phase:ni-te:ni20te17",

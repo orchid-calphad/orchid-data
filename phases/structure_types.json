@@ -14,7 +14,7 @@
   "open-tdb/hulls/dft-mp/catalog.json": "d5cbcdd8535214082b4fe7256af1d426edd1770c3df8253b69fb6b92a099d302",
   "open-tdb/hulls/dft-oqmd/catalog.json": "442f2fd62b3acb628c29b600e30443728d290ce7d06ce77dd574eb92ae967d2c",
   "orchid-data/literature/papers.json": "6575cf6f500e572a344305c3f9a80385d17727c544a84402ced615841fc670d7",
-  "orchid-data/literature/systems/*.json (sha256 of 'sha256  name' lines)": "e03811134bc6f2860b693905bcd8452f60874fb9829842daf0d866786b06dc22",
+  "orchid-data/literature/systems/*.json (sha256 of 'sha256  name' lines)": "2e1465866f82bb8e6ef0d1279f5dcf0ae4495f10e3ff5ccb351bb057a3e3ef30",
   "orchid-data/phase-diagrams/sgte/*.json (sha256 of 'sha256  name' lines)": "7e39f0a48f79f63c57d0296f25a3c45210edf50233477b93e0e2017ccd5160a3",
   "orchid-pipeline origin/main:databases (git tree id)": "a8ed3aa4252a581510fb06fff73d87ab32b57024",
   "orchid-project.org/tools/doi_corrections.json": "1406a2c1b91197ce810bbced42af8ecf80fe2c58b53e5bef60091cdf47655d96",
