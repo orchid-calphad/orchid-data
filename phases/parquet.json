@@ -1,8 +1,8 @@
 {
  "table": "registry.parquet",
  "rows": 10430,
- "csv_sha256": "2377394c80abc189dceed293a626a6a582a929ebf423f2bd70c5e75eefc4901e",
- "content_sha256": "6907dacfaf9029e7849fc013e4b7b4aba9dafd2e60032a3b6f0469607c1f916e",
+ "csv_sha256": "605bb8779f8de6d8e8f26a23798bef1e4c0ad9930a102d57aac2c423fbcf52f9",
+ "content_sha256": "f92d14355a7b411efc3b5a1c543c0a0e24d119d2e9523efd29a1d4cb37be2e3c",
  "note": "content_sha256 = SHA-256 of the canonical JSON rows (sorted keys); independent of the Parquet encoder",
  "structure_types": {
   "table": "structure_types.parquet",

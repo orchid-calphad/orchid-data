@@ -17,17 +17,17 @@
  ],
  "exclude": [],
  "n_files": 2162,
- "total_bytes": 54774054,
+ "total_bytes": 54832367,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 52907,
-   "sha256": "e61f46b2d964f5ef5942254dc203275e060c6bde35d3c032dab7af4e73a844ad"
+   "bytes": 54895,
+   "sha256": "885426c44b626b371fa94e5ea66606960ece2891527e79fc1ed31c25ab9fd579"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13631899,
-   "sha256": "fe927098e43e4a9c13c4c3daeb80729288a0e2a80e3c64b9855fa5d955dfa044"
+   "bytes": 13688224,
+   "sha256": "f3a192c7647f98e823a4bbc2e28ee50e03cff4d265744d33ac1233b95ec07e50"
   },
   {
    "path": "CITATIONS.json",
@@ -57,7 +57,7 @@
   {
    "path": "README.md",
    "bytes": 9415,
-   "sha256": "44fbcfb010ae7c814dceab04de5025151fe4f1f83bd7401c54df95b5495659de"
+   "sha256": "19ff8b412af9b1456731368f9df5a7093783d36c0074f43508f9436da6151c63"
   },
   {
    "path": "assessed-phase-assemblages/CITATION.cff",

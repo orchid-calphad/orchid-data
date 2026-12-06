@@ -2,13 +2,13 @@
 
 Reference: G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162. doi:10.1038/sdata.2017.162 (Figshare dataset doi:10.6084/m9.figshare.7289723, MIT (Figshare dataset)).
 
-ORCHID candidates: 1454 experimental, accepted, signed HM_FORM records (kJ/mol-atom) over 611 formulas.
+ORCHID candidates: 1456 experimental, accepted, signed HM_FORM records (kJ/mol-atom) over 611 formulas.
 
 Reference file: `[internal path redacted]` (1276 rows; complete file, SHA-256 matches).
 
 | n formulas in common | MAE | median abs diff | sign agreement | differ > 10 |
 |---:|---:|---:|---:|---:|
-| 161 | 3.597 | 0.858 | 1.0 | 18 |
+| 161 | 3.608 | 0.858 | 1.0 | 18 |
 
 | formula | ORCHID median | Kim median | difference | ORCHID ids |
 |---|---:|---:|---:|---|

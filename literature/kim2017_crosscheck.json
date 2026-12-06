@@ -9,12 +9,12 @@
  "inputs": {
   "literature": {
    "path": "data/literature/orchid-literature.jsonl.gz",
-   "sha256": "ab6d40065a8b2b71bc079d80ea994b6a168091c819b3cac5d92b59f2df0c2f2b"
+   "sha256": "f0b545bdaeca26d48934fb73e5fe066069c21461d3fcd8c21805c0ed23df372b"
   }
  },
  "orchid_candidates": {
   "formulas": 611,
-  "records": 1454
+  "records": 1456
  },
  "reference": {
   "citation": "G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162.",
@@ -293,7 +293,7 @@
     "orchid_median": -14.225
    }
   ],
-  "mae": 3.597,
+  "mae": 3.608,
   "median_abs_difference": 0.858,
   "n_differ_more_than_10": 18,
   "n_overlap_formulas": 161,

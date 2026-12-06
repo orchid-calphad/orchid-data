@@ -1,0 +1,517 @@
+[
+  {
+    "old_id": "ORC-JV4QYU4UGB",
+    "new_id": "ORC-JV4QYU4UGB.63e60e",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin",
+      "temperature_bound",
+      "temperature_uncertainty"
+    ]
+  },
+  {
+    "old_id": "ORC-3MCGPSPI34",
+    "new_id": "ORC-3MCGPSPI34.75d73e",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "chemical_system",
+      "elements",
+      "fold_lso",
+      "system",
+      "temperature_printed"
+    ]
+  },
+  {
+    "old_id": "ORC-X2SXXKZOB3",
+    "new_id": "ORC-X2SXXKZOB3.efbf1d",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources"
+    ]
+  },
+  {
+    "old_id": "ORC-3WZQTNJ2NB.596a10",
+    "new_id": "ORC-3WZQTNJ2NB.e001f5",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin",
+      "overall_composition"
+    ]
+  },
+  {
+    "old_id": "ORC-3WZQTNJ2NB.9b161d",
+    "new_id": "ORC-3WZQTNJ2NB.65dce7",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-IDNKLNVEIR",
+    "new_id": "ORC-IDNKLNVEIR.43906c",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "chemical_system",
+      "elements",
+      "flags",
+      "fold_lso",
+      "gate_failures",
+      "overall_composition",
+      "phases",
+      "system"
+    ]
+  },
+  {
+    "old_id": "ORC-R2V56ARAZJ.e90338",
+    "new_id": "ORC-R2V56ARAZJ.a7641b",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "temperature_uncertainty"
+    ]
+  },
+  {
+    "old_id": "ORC-DPUKVFX775.798ddd",
+    "new_id": "ORC-DPUKVFX775.88e868",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-DPUKVFX775.813291",
+    "new_id": "ORC-DPUKVFX775.d33495",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-OTD2VAOVCD.5a5388",
+    "new_id": "ORC-OTD2VAOVCD.792eb3",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-OTD2VAOVCD.ddb7d4",
+    "new_id": "ORC-OTD2VAOVCD.a8a027",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-OTD2VAOVCD.e7cadc",
+    "new_id": "ORC-OTD2VAOVCD.a2109f",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-QA2GU6QNKT.36189b",
+    "new_id": "ORC-QA2GU6QNKT.ecf3c4",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-QA2GU6QNKT.0118c8",
+    "new_id": "ORC-QA2GU6QNKT.93a247",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-QA2GU6QNKT.e1748c",
+    "new_id": "ORC-QA2GU6QNKT.60bd5a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-QA2GU6QNKT.de1121",
+    "new_id": "ORC-QA2GU6QNKT.deecfe",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-FIZHRAX3MJ.2ba266",
+    "new_id": "ORC-FIZHRAX3MJ.48a7fe",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin",
+      "overall_composition",
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-FIZHRAX3MJ.de65ec",
+    "new_id": "ORC-FIZHRAX3MJ.624b1a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin",
+      "overall_composition",
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-DAY45LDIMT.6a3c99",
+    "new_id": "ORC-DAY45LDIMT.e055f8",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-DAY45LDIMT.e2555d",
+    "new_id": "ORC-DAY45LDIMT.3e0292",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-42HR6B6LUU.0028e2",
+    "new_id": "ORC-42HR6B6LUU.bbd3c9",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "chemical_system",
+      "elements",
+      "fold_lso",
+      "phases",
+      "system"
+    ]
+  },
+  {
+    "old_id": "ORC-42HR6B6LUU.3bf076",
+    "new_id": "ORC-42HR6B6LUU.1a12cd",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "chemical_system",
+      "elements",
+      "fold_lso",
+      "origin",
+      "phases",
+      "system"
+    ]
+  },
+  {
+    "old_id": "ORC-XUT6XC3RMJ",
+    "new_id": "ORC-XUT6XC3RMJ.172858",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phase_compositions"
+    ]
+  },
+  {
+    "old_id": "ORC-RXIHFSCXQX",
+    "new_id": "ORC-RXIHFSCXQX.b66e40",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases",
+      "pressure_Pa",
+      "pressure_basis"
+    ]
+  },
+  {
+    "old_id": "ORC-42JXV7O2YM",
+    "new_id": "ORC-42JXV7O2YM.707229",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-AZNOJH7LAT",
+    "new_id": "ORC-AZNOJH7LAT.406d87",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases",
+      "temperature_printed"
+    ]
+  },
+  {
+    "old_id": "ORC-3TLPQHLLVN",
+    "new_id": "ORC-3TLPQHLLVN.dc38ea",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources"
+    ]
+  },
+  {
+    "old_id": "ORC-RPDJVCSP7E",
+    "new_id": "ORC-RPDJVCSP7E.38c855",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases",
+      "transition_kind"
+    ]
+  },
+  {
+    "old_id": "ORC-U2UUZ4UEW7",
+    "new_id": "ORC-U2UUZ4UEW7.b02560",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin",
+      "reaction",
+      "temperature_printed"
+    ]
+  },
+  {
+    "old_id": "ORC-NAYU3RGLLU.0b223e",
+    "new_id": "ORC-NAYU3RGLLU.2f296f",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-NAYU3RGLLU.963098",
+    "new_id": "ORC-NAYU3RGLLU.16fb57",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phase_compositions",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-NAYU3RGLLU.a6c22d",
+    "new_id": "ORC-NAYU3RGLLU.60ea0a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phase_compositions",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-NTANTKH7CM",
+    "new_id": "ORC-NTANTKH7CM.8af81a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "conditions",
+      "origin",
+      "phases",
+      "reaction",
+      "transition_kind"
+    ]
+  },
+  {
+    "old_id": "ORC-EJQGH4RA2D.d2d3a0",
+    "new_id": "ORC-EJQGH4RA2D.cecdd8",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-M5QNKPA4DA",
+    "new_id": "ORC-M5QNKPA4DA.8ea7d8",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phase_compositions"
+    ]
+  },
+  {
+    "old_id": "ORC-OM55C25FAI",
+    "new_id": "ORC-OM55C25FAI.809687",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources"
+    ]
+  },
+  {
+    "old_id": "ORC-U4DXCOIE7P.004f2e",
+    "new_id": "ORC-U4DXCOIE7P.5fa146",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-U4DXCOIE7P.0f21d4",
+    "new_id": "ORC-U4DXCOIE7P.54fa7f",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-U4DXCOIE7P.1aae82",
+    "new_id": "ORC-U4DXCOIE7P.c857ab",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-U4DXCOIE7P.b4c312",
+    "new_id": "ORC-U4DXCOIE7P.0c0d3a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-U4DXCOIE7P.b9167a",
+    "new_id": "ORC-U4DXCOIE7P.b0e421",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-U4DXCOIE7P.f8e0f6",
+    "new_id": "ORC-U4DXCOIE7P.ba0b7a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "unit"
+    ]
+  },
+  {
+    "old_id": "ORC-4BVD62KO3C",
+    "new_id": "ORC-4BVD62KO3C.47502f",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases",
+      "reaction"
+    ]
+  },
+  {
+    "old_id": "ORC-4NLQEFFGDH.e1e0ca",
+    "new_id": "ORC-4NLQEFFGDH.dffd1c",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "property"
+    ]
+  },
+  {
+    "old_id": "ORC-4NLQEFFGDH.47944c",
+    "new_id": "ORC-4NLQEFFGDH.685521",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-4NLQEFFGDH.0391bf",
+    "new_id": "ORC-4NLQEFFGDH.7f0035",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-MQ72L6G4KX.23a28c",
+    "new_id": "ORC-MQ72L6G4KX.bfdaa0",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "evidence_class",
+      "origin",
+      "phase_compositions"
+    ]
+  },
+  {
+    "old_id": "ORC-MQ72L6G4KX.7693af",
+    "new_id": "ORC-MQ72L6G4KX.b43ba7",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "duplicate_of",
+      "evidence_class",
+      "flags",
+      "gate_failures",
+      "origin",
+      "phase_compositions"
+    ]
+  },
+  {
+    "old_id": "ORC-FT7MNS6HTF.0a9473",
+    "new_id": "ORC-FT7MNS6HTF.515354",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-FT7MNS6HTF.7753c8",
+    "new_id": "ORC-FT7MNS6HTF.c4aec8",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-FT7MNS6HTF.90d595",
+    "new_id": "ORC-FT7MNS6HTF.acbc5f",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-FT7MNS6HTF.b645aa",
+    "new_id": "ORC-FT7MNS6HTF.a32fd7",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin"
+    ]
+  },
+  {
+    "old_id": "ORC-FT7MNS6HTF.efd887",
+    "new_id": "ORC-FT7MNS6HTF.706d99",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "cited_sources",
+      "origin",
+      "phases"
+    ]
+  },
+  {
+    "old_id": "ORC-ZHQSV7IXWI.592e6b",
+    "new_id": "ORC-ZHQSV7IXWI.19cc0a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "structure"
+    ]
+  }
+]

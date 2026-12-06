@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 24,
- "total_bytes": 13953137,
+ "total_bytes": 14011452,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 52907,
-   "sha256": "e61f46b2d964f5ef5942254dc203275e060c6bde35d3c032dab7af4e73a844ad"
+   "bytes": 54895,
+   "sha256": "885426c44b626b371fa94e5ea66606960ece2891527e79fc1ed31c25ab9fd579"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13631899,
-   "sha256": "fe927098e43e4a9c13c4c3daeb80729288a0e2a80e3c64b9855fa5d955dfa044"
+   "bytes": 13688224,
+   "sha256": "f3a192c7647f98e823a4bbc2e28ee50e03cff4d265744d33ac1233b95ec07e50"
   },
   {
    "path": "CITATION.cff",
@@ -52,7 +52,7 @@
   {
    "path": "DATASET_CARD.md",
    "bytes": 61994,
-   "sha256": "1fb7d5c1e5f0d64a3542d6c24ee138cf688357763c92e13643e7b0dc48750843"
+   "sha256": "6ca5ef7b51002d4ba2d3f2d769675f37c438107f347017243984e6ee22429aec"
   },
   {
    "path": "LICENSE",
@@ -72,12 +72,12 @@
   {
    "path": "README.md",
    "bytes": 9415,
-   "sha256": "44fbcfb010ae7c814dceab04de5025151fe4f1f83bd7401c54df95b5495659de"
+   "sha256": "19ff8b412af9b1456731368f9df5a7093783d36c0074f43508f9436da6151c63"
   },
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "d26fafa80276079b85722b37e8bf1c244c4ce578802bb36cc9ebcd34bb085ad6"
+   "sha256": "86df4d1c2d74ecb4da0f62db5d9460a32bde1c413f7185d480d29ad4728e0335"
   },
   {
    "path": "zenodo/README.md",
@@ -96,8 +96,8 @@
   },
   {
    "path": "zenodo/dft-benchmark.metadata.json",
-   "bytes": 14673,
-   "sha256": "863d609e8eebfd1242dfecc2a73f146fdab81d1a48c5bde8fb9fec735841b788"
+   "bytes": 14674,
+   "sha256": "f8d9e09857056074706d28951874f6a3626ba630346d8dca8208dd18c28c71ab"
   },
   {
    "path": "zenodo/dois.json",
@@ -107,7 +107,7 @@
   {
    "path": "zenodo/espei.metadata.json",
    "bytes": 14484,
-   "sha256": "198a81673e85d9a9ce3376d107330ec6ce0a15a8c2e1f3b586313bcc87159f79"
+   "sha256": "f13a97955c6925c2cecf77afcb518ec2be53525abe512333e0bb0a16e09f6501"
   },
   {
    "path": "zenodo/hulls.metadata.json",
@@ -117,17 +117,17 @@
   {
    "path": "zenodo/literature.metadata.json",
    "bytes": 14939,
-   "sha256": "9d42384b1beebd96237e727c223b086f946a5b222316f8d0d417ab4d9fa5aff4"
+   "sha256": "b77ff125988b942527f7056dcf397917b158d925d4b276c0e8d88b41be3b8258"
   },
   {
    "path": "zenodo/metadata_numbers.json",
-   "bytes": 9242,
-   "sha256": "87602765d4f68babfdf94eeff4b760bb9fe2f393cb8a963a3d7825e08e647d0e"
+   "bytes": 9243,
+   "sha256": "9261aabf67a39e36baa203d248329654a78e00ef5a86aee1ae8f8bb3a69889fa"
   },
   {
    "path": "zenodo/orchid-data.metadata.json",
    "bytes": 15201,
-   "sha256": "a52c17e2b5e20eed13a911ed087c9d51dd0995466bad77ce3b068cf2e34ac813"
+   "sha256": "bc341d2d7a5f9101c58826271ba1de41e7ab89610106e09be6209c9b781e0958"
   },
   {
    "path": "zenodo/orchid-examples.metadata.json",
@@ -142,7 +142,7 @@
   {
    "path": "zenodo/phase-registry.metadata.json",
    "bytes": 14310,
-   "sha256": "defd6a9d001cbc6dabe31ab14a82f56b32ea4bb71abec82011b7c59942fd5e68"
+   "sha256": "3d2be5b6c694ed2c521872c4808e78abbe4a82a4b9ef879daa25caa7964f83b4"
   }
  ]
 }

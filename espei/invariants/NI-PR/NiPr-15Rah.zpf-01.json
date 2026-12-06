@@ -148,7 +148,7 @@
   "orchid",
   "calphad_certified"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-M7IBWAHBAH ORC-NUASBN5ABQ ORC-XE3PGJIN4A ORC-OM55C25FAI",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-M7IBWAHBAH ORC-NUASBN5ABQ ORC-XE3PGJIN4A ORC-OM55C25FAI.809687",
  "bibtex": "huang2005_84b691",
  "orchid": {
   "status": "Version 1, machine-extracted",
@@ -173,7 +173,7 @@
     "measured_in": "doi:10.1007/s11669-005-0107-3"
    },
    {
-    "id": "ORC-OM55C25FAI",
+    "id": "ORC-OM55C25FAI.809687",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.09.116",
     "measured_in": "doi:10.1007/s11669-005-0107-3"
@@ -350,7 +350,7 @@
     "calphad_check": "agrees"
    },
    {
-    "id": "ORC-OM55C25FAI",
+    "id": "ORC-OM55C25FAI.809687",
     "espei_certified": true,
     "calphad_check": "agrees"
    }

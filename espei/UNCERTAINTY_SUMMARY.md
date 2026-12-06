@@ -27,7 +27,7 @@ Per folder and output: how many values carry a printed uncertainty, how many hav
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |
 | experimental | SM_FORM | 42 | 19 | 23 | 0 | 0 | 0 | 0 | 42 | 7 | 30 | J/mol-atom/K | 0.5 | 1.0 | 1.0 | 1.55 | 5.4 |
 | experimental | ZPF | 1054 | 0 | 0 | 0 | 0 | 1054 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
-| invariants | ZPF | 5533 | 0 | 0 | 0 | 0 | 5533 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
+| invariants | ZPF | 5532 | 0 | 0 | 0 | 0 | 5532 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
 | model | ACR_B | 7 | 0 | 0 | 7 | 0 | 0 | 0 | 7 | 0 | 7 | 1 (activity) | 999.9774 | 1000.0147 | 1000.0996 | 1000.1571 | 1000.2149 |
 | model | ACR_CU | 21 | 0 | 0 | 21 | 0 | 0 | 0 | 21 | 0 | 21 | 1 (activity) | 999.9072 | 999.9634 | 1000.0181 | 1000.0375 | 1000.2979 |
 | model | ACR_MO | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 11 | 0 | 11 | 1 (activity) | 999.8504 | 999.9157 | 1000.019 | 1000.082 | 1000.1402 |

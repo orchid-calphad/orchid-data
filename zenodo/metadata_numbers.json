@@ -2,7 +2,7 @@
  "_comment": "Every number in the descriptions of zenodo/*.metadata.json (except ORCHID-Assemblages, written by tools/build_assessed_assemblages.py) with the release file it was read from. Written by tools/build_zenodo_metadata.py.",
  "numbers": {
   "accepted": {
-   "value": 66260,
+   "value": 66261,
    "source": "parquet/literature_values.parquet"
   },
   "asm_diagrams": {
@@ -130,7 +130,7 @@
    "source": "espei/index.json"
   },
   "es_values": {
-   "value": 12678,
+   "value": 12677,
    "source": "espei/index.json"
   },
   "es_version": {
@@ -138,19 +138,19 @@
    "source": "espei/validation.json"
   },
   "ev_dft": {
-   "value": 6150,
+   "value": 6152,
    "source": "parquet/literature_values.parquet"
   },
   "ev_experimental": {
-   "value": 36288,
+   "value": 36297,
    "source": "parquet/literature_values.parquet"
   },
   "ev_model": {
-   "value": 26153,
+   "value": 26157,
    "source": "parquet/literature_values.parquet"
   },
   "ev_unspecified": {
-   "value": 4951,
+   "value": 4937,
    "source": "parquet/literature_values.parquet"
   },
   "ex_commit": {
@@ -222,19 +222,19 @@
    "source": "orchid-project.org tools/human_review_summary_20261026.json (review summary sha256 4c49428bb7a7849b)"
   },
   "kim_differ": {
-   "value": 19,
+   "value": 18,
    "source": "literature/kim2017_crosscheck.json"
   },
   "kim_mae": {
-   "value": "3.76",
+   "value": "3.61",
    "source": "literature/kim2017_crosscheck.json"
   },
   "kim_overlap": {
-   "value": 160,
+   "value": 161,
    "source": "literature/kim2017_crosscheck.json"
   },
   "kim_sign": {
-   "value": "99",
+   "value": "100",
    "source": "literature/kim2017_crosscheck.json"
   },
   "lit_biblio": {
@@ -262,7 +262,7 @@
    "source": "literature/dft_parity.json"
   },
   "par_mp": {
-   "value": 3681,
+   "value": 3684,
    "source": "literature/dft_parity.json"
   },
   "par_mp_mae": {
@@ -270,7 +270,7 @@
    "source": "literature/dft_parity.json"
   },
   "par_mp_n": {
-   "value": 1070,
+   "value": 1072,
    "source": "literature/dft_parity.json"
   },
   "par_mp_spearman": {
@@ -278,7 +278,7 @@
    "source": "literature/dft_parity.json"
   },
   "par_oqmd": {
-   "value": 3969,
+   "value": 3972,
    "source": "literature/dft_parity.json"
   },
   "par_oqmd_mae": {
@@ -286,7 +286,7 @@
    "source": "literature/dft_parity.json"
   },
   "par_oqmd_n": {
-   "value": 1107,
+   "value": 1109,
    "source": "literature/dft_parity.json"
   },
   "par_oqmd_spearman": {
@@ -294,11 +294,11 @@
    "source": "literature/dft_parity.json"
   },
   "par_points": {
-   "value": 7650,
+   "value": 7656,
    "source": "literature/dft_parity.json"
   },
   "par_records": {
-   "value": 4069,
+   "value": 4072,
    "source": "literature/dft_parity.json"
   },
   "pd_engine": {
@@ -326,7 +326,7 @@
    "source": "parquet/phase_diagram_index.parquet"
   },
   "pg_equilibrium": {
-   "value": 5780,
+   "value": 5781,
    "source": "parquet/literature_values.parquet (property_group)"
   },
   "pg_formation": {
@@ -354,7 +354,7 @@
    "source": "phases/registry.json"
   },
   "reg_names": {
-   "value": 43274,
+   "value": 43275,
    "source": "phases/registry.json"
   },
   "reg_phases": {
@@ -398,7 +398,7 @@
    "source": "parquet/literature_values.parquet"
   },
   "values": {
-   "value": 73542,
+   "value": 73543,
    "source": "parquet/literature_values.parquet"
   }
  }

@@ -486,7 +486,7 @@ Liquid-stability systems: above_a_boiling_point 82, element_not_a_condensed_liqu
 | below_espei_temperature_floor: non-equilibrium (solver) value below 298.15 K: ESPEI's filter_temperatures would drop it silently, so it is left out here and listed | 2 |
 | blocked_by_flag:magnitude_suspect: the published value is flagged magnitude_suspect | 14 |
 | blocked_by_flag:system_mismatch: the published value is flagged system_mismatch | 18 |
-| composition_differs_from_release: a ZPF vertex composition is not among the published phase compositions | 93 |
+| composition_differs_from_release: a ZPF vertex composition is not among the published phase compositions | 94 |
 | composition_not_at_compound: compound formation value whose printed composition differs from the compound's formula composition in the target TDB by more than 0.01 | 15 |
 | duplicate_identical_zpf: E3: identical ZPF region (same phases, temperature and compositions) already written from another dataset (another assessment folder or another paper quoting the same invariant); kept once with every source in `also_reported_as` | 680 |
 | duplicate_of_other_dataset: the same published observation (ORCHID id) already supplies this value in another dataset of the folder | 1 |
@@ -582,7 +582,7 @@ Datasets dropped (listed in `validation.json`, `dropped_datasets`):
 - `value_differs_from_release`: 53
 - `zpf_region_inert`: 237
 
-Datasets kept with some values removed: **1405** (`orchid.values_dropped`, index `n_values_dropped`). Observation match: id 13145 (`id`: same ORCHID id as in the release; `row`: the only published value of the same table row, value check passed).
+Datasets kept with some values removed: **1406** (`orchid.values_dropped`, index `n_values_dropped`). Observation match: id 13145 (`id`: same ORCHID id as in the release; `row`: the only published value of the same table row, value check passed).
 
 ## DFT endmember datasets
 
@@ -656,7 +656,7 @@ Values per folder and output (sigma_effective in ESPEI units):
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |
 | experimental | SM_FORM | 42 | 19 | 23 | 0 | 0 | 0 | 0 | 42 | 7 | 30 | J/mol-atom/K | 0.5 | 1.0 | 1.0 | 1.55 | 5.4 |
 | experimental | ZPF | 1054 | 0 | 0 | 0 | 0 | 1054 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
-| invariants | ZPF | 5533 | 0 | 0 | 0 | 0 | 5533 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
+| invariants | ZPF | 5532 | 0 | 0 | 0 | 0 | 5532 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
 | model | ACR_B | 7 | 0 | 0 | 7 | 0 | 0 | 0 | 7 | 0 | 7 | 1 (activity) | 999.9774 | 1000.0147 | 1000.0996 | 1000.1571 | 1000.2149 |
 | model | ACR_CU | 21 | 0 | 0 | 21 | 0 | 0 | 0 | 21 | 0 | 21 | 1 (activity) | 999.9072 | 999.9634 | 1000.0181 | 1000.0375 | 1000.2979 |
 | model | ACR_MO | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 11 | 0 | 11 | 1 (activity) | 999.8504 | 999.9157 | 1000.019 | 1000.082 | 1000.1402 |

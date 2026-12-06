@@ -26,7 +26,7 @@
  },
  "totals": {
   "datasets": 6655,
-  "values": 12678,
+  "values": 12677,
   "by_folder": {
    "experimental": {
     "datasets": 1314,
@@ -40,7 +40,7 @@
    },
    "invariants": {
     "datasets": 1545,
-    "values": 5051,
+    "values": 5050,
     "systems": 464
    },
    "dft/literature": {
@@ -175,7 +175,7 @@
    "below_espei_temperature_floor": 2,
    "blocked_by_flag:magnitude_suspect": 14,
    "blocked_by_flag:system_mismatch": 18,
-   "composition_differs_from_release": 93,
+   "composition_differs_from_release": 94,
    "composition_not_at_compound": 15,
    "duplicate_identical_zpf": 680,
    "duplicate_of_other_dataset": 1,
@@ -210,7 +210,7 @@
    "experimental/multi_reader": 2499,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
-   "invariants/multi_reader": 5507,
+   "invariants/multi_reader": 5506,
    "invariants/single_reader_text_layer": 32,
    "model/multi_reader": 774,
    "model/single_reader": 7,
@@ -389566,11 +389566,10 @@
     "CUGA_GAM_1",
     "CUGA_GAM_2",
     "CUGA_GAM_3",
-    "HCP_A3",
     "LIQUID"
    ],
-   "n_values": 5,
-   "n_values_dropped": 0,
+   "n_values": 4,
+   "n_values_dropped": 1,
    "T_min_K": 532.0,
    "T_max_K": 1110.0,
    "evidence_class": "experimental",
@@ -389586,13 +389585,12 @@
    ],
    "observation_ids": [
     "ORC-JY4UV5DX2O",
-    "ORC-XUT6XC3RMJ",
     "ORC-UJLOHXGG7G",
     "ORC-7QQB2SHHS2",
     "ORC-LEDBBFDV7T"
    ],
    "reader_agreement": {
-    "multi_reader": 5
+    "multi_reader": 4
    },
    "reader_agreement_source": "release",
    "caveats": [],
@@ -389609,7 +389607,7 @@
    "sigma_max": null,
    "sigma_effective_median": null,
    "sigma_basis_counts": {
-    "zpf": 5
+    "zpf": 4
    },
    "dft_calibration_stratum": null,
    "tdb": null,
@@ -428338,7 +428336,7 @@
     "ORC-M7IBWAHBAH",
     "ORC-NUASBN5ABQ",
     "ORC-XE3PGJIN4A",
-    "ORC-OM55C25FAI"
+    "ORC-OM55C25FAI.809687"
    ],
    "reader_agreement": {
     "multi_reader": 7

@@ -17,17 +17,17 @@
  ],
  "exclude": [],
  "n_files": 8820,
- "total_bytes": 88425736,
+ "total_bytes": 88482023,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 52907,
-   "sha256": "e61f46b2d964f5ef5942254dc203275e060c6bde35d3c032dab7af4e73a844ad"
+   "bytes": 54895,
+   "sha256": "885426c44b626b371fa94e5ea66606960ece2891527e79fc1ed31c25ab9fd579"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13631899,
-   "sha256": "fe927098e43e4a9c13c4c3daeb80729288a0e2a80e3c64b9855fa5d955dfa044"
+   "bytes": 13688224,
+   "sha256": "f3a192c7647f98e823a4bbc2e28ee50e03cff4d265744d33ac1233b95ec07e50"
   },
   {
    "path": "CITATIONS.json",
@@ -57,7 +57,7 @@
   {
    "path": "README.md",
    "bytes": 9415,
-   "sha256": "44fbcfb010ae7c814dceab04de5025151fe4f1f83bd7401c54df95b5495659de"
+   "sha256": "19ff8b412af9b1456731368f9df5a7093783d36c0074f43508f9436da6151c63"
   },
   {
    "path": "espei/BORIDE_EVIDENCE_REVIEW.json",
@@ -87,7 +87,7 @@
   {
    "path": "espei/README.md",
    "bytes": 31380,
-   "sha256": "4d58e9cbeab27ef994cb04326a7d412c0dacd16d14b3778b5c8904240a385482"
+   "sha256": "e800d295ee8b485ede2e6a1594f4b85d25049a46680300cb6f6157fcb7673e46"
   },
   {
    "path": "espei/SCHEMA.md",
@@ -102,7 +102,7 @@
   {
    "path": "espei/UNCERTAINTY_SUMMARY.md",
    "bytes": 5684,
-   "sha256": "24bce4a83bcfd532b4dcd828f6b1100d442f198369d2fc80f04f36531d654154"
+   "sha256": "26c626d9b4ecd5781fefff9d77b0d58b779d1a030dcd4585f6916a077e857259"
   },
   {
    "path": "espei/UPSTREAM_CORRECTIONS.md",
@@ -112,7 +112,7 @@
   {
    "path": "espei/VALIDATION.md",
    "bytes": 65626,
-   "sha256": "896642f585ff2684a6644d1b6ba6fbef22dd660e661da71fbd284164e8ec6fb0"
+   "sha256": "a0ec01822c69b6e53f31e6aad545ca602162a40470aa20cbf3717a30d8099c89"
   },
   {
    "path": "espei/assessed/AG-AL/AgAl-04Wit.AG-AL-p46.json",
@@ -7866,8 +7866,8 @@
   },
   {
    "path": "espei/derived/invariant-brackets/NI-PR/NiPr-15Rah.zpf-01.json",
-   "bytes": 5614,
-   "sha256": "ab855ca32b6b4b047b6e0715216eaaa9d2699b57e0e75ccfc5b80e5db634651e"
+   "bytes": 5635,
+   "sha256": "1c32068727f99ec85379d3a96b90e1377d54599f88e7d53f2f133f1e308dd748"
   },
   {
    "path": "espei/derived/invariant-brackets/NI-PR/NiPr-15Rah.zpf-02.json",
@@ -33816,13 +33816,13 @@
   },
   {
    "path": "espei/index.csv",
-   "bytes": 4711416,
-   "sha256": "59e29816e0410c363b79618709568b3eb8764edeaa4c14c7c98a25d8dbb190ee"
+   "bytes": 4711401,
+   "sha256": "013c6930f39523c6b9f67b5a2193a6bd16ef5423b44afff19de2d512ee9f42ee"
   },
   {
    "path": "espei/index.json",
-   "bytes": 11871455,
-   "sha256": "d80fcbf62da0da08d60a12d1e419a6586dc822aec910fe418fd6450f3c0d7dcf"
+   "bytes": 11871426,
+   "sha256": "e001428032fc60e199df6f8e00fcea0e5937c5e93701e9f80966d48697fb6027"
   },
   {
    "path": "espei/invariants/AG-AL/AgAl-04Wit.zpf-00.json",
@@ -37101,8 +37101,8 @@
   },
   {
    "path": "espei/invariants/CU-GA/CuGa-08Li.zpf-01.json",
-   "bytes": 10968,
-   "sha256": "fd72ac84e7c770151581d6a3088c7f79bb374f430fedec55924ea9364a91877f"
+   "bytes": 8776,
+   "sha256": "c4230f13396c0f51d6fc075c465b42c102d27fa38e5e40672357f761910de510"
   },
   {
    "path": "espei/invariants/CU-GA/CuGa-08Li.zpf-02.json",
@@ -40136,8 +40136,8 @@
   },
   {
    "path": "espei/invariants/NI-PR/NiPr-15Rah.zpf-01.json",
-   "bytes": 7868,
-   "sha256": "f66994dac287203dbf35ec9aacdf2cfff11158574d366a183d2eafd663bd5f0a"
+   "bytes": 7889,
+   "sha256": "482108747d74251189c12ee777db19922e860863d262c77990c8fbdf13b7c10b"
   },
   {
    "path": "espei/invariants/NI-PR/NiPr-15Rah.zpf-02.json",
@@ -44111,13 +44111,13 @@
   },
   {
    "path": "espei/validation.json",
-   "bytes": 4387432,
-   "sha256": "74c2e5de550e03726b48491d7f64f51deaba21058b8158bd6c63731f0891dace"
+   "bytes": 4387600,
+   "sha256": "3c1b9e9ef93a91caa6e74b800ba88e990c76d73adee44865326ec99bed263671"
   },
   {
    "path": "zenodo/espei.metadata.json",
    "bytes": 14484,
-   "sha256": "198a81673e85d9a9ce3376d107330ec6ce0a15a8c2e1f3b586313bcc87159f79"
+   "sha256": "f13a97955c6925c2cecf77afcb518ec2be53525abe512333e0bb0a16e09f6501"
   }
  ]
 }

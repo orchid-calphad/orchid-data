@@ -65720,6 +65720,12 @@
    "index": 8,
    "reason": "not_espei_ready:literature_gate",
    "orchid_id": "ORC-LXN3IADT6Q.77744b"
+  },
+  {
+   "source": "invariants/espei/CuGa-08Li/zpf-01.json",
+   "index": 1,
+   "reason": "composition_differs_from_release",
+   "orchid_id": "ORC-XUT6XC3RMJ.172858"
   }
  ],
  "drop_reasons": {
@@ -168024,7 +168030,7 @@
  },
  "summary": {
   "datasets": 6655,
-  "values": 12678,
+  "values": 12677,
   "by_folder": {
    "experimental": {
     "datasets": 1314,
@@ -168038,7 +168044,7 @@
    },
    "invariants": {
     "datasets": 1545,
-    "values": 5051,
+    "values": 5050,
     "systems": 464
    },
    "dft/literature": {
@@ -168173,7 +168179,7 @@
    "below_espei_temperature_floor": 2,
    "blocked_by_flag:magnitude_suspect": 14,
    "blocked_by_flag:system_mismatch": 18,
-   "composition_differs_from_release": 93,
+   "composition_differs_from_release": 94,
    "composition_not_at_compound": 15,
    "duplicate_identical_zpf": 680,
    "duplicate_of_other_dataset": 1,
@@ -168208,7 +168214,7 @@
    "experimental/multi_reader": 2499,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
-   "invariants/multi_reader": 5507,
+   "invariants/multi_reader": 5506,
    "invariants/single_reader_text_layer": 32,
    "model/multi_reader": 774,
    "model/single_reader": 7,
