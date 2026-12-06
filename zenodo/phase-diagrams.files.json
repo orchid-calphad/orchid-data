@@ -20,17 +20,17 @@
  ],
  "exclude": [],
  "n_files": 2792,
- "total_bytes": 137635535,
+ "total_bytes": 137864960,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 50641,
-   "sha256": "80825f468a25e199e62ce3c8c3beb3bab6d6fc578665edca95b3e4168e607679"
+   "bytes": 51835,
+   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13369275,
-   "sha256": "7910553cb63ee556fd3c9d7609cd11fc1291171205b23ba9771f9eae88105169"
+   "bytes": 13597506,
+   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
   },
   {
    "path": "CITATIONS.json",
@@ -65,7 +65,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "65e43c52b1a2008668644e471f71c6a6bca0657309ae6104a7f439b0c678fcf8"
+   "sha256": "a5a90921be6621375d16ef805ca6b065ee400a2c7e3ca24541f147a87912b6e5"
   },
   {
    "path": "parquet/phase_diagram_index.parquet",

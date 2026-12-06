@@ -19,17 +19,17 @@
   "phases/pages/**"
  ],
  "n_files": 1267,
- "total_bytes": 125105453,
+ "total_bytes": 125334877,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 50641,
-   "sha256": "80825f468a25e199e62ce3c8c3beb3bab6d6fc578665edca95b3e4168e607679"
+   "bytes": 51835,
+   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13369275,
-   "sha256": "7910553cb63ee556fd3c9d7609cd11fc1291171205b23ba9771f9eae88105169"
+   "bytes": 13597506,
+   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
   },
   {
    "path": "CITATIONS.json",
@@ -74,7 +74,7 @@
   {
    "path": "phases/SCHEMA.md",
    "bytes": 18229,
-   "sha256": "8b8abc56a6918c9d7347de9824911be0334b71aeae13c0ceaa7bf291313862f6"
+   "sha256": "ad96d4ddbd74f81f8cc56607526ffdaaf8538ccee7c9d66c45c53804a0dd58f3"
   },
   {
    "path": "phases/TDB_PROVENANCE.md",
@@ -89,22 +89,22 @@
   {
    "path": "phases/index.json",
    "bytes": 1264426,
-   "sha256": "f9b3b2c650afa11db96e5699b8c2465825afcf59b189a2c1608ae7dfe7d07f28"
+   "sha256": "d7a65e5711d4f9aff8e53a48956ff7a6e3ae42d8ef126549b8265f795cab80ef"
   },
   {
    "path": "phases/parquet.json",
    "bytes": 584,
-   "sha256": "26f9f3725b9359ccb593243996f309a605dbbba433b911bf8021288aefc62321"
+   "sha256": "dea75fada04465576aa3defecba6bfc914cbe04dd4aaf355e899c94e52fea781"
   },
   {
    "path": "phases/registry.csv",
    "bytes": 3308443,
-   "sha256": "3e21e6978eab3d5ba30fa56d2a412f981a319a082c974a981456d459aa21a136"
+   "sha256": "2377394c80abc189dceed293a626a6a582a929ebf423f2bd70c5e75eefc4901e"
   },
   {
    "path": "phases/registry.json",
    "bytes": 7814482,
-   "sha256": "179812efc4ba12fd252f5d6c1a41a358116c05e04c1721aace890d2e1d00da06"
+   "sha256": "d73afc8d6225fc087215678268c8ab529f1c8db5cdc4b94946fac6a6601ef14d"
   },
   {
    "path": "phases/registry.jsonld",
@@ -113,8 +113,8 @@
   },
   {
    "path": "phases/registry.parquet",
-   "bytes": 451948,
-   "sha256": "ba8ecb8625541b1e1ca57b9b7eff6851e285abb5e872bb6d3ebf1618cb1bea98"
+   "bytes": 451947,
+   "sha256": "d12c7c65ecb6a4402d8519417687d573796f08f6bf588e46492daed6ebe3d2fa"
   },
   {
    "path": "phases/review_queue.json",
@@ -129,7 +129,7 @@
   {
    "path": "phases/structure_types.json",
    "bytes": 915849,
-   "sha256": "adc22b9d07e655b3b016d18105db65dad3916972a317ef1cf92592b9e90cba74"
+   "sha256": "0976b03c40e41437084b98530e61131d437467a0da4cf17b608fccf045200d19"
   },
   {
    "path": "phases/structure_types.parquet",
@@ -4504,7 +4504,7 @@
   {
    "path": "phases/systems/LI-SB.json",
    "bytes": 48881,
-   "sha256": "ed52b2a17525bbdf7b60a3d026ca7e8da65a3126d35faa51754d7b229dbb145a"
+   "sha256": "6b2953ad844b1d1c000d06ac27a166a0a0df6b379f5d8cc6a383d00eee62b22d"
   },
   {
    "path": "phases/systems/LI-SC.json",

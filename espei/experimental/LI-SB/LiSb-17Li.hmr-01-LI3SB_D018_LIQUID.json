@@ -5,7 +5,6 @@
   "VA"
  ],
  "phases": [
-  "LI3SB_D018",
   "LIQUID"
  ],
  "conditions": {
@@ -33,16 +32,10 @@
  "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-SCT4AX4CNS.4c1cfb",
  "reference_states": {
   "LI": {
-   "phase": "BCC_A2",
-   "fixed_state_variables": {
-    "T": 298.15
-   }
+   "phase": "LIQUID"
   },
   "SB": {
-   "phase": "RHOMBOHEDRAL_A7",
-   "fixed_state_variables": {
-    "T": 298.15
-   }
+   "phase": "LIQUID"
   }
  },
  "weight": 1.0,
@@ -118,20 +111,11 @@
  },
  "orchid_phase_assignment": {
   "phases": [
-   "LI3SB_D018",
    "LIQUID"
   ],
   "basis": {
    "printed_labels": 1
   },
-  "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
-  "outside_calculated_field": [
-   {
-    "id": "ORC-SCT4AX4CNS.4c1cfb",
-    "phase": "LI3SB_D018",
-    "x": 0.4418,
-    "T_K": 979.0
-   }
-  ]
+  "rule": "tools/phase_rule.py; README.md, 'Phase assignment'"
  }
 }

@@ -488524,7 +488524,6 @@
    ],
    "output": "HMR",
    "phases": [
-    "LI3SB_D018",
     "LIQUID"
    ],
    "n_values": 1,
@@ -489147,7 +489146,6 @@
    ],
    "output": "HMR",
    "phases": [
-    "LI3SB_D018",
     "LIQUID"
    ],
    "n_values": 1,

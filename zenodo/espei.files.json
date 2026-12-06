@@ -17,17 +17,17 @@
  ],
  "exclude": [],
  "n_files": 8820,
- "total_bytes": 88161452,
+ "total_bytes": 88390271,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 50641,
-   "sha256": "80825f468a25e199e62ce3c8c3beb3bab6d6fc578665edca95b3e4168e607679"
+   "bytes": 51835,
+   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13369275,
-   "sha256": "7910553cb63ee556fd3c9d7609cd11fc1291171205b23ba9771f9eae88105169"
+   "bytes": 13597506,
+   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
   },
   {
    "path": "CITATIONS.json",
@@ -31921,8 +31921,8 @@
   },
   {
    "path": "espei/experimental/LI-SB/LiSb-17Li.hmr-00-LI3SB_D018_LIQUID-u-ORC-CJLV4LOPNF_05ee0f.json",
-   "bytes": 4967,
-   "sha256": "cf12041a245e7405777161fc1abffe87ee5340f7ca3f9ba437f1105e510f0a09"
+   "bytes": 4934,
+   "sha256": "dfe336128a52f281a633b4be28b4502a299f48cefaf559678824983ef8642ac9"
   },
   {
    "path": "espei/experimental/LI-SB/LiSb-17Li.hmr-00-LIQUID-u-ORC-27ENRZHFIH_228cbe.json",
@@ -32031,13 +32031,13 @@
   },
   {
    "path": "espei/experimental/LI-SB/LiSb-17Li.hmr-01-LI3SB_D018_LIQUID.json",
-   "bytes": 4414,
-   "sha256": "40ae9f1b6d5b59907ed3c82c1bebb469b7db44842042d1f8b98106f0e8b44cf8"
+   "bytes": 4125,
+   "sha256": "66dcf847adc2f6f8de87f02673edc9bc8c5413cfefbe5c4728556891e60631e8"
   },
   {
    "path": "espei/experimental/LI-SB/LiSb-17Li.hmr-01-LIQUID.json",
-   "bytes": 11562,
-   "sha256": "5dd53ff58d407d93fca74f24deea483d93529aca35cb480fd17dc87219d2ace8"
+   "bytes": 11449,
+   "sha256": "7e16605a542a6d9716e46607ed179f46829108a58ec76469b7108e05520fac9a"
   },
   {
    "path": "espei/experimental/LI-SB/LiSb-17Li.hmr-02.json",
@@ -32151,8 +32151,8 @@
   },
   {
    "path": "espei/experimental/LI-SB/LiSb-17Li.hmr-10-LIQUID.json",
-   "bytes": 16333,
-   "sha256": "fcf8fe2189298057fb066288ee69751e190751e49f395426bf2b770897d5865c"
+   "bytes": 16220,
+   "sha256": "a795c311c286462820ac4a8fe0441eb4b723af5cd512b4288703ee43f3b3bfd6"
   },
   {
    "path": "espei/experimental/LI-SI/LiSi-14Bra.hmr-00.json",
@@ -33816,13 +33816,13 @@
   },
   {
    "path": "espei/index.csv",
-   "bytes": 4711438,
-   "sha256": "fdd8a995170806c6fe4719ebe1bf722efeb42530140adc895b0df2ebbea4115a"
+   "bytes": 4711416,
+   "sha256": "59e29816e0410c363b79618709568b3eb8764edeaa4c14c7c98a25d8dbb190ee"
   },
   {
    "path": "espei/index.json",
-   "bytes": 11871491,
-   "sha256": "c62d0be28050968ad1c6887435261b2e5a23405eb28f32fc75af71cca089cecd"
+   "bytes": 11871455,
+   "sha256": "d80fcbf62da0da08d60a12d1e419a6586dc822aec910fe418fd6450f3c0d7dcf"
   },
   {
    "path": "espei/invariants/AG-AL/AgAl-04Wit.zpf-00.json",

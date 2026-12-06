@@ -25,17 +25,17 @@
   "literature/kim2017_crosscheck.*"
  ],
  "n_files": 1517,
- "total_bytes": 330756906,
+ "total_bytes": 330980816,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 50641,
-   "sha256": "80825f468a25e199e62ce3c8c3beb3bab6d6fc578665edca95b3e4168e607679"
+   "bytes": 51835,
+   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13369275,
-   "sha256": "7910553cb63ee556fd3c9d7609cd11fc1291171205b23ba9771f9eae88105169"
+   "bytes": 13597506,
+   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
   },
   {
    "path": "CITATIONS.json",
@@ -50,7 +50,7 @@
   {
    "path": "DATASET_CARD.md",
    "bytes": 61994,
-   "sha256": "5a0ac9cc384232a511020a43c7292364cf8f1cfacfee3405d90bb9ea27c13547"
+   "sha256": "31ed980bb270ac633be32d11055f92fbbee59a1f30b3fe6795f49715c144d34f"
   },
   {
    "path": "LICENSE",
@@ -139,13 +139,13 @@
   },
   {
    "path": "literature/orchid-literature.csv.gz",
-   "bytes": 11200479,
-   "sha256": "f510c2ef4fd06643399d095ce7bdad3cc4dea0f11c426607b6554536b615f7ce"
+   "bytes": 11201340,
+   "sha256": "bd7d5b02323190a4c74cebd18abbcaf075a53a3e5c440b0a4073182322e51655"
   },
   {
    "path": "literature/orchid-literature.jsonl.gz",
-   "bytes": 10954117,
-   "sha256": "9eb355ada142b4b20731e8d5e87c85dff044eb45458261012f494350f494c504"
+   "bytes": 10954677,
+   "sha256": "d99ce51e0abb196ae19df29f64856d1478dae2d494860a4f320f639215b4f079"
   },
   {
    "path": "literature/papers.json",
@@ -5659,13 +5659,13 @@
   },
   {
    "path": "literature/systems/LI-SB.json",
-   "bytes": 1834968,
-   "sha256": "a4cfeaef9a440b0fa45aa5aaa0c351c90b5301a7135e47d776c4d69938137802"
+   "bytes": 1834908,
+   "sha256": "f0e7d2e6ab2fd3a562662b9d138c8a5172fe730ca31bfe0122cf2584117c4a48"
   },
   {
    "path": "literature/systems/LI-SB.part2.json",
-   "bytes": 498418,
-   "sha256": "789e30347910556d4b96552f1ca8c662a3d9ff38dab290f1a23e9d47a6d1d454"
+   "bytes": 490395,
+   "sha256": "c69def9eb6696904b4f5e6986b6dba3df407a984c15d758875624554e9242b05"
   },
   {
    "path": "literature/systems/LI-SC.json",
@@ -7590,7 +7590,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "65e43c52b1a2008668644e471f71c6a6bca0657309ae6104a7f439b0c678fcf8"
+   "sha256": "a5a90921be6621375d16ef805ca6b065ee400a2c7e3ca24541f147a87912b6e5"
   },
   {
    "path": "parquet/experimental_context.parquet",
@@ -7599,8 +7599,8 @@
   },
   {
    "path": "parquet/literature_values.parquet",
-   "bytes": 8330252,
-   "sha256": "e5222e81c66dbbc87b3775d2d5d3232b049b59b653300a938a43a6b6dd4bbf5f"
+   "bytes": 8331399,
+   "sha256": "eb51b944012375417e21f1a17cb9bfdbb1d8627116f2f73228d3f852a43c6b45"
   },
   {
    "path": "parquet/papers.parquet",

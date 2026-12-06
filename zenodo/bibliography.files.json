@@ -19,17 +19,17 @@
   "bibliography/pages/**"
  ],
  "n_files": 13751,
- "total_bytes": 231769884,
+ "total_bytes": 231999309,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 50641,
-   "sha256": "80825f468a25e199e62ce3c8c3beb3bab6d6fc578665edca95b3e4168e607679"
+   "bytes": 51835,
+   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13369275,
-   "sha256": "7910553cb63ee556fd3c9d7609cd11fc1291171205b23ba9771f9eae88105169"
+   "bytes": 13597506,
+   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
   },
   {
    "path": "CITATIONS.json",
@@ -109,7 +109,7 @@
   {
    "path": "bibliography/index.json",
    "bytes": 2881338,
-   "sha256": "0fe1244634ec612c25872d8fffda48b22e161d82ae0b2b5f1c6493132550053f"
+   "sha256": "066b8927f3533dd082c6aecfe6758aab01fc61a512a4ed845a599ac438ddab62"
   },
   {
    "path": "bibliography/orchid-bibliography.bib",

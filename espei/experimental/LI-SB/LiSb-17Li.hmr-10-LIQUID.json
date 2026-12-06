@@ -52,16 +52,10 @@
  "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HP5KPJAVEK.b1de7b ORC-UBFXLGUDF3.66c1ee ORC-TWOHK3267T.0639de ORC-DQJUDST43Z.c2827c ORC-KQZDNZX2AN.20a317 ORC-JPQRPXNF4U.f1decc ORC-KCYHXEXQUE.eb5d32 ORC-KUECU2UA5L.16046d ORC-W7XE3PEZ6P.903ea7 ORC-PQYY3PUVQT.eea9af ORC-NLSMYGH5C7.96a120",
  "reference_states": {
   "LI": {
-   "phase": "BCC_A2",
-   "fixed_state_variables": {
-    "T": 298.15
-   }
+   "phase": "LIQUID"
   },
   "SB": {
-   "phase": "RHOMBOHEDRAL_A7",
-   "fixed_state_variables": {
-    "T": 298.15
-   }
+   "phase": "LIQUID"
   }
  },
  "weight": 1.0,
