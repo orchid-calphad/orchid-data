@@ -135,18 +135,18 @@ Table: Enthalpies of formation, Fe–Mo system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe2Mo (λ) |  | -1.534 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 1; `ORC-WN2HCDL4R2` |  |
-| Fe2Mo (λ) | [Fe2Mo](https://data.orchid-project.org/compounds/Fe2Mo.html) | -0.715 kJ/mol-atom | 298.15 | model | -0.183 (mp-aaackivq) | -0.609 (oqmd-27164) | [2] Rajkumar 2014 | Table 8, p. 6, row 3; `ORC-R2C7AVYDRU` |  |
-| Fe2Mo (λ) |  | -0.714 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 2; `ORC-UVWV2QWU4Z` |  |
-| Fe3Mo2 (R) |  | 2.297 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 6; `ORC-GELBUTTY55` |  |
-| Fe3Mo2 (R) |  | 3.773 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 7; `ORC-NAVPSVWKM5` |  |
-| Fe3Mo2 (R) |  | 4.037 kJ/mol-atom | 298.15 | model |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 8; `ORC-2KTR6E7IPM` |  |
-| Fe7Mo6 (μ) |  | -1.418 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 11; `ORC-PP6MZW2RGY` |  |
-| Fe7Mo6 (μ) | [Fe7Mo6](https://data.orchid-project.org/compounds/Fe7Mo6.html) | -0.352 kJ/mol-atom | 298.15 | model | 0.281 (mp-aaabgkpm) | -0.13 (oqmd-30226) | [2] Rajkumar 2014 | Table 8, p. 6, row 13; `ORC-NXQXMGYGSD` |  |
-| Fe7Mo6 (μ) |  | -0.344 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 12; `ORC-NAKZSUVGBI` |  |
-| FeMo (σ) | [FeMo](https://data.orchid-project.org/compounds/FeMo.html) | 4.218 kJ/mol-atom | 298.15 | model |  | 8.387 (oqmd-2084776) | [2] Rajkumar 2014 | Table 8, p. 6, row 18; `ORC-BQSXP6OGSA` |  |
-| FeMo (σ) |  | 4.34 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 17; `ORC-WIKUZCLLIL` |  |
-| FeMo (σ) |  | 4.998 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 16; `ORC-3ATQS4CSR5` |  |
+| Fe2Mo (λ) |  | -1.534 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 1; `ORC-WN2HCDL4R2.c5ccb8` |  |
+| Fe2Mo (λ) | [Fe2Mo](https://data.orchid-project.org/compounds/Fe2Mo.html) | -0.715 kJ/mol-atom | 298.15 | model | -0.183 (mp-aaackivq) | -0.609 (oqmd-27164) | [2] Rajkumar 2014 | Table 8, p. 6, row 3; `ORC-R2C7AVYDRU.333df6` |  |
+| Fe2Mo (λ) |  | -0.714 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 2; `ORC-UVWV2QWU4Z.ccd6c1` |  |
+| Fe3Mo2 (R) |  | 2.297 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 6; `ORC-GELBUTTY55.23a58f` |  |
+| Fe3Mo2 (R) |  | 3.773 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 7; `ORC-NAVPSVWKM5.ad740c` |  |
+| Fe3Mo2 (R) |  | 4.037 kJ/mol-atom | 298.15 | model |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 8; `ORC-2KTR6E7IPM.408e2c` |  |
+| Fe7Mo6 (μ) |  | -1.418 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 11; `ORC-PP6MZW2RGY.a4c24d` |  |
+| Fe7Mo6 (μ) | [Fe7Mo6](https://data.orchid-project.org/compounds/Fe7Mo6.html) | -0.352 kJ/mol-atom | 298.15 | model | 0.281 (mp-aaabgkpm) | -0.13 (oqmd-30226) | [2] Rajkumar 2014 | Table 8, p. 6, row 13; `ORC-NXQXMGYGSD.9ced24` |  |
+| Fe7Mo6 (μ) |  | -0.344 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 12; `ORC-NAKZSUVGBI.238fd1` |  |
+| FeMo (σ) | [FeMo](https://data.orchid-project.org/compounds/FeMo.html) | 4.218 kJ/mol-atom | 298.15 | model |  | 8.387 (oqmd-2084776) | [2] Rajkumar 2014 | Table 8, p. 6, row 18; `ORC-BQSXP6OGSA.4b014f` |  |
+| FeMo (σ) |  | 4.34 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014 | Table 8, p. 6, row 17; `ORC-WIKUZCLLIL.f9e7c7` |  |
+| FeMo (σ) |  | 4.998 kJ/mol-atom | 298.15 | DFT |  |  | [2] Rajkumar 2014; _cites Mihlakovic_ | Table 8, p. 6, row 16; `ORC-3ATQS4CSR5.8f01c9` |  |
 
 ## Other properties
 
@@ -165,34 +165,34 @@ Table: Heat capacity / entropy / enthalpy, Fe–Mo system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 27.443 J/mol-atom/K | 800 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 2; `ORC-XMVEMLQBNF` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 30.671 J/mol-atom/K | 800 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 1; `ORC-UURLEM5LK5` |  |
-| Heat capacity; _printed: Measured Cp^μ (4)_ | 28.692 J/mol-atom/K | 800 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 4; `ORC-A4LBLOWYZW` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 29.396 J/mol-atom/K | 800 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 3; `ORC-ZC6ACNTVM4` |  |
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 27.891 J/mol-atom/K | 900 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 6; `ORC-FB6P2D6PIM` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 31.506 J/mol-atom/K | 900 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 5; `ORC-B5VFEICNPX` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 30.078 J/mol-atom/K | 900 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 7; `ORC-5UZDNTWQQ4` |  |
-| Heat capacity; _printed: Measured Cp^μ (4)_ | 29.76 J/mol-atom/K | 900 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 8; `ORC-EBN6Y6M7Y5` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 32.341 J/mol-atom/K | 1000 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 9; `ORC-RT3EIN4F35` |  |
-| Heat capacity; _printed: Measured Cp^μ (4)_ | 30.828 J/mol-atom/K | 1000 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 12; `ORC-6IKR5YU54W` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 30.8 J/mol-atom/K | 1000 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 11; `ORC-USDNKB7YCZ` |  |
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 28.987 J/mol-atom/K | 1100 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 14; `ORC-YGJDZL65RS` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 33.176 J/mol-atom/K | 1100 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 13; `ORC-4OJT26TWIF` |  |
-| Heat capacity; _printed: Measured Cp^μ (4)_ | 31.896 J/mol-atom/K | 1100 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 16; `ORC-G4JA4HEZ4T` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 31.521 J/mol-atom/K | 1100 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 15; `ORC-QPLIZFQFQJ` |  |
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 29.577 J/mol-atom/K | 1200 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 18; `ORC-RHG7P5KSE3` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 34.011 J/mol-atom/K | 1200 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 17; `ORC-YMPHX5RK7M` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 32.259 J/mol-atom/K | 1200 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 19; `ORC-IINBPEDLDC` |  |
-| Heat capacity; _printed: Measured Cp^μ (4)_ | 32.964 J/mol-atom/K | 1200 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 20; `ORC-ZYBG4T3PSO` |  |
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 30.221 J/mol-atom/K | 1300 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 22; `ORC-OJKFRBBMM5` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 34.846 J/mol-atom/K | 1300 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 21; `ORC-WC35J75EQR` |  |
-| Heat capacity; _printed: Measured Cp^μ (4)_ | 34.033 J/mol-atom/K | 1300 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 24; `ORC-XPGGSZISDA` |  |
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 30.92 J/mol-atom/K | 1400 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 26; `ORC-QSFHHMHHJ5` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 35.681 J/mol-atom/K | 1400 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 25; `ORC-AFBAJ4KIL2` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 33.8 J/mol-atom/K | 1400 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 27; `ORC-ELWJJGNEBS` |  |
-| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 31.656 J/mol-atom/K | 1500 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 30; `ORC-7CRVS2TXEH` |  |
-| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 36.516 J/mol-atom/K | 1500 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 29; `ORC-J64TYLKHNI` |  |
-| Heat capacity; _printed: Calculated Cp^μ (3)_ | 34.596 J/mol-atom/K | 1500 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 31; `ORC-OSFDM4IE4G` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 27.443 J/mol-atom/K | 800 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 2; `ORC-XMVEMLQBNF.9071dd` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 30.671 J/mol-atom/K | 800 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 1; `ORC-UURLEM5LK5.3ae99b` |  |
+| Heat capacity; _printed: Measured Cp^μ (4)_ | 28.692 J/mol-atom/K | 800 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 4; `ORC-A4LBLOWYZW.e484b7` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 29.396 J/mol-atom/K | 800 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 3; `ORC-ZC6ACNTVM4.110c13` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 27.891 J/mol-atom/K | 900 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 6; `ORC-FB6P2D6PIM.2d3023` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 31.506 J/mol-atom/K | 900 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 5; `ORC-B5VFEICNPX.605c16` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 30.078 J/mol-atom/K | 900 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 7; `ORC-5UZDNTWQQ4.79bbe0` |  |
+| Heat capacity; _printed: Measured Cp^μ (4)_ | 29.76 J/mol-atom/K | 900 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 8; `ORC-EBN6Y6M7Y5.5cb842` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 32.341 J/mol-atom/K | 1000 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 9; `ORC-RT3EIN4F35.5df2b6` |  |
+| Heat capacity; _printed: Measured Cp^μ (4)_ | 30.828 J/mol-atom/K | 1000 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 12; `ORC-6IKR5YU54W.250aab` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 30.8 J/mol-atom/K | 1000 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 11; `ORC-USDNKB7YCZ.64e93d` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 28.987 J/mol-atom/K | 1100 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 14; `ORC-YGJDZL65RS.3bd770` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 33.176 J/mol-atom/K | 1100 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 13; `ORC-4OJT26TWIF.c7d60b` |  |
+| Heat capacity; _printed: Measured Cp^μ (4)_ | 31.896 J/mol-atom/K | 1100 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 16; `ORC-G4JA4HEZ4T.66bb6d` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 31.521 J/mol-atom/K | 1100 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 15; `ORC-QPLIZFQFQJ.22059c` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 29.577 J/mol-atom/K | 1200 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 18; `ORC-RHG7P5KSE3.fe818b` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 34.011 J/mol-atom/K | 1200 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 17; `ORC-YMPHX5RK7M.894c46` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 32.259 J/mol-atom/K | 1200 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 19; `ORC-IINBPEDLDC.4af4b0` |  |
+| Heat capacity; _printed: Measured Cp^μ (4)_ | 32.964 J/mol-atom/K | 1200 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 20; `ORC-ZYBG4T3PSO.5ad74c` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 30.221 J/mol-atom/K | 1300 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 22; `ORC-OJKFRBBMM5.3dae29` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 34.846 J/mol-atom/K | 1300 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 21; `ORC-WC35J75EQR.681a64` |  |
+| Heat capacity; _printed: Measured Cp^μ (4)_ | 34.033 J/mol-atom/K | 1300 | μ; _alloy: Fe 0.605, Mo 0.395_ | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 24; `ORC-XPGGSZISDA.825699` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 30.92 J/mol-atom/K | 1400 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 26; `ORC-QSFHHMHHJ5.342172` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 35.681 J/mol-atom/K | 1400 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 25; `ORC-AFBAJ4KIL2.116ece` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 33.8 J/mol-atom/K | 1400 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 27; `ORC-ELWJJGNEBS.519bdb` |  |
+| Heat capacity; _printed: Cp_Mo^bcc (2)_ | 31.656 J/mol-atom/K | 1500 | bcc | experimental | [3] Guillermet 1982; _cites ref. 13_ | Table IV, p. 12, row 30; `ORC-7CRVS2TXEH.b9be14` |  |
+| Heat capacity; _printed: Cp_Fe^fcc (1)_ | 36.516 J/mol-atom/K | 1500 | fcc | experimental | [3] Guillermet 1982 | Table IV, p. 12, row 29; `ORC-J64TYLKHNI.1acfd9` |  |
+| Heat capacity; _printed: Calculated Cp^μ (3)_ | 34.596 J/mol-atom/K | 1500 | μ; _alloy: Fe 0.605, Mo 0.395_ | model | [3] Guillermet 1982 | Table IV, p. 12, row 31; `ORC-OSFDM4IE4G.646f2e` |  |
 
 ### Crystal structure (35)
 
@@ -200,30 +200,30 @@ Table: Crystal structure, Fe–Mo system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 4.669 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 5; `ORC-5EKNC66ZUO.f9cfa0` |  |
-| Lattice a; _printed: a_ | 4.744 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 4; `ORC-NFKK23S4O3.3e8729` |  |
-| Lattice a; _printed: a_ | 10.961 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 10; `ORC-JFNLDN5LIA.6b8fb4` |  |
-| Lattice a; _printed: a_ | 10.956 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 9; `ORC-KIMJSUJ7JN.43d545` |  |
-| Lattice a; _printed: a_ | 4.766 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 15; `ORC-AQJIQW5CLL.ae46cd` |  |
-| Lattice a; _printed: a_ | 4.751 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 14; `ORC-QDG32JGG3P.1dfea3` |  |
-| Lattice a; _printed: a_ | 9.325 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 20; `ORC-I36VPO2LUR.d3fe04` |  |
-| Lattice a; _printed: a_ | 9.218 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 19; `ORC-YIWIDSQCPD.91d6ca` |  |
-| Lattice b; _printed: b_ | 4.669 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 5; `ORC-5EKNC66ZUO.3f810b` |  |
-| Lattice b; _printed: b_ | 4.744 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 4; `ORC-NFKK23S4O3.c0f3da` |  |
-| Lattice b; _printed: b_ | 10.961 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 10; `ORC-JFNLDN5LIA.3125bf` |  |
-| Lattice b; _printed: b_ | 10.956 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 9; `ORC-KIMJSUJ7JN.0df363` |  |
-| Lattice b; _printed: b_ | 4.766 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 15; `ORC-AQJIQW5CLL.50b540` |  |
-| Lattice b; _printed: b_ | 4.751 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 14; `ORC-QDG32JGG3P.86e6f1` |  |
-| Lattice b; _printed: b_ | 9.325 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 20; `ORC-I36VPO2LUR.3a1835` |  |
-| Lattice b; _printed: b_ | 9.218 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 19; `ORC-YIWIDSQCPD.f8c3a3` |  |
-| Lattice c; _printed: c_ | 7.793 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 5; `ORC-5EKNC66ZUO.4c0ee6` |  |
-| Lattice c; _printed: c_ | 7.725 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 4; `ORC-NFKK23S4O3.d4c4ed` |  |
-| Lattice c; _printed: c_ | 19.004 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 10; `ORC-JFNLDN5LIA.8960f6` |  |
-| Lattice c; _printed: c_ | 19.353 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.375_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 9; `ORC-KIMJSUJ7JN.bc7529` |  |
-| Lattice c; _printed: c_ | 25.807 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 15; `ORC-AQJIQW5CLL.9f3940` |  |
-| Lattice c; _printed: c_ | 25.68 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 14; `ORC-QDG32JGG3P.12dd02` |  |
-| Lattice c; _printed: c_ | 4.905 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 20; `ORC-I36VPO2LUR.db96d3` |  |
-| Lattice c; _printed: c_ | 4.813 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 19; `ORC-YIWIDSQCPD.240d5b` |  |
+| Lattice a; _printed: a_ | 4.669 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 5; `ORC-5EKNC66ZUO.887184` |  |
+| Lattice a; _printed: a_ | 4.744 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 4; `ORC-NFKK23S4O3.0170c6` |  |
+| Lattice a; _printed: a_ | 10.961 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 10; `ORC-JFNLDN5LIA.6cbe63` |  |
+| Lattice a; _printed: a_ | 10.956 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 9; `ORC-KIMJSUJ7JN.ad3807` |  |
+| Lattice a; _printed: a_ | 4.766 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 15; `ORC-AQJIQW5CLL.3cfb92` |  |
+| Lattice a; _printed: a_ | 4.751 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 14; `ORC-QDG32JGG3P.8adf1c` |  |
+| Lattice a; _printed: a_ | 9.325 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 20; `ORC-I36VPO2LUR.0a7f0a` |  |
+| Lattice a; _printed: a_ | 9.218 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 19; `ORC-YIWIDSQCPD.873528` |  |
+| Lattice b; _printed: b_ | 4.669 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 5; `ORC-5EKNC66ZUO.0da64e` |  |
+| Lattice b; _printed: b_ | 4.744 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 4; `ORC-NFKK23S4O3.706442` |  |
+| Lattice b; _printed: b_ | 10.961 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 10; `ORC-JFNLDN5LIA.5cdd58` |  |
+| Lattice b; _printed: b_ | 10.956 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 9; `ORC-KIMJSUJ7JN.02c907` |  |
+| Lattice b; _printed: b_ | 4.766 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 15; `ORC-AQJIQW5CLL.f8f07e` |  |
+| Lattice b; _printed: b_ | 4.751 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 14; `ORC-QDG32JGG3P.b5c32d` |  |
+| Lattice b; _printed: b_ | 9.325 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 20; `ORC-I36VPO2LUR.4be2f3` |  |
+| Lattice b; _printed: b_ | 9.218 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 19; `ORC-YIWIDSQCPD.8ad58b` |  |
+| Lattice c; _printed: c_ | 7.793 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 5; `ORC-5EKNC66ZUO.c1300e` |  |
+| Lattice c; _printed: c_ | 7.725 Å | 298.15 | Fe2Mo (λ); _alloy: Mo 0.333333_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 4; `ORC-NFKK23S4O3.6c65c3` |  |
+| Lattice c; _printed: c_ | 19.004 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.4_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 10; `ORC-JFNLDN5LIA.968e5e` |  |
+| Lattice c; _printed: c_ | 19.353 Å | 298.15 | Fe3Mo2 (R); _alloy: Mo 0.375_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 9; `ORC-KIMJSUJ7JN.218507` |  |
+| Lattice c; _printed: c_ | 25.807 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 15; `ORC-AQJIQW5CLL.8aa22d` |  |
+| Lattice c; _printed: c_ | 25.68 Å | 298.15 | Fe7Mo6 (μ); _alloy: Mo 0.461538_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 14; `ORC-QDG32JGG3P.e977c6` |  |
+| Lattice c; _printed: c_ | 4.905 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | DFT | [2] Rajkumar 2014 | Table 8, p. 6, row 20; `ORC-I36VPO2LUR.81bf13` |  |
+| Lattice c; _printed: c_ | 4.813 Å | 298.15 | FeMo (σ); _alloy: Mo 0.5_ | unspecified | [2] Rajkumar 2014 | Table 8, p. 6, row 19; `ORC-YIWIDSQCPD.f1da6d` |  |
 | site fractional coordinates |  |  | R | unspecified | [2] Rajkumar 2014 | Table 7, p. 5, row 14; `ORC-4UIZSWGGOH` |  |
 | site fractional coordinates |  |  | R | unspecified | [2] Rajkumar 2014 | Table 7, p. 5, row 12; `ORC-5GQROTFCFN` |  |
 | site fractional coordinates |  |  | R | unspecified | [2] Rajkumar 2014 | Table 7, p. 5, row 20; `ORC-DJQGH43TD5` |  |
@@ -246,10 +246,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -259,42 +259,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

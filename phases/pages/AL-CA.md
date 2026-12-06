@@ -43,7 +43,7 @@ _tdb: _tdb:AlCa-23Hal.tdb:AL12MG17_A12
 
 ### TDB models of AL12MG17_A12 (1): PHASE and CONSTITUENT statements as written
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): AL12MG17_A12, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): AL12MG17_A12, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 82: PHASE AL12MG17_A12 % 3 5 12 12 !
@@ -73,35 +73,35 @@ _tdb: _tdb:AlCa-02Ozt-assoc.tdb:AL14CA13, tdb:AlCa-02Ozt.tdb:AL14CA13, tdb:AlCa-
 
 ### TDB models of AL14CA13 (5): PHASE and CONSTITUENT statements as written
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL14CA13, type code %, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL14CA13, type code %, sha256 `a4b933e44307c172…`
 
 ~~~~text
 59: PHASE AL14CA13 % 2 14 13 !
 60: CONST AL14CA13 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): AL14CA13, type code %, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): AL14CA13, type code %, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 57: PHASE AL14CA13 % 2 14 13 !
 58: CONST AL14CA13 : AL : CA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): AL14CA13, type code %, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): AL14CA13, type code %, sha256 `595cde9e1659c565…`
 
 ~~~~text
 59: PHASE AL14CA13 % 2 14 13 !
 60: CONST AL14CA13 : AL : CA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): AL14CA13, type code %, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): AL14CA13, type code %, sha256 `f614868b6276a66b…`
 
 ~~~~text
 57: PHASE AL14CA13 % 2 14 13 !
 58: CONST AL14CA13 : AL : CA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): AL14CA13, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): AL14CA13, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 72: PHASE AL14CA13 % 2 14 13 !
@@ -143,42 +143,42 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:AL2CA_C15, tdb:AlCa-02Ozt-assoc.tdb:AL2CA_C15, tdb:
 
 ### TDB models of AL2CA_C15 (6): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): AL2CA_C15, type code %, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): AL2CA_C15, type code %, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 49: PHASE AL2CA_C15 % 2 2 1 !
 50: CONST AL2CA_C15 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL2CA_C15, type code %, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL2CA_C15, type code %, sha256 `a4b933e44307c172…`
 
 ~~~~text
 54: PHASE AL2CA_C15 % 2 2 1 !
 55: CONST AL2CA_C15 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): AL2CA_C15, type code %, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): AL2CA_C15, type code %, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 52: PHASE AL2CA_C15 % 2 2 1 !
 53: CONST AL2CA_C15 : AL : CA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): AL2CA_C15, type code %, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): AL2CA_C15, type code %, sha256 `595cde9e1659c565…`
 
 ~~~~text
 54: PHASE AL2CA_C15 % 2 2 1 !
 55: CONST AL2CA_C15 : AL : CA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): AL2CA_C15, type code %, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): AL2CA_C15, type code %, sha256 `f614868b6276a66b…`
 
 ~~~~text
 52: PHASE AL2CA_C15 % 2 2 1 !
 53: CONST AL2CA_C15 : AL% CA : AL CA% : !
 ~~~~
 
-[AlCa-94Ang.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-94Ang.tdb): AL2CA_C15, type code %, sha256 `d30f0116f37bdf75…`
+[AlCa-94Ang.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-94Ang.tdb): AL2CA_C15, type code %, sha256 `d30f0116f37bdf75…`
 
 ~~~~text
 52: PHASE AL2CA_C15 % 2 2 1 !
@@ -218,42 +218,42 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:AL3CA8, tdb:AlCa-02Ozt-assoc.tdb:AL3CA8, tdb:AlCa-0
 
 ### TDB models of AL3CA8 (6): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): AL3CA8, type code %, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): AL3CA8, type code %, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 59: PHASE AL3CA8 % 2 3 8 !
 60: CONST AL3CA8 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL3CA8, type code %, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL3CA8, type code %, sha256 `a4b933e44307c172…`
 
 ~~~~text
 64: PHASE AL3CA8 % 2 3 8 !
 65: CONST AL3CA8 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): AL3CA8, type code %, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): AL3CA8, type code %, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 62: PHASE AL3CA8 % 2 3 8 !
 63: CONST AL3CA8 : AL : CA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): AL3CA8, type code %, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): AL3CA8, type code %, sha256 `595cde9e1659c565…`
 
 ~~~~text
 64: PHASE AL3CA8 % 2 3 8 !
 65: CONST AL3CA8 : AL : CA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): AL3CA8, type code %, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): AL3CA8, type code %, sha256 `f614868b6276a66b…`
 
 ~~~~text
 62: PHASE AL3CA8 % 2 3 8 !
 63: CONST AL3CA8 : AL : CA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): AL3CA8, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): AL3CA8, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 77: PHASE AL3CA8 % 2 3 8 !
@@ -295,49 +295,49 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:AL4CA_D13, tdb:AlCa-02Ozt-assoc.tdb:AL4CA_D13, tdb:
 
 ### TDB models of AL4CA_D13 (7): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): AL4CA_D13, type code %, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): AL4CA_D13, type code %, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 44: PHASE AL4CA_D13 % 2 4 1 !
 45: CONST AL4CA_D13 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL4CA_D13, type code %, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): AL4CA_D13, type code %, sha256 `a4b933e44307c172…`
 
 ~~~~text
 49: PHASE AL4CA_D13 % 2 4 1 !
 50: CONST AL4CA_D13 : AL : CA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): AL4CA_D13, type code %, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): AL4CA_D13, type code %, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 47: PHASE AL4CA_D13 % 2 4 1 !
 48: CONST AL4CA_D13 : AL : CA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): AL4CA_D13, type code %, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): AL4CA_D13, type code %, sha256 `595cde9e1659c565…`
 
 ~~~~text
 49: PHASE AL4CA_D13 % 2 4 1 !
 50: CONST AL4CA_D13 : AL : CA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): AL4CA_D13, type code %, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): AL4CA_D13, type code %, sha256 `f614868b6276a66b…`
 
 ~~~~text
 47: PHASE AL4CA_D13 % 2 4 1 !
 48: CONST AL4CA_D13 : AL : CA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): AL4CA_D13, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): AL4CA_D13, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 67: PHASE AL4CA_D13 % 2 4 1 !
 68: CONST AL4CA_D13 : AL : CA : !
 ~~~~
 
-[AlCa-94Ang.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-94Ang.tdb): AL4CA_D13, type code %, sha256 `d30f0116f37bdf75…`
+[AlCa-94Ang.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-94Ang.tdb): AL4CA_D13, type code %, sha256 `d30f0116f37bdf75…`
 
 ~~~~text
 47: PHASE AL4CA_D13 % 2 4 1 !
@@ -381,7 +381,7 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:ALCA
 
 ### TDB models of ALCA (1): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): ALCA, type code %, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): ALCA, type code %, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 54: PHASE ALCA % 2 1 1 !
@@ -410,49 +410,49 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:BCC_A2, tdb:AlCa-02Ozt-assoc.tdb:BCC_A2, tdb:AlCa-0
 
 ### TDB models of BCC_A2 (7): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): BCC_A2, type code %B, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): BCC_A2, type code %B, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : AL CA% : VA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): BCC_A2, type code %B, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): BCC_A2, type code %B, sha256 `a4b933e44307c172…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : AL CA% : VA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): BCC_A2, type code %B, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): BCC_A2, type code %B, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : AL CA% : VA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): BCC_A2, type code %B, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): BCC_A2, type code %B, sha256 `595cde9e1659c565…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : AL CA% : VA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): BCC_A2, type code %B, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): BCC_A2, type code %B, sha256 `f614868b6276a66b…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : AL CA% : VA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): BCC_A2, type code %B, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): BCC_A2, type code %B, sha256 `b7006b968c680380…`
 
 ~~~~text
 57: PHASE BCC_A2 %B 2 1 3 !
 58: CONST BCC_A2 : AL CA% : VA : !
 ~~~~
 
-[AlCa-94Ang.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-94Ang.tdb): BCC_A2, type code %B, sha256 `d30f0116f37bdf75…`
+[AlCa-94Ang.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-94Ang.tdb): BCC_A2, type code %B, sha256 `d30f0116f37bdf75…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
@@ -493,7 +493,7 @@ _tdb: _tdb:AlCa-23Hal.tdb:C14_LAVES
 
 ### TDB models of C14_LAVES (1): PHASE and CONSTITUENT statements as written
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): C14_LAVES, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): C14_LAVES, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 87: PHASE C14_LAVES % 3 1 2 3 !
@@ -520,7 +520,7 @@ _tdb: _tdb:AlCa-23Hal.tdb:C15_LAVES
 
 ### TDB models of C15_LAVES (1): PHASE and CONSTITUENT statements as written
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): C15_LAVES, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): C15_LAVES, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 92: PHASE C15_LAVES % 2 2 4 !
@@ -547,7 +547,7 @@ _tdb: _tdb:AlCa-23Hal.tdb:C36_LAVES
 
 ### TDB models of C36_LAVES (1): PHASE and CONSTITUENT statements as written
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): C36_LAVES, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): C36_LAVES, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 97: PHASE C36_LAVES % 4 1 1 1 3 !
@@ -574,49 +574,49 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:FCC_A1, tdb:AlCa-02Ozt-assoc.tdb:FCC_A1, tdb:AlCa-0
 
 ### TDB models of FCC_A1 (7): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): FCC_A1, type code %A, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): FCC_A1, type code %A, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : AL% CA% : VA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): FCC_A1, type code %A, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): FCC_A1, type code %A, sha256 `a4b933e44307c172…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : AL% CA% : VA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): FCC_A1, type code %A, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): FCC_A1, type code %A, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : AL% CA% : VA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): FCC_A1, type code %A, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): FCC_A1, type code %A, sha256 `595cde9e1659c565…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : AL% CA% : VA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): FCC_A1, type code %A, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): FCC_A1, type code %A, sha256 `f614868b6276a66b…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : AL% CA% : VA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): FCC_A1, type code %A, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): FCC_A1, type code %A, sha256 `b7006b968c680380…`
 
 ~~~~text
 52: PHASE FCC_A1 %A 2 1 1 !
 53: CONST FCC_A1 : AL% CA% : VA : !
 ~~~~
 
-[AlCa-94Ang.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-94Ang.tdb): FCC_A1, type code %A, sha256 `d30f0116f37bdf75…`
+[AlCa-94Ang.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-94Ang.tdb): FCC_A1, type code %A, sha256 `d30f0116f37bdf75…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
@@ -656,49 +656,49 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:HCP_A3, tdb:AlCa-02Ozt-assoc.tdb:HCP_A3, tdb:AlCa-0
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): HCP_A3, type code %A, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): HCP_A3, type code %A, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : AL CA : VA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): HCP_A3, type code %A, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): HCP_A3, type code %A, sha256 `a4b933e44307c172…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : AL CA : VA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): HCP_A3, type code %A, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): HCP_A3, type code %A, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : AL CA : VA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): HCP_A3, type code %A, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): HCP_A3, type code %A, sha256 `595cde9e1659c565…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : AL CA : VA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): HCP_A3, type code %A, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): HCP_A3, type code %A, sha256 `f614868b6276a66b…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : AL CA : VA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): HCP_A3, type code %A, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): HCP_A3, type code %A, sha256 `b7006b968c680380…`
 
 ~~~~text
 62: PHASE HCP_A3 %A 2 1 0.5 !
 63: CONST HCP_A3 : AL CA : VA : !
 ~~~~
 
-[AlCa-94Ang.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-94Ang.tdb): HCP_A3, type code %A, sha256 `d30f0116f37bdf75…`
+[AlCa-94Ang.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-94Ang.tdb): HCP_A3, type code %A, sha256 `d30f0116f37bdf75…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
@@ -735,49 +735,49 @@ _tdb: _tdb:AlCa-01Kev-LB.tdb:LIQUID, tdb:AlCa-02Ozt-assoc.tdb:LIQUID, tdb:AlCa-0
 
 ### TDB models of LIQUID (7): PHASE and CONSTITUENT statements as written
 
-[AlCa-01Kev-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-01Kev-LB.tdb): LIQUID, type code %, sha256 `4e8733a4836b005c…`
+[AlCa-01Kev-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-01Kev-LB.tdb): LIQUID, type code %, sha256 `4e8733a4836b005c…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : AL CA : !
 ~~~~
 
-[AlCa-02Ozt-assoc.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): LIQUID, type code %, sha256 `a4b933e44307c172…`
+[AlCa-02Ozt-assoc.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt-assoc.tdb): LIQUID, type code %, sha256 `a4b933e44307c172…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : AL AL2CA CA : !
 ~~~~
 
-[AlCa-02Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-02Ozt.tdb): LIQUID, type code %, sha256 `bc9f8ec064fb6aa8…`
+[AlCa-02Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-02Ozt.tdb): LIQUID, type code %, sha256 `bc9f8ec064fb6aa8…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : AL CA : !
 ~~~~
 
-[AlCa-05Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Isl.tdb): LIQUID, type code %, sha256 `595cde9e1659c565…`
+[AlCa-05Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Isl.tdb): LIQUID, type code %, sha256 `595cde9e1659c565…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : AL CA : !
 ~~~~
 
-[AlCa-05Ozt.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-05Ozt.tdb): LIQUID, type code %, sha256 `f614868b6276a66b…`
+[AlCa-05Ozt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-05Ozt.tdb): LIQUID, type code %, sha256 `f614868b6276a66b…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : AL CA : !
 ~~~~
 
-[AlCa-23Hal.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-23Hal.tdb): LIQUID, type code %, sha256 `b7006b968c680380…`
+[AlCa-23Hal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-23Hal.tdb): LIQUID, type code %, sha256 `b7006b968c680380…`
 
 ~~~~text
 47: PHASE LIQUID:L % 1 1 !
 48: CONST LIQUID:L : AL CA : !
 ~~~~
 
-[AlCa-94Ang.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCa-94Ang.tdb): LIQUID, type code %, sha256 `d30f0116f37bdf75…`
+[AlCa-94Ang.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCa-94Ang.tdb): LIQUID, type code %, sha256 `d30f0116f37bdf75…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
@@ -805,8 +805,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -816,22 +816,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

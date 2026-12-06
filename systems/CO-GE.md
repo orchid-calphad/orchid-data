@@ -198,61 +198,61 @@ Table: Enthalpies of formation, Co–Ge system (55)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| CoGe |  | -22.758 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 24; `ORC-CICQFE5A6P` |  |
-| CoGe |  | -21.847 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 23; `ORC-WDVUJQJRF2` |  |
-| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -21.752 kJ/mol-atom | 1060 | model | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013 | Table 6, p. 5, row 16; `ORC-D7F2OB6EBY.18a828` |  |
-| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -21.394 kJ/mol-atom | 298.15 | model | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-634G6ECVIM.dc9396` |  |
-| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -20.991 kJ/mol-atom | 298.15 | model | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-634G6ECVIM.9c1e99` |  |
-| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -15.943 kJ/mol-atom | 1060 | experimental | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 15; `ORC-FXF2ISUFL6.7ee8ff` |  |
+| CoGe |  | -22.758 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 24; `ORC-CICQFE5A6P.6e9393` |  |
+| CoGe |  | -21.847 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 23; `ORC-WDVUJQJRF2.30d688` |  |
+| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -21.752 kJ/mol-atom | 1060 | model | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013 | Table 6, p. 5, row 16; `ORC-D7F2OB6EBY.d6dd86` |  |
+| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -21.394 kJ/mol-atom | 298.15 | model | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-634G6ECVIM.95ad38` |  |
+| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -20.991 kJ/mol-atom | 298.15 | model | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-634G6ECVIM.cf33f4` |  |
+| CoGe | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | -15.943 kJ/mol-atom | 1060 | experimental | -20.979 (mp-aaaabfkv) | -22.291 (oqmd-1790918) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 15; `ORC-FXF2ISUFL6.2b969d` |  |
 | CoGe |  | -15.943 per mol-atom ± 946 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 22; `ORC-U2ZV5GWIH7` |  |
-| CoGe2 |  | -16.579 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 27; `ORC-V4JEAVCDBH` |  |
-| CoGe2 |  | -16.241 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 26; `ORC-JDB74JE4NI` |  |
-| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -15.836 kJ/mol-atom | 1060 | model | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013 | Table 6, p. 5, row 18; `ORC-QYAMFPHEDD.021f28` |  |
-| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -15.343 kJ/mol-atom | 298.15 | model | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-7HQXRCMFMX.39316b` |  |
-| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -14.874 kJ/mol-atom | 298.15 | model | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-7HQXRCMFMX.92fc5e` |  |
+| CoGe2 |  | -16.579 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 27; `ORC-V4JEAVCDBH.4f5f1c` |  |
+| CoGe2 |  | -16.241 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 26; `ORC-JDB74JE4NI.50e440` |  |
+| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -15.836 kJ/mol-atom | 1060 | model | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013 | Table 6, p. 5, row 18; `ORC-QYAMFPHEDD.36b86d` |  |
+| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -15.343 kJ/mol-atom | 298.15 | model | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-7HQXRCMFMX.f181ac` |  |
+| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -14.874 kJ/mol-atom | 298.15 | model | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-7HQXRCMFMX.6cdb17` |  |
 | CoGe2 |  | -11.8 per mol-atom ± 1274 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 25; `ORC-WBQKMFM4AK` |  |
-| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -11.8 kJ/mol-atom | 1060 | experimental | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 17; `ORC-WD3AEKSWBM.b8df31` |  |
-| α(Co) |  | -4.022 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 8; `ORC-V4G6ONW2OA` |  |
-| α(Co) |  | -3.914 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 9; `ORC-YTHRA26RAU` |  |
-| α(Co) |  | -3.252 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 5; `ORC-F4UDTUG46A` |  |
-| α(Co) |  | -3.176 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 6; `ORC-TGM4VEXG47` |  |
-| α(Co) |  | -2.797 kJ/mol-atom | 1060 | model |  |  | [3] Dong 2013 | Table 6, p. 5, row 6; `ORC-DTHDMEIJ2G.3540fe` |  |
-| α(Co) |  | -2.448 kJ/mol-atom | 1060 | model |  |  | [3] Dong 2013 | Table 6, p. 5, row 4; `ORC-LIQPM7GI4N.a6cda5` |  |
+| CoGe2 | [CoGe2](https://data.orchid-project.org/compounds/CoGe2.html) | -11.8 kJ/mol-atom | 1060 | experimental | -14.777 (mp-aaaabslp) | -15.207 (oqmd-647051) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 17; `ORC-WD3AEKSWBM.873788` |  |
+| α(Co) |  | -4.022 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 8; `ORC-V4G6ONW2OA.ef7096` |  |
+| α(Co) |  | -3.914 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 9; `ORC-YTHRA26RAU.8a7574` |  |
+| α(Co) |  | -3.252 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 5; `ORC-F4UDTUG46A.42737f` |  |
+| α(Co) |  | -3.176 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 6; `ORC-TGM4VEXG47.1adaec` |  |
+| α(Co) |  | -2.797 kJ/mol-atom | 1060 | model |  |  | [3] Dong 2013 | Table 6, p. 5, row 6; `ORC-DTHDMEIJ2G.738223` |  |
+| α(Co) |  | -2.448 kJ/mol-atom | 1060 | model |  |  | [3] Dong 2013 | Table 6, p. 5, row 4; `ORC-LIQPM7GI4N.0593b7` |  |
 | α(Co) |  | -2.355 per mol-atom ± 701 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 7; `ORC-FR2QIXD6CZ` |  |
-| α(Co) |  | -2.355 kJ/mol-atom | 1060 | experimental |  |  | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 5; `ORC-WNDHR77EMG.29ac49` |  |
-| α(Co) |  | -1.969 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 2; `ORC-FVMWI4LGAW` |  |
-| α(Co) |  | -1.927 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 3; `ORC-IHHZYR3V7G` |  |
-| α(Co) |  | -1.71 kJ/mol-atom | 1060 | experimental |  |  | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 3; `ORC-DH24IJ4UJ2.2622de` |  |
+| α(Co) |  | -2.355 kJ/mol-atom | 1060 | experimental |  |  | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 5; `ORC-WNDHR77EMG.6a4142` |  |
+| α(Co) |  | -1.969 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 2; `ORC-FVMWI4LGAW.b7fbc8` |  |
+| α(Co) |  | -1.927 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 3; `ORC-IHHZYR3V7G.c567dd` |  |
+| α(Co) |  | -1.71 kJ/mol-atom | 1060 | experimental |  |  | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 3; `ORC-DH24IJ4UJ2.ada1fd` |  |
 | α(Co) |  | -1.71 per mol-atom ± 223 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 4; `ORC-DZ43JDWIXE` |  |
-| α(Co) |  | -1.327 kJ/mol-atom | 1060 | model |  |  | [3] Dong 2013 | Table 6, p. 5, row 2; `ORC-FQXFNNES72.2eed20` |  |
+| α(Co) |  | -1.327 kJ/mol-atom | 1060 | model |  |  | [3] Dong 2013 | Table 6, p. 5, row 2; `ORC-FQXFNNES72.5042de` |  |
 | α(Co) |  | -1.089 per mol-atom ± 149 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 1; `ORC-CXRM5OLOAZ` |  |
-| α(Co) |  | -1.089 kJ/mol-atom | 1060 | experimental |  |  | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 1; `ORC-MLODMPC55R.2c3f06` |  |
-| α(Co) + βCo5Ge3 |  | -15.844 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 12; `ORC-BMYCYGBQDR.069693` |  |
-| α(Co) + βCo5Ge3 |  | -13.797 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 11; `ORC-NMON2TIR4J.266298` |  |
+| α(Co) |  | -1.089 kJ/mol-atom | 1060 | experimental |  |  | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 1; `ORC-MLODMPC55R.13539a` |  |
+| α(Co) + βCo5Ge3 |  | -15.844 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 12; `ORC-BMYCYGBQDR.8f8e75` |  |
+| α(Co) + βCo5Ge3 |  | -13.797 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 11; `ORC-NMON2TIR4J.705612` |  |
 | α(Co) + βCo5Ge3 |  | -13.697 per mol-atom ± 870 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 10; `ORC-CHVOY6D4FJ.52fe1d` |  |
-| α(Co) + βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.697 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 7; `ORC-FA37UICRO3.85f7a0` |  |
-| α(Co) + βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.161 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 8; `ORC-XYYZTH6FP3.b6e438` |  |
-| α(Co)+βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -15.844 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [2] Zeng 2019 | Table 4, p. 9, row 12; `ORC-BMYCYGBQDR.89ab1c` |  |
-| α(Co)+βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.797 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [2] Zeng 2019 | Table 4, p. 9, row 11; `ORC-NMON2TIR4J.28f8d1` |  |
+| α(Co) + βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.697 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 7; `ORC-FA37UICRO3.ff2636` |  |
+| α(Co) + βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.161 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 8; `ORC-XYYZTH6FP3.2adc8d` |  |
+| α(Co)+βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -15.844 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [2] Zeng 2019 | Table 4, p. 9, row 12; `ORC-BMYCYGBQDR.a60787` |  |
+| α(Co)+βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.797 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [2] Zeng 2019 | Table 4, p. 9, row 11; `ORC-NMON2TIR4J.a69e99` |  |
 | α(Co)+βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -13.697 kJ/mol-atom ± 0.87 | 1060 | experimental |  | -16.532 (oqmd-1437178) | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 10; `ORC-CHVOY6D4FJ.422766` |  |
 | βCo5Ge3 |  | -20.136 per mol-atom ± 1179 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 19; `ORC-HK277PMNPF` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -20.136 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 13; `ORC-P62OT55WGM.a4f7c5` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -19.6 kJ/mol-atom | 298.15 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Kleppa 1990_ | Table 5, p. 4, row 6; `ORC-WO5NCPE2ZL` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -19 kJ/mol-atom | 298.15 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 5, p. 4, row 7; `ORC-RWT7INYSDC` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -18.665 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 14; `ORC-5NJEWCWNC2.1361f8` |  |
-| βCo5Ge3 |  | -18.381 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 18; `ORC-KMHVYDGSGY` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -18.279 kJ/mol-atom | 298.15 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 5, p. 4, row 8; `ORC-HFLXAPW2FJ` |  |
-| βCo5Ge3 |  | -18.16 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 20; `ORC-BI3CA3YJAE` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -20.136 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 13; `ORC-P62OT55WGM.bd6d2d` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -19.6 kJ/mol-atom | 298.15 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Kleppa 1990_ | Table 5, p. 4, row 6; `ORC-WO5NCPE2ZL.5ed79f` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -19 kJ/mol-atom | 298.15 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 5, p. 4, row 7; `ORC-RWT7INYSDC.c32f18` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -18.665 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 14; `ORC-5NJEWCWNC2.ebcdca` |  |
+| βCo5Ge3 |  | -18.381 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 18; `ORC-KMHVYDGSGY.620c57` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -18.279 kJ/mol-atom | 298.15 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 5, p. 4, row 8; `ORC-HFLXAPW2FJ.ed5d04` |  |
+| βCo5Ge3 |  | -18.16 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 20; `ORC-BI3CA3YJAE.c96779` |  |
 | βCo5Ge3 |  | -17.237 per mol-atom ± 845 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 16; `ORC-BENJKGUNBT` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -17.237 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 11; `ORC-IHZ76MZO3S.11ba75` |  |
-| βCo5Ge3 |  | -17.185 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 15; `ORC-VJ2NFR57EC` |  |
-| βCo5Ge3 |  | -16.665 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 17; `ORC-26PVPAMFY3` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -16.171 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 12; `ORC-4J432QRD3D.600041` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -17.237 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 11; `ORC-IHZ76MZO3S.814092` |  |
+| βCo5Ge3 |  | -17.185 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 15; `ORC-VJ2NFR57EC.46d059` |  |
+| βCo5Ge3 |  | -16.665 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 17; `ORC-26PVPAMFY3.727561` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -16.171 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 12; `ORC-4J432QRD3D.727692` |  |
 | βCo5Ge3 |  | -15.868 per mol-atom ± 1104 | 1060 | experimental |  |  | [2] Zeng 2019; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 4, p. 9, row 13; `ORC-6GRTNSMMVO` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -15.868 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 9; `ORC-XUZS2XSLKO.41f725` |  |
-| βCo5Ge3 |  | -15.124 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 14; `ORC-P6IPDZO6T5` |  |
-| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -14.314 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 10; `ORC-WMXZFAXV4H.148fdd` |  |
-| βCo5Ge3 |  | -10.994 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 21; `ORC-J6GYZIWRSH` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -15.868 kJ/mol-atom | 1060 | experimental |  | -16.532 (oqmd-1437178) | [3] Dong 2013; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 6, p. 5, row 9; `ORC-XUZS2XSLKO.4ead6c` |  |
+| βCo5Ge3 |  | -15.124 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 14; `ORC-P6IPDZO6T5.5a7edb` |  |
+| βCo5Ge3 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | -14.314 kJ/mol-atom | 1060 | model |  | -16.532 (oqmd-1437178) | [3] Dong 2013 | Table 6, p. 5, row 10; `ORC-WMXZFAXV4H.ac5e3b` |  |
+| βCo5Ge3 |  | -10.994 per mol-atom | 1060 | model |  |  | [2] Zeng 2019 | Table 4, p. 9, row 21; `ORC-J6GYZIWRSH.5a622c` |  |
 
 ## Other properties
 
@@ -271,23 +271,23 @@ Table: Crystal structure, Co–Ge system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 11.57 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.e343d6` |  |
-| Lattice a; _printed: a_ | 11.684 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.095b70` |  |
-| Lattice a; _printed: a_ | 5.65 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 2; `ORC-OCYGI2FRSA.0792fe` |  |
-| Lattice a; _printed: a_ | 5.684 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | model | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-WBYFYQ3UOX.bb407f` |  |
-| Lattice a; _printed: a_ | 5.67 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 1; `ORC-XCMDD4UCJ2.791502` |  |
-| Lattice b; _printed: b_ | 3.766 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.042dd1` |  |
-| Lattice b; _printed: b_ | 3.807 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.37e393` |  |
-| Lattice b; _printed: b_ | 5.65 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 2; `ORC-OCYGI2FRSA.463a1b` |  |
-| Lattice b; _printed: b_ | 5.682 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | model | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-WBYFYQ3UOX.c87bad` |  |
-| Lattice b; _printed: b_ | 5.67 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 1; `ORC-XCMDD4UCJ2.a4ec92` |  |
-| Lattice c; _printed: c_ | 4.934 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.99a76a` |  |
-| Lattice c; _printed: c_ | 4.945 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.a0fe60` |  |
-| Lattice c; _printed: c_ | 10.8 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 2; `ORC-OCYGI2FRSA.ea40e1` |  |
-| Lattice c; _printed: c_ | 10.94 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | model | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-WBYFYQ3UOX.e2843a` |  |
-| Lattice c; _printed: c_ | 10.796 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 1; `ORC-XCMDD4UCJ2.6f403c` |  |
-| lattice unspecified axis; _printed: β_ | 99.6 ° | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.028e09` |  |
-| lattice unspecified axis; _printed: β_ | 101.1 ° | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.8e1c58` |  |
+| Lattice a; _printed: a_ | 11.57 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.a667a0` |  |
+| Lattice a; _printed: a_ | 11.684 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.032a47` |  |
+| Lattice a; _printed: a_ | 5.65 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 2; `ORC-OCYGI2FRSA.d7458f` |  |
+| Lattice a; _printed: a_ | 5.684 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | model | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-WBYFYQ3UOX.8436c6` |  |
+| Lattice a; _printed: a_ | 5.67 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 1; `ORC-XCMDD4UCJ2.8d549c` |  |
+| Lattice b; _printed: b_ | 3.766 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.2327a4` |  |
+| Lattice b; _printed: b_ | 3.807 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.bfd301` |  |
+| Lattice b; _printed: b_ | 5.65 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 2; `ORC-OCYGI2FRSA.15a87e` |  |
+| Lattice b; _printed: b_ | 5.682 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | model | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-WBYFYQ3UOX.31913a` |  |
+| Lattice b; _printed: b_ | 5.67 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 1; `ORC-XCMDD4UCJ2.b0e556` |  |
+| Lattice c; _printed: c_ | 4.934 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.845be4` |  |
+| Lattice c; _printed: c_ | 4.945 Å | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.eed8db` |  |
+| Lattice c; _printed: c_ | 10.8 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 2; `ORC-OCYGI2FRSA.cb6451` |  |
+| Lattice c; _printed: c_ | 10.94 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | model | [3] Dong 2013 | Table 5, p. 4, row 3; `ORC-WBYFYQ3UOX.6b1b4a` |  |
+| Lattice c; _printed: c_ | 10.796 Å | 298.15 | CoGe2; _alloy: Ge 0.666667_ | experimental | [3] Dong 2013; _cites Schubert 1950_ | Table 5, p. 4, row 1; `ORC-XCMDD4UCJ2.0824fb` |  |
+| lattice unspecified axis; _printed: β_ | 99.6 ° | 298.15 | CoGe; _alloy: Ge 0.5_ | model | [3] Dong 2013 | Table 5, p. 4, row 5; `ORC-GXSK5RGFWJ.4aed7c` |  |
+| lattice unspecified axis; _printed: β_ | 101.1 ° | 298.15 | CoGe; _alloy: Ge 0.5_ | experimental | [3] Dong 2013; _cites Bhan 1960_ | Table 5, p. 4, row 4; `ORC-WXD6WSEXCE.bad32d` |  |
 
 ## Sources
 
@@ -299,10 +299,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -312,42 +312,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -38,21 +38,21 @@ _tdb: _tdb:PdZn-06Viz.tdb:BCC_A2, tdb:PdZn-22Gon.tdb:A2_BCC, tdb:PdZn-22Gon.tdb:
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): BCC_A2, type code %B, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): BCC_A2, type code %B, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : PD ZN : VA : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): A2_BCC, type code %B, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): A2_BCC, type code %B, sha256 `99566a1833f6db68…`
 
 ~~~~text
 40: PHASE A2_BCC %B 2 1 3 !
 41: CONST A2_BCC : PD ZN : VA : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): BCC_A2, type code %B, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): BCC_A2, type code %B, sha256 `99566a1833f6db68…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -84,7 +84,7 @@ _tdb: _tdb:PdZn-22Gon.tdb:B2_BCC
 
 ### TDB models of B2_BCC (1): PHASE and CONSTITUENT statements as written
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): B2_BCC, type code %BO, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): B2_BCC, type code %BO, sha256 `99566a1833f6db68…`
 
 ~~~~text
 45: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -110,14 +110,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:FCC_A1, tdb:PdZn-22Gon.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): FCC_A1, type code %A, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): FCC_A1, type code %A, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : PD% ZN : VA : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): FCC_A1, type code %A, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): FCC_A1, type code %A, sha256 `99566a1833f6db68…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -146,14 +146,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:HCP_A3, tdb:PdZn-22Gon.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): HCP_A3, type code %A, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): HCP_A3, type code %A, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : PD ZN% : VA : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): HCP_A3, type code %A, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): HCP_A3, type code %A, sha256 `99566a1833f6db68…`
 
 ~~~~text
 50: PHASE HCP_A3 %A 2 1 0.5 !
@@ -182,14 +182,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:LIQUID, tdb:PdZn-22Gon.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): LIQUID, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): LIQUID, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : PD ZN : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): LIQUID, type code %, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): LIQUID, type code %, sha256 `99566a1833f6db68…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -221,14 +221,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:PD2ZN_C37, tdb:PdZn-22Gon.tdb:PD2ZN_C37
 
 ### TDB models of PD2ZN_C37 (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): PD2ZN_C37, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): PD2ZN_C37, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 41: PHASE PD2ZN_C37 % 2 2 1 !
 42: CONST PD2ZN_C37 : PD : ZN : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): PD2ZN_C37, type code %, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): PD2ZN_C37, type code %, sha256 `99566a1833f6db68…`
 
 ~~~~text
 55: PHASE PD2ZN_C37 % 2 2 1 !
@@ -259,14 +259,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:PD2ZN9_D82, tdb:PdZn-22Gon.tdb:PD2ZN9_D82
 
 ### TDB models of PD2ZN9_D82 (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): PD2ZN9_D82, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): PD2ZN9_D82, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 61: PHASE PD2ZN9_D82 % 2 2 9 !
 62: CONST PD2ZN9_D82 : PD% ZN : PD ZN% : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): PD2ZN9_D82, type code %, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): PD2ZN9_D82, type code %, sha256 `99566a1833f6db68…`
 
 ~~~~text
 70: PHASE PD2ZN9_D82 % 4 2 3 2 6 !
@@ -296,7 +296,7 @@ _tdb: _tdb:PdZn-06Viz.tdb:PDZN_B2
 
 ### TDB models of PDZN_B2 (1): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): PDZN_B2, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): PDZN_B2, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 51: PHASE PDZN_B2 % 2 1 1 !
@@ -324,14 +324,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:PDZN_L2A, tdb:PdZn-22Gon.tdb:PDZN_L2A
 
 ### TDB models of PDZN_L2A (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): PDZN_L2A, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): PDZN_L2A, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 46: PHASE PDZN_L2A % 2 1 1 !
 47: CONST PDZN_L2A : PD% ZN : PD ZN% : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): PDZN_L2A, type code %, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): PDZN_L2A, type code %, sha256 `99566a1833f6db68…`
 
 ~~~~text
 60: PHASE PDZN_L2A % 2 1 1 !
@@ -363,14 +363,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:PDZN10, tdb:PdZn-22Gon.tdb:PDZN10
 
 ### TDB models of PDZN10 (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): PDZN10, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): PDZN10, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 66: PHASE PDZN10 % 2 0.09 0.91 !
 67: CONST PDZN10 : PD : ZN : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): PDZN10, type code %, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): PDZN10, type code %, sha256 `99566a1833f6db68…`
 
 ~~~~text
 75: PHASE PDZN10 % 2 0.09 0.91 !
@@ -402,14 +402,14 @@ _tdb: _tdb:PdZn-06Viz.tdb:PDZN2, tdb:PdZn-22Gon.tdb:PDZN2
 
 ### TDB models of PDZN2 (2): PHASE and CONSTITUENT statements as written
 
-[PdZn-06Viz.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-06Viz.tdb): PDZN2, type code %, sha256 `7b8570f7ef304c4f…`
+[PdZn-06Viz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-06Viz.tdb): PDZN2, type code %, sha256 `7b8570f7ef304c4f…`
 
 ~~~~text
 56: PHASE PDZN2 % 2 1 2 !
 57: CONST PDZN2 : PD : ZN : !
 ~~~~
 
-[PdZn-22Gon.tdb](https://orchid-project.org/data/databases/sgte-binary/PdZn-22Gon.tdb): PDZN2, type code %, sha256 `99566a1833f6db68…`
+[PdZn-22Gon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PdZn-22Gon.tdb): PDZN2, type code %, sha256 `99566a1833f6db68…`
 
 ~~~~text
 65: PHASE PDZN2 % 2 1 2 !
@@ -425,8 +425,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -436,22 +436,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -88,20 +88,20 @@ Table: Enthalpies of formation, Ru–Zr system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ru2Zr |  | -78 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites F 1988_ | Table 1, p. 2, row 12; `ORC-M2V5NPZGSZ.5177a4` |  |
-| Ru2Zr |  | -49 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 1, p. 2, row 11; `ORC-JNC2TYRWEF.7ef1d0` |  |
-| Ru2Zr |  | -32.08 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Mahdouk 1997_ [doi](https://doi.org/10.1016/s0966-9795%2896%2900069-6) | Table 1, p. 2, row 13; `ORC-BI65Q4TVXW.32b045` |  |
+| Ru2Zr |  | -78 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites F 1988_ | Table 1, p. 2, row 12; `ORC-M2V5NPZGSZ.5f49c6` |  |
+| Ru2Zr |  | -49 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 1, p. 2, row 11; `ORC-JNC2TYRWEF.1d6bf1` |  |
+| Ru2Zr |  | -32.08 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Mahdouk 1997_ [doi](https://doi.org/10.1016/s0966-9795%2896%2900069-6) | Table 1, p. 2, row 13; `ORC-BI65Q4TVXW.e49b88` |  |
 | Ru2Zr |  | -32 kJ/mol (basis unstated) ± 0.9 | 1743 | experimental |  |  | [1] Idbenali 2007; _cites Mahdouk 1997_ [doi](https://doi.org/10.1016/s0966-9795%2896%2900069-6) | Table 1, p. 2, row 10; `ORC-JMXJE6UIYH.1b6e02` |  |
-| Ru2Zr |  | -31.97 kJ/mol (basis unstated) | 1743 | model |  |  | [1] Idbenali 2007 | Table 1, p. 2, row 14; `ORC-RWGIE3LW6M.90f325` |  |
-| RuZr |  | -88 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Guo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900956-2) | Table 1, p. 2, row 7; `ORC-HUMYBKPUYY.2d2c78` |  |
-| RuZr |  | -88 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites F 1988_ | Table 1, p. 2, row 5; `ORC-WMDII5XS2C.17f776` |  |
-| RuZr |  | -68.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Idbenali 2007; _cites Topor 1988_ [doi](https://doi.org/10.1007/bf02628390) | Table 1, p. 2, row 6; `ORC-FK22ARQA3Y.3029a1` |  |
+| Ru2Zr |  | -31.97 kJ/mol (basis unstated) | 1743 | model |  |  | [1] Idbenali 2007 | Table 1, p. 2, row 14; `ORC-RWGIE3LW6M.de9f33` |  |
+| RuZr |  | -88 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Guo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900956-2) | Table 1, p. 2, row 7; `ORC-HUMYBKPUYY.196006` |  |
+| RuZr |  | -88 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites F 1988_ | Table 1, p. 2, row 5; `ORC-WMDII5XS2C.cd76bf` |  |
+| RuZr |  | -68.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Idbenali 2007; _cites Topor 1988_ [doi](https://doi.org/10.1007/bf02628390) | Table 1, p. 2, row 6; `ORC-FK22ARQA3Y.795e38` |  |
 | RuZr |  | -68.65 kJ/mol (basis unstated) ± 2.5 | 298.15 | experimental |  |  | [1] Idbenali 2007; _cites Topor 1989_ [doi](https://doi.org/10.1016/0022-5088%2889%2990449-9) | Table 1, p. 2, row 2; `ORC-WR5TWJE3OW.bf9a2c` |  |
-| RuZr |  | -61 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Watson 1988_ [doi](https://doi.org/10.1016/s0036-9748%2888%2980148-0) | Table 1, p. 2, row 4; `ORC-SPIYI5UVAI.14d767` |  |
-| RuZr |  | -55.95 kJ/mol (basis unstated) | 1753 | model |  |  | [1] Idbenali 2007 | Table 1, p. 2, row 9; `ORC-42EFHJZWTQ.09a2ea` |  |
-| RuZr |  | -55.8 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Mahdouk 1997_ [doi](https://doi.org/10.1016/s0966-9795%2896%2900069-6) | Table 1, p. 2, row 8; `ORC-IQEIFWC64G.9a42f6` |  |
+| RuZr |  | -61 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Watson 1988_ [doi](https://doi.org/10.1016/s0036-9748%2888%2980148-0) | Table 1, p. 2, row 4; `ORC-SPIYI5UVAI.c35c27` |  |
+| RuZr |  | -55.95 kJ/mol (basis unstated) | 1753 | model |  |  | [1] Idbenali 2007 | Table 1, p. 2, row 9; `ORC-42EFHJZWTQ.6b55f9` |  |
+| RuZr |  | -55.8 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Mahdouk 1997_ [doi](https://doi.org/10.1016/s0966-9795%2896%2900069-6) | Table 1, p. 2, row 8; `ORC-IQEIFWC64G.06ab29` |  |
 | RuZr |  | -55.8 kJ/mol (basis unstated) ± 2.3 | 1753 | experimental |  |  | [1] Idbenali 2007; _cites Mahdouk 1997_ [doi](https://doi.org/10.1016/s0966-9795%2896%2900069-6) | Table 1, p. 2, row 1; `ORC-SFUD4HXTDP.00ddf6` |  |
-| RuZr |  | -53 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 1, p. 2, row 3; `ORC-7W5L5R7HVO.098fc2` |  |
+| RuZr |  | -53 kJ/mol (basis unstated) |  | model |  |  | [1] Idbenali 2007; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 1, p. 2, row 3; `ORC-7W5L5R7HVO.a6ebd0` |  |
 
 ## Other properties
 
@@ -124,10 +124,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -137,42 +137,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

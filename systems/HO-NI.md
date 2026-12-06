@@ -181,43 +181,43 @@ Table: Enthalpies of formation, Ho–Ni system (38)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -23.1 kJ/mol-atom ± 0.3 | 650 | experimental | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015; _cites Gozzi 2005_ [doi](https://doi.org/10.1016/j.intermet.2005.03.002) | Table 3, p. 4, row 32; `ORC-CIBLIAIPZV.362249` |  |
-| Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -21.33 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015 | Table 3, p. 4, row 33; `ORC-4EKSADAPCN.24065b` |  |
-| Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -16 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 34; `ORC-PHKVNW3XCH.1fad5d` |  |
-| Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -16 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 31; `ORC-QWGKIZRAMB.79442e` |  |
-| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -40 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015 | Table 3, p. 4, row 24; `ORC-VJCN63SFEL.e5027d` |  |
-| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -39.92 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015 | Table 3, p. 4, row 25; `ORC-WVJV7M4Z6B.1fd85a` |  |
-| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -35 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 23; `ORC-Y2LL7I4JOT.b3ef01` |  |
-| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -34 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 26; `ORC-FNIWTCE4PX.6c8d7f` |  |
-| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -38 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015 | Table 3, p. 4, row 2; `ORC-PRSXIABCGK.101a10` |  |
-| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -25 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 1; `ORC-FAK4XSBAOV.9eea96` |  |
-| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -24 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 4; `ORC-TOSUODAY33.152f3b` |  |
-| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -23.95 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015 | Table 3, p. 4, row 3; `ORC-PEUZNTZ35W.0de60d` |  |
-| Ho3Ni2_HT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -28.34 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015 | Table 3, p. 4, row 9; `ORC-U2SOP75IJQ.361cd0` |  |
-| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -47 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015 | Table 3, p. 4, row 6; `ORC-GHBPJQM4XH.6b0426` |  |
-| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -40 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 5; `ORC-JUT4IUDSS4.1e9152` |  |
-| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -38.45 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015 | Table 3, p. 4, row 7; `ORC-KOSAEYIXBG.aebddf` |  |
-| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -38 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 8; `ORC-TQIIAZJF74.15f2cf` |  |
-| HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.8 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015 | Table 3, p. 4, row 13; `ORC-7L2GDTIKOR.1d9de5` |  |
+| Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -21.33 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015 | Table 3, p. 4, row 33; `ORC-4EKSADAPCN.2c5191` |  |
+| Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -16 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 34; `ORC-PHKVNW3XCH.e77b91` |  |
+| Ho2Ni17 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -16 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 31; `ORC-QWGKIZRAMB.ea48ad` |  |
+| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -40 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015 | Table 3, p. 4, row 24; `ORC-VJCN63SFEL.60f031` |  |
+| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -39.92 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015 | Table 3, p. 4, row 25; `ORC-WVJV7M4Z6B.cf4f82` |  |
+| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -35 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 23; `ORC-Y2LL7I4JOT.cdd3f1` |  |
+| Ho2Ni7 | [Ho2Ni7](https://data.orchid-project.org/compounds/Ho2Ni7.html) | -34 kJ/mol-atom | 298.15 | model | -38.648 (mp-aaacpsuu) | -39.098 (oqmd-1483994) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 26; `ORC-FNIWTCE4PX.e22c5c` |  |
+| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -38 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015 | Table 3, p. 4, row 2; `ORC-PRSXIABCGK.7c31b7` |  |
+| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -25 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 1; `ORC-FAK4XSBAOV.4dfe24` |  |
+| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -24 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 4; `ORC-TOSUODAY33.959c5e` |  |
+| Ho3Ni | [Ho3Ni](https://data.orchid-project.org/compounds/Ho3Ni.html) | -23.95 kJ/mol-atom | 298.15 | model | -24.74 (mp-aaacprea) | -25.183 (oqmd-30550) | [1] Kardellass 2015 | Table 3, p. 4, row 3; `ORC-PEUZNTZ35W.59fd35` |  |
+| Ho3Ni2_HT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -28.34 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015 | Table 3, p. 4, row 9; `ORC-U2SOP75IJQ.864292` |  |
+| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -47 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015 | Table 3, p. 4, row 6; `ORC-GHBPJQM4XH.65e3fa` |  |
+| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -40 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 5; `ORC-JUT4IUDSS4.1143a0` |  |
+| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -38.45 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015 | Table 3, p. 4, row 7; `ORC-KOSAEYIXBG.5cf2df` |  |
+| Ho3Ni2_LT | [Ho3Ni2](https://data.orchid-project.org/compounds/Ho3Ni2.html) | -38 kJ/mol-atom | 298.15 | model | -36.512 (mp-aaacjmkp) | -37.585 (oqmd-30549) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 8; `ORC-TQIIAZJF74.0e1fba` |  |
+| HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.8 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015 | Table 3, p. 4, row 13; `ORC-7L2GDTIKOR.bd7265` |  |
 | HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.6 kJ/mol-atom ± 0.77 | 1476 | experimental | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015; _cites Gozzi 2005_ [doi](https://doi.org/10.1016/j.intermet.2005.03.002) | Table 3, p. 4, row 12; `ORC-6FIHIYYN7M.5d1f54` |  |
-| HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.23 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015 | Table 3, p. 4, row 14; `ORC-E3ZO53RNRF.0f0ad3` |  |
-| HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -45 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 10; `ORC-2CHTIF7I25.3d676d` |  |
+| HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.23 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015 | Table 3, p. 4, row 14; `ORC-E3ZO53RNRF.a22c97` |  |
+| HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -45 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 10; `ORC-2CHTIF7I25.6475cc` |  |
 | HoNi | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -41.7 kJ/mol-atom ± 1.4 | 1476 | experimental | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [1] Kardellass 2015; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 3, p. 4, row 11; `ORC-45RKMHXPOP.7fe6a3` |  |
-| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -47.5 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015 | Table 3, p. 4, row 16; `ORC-EGNRTAMU57.949741` |  |
-| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -45 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 15; `ORC-7JFP5JEQBC.29cd02` |  |
-| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -45 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 18; `ORC-7PEHHCQ4W2.cee686` |  |
-| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -42.67 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015 | Table 3, p. 4, row 17; `ORC-PEMOQUEAL5.6a50d4` |  |
-| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -42.5 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015 | Table 3, p. 4, row 20; `ORC-3V5AG6DYXO.0db808` |  |
-| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -40.01 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015 | Table 3, p. 4, row 21; `ORC-Q3DAXC6QZG.123a29` |  |
-| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -37 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 19; `ORC-7SH5L67NG5.23ce05` |  |
-| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -37 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 22; `ORC-XJ4N6N5DMP.8e8a22` |  |
+| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -47.5 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015 | Table 3, p. 4, row 16; `ORC-EGNRTAMU57.c03da4` |  |
+| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -45 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 15; `ORC-7JFP5JEQBC.173be9` |  |
+| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -45 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 18; `ORC-7PEHHCQ4W2.430bbe` |  |
+| HoNi2 | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -42.67 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [1] Kardellass 2015 | Table 3, p. 4, row 17; `ORC-PEMOQUEAL5.ef9cad` |  |
+| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -42.5 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015 | Table 3, p. 4, row 20; `ORC-3V5AG6DYXO.0aa60f` |  |
+| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -40.01 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015 | Table 3, p. 4, row 21; `ORC-Q3DAXC6QZG.f49428` |  |
+| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -37 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 19; `ORC-7SH5L67NG5.52ddd6` |  |
+| HoNi3 | [HoNi3](https://data.orchid-project.org/compounds/HoNi3.html) | -37 kJ/mol-atom | 298.15 | model | -41.055 (mp-aaaaadao) | -41.425 (oqmd-19842) | [1] Kardellass 2015; _cites Kayzel 1995_ | Table 3, p. 4, row 22; `ORC-XJ4N6N5DMP.9e294e` |  |
 | HoNi5 | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -35.49 kJ/mol-atom ± 0.04 | 1476 | experimental | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [1] Kardellass 2015; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 3, p. 4, row 29; `ORC-OMEEBS7VNA.70d585` |  |
-| HoNi5 | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -34.04 kJ/mol-atom | 298.15 | model | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [1] Kardellass 2015 | Table 3, p. 4, row 30; `ORC-JDP33X5EGQ.04513d` |  |
+| HoNi5 | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -34.04 kJ/mol-atom | 298.15 | model | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [1] Kardellass 2015 | Table 3, p. 4, row 30; `ORC-JDP33X5EGQ.3c62d7` |  |
 | HoNi5 | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -29.9 kJ/mol-atom ± 0.8 | 1474 | experimental | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [1] Kardellass 2015; _cites Pot 1993_ | Table 3, p. 4, row 28; `ORC-UTYLURSU47.0df886` |  |
-| HoNi5 | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -26 kJ/mol-atom | 298.15 | model | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 27; `ORC-F3DNY7EVJE.3073d2` |  |
-| Ni17Ho2 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -21.33 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 2; `ORC-5MH6AGPYFB.48da02` |  |
-| Ni2Ho | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -42.67 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 9; `ORC-6XXUWSIKZE.0cd33e` |  |
-| Ni5Ho | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -34.04 kJ/mol-atom | 298.15 | model | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 5; `ORC-CK7FAJ7YVX.cfbece` |  |
-| NiHo | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.23 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 13; `ORC-RRZYT2JSOR.ba40d6` |  |
+| HoNi5 | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -26 kJ/mol-atom | 298.15 | model | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [1] Kardellass 2015; _cites de Boer FR 1989_ | Table 3, p. 4, row 27; `ORC-F3DNY7EVJE.8f8860` |  |
+| Ni17Ho2 | [Ho2Ni17](https://data.orchid-project.org/compounds/Ho2Ni17.html) | -21.33 kJ/mol-atom | 298.15 | model | -19.799 (mp-aaacqkjz) | -20.143 (oqmd-30551) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 2; `ORC-5MH6AGPYFB.af5f83` |  |
+| Ni2Ho | [HoNi2](https://data.orchid-project.org/compounds/HoNi2.html) | -42.67 kJ/mol-atom | 298.15 | model | -44.81 (mp-aaaaaazx) | -44.977 (oqmd-17463) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 9; `ORC-6XXUWSIKZE.d580ad` |  |
+| Ni5Ho | [HoNi5](https://data.orchid-project.org/compounds/HoNi5.html) | -34.04 kJ/mol-atom | 298.15 | model | -32.138 (mp-aaaaacht) | -32.728 (oqmd-17464) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 5; `ORC-CK7FAJ7YVX.1c57de` |  |
+| NiHo | [HoNi](https://data.orchid-project.org/compounds/HoNi.html) | -48.23 kJ/mol-atom | 298.15 | model | -45.179 (mp-aaaaarop) | -45.907 (oqmd-18379) | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 13; `ORC-RRZYT2JSOR.607960` |  |
 
 ## Other properties
 
@@ -252,28 +252,28 @@ Table: Heat capacity / entropy / enthalpy, Ho–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Entropy of formation_ | 33.56 J/mol-atom/K | 298.15 | Ho2Ni17; _alloy: Ni 0.894737_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 33; `ORC-4EKSADAPCN.662190` |  |
-| Entropy; _printed: Entropy of formation_ | 36.3 J/mol-atom/K | 298.15 | Ho2Ni7; _alloy: Ni 0.777778_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 25; `ORC-WVJV7M4Z6B.00ac6f` |  |
-| Entropy; _printed: Entropy of formation_ | 59.24 J/mol-atom/K | 298.15 | Ho3Ni; _alloy: Ni 0.25_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 3; `ORC-PEUZNTZ35W.4e4ad4` |  |
-| Entropy; _printed: Entropy of formation_ | 63.25 J/mol-atom/K | 298.15 | Ho3Ni2_HT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 9; `ORC-U2SOP75IJQ.49f7ea` |  |
-| Entropy; _printed: Entropy of formation_ | 53.31 J/mol-atom/K | 298.15 | Ho3Ni2_LT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 7; `ORC-KOSAEYIXBG.3e618d` |  |
-| Entropy; _printed: Entropy of formation_ | 46.21 J/mol-atom/K | 298.15 | HoNi; _alloy: Ni 0.5_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 14; `ORC-E3ZO53RNRF.1fb2a3` |  |
-| Entropy; _printed: Entropy of formation_ | 42.32 J/mol-atom/K | 298.15 | HoNi2; _alloy: Ni 0.666667_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 17; `ORC-PEMOQUEAL5.9a3033` |  |
-| Entropy; _printed: Entropy of formation_ | 38.16 J/mol-atom/K | 298.15 | HoNi3; _alloy: Ni 0.75_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 21; `ORC-Q3DAXC6QZG.6b2306` |  |
-| Entropy; _printed: Entropy of formation_ | 34.27 J/mol-atom/K | 298.15 | HoNi5; _alloy: Ni 0.833333_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 30; `ORC-JDP33X5EGQ.05dec4` |  |
-| Entropy; _printed: Entropies of formation_ | 33.56 J/mol-atom/K | 298.15 | Ni17Ho2; _alloy: Ho 0.105263, Ni 0.894737_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 2; `ORC-5MH6AGPYFB.04c0e1` |  |
-| Entropy; _printed: Entropies of formation_ | 42.32 J/mol-atom/K | 298.15 | Ni2Ho; _alloy: Ho 0.333333, Ni 0.666667_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 9; `ORC-6XXUWSIKZE.105cc7` |  |
-| Entropy; _printed: Entropies of formation_ | 34.27 J/mol-atom/K | 298.15 | Ni5Ho; _alloy: Ho 0.166667, Ni 0.833333_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 5; `ORC-CK7FAJ7YVX.9cdc2b` |  |
-| Entropy; _printed: Entropies of formation_ | 46.21 J/mol-atom/K | 298.15 | NiHo; _alloy: Ho 0.5, Ni 0.5_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 13; `ORC-RRZYT2JSOR.dc29fa` |  |
-| Heat capacity | 25.21 J/mol-atom/K | 298.15 | Ho2Ni17; _alloy: Ni 0.894737_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 33; `ORC-4EKSADAPCN.44be60` |  |
-| Heat capacity | 25.46 J/mol-atom/K | 298.15 | Ho2Ni7; _alloy: Ni 0.777778_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 25; `ORC-WVJV7M4Z6B.6ad2ba` |  |
-| Heat capacity | 26.61 J/mol-atom/K | 298.15 | Ho3Ni; _alloy: Ni 0.25_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 3; `ORC-PEUZNTZ35W.610016` |  |
-| Heat capacity | 25.85 J/mol-atom/K | 298.15 | Ho3Ni2_HT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 9; `ORC-U2SOP75IJQ.06bf7c` |  |
-| Heat capacity | 26.28 J/mol-atom/K | 298.15 | Ho3Ni2_LT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 7; `ORC-KOSAEYIXBG.b85c98` |  |
-| Heat capacity | 26.07 J/mol-atom/K | 298.15 | HoNi; _alloy: Ni 0.5_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 14; `ORC-E3ZO53RNRF.2e7881` |  |
-| Heat capacity | 25.71 J/mol-atom/K | 298.15 | HoNi2; _alloy: Ni 0.666667_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 17; `ORC-PEMOQUEAL5.49f19d` |  |
-| Heat capacity | 25.52 J/mol-atom/K | 298.15 | HoNi3; _alloy: Ni 0.75_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 21; `ORC-Q3DAXC6QZG.5ca1d3` |  |
-| Heat capacity | 25.34 J/mol-atom/K | 298.15 | HoNi5; _alloy: Ni 0.833333_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 30; `ORC-JDP33X5EGQ.5bec51` |  |
+| Entropy; _printed: Entropy of formation_ | 33.56 J/mol-atom/K | 298.15 | Ho2Ni17; _alloy: Ni 0.894737_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 33; `ORC-4EKSADAPCN.26cf45` |  |
+| Entropy; _printed: Entropy of formation_ | 36.3 J/mol-atom/K | 298.15 | Ho2Ni7; _alloy: Ni 0.777778_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 25; `ORC-WVJV7M4Z6B.5b0234` |  |
+| Entropy; _printed: Entropy of formation_ | 59.24 J/mol-atom/K | 298.15 | Ho3Ni; _alloy: Ni 0.25_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 3; `ORC-PEUZNTZ35W.23fd18` |  |
+| Entropy; _printed: Entropy of formation_ | 63.25 J/mol-atom/K | 298.15 | Ho3Ni2_HT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 9; `ORC-U2SOP75IJQ.29f8eb` |  |
+| Entropy; _printed: Entropy of formation_ | 53.31 J/mol-atom/K | 298.15 | Ho3Ni2_LT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 7; `ORC-KOSAEYIXBG.f2a16b` |  |
+| Entropy; _printed: Entropy of formation_ | 46.21 J/mol-atom/K | 298.15 | HoNi; _alloy: Ni 0.5_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 14; `ORC-E3ZO53RNRF.61206f` |  |
+| Entropy; _printed: Entropy of formation_ | 42.32 J/mol-atom/K | 298.15 | HoNi2; _alloy: Ni 0.666667_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 17; `ORC-PEMOQUEAL5.8fce6f` |  |
+| Entropy; _printed: Entropy of formation_ | 38.16 J/mol-atom/K | 298.15 | HoNi3; _alloy: Ni 0.75_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 21; `ORC-Q3DAXC6QZG.23d205` |  |
+| Entropy; _printed: Entropy of formation_ | 34.27 J/mol-atom/K | 298.15 | HoNi5; _alloy: Ni 0.833333_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 30; `ORC-JDP33X5EGQ.32a82f` |  |
+| Entropy; _printed: Entropies of formation_ | 33.56 J/mol-atom/K | 298.15 | Ni17Ho2; _alloy: Ho 0.105263, Ni 0.894737_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 2; `ORC-5MH6AGPYFB.956834` |  |
+| Entropy; _printed: Entropies of formation_ | 42.32 J/mol-atom/K | 298.15 | Ni2Ho; _alloy: Ho 0.333333, Ni 0.666667_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 9; `ORC-6XXUWSIKZE.42945c` |  |
+| Entropy; _printed: Entropies of formation_ | 34.27 J/mol-atom/K | 298.15 | Ni5Ho; _alloy: Ho 0.166667, Ni 0.833333_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 5; `ORC-CK7FAJ7YVX.aedf01` |  |
+| Entropy; _printed: Entropies of formation_ | 46.21 J/mol-atom/K | 298.15 | NiHo; _alloy: Ho 0.5, Ni 0.5_ | model | [3] Kardellass 2016; _cites Kardellass 2015_ [doi](https://doi.org/10.1007/s10973-014-4189-1) | Table 4, p. 7, row 13; `ORC-RRZYT2JSOR.55dd30` |  |
+| Heat capacity | 25.21 J/mol-atom/K | 298.15 | Ho2Ni17; _alloy: Ni 0.894737_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 33; `ORC-4EKSADAPCN.c62527` |  |
+| Heat capacity | 25.46 J/mol-atom/K | 298.15 | Ho2Ni7; _alloy: Ni 0.777778_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 25; `ORC-WVJV7M4Z6B.20a078` |  |
+| Heat capacity | 26.61 J/mol-atom/K | 298.15 | Ho3Ni; _alloy: Ni 0.25_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 3; `ORC-PEUZNTZ35W.f2c532` |  |
+| Heat capacity | 25.85 J/mol-atom/K | 298.15 | Ho3Ni2_HT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 9; `ORC-U2SOP75IJQ.012e54` |  |
+| Heat capacity | 26.28 J/mol-atom/K | 298.15 | Ho3Ni2_LT; _alloy: Ni 0.4_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 7; `ORC-KOSAEYIXBG.e08b19` |  |
+| Heat capacity | 26.07 J/mol-atom/K | 298.15 | HoNi; _alloy: Ni 0.5_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 14; `ORC-E3ZO53RNRF.4c0df9` |  |
+| Heat capacity | 25.71 J/mol-atom/K | 298.15 | HoNi2; _alloy: Ni 0.666667_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 17; `ORC-PEMOQUEAL5.3f4e14` |  |
+| Heat capacity | 25.52 J/mol-atom/K | 298.15 | HoNi3; _alloy: Ni 0.75_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 21; `ORC-Q3DAXC6QZG.28f083` |  |
+| Heat capacity | 25.34 J/mol-atom/K | 298.15 | HoNi5; _alloy: Ni 0.833333_ | model | [1] Kardellass 2015 | Table 3, p. 4, row 30; `ORC-JDP33X5EGQ.79c29b` |  |
 
 ## Sources
 
@@ -285,10 +285,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -298,42 +298,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

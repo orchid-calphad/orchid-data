@@ -30,14 +30,14 @@ _tdb: _tdb:SbSi-11Wan.tdb:DIAMOND_A4, tdb:SbSi-85Ole-LB.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[SbSi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/SbSi-11Wan.tdb): DIAMOND_A4, type code %, sha256 `92ed80bc14bc6afe…`
+[SbSi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SbSi-11Wan.tdb): DIAMOND_A4, type code %, sha256 `92ed80bc14bc6afe…`
 
 ~~~~text
 25: PHASE DIAMOND_A4 % 1 1 !
 26: CONST DIAMOND_A4 : SB SI% : !
 ~~~~
 
-[SbSi-85Ole-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SbSi-85Ole-LB.tdb): DIAMOND_A4, type code %, sha256 `74004a1d293e3fd1…`
+[SbSi-85Ole-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SbSi-85Ole-LB.tdb): DIAMOND_A4, type code %, sha256 `74004a1d293e3fd1…`
 
 ~~~~text
 26: PHASE DIAMOND_A4 % 1 1 !
@@ -66,14 +66,14 @@ _tdb: _tdb:SbSi-11Wan.tdb:RHOMBOHEDRAL_A7, tdb:SbSi-85Ole-LB.tdb:RHOMBOHEDRAL_A7
 
 ### TDB models of RHOMBOHEDRAL_A7 (2): PHASE and CONSTITUENT statements as written
 
-[SbSi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/SbSi-11Wan.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `92ed80bc14bc6afe…`
+[SbSi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SbSi-11Wan.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `92ed80bc14bc6afe…`
 
 ~~~~text
 30: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 31: CONST RHOMBOHEDRAL_A7 : SB : !
 ~~~~
 
-[SbSi-85Ole-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SbSi-85Ole-LB.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `74004a1d293e3fd1…`
+[SbSi-85Ole-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SbSi-85Ole-LB.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `74004a1d293e3fd1…`
 
 ~~~~text
 31: PHASE RHOMBOHEDRAL_A7 % 1 1 !
@@ -102,14 +102,14 @@ _tdb: _tdb:SbSi-11Wan.tdb:LIQUID, tdb:SbSi-85Ole-LB.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[SbSi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/SbSi-11Wan.tdb): LIQUID, type code %, sha256 `92ed80bc14bc6afe…`
+[SbSi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SbSi-11Wan.tdb): LIQUID, type code %, sha256 `92ed80bc14bc6afe…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : SB SI : !
 ~~~~
 
-[SbSi-85Ole-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SbSi-85Ole-LB.tdb): LIQUID, type code %, sha256 `74004a1d293e3fd1…`
+[SbSi-85Ole-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SbSi-85Ole-LB.tdb): LIQUID, type code %, sha256 `74004a1d293e3fd1…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
@@ -131,8 +131,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -142,22 +142,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -49,10 +49,10 @@ Table: Enthalpies of formation, O–Rh system (7)
 | Rh2O3 |  | -451.9 kJ/mol (basis unstated) ± 16.7 | 1045 | experimental |  |  | [1] Gossé 2018; _cites Kleykamp 1969_ [doi](https://doi.org/10.1524/zpch.1969.67.4_6.277) | Table 1, p. 3, row 2; `ORC-VWU4ETVKZY.9da55e` |  |
 | Rh2O3 |  | -405.96 kJ/mol (basis unstated) ± 1.15 | 1107.5 | experimental |  |  | [1] Gossé 2018; _cites Nell 1997_ [doi](https://doi.org/10.1016/s0016-7037%2897%2900209-3) | Table 1, p. 3, row 6; `ORC-CAD5FGQZGF.55d477` |  |
 | Rh2O3 |  | -405.53 kJ/mol (basis unstated) ± 0.26 | 1273 | experimental |  |  | [1] Gossé 2018; _cites Jacob 1994_ [doi](https://doi.org/10.1007/bf02665468) | Table 1, p. 3, row 7; `ORC-FPE7VVABYU.62e620` |  |
-| Rh2O3 |  | -387.586 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gossé 2018; _cites Bayer 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2980009-3) | Table 1, p. 3, row 1; `ORC-73NZNABS5Q` |  |
+| Rh2O3 |  | -387.586 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gossé 2018; _cites Bayer 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2980009-3) | Table 1, p. 3, row 1; `ORC-73NZNABS5Q.d7d31f` |  |
 | Rh2O3 |  | -360 kJ/mol (basis unstated) ± 3 | 1016 | experimental |  |  | [1] Gossé 2018; _cites Mallika 1985_ [doi](https://doi.org/10.1016/0022-5088%2885%2990079-7) | Table 1, p. 3, row 3; `ORC-4ZBNK6ET3L.40da5e` |  |
-| Rh2O3 |  | -340.72 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gossé 2018; _cites Schmahl 1964_ [doi](https://doi.org/10.1524/zpch.1964.41.1_2.078) | Table 1, p. 3, row 5; `ORC-2SFDDBKJJV` |  |
-| Rh2O3 |  | -338.21 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gossé 2018; _cites Tagirov 1975_ | Table 1, p. 3, row 4; `ORC-ILHSIAGOM5` |  |
+| Rh2O3 |  | -340.72 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gossé 2018; _cites Schmahl 1964_ [doi](https://doi.org/10.1524/zpch.1964.41.1_2.078) | Table 1, p. 3, row 5; `ORC-2SFDDBKJJV.c9861d` |  |
+| Rh2O3 |  | -338.21 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gossé 2018; _cites Tagirov 1975_ | Table 1, p. 3, row 4; `ORC-ILHSIAGOM5.2b93fc` |  |
 
 ## Other properties
 
@@ -75,9 +75,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -87,32 +87,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

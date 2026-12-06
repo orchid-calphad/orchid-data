@@ -42,8 +42,8 @@ Table: Mixing / partial, Ce system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 1_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 2; `ORC-2ONBIZ5QZD.9e6ce3` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 1_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 1; `ORC-EB4LAZM5M4.ca03f6` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 1_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 2; `ORC-2ONBIZ5QZD.8a23c9` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 1_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 1; `ORC-EB4LAZM5M4.8799cb` |  |
 
 ### Crystal structure (23)
 
@@ -67,13 +67,13 @@ Table: Crystal structure, Ce system
 | Lattice c | 11.857 Å | 298.15 | βCe; _alloy: Ce 1_ | unspecified | [4] Dong 2013 | Table 1, p. 2, row 3; `ORC-W5DFKBFDXF.ad2050` |  |
 | Lattice c | 5.161 not_printed | 298.15 | γ(Ce) | experimental | [6] Premović 2017; _cites Beaudry 1974_ [doi](https://doi.org/10.1016/0022-5088%2874%2990163-5) | Table 1, p. 2, row 3; `ORC-QMCW45QR34.f5f379` |  |
 | Lattice c | 4.12 not_printed | 298.15 | δ(Ce); _alloy: Ce 1_ | model | [6] Premović 2017; _cites Massalski 1990_ | Table 1, p. 2, row 2; `ORC-QUTJ6UQCOU.d1e30f` |  |
-| lattice unspecified axis; _printed: Calculated lattice parameter_ | 3.759 Å |  | bcc; _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 5; `ORC-Q2VXLQC73N.64877b` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 3.756 Å | 1041 | Ce; _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 3; `ORC-35EQDN7AUN.cfaa06` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 4.11 Å | 1041 | Ce; _alloy: Ce 1_ | experimental | [7] Zhang 2008; _cites Koskenmaki 1981_ | Table 1, p. 2, row 4; `ORC-SXSOTOHSCL.1a860d` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 4.11 Å | 1041 | Ce (with magnetic); _alloy: Ce 1_ | experimental | [7] Zhang 2008; _cites Koskenmaki 1981_ | Table 1, p. 2, row 6; `ORC-BDXH2CZH7Q.8b1fdc` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 3.759 Å | 1041 | Ce (with magnetic); _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 5; `ORC-Q2VXLQC73N.bf484d` |  |
-| lattice unspecified axis; _printed: Calculated lattice parameter_ | 3.756 Å | 1041 | bcc; _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 3; `ORC-35EQDN7AUN.5adfc9` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 4.11 Å | 1041 | bcc; _alloy: Ce 1_ | experimental | [7] Zhang 2008; _cites Koskenmaki 1981_ | Table 1, p. 2, row 6; `ORC-BDXH2CZH7Q.1225d9` |  |
+| lattice unspecified axis; _printed: Calculated lattice parameter_ | 3.759 Å |  | bcc; _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 5; `ORC-Q2VXLQC73N.8c727d` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 3.756 Å | 1041 | Ce; _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 3; `ORC-35EQDN7AUN.14a5b4` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 4.11 Å | 1041 | Ce; _alloy: Ce 1_ | experimental | [7] Zhang 2008; _cites Koskenmaki 1981_ | Table 1, p. 2, row 4; `ORC-SXSOTOHSCL.00d83f` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 4.11 Å | 1041 | Ce (with magnetic); _alloy: Ce 1_ | experimental | [7] Zhang 2008; _cites Koskenmaki 1981_ | Table 1, p. 2, row 6; `ORC-BDXH2CZH7Q.e6f2d1` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 3.759 Å | 1041 | Ce (with magnetic); _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 5; `ORC-Q2VXLQC73N.0496a4` |  |
+| lattice unspecified axis; _printed: Calculated lattice parameter_ | 3.756 Å | 1041 | bcc; _alloy: Ce 1_ | DFT | [7] Zhang 2008 | Table 1, p. 2, row 3; `ORC-35EQDN7AUN.f06d68` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 4.11 Å | 1041 | bcc; _alloy: Ce 1_ | experimental | [7] Zhang 2008; _cites Koskenmaki 1981_ | Table 1, p. 2, row 6; `ORC-BDXH2CZH7Q.bdbf0d` |  |
 
 ## Sources
 
@@ -89,8 +89,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -100,22 +100,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -44,21 +44,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:TETRAGONAL_A6, tdb:AlPu-10Sed.tdb:TETRAGONAL_A6, tdb:A
 
 ### TDB models of TETRAGONAL_A6 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): TETRAGONAL_A6, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): TETRAGONAL_A6, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 45: PHASE TETRAGONAL_A6 % 1 1 !
 46: CONST TETRAGONAL_A6 : AL PU% : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): TETRAGONAL_A6, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): TETRAGONAL_A6, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 52: PHASE TETRAGONAL_A6 % 1 1 !
 53: CONST TETRAGONAL_A6 : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): TETRAGONAL_A6, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): TETRAGONAL_A6, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 50: PHASE TETRAGONAL_A6 % 1 1 !
@@ -90,21 +90,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:AL2PU_C15, tdb:AlPu-10Sed.tdb:AL2PU_C15, tdb:AlPu-16Pe
 
 ### TDB models of AL2PU_C15 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): AL2PU_C15, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): AL2PU_C15, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 90: PHASE AL2PU_C15 % 2 2 1 !
 91: CONST AL2PU_C15 : AL : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): AL2PU_C15, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): AL2PU_C15, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 92: PHASE AL2PU_C15 % 2 2 1 !
 93: CONST AL2PU_C15 : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): AL2PU_C15, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): AL2PU_C15, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 95: PHASE AL2PU_C15 % 2 2 1 !
@@ -138,21 +138,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:AL3PU_6H, tdb:AlPu-10Sed.tdb:AL3PU_6H, tdb:AlPu-16Per.
 
 ### TDB models of AL3PU_6H (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_6H, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_6H, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 80: PHASE AL3PU_6H % 2 3 1 !
 81: CONST AL3PU_6H : AL : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): AL3PU_6H, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): AL3PU_6H, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 82: PHASE AL3PU_6H % 2 3 1 !
 83: CONST AL3PU_6H : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_6H, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_6H, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 85: PHASE AL3PU_6H % 2 3 1 !
@@ -184,7 +184,7 @@ _tdb: _tdb:AlPu-10Sed.tdb:AL3PU_9H
 
 ### TDB models of AL3PU_9H (1): PHASE and CONSTITUENT statements as written
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): AL3PU_9H, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): AL3PU_9H, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 77: PHASE AL3PU_9H % 2 3 1 !
@@ -215,14 +215,14 @@ _tdb: _tdb:AlPu-04Tur.tdb:AL3PU_9HA, tdb:AlPu-16Per.tdb:AL3PU_9HA
 
 ### TDB models of AL3PU_9HA (2): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_9HA, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_9HA, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 70: PHASE AL3PU_9HA % 2 3 1 !
 71: CONST AL3PU_9HA : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_9HA, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_9HA, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 75: PHASE AL3PU_9HA % 2 3 1 !
@@ -253,14 +253,14 @@ _tdb: _tdb:AlPu-04Tur.tdb:AL3PU_9HB, tdb:AlPu-16Per.tdb:AL3PU_9HB
 
 ### TDB models of AL3PU_9HB (2): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_9HB, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_9HB, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 75: PHASE AL3PU_9HB % 2 3 1 !
 76: CONST AL3PU_9HB : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_9HB, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_9HB, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 80: PHASE AL3PU_9HB % 2 3 1 !
@@ -287,21 +287,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:AL3PU_L12, tdb:AlPu-10Sed.tdb:AL3PU_L12, tdb:AlPu-16Pe
 
 ### TDB models of AL3PU_L12 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_L12, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): AL3PU_L12, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 85: PHASE AL3PU_L12 % 2 3 1 !
 86: CONST AL3PU_L12 : AL : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): AL3PU_L12, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): AL3PU_L12, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 87: PHASE AL3PU_L12 % 2 3 1 !
 88: CONST AL3PU_L12 : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_L12, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): AL3PU_L12, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 90: PHASE AL3PU_L12 % 2 3 1 !
@@ -333,21 +333,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:AL4PU_D1B, tdb:AlPu-10Sed.tdb:AL4PU_D1B, tdb:AlPu-16Pe
 
 ### TDB models of AL4PU_D1B (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): AL4PU_D1B, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): AL4PU_D1B, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 65: PHASE AL4PU_D1B % 2 4 1 !
 66: CONST AL4PU_D1B : AL : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): AL4PU_D1B, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): AL4PU_D1B, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 72: PHASE AL4PU_D1B % 2 4 1 !
 73: CONST AL4PU_D1B : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): AL4PU_D1B, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): AL4PU_D1B, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 70: PHASE AL4PU_D1B % 2 4 1 !
@@ -376,21 +376,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:ALPU_A12, tdb:AlPu-10Sed.tdb:ALPU_A12, tdb:AlPu-16Per.
 
 ### TDB models of ALPU_A12 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): ALPU_A12, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): ALPU_A12, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 95: PHASE ALPU_A12 % 2 1 1 !
 96: CONST ALPU_A12 : AL : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): ALPU_A12, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): ALPU_A12, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 97: PHASE ALPU_A12 % 2 1 1 !
 98: CONST ALPU_A12 : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): ALPU_A12, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): ALPU_A12, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 100: PHASE ALPU_A12 % 2 1 1 !
@@ -421,21 +421,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:ALPU3, tdb:AlPu-10Sed.tdb:ALPU3, tdb:AlPu-16Per.tdb:AL
 
 ### TDB models of ALPU3 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): ALPU3, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): ALPU3, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 100: PHASE ALPU3 % 2 1 3 !
 101: CONST ALPU3 : AL : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): ALPU3, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): ALPU3, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 102: PHASE ALPU3 % 2 1 3 !
 103: CONST ALPU3 : AL : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): ALPU3, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): ALPU3, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 105: PHASE ALPU3 % 2 1 3 !
@@ -463,21 +463,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:BCC_A2, tdb:AlPu-10Sed.tdb:BCC_A2, tdb:AlPu-16Per.tdb:
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): BCC_A2, type code %B, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): BCC_A2, type code %B, sha256 `e467c364f317d002…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : AL PU% : VA : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): BCC_A2, type code %B, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): BCC_A2, type code %B, sha256 `52307f110aa139d0…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : AL PU% : VA : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): BCC_A2, type code %B, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): BCC_A2, type code %B, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
@@ -505,21 +505,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:FCC_A1, tdb:AlPu-10Sed.tdb:FCC_A1, tdb:AlPu-16Per.tdb:
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): FCC_A1, type code %A, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): FCC_A1, type code %A, sha256 `e467c364f317d002…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : AL% PU% : VA : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): FCC_A1, type code %A, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): FCC_A1, type code %A, sha256 `52307f110aa139d0…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : AL% ALPU3 PU : VA : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): FCC_A1, type code %A, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): FCC_A1, type code %A, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
@@ -548,21 +548,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:HCP_A3, tdb:AlPu-10Sed.tdb:HCP_A3, tdb:AlPu-16Per.tdb:
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): HCP_A3, type code %A, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): HCP_A3, type code %A, sha256 `e467c364f317d002…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : AL : VA : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): HCP_A3, type code %A, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): HCP_A3, type code %A, sha256 `52307f110aa139d0…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : AL : VA : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): HCP_A3, type code %A, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): HCP_A3, type code %A, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
@@ -590,21 +590,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:LIQUID, tdb:AlPu-10Sed.tdb:LIQUID, tdb:AlPu-16Per.tdb:
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): LIQUID, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): LIQUID, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : AL PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): LIQUID, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): LIQUID, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : AL AL2PU PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): LIQUID, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): LIQUID, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
@@ -636,21 +636,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:ALPHA_PU, tdb:AlPu-10Sed.tdb:ALPHA_PU, tdb:AlPu-16Per.
 
 ### TDB models of ALPHA_PU (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): ALPHA_PU, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): ALPHA_PU, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 50: PHASE ALPHA_PU % 1 1 !
 51: CONST ALPHA_PU : AL PU% : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): ALPHA_PU, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): ALPHA_PU, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 57: PHASE ALPHA_PU % 1 1 !
 58: CONST ALPHA_PU : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): ALPHA_PU, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): ALPHA_PU, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 55: PHASE ALPHA_PU % 1 1 !
@@ -683,21 +683,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:BETA_PU, tdb:AlPu-10Sed.tdb:BETA_PU, tdb:AlPu-16Per.td
 
 ### TDB models of BETA_PU (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): BETA_PU, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): BETA_PU, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 55: PHASE BETA_PU % 1 1 !
 56: CONST BETA_PU : PU : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): BETA_PU, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): BETA_PU, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 62: PHASE BETA_PU % 1 1 !
 63: CONST BETA_PU : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): BETA_PU, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): BETA_PU, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 60: PHASE BETA_PU % 1 1 !
@@ -729,21 +729,21 @@ _tdb: _tdb:AlPu-04Tur.tdb:GAMMA_PU, tdb:AlPu-10Sed.tdb:GAMMA_PU, tdb:AlPu-16Per.
 
 ### TDB models of GAMMA_PU (3): PHASE and CONSTITUENT statements as written
 
-[AlPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-04Tur.tdb): GAMMA_PU, type code %, sha256 `e467c364f317d002…`
+[AlPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-04Tur.tdb): GAMMA_PU, type code %, sha256 `e467c364f317d002…`
 
 ~~~~text
 60: PHASE GAMMA_PU % 1 1 !
 61: CONST GAMMA_PU : AL PU% : !
 ~~~~
 
-[AlPu-10Sed.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-10Sed.tdb): GAMMA_PU, type code %, sha256 `52307f110aa139d0…`
+[AlPu-10Sed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-10Sed.tdb): GAMMA_PU, type code %, sha256 `52307f110aa139d0…`
 
 ~~~~text
 67: PHASE GAMMA_PU % 1 1 !
 68: CONST GAMMA_PU : PU : !
 ~~~~
 
-[AlPu-16Per.tdb](https://orchid-project.org/data/databases/sgte-binary/AlPu-16Per.tdb): GAMMA_PU, type code %, sha256 `782e1c2991439aa8…`
+[AlPu-16Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlPu-16Per.tdb): GAMMA_PU, type code %, sha256 `782e1c2991439aa8…`
 
 ~~~~text
 65: PHASE GAMMA_PU % 1 1 !
@@ -759,8 +759,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -770,22 +770,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

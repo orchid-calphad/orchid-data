@@ -14,21 +14,21 @@ Table: Enthalpy of formation of MoNi reported in the literature (15)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -6.405 kJ/mol (basis unstated) | Ni₀.₅₀Mo₀.₅₀ | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 32; `ORC-BE5RUGJH4N.d312ce` |  |
-| -6.405 kJ/mol (basis unstated) | Ni0.50Mo0.50 |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 32; `ORC-BE5RUGJH4N.feed25` |  |
-| -4.49 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 35; `ORC-RDISTNJK7T.1a81ea` |  |
-| -4.49 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 35; `ORC-RDISTNJK7T.4d9a5f` |  |
-| -2.8 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 36; `ORC-53SXQSON2H.28b793` |  |
-| -2.8 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 36; `ORC-53SXQSON2H.37a71e` |  |
-| -2.24 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 34; `ORC-EPSGJXOM64.68a7d0` |  |
-| -2.24 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 34; `ORC-EPSGJXOM64.a84a0b` |  |
-| -0.89 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 37; `ORC-BNPBVC42CD.1f2ca1` |  |
-| -0.89 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 37; `ORC-BNPBVC42CD.22aa42` |  |
-| -0.1 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 38; `ORC-MT2XVTSPC4.72c37f` |  |
-| -0.1 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 38; `ORC-MT2XVTSPC4.8f86db` |  |
-| 1.98 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 39; `ORC-XMIVKB2HUB.ad1175` |  |
-| 1.98 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 39; `ORC-XMIVKB2HUB.ec7c05` |  |
-| 10.45 kJ/mol (basis unstated) | Ni₀.₅₀Mo₀.₅₀ | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 29; `ORC-MZU67UQKLF.638a01` |  |
+| -6.405 kJ/mol (basis unstated) | Ni₀.₅₀Mo₀.₅₀ | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 32; `ORC-BE5RUGJH4N.cf36c9` |  |
+| -6.405 kJ/mol (basis unstated) | Ni0.50Mo0.50 |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 32; `ORC-BE5RUGJH4N.ebe594` |  |
+| -4.49 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 35; `ORC-RDISTNJK7T.17dcfc` |  |
+| -4.49 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 35; `ORC-RDISTNJK7T.9f94f0` |  |
+| -2.8 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 36; `ORC-53SXQSON2H.2d3a59` |  |
+| -2.8 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 36; `ORC-53SXQSON2H.5567a8` |  |
+| -2.24 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 34; `ORC-EPSGJXOM64.19413a` |  |
+| -2.24 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 34; `ORC-EPSGJXOM64.bd46d8` |  |
+| -0.89 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 37; `ORC-BNPBVC42CD.3441d6` |  |
+| -0.89 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 37; `ORC-BNPBVC42CD.7a8e06` |  |
+| -0.1 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 38; `ORC-MT2XVTSPC4.47ccfa` |  |
+| -0.1 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 38; `ORC-MT2XVTSPC4.f08dfd` |  |
+| 1.98 kJ/mol (basis unstated) | δ-NiMo | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 39; `ORC-XMIVKB2HUB.3b991c` |  |
+| 1.98 kJ/mol (basis unstated) | δ-NiMo |  | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 39; `ORC-XMIVKB2HUB.907821` |  |
+| 10.45 kJ/mol (basis unstated) | Ni₀.₅₀Mo₀.₅₀ | 0 | DFT | first-principles | [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | [1] Zhou 2005 | Table 2, p. 4, row 29; `ORC-MZU67UQKLF.33f7ad` |  |
 
 ### Uncertainty budget
 
@@ -60,9 +60,9 @@ Table: Uncertainty budget of the literature values of MoNi
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -72,33 +72,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

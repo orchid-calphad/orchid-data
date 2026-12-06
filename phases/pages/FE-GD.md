@@ -39,42 +39,42 @@ _tdb: _tdb:FeGd-00Zin.tdb:BCC_A2, tdb:FeGd-02Zin-newGd.tdb:BCC_A2, tdb:FeGd-02Zi
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): BCC_A2, type code %B, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): BCC_A2, type code %B, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : FE% GD% : VA : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): BCC_A2, type code %B, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): BCC_A2, type code %B, sha256 `f16780fed3b16558…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : FE% GD% : VA : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): BCC_A2, type code %B, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): BCC_A2, type code %B, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : FE% GD% : VA : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): BCC_A2, type code %B, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): BCC_A2, type code %B, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 44: PHASE BCC_A2 %B 2 1 3 !
 45: CONST BCC_A2 : FE% GD% : VA : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): BCC_A2, type code %B, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): BCC_A2, type code %B, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 45: PHASE BCC_A2 %B 2 1 3 !
 46: CONST BCC_A2 : FE% GD% : VA : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): BCC_A2, type code %B, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): BCC_A2, type code %B, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 44: PHASE BCC_A2 %B 2 1 3 !
@@ -109,42 +109,42 @@ _tdb: _tdb:FeGd-00Zin.tdb:FCC_A1, tdb:FeGd-02Zin-newGd.tdb:FCC_A1, tdb:FeGd-02Zi
 
 ### TDB models of FCC_A1 (6): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): FCC_A1, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): FCC_A1, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : FE% GD : VA : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FCC_A1, type code %A, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FCC_A1, type code %A, sha256 `f16780fed3b16558…`
 
 ~~~~text
 44: PHASE FCC_A1 %A 2 1 1 !
 45: CONST FCC_A1 : FE% GD : VA : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): FCC_A1, type code %A, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): FCC_A1, type code %A, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 44: PHASE FCC_A1 %A 2 1 1 !
 45: CONST FCC_A1 : FE% GD : VA : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): FCC_A1, type code %A, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): FCC_A1, type code %A, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 39: PHASE FCC_A1 %A 2 1 1 !
 40: CONST FCC_A1 : FE% GD : VA : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): FCC_A1, type code %A, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): FCC_A1, type code %A, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 40: PHASE FCC_A1 %A 2 1 1 !
 41: CONST FCC_A1 : FE% GD : VA : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): FCC_A1, type code %A, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): FCC_A1, type code %A, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 39: PHASE FCC_A1 %A 2 1 1 !
@@ -184,14 +184,14 @@ _tdb: _tdb:FeGd-12Wan.tdb:FE17GD2, tdb:FeGd-95Liu.tdb:FE17GD2
 
 ### TDB models of FE17GD2 (2): PHASE and CONSTITUENT statements as written
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): FE17GD2, type code %A, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): FE17GD2, type code %A, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 54: PHASE FE17GD2 %A 3 1 2 15 !
 55: CONST FE17GD2 : FE2 GD : GD : FE : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): FE17GD2, type code %A, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): FE17GD2, type code %A, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 54: PHASE FE17GD2 %A 2 17 2 !
@@ -227,28 +227,28 @@ _tdb: _tdb:FeGd-00Zin.tdb:FE17GD2_HT, tdb:FeGd-02Zin-newGd.tdb:FE17GD2_HT, tdb:F
 
 ### TDB models of FE17GD2_HT (4): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): FE17GD2_HT, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): FE17GD2_HT, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 57: PHASE FE17GD2_HT %A 2 17 2 !
 58: CONST FE17GD2_HT : FE : GD : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE17GD2_HT, type code %, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE17GD2_HT, type code %, sha256 `f16780fed3b16558…`
 
 ~~~~text
 64: PHASE FE17GD2_HT % 2 17 2 !
 65: CONST FE17GD2_HT : FE : GD : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): FE17GD2_HT, type code %, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): FE17GD2_HT, type code %, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 64: PHASE FE17GD2_HT % 2 17 2 !
 65: CONST FE17GD2_HT : FE : GD : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): FE17GD2_HT, type code %, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): FE17GD2_HT, type code %, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 60: PHASE FE17GD2_HT % 2 17 2 !
@@ -286,28 +286,28 @@ _tdb: _tdb:FeGd-00Zin.tdb:FE17GD2_LT, tdb:FeGd-02Zin-newGd.tdb:FE17GD2_LT, tdb:F
 
 ### TDB models of FE17GD2_LT (4): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): FE17GD2_LT, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): FE17GD2_LT, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 52: PHASE FE17GD2_LT %A 2 17 2 !
 53: CONST FE17GD2_LT : FE : GD : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE17GD2_LT, type code %A, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE17GD2_LT, type code %A, sha256 `f16780fed3b16558…`
 
 ~~~~text
 59: PHASE FE17GD2_LT %A 2 17 2 !
 60: CONST FE17GD2_LT : FE : GD : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): FE17GD2_LT, type code %A, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): FE17GD2_LT, type code %A, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 59: PHASE FE17GD2_LT %A 2 17 2 !
 60: CONST FE17GD2_LT : FE : GD : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): FE17GD2_LT, type code %A, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): FE17GD2_LT, type code %A, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 55: PHASE FE17GD2_LT %A 2 17 2 !
@@ -344,7 +344,7 @@ _tdb: _tdb:FeGd-02Zin-newGd.tdb:FE23GD6
 
 ### TDB models of FE23GD6 (1): PHASE and CONSTITUENT statements as written
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE23GD6, type code %A, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE23GD6, type code %A, sha256 `f16780fed3b16558…`
 
 ~~~~text
 69: PHASE FE23GD6 %A 2 23 6 !
@@ -374,35 +374,35 @@ _tdb: _tdb:FeGd-00Zin.tdb:FE23GD6_D8A, tdb:FeGd-02Zin.tdb:FE23GD6_D8A, tdb:FeGd-
 
 ### TDB models of FE23GD6_D8A (5): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): FE23GD6_D8A, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): FE23GD6_D8A, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 62: PHASE FE23GD6_D8A %A 2 23 6 !
 63: CONST FE23GD6_D8A : FE : GD : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): FE23GD6_D8A, type code %A, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): FE23GD6_D8A, type code %A, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 69: PHASE FE23GD6_D8A %A 2 23 6 !
 70: CONST FE23GD6_D8A : FE : GD : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): FE23GD6_D8A, type code %A, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): FE23GD6_D8A, type code %A, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 59: PHASE FE23GD6_D8A %A 2 23 6 !
 60: CONST FE23GD6_D8A : FE : GD : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): FE23GD6_D8A, type code %A, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): FE23GD6_D8A, type code %A, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 65: PHASE FE23GD6_D8A %A 2 23 6 !
 66: CONST FE23GD6_D8A : FE : GD : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): FE23GD6_D8A, type code %A, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): FE23GD6_D8A, type code %A, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 59: PHASE FE23GD6_D8A %A 2 23 6 !
@@ -438,42 +438,42 @@ _tdb: _tdb:FeGd-00Zin.tdb:FE2GD_C15, tdb:FeGd-02Zin-newGd.tdb:FE2GD_C15, tdb:FeG
 
 ### TDB models of FE2GD_C15 (6): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): FE2GD_C15, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): FE2GD_C15, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 72: PHASE FE2GD_C15 %A 2 2 1 !
 73: CONST FE2GD_C15 : FE : GD : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE2GD_C15, type code %A, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE2GD_C15, type code %A, sha256 `f16780fed3b16558…`
 
 ~~~~text
 79: PHASE FE2GD_C15 %A 2 2 1 !
 80: CONST FE2GD_C15 : FE : GD : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): FE2GD_C15, type code %A, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): FE2GD_C15, type code %A, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 79: PHASE FE2GD_C15 %A 2 2 1 !
 80: CONST FE2GD_C15 : FE : GD : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): FE2GD_C15, type code %A, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): FE2GD_C15, type code %A, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 69: PHASE FE2GD_C15 %A 2 2 1 !
 70: CONST FE2GD_C15 : FE : GD : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): FE2GD_C15, type code %A, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): FE2GD_C15, type code %A, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 75: PHASE FE2GD_C15 %A 2 2 1 !
 76: CONST FE2GD_C15 : FE : GD : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): FE2GD_C15, type code %A, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): FE2GD_C15, type code %A, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 69: PHASE FE2GD_C15 %A 2 2 1 !
@@ -515,42 +515,42 @@ _tdb: _tdb:FeGd-00Zin.tdb:FE3GD, tdb:FeGd-02Zin-newGd.tdb:FE3GD, tdb:FeGd-02Zin.
 
 ### TDB models of FE3GD (6): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): FE3GD, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): FE3GD, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 67: PHASE FE3GD %A 2 3 1 !
 68: CONST FE3GD : FE : GD : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE3GD, type code %A, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): FE3GD, type code %A, sha256 `f16780fed3b16558…`
 
 ~~~~text
 74: PHASE FE3GD %A 2 3 1 !
 75: CONST FE3GD : FE : GD : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): FE3GD, type code %A, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): FE3GD, type code %A, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 74: PHASE FE3GD %A 2 3 1 !
 75: CONST FE3GD : FE : GD : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): FE3GD, type code %A, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): FE3GD, type code %A, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 64: PHASE FE3GD %A 2 3 1 !
 65: CONST FE3GD : FE : GD : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): FE3GD, type code %A, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): FE3GD, type code %A, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 70: PHASE FE3GD %A 2 3 1 !
 71: CONST FE3GD : FE : GD : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): FE3GD, type code %A, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): FE3GD, type code %A, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 64: PHASE FE3GD %A 2 3 1 !
@@ -587,42 +587,42 @@ _tdb: _tdb:FeGd-00Zin.tdb:HCP_A3, tdb:FeGd-02Zin-newGd.tdb:HCP_A3, tdb:FeGd-02Zi
 
 ### TDB models of HCP_A3 (6): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): HCP_A3, type code %A, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): HCP_A3, type code %A, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : FE GD% : VA : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): HCP_A3, type code %A, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): HCP_A3, type code %A, sha256 `f16780fed3b16558…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : FE GD% : VA : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): HCP_A3, type code %A, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): HCP_A3, type code %A, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : FE GD% : VA : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): HCP_A3, type code %A, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): HCP_A3, type code %A, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 49: PHASE HCP_A3 %A 2 1 0.5 !
 50: CONST HCP_A3 : FE GD% : VA : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): HCP_A3, type code %A, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): HCP_A3, type code %A, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 50: PHASE HCP_A3 %A 2 1 0.5 !
 51: CONST HCP_A3 : FE GD% : VA : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): HCP_A3, type code %A, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): HCP_A3, type code %A, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 49: PHASE HCP_A3 %A 2 1 0.5 !
@@ -657,42 +657,42 @@ _tdb: _tdb:FeGd-00Zin.tdb:LIQUID, tdb:FeGd-02Zin-newGd.tdb:LIQUID, tdb:FeGd-02Zi
 
 ### TDB models of LIQUID (6): PHASE and CONSTITUENT statements as written
 
-[FeGd-00Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-00Zin.tdb): LIQUID, type code %, sha256 `c29d3c3fbef2ea49…`
+[FeGd-00Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-00Zin.tdb): LIQUID, type code %, sha256 `c29d3c3fbef2ea49…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : FE GD : !
 ~~~~
 
-[FeGd-02Zin-newGd.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin-newGd.tdb): LIQUID, type code %, sha256 `f16780fed3b16558…`
+[FeGd-02Zin-newGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin-newGd.tdb): LIQUID, type code %, sha256 `f16780fed3b16558…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
 40: CONST LIQUID:L : FE GD : !
 ~~~~
 
-[FeGd-02Zin.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-02Zin.tdb): LIQUID, type code %, sha256 `ccf919e5867bc088…`
+[FeGd-02Zin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-02Zin.tdb): LIQUID, type code %, sha256 `ccf919e5867bc088…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
 40: CONST LIQUID:L : FE GD : !
 ~~~~
 
-[FeGd-12Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-12Wan.tdb): LIQUID, type code %, sha256 `f83f09ebff484a46…`
+[FeGd-12Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-12Wan.tdb): LIQUID, type code %, sha256 `f83f09ebff484a46…`
 
 ~~~~text
 34: PHASE LIQUID:L % 1 1 !
 35: CONST LIQUID:L : FE GD : !
 ~~~~
 
-[FeGd-17Che.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-17Che.tdb): LIQUID, type code %, sha256 `6eae73757a5ee767…`
+[FeGd-17Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-17Che.tdb): LIQUID, type code %, sha256 `6eae73757a5ee767…`
 
 ~~~~text
 35: PHASE LIQUID:L % 1 1 !
 36: CONST LIQUID:L : FE GD : !
 ~~~~
 
-[FeGd-95Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/FeGd-95Liu.tdb): LIQUID, type code %, sha256 `5d743908ff00aa1f…`
+[FeGd-95Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/FeGd-95Liu.tdb): LIQUID, type code %, sha256 `5d743908ff00aa1f…`
 
 ~~~~text
 34: PHASE LIQUID:L % 1 1 !
@@ -714,8 +714,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -725,22 +725,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

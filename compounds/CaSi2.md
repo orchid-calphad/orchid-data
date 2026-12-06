@@ -14,23 +14,23 @@ Table: Enthalpy of formation of CaSi2 reported in the literature (17)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -191.235 kJ/mol (basis unstated) | CaSi2 | 298.15 | experimental | effusion method | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.f0add6` |  |
-| -191.23 kJ/mol-atom | CaSi2 | 298.15 | experimental | Effusion | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.50a5a9` |  |
-| -153.42 kJ/mol (basis unstated) | CaSi2 | 298.15 | experimental | e.m.f | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 66Zvi_ | Table III, p. 12, row 2; `ORC-KOF3D5DOBU` |  |
-| -153.42 kJ/mol-atom | CaSi2 | 298.15 | experimental | Emf | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Shchukarev 1962_ | Table 1, p. 2, row 3; `ORC-TMGYG5CRHE` |  |
-| -151 kJ/mol-atom | CaSi2 | 298.15 | experimental |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.f95b49` |  |
-| -109.998 kJ/mol (basis unstated) | CaSi2 | 298.15 | experimental | effusion method | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 71Wyn_ | Table III, p. 12, row 4; `ORC-N5ROC4RKTX.7e6061` |  |
-| -52.7 kJ/mol-atom | CaSi2 | 298.15 | experimental | Calorimetry at 940K | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.3a2f60` |  |
-| -37.8 kJ/mol-atom | CaSi2 | 298.15 | experimental | Knudsen cell | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.19aede` |  |
-| -36.7 kJ/mol-atom | CaSi2 | 298.15 | experimental | Effusion | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Wynnyckyj 1971_ [doi](https://doi.org/10.1007/bf02664227) | Table 1, p. 2, row 5; `ORC-GKI2CB5HSS.528a27` |  |
-| -200.34 kJ/mol-atom | CaSi2 | 298.15 | model | Calphad | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.ec7553` |  |
-| -200.34 kJ/mol (basis unstated) | CaSi2 |  | model | phase diagram analysis | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.e8fcf3` |  |
-| -150.4 kJ/mol-atom | CaSi2 | 298.15 | model | Calphad | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.da25fb` |  |
-| -150.4 kJ/mol (basis unstated) | CaSi2 |  | model |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.3ff113` |  |
-| -37.8 kJ/mol-atom | CaSi2 | 298.15 | model | Calphad | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.3cc744` |  |
-| -151 kJ/mol (basis unstated) | CaSi2 |  | unspecified |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.8e03ae` |  |
-| -150.4 kJ/mol (basis unstated) | CaSi2 |  | unspecified |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 82Dzh_ | Table III, p. 12, row 6; `ORC-DZKVQXRJDP.21d114` |  |
-| -150.4 kJ/mol-atom | CaSi2 | 298.15 | unspecified |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Wagman 1982_ | Table 1, p. 2, row 7; `ORC-MVPCUY2QXZ.509ca2` |  |
+| -191.235 kJ/mol (basis unstated) | CaSi2 | 298.15 | experimental | effusion method | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.56b48f` |  |
+| -191.23 kJ/mol-atom | CaSi2 | 298.15 | experimental | Effusion | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.ca2897` |  |
+| -153.42 kJ/mol (basis unstated) | CaSi2 | 298.15 | experimental | e.m.f | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 66Zvi_ | Table III, p. 12, row 2; `ORC-KOF3D5DOBU.858cca` |  |
+| -153.42 kJ/mol-atom | CaSi2 | 298.15 | experimental | Emf | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Shchukarev 1962_ | Table 1, p. 2, row 3; `ORC-TMGYG5CRHE.6ea51d` |  |
+| -151 kJ/mol-atom | CaSi2 | 298.15 | experimental |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.79a44d` |  |
+| -109.998 kJ/mol (basis unstated) | CaSi2 | 298.15 | experimental | effusion method | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 71Wyn_ | Table III, p. 12, row 4; `ORC-N5ROC4RKTX.59ebff` |  |
+| -52.7 kJ/mol-atom | CaSi2 | 298.15 | experimental | Calorimetry at 940K | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.c9a374` |  |
+| -37.8 kJ/mol-atom | CaSi2 | 298.15 | experimental | Knudsen cell | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.031dc9` |  |
+| -36.7 kJ/mol-atom | CaSi2 | 298.15 | experimental | Effusion | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Wynnyckyj 1971_ [doi](https://doi.org/10.1007/bf02664227) | Table 1, p. 2, row 5; `ORC-GKI2CB5HSS.2772bb` |  |
+| -200.34 kJ/mol-atom | CaSi2 | 298.15 | model | Calphad | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.9a4c11` |  |
+| -200.34 kJ/mol (basis unstated) | CaSi2 |  | model | phase diagram analysis | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.fd3d29` |  |
+| -150.4 kJ/mol-atom | CaSi2 | 298.15 | model | Calphad | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.e60303` |  |
+| -150.4 kJ/mol (basis unstated) | CaSi2 |  | model |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.530676` |  |
+| -37.8 kJ/mol-atom | CaSi2 | 298.15 | model | Calphad | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.df0790` |  |
+| -151 kJ/mol (basis unstated) | CaSi2 |  | unspecified |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.f37344` |  |
+| -150.4 kJ/mol (basis unstated) | CaSi2 |  | unspecified |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [1] Anglezio 1994; _cites ref. 82Dzh_ | Table III, p. 12, row 6; `ORC-DZKVQXRJDP.b66b9f` |  |
+| -150.4 kJ/mol-atom | CaSi2 | 298.15 | unspecified |  | [Ca–Si](https://data.orchid-project.org/systems/CA-SI.html) | [2] Gröbner 2003; _cites Wagman 1982_ | Table 1, p. 2, row 7; `ORC-MVPCUY2QXZ.8c6426` |  |
 
 ### Uncertainty budget
 
@@ -78,9 +78,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -90,33 +90,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

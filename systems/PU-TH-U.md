@@ -57,10 +57,10 @@ Table: Enthalpies of formation, Pu–Th–U system (4)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Puliquid |  | 6.6081 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 34; `ORC-LO3VWSZ6UU.3e73b4` |  |
-| Thliquid |  | 23.7655 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 3; `ORC-DRVTIG4TJR.7e0d41` |  |
-| Uliquid |  | 12.3555 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 11; `ORC-WPKTDVNLLB.389e7a` |  |
-| δ′-Pu |  | 5.1995 kJ/mol-atom | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 26; `ORC-NH2OQNKMZJ.92c319` |  |
+| Puliquid |  | 6.6081 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 34; `ORC-LO3VWSZ6UU.689d0f` |  |
+| Thliquid |  | 23.7655 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 3; `ORC-DRVTIG4TJR.aa1b43` |  |
+| Uliquid |  | 12.3555 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 11; `ORC-WPKTDVNLLB.1c7298` |  |
+| δ′-Pu |  | 5.1995 kJ/mol-atom | 298.15 | model |  |  | [1] Beneš 2014 | Table 1, p. 2, row 26; `ORC-NH2OQNKMZJ.9c608e` |  |
 
 ## Other properties
 
@@ -70,10 +70,10 @@ Table: Heat capacity / entropy / enthalpy, Pu–Th–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0(298.15)_ | 66.974 J/mol (basis unstated)/K | 298.15 | Puliquid | model | [1] Beneš 2014 | Table 1, p. 2, row 34; `ORC-LO3VWSZ6UU.e12108` |  |
-| Entropy; _printed: S0(298.15)_ | 69.86 J/mol (basis unstated)/K | 298.15 | Thliquid | model | [1] Beneš 2014 | Table 1, p. 2, row 3; `ORC-DRVTIG4TJR.7956c2` |  |
-| Entropy; _printed: S0(298.15)_ | 60.524 J/mol (basis unstated)/K | 298.15 | Uliquid | model | [1] Beneš 2014 | Table 1, p. 2, row 11; `ORC-WPKTDVNLLB.5c1490` |  |
-| Entropy; _printed: S0(298.15)_ | 66.609 J/mol-atom/K | 298.15 | δ′-Pu; _alloy: Th 0, U 0_ | model | [1] Beneš 2014 | Table 1, p. 2, row 26; `ORC-NH2OQNKMZJ.d09bb6` |  |
+| Entropy; _printed: S0(298.15)_ | 66.974 J/mol (basis unstated)/K | 298.15 | Puliquid | model | [1] Beneš 2014 | Table 1, p. 2, row 34; `ORC-LO3VWSZ6UU.461657` |  |
+| Entropy; _printed: S0(298.15)_ | 69.86 J/mol (basis unstated)/K | 298.15 | Thliquid | model | [1] Beneš 2014 | Table 1, p. 2, row 3; `ORC-DRVTIG4TJR.590574` |  |
+| Entropy; _printed: S0(298.15)_ | 60.524 J/mol (basis unstated)/K | 298.15 | Uliquid | model | [1] Beneš 2014 | Table 1, p. 2, row 11; `ORC-WPKTDVNLLB.bdbea2` |  |
+| Entropy; _printed: S0(298.15)_ | 66.609 J/mol-atom/K | 298.15 | δ′-Pu; _alloy: Th 0, U 0_ | model | [1] Beneš 2014 | Table 1, p. 2, row 26; `ORC-NH2OQNKMZJ.73c142` |  |
 
 ## Sources
 
@@ -83,8 +83,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -94,22 +94,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

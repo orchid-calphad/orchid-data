@@ -29,12 +29,12 @@ Table: Enthalpies of formation, Al–Np–Pu–U system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| NpA12 |  | -110.2 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.26285e` |  |
-| NpA13 |  | -122.9 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.22844f` |  |
-| NpA14 |  | -105.6 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.e779f0` |  |
-| PuA12 |  | -159.2 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.362e5e` |  |
-| UA12 |  | -86.1 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.a9c091` |  |
-| UA13 |  | -87 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.6c7acf` |  |
+| NpA12 |  | -110.2 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.b9f8c1` |  |
+| NpA13 |  | -122.9 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.63d362` |  |
+| NpA14 |  | -105.6 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.71fb76` |  |
+| PuA12 |  | -159.2 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.204e87` |  |
+| UA12 |  | -86.1 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.15068c` |  |
+| UA13 |  | -87 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.3d9327` |  |
 
 ## Other properties
 
@@ -44,12 +44,12 @@ Table: Formation, Al–Np–Pu–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS°298_ | -2.3 J/mol (basis unstated)/K | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.2f03c4` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -12.1 J/mol (basis unstated)/K | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.f6a218` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -8.1 J/mol (basis unstated)/K | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.3dc381` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -1.4 J/mol (basis unstated)/K | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.851583` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -1.1 J/mol (basis unstated)/K | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.01d71c` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -13.1 J/mol (basis unstated)/K | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.c79eed` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -2.3 J/mol (basis unstated)/K | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.28adaa` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -12.1 J/mol (basis unstated)/K | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.d0f9b3` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -8.1 J/mol (basis unstated)/K | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.4bee27` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -1.4 J/mol (basis unstated)/K | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.8f0ba2` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -1.1 J/mol (basis unstated)/K | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.0872f0` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -13.1 J/mol (basis unstated)/K | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.d12dc8` |  |
 
 ### Heat capacity / entropy / enthalpy (24)
 
@@ -57,30 +57,30 @@ Table: Heat capacity / entropy / enthalpy, Al–Np–Pu–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.78 kJ mol−1 | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.ab2a52` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 24.2 kJ mol−1 | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.db54de` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.39 kJ mol−1 | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.38b589` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 32.1 kJ mol−1 | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.4d99d5` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 40.5 kJ mol−1 | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.d25593` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.51 kJ mol−1 | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.f1b11c` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 24.1 kJ mol−1 | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.282b7d` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.64 kJ mol−1 | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.9c428a` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.67 kJ mol−1 | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.18800e` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 24.2 kJ mol−1 | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.546bba` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.65 kJ mol−1 | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.6f205a` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 32.3 kJ mol−1 | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.c9696b` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 99.5 J/mol (basis unstated)/K | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.a1f71c` |  |
-| sm contribution; _printed: S°298 (el.)_ | 5.2 J/mol (basis unstated)/K | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.b5747a` |  |
-| sm contribution; _printed: S°298 (el.)_ | 2.6 J/mol (basis unstated)/K | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.a8bc29` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 120.6 J/mol (basis unstated)/K | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.fedd5d` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 152.1 J/mol (basis unstated)/K | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.09ece2` |  |
-| sm contribution; _printed: S°298 (el.)_ | 3.4 J/mol (basis unstated)/K | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.12ad98` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.3 J/mol (basis unstated)/K | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.44feed` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 105.3 J/mol (basis unstated)/K | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.ec316c` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.5 J/mol (basis unstated)/K | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.43a85d` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 101.2 J/mol (basis unstated)/K | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.98eaa3` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 117.5 J/mol (basis unstated)/K | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.1ad986` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.4 J/mol (basis unstated)/K | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.981b2d` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 24.2 kJ mol−1 | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.33634b` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.78 kJ mol−1 | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.52561f` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.39 kJ mol−1 | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.4ada88` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 32.1 kJ mol−1 | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.74b43f` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 40.5 kJ mol−1 | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.197a10` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.51 kJ mol−1 | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.8eeca7` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.64 kJ mol−1 | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.89aecb` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 24.1 kJ mol−1 | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.bada81` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.67 kJ mol−1 | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.8a11b9` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 24.2 kJ mol−1 | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.e2ddd0` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.65 kJ mol−1 | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.a47d61` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 32.3 kJ mol−1 | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.e30479` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 99.5 J/mol (basis unstated)/K | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.225cc8` |  |
+| sm contribution; _printed: S°298 (el.)_ | 5.2 J/mol (basis unstated)/K | 298.15 | NpA12; _alloy: Np 0.333333, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 2; `ORC-AZTCA3FNXM.4948b6` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 120.6 J/mol (basis unstated)/K | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.0590c6` |  |
+| sm contribution; _printed: S°298 (el.)_ | 2.6 J/mol (basis unstated)/K | 298.15 | NpA13; _alloy: Np 0.25, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 5; `ORC-MQPU74X72L.242470` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 152.1 J/mol (basis unstated)/K | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.802920` |  |
+| sm contribution; _printed: S°298 (el.)_ | 3.4 J/mol (basis unstated)/K | 298.15 | NpA14; _alloy: Np 0.2, Pu 0, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 10; `ORC-UCH5KWJ6UG.b0f5ad` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 105.3 J/mol (basis unstated)/K | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.8e32f2` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.3 J/mol (basis unstated)/K | 298.15 | PuA12; _alloy: Np 0, Pu 0.333333, U 0_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.df89b3` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 101.2 J/mol (basis unstated)/K | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.04c99c` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.5 J/mol (basis unstated)/K | 298.15 | UA12; _alloy: Np 0, Pu 0, U 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.361f10` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.4 J/mol (basis unstated)/K | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.79eab8` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 117.5 J/mol (basis unstated)/K | 298.15 | UA13; _alloy: Np 0, Pu 0, U 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.c62a2d` |  |
 
 ## Sources
 
@@ -90,8 +90,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -101,22 +101,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

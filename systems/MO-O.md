@@ -80,62 +80,62 @@ Table: Enthalpies of formation, Mo–O system (56)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mo17O47·oP128 |  | -196.444 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 21; `ORC-H35IV357YB` |  |
-| Mo17O47·oP128 |  | -190.221 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 22; `ORC-SEL27GDNFO` |  |
-| Mo17O47·oP128 |  | -188.619 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 23; `ORC-MJMDNPDOFI` |  |
-| Mo17O47·oP128 |  | -186.023 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 24; `ORC-SRFDXNERB4` |  |
-| Mo3O·cF16 |  | 54.862 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 1; `ORC-HGD6VYNTBV` |  |
-| Mo3O·cF16 |  | 59.908 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 2; `ORC-FG2RCE65H6` |  |
-| Mo3O·cF16 |  | 60.052 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 3; `ORC-E7L744RS62` |  |
-| Mo3O·cF16 |  | 62.271 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 4; `ORC-XKWOUXEMCL` |  |
-| Mo4O11·oP60 |  | -195.827 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 16; `ORC-N655PL4OER` |  |
-| Mo4O11·oP60 |  | -194.254 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 17; `ORC-EJMMJOMRW2` |  |
-| Mo4O11·oP60 |  | -190.346 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 18; `ORC-CTBB3CMRZ5` |  |
-| Mo4O11·oP60 |  | -188.961 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 20; `ORC-OU7IP37MU2` |  |
-| Mo4O11·oP60 |  | -188.91 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 15; `ORC-ESRKWIKGWG` |  |
-| Mo4O11·oP60 |  | -187.055 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 19; `ORC-LAOUKKOY2D` |  |
-| Mo8O23·mP124 |  | -194.042 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 26; `ORC-KMEDXFEVR7` |  |
-| Mo8O23·mP124 |  | -191.224 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 27; `ORC-5BZWOAJ7DK` |  |
-| Mo8O23·mP124 |  | -188.435 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 25; `ORC-MEF42GAJQI` |  |
-| Mo8O23·mP124 |  | -188.162 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 30; `ORC-ESS5KPW7ZK` |  |
-| Mo8O23·mP124 |  | -187.847 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 28; `ORC-VPVLUEQCTD` |  |
-| Mo8O23·mP124 |  | -184.798 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 29; `ORC-EXJVG2PUP3` |  |
-| Mo8O23·mP62 |  | -194.148 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 31; `ORC-63YCTP7JGX` |  |
-| Mo8O23·mP62 |  | -191.437 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 32; `ORC-FMMGGSWFYG` |  |
-| Mo8O23·mP62 |  | -187.934 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 33; `ORC-WUGN7Z4H7L` |  |
-| Mo8O23·mP62 |  | -185 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 34; `ORC-TCSH6ULGE5` |  |
-| Mo9O26·mC280 |  | -193.8 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 36; `ORC-2XJGUYDTFQ` |  |
-| Mo9O26·mC280 |  | -191.166 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 37; `ORC-KVMTSQ5LVH` |  |
-| Mo9O26·mC280 |  | -187.567 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 38; `ORC-HP74KJD2I2` |  |
-| Mo9O26·mC280 |  | -187.494 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 35; `ORC-QZNMYVE2MQ` |  |
-| Mo9O26·mC280 |  | -187.49 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 40; `ORC-ZST42M5FR7` |  |
-| Mo9O26·mC280 |  | -184.769 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 39; `ORC-ABHCD7WYA5` |  |
-| Mo9O26·mP70 |  | -193.858 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 41; `ORC-6UTLL7YIRT` |  |
-| Mo9O26·mP70 |  | -191.224 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 42; `ORC-M7NFTOR6JO` |  |
-| Mo9O26·mP70 |  | -187.751 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 43; `ORC-B45T3WJFQV` |  |
-| Mo9O26·mP70 |  | -184.798 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 44; `ORC-FTRMUREM3P` |  |
-| MoO2·mP12 |  | -204.366 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 8; `ORC-AMFNWFAGMT` |  |
-| MoO2·mP12 |  | -197.427 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Jacob 2007_ [doi](https://doi.org/10.1016/j.jct.2007.09.005) | Table 1, p. 2, row 14; `ORC-VGFRWZPS33` |  |
-| MoO2·mP12 |  | -197.167 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites H 1986_ | Table 1, p. 2, row 13; `ORC-OLH4QVD6GJ` |  |
-| MoO2·mP12 |  | -196.433 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 7; `ORC-5OCDQXPOOQ` |  |
-| MoO2·mP12 |  | -195.933 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 12; `ORC-CHPFZDRVMS` |  |
-| MoO2·mP12 |  | -191.736 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 10; `ORC-HL5CRQFDVK` |  |
-| MoO2·mP12 |  | -190.027 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 11; `ORC-XXEKG7UZSV` |  |
-| MoO2·mP12 |  | -188.503 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 9; `ORC-YCXWCFN2ZB` |  |
-| MoO3·mP32 |  | -190.78 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 45; `ORC-YZADL7G42V` |  |
-| MoO3·mP32 |  | -188.272 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 46; `ORC-UFNPEZRHNH` |  |
-| MoO3·mP32 |  | -184.586 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 47; `ORC-WMOJC2YS7N` |  |
-| MoO3·mP32 |  | -183.235 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 48; `ORC-A6L2DCLGKV` |  |
-| MoO3·mP8 |  | -186.217 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 49; `ORC-NRJFWGFLFT` |  |
-| MoO3·mP8 |  | -185.329 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 50; `ORC-ZJQVVOGCEQ` |  |
-| MoO3·mP8 |  | -181.469 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 52; `ORC-J4F556EMDN` |  |
-| MoO3·mP8 |  | -180.678 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 51; `ORC-MMNJ5ACU7W` |  |
-| MoO3·oP16 |  | -186.236 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 54; `ORC-LJMKHVH33Y` |  |
-| MoO3·oP16 |  | -186.15 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 53; `ORC-XYDRW6BXS7` |  |
-| MoO3·oP16 |  | -185.57 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 55; `ORC-R3QUYULUSH` |  |
-| MoO3·oP16 |  | -184.418 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 58; `ORC-2U2XXZ6PC3` |  |
-| MoO3·oP16 |  | -181.488 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 57; `ORC-KYEVCVX36N` |  |
-| MoO3·oP16 |  | -180.765 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 56; `ORC-IMDS2HF5MM` |  |
+| Mo17O47·oP128 |  | -196.444 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 21; `ORC-H35IV357YB.212f48` |  |
+| Mo17O47·oP128 |  | -190.221 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 22; `ORC-SEL27GDNFO.cb85b2` |  |
+| Mo17O47·oP128 |  | -188.619 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 23; `ORC-MJMDNPDOFI.4ee524` |  |
+| Mo17O47·oP128 |  | -186.023 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 24; `ORC-SRFDXNERB4.40da2a` |  |
+| Mo3O·cF16 |  | 54.862 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 1; `ORC-HGD6VYNTBV.13e6e5` |  |
+| Mo3O·cF16 |  | 59.908 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 2; `ORC-FG2RCE65H6.172dce` |  |
+| Mo3O·cF16 |  | 60.052 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 3; `ORC-E7L744RS62.a0b67e` |  |
+| Mo3O·cF16 |  | 62.271 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 4; `ORC-XKWOUXEMCL.1232b2` |  |
+| Mo4O11·oP60 |  | -195.827 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 16; `ORC-N655PL4OER.8eed7a` |  |
+| Mo4O11·oP60 |  | -194.254 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 17; `ORC-EJMMJOMRW2.c8fe60` |  |
+| Mo4O11·oP60 |  | -190.346 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 18; `ORC-CTBB3CMRZ5.380991` |  |
+| Mo4O11·oP60 |  | -188.961 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 20; `ORC-OU7IP37MU2.d1ee2f` |  |
+| Mo4O11·oP60 |  | -188.91 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 15; `ORC-ESRKWIKGWG.02664b` |  |
+| Mo4O11·oP60 |  | -187.055 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 19; `ORC-LAOUKKOY2D.059eec` |  |
+| Mo8O23·mP124 |  | -194.042 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 26; `ORC-KMEDXFEVR7.17e5fa` |  |
+| Mo8O23·mP124 |  | -191.224 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 27; `ORC-5BZWOAJ7DK.4d694e` |  |
+| Mo8O23·mP124 |  | -188.435 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 25; `ORC-MEF42GAJQI.cae344` |  |
+| Mo8O23·mP124 |  | -188.162 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 30; `ORC-ESS5KPW7ZK.5f5c5b` |  |
+| Mo8O23·mP124 |  | -187.847 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 28; `ORC-VPVLUEQCTD.2357f9` |  |
+| Mo8O23·mP124 |  | -184.798 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 29; `ORC-EXJVG2PUP3.c0115e` |  |
+| Mo8O23·mP62 |  | -194.148 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 31; `ORC-63YCTP7JGX.a92763` |  |
+| Mo8O23·mP62 |  | -191.437 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 32; `ORC-FMMGGSWFYG.e3f4fa` |  |
+| Mo8O23·mP62 |  | -187.934 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 33; `ORC-WUGN7Z4H7L.1a9823` |  |
+| Mo8O23·mP62 |  | -185 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 34; `ORC-TCSH6ULGE5.74defb` |  |
+| Mo9O26·mC280 |  | -193.8 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 36; `ORC-2XJGUYDTFQ.53ad13` |  |
+| Mo9O26·mC280 |  | -191.166 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 37; `ORC-KVMTSQ5LVH.08208c` |  |
+| Mo9O26·mC280 |  | -187.567 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 38; `ORC-HP74KJD2I2.92a13e` |  |
+| Mo9O26·mC280 |  | -187.494 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 35; `ORC-QZNMYVE2MQ.1648d5` |  |
+| Mo9O26·mC280 |  | -187.49 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 40; `ORC-ZST42M5FR7.a9ba54` |  |
+| Mo9O26·mC280 |  | -184.769 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 39; `ORC-ABHCD7WYA5.ce29ff` |  |
+| Mo9O26·mP70 |  | -193.858 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 41; `ORC-6UTLL7YIRT.9c4051` |  |
+| Mo9O26·mP70 |  | -191.224 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 42; `ORC-M7NFTOR6JO.fff6de` |  |
+| Mo9O26·mP70 |  | -187.751 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 43; `ORC-B45T3WJFQV.56bfcf` |  |
+| Mo9O26·mP70 |  | -184.798 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 44; `ORC-FTRMUREM3P.a72d55` |  |
+| MoO2·mP12 |  | -204.366 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 8; `ORC-AMFNWFAGMT.001a4c` |  |
+| MoO2·mP12 |  | -197.427 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Jacob 2007_ [doi](https://doi.org/10.1016/j.jct.2007.09.005) | Table 1, p. 2, row 14; `ORC-VGFRWZPS33.87e446` |  |
+| MoO2·mP12 |  | -197.167 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites H 1986_ | Table 1, p. 2, row 13; `ORC-OLH4QVD6GJ.10a32c` |  |
+| MoO2·mP12 |  | -196.433 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 7; `ORC-5OCDQXPOOQ.3f77f4` |  |
+| MoO2·mP12 |  | -195.933 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 12; `ORC-CHPFZDRVMS.d75d00` |  |
+| MoO2·mP12 |  | -191.736 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 10; `ORC-HL5CRQFDVK.0fec8d` |  |
+| MoO2·mP12 |  | -190.027 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 11; `ORC-XXEKG7UZSV.d4c7a1` |  |
+| MoO2·mP12 |  | -188.503 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 9; `ORC-YCXWCFN2ZB.af0642` |  |
+| MoO3·mP32 |  | -190.78 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 45; `ORC-YZADL7G42V.61f1a7` |  |
+| MoO3·mP32 |  | -188.272 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 46; `ORC-UFNPEZRHNH.469ef7` |  |
+| MoO3·mP32 |  | -184.586 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 47; `ORC-WMOJC2YS7N.270be4` |  |
+| MoO3·mP32 |  | -183.235 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 48; `ORC-A6L2DCLGKV.a92b0f` |  |
+| MoO3·mP8 |  | -186.217 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 49; `ORC-NRJFWGFLFT.9fc38f` |  |
+| MoO3·mP8 |  | -185.329 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 50; `ORC-ZJQVVOGCEQ.5eefae` |  |
+| MoO3·mP8 |  | -181.469 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 52; `ORC-J4F556EMDN.067376` |  |
+| MoO3·mP8 |  | -180.678 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 51; `ORC-MMNJ5ACU7W.6010ef` |  |
+| MoO3·oP16 |  | -186.236 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 54; `ORC-LJMKHVH33Y.7f6f34` |  |
+| MoO3·oP16 |  | -186.15 kJ/mol-atom | 0 | model |  |  | [1] Zhang 2014 | Table 1, p. 2, row 53; `ORC-XYDRW6BXS7.1b8a36` |  |
+| MoO3·oP16 |  | -185.57 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 55; `ORC-R3QUYULUSH.b704a0` |  |
+| MoO3·oP16 |  | -184.418 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhang 2014; _cites Brewer 1980_ | Table 1, p. 2, row 58; `ORC-2U2XXZ6PC3.72bc96` |  |
+| MoO3·oP16 |  | -181.488 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 57; `ORC-KYEVCVX36N.ecfab3` |  |
+| MoO3·oP16 |  | -180.765 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2014 | Table 1, p. 2, row 56; `ORC-IMDS2HF5MM.72ea89` |  |
 
 ## Other properties
 
@@ -345,10 +345,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -358,42 +358,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -52,28 +52,28 @@ _tdb: _tdb:AlCu-04Wit.tdb:AL2CU_C16, tdb:AlCu-15Lia.tdb:AL2CU_C16, tdb:AlCu-21Kr
 
 ### TDB models of AL2CU_C16 (4): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): AL2CU_C16, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): AL2CU_C16, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 60: PHASE AL2CU_C16 % 2 2 1 !
 61: CONST AL2CU_C16 : AL : AL CU% : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): AL2CU_C16, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): AL2CU_C16, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 50: PHASE AL2CU_C16 % 2 2 1 !
 51: CONST AL2CU_C16 : AL : AL CU% : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): AL2CU_C16, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): AL2CU_C16, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 45: PHASE AL2CU_C16 % 2 2 1 !
 46: CONST AL2CU_C16 : AL% CU : AL CU% : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL2CU_C16, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL2CU_C16, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 57: PHASE AL2CU_C16 % 2 2 1 !
@@ -111,14 +111,14 @@ _tdb: _tdb:AlCu-04Wit.tdb:AL2CU_PRIME, tdb:AlCu-98Sau-LB.tdb:AL2CU_PRIME
 
 ### TDB models of AL2CU_PRIME (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): AL2CU_PRIME, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): AL2CU_PRIME, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 66: PHASE AL2CU_PRIME % 2 2 1 !
 67: CONST AL2CU_PRIME : AL : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL2CU_PRIME, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL2CU_PRIME, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 63: PHASE AL2CU_PRIME % 2 2 1 !
@@ -147,14 +147,14 @@ _tdb: _tdb:AlCu-04Wit.tdb:AL2CU3, tdb:AlCu-98Sau-LB.tdb:AL2CU3
 
 ### TDB models of AL2CU3 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): AL2CU3, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): AL2CU3, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 89: PHASE AL2CU3 % 2 2 3 !
 90: CONST AL2CU3 : AL : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL2CU3, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL2CU3, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 86: PHASE AL2CU3 % 2 2 3 !
@@ -185,7 +185,7 @@ _tdb: _tdb:AlCu-21Kro.tdb:AL3CU4_HT
 
 ### TDB models of AL3CU4_HT (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): AL3CU4_HT, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): AL3CU4_HT, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 66: PHASE AL3CU4_HT % 2 0.439 0.561 !
@@ -217,7 +217,7 @@ _tdb: _tdb:AlCu-21Kro.tdb:AL3CU4_LT
 
 ### TDB models of AL3CU4_LT (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): AL3CU4_LT, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): AL3CU4_LT, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 61: PHASE AL3CU4_LT % 2 0.427 0.573 !
@@ -243,14 +243,14 @@ _tdb: _tdb:AlCu-04Wit.tdb:AL4CU9_D82, tdb:AlCu-98Sau-LB.tdb:AL4CU9_D82
 
 ### TDB models of AL4CU9_D82 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): AL4CU9_D82, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): AL4CU9_D82, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 99: PHASE AL4CU9_D82 % 3 4 1 8 !
 100: CONST AL4CU9_D82 : AL : AL CU% : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL4CU9_D82, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL4CU9_D82, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 96: PHASE AL4CU9_D82 % 3 4 1 8 !
@@ -276,14 +276,14 @@ _tdb: _tdb:AlCu-04Wit.tdb:AL4CU9_D83, tdb:AlCu-98Sau-LB.tdb:AL4CU9_D83
 
 ### TDB models of AL4CU9_D83 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): AL4CU9_D83, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): AL4CU9_D83, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 94: PHASE AL4CU9_D83 % 3 4 1 8 !
 95: CONST AL4CU9_D83 : AL : AL CU% : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL4CU9_D83, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL4CU9_D83, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 91: PHASE AL4CU9_D83 % 3 4 1 8 !
@@ -317,7 +317,7 @@ _tdb: _tdb:AlCu-02Mie.tdb:AL4CU9_GAMMA
 
 ### TDB models of AL4CU9_GAMMA (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-02Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-02Mie.tdb): AL4CU9_GAMMA, type code %, sha256 `3831fc8d892fc077…`
+[AlCu-02Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-02Mie.tdb): AL4CU9_GAMMA, type code %, sha256 `3831fc8d892fc077…`
 
 ~~~~text
 44: PHASE AL4CU9_GAMMA % 1 1 !
@@ -348,14 +348,14 @@ _tdb: _tdb:AlCu-15Lia.tdb:AL5CU8, tdb:AlCu-21Kro.tdb:AL5CU8
 
 ### TDB models of AL5CU8 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): AL5CU8, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): AL5CU8, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 77: PHASE AL5CU8 % 2 5 8 !
 78: CONST AL5CU8 : AL : CU : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): AL5CU8, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): AL5CU8, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 77: PHASE AL5CU8 % 2 5 8 !
@@ -393,21 +393,21 @@ _tdb: _tdb:AlCu-04Wit.tdb:AL9CU11, tdb:AlCu-15Lia.tdb:AL9CU11, tdb:AlCu-98Sau-LB
 
 ### TDB models of AL9CU11 (3): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): AL9CU11, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): AL9CU11, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 78: PHASE AL9CU11 % 2 9 11 !
 79: CONST AL9CU11 : AL : CU : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): AL9CU11, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): AL9CU11, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 66: PHASE AL9CU11 % 2 9 11 !
 67: CONST AL9CU11 : AL% CU : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL9CU11, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): AL9CU11, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 75: PHASE AL9CU11 % 2 9 11 !
@@ -437,7 +437,7 @@ _tdb: _tdb:AlCu-15Lia.tdb:ALCU_ETA_1
 
 ### TDB models of ALCU_ETA_1 (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): ALCU_ETA_1, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): ALCU_ETA_1, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 55: PHASE ALCU_ETA_1 % 2 1 1 !
@@ -466,7 +466,7 @@ _tdb: _tdb:AlCu-15Lia.tdb:ALCU_ETA_2
 
 ### TDB models of ALCU_ETA_2 (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): ALCU_ETA_2, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): ALCU_ETA_2, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 60: PHASE ALCU_ETA_2 % 2 0.48 0.52 !
@@ -500,28 +500,28 @@ _tdb: _tdb:AlCu-04Wit.tdb:ALCU_B82, tdb:AlCu-15Lia.tdb:ALCU_B82, tdb:AlCu-21Kro.
 
 ### TDB models of ALCU_B82 (4): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): ALCU_B82, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): ALCU_B82, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 83: PHASE ALCU_B82 % 2 1 1 !
 84: CONST ALCU_B82 : AL% CU : CU : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): ALCU_B82, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): ALCU_B82, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 71: PHASE ALCU_B82 % 2 1 1 !
 72: CONST ALCU_B82 : AL% CU : CU : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): ALCU_B82, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): ALCU_B82, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 71: PHASE ALCU_B82 % 2 1 1 !
 72: CONST ALCU_B82 : AL% CU : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): ALCU_B82, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): ALCU_B82, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 80: PHASE ALCU_B82 % 2 1 1 !
@@ -561,14 +561,14 @@ _tdb: _tdb:AlCu-04Wit.tdb:ALCU_ETA, tdb:AlCu-98Sau-LB.tdb:ALCU_ETA
 
 ### TDB models of ALCU_ETA (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): ALCU_ETA, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): ALCU_ETA, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 72: PHASE ALCU_ETA % 2 1 1 !
 73: CONST ALCU_ETA : AL% CU : CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): ALCU_ETA, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): ALCU_ETA, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 69: PHASE ALCU_ETA % 2 1 1 !
@@ -597,7 +597,7 @@ _tdb: _tdb:AlCu-21Kro.tdb:ALCU_ETA_HT
 
 ### TDB models of ALCU_ETA_HT (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): ALCU_ETA_HT, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): ALCU_ETA_HT, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 56: PHASE ALCU_ETA_HT % 2 1 1 !
@@ -630,7 +630,7 @@ _tdb: _tdb:AlCu-21Kro.tdb:ALCU_ETA_LT
 
 ### TDB models of ALCU_ETA_LT (1): PHASE and CONSTITUENT statements as written
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): ALCU_ETA_LT, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): ALCU_ETA_LT, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 50: PHASE ALCU_ETA_LT % 2 1 1 !
@@ -665,14 +665,14 @@ _tdb: _tdb:AlCu-15Lia.tdb:ALCU3_D022, tdb:AlCu-21Kro.tdb:ALCU3_D022
 
 ### TDB models of ALCU3_D022 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): ALCU3_D022, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): ALCU3_D022, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 92: PHASE ALCU3_D022 % 2 0.23 0.77 !
 93: CONST ALCU3_D022 : AL : CU : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): ALCU3_D022, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): ALCU3_D022, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 92: PHASE ALCU3_D022 % 2 0.23 0.77 !
@@ -702,35 +702,35 @@ _tdb: _tdb:AlCu-02Mie.tdb:BCC_A2, tdb:AlCu-04Wit.tdb:BCC_A2, tdb:AlCu-15Lia.tdb:
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[AlCu-02Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-02Mie.tdb): BCC_A2, type code %B, sha256 `3831fc8d892fc077…`
+[AlCu-02Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-02Mie.tdb): BCC_A2, type code %B, sha256 `3831fc8d892fc077…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : AL CU : VA : !
 ~~~~
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): BCC_A2, type code %B, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): BCC_A2, type code %B, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 50: PHASE BCC_A2 %B 2 1 3 !
 51: CONST BCC_A2 : AL CU : VA : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): BCC_A2, type code %B, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): BCC_A2, type code %B, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
 41: CONST BCC_A2 : AL CU : VA : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): BCC_A2, type code %B, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): BCC_A2, type code %B, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : AL CU : VA : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 47: PHASE BCC_A2 %B 2 1 3 !
@@ -768,14 +768,14 @@ _tdb: _tdb:AlCu-15Lia.tdb:GAMMA_D82, tdb:AlCu-21Kro.tdb:GAMMA_D82
 
 ### TDB models of GAMMA_D82 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): GAMMA_D82, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): GAMMA_D82, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 82: PHASE GAMMA_D82 % 3 4 6 16 !
 83: CONST GAMMA_D82 : CU : CU : AL CU : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): GAMMA_D82, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): GAMMA_D82, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 87: PHASE GAMMA_D82 % 4 2 2 3 6 !
@@ -807,14 +807,14 @@ _tdb: _tdb:AlCu-15Lia.tdb:GAMMA_D83, tdb:AlCu-21Kro.tdb:GAMMA_D83
 
 ### TDB models of GAMMA_D83 (2): PHASE and CONSTITUENT statements as written
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): GAMMA_D83, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): GAMMA_D83, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 87: PHASE GAMMA_D83 % 3 4 6 16 !
 88: CONST GAMMA_D83 : CU : CU : AL CU : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): GAMMA_D83, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): GAMMA_D83, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 82: PHASE GAMMA_D83 % 4 2 2 3 6 !
@@ -845,35 +845,35 @@ _tdb: _tdb:AlCu-02Mie.tdb:FCC_A1, tdb:AlCu-04Wit.tdb:FCC_A1, tdb:AlCu-15Lia.tdb:
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[AlCu-02Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-02Mie.tdb): FCC_A1, type code %A, sha256 `3831fc8d892fc077…`
+[AlCu-02Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-02Mie.tdb): FCC_A1, type code %A, sha256 `3831fc8d892fc077…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : AL CU : VA : !
 ~~~~
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): FCC_A1, type code %A, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): FCC_A1, type code %A, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 45: PHASE FCC_A1 %A 2 1 1 !
 46: CONST FCC_A1 : AL% CU% : VA : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): FCC_A1, type code %A, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): FCC_A1, type code %A, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
 36: CONST FCC_A1 : AL% CU% : VA : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): FCC_A1, type code %A, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): FCC_A1, type code %A, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : AL% CU% : VA : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 42: PHASE FCC_A1 %A 2 1 1 !
@@ -909,35 +909,35 @@ _tdb: _tdb:AlCu-02Mie.tdb:HCP_A3, tdb:AlCu-04Wit.tdb:HCP_A3, tdb:AlCu-15Lia.tdb:
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[AlCu-02Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-02Mie.tdb): HCP_A3, type code %A, sha256 `3831fc8d892fc077…`
+[AlCu-02Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-02Mie.tdb): HCP_A3, type code %A, sha256 `3831fc8d892fc077…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : AL CU : VA : !
 ~~~~
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): HCP_A3, type code %A, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): HCP_A3, type code %A, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 55: PHASE HCP_A3 %A 2 1 0.5 !
 56: CONST HCP_A3 : AL CU : VA : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): HCP_A3, type code %A, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): HCP_A3, type code %A, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
 46: CONST HCP_A3 : AL CU : VA : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): HCP_A3, type code %A, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): HCP_A3, type code %A, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : AL CU : VA : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): HCP_A3, type code %A, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): HCP_A3, type code %A, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 52: PHASE HCP_A3 %A 2 1 0.5 !
@@ -970,35 +970,35 @@ _tdb: _tdb:AlCu-02Mie.tdb:LIQUID, tdb:AlCu-04Wit.tdb:LIQUID, tdb:AlCu-15Lia.tdb:
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[AlCu-02Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-02Mie.tdb): LIQUID, type code %, sha256 `3831fc8d892fc077…`
+[AlCu-02Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-02Mie.tdb): LIQUID, type code %, sha256 `3831fc8d892fc077…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : AL CU : !
 ~~~~
 
-[AlCu-04Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-04Wit.tdb): LIQUID, type code %, sha256 `7239fc4da5e79f40…`
+[AlCu-04Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-04Wit.tdb): LIQUID, type code %, sha256 `7239fc4da5e79f40…`
 
 ~~~~text
 40: PHASE LIQUID:L % 1 1 !
 41: CONST LIQUID:L : AL CU : !
 ~~~~
 
-[AlCu-15Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-15Lia.tdb): LIQUID, type code %, sha256 `cc9baa9f2479820c…`
+[AlCu-15Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-15Lia.tdb): LIQUID, type code %, sha256 `cc9baa9f2479820c…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
 31: CONST LIQUID:L : AL CU : !
 ~~~~
 
-[AlCu-21Kro.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-21Kro.tdb): LIQUID, type code %, sha256 `bd06016e51db2bef…`
+[AlCu-21Kro.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-21Kro.tdb): LIQUID, type code %, sha256 `bd06016e51db2bef…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : AL CU : !
 ~~~~
 
-[AlCu-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlCu-98Sau-LB.tdb): LIQUID, type code %, sha256 `bed1eea6f6cf10b8…`
+[AlCu-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlCu-98Sau-LB.tdb): LIQUID, type code %, sha256 `bed1eea6f6cf10b8…`
 
 ~~~~text
 37: PHASE LIQUID:L % 1 1 !
@@ -1022,8 +1022,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -1033,22 +1033,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

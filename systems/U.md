@@ -46,10 +46,10 @@ Table: Enthalpies of formation, U system (5)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | U (g) |  | 533 kJ/mol-atom ± 8 | 298.15 | model |  |  | [3] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 10; `ORC-S2656RJZMQ.32d462` |  |
-| U (g) |  | 534.996 kJ/mol-atom | 298.15 | model |  |  | [3] Guéneau 2002 | Table 4, p. 9, row 9; `ORC-IY4HBZTVGD.c76b55` |  |
-| α-U |  | 0 kJ/mol-atom | 298.15 | model |  |  | [4] Beneš 2014 | Table 1, p. 2, row 5; `ORC-OVE7SSWF73.4ad540` |  |
-| β-U |  | 3.1661 kJ/mol-atom | 298.15 | model |  |  | [4] Beneš 2014 | Table 1, p. 2, row 7; `ORC-LYLLEBPACM.e1d66e` |  |
-| γ-U |  | 9.5149 kJ/mol-atom | 298.15 | model |  |  | [4] Beneš 2014 | Table 1, p. 2, row 9; `ORC-7KBNK5YS3T.910025` |  |
+| U (g) |  | 534.996 kJ/mol-atom | 298.15 | model |  |  | [3] Guéneau 2002 | Table 4, p. 9, row 9; `ORC-IY4HBZTVGD.08cf90` |  |
+| α-U |  | 0 kJ/mol-atom | 298.15 | model |  |  | [4] Beneš 2014 | Table 1, p. 2, row 5; `ORC-OVE7SSWF73.c1ddf6` |  |
+| β-U |  | 3.1661 kJ/mol-atom | 298.15 | model |  |  | [4] Beneš 2014 | Table 1, p. 2, row 7; `ORC-LYLLEBPACM.f75445` |  |
+| γ-U |  | 9.5149 kJ/mol-atom | 298.15 | model |  |  | [4] Beneš 2014 | Table 1, p. 2, row 9; `ORC-7KBNK5YS3T.77afdd` |  |
 
 ## Other properties
 
@@ -78,12 +78,12 @@ Table: Heat capacity / entropy / enthalpy, U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0 (298 K)_ | 199.8 J/mol-atom/K | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002 | Table 4, p. 9, row 9; `ORC-IY4HBZTVGD.5bd667` |  |
+| Entropy; _printed: S0 (298 K)_ | 199.8 J/mol-atom/K | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002 | Table 4, p. 9, row 9; `ORC-IY4HBZTVGD.ef5f0e` |  |
 | Entropy; _printed: S0 (298 K)_ | 199.8 J/mol-atom/K ± 0.1 | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 10; `ORC-S2656RJZMQ.c3efaf` |  |
-| Entropy; _printed: S0(298.15)_ | 50.2 J/mol-atom/K | 298.15 | α-U; _alloy: U 1_ | model | [4] Beneš 2014 | Table 1, p. 2, row 5; `ORC-OVE7SSWF73.893e50` |  |
-| Entropy; _printed: S0(298.15)_ | 53.385 J/mol-atom/K | 298.15 | β-U; _alloy: U 1_ | model | [4] Beneš 2014 | Table 1, p. 2, row 7; `ORC-LYLLEBPACM.67b3f3` |  |
-| Entropy; _printed: S0(298.15)_ | 59.774 J/mol-atom/K | 298.15 | γ-U; _alloy: U 1_ | model | [4] Beneš 2014 | Table 1, p. 2, row 9; `ORC-7KBNK5YS3T.5b2d55` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 23.69 J/mol-atom/K | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002 | Table 4, p. 9, row 9; `ORC-IY4HBZTVGD.24eed0` |  |
+| Entropy; _printed: S0(298.15)_ | 50.2 J/mol-atom/K | 298.15 | α-U; _alloy: U 1_ | model | [4] Beneš 2014 | Table 1, p. 2, row 5; `ORC-OVE7SSWF73.c1ee6a` |  |
+| Entropy; _printed: S0(298.15)_ | 53.385 J/mol-atom/K | 298.15 | β-U; _alloy: U 1_ | model | [4] Beneš 2014 | Table 1, p. 2, row 7; `ORC-LYLLEBPACM.6b33f7` |  |
+| Entropy; _printed: S0(298.15)_ | 59.774 J/mol-atom/K | 298.15 | γ-U; _alloy: U 1_ | model | [4] Beneš 2014 | Table 1, p. 2, row 9; `ORC-7KBNK5YS3T.042d35` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 23.69 J/mol-atom/K | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002 | Table 4, p. 9, row 9; `ORC-IY4HBZTVGD.31d050` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 23.69 per mol-atom ± 0.04 | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 10; `ORC-S2656RJZMQ.041b44` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 23.69 J/mol-atom/K ± 0.04 | 298.15 | U (g); _alloy: U 1_ | model | [3] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 10; `ORC-S2656RJZMQ.8e04e9` |  |
 
@@ -108,9 +108,9 @@ Table: Crystal structure, U system
 | Lattice c | 4.9548 Å | 298.15 | αU; _alloy: U 1_ | unspecified | [8] Chatain 2003; _cites David_ | Table 2, p. 3, row 6; `ORC-2WO72MP3ZM.0b21f0` |  |
 | Lattice c | 5.656 Å | 298.15 | βU; _alloy: U 1_ | unspecified | [8] Chatain 2003; _cites David_ | Table 2, p. 3, row 7; `ORC-IGMIWLBC3Y.90e439` |  |
 | Lattice c | 5.656 Å | 993.15 | (βU); _(βU): U 1_ | unspecified | [1] Sheldon 1987 | Table 3, p. 3, row 7; `ORC-5GSB332LSZ.8780e8` |  |
-| Molar volume; _printed: V_ | 12.65 cm^3 mol^-1 |  | B.c.c.; _alloy: U 1_ | unspecified | [9] Ogawa 1993 | Table 1, p. 2, row 2; `ORC-VOUEJVQBO3` |  |
-| Molar volume; _printed: V_ | 12.65 cm^3 mol^-1 |  | F.c.c.; _alloy: U 1_ | unspecified | [9] Ogawa 1993 | Table 1, p. 2, row 3; `ORC-NC3RBKO56A` |  |
-| Molar volume; _printed: V_ | 13.78 cm^3 mol^-1 |  | Liquid; _alloy: U 1_ | unspecified | [9] Ogawa 1993 | Table 1, p. 2, row 1; `ORC-ABKLGE4FGP` |  |
+| Molar volume; _printed: V_ | 12.65 cm^3 mol^-1 |  | B.c.c.; _alloy: U 1_ | unspecified | [9] Ogawa 1993 | Table 1, p. 2, row 2; `ORC-VOUEJVQBO3.1d5a0c` |  |
+| Molar volume; _printed: V_ | 12.65 cm^3 mol^-1 |  | F.c.c.; _alloy: U 1_ | unspecified | [9] Ogawa 1993 | Table 1, p. 2, row 3; `ORC-NC3RBKO56A.b1e256` |  |
+| Molar volume; _printed: V_ | 13.78 cm^3 mol^-1 |  | Liquid; _alloy: U 1_ | unspecified | [9] Ogawa 1993 | Table 1, p. 2, row 1; `ORC-ABKLGE4FGP.f5cdcd` |  |
 
 ## Sources
 
@@ -128,8 +128,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -139,22 +139,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

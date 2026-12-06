@@ -173,23 +173,23 @@ Table: Enthalpies of formation, Al–V system (17)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al3V | [Al3V](https://data.orchid-project.org/compounds/Al3V.html) | -27.8 kJ/mol-atom | 298.15 | experimental | -27.874 (mp-aaaaadug) | -27.24 (oqmd-10604) | [2] Luo 2018; _cites Meschel 1994_ | Table 3, p. 5, row 13; `ORC-SRULXM6ONT` |  |
-| Al3V |  | -26.91 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 12; `ORC-XMO2TGI4S3` |  |
-| Al3V | [Al3V](https://data.orchid-project.org/compounds/Al3V.html) | 1.194 kJ/mol-atom |  | model | -27.874 (mp-aaaaadug) | -27.24 (oqmd-10604) | [2] Luo 2018 | Table 3, p. 5, row 14; `ORC-IBVD2A4HP4` |  |
-| Al45V7 |  | -13.94 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-S2AO4ARLVV` |  |
-| Al45V7 | [Al45V7](https://data.orchid-project.org/compounds/Al45V7.html) | -12.9 kJ/mol-atom |  | model | -14.721 (mp-aaabgidb) | -14.588 (oqmd-54964) | [2] Luo 2018; _cites Gong 2004_ [doi](https://doi.org/10.3139/146.018057) | Table 3, p. 5, row 2; `ORC-SOMR4662IA` |  |
-| Al45V7 | [Al45V7](https://data.orchid-project.org/compounds/Al45V7.html) | 3.4272 kJ/mol-atom |  | model | -14.721 (mp-aaabgidb) | -14.588 (oqmd-54964) | [2] Luo 2018 | Table 3, p. 5, row 3; `ORC-DMIDUOBAKE` |  |
-| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -34 kJ/mol-atom | 298.15 | experimental | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018; _cites Meschel 1994_ | Table 3, p. 5, row 7; `ORC-32J4O2DDG6` |  |
-| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -22.557 kJ/mol-atom |  | model | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018 | Table 3, p. 5, row 10; `ORC-7Q525HXRWT` |  |
-| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -20.269 kJ/mol-atom |  | model | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018 | Table 3, p. 5, row 11; `ORC-MX6HXD236P` |  |
-| Al8V5 |  | -19.39 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 5; `ORC-4YOQWHMSI6` |  |
-| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -19.03 kJ/mol-atom |  | model | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018 | Table 3, p. 5, row 9; `ORC-FUZUXKJXM6` |  |
-| Al8V5 |  | -18.19 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 6; `ORC-7FC26Y65SS` |  |
-| Al8V5 |  | -18.18 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 8; `ORC-XANB3HVNAZ` |  |
-| Al8V5 |  | -12.65 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 4; `ORC-ZG3J7RSXT2` |  |
-| V3Al A15 |  | -13.03 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Berche 2018 | Table 1, p. 4, row 5; `ORC-R7ON4U6EA6.eeb1b4` |  |
-| V3Al A2 |  | -9.97 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Berche 2018 | Table 1, p. 4, row 6; `ORC-P23NAL7KHR.fe1340` |  |
-| V3Al D03 |  | -9.13 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Berche 2018 | Table 1, p. 4, row 7; `ORC-3DVK63XIC4.b65938` |  |
+| Al3V | [Al3V](https://data.orchid-project.org/compounds/Al3V.html) | -27.8 kJ/mol-atom | 298.15 | experimental | -27.874 (mp-aaaaadug) | -27.24 (oqmd-10604) | [2] Luo 2018; _cites Meschel 1994_ | Table 3, p. 5, row 13; `ORC-SRULXM6ONT.df3791` |  |
+| Al3V |  | -26.91 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 12; `ORC-XMO2TGI4S3.cf5191` |  |
+| Al3V | [Al3V](https://data.orchid-project.org/compounds/Al3V.html) | 1.194 kJ/mol-atom |  | model | -27.874 (mp-aaaaadug) | -27.24 (oqmd-10604) | [2] Luo 2018 | Table 3, p. 5, row 14; `ORC-IBVD2A4HP4.4f880e` |  |
+| Al45V7 |  | -13.94 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-S2AO4ARLVV.675b2e` |  |
+| Al45V7 | [Al45V7](https://data.orchid-project.org/compounds/Al45V7.html) | -12.9 kJ/mol-atom |  | model | -14.721 (mp-aaabgidb) | -14.588 (oqmd-54964) | [2] Luo 2018; _cites Gong 2004_ [doi](https://doi.org/10.3139/146.018057) | Table 3, p. 5, row 2; `ORC-SOMR4662IA.a6ebce` |  |
+| Al45V7 | [Al45V7](https://data.orchid-project.org/compounds/Al45V7.html) | 3.4272 kJ/mol-atom |  | model | -14.721 (mp-aaabgidb) | -14.588 (oqmd-54964) | [2] Luo 2018 | Table 3, p. 5, row 3; `ORC-DMIDUOBAKE.05b5c3` |  |
+| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -34 kJ/mol-atom | 298.15 | experimental | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018; _cites Meschel 1994_ | Table 3, p. 5, row 7; `ORC-32J4O2DDG6.0b7804` |  |
+| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -22.557 kJ/mol-atom |  | model | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018 | Table 3, p. 5, row 10; `ORC-7Q525HXRWT.e7b26b` |  |
+| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -20.269 kJ/mol-atom |  | model | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018 | Table 3, p. 5, row 11; `ORC-MX6HXD236P.bf4ee7` |  |
+| Al8V5 |  | -19.39 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 5; `ORC-4YOQWHMSI6.5675a7` |  |
+| Al8V5 | [Al8V5](https://data.orchid-project.org/compounds/Al8V5.html) | -19.03 kJ/mol-atom |  | model | -21.333 (mp-aaacrxsd) | -6.349 (oqmd-1486473) | [2] Luo 2018 | Table 3, p. 5, row 9; `ORC-FUZUXKJXM6.51d17a` |  |
+| Al8V5 |  | -18.19 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 6; `ORC-7FC26Y65SS.2f0126` |  |
+| Al8V5 |  | -18.18 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 8; `ORC-XANB3HVNAZ.0158bd` |  |
+| Al8V5 |  | -12.65 kJ/mol-atom |  | DFT |  |  | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 4; `ORC-ZG3J7RSXT2.802c56` |  |
+| V3Al A15 |  | -13.03 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Berche 2018 | Table 1, p. 4, row 5; `ORC-R7ON4U6EA6.7ea9aa` |  |
+| V3Al A2 |  | -9.97 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Berche 2018 | Table 1, p. 4, row 6; `ORC-P23NAL7KHR.da2770` |  |
+| V3Al D03 |  | -9.13 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Berche 2018 | Table 1, p. 4, row 7; `ORC-3DVK63XIC4.b48d94` |  |
 
 ## Other properties
 
@@ -199,25 +199,25 @@ Table: Crystal structure, Al–V system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 3.641 Å |  | Al3V; _alloy: V 0.25_ | model | [2] Luo 2018 | Table 3, p. 5, row 14; `ORC-FIXGX2BSS6.2bc2de` |  |
-| Lattice a; _printed: a_ | 3.769 Å |  | Al3V; _alloy: V 0.25_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 12; `ORC-VOKBEACMRK.0c8c73` |  |
-| Lattice a; _printed: a_ | 11.105 Å |  | Al45V7; _alloy: V 0.134615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-EMDGS3IMSD.5822be` |  |
-| Lattice a; _printed: a_ | 10.265 Å |  | Al45V7; _alloy: V 0.134615_ | model | [2] Luo 2018 | Table 3, p. 5, row 3; `ORC-LGFPL43TZG.1e0482` |  |
-| Lattice a; _printed: a_ | 8.834 Å |  | Al8V5; _alloy: V 0.384615_ | model | [2] Luo 2018 | Table 3, p. 5, row 11; `ORC-3J4GCY3ST2` |  |
-| Lattice a; _printed: a_ | 9.343 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 4; `ORC-4ZJGEXF4WH` |  |
-| Lattice a; _printed: a_ | 9.295 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 5; `ORC-CCXNMDG7S2` |  |
-| Lattice a; _printed: a_ | 9.137 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 8; `ORC-NS3ANXUOXJ` |  |
-| Lattice a; _printed: a_ | 9.145 Å |  | Al8V5; _alloy: V 0.384615_ | model | [2] Luo 2018 | Table 3, p. 5, row 9; `ORC-SKAUAUEBM6` |  |
-| Lattice a; _printed: a_ | 9.165 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 6; `ORC-XC27PMVX3M` |  |
-| Lattice a; _printed: a_ | 8.902 Å |  | Al8V5; _alloy: V 0.384615_ | model | [2] Luo 2018 | Table 3, p. 5, row 10; `ORC-ZDFUMLQT5Y` |  |
-| Lattice a; _printed: a_ | 4.8086 Å | 0 | V3Al A15; _alloy: V 0.75_ | DFT | [3] Berche 2018 | Table 1, p. 4, row 5; `ORC-XL2JV6KW3Y.db975e` |  |
-| Lattice a; _printed: a_ | 3.0336 Å | 0 | V3Al A2; _alloy: V 0.75_ | DFT | [3] Berche 2018 | Table 1, p. 4, row 6; `ORC-VSLA5NPIVU.e6dc59` |  |
-| Lattice a; _printed: a_ | 6.0539 Å | 0 | V3Al D03; _alloy: V 0.75_ | DFT | [3] Berche 2018 | Table 1, p. 4, row 7; `ORC-IGTBOAP5IK.fae699` |  |
-| Lattice b; _printed: b_ | 7.611 Å |  | Al45V7; _alloy: V 0.134615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-EMDGS3IMSD.72886e` |  |
-| Lattice c; _printed: c_ | 7.921 Å |  | Al3V; _alloy: V 0.25_ | model | [2] Luo 2018 | Table 3, p. 5, row 14; `ORC-FIXGX2BSS6.6081c1` |  |
-| Lattice c; _printed: c_ | 8.313 Å |  | Al3V; _alloy: V 0.25_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 12; `ORC-VOKBEACMRK.e1ceed` |  |
-| Lattice c; _printed: c_ | 11.084 Å |  | Al45V7; _alloy: V 0.134615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-EMDGS3IMSD.15aa26` |  |
-| Lattice c; _printed: c_ | 11.31 Å |  | Al45V7; _alloy: V 0.134615_ | model | [2] Luo 2018 | Table 3, p. 5, row 3; `ORC-LGFPL43TZG.da236a` |  |
+| Lattice a; _printed: a_ | 3.641 Å |  | Al3V; _alloy: V 0.25_ | model | [2] Luo 2018 | Table 3, p. 5, row 14; `ORC-FIXGX2BSS6.00c85b` |  |
+| Lattice a; _printed: a_ | 3.769 Å |  | Al3V; _alloy: V 0.25_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 12; `ORC-VOKBEACMRK.449fb4` |  |
+| Lattice a; _printed: a_ | 11.105 Å |  | Al45V7; _alloy: V 0.134615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-EMDGS3IMSD.b95e1e` |  |
+| Lattice a; _printed: a_ | 10.265 Å |  | Al45V7; _alloy: V 0.134615_ | model | [2] Luo 2018 | Table 3, p. 5, row 3; `ORC-LGFPL43TZG.8dfb9b` |  |
+| Lattice a; _printed: a_ | 8.834 Å |  | Al8V5; _alloy: V 0.384615_ | model | [2] Luo 2018 | Table 3, p. 5, row 11; `ORC-3J4GCY3ST2.030acd` |  |
+| Lattice a; _printed: a_ | 9.343 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 4; `ORC-4ZJGEXF4WH.1e44da` |  |
+| Lattice a; _printed: a_ | 9.295 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 5; `ORC-CCXNMDG7S2.1853f9` |  |
+| Lattice a; _printed: a_ | 9.137 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 8; `ORC-NS3ANXUOXJ.98a2ec` |  |
+| Lattice a; _printed: a_ | 9.145 Å |  | Al8V5; _alloy: V 0.384615_ | model | [2] Luo 2018 | Table 3, p. 5, row 9; `ORC-SKAUAUEBM6.cced36` |  |
+| Lattice a; _printed: a_ | 9.165 Å |  | Al8V5; _alloy: V 0.384615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 6; `ORC-XC27PMVX3M.e853dc` |  |
+| Lattice a; _printed: a_ | 8.902 Å |  | Al8V5; _alloy: V 0.384615_ | model | [2] Luo 2018 | Table 3, p. 5, row 10; `ORC-ZDFUMLQT5Y.c0dce8` |  |
+| Lattice a; _printed: a_ | 4.8086 Å | 0 | V3Al A15; _alloy: V 0.75_ | DFT | [3] Berche 2018 | Table 1, p. 4, row 5; `ORC-XL2JV6KW3Y.0053df` |  |
+| Lattice a; _printed: a_ | 3.0336 Å | 0 | V3Al A2; _alloy: V 0.75_ | DFT | [3] Berche 2018 | Table 1, p. 4, row 6; `ORC-VSLA5NPIVU.c77b9d` |  |
+| Lattice a; _printed: a_ | 6.0539 Å | 0 | V3Al D03; _alloy: V 0.75_ | DFT | [3] Berche 2018 | Table 1, p. 4, row 7; `ORC-IGTBOAP5IK.d83ee4` |  |
+| Lattice b; _printed: b_ | 7.611 Å |  | Al45V7; _alloy: V 0.134615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-EMDGS3IMSD.97182a` |  |
+| Lattice c; _printed: c_ | 7.921 Å |  | Al3V; _alloy: V 0.25_ | model | [2] Luo 2018 | Table 3, p. 5, row 14; `ORC-FIXGX2BSS6.afc83f` |  |
+| Lattice c; _printed: c_ | 8.313 Å |  | Al3V; _alloy: V 0.25_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 12; `ORC-VOKBEACMRK.1e4b00` |  |
+| Lattice c; _printed: c_ | 11.084 Å |  | Al45V7; _alloy: V 0.134615_ | DFT | [2] Luo 2018; _cites ref. 21_ | Table 3, p. 5, row 1; `ORC-EMDGS3IMSD.b4f962` |  |
+| Lattice c; _printed: c_ | 11.31 Å |  | Al45V7; _alloy: V 0.134615_ | model | [2] Luo 2018 | Table 3, p. 5, row 3; `ORC-LGFPL43TZG.4f2c92` |  |
 
 ## Sources
 
@@ -229,10 +229,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -242,42 +242,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

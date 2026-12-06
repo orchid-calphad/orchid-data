@@ -44,7 +44,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:ORTHORHOMBIC_A11
 
 ### TDB models of ORTHORHOMBIC_A11 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): ORTHORHOMBIC_A11, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): ORTHORHOMBIC_A11, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 48: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -71,7 +71,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): BCC_A2, type code %B, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): BCC_A2, type code %B, sha256 `f1a9692178eba753…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
@@ -99,7 +99,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): FCC_A1, type code %A, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): FCC_A1, type code %A, sha256 `f1a9692178eba753…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
@@ -129,7 +129,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA2ZR
 
 ### TDB models of GA2ZR (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA2ZR, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA2ZR, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 58: PHASE GA2ZR % 2 2 1 !
@@ -160,7 +160,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA2ZR3_D5A
 
 ### TDB models of GA2ZR3_D5A (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA2ZR3_D5A, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA2ZR3_D5A, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 88: PHASE GA2ZR3_D5A % 2 2 3 !
@@ -191,7 +191,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA3ZR_D023
 
 ### TDB models of GA3ZR_D023 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA3ZR_D023, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA3ZR_D023, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 53: PHASE GA3ZR_D023 % 2 3 1 !
@@ -221,7 +221,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA3ZR2
 
 ### TDB models of GA3ZR2 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA3ZR2, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA3ZR2, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 68: PHASE GA3ZR2 % 2 3 2 !
@@ -249,7 +249,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA3ZR5_D88
 
 ### TDB models of GA3ZR5_D88 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA3ZR5_D88, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA3ZR5_D88, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 93: PHASE GA3ZR5_D88 % 2 3 5 !
@@ -279,7 +279,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA4ZR5
 
 ### TDB models of GA4ZR5 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA4ZR5, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA4ZR5, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 83: PHASE GA4ZR5 % 2 4 5 !
@@ -309,7 +309,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GA5ZR3
 
 ### TDB models of GA5ZR3 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GA5ZR3, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GA5ZR3, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 63: PHASE GA5ZR3 % 2 5 3 !
@@ -340,7 +340,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GAZR_BETA
 
 ### TDB models of GAZR_BETA (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GAZR_BETA, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GAZR_BETA, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 78: PHASE GAZR_BETA % 2 1 1 !
@@ -368,7 +368,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GAZR_BG
 
 ### TDB models of GAZR_BG (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GAZR_BG, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GAZR_BG, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 73: PHASE GAZR_BG % 2 1 1 !
@@ -399,7 +399,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:GAZR2_C16
 
 ### TDB models of GAZR2_C16 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): GAZR2_C16, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): GAZR2_C16, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 98: PHASE GAZR2_C16 % 2 1 2 !
@@ -428,7 +428,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): HCP_A3, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): HCP_A3, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 43: PHASE HCP_A3 % 2 1 0.5 !
@@ -457,7 +457,7 @@ _tdb: _tdb:GaZr-14Luo.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[GaZr-14Luo.tdb](https://orchid-project.org/data/databases/sgte-binary/GaZr-14Luo.tdb): LIQUID, type code %, sha256 `f1a9692178eba753…`
+[GaZr-14Luo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaZr-14Luo.tdb): LIQUID, type code %, sha256 `f1a9692178eba753…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
@@ -471,8 +471,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -482,22 +482,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

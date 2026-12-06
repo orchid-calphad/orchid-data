@@ -14,29 +14,29 @@ Table: Enthalpy of formation of Bi2Er reported in the literature (23)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -59 kJ/mol-atom | ErBi2 |  | model | Miedema model | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 3; `ORC-B4YW6VQB2Q` |  |
-| -53.528 kJ/mol-atom | ErBi2 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 2, p. 5, row 2; `ORC-A2M3U4FPBD` |  |
-| -48.2365 kJ/mol-atom | ErBi2 (NdAs2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 19; `ORC-YREA7LF56F.58970b` |  |
-| -47.7533 kJ/mol-atom | ErBi2 (SmSb2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 18; `ORC-QFM5YOHCMB.7da6f4` |  |
-| -45.9664 kJ/mol-atom | ErBi2 (CaSb2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 17; `ORC-PI4ZPT7CTE.d7bbce` |  |
-| -45.2102 kJ/mol-atom | ErBi2 | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.bfef1d` |  |
-| -45.1803 kJ/mol-atom | ErBi2 (Co2Si-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 15; `ORC-74E3X52I5V.051343` |  |
-| -43.6048 kJ/mol-atom | ErBi2 (LaAs2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 14; `ORC-UFI35ARGNT.33d659` |  |
-| -43.2532 kJ/mol-atom | ErBi2 (ErTe2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 13; `ORC-5EJ2FPR4WK.65e58d` |  |
-| -38.4406 kJ/mol-atom | ErBi2 (Al2Cu-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 12; `ORC-FDHWA2ZJZ2.162694` |  |
-| -35.9422 kJ/mol-atom | ErBi2 (AuTe2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 11; `ORC-CX5BIIX36H.fe3002` |  |
-| -33.6478 kJ/mol-atom | ErBi2 (MoSi2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 10; `ORC-NLXQVFAVSW.def94e` |  |
-| -25.414 kJ/mol-atom | ErBi2 (FeS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 9; `ORC-GEYUFNWOTH.d937cf` |  |
-| -25.1344 kJ/mol-atom | ErBi2 (Fe2P-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 8; `ORC-W3SWCX6L7M.00c7b5` |  |
-| -23.4701 kJ/mol-atom | ErBi2 (MoS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 7; `ORC-PMTDM2PKPR.365482` |  |
-| -23.1992 kJ/mol-atom | ErBi2 (CoSi2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 6; `ORC-2YZ6I2ZUQR.aa9069` |  |
-| -21.1173 kJ/mol-atom | ErBi2 (Ag2Se-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 5; `ORC-EU6UM5CD5I.82e8c9` |  |
-| -16.5698 kJ/mol-atom | ErBi2 (ErSb2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 4; `ORC-BSP5HVTKXE.5b5e32` |  |
-| -15.4151 kJ/mol-atom | ErBi2 (FeS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 3; `ORC-O5HWMT2XBK.6b6e69` |  |
-| 15.2241 kJ/mol-atom | ErBi2 (MoS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 2; `ORC-EKJ27B36M7.ea7c62` |  |
-| 39.6679 kJ/mol-atom | ErBi2 (CdI2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 1; `ORC-JGZ6JOX4UO.9c10e5` |  |
-| -45.237 kJ/mol-atom | ErBi2 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 2, p. 5, row 1; `ORC-T73W2Q7GQU` |  |
-| -45.2102 kJ/mol-atom | ErBi2 (ErSn2-type) | 0 | DFT |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.750eda` |  |
+| -59 kJ/mol-atom | ErBi2 |  | model | Miedema model | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 3; `ORC-B4YW6VQB2Q.29e1ea` |  |
+| -53.528 kJ/mol-atom | ErBi2 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 2, p. 5, row 2; `ORC-A2M3U4FPBD.349eeb` |  |
+| -48.2365 kJ/mol-atom | ErBi2 (NdAs2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 19; `ORC-YREA7LF56F.0ba46f` |  |
+| -47.7533 kJ/mol-atom | ErBi2 (SmSb2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 18; `ORC-QFM5YOHCMB.307e31` |  |
+| -45.9664 kJ/mol-atom | ErBi2 (CaSb2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 17; `ORC-PI4ZPT7CTE.9dff25` |  |
+| -45.2102 kJ/mol-atom | ErBi2 | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.fe5a79` |  |
+| -45.1803 kJ/mol-atom | ErBi2 (Co2Si-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 15; `ORC-74E3X52I5V.08ae74` |  |
+| -43.6048 kJ/mol-atom | ErBi2 (LaAs2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 14; `ORC-UFI35ARGNT.659e3d` |  |
+| -43.2532 kJ/mol-atom | ErBi2 (ErTe2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 13; `ORC-5EJ2FPR4WK.fdb042` |  |
+| -38.4406 kJ/mol-atom | ErBi2 (Al2Cu-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 12; `ORC-FDHWA2ZJZ2.a23330` |  |
+| -35.9422 kJ/mol-atom | ErBi2 (AuTe2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 11; `ORC-CX5BIIX36H.dcf4d0` |  |
+| -33.6478 kJ/mol-atom | ErBi2 (MoSi2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 10; `ORC-NLXQVFAVSW.05db56` |  |
+| -25.414 kJ/mol-atom | ErBi2 (FeS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 9; `ORC-GEYUFNWOTH.9b1710` |  |
+| -25.1344 kJ/mol-atom | ErBi2 (Fe2P-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 8; `ORC-W3SWCX6L7M.e78885` |  |
+| -23.4701 kJ/mol-atom | ErBi2 (MoS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 7; `ORC-PMTDM2PKPR.6b89bf` |  |
+| -23.1992 kJ/mol-atom | ErBi2 (CoSi2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 6; `ORC-2YZ6I2ZUQR.7c4884` |  |
+| -21.1173 kJ/mol-atom | ErBi2 (Ag2Se-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 5; `ORC-EU6UM5CD5I.0d773c` |  |
+| -16.5698 kJ/mol-atom | ErBi2 (ErSb2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 4; `ORC-BSP5HVTKXE.d0bc68` |  |
+| -15.4151 kJ/mol-atom | ErBi2 (FeS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 3; `ORC-O5HWMT2XBK.7ac373` |  |
+| 15.2241 kJ/mol-atom | ErBi2 (MoS2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 2; `ORC-EKJ27B36M7.84513a` |  |
+| 39.6679 kJ/mol-atom | ErBi2 (CdI2-type) | 0 | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 1; `ORC-JGZ6JOX4UO.87bc24` |  |
+| -45.237 kJ/mol-atom | ErBi2 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 2, p. 5, row 1; `ORC-T73W2Q7GQU.b431a4` |  |
+| -45.2102 kJ/mol-atom | ErBi2 (ErSn2-type) | 0 | DFT |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.079eea` |  |
 
 ### Uncertainty budget
 
@@ -90,9 +90,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -102,33 +102,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

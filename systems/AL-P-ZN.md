@@ -1,10 +1,10 @@
 # Al–P–Zn system
 
-> Al–P–Zn system: 23 accepted literature values (phase equilibrium 14, invariant reaction 9) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Al–P–Zn system: 22 accepted literature values (phase equilibrium 14, invariant reaction 8) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AL-P-ZN.html · Markdown: https://data.orchid-project.org/systems/AL-P-ZN.md
 
-23 accepted literature values from 1 paper(s) (experimental 14, model 5, unspecified 4); 0 calculated phase diagram(s).
+22 accepted literature values from 1 paper(s) (experimental 14, model 5, unspecified 3); 0 calculated phase diagram(s).
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AL-P-ZN.json) · [CSV](https://data.orchid-project.org/systems/AL-P-ZN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-P-ZN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-P-ZN.html) · [Markdown](https://data.orchid-project.org/systems/AL-P-ZN.md)
 
@@ -14,18 +14,18 @@ Table: Accepted values by evidence class
 |---|---:|
 | experimental | 14 |
 | model | 5 |
-| unspecified | 4 |
+| unspecified | 3 |
 
 Table: Accepted values by property group
 
 | Property group | Values |
 |---|---:|
-| invariant reaction | 9 |
+| invariant reaction | 8 |
 | phase equilibrium | 14 |
 
 ## Invariant reactions (literature)
 
-Table: Invariant reactions reported in the literature for the Al–P–Zn system (9)
+Table: Invariant reactions reported in the literature for the Al–P–Zn system (8)
 
 | T (K) | Reaction / phases | Compositions (mole fraction) | Class | Source | Location | Quote |
 |---:|---|---|---|---|---|---|
@@ -36,7 +36,6 @@ Table: Invariant reactions reported in the literature for the Al–P–Zn system
 | 689.15 | eutectic: L -> (Zn) + Zn3P2 | L: P 0.064 | model | [1] Tu 2009 | Table 2, p. 4, row 7; `ORC-7TXMB4CCDT` |  |
 | 689.15 | eutectic: L -> (Zn) + Zn3P2 | L: P 0.066 | unspecified | [1] Tu 2009; _cites Dutkiewicz 1991_ | Table 2, p. 4, row 8; `ORC-OBIJ3F7XTB` |  |
 | 317.35 | eutectic: L -> (White-P) + AlP | L: P 1 | model | [1] Tu 2009 | Table 2, p. 4, row 5; `ORC-I6KVZZO3C7` |  |
-| 317.15 | eutectic: L -> (White-P) + AlP | L: P 1 | unspecified | [1] Tu 2009; _cites McAlister 1985_ [doi](https://doi.org/10.1007/bf02880402) | Table 2, p. 4, row 6; `ORC-3MCGPSPI34` |  |
 | 317.15 | eutectic: L -> ZnP2 + (White-P) | L: P 1 | model | [1] Tu 2009 | Table 2, p. 4, row 15; `ORC-VDUSYUAGRB` |  |
 
 ## Other properties
@@ -70,8 +69,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -81,22 +80,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

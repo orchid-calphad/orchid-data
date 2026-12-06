@@ -40,42 +40,42 @@ _tdb: _tdb:MoSi-00Liu.tdb:M3SI_A15, tdb:MoSi-03Che-LB.tdb:M3SI_A15, tdb:MoSi-10G
 
 ### TDB models of M3SI_A15 (6): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): M3SI_A15, type code %, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): M3SI_A15, type code %, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 46: PHASE M3SI_A15 % 2 3 1 !
 47: CONST M3SI_A15 : MO : SI : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): M3SI_A15, type code %, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): M3SI_A15, type code %, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 51: PHASE M3SI_A15 % 2 3 1 !
 52: CONST M3SI_A15 : MO : SI : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): M3SI_A15, type code %, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): M3SI_A15, type code %, sha256 `c30043974bebebf9…`
 
 ~~~~text
 52: PHASE M3SI_A15 % 2 3 1 !
 53: CONST M3SI_A15 : MO : SI : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): M3SI_A15, type code %, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): M3SI_A15, type code %, sha256 `890886f7912d3234…`
 
 ~~~~text
 46: PHASE M3SI_A15 % 2 3 1 !
 47: CONST M3SI_A15 : MO : MO SI% : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): M3SI_A15, type code %, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): M3SI_A15, type code %, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 56: PHASE M3SI_A15 % 2 3 1 !
 57: CONST M3SI_A15 : MO : SI : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): M3SI_A15, type code %, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): M3SI_A15, type code %, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 49: PHASE M3SI_A15 % 2 3 1 !
@@ -115,49 +115,49 @@ _tdb: _tdb:MoSi-00Liu.tdb:DIAMOND_A4, tdb:MoSi-03Che-LB.tdb:DIAMOND_A4, tdb:MoSi
 
 ### TDB models of DIAMOND_A4 (7): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): DIAMOND_A4, type code %, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): DIAMOND_A4, type code %, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
 42: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): DIAMOND_A4, type code %, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): DIAMOND_A4, type code %, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
 42: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): DIAMOND_A4, type code %, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): DIAMOND_A4, type code %, sha256 `c30043974bebebf9…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): DIAMOND_A4, type code %, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): DIAMOND_A4, type code %, sha256 `890886f7912d3234…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
 42: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): DIAMOND_A4, type code %, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): DIAMOND_A4, type code %, sha256 `32b092a51a624188…`
 
 ~~~~text
 47: PHASE DIAMOND_A4 % 1 1 !
 48: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): DIAMOND_A4, type code %, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): DIAMOND_A4, type code %, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 46: PHASE DIAMOND_A4 % 1 1 !
 47: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): DIAMOND_A4, type code %, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): DIAMOND_A4, type code %, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 39: PHASE DIAMOND_A4 % 1 1 !
@@ -198,49 +198,49 @@ _tdb: _tdb:MoSi-00Liu.tdb:BCC_A2, tdb:MoSi-03Che-LB.tdb:BCC_A2, tdb:MoSi-10Gen.t
 
 ### TDB models of BCC_A2 (7): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): BCC_A2, type code %B, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): BCC_A2, type code %B, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MO% SI : VA : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): BCC_A2, type code %B, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): BCC_A2, type code %B, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MO% SI : VA : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): BCC_A2, type code %B, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): BCC_A2, type code %B, sha256 `c30043974bebebf9…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MO% SI : VA : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): BCC_A2, type code %B, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): BCC_A2, type code %B, sha256 `890886f7912d3234…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MO% SI : VA : !
 ~~~~
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): BCC_A2, type code %B, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): BCC_A2, type code %B, sha256 `32b092a51a624188…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : MO% SI : VA : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): BCC_A2, type code %B, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): BCC_A2, type code %B, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : MO% SI : VA : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): BCC_A2, type code %B, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): BCC_A2, type code %B, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
@@ -284,42 +284,42 @@ _tdb: _tdb:MoSi-00Liu.tdb:M5SI3_D8M, tdb:MoSi-03Che-LB.tdb:M5SI3_D8M, tdb:MoSi-1
 
 ### TDB models of M5SI3_D8M (6): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): M5SI3_D8M, type code %, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): M5SI3_D8M, type code %, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 51: PHASE M5SI3_D8M % 2 5 3 !
 52: CONST M5SI3_D8M : MO% SI : MO SI% : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): M5SI3_D8M, type code %, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): M5SI3_D8M, type code %, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 56: PHASE M5SI3_D8M % 2 5 3 !
 57: CONST M5SI3_D8M : MO : SI : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): M5SI3_D8M, type code %, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): M5SI3_D8M, type code %, sha256 `c30043974bebebf9…`
 
 ~~~~text
 57: PHASE M5SI3_D8M % 3 4 1 3 !
 58: CONST M5SI3_D8M : MO : MO% SI : MO SI% : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): M5SI3_D8M, type code %, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): M5SI3_D8M, type code %, sha256 `890886f7912d3234…`
 
 ~~~~text
 51: PHASE M5SI3_D8M % 3 4 1 3 !
 52: CONST M5SI3_D8M : MO : MO% SI : MO SI% : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): M5SI3_D8M, type code %, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): M5SI3_D8M, type code %, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 61: PHASE M5SI3_D8M % 2 5 3 !
 62: CONST M5SI3_D8M : MO : SI : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): M5SI3_D8M, type code %, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): M5SI3_D8M, type code %, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 54: PHASE M5SI3_D8M % 2 5 3 !
@@ -359,49 +359,49 @@ _tdb: _tdb:MoSi-00Liu.tdb:FCC_A1, tdb:MoSi-03Che-LB.tdb:FCC_A1, tdb:MoSi-10Gen.t
 
 ### TDB models of FCC_A1 (7): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): FCC_A1, type code %A, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): FCC_A1, type code %A, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MO SI : VA : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): FCC_A1, type code %A, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): FCC_A1, type code %A, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MO SI : VA : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): FCC_A1, type code %A, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): FCC_A1, type code %A, sha256 `c30043974bebebf9…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MO SI : VA : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): FCC_A1, type code %A, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): FCC_A1, type code %A, sha256 `890886f7912d3234…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MO SI : VA : !
 ~~~~
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): FCC_A1, type code %A, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): FCC_A1, type code %A, sha256 `32b092a51a624188…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : MO SI : VA : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): FCC_A1, type code %A, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): FCC_A1, type code %A, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : MO SI : VA : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): FCC_A1, type code %A, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): FCC_A1, type code %A, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
@@ -437,49 +437,49 @@ _tdb: _tdb:MoSi-00Liu.tdb:HCP_A3, tdb:MoSi-03Che-LB.tdb:HCP_A3, tdb:MoSi-10Gen.t
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): HCP_A3, type code %A, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): HCP_A3, type code %A, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : MO SI : VA : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): HCP_A3, type code %A, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): HCP_A3, type code %A, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : MO SI : VA : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): HCP_A3, type code %A, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): HCP_A3, type code %A, sha256 `c30043974bebebf9…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : MO SI : VA : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): HCP_A3, type code %A, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): HCP_A3, type code %A, sha256 `890886f7912d3234…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : MO SI : VA : !
 ~~~~
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): HCP_A3, type code %A, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): HCP_A3, type code %A, sha256 `32b092a51a624188…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : MO SI : VA : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): HCP_A3, type code %A, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): HCP_A3, type code %A, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : MO SI : VA : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): HCP_A3, type code %A, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): HCP_A3, type code %A, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
@@ -516,49 +516,49 @@ _tdb: _tdb:MoSi-00Liu.tdb:LIQUID, tdb:MoSi-03Che-LB.tdb:LIQUID, tdb:MoSi-10Gen.t
 
 ### TDB models of LIQUID (7): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): LIQUID, type code %, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): LIQUID, type code %, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MO SI : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): LIQUID, type code %, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): LIQUID, type code %, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MO SI : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): LIQUID, type code %, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): LIQUID, type code %, sha256 `c30043974bebebf9…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MO SI : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): LIQUID, type code %, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): LIQUID, type code %, sha256 `890886f7912d3234…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MO SI : !
 ~~~~
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): LIQUID, type code %, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): LIQUID, type code %, sha256 `32b092a51a624188…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : MO SI : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): LIQUID, type code %, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): LIQUID, type code %, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : MO SI : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): LIQUID, type code %, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): LIQUID, type code %, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
@@ -601,7 +601,7 @@ _tdb: _tdb:MoSi-24Cze.tdb:MO3SI_A15
 
 ### TDB models of MO3SI_A15 (1): PHASE and CONSTITUENT statements as written
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): MO3SI_A15, type code %, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): MO3SI_A15, type code %, sha256 `32b092a51a624188…`
 
 ~~~~text
 57: PHASE MO3SI_A15 % 3 6 1 1 !
@@ -629,7 +629,7 @@ _tdb: _tdb:MoSi-24Cze.tdb:MO5SI3_D8M
 
 ### TDB models of MO5SI3_D8M (1): PHASE and CONSTITUENT statements as written
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): MO5SI3_D8M, type code %, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): MO5SI3_D8M, type code %, sha256 `32b092a51a624188…`
 
 ~~~~text
 62: PHASE MO5SI3_D8M % 4 4 1 1 2 !
@@ -660,49 +660,49 @@ _tdb: _tdb:MoSi-00Liu.tdb:MOSI2_C11B, tdb:MoSi-03Che-LB.tdb:MOSI2_C11B, tdb:MoSi
 
 ### TDB models of MOSI2_C11B (7): PHASE and CONSTITUENT statements as written
 
-[MoSi-00Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-00Liu.tdb): MOSI2_C11B, type code %, sha256 `1dbd5badc77a0866…`
+[MoSi-00Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-00Liu.tdb): MOSI2_C11B, type code %, sha256 `1dbd5badc77a0866…`
 
 ~~~~text
 56: PHASE MOSI2_C11B % 2 1 2 !
 57: CONST MOSI2_C11B : MO : SI : !
 ~~~~
 
-[MoSi-03Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-03Che-LB.tdb): MOSI2_C11B, type code %, sha256 `d7d4fd0a3ccc8cdf…`
+[MoSi-03Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-03Che-LB.tdb): MOSI2_C11B, type code %, sha256 `d7d4fd0a3ccc8cdf…`
 
 ~~~~text
 46: PHASE MOSI2_C11B % 2 1 2 !
 47: CONST MOSI2_C11B : MO : SI : !
 ~~~~
 
-[MoSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-10Gen.tdb): MOSI2_C11B, type code %, sha256 `c30043974bebebf9…`
+[MoSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-10Gen.tdb): MOSI2_C11B, type code %, sha256 `c30043974bebebf9…`
 
 ~~~~text
 47: PHASE MOSI2_C11B % 2 1 2 !
 48: CONST MOSI2_C11B : MO : SI : !
 ~~~~
 
-[MoSi-12Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-12Guo.tdb): MOSI2_C11B, type code %, sha256 `890886f7912d3234…`
+[MoSi-12Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-12Guo.tdb): MOSI2_C11B, type code %, sha256 `890886f7912d3234…`
 
 ~~~~text
 56: PHASE MOSI2_C11B % 2 1 2 !
 57: CONST MOSI2_C11B : MO : SI : !
 ~~~~
 
-[MoSi-24Cze.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-24Cze.tdb): MOSI2_C11B, type code %, sha256 `32b092a51a624188…`
+[MoSi-24Cze.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-24Cze.tdb): MOSI2_C11B, type code %, sha256 `32b092a51a624188…`
 
 ~~~~text
 67: PHASE MOSI2_C11B % 2 1 2 !
 68: CONST MOSI2_C11B : MO : SI : !
 ~~~~
 
-[MoSi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-89Vah.tdb): MOSI2_C11B, type code %, sha256 `cbedd26d6ee85cb5…`
+[MoSi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-89Vah.tdb): MOSI2_C11B, type code %, sha256 `cbedd26d6ee85cb5…`
 
 ~~~~text
 51: PHASE MOSI2_C11B % 2 1 2 !
 52: CONST MOSI2_C11B : MO : SI : !
 ~~~~
 
-[MoSi-97Cos.tdb](https://orchid-project.org/data/databases/sgte-binary/MoSi-97Cos.tdb): MOSI2_C11B, type code %, sha256 `755b0eb3da6f30c4…`
+[MoSi-97Cos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoSi-97Cos.tdb): MOSI2_C11B, type code %, sha256 `755b0eb3da6f30c4…`
 
 ~~~~text
 44: PHASE MOSI2_C11B % 2 1 2 !
@@ -734,8 +734,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -745,22 +745,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

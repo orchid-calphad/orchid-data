@@ -36,21 +36,21 @@ _tdb: _tdb:TaO-22Geb.tdb:BCC_A2, tdb:TaO-22Mei-ass.tdb:BCC_A2, tdb:TaO-22Mei-ion
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): BCC_A2, type code %B, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): BCC_A2, type code %B, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 43: PHASE BCC_A2 %B 2 1 3 !
 44: CONST BCC_A2 : TA : O VA : !
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): BCC_A2, type code %B, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): BCC_A2, type code %B, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 1 !
 43: CONST BCC_A2 : TA : O VA : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): BCC_A2, type code %B, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): BCC_A2, type code %B, sha256 `88e6b32a58541759…`
 
 ~~~~text
 48: PHASE BCC_A2 %B 2 1 1 !
@@ -83,21 +83,21 @@ _tdb: _tdb:TaO-22Geb.tdb:FCC_A1, tdb:TaO-22Mei-ass.tdb:FCC_A1, tdb:TaO-22Mei-ion
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): FCC_A1, type code %A, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): FCC_A1, type code %A, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
 39: CONST FCC_A1 : TA : VA : !
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): FCC_A1, type code %A, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): FCC_A1, type code %A, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : TA : VA : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): FCC_A1, type code %A, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): FCC_A1, type code %A, sha256 `88e6b32a58541759…`
 
 ~~~~text
 43: PHASE FCC_A1 %A 2 1 1 !
@@ -126,21 +126,21 @@ _tdb: _tdb:TaO-22Geb.tdb:HCP_A3, tdb:TaO-22Mei-ass.tdb:HCP_A3, tdb:TaO-22Mei-ion
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): HCP_A3, type code %A, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): HCP_A3, type code %A, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 48: PHASE HCP_A3 %A 2 1 0.5 !
 49: CONST HCP_A3 : TA : VA : !
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): HCP_A3, type code %A, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): HCP_A3, type code %A, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : TA : VA : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): HCP_A3, type code %A, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): HCP_A3, type code %A, sha256 `88e6b32a58541759…`
 
 ~~~~text
 53: PHASE HCP_A3 %A 2 1 0.5 !
@@ -168,14 +168,14 @@ _tdb: _tdb:TaO-22Geb.tdb:ION, tdb:TaO-22Mei-ion.tdb:ION
 
 ### TDB models of ION (2): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): ION, type code %, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): ION, type code %, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 33: PHASE ION:Y % 2 1 1 !
 34: CONST ION:Y : TA+2 TA+5 : O-2 VA : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): ION, type code %, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): ION, type code %, sha256 `88e6b32a58541759…`
 
 ~~~~text
 38: PHASE ION:Y % 2 1 1 !
@@ -204,21 +204,21 @@ _tdb: _tdb:TaO-22Geb.tdb:LIQUID, tdb:TaO-22Mei-ass.tdb:LIQUID, tdb:TaO-22Mei-ion
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): LIQUID, type code %, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): LIQUID, type code %, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
 31: CONST LIQUID:L : TA : !
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): LIQUID, type code %, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): LIQUID, type code %, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : O TA TA2O5 : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): LIQUID, type code %, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): LIQUID, type code %, sha256 `88e6b32a58541759…`
 
 ~~~~text
 35: PHASE LIQUID:L % 1 1 !
@@ -250,21 +250,21 @@ _tdb: _tdb:TaO-22Geb.tdb:O2GAS, tdb:TaO-22Mei-ass.tdb:O2GAS, tdb:TaO-22Mei-ion.t
 
 ### TDB models of O2GAS (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): O2GAS, type code %, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): O2GAS, type code %, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 61: PHASE O2GAS % 1 1 !
 62: CONST O2GAS : O2 :!
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): O2GAS, type code %, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): O2GAS, type code %, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 60: PHASE O2GAS % 1 1 !
 61: CONST O2GAS : O2 :!
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): O2GAS, type code %, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): O2GAS, type code %, sha256 `88e6b32a58541759…`
 
 ~~~~text
 66: PHASE O2GAS % 1 1 !
@@ -295,21 +295,21 @@ _tdb: _tdb:TaO-22Geb.tdb:TA2O5_HT, tdb:TaO-22Mei-ass.tdb:TA2O5_HT, tdb:TaO-22Mei
 
 ### TDB models of TA2O5_HT (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): TA2O5_HT, type code %, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): TA2O5_HT, type code %, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 58: PHASE TA2O5_HT % 2 2 5 !
 59: CONST TA2O5_HT : TA : O : !
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): TA2O5_HT, type code %, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): TA2O5_HT, type code %, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 57: PHASE TA2O5_HT % 2 2 5 !
 58: CONST TA2O5_HT : TA : O : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): TA2O5_HT, type code %, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): TA2O5_HT, type code %, sha256 `88e6b32a58541759…`
 
 ~~~~text
 63: PHASE TA2O5_HT % 2 2 5 !
@@ -340,21 +340,21 @@ _tdb: _tdb:TaO-22Geb.tdb:TA2O5_LT, tdb:TaO-22Mei-ass.tdb:TA2O5_LT, tdb:TaO-22Mei
 
 ### TDB models of TA2O5_LT (3): PHASE and CONSTITUENT statements as written
 
-[TaO-22Geb.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Geb.tdb): TA2O5_LT, type code %, sha256 `886665f3a1ed281c…`
+[TaO-22Geb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Geb.tdb): TA2O5_LT, type code %, sha256 `886665f3a1ed281c…`
 
 ~~~~text
 53: PHASE TA2O5_LT % 2 2 5 !
 54: CONST TA2O5_LT : TA : O : !
 ~~~~
 
-[TaO-22Mei-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ass.tdb): TA2O5_LT, type code %, sha256 `50b2e3a96e3d3b0a…`
+[TaO-22Mei-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ass.tdb): TA2O5_LT, type code %, sha256 `50b2e3a96e3d3b0a…`
 
 ~~~~text
 52: PHASE TA2O5_LT % 2 2 5 !
 53: CONST TA2O5_LT : TA : O : !
 ~~~~
 
-[TaO-22Mei-ion.tdb](https://orchid-project.org/data/databases/sgte-binary/TaO-22Mei-ion.tdb): TA2O5_LT, type code %, sha256 `88e6b32a58541759…`
+[TaO-22Mei-ion.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TaO-22Mei-ion.tdb): TA2O5_LT, type code %, sha256 `88e6b32a58541759…`
 
 ~~~~text
 58: PHASE TA2O5_LT % 2 2 5 !
@@ -370,8 +370,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -381,22 +381,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

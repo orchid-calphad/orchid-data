@@ -43,21 +43,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:DIAMOND_A4, tdb:LiSn-06Du.tdb:DIAMOND_A4, tdb:LiSn-
 
 ### TDB models of DIAMOND_A4 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): DIAMOND_A4, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): DIAMOND_A4, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 40: PHASE DIAMOND_A4 % 1 1 !
 41: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): DIAMOND_A4, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): DIAMOND_A4, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): DIAMOND_A4, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): DIAMOND_A4, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 47: PHASE DIAMOND_A4 % 1 1 !
@@ -89,21 +89,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:BCT_A5, tdb:LiSn-06Du.tdb:BCT_A5, tdb:LiSn-14Li.tdb
 
 ### TDB models of BCT_A5 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): BCT_A5, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): BCT_A5, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 45: PHASE BCT_A5 % 1 1 !
 46: CONST BCT_A5 : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): BCT_A5, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): BCT_A5, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 47: PHASE BCT_A5 % 1 1 !
 48: CONST BCT_A5 : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): BCT_A5, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): BCT_A5, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 52: PHASE BCT_A5 % 1 1 !
@@ -138,21 +138,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:BCC_A2, tdb:LiSn-06Du.tdb:BCC_A2, tdb:LiSn-14Li.tdb
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): BCC_A2, type code %B, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): BCC_A2, type code %B, sha256 `71144325a80cb495…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : LI% SN : VA : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): BCC_A2, type code %B, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): BCC_A2, type code %B, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : LI% SN : VA : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): BCC_A2, type code %B, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): BCC_A2, type code %B, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
@@ -186,21 +186,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:FCC_A1, tdb:LiSn-06Du.tdb:FCC_A1, tdb:LiSn-14Li.tdb
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): FCC_A1, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): FCC_A1, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 25: PHASE FCC_A1 % 2 1 1 !
 26: CONST FCC_A1 : LI SN : VA : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): FCC_A1, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): FCC_A1, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 27: PHASE FCC_A1 % 2 1 1 !
 28: CONST FCC_A1 : LI SN : VA : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): FCC_A1, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): FCC_A1, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 32: PHASE FCC_A1 % 2 1 1 !
@@ -230,21 +230,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:HCP_A3, tdb:LiSn-06Du.tdb:HCP_A3, tdb:LiSn-14Li.tdb
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): HCP_A3, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): HCP_A3, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 35: PHASE HCP_A3 % 2 1 0.5 !
 36: CONST HCP_A3 : LI SN : VA: !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): HCP_A3, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): HCP_A3, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 37: PHASE HCP_A3 % 2 1 0.5 !
 38: CONST HCP_A3 : LI SN : VA: !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): HCP_A3, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): HCP_A3, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
@@ -278,21 +278,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LI13SN5, tdb:LiSn-06Du.tdb:LI13SN5, tdb:LiSn-14Li.t
 
 ### TDB models of LI13SN5 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI13SN5, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI13SN5, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 60: PHASE LI13SN5 % 2 13 5 !
 61: CONST LI13SN5 : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI13SN5, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI13SN5, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 67: PHASE LI13SN5 % 2 13 5 !
 68: CONST LI13SN5 : LI : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LI13SN5, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LI13SN5, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 67: PHASE LI13SN5 % 2 13 5 !
@@ -337,7 +337,7 @@ _tdb: _tdb:LiSn-14Li.tdb:LI17SN4
 
 ### TDB models of LI17SN4 (1): PHASE and CONSTITUENT statements as written
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LI17SN4, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LI17SN4, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 57: PHASE LI17SN4 % 2 17 4 !
@@ -371,14 +371,14 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LI22SN5, tdb:LiSn-06Du.tdb:LI22SN5
 
 ### TDB models of LI22SN5 (2): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI22SN5, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI22SN5, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 50: PHASE LI22SN5 % 2 22 5 !
 51: CONST LI22SN5 : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI22SN5, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI22SN5, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 52: PHASE LI22SN5 % 2 22 5 !
@@ -414,21 +414,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LI2SN5, tdb:LiSn-06Du.tdb:LI2SN5, tdb:LiSn-14Li.tdb
 
 ### TDB models of LI2SN5 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI2SN5, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI2SN5, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 81: PHASE LI2SN5 % 2 2 5 !
 82: CONST LI2SN5 : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI2SN5, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI2SN5, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 88: PHASE LI2SN5 % 2 2 5 !
 89: CONST LI2SN5 : LI : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LI2SN5, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LI2SN5, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 88: PHASE LI2SN5 % 2 2 5 !
@@ -468,21 +468,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LI5SN2, tdb:LiSn-06Du.tdb:LI5SN2, tdb:LiSn-14Li.tdb
 
 ### TDB models of LI5SN2 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI5SN2, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI5SN2, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 66: PHASE LI5SN2 % 2 5 2 !
 67: CONST LI5SN2 : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI5SN2, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI5SN2, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 73: PHASE LI5SN2 % 2 5 2 !
 74: CONST LI5SN2 : LI : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LI5SN2, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LI5SN2, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 73: PHASE LI5SN2 % 2 5 2 !
@@ -523,21 +523,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LI7SN2, tdb:LiSn-06Du.tdb:LI7SN2, tdb:LiSn-14Li.tdb
 
 ### TDB models of LI7SN2 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI7SN2, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI7SN2, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 55: PHASE LI7SN2 % 2 7 2 !
 56: CONST LI7SN2 : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI7SN2, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI7SN2, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 57: PHASE LI7SN2 % 2 7 2 !
 58: CONST LI7SN2 : LI% SN : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LI7SN2, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LI7SN2, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 62: PHASE LI7SN2 % 2 7 2 !
@@ -577,21 +577,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LI7SN3, tdb:LiSn-06Du.tdb:LI7SN3, tdb:LiSn-14Li.tdb
 
 ### TDB models of LI7SN3 (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI7SN3, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LI7SN3, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 71: PHASE LI7SN3 % 2 7 3 !
 72: CONST LI7SN3 : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI7SN3, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI7SN3, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 78: PHASE LI7SN3 % 2 7 3 !
 79: CONST LI7SN3 : LI : SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LI7SN3, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LI7SN3, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 78: PHASE LI7SN3 % 2 7 3 !
@@ -634,7 +634,7 @@ _tdb: _tdb:LiSn-06Du.tdb:LI8SN3
 
 ### TDB models of LI8SN3 (1): PHASE and CONSTITUENT statements as written
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LI8SN3, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LI8SN3, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 62: PHASE LI8SN3 % 2 8 3 !
@@ -661,21 +661,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LIQUID, tdb:LiSn-06Du.tdb:LIQUID, tdb:LiSn-14Li.tdb
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LIQUID, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LIQUID, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : LI SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LIQUID, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LIQUID, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : LI SN : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LIQUID, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LIQUID, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
@@ -716,21 +716,21 @@ _tdb: _tdb:LiSn-05Yin-LB.tdb:LISN, tdb:LiSn-06Du.tdb:LISN, tdb:LiSn-14Li.tdb:LIS
 
 ### TDB models of LISN (3): PHASE and CONSTITUENT statements as written
 
-[LiSn-05Yin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-05Yin-LB.tdb): LISN, type code %, sha256 `71144325a80cb495…`
+[LiSn-05Yin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-05Yin-LB.tdb): LISN, type code %, sha256 `71144325a80cb495…`
 
 ~~~~text
 76: PHASE LISN % 2 1 1 !
 77: CONST LISN : LI : SN : !
 ~~~~
 
-[LiSn-06Du.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-06Du.tdb): LISN, type code %, sha256 `917e7098d5e1cf01…`
+[LiSn-06Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-06Du.tdb): LISN, type code %, sha256 `917e7098d5e1cf01…`
 
 ~~~~text
 83: PHASE LISN % 2 1 1 !
 84: CONST LISN : LI : LI SN% : !
 ~~~~
 
-[LiSn-14Li.tdb](https://orchid-project.org/data/databases/sgte-binary/LiSn-14Li.tdb): LISN, type code %, sha256 `d9e6b25b55ac0666…`
+[LiSn-14Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LiSn-14Li.tdb): LISN, type code %, sha256 `d9e6b25b55ac0666…`
 
 ~~~~text
 83: PHASE LISN % 2 1 1 !
@@ -756,8 +756,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -767,22 +767,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

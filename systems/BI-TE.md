@@ -1,10 +1,10 @@
 # Bi–Te system
 
-> Bi–Te system: 92 accepted literature values (invariant reaction 54, phase equilibrium 14, crystal structure 12, formation 12) and 4 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Bi–Te system: 150 accepted literature values (phase transition 58, invariant reaction 54, phase equilibrium 14, crystal structure 12) and 4 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/BI-TE.html · Markdown: https://data.orchid-project.org/systems/BI-TE.md
 
-92 accepted literature values from 2 paper(s) (experimental 68, model 16, unspecified 8); 4 calculated phase diagram(s). 120 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+150 accepted literature values from 2 paper(s) (experimental 126, model 16, unspecified 8); 4 calculated phase diagram(s). 62 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/BI-TE.json) · [CSV](https://data.orchid-project.org/systems/BI-TE.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#BI-TE) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#BI-TE/BiTe-18Gie.json) · [phases (13)](https://data.orchid-project.org/phases/pages/BI-TE.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/BI-TE.html) · [Markdown](https://data.orchid-project.org/systems/BI-TE.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 68 |
+| experimental | 126 |
 | model | 16 |
 | unspecified | 8 |
 
@@ -21,6 +21,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 54 |
+| phase transition | 58 |
 | phase equilibrium | 14 |
 | formation | 12 |
 | crystal structure | 12 |
@@ -149,20 +150,85 @@ Table: Enthalpies of formation, Bi–Te system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Bi2Te | [Bi2Te](https://data.orchid-project.org/compounds/Bi2Te.html) | -14.7 kJ/mol-atom | 298.15 | experimental | -14.943 (mp-aaacrvsf) | -13.097 (oqmd-2168844) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 104; `ORC-J23QWW25N2` |  |
-| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -39.8 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Sidorko 2008_ [doi](https://doi.org/10.1007/s11106-008-9009-3) | Table 3, p. 5, row 110; `ORC-YHSAQCMMJG` |  |
-| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -16.903 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Semenkovich 1972_ [doi](https://doi.org/10.1007/978-1-4684-1686-2_27) | Table 3, p. 5, row 108; `ORC-UXJFB6ZCBM` |  |
+| Bi2Te | [Bi2Te](https://data.orchid-project.org/compounds/Bi2Te.html) | -14.7 kJ/mol-atom | 298.15 | experimental | -14.943 (mp-aaacrvsf) | -13.097 (oqmd-2168844) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 104; `ORC-J23QWW25N2.c75da0` |  |
+| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -39.8 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Sidorko 2008_ [doi](https://doi.org/10.1007/s11106-008-9009-3) | Table 3, p. 5, row 110; `ORC-YHSAQCMMJG.d8db8a` |  |
+| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -16.903 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Semenkovich 1972_ [doi](https://doi.org/10.1007/978-1-4684-1686-2_27) | Table 3, p. 5, row 108; `ORC-UXJFB6ZCBM.e26487` |  |
 | Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -16.82 kJ/mol-atom ± 0.67 | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Vecher 1968_ | Table 3, p. 5, row 109; `ORC-6JWJFOCD7U` |  |
 | Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -16.1 kJ/mol-atom ± 1 | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Boncheva-Mladenova 1972_ [doi](https://doi.org/10.1007/978-1-4684-1686-2_26) | Table 3, p. 5, row 107; `ORC-WXJ6TLFSHD` |  |
-| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -15.84 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 112; `ORC-2RRZ5KKKRM` |  |
-| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -15.7 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Howlett 1964_ | Table 3, p. 5, row 106; `ORC-WIILY7GV7G` |  |
-| Bi4Te3 | [Bi4Te3](https://data.orchid-project.org/compounds/Bi4Te3.html) | -11.717 kJ/mol-atom | 298.15 | experimental | -34.084 (mp-aaaabptt) | -16.486 (oqmd-5865) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 103; `ORC-UDK76LZB4Z.009948` |  |
-| Bi4Te5 |  | -16.578 kJ/mol-atom | 298.15 | experimental |  |  | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 100; `ORC-Y5NKJINWLB` |  |
-| Bi7Te3 |  | -13.54 kJ/mol-atom | 298.15 | experimental |  |  | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 105; `ORC-3LB66OJ4CG` |  |
-| Bi8Te9 | [Bi8Te9](https://data.orchid-project.org/compounds/Bi8Te9.html) | -16.871 kJ/mol-atom | 298.15 | experimental | -41.1 (mp-aaabhacc) | -20.289 (oqmd-90970) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 101; `ORC-2FHRK2RG6F` |  |
-| BiTe | [BiTe](https://data.orchid-project.org/compounds/BiTe.html) | -17 kJ/mol-atom | 298.15 | experimental | -39.379 (mp-aaaabijg) | -19.207 (oqmd-5864) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 102; `ORC-FCIKWEFKSY` |  |
+| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -15.84 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 112; `ORC-2RRZ5KKKRM.b82f8f` |  |
+| Bi2Te3 | [Bi2Te3](https://data.orchid-project.org/compounds/Bi2Te3.html) | -15.7 kJ/mol-atom | 298.15 | experimental | -47.208 (mp-aaaabypm) | -22.887 (oqmd-3206) | [2] Zhou 2024; _cites Howlett 1964_ | Table 3, p. 5, row 106; `ORC-WIILY7GV7G.fdf77a` |  |
+| Bi4Te3 | [Bi4Te3](https://data.orchid-project.org/compounds/Bi4Te3.html) | -11.717 kJ/mol-atom | 298.15 | experimental | -34.084 (mp-aaaabptt) | -16.486 (oqmd-5865) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 103; `ORC-UDK76LZB4Z.4fb286` |  |
+| Bi4Te5 |  | -16.578 kJ/mol-atom | 298.15 | experimental |  |  | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 100; `ORC-Y5NKJINWLB.f2b1b8` |  |
+| Bi7Te3 |  | -13.54 kJ/mol-atom | 298.15 | experimental |  |  | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 105; `ORC-3LB66OJ4CG.3c70ce` |  |
+| Bi8Te9 | [Bi8Te9](https://data.orchid-project.org/compounds/Bi8Te9.html) | -16.871 kJ/mol-atom | 298.15 | experimental | -41.1 (mp-aaabhacc) | -20.289 (oqmd-90970) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 101; `ORC-2FHRK2RG6F.3e3db0` |  |
+| BiTe | [BiTe](https://data.orchid-project.org/compounds/BiTe.html) | -17 kJ/mol-atom | 298.15 | experimental | -39.379 (mp-aaaabijg) | -19.207 (oqmd-5864) | [2] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 102; `ORC-FCIKWEFKSY.927629` |  |
 
 ## Other properties
+
+### Phase transition (58)
+
+Table: Phase transition, Bi–Te system
+
+| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
+|---|---:|---:|---|---|---|---|---|
+| Phase transition | 538.75 K | 538.75 | eutectic: Liquid ↔ (Bi) + Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 110; `ORC-V7PWWAV3WF.ec16a7` |  |
+| Phase transition | 539.35 K | 539.35 | eutectic: Liquid ↔ (Bi) + Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 103; `ORC-Z2WYJL5WQP.198013` |  |
+| Phase transition | 539.45 K | 539.45 | eutectic: Liquid ↔ (Bi) + Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 94; `ORC-3U2JQNGXGG.9f8d32` |  |
+| Phase transition | 539.55 K | 539.55 | eutectic: Liquid ↔ (Bi) + Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 97; `ORC-A4VDH7RQXC.9fb6ae` |  |
+| Phase transition | 540.05 K | 540.05 | eutectic: Liquid ↔ (Bi) + Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 107; `ORC-GVORGTL6ST.28a5c1` |  |
+| Phase transition | 581.05 K | 581.05 | peritectic: Liquid + Bi2Te ↔ Bi7Te3; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 69; `ORC-Z6D6FMR4SQ.3e1e0c` |  |
+| Phase transition | 582.15 K | 582.15 | peritectic: Liquid + Bi2Te ↔ Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 95; `ORC-6WWNZ4EVQG.f3b227` |  |
+| Phase transition | 582.75 K | 582.75 | peritectic: Liquid + Bi2Te ↔ Bi7Te3; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 78; `ORC-FQEWZRTS3Z.882d0f` |  |
+| Phase transition | 587.25 K | 587.25 | peritectic: Liquid + Bi2Te ↔ Bi7Te3; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 86; `ORC-H4PUHMRN6N.ddfb71` |  |
+| Phase transition | 592.25 K | 592.25 | peritectic: Liquid + Bi2Te ↔ Bi7Te3; _alloy: Bi 0.8, Te 0.2_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 108; `ORC-UHPLBQ7XKX.a32636` |  |
+| Phase transition | 688.95 K | 688.95 | eutectic: Liquid ↔ Bi2Te3 + (Te); _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 9; `ORC-YRVFBYLELE.4f3fcf` |  |
+| Phase transition | 689.65 K | 689.65 | eutectic: Liquid ↔ Bi2Te3 + (Te); _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 3; `ORC-SDIPOOEJI3.d0974f` |  |
+| Phase transition | 689.95 K | 689.95 | eutectic: Liquid ↔ Bi2Te3 + (Te); _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 7; `ORC-RBPY3EM6DW.14e45e` |  |
+| Phase transition | 690.15 K | 690.15 | eutectic: Liquid ↔ Bi2Te3 + (Te); _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 1; `ORC-VN3E2BWWNB.ba763e` |  |
+| Phase transition | 696.85 K | 696.85 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 90; `ORC-KOLN3HRVVB.c212e0` |  |
+| Phase transition | 696.95 K | 696.95 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 64; `ORC-NCVLZMUFLS.4c0719` |  |
+| Phase transition | 697.65 K | 697.65 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 61; `ORC-RCLZARPQYF.6535f3` |  |
+| Phase transition | 698.15 K | 698.15 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 82; `ORC-XEPLZFDCJO.172ec6` |  |
+| Phase transition | 698.45 K | 698.45 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 79; `ORC-3RUPJGMU5C.1543e8` |  |
+| Phase transition | 698.55 K | 698.55 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 73; `ORC-E3FDDQ5TNQ.ed44ee` |  |
+| Phase transition | 699.65 K | 699.65 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 46; `ORC-JMQW6D256Z.6e5753` |  |
+| Phase transition | 699.95 K | 699.95 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 55; `ORC-NAQRUYCHQR.bcc8be` |  |
+| Phase transition | 700.05 K | 700.05 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 70; `ORC-XCPOQ37LNV.cf664c` |  |
+| Phase transition | 700.15 K | 700.15 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 43; `ORC-J234NIIJGE.bc806b` |  |
+| Phase transition | 700.15 K | 700.15 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 87; `ORC-NWTJOIPBBE.0ba020` |  |
+| Phase transition | 701.65 K | 701.65 | peritectic: Liquid + BiTe ↔ Bi2Te; _alloy: Bi 0.667, Te 0.333_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 115; `ORC-BCEVMN7VMI.d64f40` |  |
+| Phase transition | 747.55 K | 747.55 | 5; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 88; `ORC-76SMBCEL2V.16e59a` |  |
+| Phase transition | 751.15 K | 751.15 | 5; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 91; `ORC-FS6L4RPZWZ.a5db7f` |  |
+| Phase transition | 756.35 K | 756.35 | 5; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 74; `ORC-4BSH2MBYHE.1bd2b6` |  |
+| Phase transition | 758.05 K | 758.05 | 5; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 71; `ORC-MUSSXHCHU6.7b89a2` |  |
+| Phase transition | 758.15 K | 758.15 | 5; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 83; `ORC-EPEEJJYMUV.bc199d` |  |
+| Phase transition | 758.55 K | 758.55 | 5; _alloy: Bi 0.68, Te 0.32_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 80; `ORC-JKMEB4HLDY.c5a2b3` |  |
+| Phase transition | 759.15 K | 759.15 | 7; _alloy: Bi 0.667, Te 0.333_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 118; `ORC-6FJQSVDD7R.724777` |  |
+| Phase transition | 760.15 K | 760.15 | 7; _alloy: Bi 0.667, Te 0.333_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 116; `ORC-TUA5KX42MU.fb94b7` |  |
+| Phase transition | 793.45 K | 793.45 | 4; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 56; `ORC-5VFYUGO3C2.b2fc00` |  |
+| Phase transition | 793.55 K | 793.55 | 4; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 53; `ORC-QNNRB5RHY7.3720b0` |  |
+| Phase transition | 794.85 K | 794.85 | 4; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 44; `ORC-K2OIC5BG6K.3b7b93` |  |
+| Phase transition | 796.25 K | 796.25 | 4; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 65; `ORC-L2PFHOPTS2.397d14` |  |
+| Phase transition | 797.15 K | 797.15 | 4; _alloy: Bi 0.6, Te 0.4_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 62; `ORC-I2FN6UT7T5.ec3183` |  |
+| Phase transition | 810.35 K | 810.35 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 19; `ORC-6YF2TJVWXY.5f9084` |  |
+| Phase transition | 821.65 K | 821.65 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 38; `ORC-SCB7IX26QA.8be9db` |  |
+| Phase transition | 835.05 K | 835.05 | peritectic: Liquid + Bi2Te3 ↔ BiTe; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 21; `ORC-T4L6G64VPM.c88383` |  |
+| Phase transition | 835.65 K | 835.65 | peritectic: Liquid + Bi2Te3 ↔ BiTe; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 24; `ORC-WJ36AVP5CA.a5bde1` |  |
+| Phase transition | 836.65 K | 836.65 | peritectic: Liquid + Bi2Te3 ↔ BiTe; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 31; `ORC-7RTEZGL5MM.c0c34d` |  |
+| Phase transition | 837.65 K | 837.65 | 1; _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 2; `ORC-IJG4RP6VUH.4bb44e` |  |
+| Phase transition | 837.85 K | 837.85 | 1; _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 4; `ORC-SBZQXUVA2C.166747` |  |
+| Phase transition | 844.95 K | 844.95 | 1; _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 8; `ORC-KLV6SBBY2W.1877ca` |  |
+| Phase transition | 850.45 K | 850.45 | 1; _alloy: Bi 0.3, Te 0.7_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 10; `ORC-HG75QXVHS2.915221` |  |
+| Phase transition | 856.75 K | 856.75 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 22; `ORC-F37QIY2LLT.96f2ab` |  |
+| Phase transition | 857.25 K | 857.25 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 25; `ORC-PN6PX6PSMT.47a161` |  |
+| Phase transition | 858.45 K | 858.45 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 39; `ORC-MATAVH5AL2.4569c1` |  |
+| Phase transition | 858.65 K | 858.65 | congruent_melting: Liquid ↔ Bi2Te3; _alloy: Bi 0.4, Te 0.6_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 16; `ORC-B7Z6ZR2F5F.556a2e` |  |
+| Phase transition | 859.25 K | 859.25 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 29; `ORC-GVEMDA6VBS.ff6dfd` |  |
+| Phase transition | 859.25 K | 859.25 | congruent_melting: Liquid ↔ Bi2Te3; _alloy: Bi 0.4, Te 0.6_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 17; `ORC-OAZMBUXIZJ.4a59a1` |  |
+| Phase transition | 859.35 K | 859.35 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 32; `ORC-AN5ON6BXH2.07e644` |  |
+| Phase transition | 859.35 K | 859.35 | congruent_melting: Liquid ↔ Bi2Te3; _alloy: Bi 0.4, Te 0.6_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 13; `ORC-N274SF4S4O.55a385` |  |
+| Phase transition | 859.95 K | 859.95 | congruent_melting: Liquid ↔ Bi2Te3; _alloy: Bi 0.4, Te 0.6_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 14; `ORC-7BMLC7GN3K.d04eed` |  |
+| Phase transition | 861.95 K | 861.95 | 3; _alloy: Bi 0.45, Te 0.55_ | experimental | [1] Drzewowska 2023 | Table 4, p. 6, row 37; `ORC-4HPRURH25C.8045ee` |  |
 
 ### Phase equilibrium (14)
 
@@ -213,10 +279,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -226,42 +292,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

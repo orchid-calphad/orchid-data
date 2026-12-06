@@ -14,22 +14,22 @@ Table: Enthalpy of formation of ZrO2 reported in the literature (16)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -1100.92 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | experimental |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Huber 1964_ [doi](https://doi.org/10.1021/j100792a052) | Table 3, p. 6, row 3; `ORC-O2N4Y6PU3L` |  |
-| -1100.8 kJ/mol (basis unstated) | ZrO2 | 298.15 | experimental | Combustion calorimetry | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Huber 1964_ | Table 2, p. 3, row 2; `ORC-HYAEJ3WDYQ` |  |
-| -1100.6 kJ/mol (basis unstated) | ZrO2 | 298.15 | experimental | Combustion calorimetry | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Kornilov 1967_ | Table 2, p. 3, row 3; `ORC-SNG6VNMBGO` |  |
-| -1100.56 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | experimental |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Kornilov 1967_ | Table 3, p. 6, row 4; `ORC-BCTQCRDUEV` |  |
-| -1094.1 kJ/mol (basis unstated) | ZrO2 | 298.15 | experimental | Combustion calorimetry | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Humphrey 1954_ | Table 2, p. 3, row 1; `ORC-4I4UZK2EY5` |  |
-| -366 kJ/mol-atom | ZrO2 | 298.15 | experimental |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [3] Arroyave 2002 | Table 2, p. 17, row 2; `ORC-T64EA4SVSN` |  |
-| -1101 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Liang 2001_ | Table 2, p. 3, row 6; `ORC-VKOW7JMG67` |  |
-| -1100.97 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.fbb5b1` |  |
-| -1100.7 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004 | Table 2, p. 3, row 7; `ORC-TVSCV5S6Q3` |  |
-| -1100.69 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.222153` |  |
-| -1100.6 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Ackermann 1975_ | Table 2, p. 3, row 4; `ORC-UIQ7XPTRO2` |  |
-| -1100.57 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.d74e97` |  |
-| -1100.31 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.3afd39` |  |
-| -1097.46 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Chase 1985_ | Table 2, p. 3, row 5; `ORC-KUB2D3A4PC` |  |
-| -573 kJ/mol-atom | ZrO2 |  | model | Electronegativities | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [3] Arroyave 2002 | Table 2, p. 17, row 1; `ORC-UT4GG4A3ZU` |  |
-| -1100.57 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | unspecified |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.b1fdcc` |  |
+| -1100.92 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | experimental |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Huber 1964_ [doi](https://doi.org/10.1021/j100792a052) | Table 3, p. 6, row 3; `ORC-O2N4Y6PU3L.6be270` |  |
+| -1100.8 kJ/mol (basis unstated) | ZrO2 | 298.15 | experimental | Combustion calorimetry | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Huber 1964_ | Table 2, p. 3, row 2; `ORC-HYAEJ3WDYQ.72aca8` |  |
+| -1100.6 kJ/mol (basis unstated) | ZrO2 | 298.15 | experimental | Combustion calorimetry | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Kornilov 1967_ | Table 2, p. 3, row 3; `ORC-SNG6VNMBGO.e2e6af` |  |
+| -1100.56 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | experimental |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Kornilov 1967_ | Table 3, p. 6, row 4; `ORC-BCTQCRDUEV.e49e27` |  |
+| -1094.1 kJ/mol (basis unstated) | ZrO2 | 298.15 | experimental | Combustion calorimetry | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Humphrey 1954_ | Table 2, p. 3, row 1; `ORC-4I4UZK2EY5.da0bf4` |  |
+| -366 kJ/mol-atom | ZrO2 | 298.15 | experimental |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [3] Arroyave 2002 | Table 2, p. 17, row 2; `ORC-T64EA4SVSN.3774de` |  |
+| -1101 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Liang 2001_ | Table 2, p. 3, row 6; `ORC-VKOW7JMG67.61de57` |  |
+| -1100.97 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.1768d1` |  |
+| -1100.7 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004 | Table 2, p. 3, row 7; `ORC-TVSCV5S6Q3.e3baf0` |  |
+| -1100.69 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.2848a6` |  |
+| -1100.6 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Ackermann 1975_ | Table 2, p. 3, row 4; `ORC-UIQ7XPTRO2.bc95af` |  |
+| -1100.57 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.17517c` |  |
+| -1100.31 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | model |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.e092be` |  |
+| -1097.46 kJ/mol (basis unstated) | ZrO2 | 298.15 | model | Assessed | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [2] CHEN 2004; _cites Chase 1985_ | Table 2, p. 3, row 5; `ORC-KUB2D3A4PC.75d500` |  |
+| -573 kJ/mol-atom | ZrO2 |  | model | Electronegativities | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [3] Arroyave 2002 | Table 2, p. 17, row 1; `ORC-UT4GG4A3ZU.48906b` |  |
+| -1100.57 kJ/mol (basis unstated) | monoclinic ZrO2 | 298.15 | unspecified |  | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.340e08` |  |
 
 ### Uncertainty budget
 
@@ -77,9 +77,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -89,33 +89,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

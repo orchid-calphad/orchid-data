@@ -42,14 +42,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:DIAMOND_A4, tdb:GeMn-15Ber.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): DIAMOND_A4, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): DIAMOND_A4, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 58: PHASE DIAMOND_A4 % 1 1 !
 59: CONST DIAMOND_A4 : GE : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): DIAMOND_A4, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): DIAMOND_A4, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 56: PHASE DIAMOND_A4 % 1 1 !
@@ -80,14 +80,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:BCC_A2, tdb:GeMn-15Ber.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): BCC_A2, type code %B, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): BCC_A2, type code %B, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 48: PHASE BCC_A2 %B 2 1 3 !
 49: CONST BCC_A2 : GE MN : VA : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): BCC_A2, type code %B, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): BCC_A2, type code %B, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
@@ -116,14 +116,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:CBCC_A12, tdb:GeMn-15Ber.tdb:CBCC_A12
 
 ### TDB models of CBCC_A12 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): CBCC_A12, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): CBCC_A12, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 63: PHASE CBCC_A12 % 2 1 1 !
 64: CONST CBCC_A12 : MN : VA : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): CBCC_A12, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): CBCC_A12, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 61: PHASE CBCC_A12 % 2 1 1 !
@@ -151,14 +151,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:CUB_A13, tdb:GeMn-15Ber.tdb:CUB_A13
 
 ### TDB models of CUB_A13 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): CUB_A13, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): CUB_A13, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 68: PHASE CUB_A13 % 2 1 1 !
 69: CONST CUB_A13 : GE MN% : VA : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): CUB_A13, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): CUB_A13, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 66: PHASE CUB_A13 % 2 1 1 !
@@ -187,14 +187,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:FCC_A1, tdb:GeMn-15Ber.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): FCC_A1, type code %A, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): FCC_A1, type code %A, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 43: PHASE FCC_A1 %A 2 1 1 !
 44: CONST FCC_A1 : GE MN : VA : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): FCC_A1, type code %A, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): FCC_A1, type code %A, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 41: PHASE FCC_A1 %A 2 1 1 !
@@ -225,14 +225,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GE2MN5_HT, tdb:GeMn-15Ber.tdb:GE2MN5_HT
 
 ### TDB models of GE2MN5_HT (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GE2MN5_HT, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GE2MN5_HT, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 93: PHASE GE2MN5_HT % 2 5 2 !
 94: CONST GE2MN5_HT : GE MN% : GE% MN : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GE2MN5_HT, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GE2MN5_HT, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 91: PHASE GE2MN5_HT % 2 5 2 !
@@ -266,14 +266,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GE2MN5_LT, tdb:GeMn-15Ber.tdb:GE2MN5_LT
 
 ### TDB models of GE2MN5_LT (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GE2MN5_LT, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GE2MN5_LT, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 88: PHASE GE2MN5_LT % 2 5 2 !
 89: CONST GE2MN5_LT : MN : GE : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GE2MN5_LT, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GE2MN5_LT, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 86: PHASE GE2MN5_LT % 2 5 2 !
@@ -303,14 +303,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GE3MN5_D88, tdb:GeMn-15Ber.tdb:GE3MN5_D88
 
 ### TDB models of GE3MN5_D88 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GE3MN5_D88, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GE3MN5_D88, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 78: PHASE GE3MN5_D88 % 2 5 3 !
 79: CONST GE3MN5_D88 : MN : GE : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GE3MN5_D88, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GE3MN5_D88, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 76: PHASE GE3MN5_D88 % 2 5 3 !
@@ -342,14 +342,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GE8MN11, tdb:GeMn-15Ber.tdb:GE8MN11
 
 ### TDB models of GE8MN11 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GE8MN11, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GE8MN11, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 73: PHASE GE8MN11 % 2 11 8 !
 74: CONST GE8MN11 : MN : GE : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GE8MN11, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GE8MN11, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 71: PHASE GE8MN11 % 2 11 8 !
@@ -382,14 +382,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GEMN2_B82, tdb:GeMn-15Ber.tdb:GEMN2_B82
 
 ### TDB models of GEMN2_B82 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GEMN2_B82, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GEMN2_B82, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 83: PHASE GEMN2_B82 % 2 2 1 !
 84: CONST GEMN2_B82 : GE MN% : GE% MN : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GEMN2_B82, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GEMN2_B82, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 81: PHASE GEMN2_B82 % 2 2 1 !
@@ -420,14 +420,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GEMN3_D019, tdb:GeMn-15Ber.tdb:GEMN3_D019
 
 ### TDB models of GEMN3_D019 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GEMN3_D019, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GEMN3_D019, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 104: PHASE GEMN3_D019 % 2 3 1 !
 105: CONST GEMN3_D019 : MN : GE% MN : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GEMN3_D019, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GEMN3_D019, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 102: PHASE GEMN3_D019 % 2 3 1 !
@@ -465,14 +465,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:GEMN3_D022, tdb:GeMn-15Ber.tdb:GEMN3_D022
 
 ### TDB models of GEMN3_D022 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): GEMN3_D022, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): GEMN3_D022, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 99: PHASE GEMN3_D022 % 2 3 1 !
 100: CONST GEMN3_D022 : MN : GE : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): GEMN3_D022, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): GEMN3_D022, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 97: PHASE GEMN3_D022 % 2 3 1 !
@@ -500,14 +500,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:HCP_A3, tdb:GeMn-15Ber.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): HCP_A3, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): HCP_A3, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 53: PHASE HCP_A3 % 2 1 0.5 !
 54: CONST HCP_A3 : GE MN : VA : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): HCP_A3, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): HCP_A3, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 51: PHASE HCP_A3 % 2 1 0.5 !
@@ -536,14 +536,14 @@ _tdb: _tdb:GeMn-14Ber.tdb:LIQUID, tdb:GeMn-15Ber.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[GeMn-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-14Ber.tdb): LIQUID, type code %, sha256 `4243bd74c559c91e…`
+[GeMn-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-14Ber.tdb): LIQUID, type code %, sha256 `4243bd74c559c91e…`
 
 ~~~~text
 38: PHASE LIQUID:L % 1 1 !
 39: CONST LIQUID:L : GE GE3MN5_F MN : !
 ~~~~
 
-[GeMn-15Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMn-15Ber.tdb): LIQUID, type code %, sha256 `da527b95e844a2c0…`
+[GeMn-15Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMn-15Ber.tdb): LIQUID, type code %, sha256 `da527b95e844a2c0…`
 
 ~~~~text
 36: PHASE LIQUID:L % 1 1 !
@@ -563,8 +563,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -574,22 +574,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

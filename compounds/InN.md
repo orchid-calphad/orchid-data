@@ -14,7 +14,7 @@ Table: Enthalpy of formation of InN reported in the literature (17)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -143.5 per formula unit | InN | 298.15 | experimental | Decomposition of InN (+In) powders, high pressure autoclave-derived from P(T) curve slope | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites MacChesney 1970_ | Table III, p. 10, row 2; `ORC-5ZZPDB3WXP` |  |
+| -143.5 per formula unit | InN | 298.15 | experimental | Decomposition of InN (+In) powders, high pressure autoclave-derived from P(T) curve slope | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites MacChesney 1970_ | Table III, p. 10, row 2; `ORC-5ZZPDB3WXP.1be6b0` |  |
 | -136.4 per formula unit ± 19 | InN | 298.15 | experimental | Mass-spectrometer, Knudsen cell, derived from P(T) curve slope | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1973_ | Table III, p. 10, row 5; `ORC-K2CR4AML5C` |  |
 | -132.6 per formula unit ± 6 | InN | 298.15 | experimental | Mass-spectrometer, Knudsen cell, derived from P(T) curve slope | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1971_ | Table III, p. 10, row 4; `ORC-KG247AZFLI` |  |
 | -131.4 per formula unit ± 7 | InN | 298.15 | experimental | Mass-spectrometer static, derived from P(T) curve slope | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Jones 1987_ | Table III, p. 10, row 7; `ORC-JPAAK7XKGA` |  |
@@ -22,15 +22,15 @@ Table: Enthalpy of formation of InN reported in the literature (17)
 | -113 per formula unit ± 42 | InN | 298.15 | experimental | Mass-spectrometer, static, derived from P(T) curve slope | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1971_ | Table III, p. 10, row 3; `ORC-YPILMCKBB5` |  |
 | -28.6 per formula unit ± 9.2 | InN | 298.15 | experimental | Oxidative drop solution calorimetry at 975 K | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Ranade 2001_ | Table III, p. 10, row 8; `ORC-N4XTQZIX2C` |  |
 | -19.2 per formula unit ± 2 | InN | 298.15 | experimental | Combustion of InN in a bomb-calorimeter (b) | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Hahn 1940_ | Table III, p. 10, row 10; `ORC-FXZ7TGT3UG` |  |
-| -96.5 per formula unit | InN | 298.15 | model | Calculated from S°298(InN) and T^LSG = 773 K at 1 bar, first choice | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002 | Table III, p. 10, row 11; `ORC-B6ADNN3GTU` |  |
-| -96.5 kJ/mol (basis unstated) | InN | 298.15 | model |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.1ee054` |  |
-| -28.6 kJ/mol (basis unstated) | InN | 298.15 | model |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.6e34c4` |  |
-| -133.1 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1973_ | Table AI, p. 18, row 42; `ORC-R7FZQR2TXE` |  |
-| -129.3 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.21e423` |  |
-| -128.1 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Jones 1987_ | Table AI, p. 18, row 44; `ORC-UFKYGNYLFG` |  |
-| -124.3 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Gordienko 1977_ | Table AI, p. 18, row 43; `ORC-MAVHC4CD3V` |  |
-| -109.7 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.7e4e05` |  |
-| -19.2 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Hahn 1940_ | Table AI, p. 18, row 40; `ORC-OWH4QAWTAQ` |  |
+| -96.5 per formula unit | InN | 298.15 | model | Calculated from S°298(InN) and T^LSG = 773 K at 1 bar, first choice | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002 | Table III, p. 10, row 11; `ORC-B6ADNN3GTU.ed4061` |  |
+| -96.5 kJ/mol (basis unstated) | InN | 298.15 | model |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.6c2d53` |  |
+| -28.6 kJ/mol (basis unstated) | InN | 298.15 | model |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.8d6dc4` |  |
+| -133.1 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1973_ | Table AI, p. 18, row 42; `ORC-R7FZQR2TXE.1fca61` |  |
+| -129.3 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.c15810` |  |
+| -128.1 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Jones 1987_ | Table AI, p. 18, row 44; `ORC-UFKYGNYLFG.9cd13e` |  |
+| -124.3 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Gordienko 1977_ | Table AI, p. 18, row 43; `ORC-MAVHC4CD3V.f5686c` |  |
+| -109.7 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.918f08` |  |
+| -19.2 kJ/mol (basis unstated) | InN | 298.15 | unspecified |  | [In–N](https://data.orchid-project.org/systems/IN-N.html) | [1] Onderka 2002; _cites Hahn 1940_ | Table AI, p. 18, row 40; `ORC-OWH4QAWTAQ.afa317` |  |
 
 ### Uncertainty budget
 
@@ -64,9 +64,9 @@ Table: Uncertainty budget of the literature values of InN
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -76,33 +76,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -55,23 +55,23 @@ Table: Enthalpies of formation, Ni–Pt system (17)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni3Pt–L12 | [Ni3Pt](https://data.orchid-project.org/compounds/Ni3Pt.html) | -10.9 kJ/mol-atom | 0 | model | -6.691 (mp-aaaaasyg) | -7.337 (oqmd-19455) | [1] Lu 2009 | Table 1, p. 3, row 12; `ORC-2F23673K6C` |  |
-| Ni3Pt–L12 |  | -8.75 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Ruban 1995_ [doi](https://doi.org/10.1103/physrevb.51.12958) | Table 1, p. 3, row 5; `ORC-33PBBL25JY` |  |
-| Ni3Pt–L12 |  | -8.27 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Amador 1993_ [doi](https://doi.org/10.1103/physrevb.47.15276) | Table 1, p. 3, row 1; `ORC-PJMT3DXI32` |  |
-| Ni3Pt–L12 |  | -6.57 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 8; `ORC-X7RIOHTHF6` |  |
-| NiPt | [NiPt](https://data.orchid-project.org/compounds/NiPt.html) | -9.27 kJ/mol-atom | 298.15 | experimental | -9.177 (mp-aaaaabkj) | -9.756 (oqmd-17788) | [2] Kim 2011; _cites Walker 1970_ [doi](https://doi.org/10.1016/0001-6160%2870%2990156-2) | Table 4, p. 4, row 13; `ORC-QHCJDNTPZ4` |  |
-| NiPt |  | -8.98 kJ/mol-atom | 0 | DFT |  |  | [2] Kim 2011; _cites Lu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.06.002) | Table 4, p. 4, row 12; `ORC-TJTQXRTTEQ` |  |
-| NiPt3–L12 |  | -11.98 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Ruban 1995_ [doi](https://doi.org/10.1103/physrevb.51.12958) | Table 1, p. 3, row 7; `ORC-GATTDLS2KR` |  |
-| NiPt3–L12 |  | -8.4 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Amador 1993_ [doi](https://doi.org/10.1103/physrevb.47.15276) | Table 1, p. 3, row 3; `ORC-JGV54NYGX5` |  |
-| NiPt3–L12 | [NiPt3](https://data.orchid-project.org/compounds/NiPt3.html) | -8.3 kJ/mol-atom | 0 | model | -6.12 (mp-aaacpmpx) | -6.845 (oqmd-347552) | [1] Lu 2009 | Table 1, p. 3, row 14; `ORC-TTC6P3CHHO` |  |
-| NiPt3–L12 |  | -6.31 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 10; `ORC-YPLN6GXWBG` |  |
-| NiPt–L10 | [NiPt](https://data.orchid-project.org/compounds/NiPt.html) | -13.5 kJ/mol-atom | 0 | model | -9.177 (mp-aaaaabkj) | -9.756 (oqmd-17788) | [1] Lu 2009 | Table 1, p. 3, row 13; `ORC-PHHTK7642F` |  |
-| NiPt–L10 |  | -11.76 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Ruban 1995_ [doi](https://doi.org/10.1103/physrevb.51.12958) | Table 1, p. 3, row 6; `ORC-GHAU4UCNYB` |  |
-| NiPt–L10 |  | -11.42 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Amador 1993_ [doi](https://doi.org/10.1103/physrevb.47.15276) | Table 1, p. 3, row 2; `ORC-5HFJNYGJHS` |  |
-| NiPt–L10 | [NiPt](https://data.orchid-project.org/compounds/NiPt.html) | -9.27 kJ/mol-atom | 298.15 | experimental | -9.177 (mp-aaaaabkj) | -9.756 (oqmd-17788) | [1] Lu 2009; _cites Hultgren 1973_ | Table 1, p. 3, row 15; `ORC-EZRR4E25UL` |  |
-| NiPt–L10 |  | -9.23 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Lu 1993_ [doi](https://doi.org/10.1209/0295-5075/21/2/017) | Table 1, p. 3, row 4; `ORC-EN3DMN46TV` |  |
-| NiPt–L10 |  | -8.98 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 11; `ORC-EH5UTTYPNO` |  |
-| NiPt–L10 |  | -7.64 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 9; `ORC-EY6RZ5VUHV` |  |
+| Ni3Pt–L12 | [Ni3Pt](https://data.orchid-project.org/compounds/Ni3Pt.html) | -10.9 kJ/mol-atom | 0 | model | -6.691 (mp-aaaaasyg) | -7.337 (oqmd-19455) | [1] Lu 2009 | Table 1, p. 3, row 12; `ORC-2F23673K6C.80c9de` |  |
+| Ni3Pt–L12 |  | -8.75 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Ruban 1995_ [doi](https://doi.org/10.1103/physrevb.51.12958) | Table 1, p. 3, row 5; `ORC-33PBBL25JY.a2e2bd` |  |
+| Ni3Pt–L12 |  | -8.27 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Amador 1993_ [doi](https://doi.org/10.1103/physrevb.47.15276) | Table 1, p. 3, row 1; `ORC-PJMT3DXI32.c5aa69` |  |
+| Ni3Pt–L12 |  | -6.57 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 8; `ORC-X7RIOHTHF6.528dba` |  |
+| NiPt | [NiPt](https://data.orchid-project.org/compounds/NiPt.html) | -9.27 kJ/mol-atom | 298.15 | experimental | -9.177 (mp-aaaaabkj) | -9.756 (oqmd-17788) | [2] Kim 2011; _cites Walker 1970_ [doi](https://doi.org/10.1016/0001-6160%2870%2990156-2) | Table 4, p. 4, row 13; `ORC-QHCJDNTPZ4.957d9d` |  |
+| NiPt |  | -8.98 kJ/mol-atom | 0 | DFT |  |  | [2] Kim 2011; _cites Lu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.06.002) | Table 4, p. 4, row 12; `ORC-TJTQXRTTEQ.cb2de6` |  |
+| NiPt3–L12 |  | -11.98 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Ruban 1995_ [doi](https://doi.org/10.1103/physrevb.51.12958) | Table 1, p. 3, row 7; `ORC-GATTDLS2KR.f1fb1d` |  |
+| NiPt3–L12 |  | -8.4 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Amador 1993_ [doi](https://doi.org/10.1103/physrevb.47.15276) | Table 1, p. 3, row 3; `ORC-JGV54NYGX5.b49fd7` |  |
+| NiPt3–L12 | [NiPt3](https://data.orchid-project.org/compounds/NiPt3.html) | -8.3 kJ/mol-atom | 0 | model | -6.12 (mp-aaacpmpx) | -6.845 (oqmd-347552) | [1] Lu 2009 | Table 1, p. 3, row 14; `ORC-TTC6P3CHHO.ca1faa` |  |
+| NiPt3–L12 |  | -6.31 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 10; `ORC-YPLN6GXWBG.8945be` |  |
+| NiPt–L10 | [NiPt](https://data.orchid-project.org/compounds/NiPt.html) | -13.5 kJ/mol-atom | 0 | model | -9.177 (mp-aaaaabkj) | -9.756 (oqmd-17788) | [1] Lu 2009 | Table 1, p. 3, row 13; `ORC-PHHTK7642F.b65b7e` |  |
+| NiPt–L10 |  | -11.76 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Ruban 1995_ [doi](https://doi.org/10.1103/physrevb.51.12958) | Table 1, p. 3, row 6; `ORC-GHAU4UCNYB.830ffc` |  |
+| NiPt–L10 |  | -11.42 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Amador 1993_ [doi](https://doi.org/10.1103/physrevb.47.15276) | Table 1, p. 3, row 2; `ORC-5HFJNYGJHS.ce169b` |  |
+| NiPt–L10 | [NiPt](https://data.orchid-project.org/compounds/NiPt.html) | -9.27 kJ/mol-atom | 298.15 | experimental | -9.177 (mp-aaaaabkj) | -9.756 (oqmd-17788) | [1] Lu 2009; _cites Hultgren 1973_ | Table 1, p. 3, row 15; `ORC-EZRR4E25UL.f78341` |  |
+| NiPt–L10 |  | -9.23 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009; _cites Lu 1993_ [doi](https://doi.org/10.1209/0295-5075/21/2/017) | Table 1, p. 3, row 4; `ORC-EN3DMN46TV.b0427d` |  |
+| NiPt–L10 |  | -8.98 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 11; `ORC-EH5UTTYPNO.31a8f6` |  |
+| NiPt–L10 |  | -7.64 kJ/mol-atom | 0 | DFT |  |  | [1] Lu 2009 | Table 1, p. 3, row 9; `ORC-EY6RZ5VUHV.7773a3` |  |
 
 ## Other properties
 
@@ -81,7 +81,7 @@ Table: Mixing / partial, Ni–Pt system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | -7.643 kJ/mol-atom | 300 | Ni3Pt; _alloy: Pt 0.25_ | model | [2] Kim 2011; _cites Lu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.06.002) | Table 4, p. 4, row 14; `ORC-JOO4OJA5QY` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -7.643 kJ/mol-atom | 300 | Ni3Pt; _alloy: Pt 0.25_ | model | [2] Kim 2011; _cites Lu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.06.002) | Table 4, p. 4, row 14; `ORC-JOO4OJA5QY.66c5d6` |  |
 
 ### Crystal structure (6)
 
@@ -89,12 +89,12 @@ Table: Crystal structure, Ni–Pt system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 3.659 Å |  | Ni3Pt; _alloy: Pt 0.25_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 1; `ORC-PXT3VQMXPM.13c23b` |  |
-| Lattice a; _printed: a_ | 3.844 Å |  | NiPt; _alloy: Pt 0.5_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 1; `ORC-PXT3VQMXPM.8d4aa5` |  |
-| Lattice a; _printed: a_ | 3.873 Å |  | NiPt; _alloy: Pt 0.5_ | experimental | [2] Kim 2011; _cites Esch 1944_ | Table 4, p. 4, row 2; `ORC-UQOKJ4NKDP` |  |
-| Lattice a; _printed: a_ | 3.88 Å |  | NiPt3; _alloy: Pt 0.75_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 1; `ORC-PXT3VQMXPM.602221` |  |
-| Lattice c; _printed: c_ | 3.589 Å |  | NiPt; _alloy: Pt 0.5_ | experimental | [2] Kim 2011; _cites Esch 1944_ | Table 4, p. 4, row 4; `ORC-X4VNVF4ENN` |  |
-| Lattice c; _printed: c_ | 3.625 Å |  | NiPt; _alloy: Pt 0.5_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 3; `ORC-ZBEUROCPAF` |  |
+| Lattice a; _printed: a_ | 3.659 Å |  | Ni3Pt; _alloy: Pt 0.25_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 1; `ORC-PXT3VQMXPM.9c5ea6` |  |
+| Lattice a; _printed: a_ | 3.844 Å |  | NiPt; _alloy: Pt 0.5_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 1; `ORC-PXT3VQMXPM.571c3f` |  |
+| Lattice a; _printed: a_ | 3.873 Å |  | NiPt; _alloy: Pt 0.5_ | experimental | [2] Kim 2011; _cites Esch 1944_ | Table 4, p. 4, row 2; `ORC-UQOKJ4NKDP.856a80` |  |
+| Lattice a; _printed: a_ | 3.88 Å |  | NiPt3; _alloy: Pt 0.75_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 1; `ORC-PXT3VQMXPM.a2acae` |  |
+| Lattice c; _printed: c_ | 3.589 Å |  | NiPt; _alloy: Pt 0.5_ | experimental | [2] Kim 2011; _cites Esch 1944_ | Table 4, p. 4, row 4; `ORC-X4VNVF4ENN.decf84` |  |
+| Lattice c; _printed: c_ | 3.625 Å |  | NiPt; _alloy: Pt 0.5_ | DFT | [2] Kim 2011 | Table 4, p. 4, row 3; `ORC-ZBEUROCPAF.35aa9c` |  |
 
 ## Sources
 
@@ -105,10 +105,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -118,42 +118,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

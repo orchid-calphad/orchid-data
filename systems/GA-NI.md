@@ -73,25 +73,25 @@ Table: Enthalpies of formation, Ga–Ni system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni2Ga3 | [Ga3Ni2](https://data.orchid-project.org/compounds/Ga3Ni2.html) | -45 kJ/mol-atom | 300 | experimental | -39.404 (mp-aaaaaqwj) | -40.189 (oqmd-17266) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 16; `ORC-F6QKGZRYPB` |  |
-| Ni2Ga3 | [Ga3Ni2](https://data.orchid-project.org/compounds/Ga3Ni2.html) | -33.6 kJ/mol-atom | 298.15 | model | -39.404 (mp-aaaaaqwj) | -40.189 (oqmd-17266) | [1] Gröbner 1999 | Table 1, p. 2, row 17; `ORC-3HRKB6SD7R` |  |
-| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -33 kJ/mol-atom | 1223 | experimental | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999; _cites Katayama 1973_ | Table 1, p. 2, row 4; `ORC-SW34UFETZQ` |  |
-| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -28 kJ/mol-atom | 298.15 | experimental | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999; _cites Predel 1999_ | Table 1, p. 2, row 3; `ORC-VSLUDSN6JL` |  |
-| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -27.8 kJ/mol-atom | 298.15 | model | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999 | Table 1, p. 2, row 2; `ORC-V72IXPFZYK` |  |
-| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -23 kJ/mol-atom | 300 | experimental | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 1; `ORC-AGP63TC3LM` |  |
-| Ni3Ga2 | [Ga2Ni3](https://data.orchid-project.org/compounds/Ga2Ni3.html) | -37.2 kJ/mol-atom | 298.15 | model |  | -35.157 (oqmd-1797427) | [1] Gröbner 1999 | Table 1, p. 2, row 8; `ORC-CPZCUB2R2A` |  |
-| Ni3Ga2 | [Ga2Ni3](https://data.orchid-project.org/compounds/Ga2Ni3.html) | -36 kJ/mol-atom | 300 | experimental |  | -35.157 (oqmd-1797427) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 7; `ORC-L2N3QXBNAM` |  |
-| Ni3Ga4 | [Ga4Ni3](https://data.orchid-project.org/compounds/Ga4Ni3.html) | -35.7 kJ/mol-atom | 298.15 | model | -38.198 (mp-aaaabtjb) | -38.855 (oqmd-89566) | [1] Gröbner 1999 | Table 1, p. 2, row 15; `ORC-2HC3U2F2YE` |  |
-| Ni3Ga4 | [Ga4Ni3](https://data.orchid-project.org/compounds/Ga4Ni3.html) | -35 kJ/mol-atom | 298.15 | model | -38.198 (mp-aaaabtjb) | -38.855 (oqmd-89566) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 14; `ORC-D73G345DE7` |  |
-| Ni5Ga3 | [Ga3Ni5](https://data.orchid-project.org/compounds/Ga3Ni5.html) | -36 kJ/mol-atom | 298.15 | model | -36.245 (mp-aaaaaqwk) | -37.1 (oqmd-30307) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 5; `ORC-OM7JLWPSDW` |  |
-| Ni5Ga3 | [Ga3Ni5](https://data.orchid-project.org/compounds/Ga3Ni5.html) | -35.5 kJ/mol-atom | 298.15 | model | -36.245 (mp-aaaaaqwk) | -37.1 (oqmd-30307) | [1] Gröbner 1999 | Table 1, p. 2, row 6; `ORC-JWP7BEPXOV` |  |
-| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -47 kJ/mol-atom | 298.15 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Predel 1999_ | Table 1, p. 2, row 11; `ORC-7BKEKNDJQD` |  |
-| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -43 kJ/mol-atom | 1223 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Katayama 1973_ | Table 1, p. 2, row 13; `ORC-33XZBZUJTG` |  |
-| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -43 kJ/mol-atom | 1023 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Jacobi 1971_ | Table 1, p. 2, row 12; `ORC-SQFIP7VXA6` |  |
-| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -38.5 kJ/mol-atom | 298.15 | model | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999 | Table 1, p. 2, row 10; `ORC-UN5IWLYI6H` |  |
-| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -38 kJ/mol-atom | 300 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 9; `ORC-3QYB57JR5A` |  |
-| NiGa4 | [Ga4Ni](https://data.orchid-project.org/compounds/Ga4Ni.html) | -34 kJ/mol-atom | 300 | experimental |  | -11.867 (oqmd-1339826) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 18; `ORC-JOCATUI5ZB` |  |
-| NiGa4 | [Ga4Ni](https://data.orchid-project.org/compounds/Ga4Ni.html) | -24.3 kJ/mol-atom | 298.15 | model |  | -11.867 (oqmd-1339826) | [1] Gröbner 1999 | Table 1, p. 2, row 19; `ORC-NA4OJFIQEP` |  |
+| Ni2Ga3 | [Ga3Ni2](https://data.orchid-project.org/compounds/Ga3Ni2.html) | -45 kJ/mol-atom | 300 | experimental | -39.404 (mp-aaaaaqwj) | -40.189 (oqmd-17266) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 16; `ORC-F6QKGZRYPB.b4b33c` |  |
+| Ni2Ga3 | [Ga3Ni2](https://data.orchid-project.org/compounds/Ga3Ni2.html) | -33.6 kJ/mol-atom | 298.15 | model | -39.404 (mp-aaaaaqwj) | -40.189 (oqmd-17266) | [1] Gröbner 1999 | Table 1, p. 2, row 17; `ORC-3HRKB6SD7R.bdd925` |  |
+| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -33 kJ/mol-atom | 1223 | experimental | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999; _cites Katayama 1973_ | Table 1, p. 2, row 4; `ORC-SW34UFETZQ.91c20a` |  |
+| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -28 kJ/mol-atom | 298.15 | experimental | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999; _cites Predel 1999_ | Table 1, p. 2, row 3; `ORC-VSLUDSN6JL.ef87ae` |  |
+| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -27.8 kJ/mol-atom | 298.15 | model | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999 | Table 1, p. 2, row 2; `ORC-V72IXPFZYK.e045ed` |  |
+| Ni3Ga | [GaNi3](https://data.orchid-project.org/compounds/GaNi3.html) | -23 kJ/mol-atom | 300 | experimental | -28.068 (mp-aaaaabfj) | -28.704 (oqmd-30308) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 1; `ORC-AGP63TC3LM.627e8a` |  |
+| Ni3Ga2 | [Ga2Ni3](https://data.orchid-project.org/compounds/Ga2Ni3.html) | -37.2 kJ/mol-atom | 298.15 | model |  | -35.157 (oqmd-1797427) | [1] Gröbner 1999 | Table 1, p. 2, row 8; `ORC-CPZCUB2R2A.adc0ad` |  |
+| Ni3Ga2 | [Ga2Ni3](https://data.orchid-project.org/compounds/Ga2Ni3.html) | -36 kJ/mol-atom | 300 | experimental |  | -35.157 (oqmd-1797427) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 7; `ORC-L2N3QXBNAM.c8cb60` |  |
+| Ni3Ga4 | [Ga4Ni3](https://data.orchid-project.org/compounds/Ga4Ni3.html) | -35.7 kJ/mol-atom | 298.15 | model | -38.198 (mp-aaaabtjb) | -38.855 (oqmd-89566) | [1] Gröbner 1999 | Table 1, p. 2, row 15; `ORC-2HC3U2F2YE.f1a15e` |  |
+| Ni3Ga4 | [Ga4Ni3](https://data.orchid-project.org/compounds/Ga4Ni3.html) | -35 kJ/mol-atom | 298.15 | model | -38.198 (mp-aaaabtjb) | -38.855 (oqmd-89566) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 14; `ORC-D73G345DE7.a89baf` |  |
+| Ni5Ga3 | [Ga3Ni5](https://data.orchid-project.org/compounds/Ga3Ni5.html) | -36 kJ/mol-atom | 298.15 | model | -36.245 (mp-aaaaaqwk) | -37.1 (oqmd-30307) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 5; `ORC-OM7JLWPSDW.659910` |  |
+| Ni5Ga3 | [Ga3Ni5](https://data.orchid-project.org/compounds/Ga3Ni5.html) | -35.5 kJ/mol-atom | 298.15 | model | -36.245 (mp-aaaaaqwk) | -37.1 (oqmd-30307) | [1] Gröbner 1999 | Table 1, p. 2, row 6; `ORC-JWP7BEPXOV.05f894` |  |
+| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -47 kJ/mol-atom | 298.15 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Predel 1999_ | Table 1, p. 2, row 11; `ORC-7BKEKNDJQD.d26934` |  |
+| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -43 kJ/mol-atom | 1223 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Katayama 1973_ | Table 1, p. 2, row 13; `ORC-33XZBZUJTG.50f056` |  |
+| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -43 kJ/mol-atom | 1023 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Jacobi 1971_ | Table 1, p. 2, row 12; `ORC-SQFIP7VXA6.d24ed7` |  |
+| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -38.5 kJ/mol-atom | 298.15 | model | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999 | Table 1, p. 2, row 10; `ORC-UN5IWLYI6H.70027f` |  |
+| NiGa | [GaNi](https://data.orchid-project.org/compounds/GaNi.html) | -38 kJ/mol-atom | 300 | experimental | -35.224 (mp-aaaaacwr) | -39.78 (oqmd-1370618) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 9; `ORC-3QYB57JR5A.7a0070` |  |
+| NiGa4 | [Ga4Ni](https://data.orchid-project.org/compounds/Ga4Ni.html) | -34 kJ/mol-atom | 300 | experimental |  | -11.867 (oqmd-1339826) | [1] Gröbner 1999; _cites Martosudirjo 1976_ [doi](https://doi.org/10.1016/0040-6031%2876%2985025-3) | Table 1, p. 2, row 18; `ORC-JOCATUI5ZB.7bc998` |  |
+| NiGa4 | [Ga4Ni](https://data.orchid-project.org/compounds/Ga4Ni.html) | -24.3 kJ/mol-atom | 298.15 | model |  | -11.867 (oqmd-1339826) | [1] Gröbner 1999 | Table 1, p. 2, row 19; `ORC-NA4OJFIQEP.32bb5c` |  |
 
 ## Sources
 
@@ -101,10 +101,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -114,42 +114,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

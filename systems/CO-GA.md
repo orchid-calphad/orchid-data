@@ -88,20 +88,20 @@ Table: Enthalpies of formation, Co–Ga system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -41 kJ/mol-atom | 298.15 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Predel 1975_ [doi](https://doi.org/10.1016/0040-6031%2875%2985065-9) | Table 1, p. 2, row 20; `ORC-2AHUOI7AKC` |  |
-| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -38 kJ/mol-atom | 1173 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Mikula 1987_ | Table 1, p. 2, row 24; `ORC-YJ23MHTUH6` |  |
-| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -36 kJ/mol-atom | 1173 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Katayama 1975_ [doi](https://doi.org/10.2320/matertrans1960.16.423) | Table 1, p. 2, row 23; `ORC-AUMME4732X` |  |
-| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -35.5 kJ/mol-atom | 298.15 | model | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999 | Table 1, p. 2, row 21; `ORC-C7ADQXQDBL` |  |
-| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -32 kJ/mol-atom | 1100 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Th 1982_ | Table 1, p. 2, row 22; `ORC-ER6MJZFTIS` |  |
-| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -45 kJ/mol-atom | 298.15 | experimental | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [3] Gröbner 1999; _cites Predel 1975_ [doi](https://doi.org/10.1016/0040-6031%2875%2985065-9) | Table 1, p. 2, row 25; `ORC-WAGYNIIZWW` |  |
-| CoGa3 |  | -32.4 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 8; `ORC-WE7SUXU7JE` |  |
-| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -29 kJ/mol-atom | 298.15 | model | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [3] Gröbner 1999 | Table 1, p. 2, row 26; `ORC-H3FQUU327A` |  |
-| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -29 kJ/mol-atom | 1100 | experimental | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [3] Gröbner 1999; _cites Th 1982_ | Table 1, p. 2, row 27; `ORC-OHFIJB3CH6` |  |
-| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -28.666 kJ/mol-atom | 298.15 | model | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [1] Chari 2010 | Table 2, p. 4, row 9; `ORC-72ITFH677T` |  |
-| CoGa3 |  | -25.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 7; `ORC-ZGNWM54HDH` |  |
-| β (Ga:Co) |  | -39.4 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 2; `ORC-77VTAHJPPR` |  |
-| β (Ga:Co) |  | -37.833 kJ/mol-atom | 298.15 | model |  |  | [1] Chari 2010 | Table 2, p. 4, row 3; `ORC-OWSFSGWWJC` |  |
-| β (Ga:Co) |  | -26.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 1; `ORC-FED66KUIGQ` |  |
+| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -41 kJ/mol-atom | 298.15 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Predel 1975_ [doi](https://doi.org/10.1016/0040-6031%2875%2985065-9) | Table 1, p. 2, row 20; `ORC-2AHUOI7AKC.558ab1` |  |
+| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -38 kJ/mol-atom | 1173 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Mikula 1987_ | Table 1, p. 2, row 24; `ORC-YJ23MHTUH6.563c28` |  |
+| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -36 kJ/mol-atom | 1173 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Katayama 1975_ [doi](https://doi.org/10.2320/matertrans1960.16.423) | Table 1, p. 2, row 23; `ORC-AUMME4732X.f8304a` |  |
+| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -35.5 kJ/mol-atom | 298.15 | model | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999 | Table 1, p. 2, row 21; `ORC-C7ADQXQDBL.9ccc4b` |  |
+| CoGa | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | -32 kJ/mol-atom | 1100 | experimental | -27.209 (mp-aaaaabrd) | -27.73 (oqmd-88346) | [3] Gröbner 1999; _cites Th 1982_ | Table 1, p. 2, row 22; `ORC-ER6MJZFTIS.c1d0db` |  |
+| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -45 kJ/mol-atom | 298.15 | experimental | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [3] Gröbner 1999; _cites Predel 1975_ [doi](https://doi.org/10.1016/0040-6031%2875%2985065-9) | Table 1, p. 2, row 25; `ORC-WAGYNIIZWW.49d485` |  |
+| CoGa3 |  | -32.4 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 8; `ORC-WE7SUXU7JE.81809a` |  |
+| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -29 kJ/mol-atom | 298.15 | model | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [3] Gröbner 1999 | Table 1, p. 2, row 26; `ORC-H3FQUU327A.9a2866` |  |
+| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -29 kJ/mol-atom | 1100 | experimental | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [3] Gröbner 1999; _cites Th 1982_ | Table 1, p. 2, row 27; `ORC-OHFIJB3CH6.06b32a` |  |
+| CoGa3 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | -28.666 kJ/mol-atom | 298.15 | model | -25.895 (mp-aaaabekt) | -25.771 (oqmd-29254) | [1] Chari 2010 | Table 2, p. 4, row 9; `ORC-72ITFH677T.9f10bf` |  |
+| CoGa3 |  | -25.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 7; `ORC-ZGNWM54HDH.56606f` |  |
+| β (Ga:Co) |  | -39.4 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 2; `ORC-77VTAHJPPR.114f50` |  |
+| β (Ga:Co) |  | -37.833 kJ/mol-atom | 298.15 | model |  |  | [1] Chari 2010 | Table 2, p. 4, row 3; `ORC-OWSFSGWWJC.b5b9c1` |  |
+| β (Ga:Co) |  | -26.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 1; `ORC-FED66KUIGQ.da7e8e` |  |
 
 ## Other properties
 
@@ -131,10 +131,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -144,42 +144,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

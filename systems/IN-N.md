@@ -50,23 +50,23 @@ Table: Enthalpies of formation, In–N system (17)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| InN |  | -143.5 per formula unit | 298.15 | experimental |  |  | [1] Onderka 2002; _cites MacChesney 1970_ | Table III, p. 10, row 2; `ORC-5ZZPDB3WXP` |  |
+| InN |  | -143.5 per formula unit | 298.15 | experimental |  |  | [1] Onderka 2002; _cites MacChesney 1970_ | Table III, p. 10, row 2; `ORC-5ZZPDB3WXP.1be6b0` |  |
 | InN |  | -136.4 per formula unit ± 19 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Vorobev 1973_ | Table III, p. 10, row 5; `ORC-K2CR4AML5C` |  |
-| InN |  | -133.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Vorobev 1973_ | Table AI, p. 18, row 42; `ORC-R7FZQR2TXE` |  |
+| InN |  | -133.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Vorobev 1973_ | Table AI, p. 18, row 42; `ORC-R7FZQR2TXE.1fca61` |  |
 | InN |  | -132.6 per formula unit ± 6 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Vorobev 1971_ | Table III, p. 10, row 4; `ORC-KG247AZFLI` |  |
 | InN |  | -131.4 per formula unit ± 7 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Jones 1987_ | Table III, p. 10, row 7; `ORC-JPAAK7XKGA` |  |
-| InN |  | -129.3 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.21e423` |  |
-| InN |  | -128.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Jones 1987_ | Table AI, p. 18, row 44; `ORC-UFKYGNYLFG` |  |
+| InN |  | -129.3 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.c15810` |  |
+| InN |  | -128.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Jones 1987_ | Table AI, p. 18, row 44; `ORC-UFKYGNYLFG.9cd13e` |  |
 | InN |  | -127.6 per formula unit ± 3 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Gordienko 1977_ | Table III, p. 10, row 6; `ORC-K6P6OQMYWH` |  |
-| InN |  | -124.3 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Gordienko 1977_ | Table AI, p. 18, row 43; `ORC-MAVHC4CD3V` |  |
+| InN |  | -124.3 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Gordienko 1977_ | Table AI, p. 18, row 43; `ORC-MAVHC4CD3V.f5686c` |  |
 | InN |  | -113 per formula unit ± 42 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Vorobev 1971_ | Table III, p. 10, row 3; `ORC-YPILMCKBB5` |  |
-| InN |  | -109.7 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.7e4e05` |  |
-| InN |  | -96.5 per formula unit | 298.15 | model |  |  | [1] Onderka 2002 | Table III, p. 10, row 11; `ORC-B6ADNN3GTU` |  |
-| InN |  | -96.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.1ee054` |  |
+| InN |  | -109.7 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Vorobev 1971_ | Table AI, p. 18, row 41; `ORC-AH33WT326L.918f08` |  |
+| InN |  | -96.5 per formula unit | 298.15 | model |  |  | [1] Onderka 2002 | Table III, p. 10, row 11; `ORC-B6ADNN3GTU.ed4061` |  |
+| InN |  | -96.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.6c2d53` |  |
 | InN |  | -28.6 per formula unit ± 9.2 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Ranade 2001_ | Table III, p. 10, row 8; `ORC-N4XTQZIX2C` |  |
-| InN |  | -28.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.6e34c4` |  |
+| InN |  | -28.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.8d6dc4` |  |
 | InN |  | -19.2 per formula unit ± 2 | 298.15 | experimental |  |  | [1] Onderka 2002; _cites Hahn 1940_ | Table III, p. 10, row 10; `ORC-FXZ7TGT3UG` |  |
-| InN |  | -19.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Hahn 1940_ | Table AI, p. 18, row 40; `ORC-OWH4QAWTAQ` |  |
+| InN |  | -19.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Hahn 1940_ | Table AI, p. 18, row 40; `ORC-OWH4QAWTAQ.afa317` |  |
 
 ## Other properties
 
@@ -96,17 +96,17 @@ Table: Heat capacity / entropy / enthalpy, In–N system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°298_ | 43.5 J/mol-formula K | 298.15 | InN | unspecified | [1] Onderka 2002; _cites Kubaschewski 1993_ | Table AI, p. 18, row 45; `ORC-BJLFPJ6KS7` |  |
-| Entropy; _printed: ΔmS_ | 60.2 J/mol-formula K | 298.15 | InN | model | [1] Onderka 2002; _cites Jones 1984_ | Table AI, p. 18, row 36; `ORC-I6XTVMEJDL` |  |
-| Entropy; _printed: ΔmS_ | 59 J/mol-formula K | 298.15 | InN | model | [1] Onderka 2002; _cites Jones 1984_ | Table AI, p. 18, row 35; `ORC-M5IMCTZMIJ` |  |
-| Entropy; _printed: S°298_ | 31.6 J/mol-formula K | 298.15 | InN | model | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.159449` |  |
-| Entropy; _printed: ΔmS_ | 42.6 J/mol-formula K | 831 | InN | unspecified | [1] Onderka 2002; _cites Van 1973_ | Table AI, p. 18, row 31; `ORC-XWQKUVQLKS` |  |
-| Entropy; _printed: ΔmS_ | 65 J/mol-formula K | 1714 | InN | model | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.4ba778` |  |
-| Heat capacity; _printed: Cp_ | 38.65 J/mol-formula K | 293 | InN | experimental | [1] Onderka 2002; _cites Krukowski 1999_ | p. 8; `ORC-AXP6OUA6CQ` | “calorimetry (DSC) on crystallites 10-50 ␮m in size in the temperature range 153-293 K as given in Fig. 9 from the tabulated data of Ref. 25, where Cp (293 K) ⳱ 38.65 J/ mol-formula K is reported.” |
-| Heat capacity; _printed: Cp,298_ | 45.14 J/mol (basis unstated)/K | 298.15 | InN | unspecified | [1] Onderka 2002; _cites Marina 1971_ | Table AI, p. 18, row 37; `ORC-ISOLZ6MPY4` |  |
-| Heat capacity; _printed: Cp,298_ | 41.52 J/mol (basis unstated)/K | 298.15 | InN | model | [1] Onderka 2002; _cites Landolt-Boernstein 1982_ | Table AI, p. 18, row 38; `ORC-TF3YPZYSUB` |  |
-| Heat capacity; _printed: Cp,298_ | 39.8 J/mol (basis unstated)/K | 298.15 | InN | unspecified | [1] Onderka 2002; _cites Krukowski 1998_ | Table AI, p. 18, row 39; `ORC-WHOQPRO5B4` |  |
-| Heat capacity; _printed: Cp,298_ | 39.1 J/mol (basis unstated)/K | 298.15 | InN | model | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.d8da6f` |  |
+| Entropy; _printed: S°298_ | 43.5 J/mol-formula K | 298.15 | InN | unspecified | [1] Onderka 2002; _cites Kubaschewski 1993_ | Table AI, p. 18, row 45; `ORC-BJLFPJ6KS7.32e717` |  |
+| Entropy; _printed: ΔmS_ | 60.2 J/mol-formula K | 298.15 | InN | model | [1] Onderka 2002; _cites Jones 1984_ | Table AI, p. 18, row 36; `ORC-I6XTVMEJDL.3fcd3e` |  |
+| Entropy; _printed: ΔmS_ | 59 J/mol-formula K | 298.15 | InN | model | [1] Onderka 2002; _cites Jones 1984_ | Table AI, p. 18, row 35; `ORC-M5IMCTZMIJ.6f61e6` |  |
+| Entropy; _printed: S°298_ | 31.6 J/mol-formula K | 298.15 | InN | model | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.75b826` |  |
+| Entropy; _printed: ΔmS_ | 42.6 J/mol-formula K | 831 | InN | unspecified | [1] Onderka 2002; _cites Van 1973_ | Table AI, p. 18, row 31; `ORC-XWQKUVQLKS.821031` |  |
+| Entropy; _printed: ΔmS_ | 65 J/mol-formula K | 1714 | InN | model | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.1b0ef1` |  |
+| Heat capacity; _printed: Cp_ | 38.65 J/mol-formula K | 293 | InN | experimental | [1] Onderka 2002; _cites Krukowski 1999_ | p. 8; `ORC-AXP6OUA6CQ.083ea1` | “calorimetry (DSC) on crystallites 10-50 ␮m in size in the temperature range 153-293 K as given in Fig. 9 from the tabulated data of Ref. 25, where Cp (293 K) ⳱ 38.65 J/ mol-formula K is reported.” |
+| Heat capacity; _printed: Cp,298_ | 45.14 J/mol (basis unstated)/K | 298.15 | InN | unspecified | [1] Onderka 2002; _cites Marina 1971_ | Table AI, p. 18, row 37; `ORC-ISOLZ6MPY4.0acccb` |  |
+| Heat capacity; _printed: Cp,298_ | 41.52 J/mol (basis unstated)/K | 298.15 | InN | model | [1] Onderka 2002; _cites Landolt-Boernstein 1982_ | Table AI, p. 18, row 38; `ORC-TF3YPZYSUB.3168de` |  |
+| Heat capacity; _printed: Cp,298_ | 39.8 J/mol (basis unstated)/K | 298.15 | InN | unspecified | [1] Onderka 2002; _cites Krukowski 1998_ | Table AI, p. 18, row 39; `ORC-WHOQPRO5B4.0794cc` |  |
+| Heat capacity; _printed: Cp,298_ | 39.1 J/mol (basis unstated)/K | 298.15 | InN | model | [1] Onderka 2002 | Table AI, p. 18, row 34; `ORC-XNU2NBVYIG.4f8fba` |  |
 
 ## Sources
 
@@ -116,10 +116,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -129,42 +129,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

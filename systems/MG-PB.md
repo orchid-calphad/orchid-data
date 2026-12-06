@@ -107,26 +107,26 @@ Table: Enthalpies of formation, Mg–Pb system (20)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mg2Pb |  | -11.6747 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites JARVIS_ | Table 3, p. 4, row 13; `ORC-BWSJBFCMPP.02d7e8` |  |
-| Mg2Pb |  | -11.674 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites JARVIS_ | Table 3, p. 4, row 13; `ORC-BWSJBFCMPP.a54de9` |  |
-| Mg2Pb |  | -6.13647 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Automatic_ | Table 3, p. 4, row 15; `ORC-ZUMCL4UJPS.5bc953` |  |
-| Mg2Pb |  | -6.136 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Automatic_ | Table 3, p. 4, row 15; `ORC-ZUMCL4UJPS.990fb4` |  |
-| Mg2Pb |  | -6.07858 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites The_ | Table 3, p. 4, row 14; `ORC-3UZCHZNEXO.d73652` |  |
-| Mg2Pb |  | -6.078 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites The_ | Table 3, p. 4, row 14; `ORC-3UZCHZNEXO.73fa6b` |  |
-| Mg2Pb |  | -5.978 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021 | Table 3, p. 4, row 6; `ORC-MEFBATBWAD.aa99c6` |  |
-| Mg2Pb |  | -5.97244 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021 | Table 3, p. 4, row 6; `ORC-MEFBATBWAD.d41c01` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.9 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites at 943 K_ | Table 3, p. 4, row 11; `ORC-XSC6EPABZQ.4d8b85` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.89525 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites at 943 K_ | Table 3, p. 4, row 11; `ORC-XSC6EPABZQ.56a13f` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.855 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 9; `ORC-6NMZMDWEIZ.6c25ee` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.855 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Seith 1937_ | Table 3, p. 4, row 7; `ORC-BRBEV2CMMI.7deb20` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.84701 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 9; `ORC-6NMZMDWEIZ.e16ce5` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.84701 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Seith 1937_ | Table 3, p. 4, row 7; `ORC-BRBEV2CMMI.f3b1dd` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.533 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 10; `ORC-UN5ZR3DH4R.a5aded` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.52861 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 10; `ORC-UN5ZR3DH4R.9ee812` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.5 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Grethe 1959_ | Table 3, p. 4, row 8; `ORC-VASZEU4BTD.47e16d` |  |
-| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.49966 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Grethe 1959_ | Table 3, p. 4, row 8; `ORC-VASZEU4BTD.11e7a0` |  |
-| Mg2Pb |  | -4.24535 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 12; `ORC-52NEUIMXXM.75397e` |  |
-| Mg2Pb |  | -4.245 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 12; `ORC-52NEUIMXXM.67b2a3` |  |
+| Mg2Pb |  | -11.6747 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites JARVIS_ | Table 3, p. 4, row 13; `ORC-BWSJBFCMPP.43eca3` |  |
+| Mg2Pb |  | -11.674 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites JARVIS_ | Table 3, p. 4, row 13; `ORC-BWSJBFCMPP.8feca8` |  |
+| Mg2Pb |  | -6.13647 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Automatic_ | Table 3, p. 4, row 15; `ORC-ZUMCL4UJPS.fa6e37` |  |
+| Mg2Pb |  | -6.136 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Automatic_ | Table 3, p. 4, row 15; `ORC-ZUMCL4UJPS.ece138` |  |
+| Mg2Pb |  | -6.07858 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites The_ | Table 3, p. 4, row 14; `ORC-3UZCHZNEXO.627420` |  |
+| Mg2Pb |  | -6.078 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites The_ | Table 3, p. 4, row 14; `ORC-3UZCHZNEXO.a2751e` |  |
+| Mg2Pb |  | -5.978 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021 | Table 3, p. 4, row 6; `ORC-MEFBATBWAD.95dbb1` |  |
+| Mg2Pb |  | -5.97244 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021 | Table 3, p. 4, row 6; `ORC-MEFBATBWAD.f1d024` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.9 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites at 943 K_ | Table 3, p. 4, row 11; `ORC-XSC6EPABZQ.b0cdf7` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.89525 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites at 943 K_ | Table 3, p. 4, row 11; `ORC-XSC6EPABZQ.aa0bb2` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.855 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 9; `ORC-6NMZMDWEIZ.1220df` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.855 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Seith 1937_ | Table 3, p. 4, row 7; `ORC-BRBEV2CMMI.3d4ae5` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.84701 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 9; `ORC-6NMZMDWEIZ.6c779b` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.84701 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Seith 1937_ | Table 3, p. 4, row 7; `ORC-BRBEV2CMMI.d5bc23` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.533 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 10; `ORC-UN5ZR3DH4R.5f0d6e` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.52861 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Dobovisek 1965_ | Table 3, p. 4, row 10; `ORC-UN5ZR3DH4R.5bd6b7` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.5 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Grethe 1959_ | Table 3, p. 4, row 8; `ORC-VASZEU4BTD.9f3905` |  |
+| Mg2Pb | [Mg2Pb](https://data.orchid-project.org/compounds/Mg2Pb.html) | -5.49966 kJ/mol-atom |  | experimental | -5.451 (mp-aaaaberc) | -6.083 (oqmd-17637) | [2] Dębski 2021; _cites Grethe 1959_ | Table 3, p. 4, row 8; `ORC-VASZEU4BTD.b6d935` |  |
+| Mg2Pb |  | -4.24535 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 12; `ORC-52NEUIMXXM.9b18dd` |  |
+| Mg2Pb |  | -4.245 kJ/mol-atom | 0 | DFT |  |  | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 12; `ORC-52NEUIMXXM.dad9cd` |  |
 
 ## Other properties
 
@@ -153,23 +153,23 @@ Table: Mixing / partial, Mg–Pb system
 | Enthalpy of mixing; _printed: ΔmixH_ | -9.067 kJ/mol (basis unstated) ± 0.21 | 1014 | liquid; _alloy: Mg 0.6402, Pb 0.3598_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 17; `ORC-VYTHIIEOPM.7bdb1d` |  |
 | Enthalpy of mixing; _printed: ΔmixH_ | -6.286 kJ/mol (basis unstated) ± 0.176 | 1014 | liquid; _alloy: Mg 0.3782, Pb 0.6218_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 6; `ORC-X5BGTTDP4L.2e3645` |  |
 | Enthalpy of mixing; _printed: ΔmixH_ | -8.227 kJ/mol (basis unstated) ± 0.118 | 1014 | liquid; _alloy: Mg 0.4889, Pb 0.5111_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 14; `ORC-XJ5Z2S7VFT.209463` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -17.354 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.25, Pb 0.75_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 10; `ORC-7X6VMMQSK3.b4685c` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -16.764 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.139, Pb 0.861_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 9; `ORC-E7JBGPMQHL.e6c628` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -15.8 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.5, Pb 0.5_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 3; `ORC-GDBEZR33OB.553c2a` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -14.465 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.6117, Pb 0.3883_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 1; `ORC-VU3QP4GPMX.ccb85b` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -5.97 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.75, Pb 0.25_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 2; `ORC-WKFJYYJU7Q.59cd84` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -16.06 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.289, Pb 0.711_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 5; `ORC-33DIP27NAD.c2b049` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -12.845 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.5497, Pb 0.4503_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 15; `ORC-3XWCWW3WMQ.94f6c9` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -16.299 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.1765, Pb 0.8235_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 11; `ORC-5R73BHJRWY.fe9455` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -18.18 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.4066, Pb 0.5934_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 13; `ORC-73FBSRMRIP.e58f6e` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -13.273 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.5, Pb 0.5_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 8; `ORC-CUNDFVQZJ3.0df8d5` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -16.59 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.3047, Pb 0.6953_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 12; `ORC-KCJWD4UQMA.946ad2` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -16.74 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.1666, Pb 0.8334_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 4; `ORC-P7I44EJCPF.7fdcf2` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -10.765 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.5983, Pb 0.4017_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 16; `ORC-RNJLGLJCUB.1b2bbe` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -15.168 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.4479, Pb 0.5521_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 7; `ORC-SLGZC4OML5.538180` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -9.718 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.6402, Pb 0.3598_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 17; `ORC-VYTHIIEOPM.1012bb` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -17.077 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.3782, Pb 0.6218_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 6; `ORC-X5BGTTDP4L.d596fb` |  |
-| Partial enthalpy; _printed: Δ¯HMg_ | -16.212 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.4889, Pb 0.5111_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 14; `ORC-XJ5Z2S7VFT.8825d4` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -17.354 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.25, Pb 0.75_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 10; `ORC-7X6VMMQSK3.9e578e` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -16.764 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.139, Pb 0.861_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 9; `ORC-E7JBGPMQHL.e78a25` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -15.8 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.5, Pb 0.5_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 3; `ORC-GDBEZR33OB.738fe4` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -14.465 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.6117, Pb 0.3883_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 1; `ORC-VU3QP4GPMX.f01ae9` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -5.97 kJ/mol (basis unstated) | 1012 | liquid; _alloy: Mg 0.75, Pb 0.25_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 2; `ORC-WKFJYYJU7Q.4b38d4` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -16.06 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.289, Pb 0.711_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 5; `ORC-33DIP27NAD.c9cc41` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -12.845 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.5497, Pb 0.4503_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 15; `ORC-3XWCWW3WMQ.37703c` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -16.299 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.1765, Pb 0.8235_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 11; `ORC-5R73BHJRWY.75d47e` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -18.18 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.4066, Pb 0.5934_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 13; `ORC-73FBSRMRIP.40d28b` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -13.273 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.5, Pb 0.5_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 8; `ORC-CUNDFVQZJ3.7697dd` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -16.59 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.3047, Pb 0.6953_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 12; `ORC-KCJWD4UQMA.b11beb` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -16.74 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.1666, Pb 0.8334_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 4; `ORC-P7I44EJCPF.78f6c1` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -10.765 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.5983, Pb 0.4017_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 16; `ORC-RNJLGLJCUB.bb7f83` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -15.168 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.4479, Pb 0.5521_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 7; `ORC-SLGZC4OML5.5eb816` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -9.718 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.6402, Pb 0.3598_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 17; `ORC-VYTHIIEOPM.86ab25` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -17.077 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.3782, Pb 0.6218_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 6; `ORC-X5BGTTDP4L.f2629d` |  |
+| Partial enthalpy; _printed: Δ¯HMg_ | -16.212 kJ/mol (basis unstated) | 1014 | liquid; _alloy: Mg 0.4889, Pb 0.5111_ | experimental | [2] Dębski 2021 | Table 2, p. 4, row 14; `ORC-XJ5Z2S7VFT.227c83` |  |
 
 ### Crystal structure (15)
 
@@ -177,21 +177,21 @@ Table: Crystal structure, Mg–Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: Lattice constant a_ | 3.209 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Straumanis 1949_ [doi](https://doi.org/10.1063/1.1698520) | Table 3, p. 4, row 4; `ORC-AQVO6P7PTL.0e504f` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.203 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 5; `ORC-SNDMUSDOAW.555948` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.206 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 1; `ORC-TGN6DZ5YR2.cbdfe8` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.203 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 2; `ORC-ZOIMCFNLRR.462d57` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.234 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Schimmel 2005_ [doi](https://doi.org/10.1021/ja051508a) | Table 3, p. 4, row 3; `ORC-ZPGQXFVIX5.e8e68f` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.833 unknown | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 16; `ORC-34CC5XCNAS` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.891 Å | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 12; `ORC-4AE7VZK4II` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.818 unknown | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites Fassler 1999_ | Table 3, p. 4, row 17; `ORC-E54UXRW2L2` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.881 unknown | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 6; `ORC-QCKLP7LRNS` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.851 Å | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites JARVIS_ | Table 3, p. 4, row 13; `ORC-VHQZIOYJHZ` |  |
-| Lattice c; _printed: Lattice constant c_ | 5.21 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Straumanis 1949_ [doi](https://doi.org/10.1063/1.1698520) | Table 3, p. 4, row 4; `ORC-AQVO6P7PTL.0dcbb6` |  |
-| Lattice c; _printed: Lattice constant c_ | 5.201 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 5; `ORC-SNDMUSDOAW.be823b` |  |
-| Lattice c; _printed: Lattice constant c_ | 5.133 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 1; `ORC-TGN6DZ5YR2.cb0753` |  |
-| Lattice c; _printed: Lattice constant c_ | 5.127 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 2; `ORC-ZOIMCFNLRR.73b9c6` |  |
-| Lattice c; _printed: Lattice constant c_ | 5.252 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Schimmel 2005_ [doi](https://doi.org/10.1021/ja051508a) | Table 3, p. 4, row 3; `ORC-ZPGQXFVIX5.561382` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.209 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Straumanis 1949_ [doi](https://doi.org/10.1063/1.1698520) | Table 3, p. 4, row 4; `ORC-AQVO6P7PTL.7fac9b` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.203 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 5; `ORC-SNDMUSDOAW.cf7483` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.206 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 1; `ORC-TGN6DZ5YR2.a88cf9` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.203 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 2; `ORC-ZOIMCFNLRR.d2ac18` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.234 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Schimmel 2005_ [doi](https://doi.org/10.1021/ja051508a) | Table 3, p. 4, row 3; `ORC-ZPGQXFVIX5.9a3762` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.833 unknown | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 16; `ORC-34CC5XCNAS.627e47` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.891 Å | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 12; `ORC-4AE7VZK4II.7c846a` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.818 unknown | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites Fassler 1999_ | Table 3, p. 4, row 17; `ORC-E54UXRW2L2.ebee18` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.881 unknown | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 6; `ORC-QCKLP7LRNS.1a6c26` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.851 Å | 0 | Mg2Pb; _alloy: Pb 0.333333_ | DFT | [2] Dębski 2021; _cites JARVIS_ | Table 3, p. 4, row 13; `ORC-VHQZIOYJHZ.dbac0e` |  |
+| Lattice c; _printed: Lattice constant c_ | 5.21 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Straumanis 1949_ [doi](https://doi.org/10.1063/1.1698520) | Table 3, p. 4, row 4; `ORC-AQVO6P7PTL.bc96d6` |  |
+| Lattice c; _printed: Lattice constant c_ | 5.201 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 5; `ORC-SNDMUSDOAW.e391a1` |  |
+| Lattice c; _printed: Lattice constant c_ | 5.133 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 1; `ORC-TGN6DZ5YR2.d30218` |  |
+| Lattice c; _printed: Lattice constant c_ | 5.127 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 2; `ORC-ZOIMCFNLRR.e7572f` |  |
+| Lattice c; _printed: Lattice constant c_ | 5.252 unknown | 0 | HCP_A3 (Mg); _alloy: Pb 0_ | DFT | [2] Dębski 2021; _cites Schimmel 2005_ [doi](https://doi.org/10.1021/ja051508a) | Table 3, p. 4, row 3; `ORC-ZPGQXFVIX5.8bf833` |  |
 
 ## Sources
 
@@ -202,10 +202,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -215,42 +215,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

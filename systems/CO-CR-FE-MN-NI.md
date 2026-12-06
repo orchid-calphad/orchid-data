@@ -28,28 +28,28 @@ Table: Mixing / partial, Co–Cr–Fe–Mn–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -12.497 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 18; `ORC-2FS2FFV7Q6.625f99` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -7.801 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 18; `ORC-2FS2FFV7Q6.6718e2` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -4.376 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 15; `ORC-AKLUNAFE6J.10672a` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -5.308 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 15; `ORC-AKLUNAFE6J.c3496f` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -9.484 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 11; `ORC-DBZTUME7S6.a33bd2` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -6.706 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 11; `ORC-DBZTUME7S6.d35ddd` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -4.729 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 12; `ORC-IGSRNZSPVW.bbdf89` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -4.227 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 12; `ORC-IGSRNZSPVW.f53ab1` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -7.403 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 26; `ORC-K722RDFEGC.238475` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -5.506 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 26; `ORC-K722RDFEGC.3c456c` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -3.982 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 19; `ORC-K7XCDYYIYS.53de01` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -7.043 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 19; `ORC-K7XCDYYIYS.5bf47f` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -9.275 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 17; `ORC-Q4GSQ3WSU7.de7eb9` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -7.372 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 17; `ORC-Q4GSQ3WSU7.e3c4ac` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -2.69 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 20; `ORC-S3X5IWWKBU.054f60` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -4.163 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 20; `ORC-S3X5IWWKBU.817ffe` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | 0.798 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 16; `ORC-TH36GVLNV5.a62a81` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | 3.331 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 16; `ORC-TH36GVLNV5.c7810d` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -1.45 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 14; `ORC-XQLVJXIIZL.8ea70d` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -2.06 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 14; `ORC-XQLVJXIIZL.ab68b2` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -4.694 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 13; `ORC-YL5CO6LGY6.88dde4` |  |
-| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -8.443 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 13; `ORC-YL5CO6LGY6.a3ce3a` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -12.497 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 18; `ORC-2FS2FFV7Q6.6bd406` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -7.801 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 18; `ORC-2FS2FFV7Q6.82d77b` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -5.308 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 15; `ORC-AKLUNAFE6J.0ad1fe` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -4.376 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 15; `ORC-AKLUNAFE6J.a1c4c0` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -6.706 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 11; `ORC-DBZTUME7S6.58206f` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -9.484 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 11; `ORC-DBZTUME7S6.c0bbfb` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -4.227 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 12; `ORC-IGSRNZSPVW.5c9c2c` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -4.729 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 12; `ORC-IGSRNZSPVW.9490b4` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -7.403 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 26; `ORC-K722RDFEGC.58f60b` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -5.506 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 26; `ORC-K722RDFEGC.5bb469` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -7.043 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 19; `ORC-K7XCDYYIYS.ac2272` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -3.982 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 19; `ORC-K7XCDYYIYS.bca459` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -7.372 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 17; `ORC-Q4GSQ3WSU7.1b384c` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -9.275 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 17; `ORC-Q4GSQ3WSU7.7d7ec2` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -2.69 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 20; `ORC-S3X5IWWKBU.20b14f` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -4.163 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 20; `ORC-S3X5IWWKBU.601348` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | 0.798 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 16; `ORC-TH36GVLNV5.42b4fb` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | 3.331 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 16; `ORC-TH36GVLNV5.d671c5` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -2.06 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 14; `ORC-XQLVJXIIZL.03b334` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -1.45 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 14; `ORC-XQLVJXIIZL.537864` |  |
+| Enthalpy of mixing; _printed: ΔmixH^extrapolation_ | -8.443 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 13; `ORC-YL5CO6LGY6.c7ca85` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -4.694 kJ/mol-atom |  | fcc | DFT | [1] Bracq 2021 | Table 1, p. 4, row 13; `ORC-YL5CO6LGY6.cfbe64` |  |
 
 ## Sources
 
@@ -59,8 +59,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -70,22 +70,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

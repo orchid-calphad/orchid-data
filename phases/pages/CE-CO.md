@@ -38,21 +38,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:BCC_A2, tdb:CeCo-24Liu.tdb:BCC_A2, tdb:CeCo-98Su.tdb:BC
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): BCC_A2, type code %B, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): BCC_A2, type code %B, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : CE% CO : VA : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): BCC_A2, type code %B, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): BCC_A2, type code %B, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : CE% CO : VA : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): BCC_A2, type code %B, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): BCC_A2, type code %B, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 44: PHASE BCC_A2 %B 2 1 3 !
@@ -86,21 +86,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CE24CO11, tdb:CeCo-24Liu.tdb:CE24CO11, tdb:CeCo-98Su.td
 
 ### TDB models of CE24CO11 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CE24CO11, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CE24CO11, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 48: PHASE CE24CO11 % 2 24 11 !
 49: CONST CE24CO11 : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CE24CO11, type code %, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CE24CO11, type code %, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 42: PHASE CE24CO11 % 2 24 11 !
 43: CONST CE24CO11 : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CE24CO11, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CE24CO11, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 54: PHASE CE24CO11 % 2 24 11 !
@@ -142,21 +142,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CE2CO17, tdb:CeCo-24Liu.tdb:CE2CO17, tdb:CeCo-98Su.tdb:
 
 ### TDB models of CE2CO17 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CE2CO17, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CE2CO17, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 78: PHASE CE2CO17 % 2 2 17 !
 79: CONST CE2CO17 : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CE2CO17, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CE2CO17, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 72: PHASE CE2CO17 %A 2 2 17 !
 73: CONST CE2CO17 : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CE2CO17, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CE2CO17, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 84: PHASE CE2CO17 % 2 2 17 !
@@ -196,21 +196,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CE2CO7, tdb:CeCo-24Liu.tdb:CE2CO7, tdb:CeCo-98Su.tdb:CE
 
 ### TDB models of CE2CO7 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CE2CO7, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CE2CO7, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 63: PHASE CE2CO7 % 2 2 7 !
 64: CONST CE2CO7 : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CE2CO7, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CE2CO7, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 57: PHASE CE2CO7 %A 2 2 7 !
 58: CONST CE2CO7 : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CE2CO7, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CE2CO7, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 69: PHASE CE2CO7 % 2 2 7 !
@@ -246,21 +246,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CE5CO19, tdb:CeCo-24Liu.tdb:CE5CO19, tdb:CeCo-98Su.tdb:
 
 ### TDB models of CE5CO19 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CE5CO19, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CE5CO19, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 68: PHASE CE5CO19 % 2 5 19 !
 69: CONST CE5CO19 : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CE5CO19, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CE5CO19, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 62: PHASE CE5CO19 %A 2 5 19 !
 63: CONST CE5CO19 : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CE5CO19, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CE5CO19, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 74: PHASE CE5CO19 % 2 5 19 !
@@ -294,21 +294,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CECO2_C15, tdb:CeCo-24Liu.tdb:CECO2_C15, tdb:CeCo-98Su.
 
 ### TDB models of CECO2_C15 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CECO2_C15, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CECO2_C15, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 53: PHASE CECO2_C15 % 2 1 2 !
 54: CONST CECO2_C15 : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CECO2_C15, type code %, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CECO2_C15, type code %, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 47: PHASE CECO2_C15 % 2 1 2 !
 48: CONST CECO2_C15 : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CECO2_C15, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CECO2_C15, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 59: PHASE CECO2_C15 % 2 1 2 !
@@ -344,21 +344,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CECO3, tdb:CeCo-24Liu.tdb:CECO3, tdb:CeCo-98Su.tdb:CECO
 
 ### TDB models of CECO3 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CECO3, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CECO3, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 58: PHASE CECO3 % 2 1 3 !
 59: CONST CECO3 : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CECO3, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CECO3, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 52: PHASE CECO3 %A 2 1 3 !
 53: CONST CECO3 : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CECO3, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CECO3, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 64: PHASE CECO3 % 2 1 3 !
@@ -392,21 +392,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:CECO5_D2D, tdb:CeCo-24Liu.tdb:CECO5_D2D, tdb:CeCo-98Su.
 
 ### TDB models of CECO5_D2D (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): CECO5_D2D, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): CECO5_D2D, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 73: PHASE CECO5_D2D % 2 1 5 !
 74: CONST CECO5_D2D : CE : CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): CECO5_D2D, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): CECO5_D2D, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 67: PHASE CECO5_D2D %A 2 1 5 !
 68: CONST CECO5_D2D : CE : CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): CECO5_D2D, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): CECO5_D2D, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 79: PHASE CECO5_D2D % 2 1 5 !
@@ -439,21 +439,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:FCC_A1, tdb:CeCo-24Liu.tdb:FCC_A1, tdb:CeCo-98Su.tdb:FC
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): FCC_A1, type code %A, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): FCC_A1, type code %A, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : CE% CO% : VA : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): FCC_A1, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): FCC_A1, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : CE% CO% : VA : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): FCC_A1, type code %A, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): FCC_A1, type code %A, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 39: PHASE FCC_A1 %A 2 1 1 !
@@ -485,21 +485,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:HCP_A3, tdb:CeCo-24Liu.tdb:HCP_A3, tdb:CeCo-98Su.tdb:HC
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): HCP_A3, type code %A, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): HCP_A3, type code %A, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : CE CO% : VA : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): HCP_A3, type code %A, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): HCP_A3, type code %A, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : CE CO% : VA : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): HCP_A3, type code %A, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): HCP_A3, type code %A, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 49: PHASE HCP_A3 %A 2 1 0.5 !
@@ -530,21 +530,21 @@ _tdb: _tdb:CeCo-19Xu.tdb:LIQUID, tdb:CeCo-24Liu.tdb:LIQUID, tdb:CeCo-98Su.tdb:LI
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[CeCo-19Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-19Xu.tdb): LIQUID, type code %, sha256 `f19bb070ba45a557…`
+[CeCo-19Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-19Xu.tdb): LIQUID, type code %, sha256 `f19bb070ba45a557…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : CE CO : !
 ~~~~
 
-[CeCo-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-24Liu.tdb): LIQUID, type code %, sha256 `8e012dc01a50fa4a…`
+[CeCo-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-24Liu.tdb): LIQUID, type code %, sha256 `8e012dc01a50fa4a…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : CE CO : !
 ~~~~
 
-[CeCo-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CeCo-98Su.tdb): LIQUID, type code %, sha256 `9f5d5d573879307e…`
+[CeCo-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeCo-98Su.tdb): LIQUID, type code %, sha256 `9f5d5d573879307e…`
 
 ~~~~text
 34: PHASE LIQUID:L % 1 1 !
@@ -564,8 +564,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -575,22 +575,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

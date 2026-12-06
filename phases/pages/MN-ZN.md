@@ -42,28 +42,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:BCC_A2, tdb:MnZn-20Li.tdb:BCC_A2, tdb:MnZn-21Li.tdb:BC
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): BCC_A2, type code %B, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): BCC_A2, type code %B, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): BCC_A2, type code %B, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): BCC_A2, type code %B, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): BCC_A2, type code %B, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): BCC_A2, type code %B, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): BCC_A2, type code %B, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): BCC_A2, type code %B, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -102,28 +102,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:CBCC_A12, tdb:MnZn-20Li.tdb:CBCC_A12, tdb:MnZn-21Li.td
 
 ### TDB models of CBCC_A12 (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): CBCC_A12, type code %A, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): CBCC_A12, type code %A, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 48: PHASE CBCC_A12 %A 2 1 1 !
 49: CONST CBCC_A12 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): CBCC_A12, type code %A, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): CBCC_A12, type code %A, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 46: PHASE CBCC_A12 %A 2 1 1 !
 47: CONST CBCC_A12 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): CBCC_A12, type code %A, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): CBCC_A12, type code %A, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 52: PHASE CBCC_A12 %A 2 1 1 !
 53: CONST CBCC_A12 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): CBCC_A12, type code %A, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): CBCC_A12, type code %A, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 48: PHASE CBCC_A12 %A 2 1 1 !
@@ -156,28 +156,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:CUB_A13, tdb:MnZn-20Li.tdb:CUB_A13, tdb:MnZn-21Li.tdb:
 
 ### TDB models of CUB_A13 (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): CUB_A13, type code %, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): CUB_A13, type code %, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 53: PHASE CUB_A13 % 2 1 1 !
 54: CONST CUB_A13 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): CUB_A13, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): CUB_A13, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 51: PHASE CUB_A13 % 2 1 1 !
 52: CONST CUB_A13 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): CUB_A13, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): CUB_A13, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 57: PHASE CUB_A13 % 2 1 1 !
 58: CONST CUB_A13 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): CUB_A13, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): CUB_A13, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 53: PHASE CUB_A13 % 2 1 1 !
@@ -214,28 +214,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:FCC_A1, tdb:MnZn-20Li.tdb:FCC_A1, tdb:MnZn-21Li.tdb:FC
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): FCC_A1, type code %A, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): FCC_A1, type code %A, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): FCC_A1, type code %A, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): FCC_A1, type code %A, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): FCC_A1, type code %A, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): FCC_A1, type code %A, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : MN% ZN : VA : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): FCC_A1, type code %A, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): FCC_A1, type code %A, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -272,28 +272,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:HCP_A3, tdb:MnZn-20Li.tdb:HCP_A3, tdb:MnZn-21Li.tdb:HC
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): HCP_A3, type code %A, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): HCP_A3, type code %A, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : MN ZN : VA : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): HCP_A3, type code %A, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): HCP_A3, type code %A, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : MN ZN : VA : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): HCP_A3, type code %A, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): HCP_A3, type code %A, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : MN ZN : VA : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): HCP_A3, type code %A, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): HCP_A3, type code %A, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -339,28 +339,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:HCP_IM_A3, tdb:MnZn-20Li.tdb:HCP_IM_A3, tdb:MnZn-21Li.
 
 ### TDB models of HCP_IM_A3 (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): HCP_IM_A3, type code %A, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): HCP_IM_A3, type code %A, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 43: PHASE HCP_IM_A3 %A 1 1 !
 44: CONST HCP_IM_A3 : MN ZN : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): HCP_IM_A3, type code %A, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): HCP_IM_A3, type code %A, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 41: PHASE HCP_IM_A3 %A 1 1 !
 42: CONST HCP_IM_A3 : MN ZN : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): HCP_IM_A3, type code %A, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): HCP_IM_A3, type code %A, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 47: PHASE HCP_IM_A3 %A 1 1 !
 48: CONST HCP_IM_A3 : MN ZN : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): HCP_IM_A3, type code %A, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): HCP_IM_A3, type code %A, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 43: PHASE HCP_IM_A3 %A 1 1 !
@@ -401,28 +401,28 @@ _tdb: _tdb:MnZn-04Mie.tdb:LIQUID, tdb:MnZn-20Li.tdb:LIQUID, tdb:MnZn-21Li.tdb:LI
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): LIQUID, type code %, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): LIQUID, type code %, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : MN ZN : !
 ~~~~
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): LIQUID, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): LIQUID, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MN ZN : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): LIQUID, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): LIQUID, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : MN ZN : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): LIQUID, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): LIQUID, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -470,21 +470,21 @@ _tdb: _tdb:MnZn-20Li.tdb:MN5ZN21_D82, tdb:MnZn-21Li.tdb:MN5ZN21_D82, tdb:MnZn-22
 
 ### TDB models of MN5ZN21_D82 (3): PHASE and CONSTITUENT statements as written
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): MN5ZN21_D82, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): MN5ZN21_D82, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 66: PHASE MN5ZN21_D82 % 4 2 2 3 6 !
 67: CONST MN5ZN21_D82 : MN ZN : MN ZN : MN ZN : ZN : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): MN5ZN21_D82, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): MN5ZN21_D82, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 72: PHASE MN5ZN21_D82 % 4 2 2 3 6 !
 73: CONST MN5ZN21_D82 : MN ZN : MN ZN : MN ZN : ZN : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): MN5ZN21_D82, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): MN5ZN21_D82, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 68: PHASE MN5ZN21_D82 % 4 2 2 3 6 !
@@ -522,21 +522,21 @@ _tdb: _tdb:MnZn-20Li.tdb:MNZN_B2, tdb:MnZn-21Li.tdb:MNZN_B2, tdb:MnZn-22Li.tdb:M
 
 ### TDB models of MNZN_B2 (3): PHASE and CONSTITUENT statements as written
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): MNZN_B2, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): MNZN_B2, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 56: PHASE MNZN_B2 % 2 1 1 !
 57: CONST MNZN_B2 : MN : ZN : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): MNZN_B2, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): MNZN_B2, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 62: PHASE MNZN_B2 % 2 1 1 !
 63: CONST MNZN_B2 : MN : ZN : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): MNZN_B2, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): MNZN_B2, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 58: PHASE MNZN_B2 % 2 1 1 !
@@ -569,21 +569,21 @@ _tdb: _tdb:MnZn-20Li.tdb:MNZN13, tdb:MnZn-21Li.tdb:MNZN13, tdb:MnZn-22Li.tdb:MNZ
 
 ### TDB models of MNZN13 (3): PHASE and CONSTITUENT statements as written
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): MNZN13, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): MNZN13, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 81: PHASE MNZN13 % 3 0.072 0.856 0.072 !
 82: CONST MNZN13 : MN VA : ZN : MN : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): MNZN13, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): MNZN13, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 87: PHASE MNZN13 % 3 0.072 0.856 0.072 !
 88: CONST MNZN13 : MN VA : ZN : MN : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): MNZN13, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): MNZN13, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 83: PHASE MNZN13 % 3 0.072 0.856 0.072 !
@@ -627,21 +627,21 @@ _tdb: _tdb:MnZn-20Li.tdb:MNZN3_L12, tdb:MnZn-21Li.tdb:MNZN3_L12, tdb:MnZn-22Li.t
 
 ### TDB models of MNZN3_L12 (3): PHASE and CONSTITUENT statements as written
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): MNZN3_L12, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): MNZN3_L12, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 61: PHASE MNZN3_L12 % 2 1 3 !
 62: CONST MNZN3_L12 : MN% ZN : MN ZN% : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): MNZN3_L12, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): MNZN3_L12, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 67: PHASE MNZN3_L12 % 2 1 3 !
 68: CONST MNZN3_L12 : MN% ZN : MN ZN% : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): MNZN3_L12, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): MNZN3_L12, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 63: PHASE MNZN3_L12 % 2 1 3 !
@@ -679,7 +679,7 @@ _tdb: _tdb:MnZn-04Mie.tdb:MNZN9
 
 ### TDB models of MNZN9 (1): PHASE and CONSTITUENT statements as written
 
-[MnZn-04Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-04Mie.tdb): MNZN9, type code %, sha256 `67c8e80f90e043ad…`
+[MnZn-04Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-04Mie.tdb): MNZN9, type code %, sha256 `67c8e80f90e043ad…`
 
 ~~~~text
 58: PHASE MNZN9 % 2 1 9 !
@@ -710,21 +710,21 @@ _tdb: _tdb:MnZn-20Li.tdb:MNZN9_HT, tdb:MnZn-21Li.tdb:MNZN9_HT, tdb:MnZn-22Li.tdb
 
 ### TDB models of MNZN9_HT (3): PHASE and CONSTITUENT statements as written
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): MNZN9_HT, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): MNZN9_HT, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 76: PHASE MNZN9_HT % 2 1 8 !
 77: CONST MNZN9_HT : MN : MN ZN% : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): MNZN9_HT, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): MNZN9_HT, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 82: PHASE MNZN9_HT % 2 1 9 !
 83: CONST MNZN9_HT : MN% ZN : MN ZN% : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): MNZN9_HT, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): MNZN9_HT, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 78: PHASE MNZN9_HT % 2 1 9 !
@@ -765,21 +765,21 @@ _tdb: _tdb:MnZn-20Li.tdb:MNZN9_LT, tdb:MnZn-21Li.tdb:MNZN9_LT, tdb:MnZn-22Li.tdb
 
 ### TDB models of MNZN9_LT (3): PHASE and CONSTITUENT statements as written
 
-[MnZn-20Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-20Li.tdb): MNZN9_LT, type code %, sha256 `3bdc4ce0cf5991cd…`
+[MnZn-20Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-20Li.tdb): MNZN9_LT, type code %, sha256 `3bdc4ce0cf5991cd…`
 
 ~~~~text
 71: PHASE MNZN9_LT % 4 0.058 0.18 0.525 0.237 !
 72: CONST MNZN9_LT : MN : MN ZN : ZN : ZN : !
 ~~~~
 
-[MnZn-21Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-21Li.tdb): MNZN9_LT, type code %, sha256 `e98758ee612e75dd…`
+[MnZn-21Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-21Li.tdb): MNZN9_LT, type code %, sha256 `e98758ee612e75dd…`
 
 ~~~~text
 77: PHASE MNZN9_LT % 4 0.058 0.18 0.525 0.237 !
 78: CONST MNZN9_LT : MN : MN ZN : ZN : ZN : !
 ~~~~
 
-[MnZn-22Li.tdb](https://orchid-project.org/data/databases/sgte-binary/MnZn-22Li.tdb): MNZN9_LT, type code %, sha256 `3c480a9ea0b5d485…`
+[MnZn-22Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnZn-22Li.tdb): MNZN9_LT, type code %, sha256 `3c480a9ea0b5d485…`
 
 ~~~~text
 73: PHASE MNZN9_LT % 4 0.058 0.18 0.525 0.237 !
@@ -803,8 +803,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -814,22 +814,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

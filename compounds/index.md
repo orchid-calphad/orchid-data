@@ -1,12 +1,12 @@
 # Compounds: enthalpies of formation
 
-> 1467 compounds with literature formation-enthalpy values, compared with Materials Project and OQMD DFT (ORCHID).
+> 1468 compounds with literature formation-enthalpy values, compared with Materials Project and OQMD DFT (ORCHID).
 
 HTML: https://data.orchid-project.org/compounds/index.html · Markdown: https://data.orchid-project.org/compounds/index.md
 
 Compound ids are reduced formulas (metals first, then alphabetical). Experimental values with the per-atom basis known are in kJ/mol-atom; DFT columns give the lowest-energy entry at the composition.
 
-Table: Compounds (1467)
+Table: Compounds (1468)
 
 | Compound | Literature values | Experimental kJ/mol-atom values | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Systems |
 |---|---:|---:|---:|---:|---|
@@ -91,6 +91,7 @@ Table: Compounds (1467)
 | [Al3Np](https://data.orchid-project.org/compounds/Al3Np.html) | 1 | 0 |  |  | [Al–Np](https://data.orchid-project.org/systems/AL-NP.html)  |
 | [Al3Pu](https://data.orchid-project.org/compounds/Al3Pu.html) | 3 | 0 |  |  | [Al–Pu](https://data.orchid-project.org/systems/AL-PU.html)  |
 | [Al3Ru2](https://data.orchid-project.org/compounds/Al3Ru2.html) | 2 | 0 | -68.423 | -67.533 | [Al–Ru](https://data.orchid-project.org/systems/AL-RU.html)  |
+| [Al3Sc](https://data.orchid-project.org/compounds/Al3Sc.html) | 2 | 2 | -43.894 | -43.879 | [Al–Sc](https://data.orchid-project.org/systems/AL-SC.html)  |
 | [Al3Sr](https://data.orchid-project.org/compounds/Al3Sr.html) | 3 | 0 |  |  | [Al–Sr](https://data.orchid-project.org/systems/AL-SR.html)  |
 | [Al3Sr8](https://data.orchid-project.org/compounds/Al3Sr8.html) | 2 | 0 |  |  | [Al–Sr](https://data.orchid-project.org/systems/AL-SR.html)  |
 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | 6 | 0 | -38.428 | -40.324 | [Al–Ti](https://data.orchid-project.org/systems/AL-TI.html)  |
@@ -178,6 +179,7 @@ Table: Compounds (1467)
 | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | 7 | 1 | -64.98 | -63.946 | [Al–Ru](https://data.orchid-project.org/systems/AL-RU.html)  |
 | [AlS](https://data.orchid-project.org/compounds/AlS.html) | 1 | 1 |  | -98.741 | [Al–S](https://data.orchid-project.org/systems/AL-S.html)  |
 | [AlSb](https://data.orchid-project.org/compounds/AlSb.html) | 8 | 0 |  |  | [Al–Sb](https://data.orchid-project.org/systems/AL-SB.html)  |
+| [AlSc2](https://data.orchid-project.org/compounds/AlSc2.html) | 1 | 1 | -33.861 | -33.958 | [Al–Sc](https://data.orchid-project.org/systems/AL-SC.html)  |
 | [AlSr](https://data.orchid-project.org/compounds/AlSr.html) | 2 | 0 |  |  | [Al–Sr](https://data.orchid-project.org/systems/AL-SR.html)  |
 | [AlTe](https://data.orchid-project.org/compounds/AlTe.html) | 1 | 0 |  | -37.082 | [Al–Te](https://data.orchid-project.org/systems/AL-TE.html)  |
 | [AlTi](https://data.orchid-project.org/compounds/AlTi.html) | 3 | 0 | -39.264 | -42.07 | [Al–Ti](https://data.orchid-project.org/systems/AL-TI.html)  |
@@ -464,7 +466,6 @@ Table: Compounds (1467)
 | [Co3W](https://data.orchid-project.org/compounds/Co3W.html) | 3 | 0 |  |  | [Co–W](https://data.orchid-project.org/systems/CO-W.html)  |
 | [Co4Y](https://data.orchid-project.org/compounds/Co4Y.html) | 2 | 1 |  |  | [Co–Y](https://data.orchid-project.org/systems/CO-Y.html)  |
 | [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.html) | 26 | 7 |  | -16.532 | [Co–Ge](https://data.orchid-project.org/systems/CO-GE.html)  |
-| [CoCr](https://data.orchid-project.org/compounds/CoCr.html) | 1 | 1 | 14.816 | 2.922 | [Co–Cr](https://data.orchid-project.org/systems/CO-CR.html)  |
 | [CoGa](https://data.orchid-project.org/compounds/CoGa.html) | 5 | 4 | -27.209 | -27.73 | [Co–Ga](https://data.orchid-project.org/systems/CO-GA.html)  |
 | [CoGa3](https://data.orchid-project.org/compounds/CoGa3.html) | 6 | 2 | -25.895 | -25.771 | [Co–Ga](https://data.orchid-project.org/systems/CO-GA.html)  |
 | [CoGe](https://data.orchid-project.org/compounds/CoGe.html) | 7 | 1 | -20.979 | -22.291 | [Co–Ge](https://data.orchid-project.org/systems/CO-GE.html)  |
@@ -492,12 +493,12 @@ Table: Compounds (1467)
 | [Cr3B4](https://data.orchid-project.org/compounds/Cr3B4.html) | 4 | 0 | -44.409 | -44.171 | [B–Cr](https://data.orchid-project.org/systems/B-CR.html)  |
 | [Cr3C2](https://data.orchid-project.org/compounds/Cr3C2.html) | 17 | 0 |  |  | [C–Cr](https://data.orchid-project.org/systems/C-CR.html)  |
 | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | 15 | 1 | -4.035 | -5.328 | [Cr–Ga](https://data.orchid-project.org/systems/CR-GA.html)  |
-| [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | 4 | 2 | -10.8 | -12.732 | [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.html)  |
+| [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | 4 | 3 | -10.8 | -12.732 | [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.html)  |
 | [Cr3La2O12](https://data.orchid-project.org/compounds/Cr3La2O12.html) | 3 | 1 |  |  | [Cr–La–O](https://data.orchid-project.org/systems/CR-LA-O.html)  |
 | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | 7 | 1 | -31.155 | -34.888 | [Cr–Si](https://data.orchid-project.org/systems/CR-SI.html)  |
 | [Cr5B3](https://data.orchid-project.org/compounds/Cr5B3.html) | 4 | 0 | -40.104 | -40.349 | [B–Cr](https://data.orchid-project.org/systems/B-CR.html)  |
 | [Cr5Ga6](https://data.orchid-project.org/compounds/Cr5Ga6.html) | 7 | 1 |  |  | [Cr–Ga](https://data.orchid-project.org/systems/CR-GA.html)  |
-| [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | 4 | 2 | 1.856 | 1.106 | [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.html)  |
+| [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | 4 | 3 | 1.856 | 1.106 | [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.html)  |
 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | 7 | 1 | -27.079 | -29.969 | [Cr–Si](https://data.orchid-project.org/systems/CR-SI.html)  |
 | [CrB](https://data.orchid-project.org/compounds/CrB.html) | 4 | 0 | -50.189 | -49.899 | [B–Cr](https://data.orchid-project.org/systems/B-CR.html)  |
 | [CrGa](https://data.orchid-project.org/compounds/CrGa.html) | 4 | 0 | -1.491 | -0.148 | [Cr–Ga](https://data.orchid-project.org/systems/CR-GA.html)  |
@@ -1205,7 +1206,7 @@ Table: Compounds (1467)
 | [PdSn3](https://data.orchid-project.org/compounds/PdSn3.html) | 3 | 1 | -28.236 | -34.635 | [Pd–Sn](https://data.orchid-project.org/systems/PD-SN.html)  |
 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | 4 | 2 | -22.852 | -29.96 | [Pd–Sn](https://data.orchid-project.org/systems/PD-SN.html)  |
 | [PdY](https://data.orchid-project.org/compounds/PdY.html) | 1 | 0 | -87.841 | -88.327 | [Pd–Y](https://data.orchid-project.org/systems/PD-Y.html)  |
-| [PdY3](https://data.orchid-project.org/compounds/PdY3.html) | 1 | 0 | -45.639 | -45.911 | [Pd–Y](https://data.orchid-project.org/systems/PD-Y.html)  |
+| [PdY3](https://data.orchid-project.org/compounds/PdY3.html) | 2 | 0 | -45.639 | -45.911 | [Pd–Y](https://data.orchid-project.org/systems/PD-Y.html)  |
 | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | 8 | 1 |  | -83.728 | [Pd–Yb](https://data.orchid-project.org/systems/PD-YB.html)  |
 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | 4 | 0 |  | -53.678 | [Pd–Yb](https://data.orchid-project.org/systems/PD-YB.html)  |
 | [Pm2O3](https://data.orchid-project.org/compounds/Pm2O3.html) | 1 | 0 | -370.126 | -354.74 | [O–Pm](https://data.orchid-project.org/systems/O-PM.html)  |
@@ -1480,9 +1481,9 @@ Table: Compounds (1467)
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -1492,33 +1493,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

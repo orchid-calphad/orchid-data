@@ -70,34 +70,34 @@ Table: Enthalpies of formation, Sm–Ti system (28)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B2 SmTi |  | 35.3329 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 31; `ORC-RQG34AA5CY.af9d92` |  |
-| B32 SmTi |  | 38.3143 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 32; `ORC-MMSPFYT2UT.0b4edf` |  |
-| Bᵢ SmTi-1 |  | 69.4501 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 39; `ORC-BDSE2MZC4B.09621a` |  |
-| Bᵢ SmTi-2 |  | 34.069 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 40; `ORC-7CMDCBLR4F.64e707` |  |
-| D0₂₂ SmTi₃ |  | 28.1351 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 25; `ORC-OI5IS6J7DQ.2b29d1` |  |
-| D0₂₂ Sm₃Ti |  | 22.2109 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 26; `ORC-MCXQCN3TBN.cac024` |  |
-| D0₂₃ SmTi₃ |  | 30.1903 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 27; `ORC-WKV6UNUJYK.7f6124` |  |
-| D0₂₃ Sm₃Ti |  | 28.4149 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 28; `ORC-TETM5CEMUD.e69090` |  |
-| D0₃ SmTi₃ |  | 32.5542 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 33; `ORC-YRNZYP6N7L.b8998e` |  |
-| D0₃ Sm₃Ti |  | 31.5121 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 34; `ORC-OOAY3V37FF.1f1d52` |  |
-| I4/mmm SmTi₃ |  | 28.1448 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 35; `ORC-2QESSNROE3.a3c2e1` |  |
-| I4/mmm Sm₃Ti |  | 22.2013 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 36; `ORC-OZUBC3I53K.274f07` |  |
-| L1₀ SmTi |  | 35.3426 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 22; `ORC-LSK2PKCFHD.9e5a95` |  |
-| L1₂ SmTi₃ |  | 29.3026 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 23; `ORC-V3VNCQJIIK.77be28` |  |
-| L1₂ Sm₃Ti |  | 21.825 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 24; `ORC-ZWYNIDBB5Q.96b0bb` |  |
-| SmTi | [SmTi](https://data.orchid-project.org/compounds/SmTi.html) | 16.1709 kJ/mol-atom | 0 | unspecified |  | 8.737 (oqmd-755584) | [1] Saengdeejing 2021 | Table 2, p. 13, row 3; `ORC-KOJE4OLBR6` |  |
-| SmTi₆ |  | 8.50036 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 7; `ORC-MRLXOQYJ3E` |  |
-| Sm₁₁Ti₈ |  | 13.0062 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 2; `ORC-XDY6RRFUIN` |  |
-| Sm₂Ti₃ | [Sm2Ti3](https://data.orchid-project.org/compounds/Sm2Ti3.html) | 12.6685 kJ/mol-atom | 0 | unspecified |  | 65.771 (oqmd-428705) | [1] Saengdeejing 2021 | Table 2, p. 13, row 4; `ORC-XH7E5G77IP` |  |
-| Sm₃Ti | [Sm3Ti](https://data.orchid-project.org/compounds/Sm3Ti.html) | 12.7457 kJ/mol-atom | 0 | unspecified | 23.099 (mp-aaacdipi) | 19.47 (oqmd-320604) | [1] Saengdeejing 2021 | Table 2, p. 13, row 1; `ORC-IRDKSBDPTQ` |  |
-| Sm₄Ti₁₅ |  | 9.69678 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 6; `ORC-GPTQP2UGIS` |  |
-| Sm₆Ti₁₃ |  | 11.858 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 5; `ORC-YNZ3UOEEA7` |  |
-| cF12 SmTi₂ |  | 121.224 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 29; `ORC-XL3YUSSYHB.8985be` |  |
-| cF12 Sm₂Ti |  | 70.9843 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 30; `ORC-BNXXK5TP26.2d318e` |  |
-| hP5 Sm₂Ti₃ |  | 87.242 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 41; `ORC-FMNT73JAZA.75a0c3` |  |
-| hP5 Sm₃Ti₂ |  | 40.0607 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 42; `ORC-2HXDZABP4Z.098561` |  |
-| hR SmTi₂ |  | 27.3632 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 37; `ORC-4LYRMDI33R.7e837a` |  |
-| hR Sm₂Ti |  | 26.3791 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 38; `ORC-DF7YVVIKAK.d24e0b` |  |
+| B2 SmTi |  | 35.3329 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 31; `ORC-RQG34AA5CY.ec1f60` |  |
+| B32 SmTi |  | 38.3143 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 32; `ORC-MMSPFYT2UT.7e738e` |  |
+| Bᵢ SmTi-1 |  | 69.4501 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 39; `ORC-BDSE2MZC4B.171cf2` |  |
+| Bᵢ SmTi-2 |  | 34.069 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 40; `ORC-7CMDCBLR4F.8a76bf` |  |
+| D0₂₂ SmTi₃ |  | 28.1351 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 25; `ORC-OI5IS6J7DQ.57b7a8` |  |
+| D0₂₂ Sm₃Ti |  | 22.2109 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 26; `ORC-MCXQCN3TBN.bb4f69` |  |
+| D0₂₃ SmTi₃ |  | 30.1903 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 27; `ORC-WKV6UNUJYK.7e81e5` |  |
+| D0₂₃ Sm₃Ti |  | 28.4149 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 28; `ORC-TETM5CEMUD.97c10c` |  |
+| D0₃ SmTi₃ |  | 32.5542 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 33; `ORC-YRNZYP6N7L.b6f6a4` |  |
+| D0₃ Sm₃Ti |  | 31.5121 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 34; `ORC-OOAY3V37FF.f7ce2b` |  |
+| I4/mmm SmTi₃ |  | 28.1448 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 35; `ORC-2QESSNROE3.a32c3a` |  |
+| I4/mmm Sm₃Ti |  | 22.2013 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 36; `ORC-OZUBC3I53K.1b7fba` |  |
+| L1₀ SmTi |  | 35.3426 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 22; `ORC-LSK2PKCFHD.f72761` |  |
+| L1₂ SmTi₃ |  | 29.3026 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 23; `ORC-V3VNCQJIIK.a6fb00` |  |
+| L1₂ Sm₃Ti |  | 21.825 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 24; `ORC-ZWYNIDBB5Q.a39fec` |  |
+| SmTi | [SmTi](https://data.orchid-project.org/compounds/SmTi.html) | 16.1709 kJ/mol-atom | 0 | unspecified |  | 8.737 (oqmd-755584) | [1] Saengdeejing 2021 | Table 2, p. 13, row 3; `ORC-KOJE4OLBR6.efe698` |  |
+| SmTi₆ |  | 8.50036 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 7; `ORC-MRLXOQYJ3E.279a16` |  |
+| Sm₁₁Ti₈ |  | 13.0062 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 2; `ORC-XDY6RRFUIN.7fdfb2` |  |
+| Sm₂Ti₃ | [Sm2Ti3](https://data.orchid-project.org/compounds/Sm2Ti3.html) | 12.6685 kJ/mol-atom | 0 | unspecified |  | 65.771 (oqmd-428705) | [1] Saengdeejing 2021 | Table 2, p. 13, row 4; `ORC-XH7E5G77IP.e9431d` |  |
+| Sm₃Ti | [Sm3Ti](https://data.orchid-project.org/compounds/Sm3Ti.html) | 12.7457 kJ/mol-atom | 0 | unspecified | 23.099 (mp-aaacdipi) | 19.47 (oqmd-320604) | [1] Saengdeejing 2021 | Table 2, p. 13, row 1; `ORC-IRDKSBDPTQ.2e80cb` |  |
+| Sm₄Ti₁₅ |  | 9.69678 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 6; `ORC-GPTQP2UGIS.3c62ff` |  |
+| Sm₆Ti₁₃ |  | 11.858 kJ/mol-atom | 0 | unspecified |  |  | [1] Saengdeejing 2021 | Table 2, p. 13, row 5; `ORC-YNZ3UOEEA7.6fbb5b` |  |
+| cF12 SmTi₂ |  | 121.224 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 29; `ORC-XL3YUSSYHB.71957f` |  |
+| cF12 Sm₂Ti |  | 70.9843 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 30; `ORC-BNXXK5TP26.482f3d` |  |
+| hP5 Sm₂Ti₃ |  | 87.242 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 41; `ORC-FMNT73JAZA.c1be3b` |  |
+| hP5 Sm₃Ti₂ |  | 40.0607 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 42; `ORC-2HXDZABP4Z.e122a7` |  |
+| hR SmTi₂ |  | 27.3632 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 37; `ORC-4LYRMDI33R.6721f5` |  |
+| hR Sm₂Ti |  | 26.3791 kJ/mol-atom | 0 | DFT |  |  | [1] Saengdeejing 2021 | Table 1, p. 5, row 38; `ORC-DF7YVVIKAK.c3bb27` |  |
 
 ## Sources
 
@@ -107,10 +107,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -120,42 +120,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

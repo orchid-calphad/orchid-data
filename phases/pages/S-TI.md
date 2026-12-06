@@ -1,10 +1,10 @@
 # S–Ti phases
 
-> S–Ti system: 13 phases (tier A 6, tier C 5, liquid 1, needs_review 1); 10 stable in a calculated diagram in the ORCHID phase registry, with names, structure type when the stored evidence supports an assignment under the stated tier rules, calculated stability, verbatim TDB PHASE/CONSTITUENT statements and example references.
+> S–Ti system: 13 phases (tier A 6, tier C 5, liquid 1, needs_review 1); 12 stable in a calculated diagram in the ORCHID phase registry, with names, structure type when the stored evidence supports an assignment under the stated tier rules, calculated stability, verbatim TDB PHASE/CONSTITUENT statements and example references.
 
 HTML: https://data.orchid-project.org/phases/pages/S-TI.html · Markdown: https://data.orchid-project.org/phases/pages/S-TI.md
 
-13 phases (tier A 6, tier C 5, liquid 1, needs_review 1); 10 stable in a calculated diagram. Structure types are assigned only when the stored evidence supports an assignment under the stated tier rules (tier A: standard phase name; tier B: unique Materials Project + OQMD on-hull match, DFT-supported; tier C: one structure stated by the assessment's crystallographic table, assessor-stated); other phases list candidates and are marked needs_review. Stability is from phase diagrams calculated with pycalphad from the SGTE binary collection (evidence class: model).
+13 phases (tier A 6, tier C 5, liquid 1, needs_review 1); 12 stable in a calculated diagram. Structure types are assigned only when the stored evidence supports an assignment under the stated tier rules (tier A: standard phase name; tier B: unique Materials Project + OQMD on-hull match, DFT-supported; tier C: one structure stated by the assessment's crystallographic table, assessor-stated); other phases list candidates and are marked needs_review. Stability is from phase diagrams calculated with pycalphad from the SGTE binary collection (evidence class: model).
 
 Data: [interactive registry](https://orchid-project.org/phases/?q=S-TI) · [full JSON](https://data.orchid-project.org/phases/systems/S-TI.json) · [Markdown](https://data.orchid-project.org/phases/pages/S-TI.md) · [field reference](https://data.orchid-project.org/phases/SCHEMA.md)
 
@@ -12,12 +12,12 @@ Table: Phases of the S–Ti system (13)
 
 | Phase | Structure | Basis | Stability (calculated) | Literature values | TDB models |
 |---|---|---|---|---:|---:|
-| [ORTHORHOMBIC_A16](#phase-s-ti-a16-orthorhombic); _phase:s-ti:a16-orthorhombic_ | alpha-S · A16 · oF128 · Fddd (70) | tier A: standard phase name | not stable in 1 calculated diagram(s) | 0 | 1 |
+| [ORTHORHOMBIC_A16](#phase-s-ti-a16-orthorhombic); _phase:s-ti:a16-orthorhombic_ | alpha-S · A16 · oF128 · Fddd (70) | tier A: standard phase name | stable in 1 of 1 calculated diagram(s): 300–368.3 K, x(S) 1–1 | 0 | 1 |
 | [BCC_A2](#phase-s-ti-bcc-a2); _phase:s-ti:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | stable in 1 of 1 calculated diagram(s): 300.05–2499.73 K, x(S) 0–0 | 0 | 1 |
 | [FCC_A1](#phase-s-ti-fcc-a1); _phase:s-ti:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | not stable in 1 calculated diagram(s) | 0 | 1 |
 | [HCP_A3](#phase-s-ti-hcp-a3); _phase:s-ti:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | stable in 1 of 1 calculated diagram(s): 300–1155.05 K, x(S) 0–2e-05 | 0 | 1 |
-| [LIQUID](#phase-s-ti-liquid); _phase:s-ti:liquid_ | liquid | liquid | stable in 1 of 1 calculated diagram(s): 300–2500 K, x(S) 0–1 | 0 | 1 |
-| [MONOCLINIC_S](#phase-s-ti-s-monoclinic); _phase:s-ti:s-monoclinic_ |  | needs_review | not stable in 1 calculated diagram(s) | 0 | 1 |
+| [LIQUID](#phase-s-ti-liquid); _phase:s-ti:liquid_ | liquid | liquid | stable in 1 of 1 calculated diagram(s): 388.36–2500 K, x(S) 0–1 | 0 | 1 |
+| [MONOCLINIC_S](#phase-s-ti-s-monoclinic); _phase:s-ti:s-monoclinic_ |  | needs_review | stable in 1 of 1 calculated diagram(s): 368.3–388.36 K, x(S) 1–1 | 0 | 1 |
 | [TI2S](#phase-s-ti-ti2s); _phase:s-ti:ti2s_ | Ta2P · oP36 · Pnnm (58) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 1 of 1 calculated diagram(s): 300–1690.79 K, x(S) 0.32506–0.3599 | 0 | 1 |
 | [TI8S10](#phase-s-ti-ti8s10); _phase:s-ti:ti8s10_ | TiS-10H · hP20 · P6_3/mmc (194) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 1 of 1 calculated diagram(s): 300–2123.74 K, x(S) 0.55556–0.55556 | 0 | 1 |
 | [TI8S3](#phase-s-ti-ti8s3); _phase:s-ti:ti8s3_ | Ti8S3 · mC88 · C2/m (12) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 1 of 1 calculated diagram(s): 300–1579.37 K, x(S) 0.27273–0.27273 | 0 | 1 |
@@ -31,7 +31,7 @@ Table: Phases of the S–Ti system (13)
 - Id: `phase:s-ti:a16-orthorhombic`; status `assigned`
 - Structure: alpha-S · A16 · oF128 · Fddd (70); type `st:a16-alpha-s-of128`; tier A: standard phase name; confidence high
 - Stoichiometry: S 1.0000
-- Stability: not stable in 1 calculated diagram(s)
+- Stability: stable in 1 of 1 calculated diagram(s): 300–368.3 K, x(S) 1–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:s-ti:a16-orthorhombic)
 
@@ -41,7 +41,7 @@ _tdb: _tdb:TiS-17Hir.tdb:ORTHORHOMBIC_A16
 
 ### TDB models of ORTHORHOMBIC_A16 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): ORTHORHOMBIC_A16, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): ORTHORHOMBIC_A16, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 50: PHASE ORTHORHOMBIC_A16 % 1 1 !
@@ -67,7 +67,7 @@ _tdb: _tdb:TiS-17Hir.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): BCC_A2, type code %B, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): BCC_A2, type code %B, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
@@ -93,7 +93,7 @@ _tdb: _tdb:TiS-17Hir.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): FCC_A1, type code %A, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): FCC_A1, type code %A, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
@@ -119,7 +119,7 @@ _tdb: _tdb:TiS-17Hir.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): HCP_A3, type code %A, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): HCP_A3, type code %A, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
@@ -135,7 +135,7 @@ _assessment that models this phase_
 
 - Id: `phase:s-ti:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
-- Stability: stable in 1 of 1 calculated diagram(s): 300–2500 K, x(S) 0–1
+- Stability: stable in 1 of 1 calculated diagram(s): 388.36–2500 K, x(S) 0–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:s-ti:liquid)
 
@@ -145,7 +145,7 @@ _tdb: _tdb:TiS-17Hir.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): LIQUID, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): LIQUID, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
@@ -164,7 +164,7 @@ _assessment that models this phase_
 - Candidate (sgte_mmc2): beta-S · mP48 · P2_1/c (14) — Hallstedt 2025 mmc2 row for MONOCLINIC_S: beta-S
 - Candidate (tdb_comment): beta-S · mP48 · P2_1/a — TiS-17Hir.tdb: 'Prototype beta-S (mP48, P2_1/a)'
 - Stoichiometry: S 1.0000
-- Stability: not stable in 1 calculated diagram(s)
+- Stability: stable in 1 of 1 calculated diagram(s): 368.3–388.36 K, x(S) 1–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:s-ti:s-monoclinic)
 
@@ -174,7 +174,7 @@ _tdb: _tdb:TiS-17Hir.tdb:MONOCLINIC_S
 
 ### TDB models of MONOCLINIC_S (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): MONOCLINIC_S, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): MONOCLINIC_S, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 55: PHASE MONOCLINIC_S % 1 1 !
@@ -202,7 +202,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TI2S
 
 ### TDB models of TI2S (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TI2S, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TI2S, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 65: PHASE TI2S % 2 2 1 !
@@ -231,7 +231,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TI8S10
 
 ### TDB models of TI8S10 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TI8S10, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TI8S10, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 80: PHASE TI8S10 % 2 8 10 !
@@ -260,7 +260,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TI8S3
 
 ### TDB models of TI8S3 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TI8S3, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TI8S3, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 60: PHASE TI8S3 % 2 8 3 !
@@ -289,7 +289,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TI8S9
 
 ### TDB models of TI8S9 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TI8S9, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TI8S9, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 75: PHASE TI8S9 % 2 8 9 !
@@ -315,7 +315,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TIS_B81
 
 ### TDB models of TIS_B81 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TIS_B81, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TIS_B81, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 70: PHASE TIS_B81 % 2 1 1 !
@@ -341,7 +341,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TIS2_C6
 
 ### TDB models of TIS2_C6 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TIS2_C6, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TIS2_C6, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 85: PHASE TIS2_C6 % 2 1 2 !
@@ -369,7 +369,7 @@ _tdb: _tdb:TiS-17Hir.tdb:TIS3
 
 ### TDB models of TIS3 (1): PHASE and CONSTITUENT statements as written
 
-[TiS-17Hir.tdb](https://orchid-project.org/data/databases/sgte-binary/TiS-17Hir.tdb): TIS3, type code %, sha256 `f4b8b71ea4278134…`
+[TiS-17Hir.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiS-17Hir.tdb): TIS3, type code %, sha256 `f4b8b71ea4278134…`
 
 ~~~~text
 90: PHASE TIS3 % 2 1 3 !
@@ -383,8 +383,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -394,22 +394,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

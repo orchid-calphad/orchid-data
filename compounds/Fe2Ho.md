@@ -14,16 +14,16 @@ Table: Enthalpy of formation of Fe2Ho reported in the literature (10)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -6.2 kJ/mol (basis unstated) | Fe2Ho | 300 | experimental | Adiabatic Calo. | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.88ebbd` |  |
-| -5.9 kJ/mol (basis unstated) | Fe2Ho | 290 | experimental | Adiabatic Calo. | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.9c8eae` |  |
-| -4.3 kJ/mol (basis unstated) | Fe2Ho | 298.15 | experimental | EMF | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Latini 2013_ [doi](https://doi.org/10.1016/j.jct.2012.09.021) | Table 3, p. 3, row 14; `ORC-ZLQBKQ2PQ4.7e7a97` |  |
+| -6.2 kJ/mol (basis unstated) | Fe2Ho | 300 | experimental | Adiabatic Calo. | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.7a4273` |  |
+| -5.9 kJ/mol (basis unstated) | Fe2Ho | 290 | experimental | Adiabatic Calo. | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.dd27e9` |  |
+| -4.3 kJ/mol (basis unstated) | Fe2Ho | 298.15 | experimental | EMF | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Latini 2013_ [doi](https://doi.org/10.1016/j.jct.2012.09.021) | Table 3, p. 3, row 14; `ORC-ZLQBKQ2PQ4.11012a` |  |
 | -2.6 kJ/mol (basis unstated) ± 3.3 | Fe2Ho | 1373 | experimental | DSC | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Meschel 2013_ [doi](https://doi.org/10.1016/j.jallcom.2012.11.035) | Table 3, p. 3, row 16; `ORC-NHNYJN3TVX.65dd16` |  |
-| -6.2 kJ/mol (basis unstated) | Fe2Ho | 300 | model | Calculation | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 13; `ORC-VATGYD3ZK5.0981b4` |  |
-| -3 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Prediction | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 11; `ORC-42OZZ22NRH.9d2805` |  |
-| -2.97 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Prediction | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 20; `ORC-FJUGJ2NCVS.e15efe` |  |
-| -2.9 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Prediction | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 3, p. 3, row 12; `ORC-KHGK7NMZJP.7769eb` |  |
-| -2.65 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Optimization | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.85e37a` |  |
-| -9.5 kJ/mol (basis unstated) | Fe2Ho | 298.15 | DFT | Ab initio | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 15; `ORC-J5ZAPW5P3R.623911` |  |
+| -6.2 kJ/mol (basis unstated) | Fe2Ho | 300 | model | Calculation | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 13; `ORC-VATGYD3ZK5.857c8a` |  |
+| -3 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Prediction | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 11; `ORC-42OZZ22NRH.b8ccc9` |  |
+| -2.97 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Prediction | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 20; `ORC-FJUGJ2NCVS.2c7e12` |  |
+| -2.9 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Prediction | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 3, p. 3, row 12; `ORC-KHGK7NMZJP.42b27c` |  |
+| -2.65 kJ/mol (basis unstated) | Fe2Ho | 298.15 | model | Optimization | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.bcbe99` |  |
+| -9.5 kJ/mol (basis unstated) | Fe2Ho | 298.15 | DFT | Ab initio | [Fe–Ho](https://data.orchid-project.org/systems/FE-HO.html) | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 15; `ORC-J5ZAPW5P3R.65ffa7` |  |
 
 ### Uncertainty budget
 
@@ -50,9 +50,9 @@ Table: Uncertainty budget of the literature values of Fe2Ho
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -62,33 +62,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

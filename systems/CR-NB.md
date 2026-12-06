@@ -1,10 +1,10 @@
 # Cr–Nb system
 
-> Cr–Nb system: 204 accepted literature values (phase equilibrium 77, phase transition 74, formation 25, crystal structure 15) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Cr–Nb system: 193 accepted literature values (phase equilibrium 77, phase transition 75, formation 25, invariant reaction 10) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CR-NB.html · Markdown: https://data.orchid-project.org/systems/CR-NB.md
 
-204 accepted literature values from 3 paper(s) (experimental 155, model 14, DFT 31, unspecified 4); 7 calculated phase diagram(s). 38 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+193 accepted literature values from 3 paper(s) (experimental 156, model 14, DFT 19, unspecified 4); 7 calculated phase diagram(s). 49 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CR-NB.json) · [CSV](https://data.orchid-project.org/systems/CR-NB.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CR-NB) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CR-NB/CrNb-09Pav.json) · [phases (7)](https://data.orchid-project.org/phases/pages/CR-NB.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CR-NB.html) · [Markdown](https://data.orchid-project.org/systems/CR-NB.md)
 
@@ -12,9 +12,9 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 155 |
+| experimental | 156 |
 | model | 14 |
-| DFT | 31 |
+| DFT | 19 |
 | unspecified | 4 |
 
 Table: Accepted values by property group
@@ -22,12 +22,12 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 10 |
-| phase transition | 74 |
+| phase transition | 75 |
 | phase equilibrium | 77 |
 | formation | 25 |
 | heat capacity / entropy / enthalpy | 1 |
 | activity / EMF / Gibbs energy | 2 |
-| crystal structure | 15 |
+| crystal structure | 3 |
 
 ## Calculated phase diagrams
 
@@ -95,39 +95,40 @@ Table: Enthalpies of formation, Cr–Nb system (24)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C15 Cr2Nb |  | -9.93 kJ/mol (basis unstated) | 0 | model |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 5, p. 6, row 1; `ORC-EPDYZSGRDL` |  |
-| C15 Cr2Nb |  | -7.44 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Hong 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900005-3) | Table 5, p. 6, row 2; `ORC-BXYEEUODQA` |  |
-| C15 Cr2Nb |  | -7.02 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Schmetterer 2014; _cites Ormeci 1996_ [doi](https://doi.org/10.1103/physrevb.54.12753) | Table 5, p. 6, row 5; `ORC-7ZMMC6KJQ7` |  |
-| C15 Cr2Nb |  | -6.93 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Yao 2006_ | Table 5, p. 6, row 3; `ORC-V5AAYX4LBW` |  |
-| C15 Cr2Nb |  | -6.3 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Schmetterer 2014; _cites Kellou 2005_ | Table 5, p. 6, row 4; `ORC-V6NAQQQR3Z` |  |
-| Cr2:Cr |  | 26.4 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 6, p. 7, row 15; `ORC-UMDA26N3XS` |  |
-| Cr2:Cr |  | 27.29 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 14; `ORC-BKJI2BHPNQ` |  |
-| Cr2:Cr |  | 30.56 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 12; `ORC-QSJGIAPGCT` |  |
-| Cr2:Cr |  | 33.55 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 13; `ORC-KDA4DDUPS3` |  |
-| Cr2:Nb |  | -3.31 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 3; `ORC-KXIDPCR7GV` |  |
-| Cr2:Nb |  | -2.48 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Hong 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900005-3) | Table 6, p. 7, row 5; `ORC-266DEJRAUQ` |  |
-| Cr2:Nb |  | -2.34 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Ormeci 1996_ [doi](https://doi.org/10.1103/physrevb.54.12753) | Table 6, p. 7, row 8; `ORC-YXVPKEIW5Q` |  |
-| Cr2:Nb |  | -2.31 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Yao 2006_ | Table 6, p. 7, row 6; `ORC-HKL3LLIZCU` |  |
-| Cr2:Nb |  | -2.1 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Kellou 2005_ | Table 6, p. 7, row 7; `ORC-AAUZWQFL7N` |  |
-| Cr2:Nb |  | -2.05 kJ/mol-atom | 0 | model |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 4; `ORC-HVNJODFNW2` |  |
-| Cr2:Nb |  | -1.83 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 1; `ORC-QPQBIQZ6MD` |  |
-| Cr2:Nb |  | -1.72 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 2; `ORC-SIRFFSAVZR` |  |
-| Cr2Nb C14 |  | -7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Pavlů 2009; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 4, p. 4, row 4; `ORC-YXXANJX5KK` |  |
-| CrNb2 (C14) |  | 76.52 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Pavlů 2009 | Table 5, p. 4, row 1; `ORC-XLSY5U4PRY.969957` |  |
-| CrNb2 (C15) |  | 75.33 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Pavlů 2009 | Table 5, p. 4, row 3; `ORC-MPJWFHXJ3F.28353c` |  |
-| CrNb2 (C36) |  | 76.31 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Pavlů 2009 | Table 5, p. 4, row 5; `ORC-3OUP3LQ6BO.505957` |  |
-| Nb2:Cr |  | 75.33 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 11; `ORC-VSZ5OK5H4W` |  |
-| Nb2:Cr |  | 75.38 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 9; `ORC-UD3OC5EVC7` |  |
-| Nb2:Cr |  | 75.39 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 10; `ORC-O7W3UAOLTR` |  |
+| C15 Cr2Nb |  | -9.93 kJ/mol (basis unstated) | 0 | model |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 5, p. 6, row 1; `ORC-EPDYZSGRDL.2dfe01` |  |
+| C15 Cr2Nb |  | -7.44 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Hong 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900005-3) | Table 5, p. 6, row 2; `ORC-BXYEEUODQA.e2fde9` |  |
+| C15 Cr2Nb |  | -7.02 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Schmetterer 2014; _cites Ormeci 1996_ [doi](https://doi.org/10.1103/physrevb.54.12753) | Table 5, p. 6, row 5; `ORC-7ZMMC6KJQ7.746f2a` |  |
+| C15 Cr2Nb |  | -6.93 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Yao 2006_ | Table 5, p. 6, row 3; `ORC-V5AAYX4LBW.4bf5c8` |  |
+| C15 Cr2Nb |  | -6.3 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Schmetterer 2014; _cites Kellou 2005_ | Table 5, p. 6, row 4; `ORC-V6NAQQQR3Z.da9444` |  |
+| Cr2:Cr |  | 26.4 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 6, p. 7, row 15; `ORC-UMDA26N3XS.356c73` |  |
+| Cr2:Cr |  | 27.29 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 14; `ORC-BKJI2BHPNQ.93235a` |  |
+| Cr2:Cr |  | 30.56 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 12; `ORC-QSJGIAPGCT.3bac26` |  |
+| Cr2:Cr |  | 33.55 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 13; `ORC-KDA4DDUPS3.d538c1` |  |
+| Cr2:Nb |  | -3.31 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 3; `ORC-KXIDPCR7GV.b88663` |  |
+| Cr2:Nb |  | -2.48 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Hong 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900005-3) | Table 6, p. 7, row 5; `ORC-266DEJRAUQ.221549` |  |
+| Cr2:Nb |  | -2.34 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Ormeci 1996_ [doi](https://doi.org/10.1103/physrevb.54.12753) | Table 6, p. 7, row 8; `ORC-YXVPKEIW5Q.a9cbe0` |  |
+| Cr2:Nb |  | -2.31 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Yao 2006_ | Table 6, p. 7, row 6; `ORC-HKL3LLIZCU.c5489a` |  |
+| Cr2:Nb |  | -2.1 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Kellou 2005_ | Table 6, p. 7, row 7; `ORC-AAUZWQFL7N.f381bb` |  |
+| Cr2:Nb |  | -2.05 kJ/mol-atom | 0 | model |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 4; `ORC-HVNJODFNW2.2de44f` |  |
+| Cr2:Nb |  | -1.83 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 1; `ORC-QPQBIQZ6MD.82fbaf` |  |
+| Cr2:Nb |  | -1.72 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 2; `ORC-SIRFFSAVZR.79474e` |  |
+| Cr2Nb C14 |  | -7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Pavlů 2009; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 4, p. 4, row 4; `ORC-YXXANJX5KK.0841ea` |  |
+| CrNb2 (C14) |  | 76.52 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Pavlů 2009 | Table 5, p. 4, row 1; `ORC-XLSY5U4PRY.118377` |  |
+| CrNb2 (C15) |  | 75.33 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Pavlů 2009 | Table 5, p. 4, row 3; `ORC-MPJWFHXJ3F.0818af` |  |
+| CrNb2 (C36) |  | 76.31 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Pavlů 2009 | Table 5, p. 4, row 5; `ORC-3OUP3LQ6BO.a06e3a` |  |
+| Nb2:Cr |  | 75.33 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 11; `ORC-VSZ5OK5H4W.b0875b` |  |
+| Nb2:Cr |  | 75.38 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 9; `ORC-UD3OC5EVC7.68c9be` |  |
+| Nb2:Cr |  | 75.39 kJ/mol-atom | 0 | DFT |  |  | [1] Schmetterer 2014 | Table 6, p. 7, row 10; `ORC-O7W3UAOLTR.125de8` |  |
 
 ## Other properties
 
-### Phase transition (74)
+### Phase transition (75)
 
 Table: Phase transition, Cr–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
+| Phase transition | 180 K | 180 | ∫(Cp/T)dT; _alloy: Cr 0.667, Nb 0.333_ | experimental | [3] Neto 1993; _cites ref. 70Mar_ | Table 1, p. 3, row 54; `ORC-4QUXMYV3D7.7fa2f9` |  |
 | Phase transition | 1853 K | 1853 | polymorphic: NbCr₂ transf.; _alloy: Cr 0.66, Nb 0.34_ | experimental | [3] Neto 1993; _cites ref. 63Kor_ | Table 1, p. 3, row 14; `ORC-QKR5QEU3ZA` |  |
 | Phase transition | 1863 K | 1863 | other; _alloy: Cr 0.7, Nb 0.3_ | experimental | [1] Schmetterer 2014; _cites Elyutin 1956_ | Table 4, p. 5, row 12; `ORC-DLR3FQOUQ6` |  |
 | Phase transition | 1873 K | 1873 | other; _alloy: Cr 0.75, Nb 0.25_ | experimental | [1] Schmetterer 2014; _cites Elyutin 1956_ | Table 4, p. 5, row 11; `ORC-CFAQ3QXJTY` |  |
@@ -301,7 +302,7 @@ Table: Heat capacity / entropy / enthalpy, Cr–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Heat capacity; _printed: Cp_ | 72.59 J/mol (basis unstated)/K | 298.15 | C15 Cr2Nb; _alloy: Cr 0.667, Nb 0.333_ | experimental | [1] Schmetterer 2014; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 5, p. 6, row 8; `ORC-IMPRO7LAHD` |  |
+| Heat capacity; _printed: Cp_ | 72.59 J/mol (basis unstated)/K | 298.15 | C15 Cr2Nb; _alloy: Cr 0.667, Nb 0.333_ | experimental | [1] Schmetterer 2014; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 5, p. 6, row 8; `ORC-IMPRO7LAHD.73630a` |  |
 
 ### Activity / EMF / Gibbs energy (2)
 
@@ -309,27 +310,15 @@ Table: Activity / EMF / Gibbs energy, Cr–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Cr; _printed: Activity of Cr_ | 0.42 1 | 1472 | C15 Cr2Nb + (Nb); _alloy: Cr 0.47, Nb 0.53_ | experimental | [1] Schmetterer 2014; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 5, p. 6, row 7; `ORC-GQNFWJEWL3.30af1a` |  |
-| Activity Cr; _printed: Activity of Cr_ | 0.41 1 | 1472 | C15 Cr2Nb + (Nb); _alloy: Cr 0.3, Nb 0.7_ | experimental | [1] Schmetterer 2014; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 5, p. 6, row 6; `ORC-ZKE56KTRWC.f9b1d8` |  |
+| Activity Cr; _printed: Activity of Cr_ | 0.42 1 | 1472 | C15 Cr2Nb + (Nb); _alloy: Cr 0.47, Nb 0.53_ | experimental | [1] Schmetterer 2014; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 5, p. 6, row 7; `ORC-GQNFWJEWL3.f70623` |  |
+| Activity Cr; _printed: Activity of Cr_ | 0.41 1 | 1472 | C15 Cr2Nb + (Nb); _alloy: Cr 0.3, Nb 0.7_ | experimental | [1] Schmetterer 2014; _cites Martin 1970_ [doi](https://doi.org/10.1039/tf9706601065) | Table 5, p. 6, row 6; `ORC-ZKE56KTRWC.1ea4c6` |  |
 
-### Crystal structure (15)
+### Crystal structure (3)
 
 Table: Crystal structure, Cr–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 6.93 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 3; `ORC-25M3TMYBEG` |  |
-| Lattice a; _printed: a_ | 6.94 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014; _cites Kellou 2005_ | Table 6, p. 7, row 7; `ORC-2JZQSI77LM` |  |
-| Lattice a; _printed: a_ | 6.66 Å | 0 | UNKNOWN; _alloy: Nb 0_ | DFT | [1] Schmetterer 2014 | Table 6, p. 7, row 13; `ORC-JCUKNZFHFF` |  |
-| Lattice a; _printed: a_ | 7.51 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014 | Table 6, p. 7, row 9; `ORC-LO7WFY3J5N` |  |
-| Lattice a; _printed: a_ | 6.93 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014; _cites Yao 2006_ | Table 6, p. 7, row 6; `ORC-MBV7ZJ4KXM` |  |
-| Lattice a; _printed: a_ | 6.82 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014; _cites Hong 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900005-3) | Table 6, p. 7, row 5; `ORC-N766V2OZVN` |  |
-| Lattice a; _printed: a_ | 6.58 Å | 0 | UNKNOWN; _alloy: Nb 0_ | DFT | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 14; `ORC-RMQQ6AWWFB` |  |
-| Lattice a; _printed: a_ | 7.5 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014 | Table 6, p. 7, row 10; `ORC-SZ4SL7DIP7` |  |
-| Lattice a; _printed: a_ | 6.93 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014 | Table 6, p. 7, row 2; `ORC-UEIQ5PUQW2` |  |
-| Lattice a; _printed: a_ | 6.64 Å | 0 | UNKNOWN; _alloy: Nb 0_ | DFT | [1] Schmetterer 2014 | Table 6, p. 7, row 12; `ORC-UPRRZEZ5RG` |  |
-| Lattice a; _printed: a_ | 6.96 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014 | Table 6, p. 7, row 1; `ORC-YC7TC246CJ` |  |
-| Lattice a; _printed: a_ | 7.5 Å | 0 | UNKNOWN | DFT | [1] Schmetterer 2014; _cites Pavlu 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.04.006) | Table 6, p. 7, row 11; `ORC-YSVRFXURCU` |  |
 | Lattice a | 3.3 Å | 298.15 | (Nb); _(Nb): Cr 0.244, Nb 0.756_ | unspecified | [1] Schmetterer 2014; _cites Straumanis 2014_ | Table 1, p. 2, row 4; `ORC-WJKDDP7SWN` |  |
 | Lattice a | 6.991 Å | 298.15 | Cr2Nb LT; _Cr2Nb LT: Cr 0.7, Nb 0.3_ | experimental | [1] Schmetterer 2014; _cites Blazina 1986_ | Table 1, p. 2, row 2; `ORC-WO3CKPLMNK` |  |
 | Lattice a | 2.91 Å | 1353 | (Cr); _(Cr): Cr 0.944, Nb 0.056_ | unspecified | [1] Schmetterer 2014 | Table 1, p. 2, row 1; `ORC-44XSLZ7VTR` |  |
@@ -344,10 +333,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -357,42 +346,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

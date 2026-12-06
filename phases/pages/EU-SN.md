@@ -37,7 +37,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): DIAMOND_A4, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): DIAMOND_A4, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 30: PHASE DIAMOND_A4 % 1 1 !
@@ -65,7 +65,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:BCT_A5
 
 ### TDB models of BCT_A5 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): BCT_A5, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): BCT_A5, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 35: PHASE BCT_A5 % 1 1 !
@@ -94,7 +94,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): BCC_A2, type code %B, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): BCC_A2, type code %B, sha256 `f031ab43145b765a…`
 
 ~~~~text
 25: PHASE BCC_A2 %B 2 1 3 !
@@ -125,7 +125,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:EU2SN_C37
 
 ### TDB models of EU2SN_C37 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): EU2SN_C37, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): EU2SN_C37, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 40: PHASE EU2SN_C37 % 2 2 1 !
@@ -155,7 +155,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:EU3SN5
 
 ### TDB models of EU3SN5 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): EU3SN5, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): EU3SN5, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 55: PHASE EU3SN5 % 2 3 5 !
@@ -183,7 +183,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:EU5SN3_D8M
 
 ### TDB models of EU5SN3_D8M (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): EU5SN3_D8M, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): EU5SN3_D8M, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 45: PHASE EU5SN3_D8M % 2 5 3 !
@@ -214,7 +214,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:EUSN_B33
 
 ### TDB models of EUSN_B33 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): EUSN_B33, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): EUSN_B33, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 50: PHASE EUSN_B33 % 2 1 1 !
@@ -245,7 +245,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:EUSN3_L12
 
 ### TDB models of EUSN3_L12 (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): EUSN3_L12, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): EUSN3_L12, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 60: PHASE EUSN3_L12 % 2 1 3 !
@@ -274,7 +274,7 @@ _tdb: _tdb:EuSn-04Liu-LB.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[EuSn-04Liu-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/EuSn-04Liu-LB.tdb): LIQUID, type code %, sha256 `f031ab43145b765a…`
+[EuSn-04Liu-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuSn-04Liu-LB.tdb): LIQUID, type code %, sha256 `f031ab43145b765a…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
@@ -290,8 +290,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -301,22 +301,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

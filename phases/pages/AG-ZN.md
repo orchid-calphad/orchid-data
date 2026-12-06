@@ -40,35 +40,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:AG5ZN8_D82, tdb:AgZn-02Fri-SGSOL.tdb:AG5ZN8_D82, td
 
 ### TDB models of AG5ZN8_D82 (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): AG5ZN8_D82, type code %, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): AG5ZN8_D82, type code %, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 59: PHASE AG5ZN8_D82 % 4 2 2 3 6 !
 60: CONST AG5ZN8_D82 : AG ZN% : AG : AG ZN% : AG ZN : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): AG5ZN8_D82, type code %, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): AG5ZN8_D82, type code %, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 62: PHASE AG5ZN8_D82 % 4 2 2 3 6 !
 63: CONST AG5ZN8_D82 : AG ZN : AG ZN : AG : ZN : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): AG5ZN8_D82, type code %, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): AG5ZN8_D82, type code %, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 46: PHASE AG5ZN8_D82 % 4 2 2 3 6 !
 47: CONST AG5ZN8_D82 : AG ZN% : AG : AG ZN% : AG ZN : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): AG5ZN8_D82, type code %, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): AG5ZN8_D82, type code %, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 48: PHASE AG5ZN8_D82 % 1 1 !
 49: CONST AG5ZN8_D82 : AG ZN : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): AG5ZN8_D82, type code %, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): AG5ZN8_D82, type code %, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 50: PHASE AG5ZN8_D82 % 4 2 2 3 6 !
@@ -105,35 +105,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:AGZN_BB, tdb:AgZn-02Fri-SGSOL.tdb:AGZN_BB, tdb:AgZn
 
 ### TDB models of AGZN_BB (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): AGZN_BB, type code %, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): AGZN_BB, type code %, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 54: PHASE AGZN_BB % 2 1 2 !
 55: CONST AGZN_BB : ZN : AG ZN : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): AGZN_BB, type code %, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): AGZN_BB, type code %, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 57: PHASE AGZN_BB % 2 1 2 !
 58: CONST AGZN_BB : ZN : AG ZN : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): AGZN_BB, type code %, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): AGZN_BB, type code %, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 41: PHASE AGZN_BB % 2 1 2 !
 42: CONST AGZN_BB : ZN : AG ZN : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): AGZN_BB, type code %, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): AGZN_BB, type code %, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 43: PHASE AGZN_BB % 1 1 !
 44: CONST AGZN_BB : AG ZN : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): AGZN_BB, type code %, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): AGZN_BB, type code %, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 45: PHASE AGZN_BB % 1 1 !
@@ -163,35 +163,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:BCC_A2, tdb:AgZn-02Fri-SGSOL.tdb:BCC_A2, tdb:AgZn-9
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): BCC_A2, type code %B, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): BCC_A2, type code %B, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 44: PHASE BCC_A2 %B 2 1 3 !
 45: CONST BCC_A2 : AG ZN : VA : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): BCC_A2, type code %B, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): BCC_A2, type code %B, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 47: PHASE BCC_A2 %B 2 1 3 !
 48: CONST BCC_A2 : AG ZN : VA : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): BCC_A2, type code %B, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): BCC_A2, type code %B, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : AG ZN : VA : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): BCC_A2, type code %B, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): BCC_A2, type code %B, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : AG ZN : VA : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): BCC_A2, type code %B, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): BCC_A2, type code %B, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -221,35 +221,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:FCC_A1, tdb:AgZn-02Fri-SGSOL.tdb:FCC_A1, tdb:AgZn-9
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): FCC_A1, type code %A, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): FCC_A1, type code %A, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 39: PHASE FCC_A1 %A 2 1 1 !
 40: CONST FCC_A1 : AG% ZN : VA : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): FCC_A1, type code %A, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): FCC_A1, type code %A, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 42: PHASE FCC_A1 %A 2 1 1 !
 43: CONST FCC_A1 : AG% ZN : VA : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): FCC_A1, type code %A, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): FCC_A1, type code %A, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : AG% ZN : VA : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): FCC_A1, type code %A, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): FCC_A1, type code %A, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : AG% ZN : VA : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): FCC_A1, type code %A, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): FCC_A1, type code %A, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -279,35 +279,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:HCP_A3, tdb:AgZn-02Fri-SGSOL.tdb:HCP_A3, tdb:AgZn-9
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): HCP_A3, type code %A, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): HCP_A3, type code %A, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 49: PHASE HCP_A3 %A 2 1 0.5 !
 50: CONST HCP_A3 : AG ZN% : VA : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): HCP_A3, type code %A, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): HCP_A3, type code %A, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 52: PHASE HCP_A3 %A 2 1 0.5 !
 53: CONST HCP_A3 : AG ZN% : VA : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): HCP_A3, type code %A, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): HCP_A3, type code %A, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : AG ZN : VA : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): HCP_A3, type code %A, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): HCP_A3, type code %A, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : AG ZN : VA : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): HCP_A3, type code %A, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): HCP_A3, type code %A, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
@@ -339,35 +339,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:HCP_IM_A3, tdb:AgZn-02Fri-SGSOL.tdb:HCP_IM_A3, tdb:
 
 ### TDB models of HCP_IM_A3 (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): HCP_IM_A3, type code %, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): HCP_IM_A3, type code %, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 64: PHASE HCP_IM_A3 % 1 1 !
 65: CONST HCP_IM_A3 : AG ZN : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): HCP_IM_A3, type code %, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): HCP_IM_A3, type code %, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 67: PHASE HCP_IM_A3 % 1 1 !
 68: CONST HCP_IM_A3 : AG ZN : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): HCP_IM_A3, type code %, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): HCP_IM_A3, type code %, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 51: PHASE HCP_IM_A3 % 1 1 !
 52: CONST HCP_IM_A3 : AG ZN : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): HCP_IM_A3, type code %, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): HCP_IM_A3, type code %, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 53: PHASE HCP_IM_A3 % 1 1 !
 54: CONST HCP_IM_A3 : AG ZN : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): HCP_IM_A3, type code %, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): HCP_IM_A3, type code %, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 55: PHASE HCP_IM_A3 % 1 1 !
@@ -396,35 +396,35 @@ _tdb: _tdb:AgZn-02Fri-LB.tdb:LIQUID, tdb:AgZn-02Fri-SGSOL.tdb:LIQUID, tdb:AgZn-9
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[AgZn-02Fri-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-LB.tdb): LIQUID, type code %, sha256 `b8990d47caf560f9…`
+[AgZn-02Fri-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-LB.tdb): LIQUID, type code %, sha256 `b8990d47caf560f9…`
 
 ~~~~text
 34: PHASE LIQUID:L % 1 1 !
 35: CONST LIQUID:L : AG ZN : !
 ~~~~
 
-[AgZn-02Fri-SGSOL.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): LIQUID, type code %, sha256 `0a185d9fbbf51abd…`
+[AgZn-02Fri-SGSOL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-02Fri-SGSOL.tdb): LIQUID, type code %, sha256 `0a185d9fbbf51abd…`
 
 ~~~~text
 37: PHASE LIQUID:L % 1 1 !
 38: CONST LIQUID:L : AG ZN : !
 ~~~~
 
-[AgZn-98Gom.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-98Gom.tdb): LIQUID, type code %, sha256 `1bf7d9cb7ceb2d6f…`
+[AgZn-98Gom.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-98Gom.tdb): LIQUID, type code %, sha256 `1bf7d9cb7ceb2d6f…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : AG ZN : !
 ~~~~
 
-[AgZn-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Lee.tdb): LIQUID, type code %, sha256 `8d7d465d8d2edd39…`
+[AgZn-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Lee.tdb): LIQUID, type code %, sha256 `8d7d465d8d2edd39…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : AG ZN : !
 ~~~~
 
-[AgZn-99Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/AgZn-99Oht.tdb): LIQUID, type code %, sha256 `8ee75db6e0e24c48…`
+[AgZn-99Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgZn-99Oht.tdb): LIQUID, type code %, sha256 `8ee75db6e0e24c48…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -440,8 +440,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -451,22 +451,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

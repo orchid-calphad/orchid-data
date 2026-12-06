@@ -19,10 +19,10 @@ Table: Enthalpy of formation of CaPb3 reported in the literature (9)
 | -34 kJ/mol-atom ± 0.5 | CaPb3 | 300 | experimental | Solution calorimetry | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008; _cites Notin 1989_ [doi](https://doi.org/10.1016/0022-5088%2889%2990177-x) | Table 5, p. 8, row 19; `ORC-AH7AAOAJWZ` |  |
 | -33.8 kJ/mol-atom ± 1.4 | CaPb3 | 800 | experimental | E.m.f. | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008; _cites Nouri 1985_ [doi](https://doi.org/10.1016/0040-6031%2885%2987099-4) | Table 5, p. 8, row 15; `ORC-AMGDFSUCY5` |  |
 | -33.2 kJ/mol-atom ± 2 | CaPb3 | 300 | experimental | Solution calorimetry | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 18; `ORC-D5LWL4JMJH` |  |
-| -36.251 kJ/mol-atom | CaPb3 | 900 | model |  | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [1] Cartigny 2004 | Table 2, p. 3, row 2; `ORC-F63SMGLFSE` |  |
-| -36.251 kJ/mol-atom | CaPb3 | 900 | model | Optimization | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 17; `ORC-HQCKQ5AGCR` |  |
-| -33.966 kJ/mol-atom | CaPb3 | 300 | model | Optimization | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008 | Table 5, p. 8, row 21; `ORC-FTHWSN3N76` |  |
-| -32.358 kJ/mol-atom | CaPb3 | 300 | model | Optimization from \[12\] | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008 | Table 5, p. 8, row 20; `ORC-YLXNO5FYWI` |  |
+| -36.251 kJ/mol-atom | CaPb3 | 900 | model |  | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [1] Cartigny 2004 | Table 2, p. 3, row 2; `ORC-F63SMGLFSE.1d9f12` |  |
+| -36.251 kJ/mol-atom | CaPb3 | 900 | model | Optimization | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 17; `ORC-HQCKQ5AGCR.0a9857` |  |
+| -33.966 kJ/mol-atom | CaPb3 | 300 | model | Optimization | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008 | Table 5, p. 8, row 21; `ORC-FTHWSN3N76.cb411f` |  |
+| -32.358 kJ/mol-atom | CaPb3 | 300 | model | Optimization from \[12\] | [Ca–Pb](https://data.orchid-project.org/systems/CA-PB.html) | [2] Idbenali 2008 | Table 5, p. 8, row 20; `ORC-YLXNO5FYWI.7c8440` |  |
 
 ### Uncertainty budget
 
@@ -62,9 +62,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -74,33 +74,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

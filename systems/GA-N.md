@@ -54,13 +54,13 @@ Table: Enthalpies of formation, Ga–N system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| GaN |  | -157.7 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Madar 1975_ | Table AI, p. 18, row 25; `ORC-MK5TLO3SF5` |  |
-| GaN |  | -157.7 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Karpinski 1984_ | Table AI, p. 18, row 26; `ORC-QQL76BGONT` |  |
-| GaN |  | -156.8 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Ranade 2000_ | Table AI, p. 18, row 27; `ORC-PEOWFV2IWD` |  |
-| GaN |  | -140.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites MacChesney 1970_ | Table AI, p. 18, row 30; `ORC-LHYZF4HQHR` |  |
-| GaN |  | -140 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.925d6c` |  |
-| GaN |  | -117.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Davydov 1999_ | Table AI, p. 18, row 18; `ORC-XNAQL7HNT3.e3beeb` |  |
-| GaN |  | -104.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Hahn 1940_ | Table AI, p. 18, row 24; `ORC-LIAN2RVUAP` |  |
+| GaN |  | -157.7 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Madar 1975_ | Table AI, p. 18, row 25; `ORC-MK5TLO3SF5.de7c9e` |  |
+| GaN |  | -157.7 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Karpinski 1984_ | Table AI, p. 18, row 26; `ORC-QQL76BGONT.4cd724` |  |
+| GaN |  | -156.8 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Ranade 2000_ | Table AI, p. 18, row 27; `ORC-PEOWFV2IWD.bbbc30` |  |
+| GaN |  | -140.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites MacChesney 1970_ | Table AI, p. 18, row 30; `ORC-LHYZF4HQHR.0b64a4` |  |
+| GaN |  | -140 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.518bb7` |  |
+| GaN |  | -117.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Davydov 1999_ | Table AI, p. 18, row 18; `ORC-XNAQL7HNT3.e9f4c2` |  |
+| GaN |  | -104.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Onderka 2002; _cites Hahn 1940_ | Table AI, p. 18, row 24; `ORC-LIAN2RVUAP.ae3d74` |  |
 | GaN | [GaN](https://data.orchid-project.org/compounds/GaN.html) | -52.1 kJ/mol-atom ± 2 | 298.15 | experimental | -63.373 (mp-aaaaabey) | -55.891 (oqmd-6450) | [2] Unland 2003; _cites Hahn 1940_ [doi](https://doi.org/10.1002/zaac.19402440203) | Table 2, p. 3, row 1; `ORC-L4ZDFWE5GW` |  |
 
 ## Other properties
@@ -82,17 +82,17 @@ Table: Heat capacity / entropy / enthalpy, Ga–N system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°298_ | 26 J/mol-formula K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.fd391f` |  |
-| Entropy; _printed: S°298_ | 37 J/mol-formula K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Davydov 1999_ | Table AI, p. 18, row 29; `ORC-E5BA3LD6XE` |  |
-| Entropy; _printed: S°298_ | 36.5 J/mol-formula K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Koshenko 1979_ | Table AI, p. 18, row 28; `ORC-FFB3FKS6MS` |  |
-| Entropy; _printed: ΔmS_ | 67.4 J/mol-formula K | 298.15 | GaN | model | [1] Onderka 2002; _cites Jones 1984_ | Table AI, p. 18, row 19; `ORC-JMWXUEHMPP` |  |
-| Entropy; _printed: ΔmS_ | 67.4 J/mol-formula K | 2700 | GaN | unspecified | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.bd553d` |  |
-| Entropy; _printed: ΔmS_ | 67 J/mol-formula K | 2791 | GaN | unspecified | [1] Onderka 2002; _cites Van 1973_ | Table AI, p. 18, row 15; `ORC-7S4ILD56YN` |  |
-| Entropy; _printed: ΔmS_ | 31.5 J/mol-formula K | 2792 | GaN | unspecified | [1] Onderka 2002; _cites Davydov 1999_ | Table AI, p. 18, row 18; `ORC-XNAQL7HNT3.431058` |  |
-| Heat capacity; _printed: Cp,298_ | 34.03 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.ff131c` |  |
-| Heat capacity; _printed: Cp,298_ | 33.8 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Strelchenko 1984_ | Table AI, p. 18, row 23; `ORC-HIYYHVEOWV` |  |
-| Heat capacity; _printed: Cp,298_ | 37.86 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Marina 1971_ | Table AI, p. 18, row 21; `ORC-PTDCOM6PXE` |  |
-| Heat capacity; _printed: Cp,298_ | 35.19 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Demidenko 1975_ | Table AI, p. 18, row 22; `ORC-UIEMLZI5V4` |  |
+| Entropy; _printed: S°298_ | 26 J/mol-formula K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.92b523` |  |
+| Entropy; _printed: S°298_ | 37 J/mol-formula K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Davydov 1999_ | Table AI, p. 18, row 29; `ORC-E5BA3LD6XE.738bf7` |  |
+| Entropy; _printed: S°298_ | 36.5 J/mol-formula K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Koshenko 1979_ | Table AI, p. 18, row 28; `ORC-FFB3FKS6MS.12276c` |  |
+| Entropy; _printed: ΔmS_ | 67.4 J/mol-formula K | 298.15 | GaN | model | [1] Onderka 2002; _cites Jones 1984_ | Table AI, p. 18, row 19; `ORC-JMWXUEHMPP.d10f63` |  |
+| Entropy; _printed: ΔmS_ | 67.4 J/mol-formula K | 2700 | GaN | unspecified | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.c86f61` |  |
+| Entropy; _printed: ΔmS_ | 67 J/mol-formula K | 2791 | GaN | unspecified | [1] Onderka 2002; _cites Van 1973_ | Table AI, p. 18, row 15; `ORC-7S4ILD56YN.1c456a` |  |
+| Entropy; _printed: ΔmS_ | 31.5 J/mol-formula K | 2792 | GaN | unspecified | [1] Onderka 2002; _cites Davydov 1999_ | Table AI, p. 18, row 18; `ORC-XNAQL7HNT3.9bdec2` |  |
+| Heat capacity; _printed: Cp,298_ | 34.03 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Unland_ | Table AI, p. 18, row 17; `ORC-4T7BA2NHWJ.fa56ff` |  |
+| Heat capacity; _printed: Cp,298_ | 33.8 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Strelchenko 1984_ | Table AI, p. 18, row 23; `ORC-HIYYHVEOWV.f1be70` |  |
+| Heat capacity; _printed: Cp,298_ | 37.86 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Marina 1971_ | Table AI, p. 18, row 21; `ORC-PTDCOM6PXE.9077f7` |  |
+| Heat capacity; _printed: Cp,298_ | 35.19 J/mol (basis unstated)/K | 298.15 | GaN | unspecified | [1] Onderka 2002; _cites Demidenko 1975_ | Table AI, p. 18, row 22; `ORC-UIEMLZI5V4.638761` |  |
 
 ## Sources
 
@@ -103,10 +103,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -116,42 +116,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

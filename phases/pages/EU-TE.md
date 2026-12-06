@@ -35,14 +35,14 @@ _tdb: _tdb:EuTe-15Gha.tdb:HEXAGONAL_A8, tdb:EuTe-21Don.tdb:HEXAGONAL_A8
 
 ### TDB models of HEXAGONAL_A8 (2): PHASE and CONSTITUENT statements as written
 
-[EuTe-15Gha.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-15Gha.tdb): HEXAGONAL_A8, type code %, sha256 `fe1f8b4811f1b60f…`
+[EuTe-15Gha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-15Gha.tdb): HEXAGONAL_A8, type code %, sha256 `fe1f8b4811f1b60f…`
 
 ~~~~text
 39: PHASE HEXAGONAL_A8 % 1 1 !
 40: CONST HEXAGONAL_A8 : TE : !
 ~~~~
 
-[EuTe-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-21Don.tdb): HEXAGONAL_A8, type code %, sha256 `fd5d8bba8db3f01f…`
+[EuTe-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-21Don.tdb): HEXAGONAL_A8, type code %, sha256 `fd5d8bba8db3f01f…`
 
 ~~~~text
 31: PHASE HEXAGONAL_A8 % 1 1 !
@@ -72,14 +72,14 @@ _tdb: _tdb:EuTe-15Gha.tdb:BCC_A2, tdb:EuTe-21Don.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[EuTe-15Gha.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-15Gha.tdb): BCC_A2, type code %B, sha256 `fe1f8b4811f1b60f…`
+[EuTe-15Gha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-15Gha.tdb): BCC_A2, type code %B, sha256 `fe1f8b4811f1b60f…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : EU : VA : !
 ~~~~
 
-[EuTe-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-21Don.tdb): BCC_A2, type code %B, sha256 `fd5d8bba8db3f01f…`
+[EuTe-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-21Don.tdb): BCC_A2, type code %B, sha256 `fd5d8bba8db3f01f…`
 
 ~~~~text
 24: PHASE BCC_A2 %B 2 1 3 !
@@ -111,14 +111,14 @@ _tdb: _tdb:EuTe-15Gha.tdb:EU3TE7, tdb:EuTe-21Don.tdb:EU3TE7
 
 ### TDB models of EU3TE7 (2): PHASE and CONSTITUENT statements as written
 
-[EuTe-15Gha.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-15Gha.tdb): EU3TE7, type code %, sha256 `fe1f8b4811f1b60f…`
+[EuTe-15Gha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-15Gha.tdb): EU3TE7, type code %, sha256 `fe1f8b4811f1b60f…`
 
 ~~~~text
 54: PHASE EU3TE7 % 2 3 7 !
 55: CONST EU3TE7 : EU : TE : !
 ~~~~
 
-[EuTe-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-21Don.tdb): EU3TE7, type code %, sha256 `fd5d8bba8db3f01f…`
+[EuTe-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-21Don.tdb): EU3TE7, type code %, sha256 `fd5d8bba8db3f01f…`
 
 ~~~~text
 46: PHASE EU3TE7 % 2 3 7 !
@@ -150,14 +150,14 @@ _tdb: _tdb:EuTe-15Gha.tdb:EU4TE7, tdb:EuTe-21Don.tdb:EU4TE7
 
 ### TDB models of EU4TE7 (2): PHASE and CONSTITUENT statements as written
 
-[EuTe-15Gha.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-15Gha.tdb): EU4TE7, type code %, sha256 `fe1f8b4811f1b60f…`
+[EuTe-15Gha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-15Gha.tdb): EU4TE7, type code %, sha256 `fe1f8b4811f1b60f…`
 
 ~~~~text
 49: PHASE EU4TE7 % 2 4 7 !
 50: CONST EU4TE7 : EU : TE : !
 ~~~~
 
-[EuTe-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-21Don.tdb): EU4TE7, type code %, sha256 `fd5d8bba8db3f01f…`
+[EuTe-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-21Don.tdb): EU4TE7, type code %, sha256 `fd5d8bba8db3f01f…`
 
 ~~~~text
 41: PHASE EU4TE7 % 2 4 7 !
@@ -186,14 +186,14 @@ _tdb: _tdb:EuTe-15Gha.tdb:EUTE_B1, tdb:EuTe-21Don.tdb:EUTE_B1
 
 ### TDB models of EUTE_B1 (2): PHASE and CONSTITUENT statements as written
 
-[EuTe-15Gha.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-15Gha.tdb): EUTE_B1, type code %, sha256 `fe1f8b4811f1b60f…`
+[EuTe-15Gha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-15Gha.tdb): EUTE_B1, type code %, sha256 `fe1f8b4811f1b60f…`
 
 ~~~~text
 44: PHASE EUTE_B1 % 2 1 1 !
 45: CONST EUTE_B1 : EU% TE : TE : !
 ~~~~
 
-[EuTe-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-21Don.tdb): EUTE_B1, type code %, sha256 `fd5d8bba8db3f01f…`
+[EuTe-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-21Don.tdb): EUTE_B1, type code %, sha256 `fd5d8bba8db3f01f…`
 
 ~~~~text
 36: PHASE EUTE_B1 % 2 1 1 !
@@ -222,14 +222,14 @@ _tdb: _tdb:EuTe-15Gha.tdb:LIQUID, tdb:EuTe-21Don.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[EuTe-15Gha.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-15Gha.tdb): LIQUID, type code %, sha256 `fe1f8b4811f1b60f…`
+[EuTe-15Gha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-15Gha.tdb): LIQUID, type code %, sha256 `fe1f8b4811f1b60f…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : EU TE : !
 ~~~~
 
-[EuTe-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/EuTe-21Don.tdb): LIQUID, type code %, sha256 `fd5d8bba8db3f01f…`
+[EuTe-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/EuTe-21Don.tdb): LIQUID, type code %, sha256 `fd5d8bba8db3f01f…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
@@ -245,8 +245,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -256,22 +256,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

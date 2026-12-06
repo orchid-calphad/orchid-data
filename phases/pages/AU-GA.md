@@ -25,7 +25,7 @@ Table: Phases of the Au–Ga system (14)
 | [BCC_A2](#phase-au-ga-bcc-a2); _phase:au-ga:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | not stable in 3 calculated diagram(s) | 0 | 3 |
 | [FCC_A1](#phase-au-ga-fcc-a1); _phase:au-ga:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 300–1350.33 K, x(Ga) 0–0.12333 | 25 | 3 |
 | [HCP_A3](#phase-au-ga-hcp-a3); _phase:au-ga:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | not stable in 3 calculated diagram(s) | 0 | 3 |
-| [LIQUID](#phase-au-ga-liquid); _phase:au-ga:liquid_ | liquid | liquid | stable in 3 of 3 calculated diagram(s): 302.81–2500 K, x(Ga) 0–1 | 124 | 3 |
+| [LIQUID](#phase-au-ga-liquid); _phase:au-ga:liquid_ | liquid | liquid | stable in 3 of 3 calculated diagram(s): 302.81–2500 K, x(Ga) 0–1 | 129 | 3 |
 
 ## ORTHORHOMBIC_A11 (Au–Ga)
 
@@ -43,21 +43,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:ORTHORHOMBIC_A11, tdb:AuGa-11Wan.tdb:ORTHORHOMBIC_A11,
 
 ### TDB models of ORTHORHOMBIC_A11 (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): ORTHORHOMBIC_A11, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): ORTHORHOMBIC_A11, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 52: PHASE ORTHORHOMBIC_A11 % 1 1 !
 53: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): ORTHORHOMBIC_A11, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): ORTHORHOMBIC_A11, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 45: PHASE ORTHORHOMBIC_A11 % 1 1 !
 46: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): ORTHORHOMBIC_A11, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): ORTHORHOMBIC_A11, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 46: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -95,7 +95,7 @@ _tdb: _tdb:AuGa-10Liu.tdb:AU7GA
 
 ### TDB models of AU7GA (1): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 58: PHASE AU7GA % 2 7 1 !
@@ -131,21 +131,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:AU7GA2_HT, tdb:AuGa-11Wan.tdb:AU7GA2_HT, tdb:AuGa-17Je
 
 ### TDB models of AU7GA2_HT (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA2_HT, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA2_HT, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 63: PHASE AU7GA2_HT % 2 7 2 !
 64: CONST AU7GA2_HT : AU : AU GA% : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): AU7GA2_HT, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): AU7GA2_HT, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 56: PHASE AU7GA2_HT % 2 0.7895 0.2105 !
 57: CONST AU7GA2_HT : AU : GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): AU7GA2_HT, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): AU7GA2_HT, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 57: PHASE AU7GA2_HT % 2 0.7895 0.2105 !
@@ -182,21 +182,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:AU7GA2_LT, tdb:AuGa-11Wan.tdb:AU7GA2_LT, tdb:AuGa-17Je
 
 ### TDB models of AU7GA2_LT (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA2_LT, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA2_LT, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 68: PHASE AU7GA2_LT % 2 7 2 !
 69: CONST AU7GA2_LT : AU% GA : AU GA% : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): AU7GA2_LT, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): AU7GA2_LT, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 61: PHASE AU7GA2_LT % 2 7 2 !
 62: CONST AU7GA2_LT : AU : GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): AU7GA2_LT, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): AU7GA2_LT, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 62: PHASE AU7GA2_LT % 2 7 2 !
@@ -232,14 +232,14 @@ _tdb: _tdb:AuGa-11Wan.tdb:AU7GA3, tdb:AuGa-17Jen.tdb:AU7GA3
 
 ### TDB models of AU7GA3 (2): PHASE and CONSTITUENT statements as written
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): AU7GA3, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): AU7GA3, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 66: PHASE AU7GA3 % 2 7 3 !
 67: CONST AU7GA3 : AU : GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): AU7GA3, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): AU7GA3, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 67: PHASE AU7GA3 % 2 7 3 !
@@ -274,7 +274,7 @@ _tdb: _tdb:AuGa-10Liu.tdb:AU7GA3_HT
 
 ### TDB models of AU7GA3_HT (1): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA3_HT, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA3_HT, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 78: PHASE AU7GA3_HT % 2 7 3 !
@@ -304,7 +304,7 @@ _tdb: _tdb:AuGa-10Liu.tdb:AU7GA3_LT
 
 ### TDB models of AU7GA3_LT (1): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA3_LT, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AU7GA3_LT, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 73: PHASE AU7GA3_LT % 2 7 3 !
@@ -338,14 +338,14 @@ _tdb: _tdb:AuGa-11Wan.tdb:AU8GA, tdb:AuGa-17Jen.tdb:AU8GA
 
 ### TDB models of AU8GA (2): PHASE and CONSTITUENT statements as written
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): AU8GA, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): AU8GA, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 51: PHASE AU8GA % 1 1 !
 52: CONST AU8GA : AU GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): AU8GA, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): AU8GA, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 52: PHASE AU8GA % 1 1 !
@@ -384,21 +384,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:AUGA_B31, tdb:AuGa-11Wan.tdb:AUGA_B31, tdb:AuGa-17Jen.
 
 ### TDB models of AUGA_B31 (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AUGA_B31, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AUGA_B31, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 83: PHASE AUGA_B31 % 2 1 1 !
 84: CONST AUGA_B31 : AU : GA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): AUGA_B31, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): AUGA_B31, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 71: PHASE AUGA_B31 % 2 1 1 !
 72: CONST AUGA_B31 : AU : GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): AUGA_B31, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): AUGA_B31, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 72: PHASE AUGA_B31 % 2 1 1 !
@@ -435,21 +435,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:AUGA2_C1, tdb:AuGa-11Wan.tdb:AUGA2_C1, tdb:AuGa-17Jen.
 
 ### TDB models of AUGA2_C1 (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): AUGA2_C1, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): AUGA2_C1, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 88: PHASE AUGA2_C1 % 2 1 2 !
 89: CONST AUGA2_C1 : AU : GA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): AUGA2_C1, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): AUGA2_C1, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 76: PHASE AUGA2_C1 % 2 1 2 !
 77: CONST AUGA2_C1 : AU : GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): AUGA2_C1, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): AUGA2_C1, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 77: PHASE AUGA2_C1 % 2 1 2 !
@@ -481,21 +481,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:BCC_A2, tdb:AuGa-11Wan.tdb:BCC_A2, tdb:AuGa-17Jen.tdb:
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): BCC_A2, type code %B, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): BCC_A2, type code %B, sha256 `51eea597b194a708…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : AU GA : VA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): BCC_A2, type code %B, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): BCC_A2, type code %B, sha256 `c221358471cb158d…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : AU GA : VA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): BCC_A2, type code %B, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): BCC_A2, type code %B, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -526,21 +526,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:FCC_A1, tdb:AuGa-11Wan.tdb:FCC_A1, tdb:AuGa-17Jen.tdb:
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): FCC_A1, type code %A, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): FCC_A1, type code %A, sha256 `51eea597b194a708…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : AU% GA : VA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): FCC_A1, type code %A, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): FCC_A1, type code %A, sha256 `c221358471cb158d…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : AU% GA : VA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): FCC_A1, type code %A, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): FCC_A1, type code %A, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -574,21 +574,21 @@ _tdb: _tdb:AuGa-10Liu.tdb:HCP_A3, tdb:AuGa-11Wan.tdb:HCP_A3, tdb:AuGa-17Jen.tdb:
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): HCP_A3, type code %A, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): HCP_A3, type code %A, sha256 `51eea597b194a708…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : AU GA : VA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): HCP_A3, type code %A, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): HCP_A3, type code %A, sha256 `c221358471cb158d…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : AU GA : VA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): HCP_A3, type code %A, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): HCP_A3, type code %A, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
@@ -609,31 +609,31 @@ _assessment that models this phase_
 - Id: `phase:au-ga:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
 - Stability: stable in 3 of 3 calculated diagram(s): 302.81–2500 K, x(Ga) 0–1
-- Literature: 124 values (99 accepted) from 3 papers
+- Literature: 129 values (104 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:au-ga:liquid)
 
-Names (7): _corpus: _corpus:phase:au-ga:liquid  
-_paper: _paper:10.1007/s11669-017-0543-x:L, paper:10.1016/j.calphad.2010.10.009:L, paper:10.1016/j.jallcom.2010.08.044:liq.  
+Names (8): _corpus: _corpus:phase:au-ga:liquid  
+_paper: _paper:10.1007/s11669-017-0543-x:L, paper:10.1007/s11669-017-0543-x:liquid, paper:10.1016/j.calphad.2010.10.009:L, paper:10.1016/j.jallcom.2010.08.044:liq.  
 _tdb: _tdb:AuGa-10Liu.tdb:LIQUID, tdb:AuGa-11Wan.tdb:LIQUID, tdb:AuGa-17Jen.tdb:LIQUID  
 
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[AuGa-10Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-10Liu.tdb): LIQUID, type code %, sha256 `51eea597b194a708…`
+[AuGa-10Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-10Liu.tdb): LIQUID, type code %, sha256 `51eea597b194a708…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : AU GA : !
 ~~~~
 
-[AuGa-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-11Wan.tdb): LIQUID, type code %, sha256 `c221358471cb158d…`
+[AuGa-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-11Wan.tdb): LIQUID, type code %, sha256 `c221358471cb158d…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : AU GA : !
 ~~~~
 
-[AuGa-17Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/AuGa-17Jen.tdb): LIQUID, type code %, sha256 `f48e0a641b8f1573…`
+[AuGa-17Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuGa-17Jen.tdb): LIQUID, type code %, sha256 `f48e0a641b8f1573…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -655,8 +655,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -666,22 +666,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

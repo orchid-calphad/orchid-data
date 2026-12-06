@@ -118,21 +118,21 @@ Table: Enthalpies of formation, Bi–Ce system (15)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ce2Bi | [BiCe2](https://data.orchid-project.org/compounds/BiCe2.html) | -84 kJ/mol-atom |  | model | -52.748 (mp-aaacjhtf) | -67.745 (oqmd-28711) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 13; `ORC-37QYNVNWGL.423e87` |  |
-| Ce2Bi | [BiCe2](https://data.orchid-project.org/compounds/BiCe2.html) | -81.6 kJ/mol-atom | 298.15 | experimental | -52.748 (mp-aaacjhtf) | -67.745 (oqmd-28711) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 14; `ORC-TBUT4TDDGS.00931e` |  |
-| Ce2Bi | [BiCe2](https://data.orchid-project.org/compounds/BiCe2.html) | -81.421 kJ/mol-atom |  | model | -52.748 (mp-aaacjhtf) | -67.745 (oqmd-28711) | [1] Wang 2017 | Table 8, p. 6, row 15; `ORC-WK3XZ5EHJA.69726b` |  |
-| Ce4Bi3 | [Bi3Ce4](https://data.orchid-project.org/compounds/Bi3Ce4.html) | -101.54 kJ/mol-atom |  | model | -67.761 (mp-aaaabiki) | -83.921 (oqmd-18228) | [1] Wang 2017 | Table 8, p. 6, row 9; `ORC-7BBIXGA67V.9ce24e` |  |
-| Ce4Bi3 | [Bi3Ce4](https://data.orchid-project.org/compounds/Bi3Ce4.html) | -101.3 kJ/mol-atom | 298.15 | experimental | -67.761 (mp-aaaabiki) | -83.921 (oqmd-18228) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 8; `ORC-URCD42J6HC.67e42b` |  |
-| Ce4Bi3 | [Bi3Ce4](https://data.orchid-project.org/compounds/Bi3Ce4.html) | -99 kJ/mol-atom |  | model | -67.761 (mp-aaaabiki) | -83.921 (oqmd-18228) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 7; `ORC-43EX2OEKAV.7db9cd` |  |
-| Ce5Bi3 | [Bi3Ce5](https://data.orchid-project.org/compounds/Bi3Ce5.html) | -92 kJ/mol-atom |  | model | -56.273 (mp-aaacpqwq) | -77.552 (oqmd-28710) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 10; `ORC-WRTAKMAUKW.79e2a9` |  |
-| Ce5Bi3 | [Bi3Ce5](https://data.orchid-project.org/compounds/Bi3Ce5.html) | -91.762 kJ/mol-atom |  | model | -56.273 (mp-aaacpqwq) | -77.552 (oqmd-28710) | [1] Wang 2017 | Table 8, p. 6, row 12; `ORC-S2JR46GW3J.213d25` |  |
-| Ce5Bi3 | [Bi3Ce5](https://data.orchid-project.org/compounds/Bi3Ce5.html) | -91.7 kJ/mol-atom | 298.15 | experimental | -56.273 (mp-aaacpqwq) | -77.552 (oqmd-28710) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 11; `ORC-ZK3NKCG3OO.8dee39` |  |
-| CeBi | [BiCe](https://data.orchid-project.org/compounds/BiCe.html) | -114.7 kJ/mol-atom | 298.15 | experimental | -78.443 (mp-aaaabilp) | -95.287 (oqmd-10917) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 5; `ORC-VVTHY5FPN7.3c6009` |  |
-| CeBi | [BiCe](https://data.orchid-project.org/compounds/BiCe.html) | -114.32 kJ/mol-atom |  | model | -78.443 (mp-aaaabilp) | -95.287 (oqmd-10917) | [1] Wang 2017 | Table 8, p. 6, row 6; `ORC-W3QEECN5RM.28e57c` |  |
-| CeBi | [BiCe](https://data.orchid-project.org/compounds/BiCe.html) | -102 kJ/mol-atom |  | model | -78.443 (mp-aaaabilp) | -95.287 (oqmd-10917) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 4; `ORC-RH2DIHJICV.318462` |  |
-| CeBi2 | [Bi2Ce](https://data.orchid-project.org/compounds/Bi2Ce.html) | -84 kJ/mol-atom |  | model |  | -65.432 (oqmd-1927690) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 1; `ORC-53QOZFQ4VC.503ac5` |  |
-| CeBi2 | [Bi2Ce](https://data.orchid-project.org/compounds/Bi2Ce.html) | -77.578 kJ/mol-atom |  | model |  | -65.432 (oqmd-1927690) | [1] Wang 2017 | Table 8, p. 6, row 3; `ORC-O64SEHJNKM.020da1` |  |
-| CeBi2 | [Bi2Ce](https://data.orchid-project.org/compounds/Bi2Ce.html) | -77.5 kJ/mol-atom | 298.15 | experimental |  | -65.432 (oqmd-1927690) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 2; `ORC-JDRVVHMRD6.133e1a` |  |
+| Ce2Bi | [BiCe2](https://data.orchid-project.org/compounds/BiCe2.html) | -84 kJ/mol-atom |  | model | -52.748 (mp-aaacjhtf) | -67.745 (oqmd-28711) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 13; `ORC-37QYNVNWGL.acdfbf` |  |
+| Ce2Bi | [BiCe2](https://data.orchid-project.org/compounds/BiCe2.html) | -81.6 kJ/mol-atom | 298.15 | experimental | -52.748 (mp-aaacjhtf) | -67.745 (oqmd-28711) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 14; `ORC-TBUT4TDDGS.04c534` |  |
+| Ce2Bi | [BiCe2](https://data.orchid-project.org/compounds/BiCe2.html) | -81.421 kJ/mol-atom |  | model | -52.748 (mp-aaacjhtf) | -67.745 (oqmd-28711) | [1] Wang 2017 | Table 8, p. 6, row 15; `ORC-WK3XZ5EHJA.8f02c2` |  |
+| Ce4Bi3 | [Bi3Ce4](https://data.orchid-project.org/compounds/Bi3Ce4.html) | -101.54 kJ/mol-atom |  | model | -67.761 (mp-aaaabiki) | -83.921 (oqmd-18228) | [1] Wang 2017 | Table 8, p. 6, row 9; `ORC-7BBIXGA67V.686e82` |  |
+| Ce4Bi3 | [Bi3Ce4](https://data.orchid-project.org/compounds/Bi3Ce4.html) | -101.3 kJ/mol-atom | 298.15 | experimental | -67.761 (mp-aaaabiki) | -83.921 (oqmd-18228) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 8; `ORC-URCD42J6HC.59d850` |  |
+| Ce4Bi3 | [Bi3Ce4](https://data.orchid-project.org/compounds/Bi3Ce4.html) | -99 kJ/mol-atom |  | model | -67.761 (mp-aaaabiki) | -83.921 (oqmd-18228) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 7; `ORC-43EX2OEKAV.285198` |  |
+| Ce5Bi3 | [Bi3Ce5](https://data.orchid-project.org/compounds/Bi3Ce5.html) | -92 kJ/mol-atom |  | model | -56.273 (mp-aaacpqwq) | -77.552 (oqmd-28710) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 10; `ORC-WRTAKMAUKW.b74f67` |  |
+| Ce5Bi3 | [Bi3Ce5](https://data.orchid-project.org/compounds/Bi3Ce5.html) | -91.762 kJ/mol-atom |  | model | -56.273 (mp-aaacpqwq) | -77.552 (oqmd-28710) | [1] Wang 2017 | Table 8, p. 6, row 12; `ORC-S2JR46GW3J.c85544` |  |
+| Ce5Bi3 | [Bi3Ce5](https://data.orchid-project.org/compounds/Bi3Ce5.html) | -91.7 kJ/mol-atom | 298.15 | experimental | -56.273 (mp-aaacpqwq) | -77.552 (oqmd-28710) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 11; `ORC-ZK3NKCG3OO.5e41ca` |  |
+| CeBi | [BiCe](https://data.orchid-project.org/compounds/BiCe.html) | -114.7 kJ/mol-atom | 298.15 | experimental | -78.443 (mp-aaaabilp) | -95.287 (oqmd-10917) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 5; `ORC-VVTHY5FPN7.b88ad6` |  |
+| CeBi | [BiCe](https://data.orchid-project.org/compounds/BiCe.html) | -114.32 kJ/mol-atom |  | model | -78.443 (mp-aaaabilp) | -95.287 (oqmd-10917) | [1] Wang 2017 | Table 8, p. 6, row 6; `ORC-W3QEECN5RM.62764d` |  |
+| CeBi | [BiCe](https://data.orchid-project.org/compounds/BiCe.html) | -102 kJ/mol-atom |  | model | -78.443 (mp-aaaabilp) | -95.287 (oqmd-10917) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 4; `ORC-RH2DIHJICV.25c1f0` |  |
+| CeBi2 | [Bi2Ce](https://data.orchid-project.org/compounds/Bi2Ce.html) | -84 kJ/mol-atom |  | model |  | -65.432 (oqmd-1927690) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 8, p. 6, row 1; `ORC-53QOZFQ4VC.e8af13` |  |
+| CeBi2 | [Bi2Ce](https://data.orchid-project.org/compounds/Bi2Ce.html) | -77.578 kJ/mol-atom |  | model |  | -65.432 (oqmd-1927690) | [1] Wang 2017 | Table 8, p. 6, row 3; `ORC-O64SEHJNKM.efedac` |  |
+| CeBi2 | [Bi2Ce](https://data.orchid-project.org/compounds/Bi2Ce.html) | -77.5 kJ/mol-atom | 298.15 | experimental |  | -65.432 (oqmd-1927690) | [1] Wang 2017; _cites Borzone 1978_ [doi](https://doi.org/10.1016/0022-5088%2878%2990067-x) | Table 8, p. 6, row 2; `ORC-JDRVVHMRD6.17286e` |  |
 
 ## Other properties
 
@@ -152,11 +152,11 @@ Table: Formation, Bi–Ce system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -6.36 J/mol (basis unstated)/K |  | Ce2Bi; _alloy: Ce 0.667_ | model | [1] Wang 2017 | Table 10, p. 7, row 10; `ORC-NXYZLYGHWX` |  |
-| Entropy of formation; _printed: ΔSf_ | -8.88 J/mol (basis unstated)/K |  | Ce4Bi3; _alloy: Ce 0.571_ | model | [1] Wang 2017 | Table 10, p. 7, row 8; `ORC-ST6GWJWJAV` |  |
-| Entropy of formation; _printed: ΔSf_ | -8.17 J/mol (basis unstated)/K |  | Ce5Bi3; _alloy: Ce 0.625_ | model | [1] Wang 2017 | Table 10, p. 7, row 9; `ORC-EWVJHQL7XY` |  |
-| Entropy of formation; _printed: ΔSf_ | -15.5 J/mol (basis unstated)/K |  | CeBi; _alloy: Ce 0.5_ | model | [1] Wang 2017 | Table 10, p. 7, row 7; `ORC-QWFVNK6G3P` |  |
-| Entropy of formation; _printed: ΔSf_ | -6.2 J/mol (basis unstated)/K |  | CeBi2; _alloy: Ce 0.333_ | model | [1] Wang 2017 | Table 10, p. 7, row 6; `ORC-2PFCKSPRBL` |  |
+| Entropy of formation; _printed: ΔSf_ | -6.36 J/mol (basis unstated)/K |  | Ce2Bi; _alloy: Ce 0.667_ | model | [1] Wang 2017 | Table 10, p. 7, row 10; `ORC-NXYZLYGHWX.f60d46` |  |
+| Entropy of formation; _printed: ΔSf_ | -8.88 J/mol (basis unstated)/K |  | Ce4Bi3; _alloy: Ce 0.571_ | model | [1] Wang 2017 | Table 10, p. 7, row 8; `ORC-ST6GWJWJAV.b23daa` |  |
+| Entropy of formation; _printed: ΔSf_ | -8.17 J/mol (basis unstated)/K |  | Ce5Bi3; _alloy: Ce 0.625_ | model | [1] Wang 2017 | Table 10, p. 7, row 9; `ORC-EWVJHQL7XY.0425cc` |  |
+| Entropy of formation; _printed: ΔSf_ | -15.5 J/mol (basis unstated)/K |  | CeBi; _alloy: Ce 0.5_ | model | [1] Wang 2017 | Table 10, p. 7, row 7; `ORC-QWFVNK6G3P.ffaddd` |  |
+| Entropy of formation; _printed: ΔSf_ | -6.2 J/mol (basis unstated)/K |  | CeBi2; _alloy: Ce 0.333_ | model | [1] Wang 2017 | Table 10, p. 7, row 6; `ORC-2PFCKSPRBL.158310` |  |
 
 ### Mixing / partial (5)
 
@@ -164,11 +164,11 @@ Table: Mixing / partial, Bi–Ce system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: Driving force_ | 12.7547 kJ/mol (basis unstated) | 773 | Ce2Bi; _alloy: Ce 0.666667_ | model | [2] Li 2012 | Table 6, p. 6, row 1; `ORC-Z2BJS7WTQE` |  |
-| Gibbs energy of mixing; _printed: Driving force_ | 28.4546 kJ/mol (basis unstated) | 773 | Ce4Bi3; _alloy: Ce 0.571429_ | model | [2] Li 2012 | Table 6, p. 6, row 3; `ORC-2OALGLPX2I` |  |
-| Gibbs energy of mixing; _printed: Driving force_ | 20.8938 kJ/mol (basis unstated) | 773 | Ce5Bi3; _alloy: Ce 0.625_ | model | [2] Li 2012 | Table 6, p. 6, row 2; `ORC-6JDZ3YDXPW` |  |
-| Gibbs energy of mixing; _printed: Driving force_ | 33.6822 kJ/mol (basis unstated) | 773 | CeBi; _alloy: Ce 0.5_ | model | [2] Li 2012 | Table 6, p. 6, row 4; `ORC-LKEXL464XT` |  |
-| Gibbs energy of mixing; _printed: Driving force_ | 7.12328 kJ/mol (basis unstated) | 773 | CeBi2; _alloy: Ce 0.333333_ | model | [2] Li 2012 | Table 6, p. 6, row 5; `ORC-PSNFCMVSKQ` |  |
+| Gibbs energy of mixing; _printed: Driving force_ | 12.7547 kJ/mol (basis unstated) | 773 | Ce2Bi; _alloy: Ce 0.666667_ | model | [2] Li 2012 | Table 6, p. 6, row 1; `ORC-Z2BJS7WTQE.4ef639` |  |
+| Gibbs energy of mixing; _printed: Driving force_ | 28.4546 kJ/mol (basis unstated) | 773 | Ce4Bi3; _alloy: Ce 0.571429_ | model | [2] Li 2012 | Table 6, p. 6, row 3; `ORC-2OALGLPX2I.abd542` |  |
+| Gibbs energy of mixing; _printed: Driving force_ | 20.8938 kJ/mol (basis unstated) | 773 | Ce5Bi3; _alloy: Ce 0.625_ | model | [2] Li 2012 | Table 6, p. 6, row 2; `ORC-6JDZ3YDXPW.399b40` |  |
+| Gibbs energy of mixing; _printed: Driving force_ | 33.6822 kJ/mol (basis unstated) | 773 | CeBi; _alloy: Ce 0.5_ | model | [2] Li 2012 | Table 6, p. 6, row 4; `ORC-LKEXL464XT.54abe0` |  |
+| Gibbs energy of mixing; _printed: Driving force_ | 7.12328 kJ/mol (basis unstated) | 773 | CeBi2; _alloy: Ce 0.333333_ | model | [2] Li 2012 | Table 6, p. 6, row 5; `ORC-PSNFCMVSKQ.e1c660` |  |
 
 ### Activity / EMF / Gibbs energy (2)
 
@@ -176,8 +176,8 @@ Table: Activity / EMF / Gibbs energy, Bi–Ce system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity coefficient; _printed: Log(activity coefficient)_ | -10.8 unknown | 873 | liquid | model | [1] Wang 2017 | Table 11, p. 8, row 3; `ORC-TRRSZATTG7` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -10.1 unknown | 923 | liquid | model | [1] Wang 2017 | Table 11, p. 8, row 6; `ORC-FTQIWFHMMA` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -10.8 unknown | 873 | liquid | model | [1] Wang 2017 | Table 11, p. 8, row 3; `ORC-TRRSZATTG7.21859d` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -10.1 unknown | 923 | liquid | model | [1] Wang 2017 | Table 11, p. 8, row 6; `ORC-FTQIWFHMMA.2823a8` |  |
 
 ## Sources
 
@@ -188,10 +188,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -201,42 +201,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

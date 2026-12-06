@@ -35,21 +35,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:BCC_A2, tdb:DyFe-23Ye.tdb:BCC_A2, tdb:DyFe-94Lan.tdb:B
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): BCC_A2, type code %B, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): BCC_A2, type code %B, sha256 `47f67b915e3458af…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : DY FE : VA : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): BCC_A2, type code %B, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): BCC_A2, type code %B, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
 41: CONST BCC_A2 : DY FE : VA : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): BCC_A2, type code %B, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): BCC_A2, type code %B, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -80,21 +80,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:DY2FE17, tdb:DyFe-23Ye.tdb:DY2FE17, tdb:DyFe-94Lan.tdb
 
 ### TDB models of DY2FE17 (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): DY2FE17, type code %A, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): DY2FE17, type code %A, sha256 `47f67b915e3458af…`
 
 ~~~~text
 57: PHASE DY2FE17 %A 2 2 17 !
 58: CONST DY2FE17 : DY : FE : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): DY2FE17, type code %A, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): DY2FE17, type code %A, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 65: PHASE DY2FE17 %A 2 2 17 !
 66: CONST DY2FE17 : DY : FE : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): DY2FE17, type code %, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): DY2FE17, type code %, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 60: PHASE DY2FE17 % 2 2 17 !
@@ -123,21 +123,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:DY6FE23_D8A, tdb:DyFe-23Ye.tdb:DY6FE23_D8A, tdb:DyFe-9
 
 ### TDB models of DY6FE23_D8A (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): DY6FE23_D8A, type code %A, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): DY6FE23_D8A, type code %A, sha256 `47f67b915e3458af…`
 
 ~~~~text
 52: PHASE DY6FE23_D8A %A 2 6 23 !
 53: CONST DY6FE23_D8A : DY : FE : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): DY6FE23_D8A, type code %A, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): DY6FE23_D8A, type code %A, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 60: PHASE DY6FE23_D8A %A 2 6 23 !
 61: CONST DY6FE23_D8A : DY : FE : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): DY6FE23_D8A, type code %, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): DY6FE23_D8A, type code %, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 55: PHASE DY6FE23_D8A % 2 6 23 !
@@ -169,21 +169,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:DYFE2_C15, tdb:DyFe-23Ye.tdb:DYFE2_C15, tdb:DyFe-94Lan
 
 ### TDB models of DYFE2_C15 (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): DYFE2_C15, type code %A, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): DYFE2_C15, type code %A, sha256 `47f67b915e3458af…`
 
 ~~~~text
 42: PHASE DYFE2_C15 %A 2 1 2 !
 43: CONST DYFE2_C15 : DY : FE : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): DYFE2_C15, type code %A, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): DYFE2_C15, type code %A, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 50: PHASE DYFE2_C15 %A 2 1 2 !
 51: CONST DYFE2_C15 : DY : FE : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): DYFE2_C15, type code %, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): DYFE2_C15, type code %, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 45: PHASE DYFE2_C15 % 2 1 2 !
@@ -214,21 +214,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:DYFE3, tdb:DyFe-23Ye.tdb:DYFE3, tdb:DyFe-94Lan.tdb:DYF
 
 ### TDB models of DYFE3 (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): DYFE3, type code %A, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): DYFE3, type code %A, sha256 `47f67b915e3458af…`
 
 ~~~~text
 47: PHASE DYFE3 %A 2 1 3 !
 48: CONST DYFE3 : DY : FE : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): DYFE3, type code %A, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): DYFE3, type code %A, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 55: PHASE DYFE3 %A 2 1 3 !
 56: CONST DYFE3 : DY : FE : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): DYFE3, type code %, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): DYFE3, type code %, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 50: PHASE DYFE3 % 2 1 3 !
@@ -256,21 +256,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:FCC_A1, tdb:DyFe-23Ye.tdb:FCC_A1, tdb:DyFe-94Lan.tdb:F
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): FCC_A1, type code %A, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): FCC_A1, type code %A, sha256 `47f67b915e3458af…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : DY FE% : VA : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): FCC_A1, type code %A, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): FCC_A1, type code %A, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
 36: CONST FCC_A1 : DY FE% : VA : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): FCC_A1, type code %A, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): FCC_A1, type code %A, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -298,21 +298,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:HCP_A3, tdb:DyFe-23Ye.tdb:HCP_A3, tdb:DyFe-94Lan.tdb:H
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): HCP_A3, type code %, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): HCP_A3, type code %, sha256 `47f67b915e3458af…`
 
 ~~~~text
 37: PHASE HCP_A3 % 2 1 0.5 !
 38: CONST HCP_A3 : DY% FE : VA : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): HCP_A3, type code %, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): HCP_A3, type code %, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 45: PHASE HCP_A3 % 2 1 0.5 !
 46: CONST HCP_A3 : DY% FE : VA : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): HCP_A3, type code %, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): HCP_A3, type code %, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 40: PHASE HCP_A3 % 2 1 0.5 !
@@ -341,21 +341,21 @@ _tdb: _tdb:DyFe-17Ron.tdb:LIQUID, tdb:DyFe-23Ye.tdb:LIQUID, tdb:DyFe-94Lan.tdb:L
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[DyFe-17Ron.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-17Ron.tdb): LIQUID, type code %, sha256 `47f67b915e3458af…`
+[DyFe-17Ron.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-17Ron.tdb): LIQUID, type code %, sha256 `47f67b915e3458af…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : DY FE : !
 ~~~~
 
-[DyFe-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-23Ye.tdb): LIQUID, type code %, sha256 `446e3c96918b3acf…`
+[DyFe-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-23Ye.tdb): LIQUID, type code %, sha256 `446e3c96918b3acf…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
 31: CONST LIQUID:L : DY FE : !
 ~~~~
 
-[DyFe-94Lan.tdb](https://orchid-project.org/data/databases/sgte-binary/DyFe-94Lan.tdb): LIQUID, type code %, sha256 `80fb2d986f6fc865…`
+[DyFe-94Lan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyFe-94Lan.tdb): LIQUID, type code %, sha256 `80fb2d986f6fc865…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -373,8 +373,8 @@ _reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -384,22 +384,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

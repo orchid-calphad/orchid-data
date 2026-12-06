@@ -99,13 +99,13 @@ Table: Enthalpies of formation, Er–Pd system (7)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd21Er10 |  | -94.07 kJ/mol-atom | 298.15 | model |  |  | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 44; `ORC-7Q7NPEL45O.3e217b` |  |
-| Pd3Er | [ErPd3](https://data.orchid-project.org/compounds/ErPd3.html) | -94.07 kJ/mol-atom | 298.15 | model | -88.405 (mp-aaaaaeer) | -88.196 (oqmd-18320) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 6; `ORC-APZ2U5HYKT.610020` |  |
-| Pd3Er | [ErPd3](https://data.orchid-project.org/compounds/ErPd3.html) | -55.755 kJ/mol-atom | 298.15 | model | -88.405 (mp-aaaaaeer) | -88.196 (oqmd-18320) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.a608d1` |  |
-| Pd4Er3 | [Er3Pd4](https://data.orchid-project.org/compounds/Er3Pd4.html) | -92.573 kJ/mol-atom | 298.15 | model | -93.36 (mp-aaackwhi) | -93.559 (oqmd-30026) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 38; `ORC-XPFBMOECZS.b8bc59` |  |
-| Pd7Er |  | -55.755 kJ/mol-atom | 298.15 | model |  |  | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.435b91` |  |
-| Pd7RE |  | -55.755 kJ/mol-atom | 298.15 | model |  |  | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 6, row 10; `ORC-N5IRJB22KH.7acd46` |  |
-| PdEr | [ErPd](https://data.orchid-project.org/compounds/ErPd.html) | -90.231 kJ/mol-atom | 298.15 | model | -89.841 (mp-aaaaabgt) | -92.218 (oqmd-1372126) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 26; `ORC-RE3Y4SJVPC.0fd18a` |  |
+| Pd21Er10 |  | -94.07 kJ/mol-atom | 298.15 | model |  |  | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 44; `ORC-7Q7NPEL45O.1b3fca` |  |
+| Pd3Er | [ErPd3](https://data.orchid-project.org/compounds/ErPd3.html) | -94.07 kJ/mol-atom | 298.15 | model | -88.405 (mp-aaaaaeer) | -88.196 (oqmd-18320) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 6; `ORC-APZ2U5HYKT.722f06` |  |
+| Pd3Er | [ErPd3](https://data.orchid-project.org/compounds/ErPd3.html) | -55.755 kJ/mol-atom | 298.15 | model | -88.405 (mp-aaaaaeer) | -88.196 (oqmd-18320) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.439d25` |  |
+| Pd4Er3 | [Er3Pd4](https://data.orchid-project.org/compounds/Er3Pd4.html) | -92.573 kJ/mol-atom | 298.15 | model | -93.36 (mp-aaackwhi) | -93.559 (oqmd-30026) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 38; `ORC-XPFBMOECZS.30f3d8` |  |
+| Pd7Er |  | -55.755 kJ/mol-atom | 298.15 | model |  |  | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.017a34` |  |
+| Pd7RE |  | -55.755 kJ/mol-atom | 298.15 | model |  |  | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 6, row 10; `ORC-N5IRJB22KH.b519ae` |  |
+| PdEr | [ErPd](https://data.orchid-project.org/compounds/ErPd.html) | -90.231 kJ/mol-atom | 298.15 | model | -89.841 (mp-aaaaabgt) | -92.218 (oqmd-1372126) | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 26; `ORC-RE3Y4SJVPC.8fbf31` |  |
 
 ## Other properties
 
@@ -132,19 +132,19 @@ Table: Formation, Er–Pd system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | 5.723 J/mol-atom/K | 298.15 | Pd21Er10; _alloy: Er 0.322581, Pd 0.677419_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 44; `ORC-7Q7NPEL45O.00f6f9` |  |
-| Entropy of formation | 5.723 J/mol-atom/K | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 6; `ORC-APZ2U5HYKT.93295c` |  |
-| Entropy of formation; _printed: ΔfS_ | 7.36 J/mol-atom/K | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.ba8e8c` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.549 J/mol-atom/K | 298.15 | Pd4Er3; _alloy: Er 0.428571, Pd 0.571429_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 38; `ORC-XPFBMOECZS.955adc` |  |
-| Entropy of formation | 7.36 J/mol-atom/K | 298.15 | Pd7Er; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.3e6355` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 7.36 J/mol-atom/K | 298.15 | Pd7RE; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 6, row 10; `ORC-N5IRJB22KH.5c30db` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.862 J/mol-atom/K | 298.15 | PdEr; _alloy: Er 0.5, Pd 0.5_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 26; `ORC-RE3Y4SJVPC.337d3e` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -95.7763 kJ/mol-atom | 298.15 | Pd21Er10; _alloy: Er 0.322581, Pd 0.677419_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 44; `ORC-7Q7NPEL45O.4a5939` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -95.7763 kJ/mol-atom | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 6; `ORC-APZ2U5HYKT.1d4ba8` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -57.9494 kJ/mol-atom | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.beee58` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -92.4093 kJ/mol-atom | 298.15 | Pd4Er3; _alloy: Er 0.428571, Pd 0.571429_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 38; `ORC-XPFBMOECZS.0d0e46` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -57.9494 kJ/mol-atom | 298.15 | Pd7Er; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.02f2e4` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -89.974 kJ/mol-atom | 298.15 | PdEr; _alloy: Er 0.5, Pd 0.5_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 26; `ORC-RE3Y4SJVPC.08435f` |  |
+| Entropy of formation; _printed: ΔfS_ | 5.723 J/mol-atom/K | 298.15 | Pd21Er10; _alloy: Er 0.322581, Pd 0.677419_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 44; `ORC-7Q7NPEL45O.eb6723` |  |
+| Entropy of formation | 5.723 J/mol-atom/K | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 6; `ORC-APZ2U5HYKT.0af3e6` |  |
+| Entropy of formation; _printed: ΔfS_ | 7.36 J/mol-atom/K | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.974054` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.549 J/mol-atom/K | 298.15 | Pd4Er3; _alloy: Er 0.428571, Pd 0.571429_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 38; `ORC-XPFBMOECZS.4a3730` |  |
+| Entropy of formation | 7.36 J/mol-atom/K | 298.15 | Pd7Er; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.21ce0b` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 7.36 J/mol-atom/K | 298.15 | Pd7RE; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 6, row 10; `ORC-N5IRJB22KH.2bacff` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.862 J/mol-atom/K | 298.15 | PdEr; _alloy: Er 0.5, Pd 0.5_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 26; `ORC-RE3Y4SJVPC.b941b5` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -95.7763 kJ/mol-atom | 298.15 | Pd21Er10; _alloy: Er 0.322581, Pd 0.677419_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 44; `ORC-7Q7NPEL45O.55b382` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -95.7763 kJ/mol-atom | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 6; `ORC-APZ2U5HYKT.4ebe33` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -57.9494 kJ/mol-atom | 298.15 | Pd3Er; _alloy: Er 0.25, Pd 0.75_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.408992` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -92.4093 kJ/mol-atom | 298.15 | Pd4Er3; _alloy: Er 0.428571, Pd 0.571429_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 38; `ORC-XPFBMOECZS.fc1fbb` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -57.9494 kJ/mol-atom | 298.15 | Pd7Er; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 76; `ORC-VUJDXDCFZU.80e2cd` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -89.974 kJ/mol-atom | 298.15 | PdEr; _alloy: Er 0.5, Pd 0.5_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 5, row 26; `ORC-RE3Y4SJVPC.a2dbaa` |  |
 
 ### Mixing / partial (1)
 
@@ -152,7 +152,7 @@ Table: Mixing / partial, Er–Pd system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -57.9494 kJ/mol-atom | 298.15 | Pd7RE; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 6, row 10; `ORC-N5IRJB22KH.f7c680` |  |
+| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -57.9494 kJ/mol-atom | 298.15 | Pd7RE; _alloy: Er 0.125, Pd 0.875_ | model | [2] Kardellass 2020; _cites Du 2000_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901144-0) | Table 3, p. 6, row 10; `ORC-N5IRJB22KH.67af63` |  |
 
 ## Sources
 
@@ -163,10 +163,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -176,42 +176,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

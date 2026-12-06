@@ -93,27 +93,27 @@ Table: Enthalpies of formation, Al–C system (25)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al4C3 |  | -145.8 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Berthelot 1901_ | Table 5, p. 8, row 5; `ORC-GQPALVE3FM` |  |
-| Al4C3 |  | -132 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Thoburn 1964_ | Table 5, p. 8, row 4; `ORC-WJX3KBYI4D` |  |
-| Al4C3 |  | -37.8 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Prescott 1928_ [doi](https://doi.org/10.1021/ja01399a011) | Table 5, p. 8, row 12; `ORC-LQ44ALDXCA` |  |
-| Al4C3 |  | -36 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Prescott 1927_ [doi](https://doi.org/10.1021/ja01410a013) | Table 5, p. 8, row 11; `ORC-KZPVUBQEW7` |  |
+| Al4C3 |  | -145.8 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Berthelot 1901_ | Table 5, p. 8, row 5; `ORC-GQPALVE3FM.006c59` |  |
+| Al4C3 |  | -132 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Thoburn 1964_ | Table 5, p. 8, row 4; `ORC-WJX3KBYI4D.d3b3c0` |  |
+| Al4C3 |  | -37.8 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Prescott 1928_ [doi](https://doi.org/10.1021/ja01399a011) | Table 5, p. 8, row 12; `ORC-LQ44ALDXCA.60e8e5` |  |
+| Al4C3 |  | -36 per mol-atom | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Prescott 1927_ [doi](https://doi.org/10.1021/ja01410a013) | Table 5, p. 8, row 11; `ORC-KZPVUBQEW7.d0aa4e` |  |
 | Al4C3 |  | -35.3 per mol-atom ± 3.3 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Meschi 1959_ [doi](https://doi.org/10.1021/j150577a036) | Table 5, p. 8, row 10; `ORC-KZH6WOVWPK` |  |
 | Al4C3 |  | -35.2 per mol-atom ± 2.5 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Potter 1966_ | Table 5, p. 8, row 9; `ORC-RQDJFQ36NB` |  |
 | Al4C3 |  | -31.9 per mol-atom ± 1.2 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Mah 1964_ | Table 5, p. 8, row 3; `ORC-NTHYKQOUBA` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -31.5 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites ref. 15_ | Table 7, p. 14, row 4; `ORC-F4FQS6ZE2X.80b3dc` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -31.5 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021; _cites Grobner 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906028-2) | Table 5, p. 12, row 4; `ORC-WBRE5IQO2U.d04a72` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -31.5 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites ref. 15_ | Table 7, p. 14, row 4; `ORC-F4FQS6ZE2X.a4f075` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -31.5 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021; _cites Grobner 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906028-2) | Table 5, p. 12, row 4; `ORC-WBRE5IQO2U.cb4be8` |  |
 | Al4C3 |  | -30.6 per mol-atom ± 2.8 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Plante 1966_ [doi](https://doi.org/10.6028/jres.070a.022) | Table 5, p. 8, row 8; `ORC-OZKYPTQ22G` |  |
 | Al4C3 |  | -29.7 per mol-atom ± 0.7 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites King 1964_ [doi](https://doi.org/10.6028/jres.068a.066) | Table 5, p. 8, row 2; `ORC-UGP2PYPITH` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -29.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites ref. 14_ | Table 7, p. 14, row 3; `ORC-3RHBCVCIQM.a68f55` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -29.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites ref. 17_ | Table 7, p. 14, row 5; `ORC-6FX4ADI5V6.6c04e7` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -29.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021; _cites Caian 1994_ | Table 5, p. 12, row 3; `ORC-NM6YKB7I4E.c9bb7d` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -29.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites ref. 14_ | Table 7, p. 14, row 3; `ORC-3RHBCVCIQM.9252d5` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -29.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites ref. 17_ | Table 7, p. 14, row 5; `ORC-6FX4ADI5V6.d0729f` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -29.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021; _cites Caian 1994_ | Table 5, p. 12, row 3; `ORC-NM6YKB7I4E.f4e4ad` |  |
 | Al4C3 |  | -29.6 per mol-atom ± 0.3 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Blachnik 1970_ [doi](https://doi.org/10.1039/tf9706601058) | Table 5, p. 8, row 6; `ORC-NTIBNHM7MY` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -28.5 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021 | Table 5, p. 12, row 6; `ORC-6Z5DBOUA7Y.d38350` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -27.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019 | Table 7, p. 14, row 6; `ORC-242BY7NNE5.f80c95` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -27.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021; _cites Deffrennes 2019_ [doi](https://doi.org/10.1016/j.calphad.2019.101648) | Table 5, p. 12, row 5; `ORC-2HP5YAQZUL.6c5487` |  |
-| Al4C3 |  | -26.4 kJ/mol-atom | 298.15 | DFT |  |  | [2] He 2021; _cites Pisch 2020_ | Table 5, p. 12, row 1; `ORC-FPO25HWMW3.eae256` |  |
-| Al4C3 |  | -26.2 per mol-atom | 298.15 | DFT |  |  | [1] Deffrennes 2019; _cites Pisch 2019_ | Table 5, p. 8, row 15; `ORC-5S5UTGWFCL` |  |
-| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -26.2 kJ/mol-atom | 298.15 | experimental | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites Saba 1962_ | Table 7, p. 14, row 2; `ORC-GCZG5SCLHX.5e1ccb` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -28.5 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021 | Table 5, p. 12, row 6; `ORC-6Z5DBOUA7Y.f7a798` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -27.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019 | Table 7, p. 14, row 6; `ORC-242BY7NNE5.3e6b45` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -27.6 kJ/mol-atom | 298.15 | model | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [2] He 2021; _cites Deffrennes 2019_ [doi](https://doi.org/10.1016/j.calphad.2019.101648) | Table 5, p. 12, row 5; `ORC-2HP5YAQZUL.525b6d` |  |
+| Al4C3 |  | -26.4 kJ/mol-atom | 298.15 | DFT |  |  | [2] He 2021; _cites Pisch 2020_ | Table 5, p. 12, row 1; `ORC-FPO25HWMW3.3ddff2` |  |
+| Al4C3 |  | -26.2 per mol-atom | 298.15 | DFT |  |  | [1] Deffrennes 2019; _cites Pisch 2019_ | Table 5, p. 8, row 15; `ORC-5S5UTGWFCL.1b34a1` |  |
+| Al4C3 | [Al4C3](https://data.orchid-project.org/compounds/Al4C3.html) | -26.2 kJ/mol-atom | 298.15 | experimental | -8.807 (mp-aaaaacjf) | -9.446 (oqmd-646102) | [1] Deffrennes 2019; _cites Saba 1962_ | Table 7, p. 14, row 2; `ORC-GCZG5SCLHX.b53356` |  |
 | Al4C3 |  | -24.9 per mol-atom ± 2.4 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Rinehart 1980_ [doi](https://doi.org/10.1016/0021-9614%2880%2990038-5) | Table 5, p. 8, row 13; `ORC-5GKUJVO3DV` |  |
 | Al4C3 |  | -23.9 per mol-atom ± 1.8 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Meichsner 1934_ | Table 5, p. 8, row 1; `ORC-UMVJIJX2EX` |  |
 | Al4C3 |  | -18.3 per mol-atom ± 1 | 298.15 | experimental |  |  | [1] Deffrennes 2019; _cites Meschel 1995_ [doi](https://doi.org/10.1016/0925-8388%2895%2901649-x) | Table 5, p. 8, row 7; `ORC-AUPWRUCYCF` |  |
@@ -146,18 +146,18 @@ Table: Heat capacity / entropy / enthalpy, Al–C system
 |---|---:|---:|---|---|---|---|---|
 | Entropy; _printed: entropy of formation_ | 88.97 J.K-1.mol-1 | 298.15 |  | model | [1] Deffrennes 2019; _cites Pisch 2019_ | p. 7; `ORC-AQM5QIU3WY.3156ac` | “In fact, the entropy of formation of Al4C3 at 298 K that was found to be 88.97 J.K-1.mol-1 from integrating the ab-initio heat capacity \[30\] is in excellent agreement with the experimental value of 89.12 J.K-1.mol-1 proposed by Saba and Furukawa \[31\] and with their fitted value of 88.97 J.K-1.mol-1 \[28\].” |
 | Entropy; _printed: entropy of formation_ | 89.12 J.K-1.mol-1 | 298.15 |  | experimental | [1] Deffrennes 2019; _cites Saba 1962_ | p. 7; `ORC-AQM5QIU3WY.dcbc6a` | “In fact, the entropy of formation of Al4C3 at 298 K that was found to be 88.97 J.K-1.mol-1 from integrating the ab-initio heat capacity \[30\] is in excellent agreement with the experimental value of 89.12 J.K-1.mol-1 proposed by Saba and Furukawa \[31\] and with their fitted value of 88.97 J.K-1.mol-1 \[28\].” |
-| Entropy; _printed: ΔfS°298.15 K_ | 89.1 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019 | Table 7, p. 14, row 6; `ORC-242BY7NNE5.48e3e5` |  |
-| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 89.1 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021; _cites Deffrennes 2019_ [doi](https://doi.org/10.1016/j.calphad.2019.101648) | Table 5, p. 12, row 5; `ORC-2HP5YAQZUL.0eeea3` |  |
-| Entropy; _printed: ΔfS°298.15 K_ | 87.4 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019; _cites ref. 14_ | Table 7, p. 14, row 3; `ORC-3RHBCVCIQM.b628da` |  |
-| Entropy; _printed: ΔfS°298.15 K_ | 87 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019; _cites ref. 17_ | Table 7, p. 14, row 5; `ORC-6FX4ADI5V6.3b0906` |  |
-| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 88.89 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021 | Table 5, p. 12, row 6; `ORC-6Z5DBOUA7Y.d474cc` |  |
-| Entropy; _printed: ΔfS°298.15 K_ | 89 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019; _cites ref. 15_ | Table 7, p. 14, row 4; `ORC-F4FQS6ZE2X.2e46fb` |  |
-| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 89.12 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | DFT | [2] He 2021; _cites Pisch 2020_ | Table 5, p. 12, row 1; `ORC-FPO25HWMW3.20f820` |  |
-| Entropy; _printed: ΔfS°298.15 K_ | 88.9 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | experimental | [1] Deffrennes 2019; _cites Saba 1962_ | Table 7, p. 14, row 2; `ORC-GCZG5SCLHX.5c51c1` |  |
-| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 87.4 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021; _cites Caian 1994_ | Table 5, p. 12, row 3; `ORC-NM6YKB7I4E.898a43` |  |
-| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 88.97 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | experimental | [2] He 2021; _cites Saba 1962_ | Table 5, p. 12, row 2; `ORC-QSUKQGTAAV` |  |
-| Entropy; _printed: ΔfS°298.15 K_ | 89.1 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | experimental | [1] Deffrennes 2019; _cites Saba 1962_ | Table 7, p. 14, row 1; `ORC-VVBJHOVJVI` |  |
-| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 89 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021; _cites Grobner 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906028-2) | Table 5, p. 12, row 4; `ORC-WBRE5IQO2U.f49778` |  |
+| Entropy; _printed: ΔfS°298.15 K_ | 89.1 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019 | Table 7, p. 14, row 6; `ORC-242BY7NNE5.f3e744` |  |
+| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 89.1 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021; _cites Deffrennes 2019_ [doi](https://doi.org/10.1016/j.calphad.2019.101648) | Table 5, p. 12, row 5; `ORC-2HP5YAQZUL.e3922c` |  |
+| Entropy; _printed: ΔfS°298.15 K_ | 87.4 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019; _cites ref. 14_ | Table 7, p. 14, row 3; `ORC-3RHBCVCIQM.8c76c3` |  |
+| Entropy; _printed: ΔfS°298.15 K_ | 87 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019; _cites ref. 17_ | Table 7, p. 14, row 5; `ORC-6FX4ADI5V6.5256dc` |  |
+| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 88.89 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021 | Table 5, p. 12, row 6; `ORC-6Z5DBOUA7Y.c88dc2` |  |
+| Entropy; _printed: ΔfS°298.15 K_ | 89 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [1] Deffrennes 2019; _cites ref. 15_ | Table 7, p. 14, row 4; `ORC-F4FQS6ZE2X.91db99` |  |
+| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 89.12 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | DFT | [2] He 2021; _cites Pisch 2020_ | Table 5, p. 12, row 1; `ORC-FPO25HWMW3.2fcb44` |  |
+| Entropy; _printed: ΔfS°298.15 K_ | 88.9 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | experimental | [1] Deffrennes 2019; _cites Saba 1962_ | Table 7, p. 14, row 2; `ORC-GCZG5SCLHX.ec97e7` |  |
+| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 87.4 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021; _cites Caian 1994_ | Table 5, p. 12, row 3; `ORC-NM6YKB7I4E.f2bf64` |  |
+| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 88.97 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | experimental | [2] He 2021; _cites Saba 1962_ | Table 5, p. 12, row 2; `ORC-QSUKQGTAAV.2e84c9` |  |
+| Entropy; _printed: ΔfS°298.15 K_ | 89.1 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | experimental | [1] Deffrennes 2019; _cites Saba 1962_ | Table 7, p. 14, row 1; `ORC-VVBJHOVJVI.1954e2` |  |
+| Entropy; _printed: Standard entropy of formation at 298.15 K_ | 89 J/mol (basis unstated)/K | 298.15 | Al4C3; _alloy: C 0.428571_ | model | [2] He 2021; _cites Grobner 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906028-2) | Table 5, p. 12, row 4; `ORC-WBRE5IQO2U.7887d8` |  |
 
 ### Activity / EMF / Gibbs energy (4)
 
@@ -181,10 +181,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -194,42 +194,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

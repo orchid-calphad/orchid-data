@@ -70,22 +70,22 @@ Table: Enthalpies of formation, Cs–Mo–O system (26)
 | Cs2Mo3O10 |  | -205.145 kJ/mol-atom ± 1.49 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 3, p. 4, row 9; `ORC-QUO36F2QIZ` |  |
 | Cs2Mo3O10 |  | -205.04 kJ/mol-atom ± 0.433333 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Smith 2021_ [doi](https://doi.org/10.1016/j.tca.2020.178825) | Table 2, p. 4, row 8; `ORC-4JYFKDEKYZ` |  |
 | Cs2Mo3O10 |  | -205.04 kJ/mol-atom ± 1.54 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Smith 2021_ [doi](https://doi.org/10.1016/j.tca.2020.178825) | Table 3, p. 4, row 10; `ORC-KLKDOJY7RQ` |  |
-| Cs2Mo3O10 |  | -204 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 5; `ORC-GIHY2VBLH3.d1afbc` |  |
-| Cs2Mo4O13 |  | -201.453 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 7; `ORC-NVBN5ZONE2.87e63d` |  |
+| Cs2Mo3O10 |  | -204 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 5; `ORC-GIHY2VBLH3.ad464a` |  |
+| Cs2Mo4O13 |  | -201.453 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 7; `ORC-NVBN5ZONE2.e13701` |  |
 | Cs2Mo5O16 |  | -200.074 kJ/mol-atom ± 1.61957 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 3, p. 4, row 12; `ORC-65GEBSSIXG` |  |
 | Cs2Mo5O16 |  | -200.074 kJ/mol-atom ± 0.25913 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 2, p. 4, row 9; `ORC-BR3MXRRG4M` |  |
-| Cs2Mo5O16 |  | -199.357 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 8; `ORC-55N4K2ORKO.0484e7` |  |
-| Cs2Mo7O22 |  | -196.4 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 10; `ORC-F4SW7LX7K6.2acd47` |  |
+| Cs2Mo5O16 |  | -199.357 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 8; `ORC-55N4K2ORKO.6ad8d2` |  |
+| Cs2Mo7O22 |  | -196.4 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 10; `ORC-F4SW7LX7K6.ea31e6` |  |
 | Cs2Mo7O22 |  | -196.36 kJ/mol-atom ± 0.283548 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 2, p. 4, row 10; `ORC-4PRPIXFB6Y` |  |
 | Cs2Mo7O22 |  | -196.36 kJ/mol-atom ± 1.68258 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 3, p. 4, row 13; `ORC-OG46CHWRY7` |  |
 | α-Cs2Mo2O7 |  | -209.309 kJ/mol-atom ± 1.35455 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Cordfunke 1990_ | Table 3, p. 4, row 5; `ORC-PSQWMPCE3S` |  |
 | α-Cs2Mo2O7 |  | -209.309 kJ/mol-atom ± 0.190909 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Cordfunke 1990_ | Table 2, p. 4, row 4; `ORC-SBRG56PJJC.1f222d` |  |
-| α-Cs2Mo2O7 |  | -209.291 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 3; `ORC-OJNKBXOLZS.247ce0` |  |
+| α-Cs2Mo2O7 |  | -209.291 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 3; `ORC-OJNKBXOLZS.583169` |  |
 | α-Cs2Mo2O7 |  | -209.258 kJ/mol-atom ± 0.215455 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 2, p. 4, row 5; `ORC-DZO2AKUFUP` |  |
 | α-Cs2Mo2O7 |  | -209.258 kJ/mol-atom ± 1.37 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Benigni 2020_ [doi](https://doi.org/10.1021/acs.jced.0c00210) | Table 3, p. 4, row 6; `ORC-Z6R7MNZ43B` |  |
 | α-Cs2Mo2O7 |  | -209.236 kJ/mol-atom ± 1.40909 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Smith 2021_ [doi](https://doi.org/10.1016/j.tca.2020.178825) | Table 3, p. 4, row 7; `ORC-ITFSKMKX4O` |  |
 | α-Cs2Mo2O7 |  | -209.236 kJ/mol-atom ± 0.427273 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Smith 2021_ [doi](https://doi.org/10.1016/j.tca.2020.178825) | Table 2, p. 4, row 6; `ORC-Y6H4ATJXYG` |  |
-| α-Cs2MoO4 |  | -216.829 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 1; `ORC-OIMQNJKWY5.e2faec` |  |
+| α-Cs2MoO4 |  | -216.829 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2021 | Table 8, p. 7, row 1; `ORC-OIMQNJKWY5.16187d` |  |
 | α-Cs2MoO4 |  | -216.384 kJ/mol-atom ± 0.22 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Smith 2018_ [doi](https://doi.org/10.1016/j.jct.2018.01.016) | Table 2, p. 4, row 2; `ORC-C3K2DUTL77` |  |
 | α-Cs2MoO4 |  | -216.384 kJ/mol-atom ± 1.07714 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Smith 2017_ [doi](https://doi.org/10.1016/j.jssc.2017.05.032) | Table 3, p. 4, row 2; `ORC-KUSMOPRYMX` |  |
 | α-Cs2MoO4 |  | -216.357 kJ/mol-atom ± 1.06429 | 298.15 | experimental |  |  | [1] Smith 2021; _cites Cordfunke 1990_ | Table 3, p. 4, row 1; `ORC-DLZBZMMWJQ` |  |
@@ -101,16 +101,16 @@ Table: Heat capacity / entropy / enthalpy, Cs–Mo–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°m (298.15 K)_ | 27.6533 J/mol-atom/K | 298.15 | Cs2Mo3O10; _alloy: Mo 0.2, O 0.666667_ | model | [1] Smith 2021 | Table 8, p. 7, row 5; `ORC-GIHY2VBLH3.73f9b0` |  |
-| Entropy; _printed: S°m (298.15 K)_ | 24.8211 J/mol-atom/K | 298.15 | Cs2Mo4O13; _alloy: Mo 0.210526, O 0.684211_ | model | [1] Smith 2021 | Table 8, p. 7, row 7; `ORC-NVBN5ZONE2.6f9f7b` |  |
-| Entropy; _printed: S°m (298.15 K)_ | 23.5261 J/mol-atom/K | 298.15 | Cs2Mo5O16; _alloy: Mo 0.217391, O 0.695652_ | model | [1] Smith 2021 | Table 8, p. 7, row 8; `ORC-55N4K2ORKO.c9d025` |  |
-| Entropy; _printed: S°m (298.15 K)_ | 22.1613 J/mol-atom/K | 298.15 | Cs2Mo7O22; _alloy: Mo 0.225806, O 0.709677_ | model | [1] Smith 2021 | Table 8, p. 7, row 10; `ORC-F4SW7LX7K6.f4d623` |  |
-| Entropy; _printed: S°m (298.15 K)_ | 28.6909 J/mol-atom/K | 298.15 | α-Cs2Mo2O7; _alloy: Mo 0.181818, O 0.636364_ | model | [1] Smith 2021 | Table 8, p. 7, row 3; `ORC-OJNKBXOLZS.0f0578` |  |
+| Entropy; _printed: S°m (298.15 K)_ | 27.6533 J/mol-atom/K | 298.15 | Cs2Mo3O10; _alloy: Mo 0.2, O 0.666667_ | model | [1] Smith 2021 | Table 8, p. 7, row 5; `ORC-GIHY2VBLH3.26a29e` |  |
+| Entropy; _printed: S°m (298.15 K)_ | 24.8211 J/mol-atom/K | 298.15 | Cs2Mo4O13; _alloy: Mo 0.210526, O 0.684211_ | model | [1] Smith 2021 | Table 8, p. 7, row 7; `ORC-NVBN5ZONE2.730ad4` |  |
+| Entropy; _printed: S°m (298.15 K)_ | 23.5261 J/mol-atom/K | 298.15 | Cs2Mo5O16; _alloy: Mo 0.217391, O 0.695652_ | model | [1] Smith 2021 | Table 8, p. 7, row 8; `ORC-55N4K2ORKO.0583db` |  |
+| Entropy; _printed: S°m (298.15 K)_ | 22.1613 J/mol-atom/K | 298.15 | Cs2Mo7O22; _alloy: Mo 0.225806, O 0.709677_ | model | [1] Smith 2021 | Table 8, p. 7, row 10; `ORC-F4SW7LX7K6.44e07a` |  |
+| Entropy; _printed: S°m (298.15 K)_ | 28.6909 J/mol-atom/K | 298.15 | α-Cs2Mo2O7; _alloy: Mo 0.181818, O 0.636364_ | model | [1] Smith 2021 | Table 8, p. 7, row 3; `ORC-OJNKBXOLZS.60bfba` |  |
 | Entropy; _printed: S°m_ | 28.8545 J/mol-atom/K ± 0.390909 | 298.15 | α-Cs2Mo2O7; _alloy: Mo 0.181818, O 0.636364_ | experimental | [1] Smith 2021; _cites Cordfunke 1990_ | Table 2, p. 4, row 4; `ORC-SBRG56PJJC.e589da` |  |
 | Entropy; _printed: S°m (298.15 K)_ | 28.8545 J/mol-atom/K ± 0.390909 | 298.15 | α-Cs2Mo2O7; _alloy: Mo 0.181818, O 0.636364_ | model | [1] Smith 2021 | Table 8, p. 7, row 4; `ORC-XOTSA4CHXU` |  |
 | Entropy; _printed: S°m (298.15 K)_ | 35.4786 J/mol-atom/K ± 0.0428571 | 298.15 | α-Cs2MoO4; _alloy: Mo 0.142857, O 0.571429_ | model | [1] Smith 2021 | Table 8, p. 7, row 2; `ORC-CXQU6ADXNW` |  |
 | Entropy; _printed: S°m_ | 35.4786 J/mol-atom/K ± 0.0428571 | 298.15 | α-Cs2MoO4; _alloy: Mo 0.142857, O 0.571429_ | experimental | [1] Smith 2021; _cites Cordfunke 1990_ | Table 2, p. 4, row 1; `ORC-FDJUNXIPO3.53d3e9` |  |
-| Entropy; _printed: S°m (298.15 K)_ | 35.3571 J/mol-atom/K | 298.15 | α-Cs2MoO4; _alloy: Mo 0.142857, O 0.571429_ | model | [1] Smith 2021 | Table 8, p. 7, row 1; `ORC-OIMQNJKWY5.e7fbfd` |  |
+| Entropy; _printed: S°m (298.15 K)_ | 35.3571 J/mol-atom/K | 298.15 | α-Cs2MoO4; _alloy: Mo 0.142857, O 0.571429_ | model | [1] Smith 2021 | Table 8, p. 7, row 1; `ORC-OIMQNJKWY5.e3c698` |  |
 | Heat capacity; _printed: C°p,m_ | 211.9 unknown ± 0.190909 | 298.15 | α-Cs2Mo2O7; _alloy: Mo 0.181818, O 0.636364_ | experimental | [1] Smith 2021; _cites Cordfunke 1990_ | Table 2, p. 4, row 4; `ORC-SBRG56PJJC.c74d34` |  |
 | Heat capacity; _printed: C°p,m_ | 148.67 unknown ± 0.0214286 | 298.15 | α-Cs2MoO4; _alloy: Mo 0.142857, O 0.571429_ | experimental | [1] Smith 2021; _cites Cordfunke 1990_ | Table 2, p. 4, row 1; `ORC-FDJUNXIPO3.d7bd91` |  |
 
@@ -167,8 +167,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -178,22 +178,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

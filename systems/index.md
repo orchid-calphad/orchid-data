@@ -1,17 +1,17 @@
 # Chemical systems
 
-> 1857 chemical systems with literature thermodynamic data and/or calculated phase diagrams (ORCHID).
+> 1860 chemical systems with literature thermodynamic data and/or calculated phase diagrams (ORCHID).
 
 HTML: https://data.orchid-project.org/systems/index.html · Markdown: https://data.orchid-project.org/systems/index.md
 
 One page per chemical system (elements sorted alphabetically, joined by '-'), each with a Markdown twin at systems/\<SYS>.md and a CSV at systems/\<SYS>.csv. Binary systems first.
 
-Table: Chemical systems (1857)
+Table: Chemical systems (1860)
 
 | System | Accepted values | By evidence class | Invariants | Formation enthalpies | Calculated diagrams | Markdown |
 |---|---:|---|---:|---:|---:|---|
 | [Ag](https://data.orchid-project.org/systems/AG.html) | 26 | experimental 7, model 2, DFT 4, unspecified 13 | 0 | 2 | 0 | [md](https://data.orchid-project.org/systems/AG.md) |
-| [Al](https://data.orchid-project.org/systems/AL.html) | 45 | experimental 13, model 9, DFT 9, unspecified 14 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/AL.md) |
+| [Al](https://data.orchid-project.org/systems/AL.html) | 43 | experimental 13, model 8, DFT 8, unspecified 14 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/AL.md) |
 | [Am](https://data.orchid-project.org/systems/AM.html) | 3 | model 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AM.md) |
 | [As](https://data.orchid-project.org/systems/AS.html) | 6 | experimental 2, DFT 2, unspecified 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AS.md) |
 | [Au](https://data.orchid-project.org/systems/AU.html) | 22 | experimental 13, model 5, DFT 1, unspecified 3 | 0 | 6 | 0 | [md](https://data.orchid-project.org/systems/AU.md) |
@@ -23,13 +23,13 @@ Table: Chemical systems (1857)
 | [Cd](https://data.orchid-project.org/systems/CD.html) | 8 | experimental 3, model 2, DFT 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CD.md) |
 | [Ce](https://data.orchid-project.org/systems/CE.html) | 27 | experimental 9, model 5, DFT 4, unspecified 9 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CE.md) |
 | [Co](https://data.orchid-project.org/systems/CO.html) | 26 | experimental 7, model 13, DFT 4, unspecified 2 | 8 | 3 | 0 | [md](https://data.orchid-project.org/systems/CO.md) |
-| [Cr](https://data.orchid-project.org/systems/CR.html) | 26 | experimental 5, model 12, DFT 3, unspecified 6 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/CR.md) |
+| [Cr](https://data.orchid-project.org/systems/CR.html) | 28 | experimental 5, model 14, DFT 3, unspecified 6 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/CR.md) |
 | [Cs](https://data.orchid-project.org/systems/CS.html) | 16 | experimental 2, model 10, DFT 4 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CS.md) |
 | [Cu](https://data.orchid-project.org/systems/CU.html) | 49 | experimental 43, DFT 2, unspecified 4 | 0 | 2 | 0 | [md](https://data.orchid-project.org/systems/CU.md) |
 | [Dy](https://data.orchid-project.org/systems/DY.html) | 21 | experimental 8, model 11, DFT 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY.md) |
 | [Er](https://data.orchid-project.org/systems/ER.html) | 23 | experimental 7, model 4, DFT 10, unspecified 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/ER.md) |
 | [Eu](https://data.orchid-project.org/systems/EU.html) | 3 | DFT 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/EU.md) |
-| [Fe](https://data.orchid-project.org/systems/FE.html) | 58 | experimental 14, model 18, DFT 13, unspecified 13 | 6 | 9 | 0 | [md](https://data.orchid-project.org/systems/FE.md) |
+| [Fe](https://data.orchid-project.org/systems/FE.html) | 56 | experimental 14, model 17, DFT 12, unspecified 13 | 6 | 9 | 0 | [md](https://data.orchid-project.org/systems/FE.md) |
 | [Ga](https://data.orchid-project.org/systems/GA.html) | 62 | experimental 28, model 8, DFT 5, unspecified 21 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/GA.md) |
 | [Gd](https://data.orchid-project.org/systems/GD.html) | 15 | experimental 6, model 6, unspecified 3 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/GD.md) |
 | [Ge](https://data.orchid-project.org/systems/GE.html) | 27 | experimental 12, model 5, DFT 6, unspecified 4 | 4 | 0 | 0 | [md](https://data.orchid-project.org/systems/GE.md) |
@@ -45,9 +45,9 @@ Table: Chemical systems (1857)
 | [Lu](https://data.orchid-project.org/systems/LU.html) | 5 | experimental 3, model 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/LU.md) |
 | [Mg](https://data.orchid-project.org/systems/MG.html) | 70 | experimental 6, model 5, DFT 49, unspecified 10 | 0 | 5 | 0 | [md](https://data.orchid-project.org/systems/MG.md) |
 | [Mn](https://data.orchid-project.org/systems/MN.html) | 63 | experimental 6, model 35, DFT 7, unspecified 15 | 10 | 4 | 0 | [md](https://data.orchid-project.org/systems/MN.md) |
-| [Mo](https://data.orchid-project.org/systems/MO.html) | 52 | experimental 25, model 11, DFT 11, unspecified 5 | 0 | 11 | 0 | [md](https://data.orchid-project.org/systems/MO.md) |
+| [Mo](https://data.orchid-project.org/systems/MO.html) | 38 | experimental 19, model 4, DFT 10, unspecified 5 | 0 | 11 | 0 | [md](https://data.orchid-project.org/systems/MO.md) |
 | [Na](https://data.orchid-project.org/systems/NA.html) | 9 | experimental 2, model 2, DFT 3, unspecified 2 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/NA.md) |
-| [Nb](https://data.orchid-project.org/systems/NB.html) | 70 | experimental 7, model 9, DFT 47, unspecified 7 | 0 | 20 | 0 | [md](https://data.orchid-project.org/systems/NB.md) |
+| [Nb](https://data.orchid-project.org/systems/NB.html) | 66 | experimental 7, model 8, DFT 44, unspecified 7 | 0 | 20 | 0 | [md](https://data.orchid-project.org/systems/NB.md) |
 | [Nd](https://data.orchid-project.org/systems/ND.html) | 10 | experimental 2, model 6, unspecified 2 | 3 | 0 | 0 | [md](https://data.orchid-project.org/systems/ND.md) |
 | [Ni](https://data.orchid-project.org/systems/NI.html) | 60 | experimental 12, model 16, DFT 22, unspecified 10 | 0 | 19 | 0 | [md](https://data.orchid-project.org/systems/NI.md) |
 | [Np](https://data.orchid-project.org/systems/NP.html) | 9 | unspecified 9 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/NP.md) |
@@ -67,21 +67,21 @@ Table: Chemical systems (1857)
 | [Se](https://data.orchid-project.org/systems/SE.html) | 36 | experimental 14, DFT 20, unspecified 2 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/SE.md) |
 | [Si](https://data.orchid-project.org/systems/SI.html) | 36 | experimental 10, model 7, DFT 12, unspecified 7 | 2 | 8 | 0 | [md](https://data.orchid-project.org/systems/SI.md) |
 | [Sm](https://data.orchid-project.org/systems/SM.html) | 13 | model 2, unspecified 11 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/SM.md) |
-| [Sn](https://data.orchid-project.org/systems/SN.html) | 89 | experimental 29, model 25, DFT 18, unspecified 17 | 5 | 1 | 0 | [md](https://data.orchid-project.org/systems/SN.md) |
+| [Sn](https://data.orchid-project.org/systems/SN.html) | 87 | experimental 29, model 24, DFT 17, unspecified 17 | 5 | 1 | 0 | [md](https://data.orchid-project.org/systems/SN.md) |
 | [Sr](https://data.orchid-project.org/systems/SR.html) | 25 | experimental 6, model 6, DFT 3, unspecified 10 | 3 | 2 | 0 | [md](https://data.orchid-project.org/systems/SR.md) |
-| [Ta](https://data.orchid-project.org/systems/TA.html) | 51 | experimental 10, model 3, DFT 33, unspecified 5 | 0 | 15 | 0 | [md](https://data.orchid-project.org/systems/TA.md) |
+| [Ta](https://data.orchid-project.org/systems/TA.html) | 49 | experimental 10, model 2, DFT 32, unspecified 5 | 0 | 15 | 0 | [md](https://data.orchid-project.org/systems/TA.md) |
 | [Tb](https://data.orchid-project.org/systems/TB.html) | 13 | experimental 5, model 5, DFT 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/TB.md) |
 | [Te](https://data.orchid-project.org/systems/TE.html) | 30 | experimental 14, model 3, DFT 13 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/TE.md) |
 | [Th](https://data.orchid-project.org/systems/TH.html) | 11 | experimental 4, model 7 | 5 | 2 | 0 | [md](https://data.orchid-project.org/systems/TH.md) |
-| [Ti](https://data.orchid-project.org/systems/TI.html) | 157 | experimental 21, model 64, DFT 45, unspecified 27 | 0 | 9 | 0 | [md](https://data.orchid-project.org/systems/TI.md) |
+| [Ti](https://data.orchid-project.org/systems/TI.html) | 155 | experimental 21, model 62, DFT 45, unspecified 27 | 0 | 9 | 0 | [md](https://data.orchid-project.org/systems/TI.md) |
 | [Tl](https://data.orchid-project.org/systems/TL.html) | 12 | experimental 6, model 3, unspecified 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/TL.md) |
 | [Tm](https://data.orchid-project.org/systems/TM.html) | 13 | experimental 3, model 5, DFT 2, unspecified 3 | 1 | 2 | 0 | [md](https://data.orchid-project.org/systems/TM.md) |
 | [U](https://data.orchid-project.org/systems/U.html) | 47 | experimental 9, model 23, unspecified 15 | 4 | 5 | 0 | [md](https://data.orchid-project.org/systems/U.md) |
-| [V](https://data.orchid-project.org/systems/V.html) | 96 | experimental 16, model 38, DFT 27, unspecified 15 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/V.md) |
+| [V](https://data.orchid-project.org/systems/V.html) | 93 | experimental 16, model 37, DFT 26, unspecified 14 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/V.md) |
 | [W](https://data.orchid-project.org/systems/W.html) | 20 | experimental 6, model 7, DFT 1, unspecified 6 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/W.md) |
 | [Y](https://data.orchid-project.org/systems/Y.html) | 56 | experimental 20, model 20, DFT 4, unspecified 12 | 11 | 2 | 0 | [md](https://data.orchid-project.org/systems/Y.md) |
 | [Yb](https://data.orchid-project.org/systems/YB.html) | 28 | experimental 15, model 7, DFT 5, unspecified 1 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/YB.md) |
-| [Zn](https://data.orchid-project.org/systems/ZN.html) | 34 | experimental 14, model 6, DFT 8, unspecified 6 | 9 | 0 | 0 | [md](https://data.orchid-project.org/systems/ZN.md) |
+| [Zn](https://data.orchid-project.org/systems/ZN.html) | 32 | experimental 14, model 4, DFT 8, unspecified 6 | 9 | 0 | 0 | [md](https://data.orchid-project.org/systems/ZN.md) |
 | [Zr](https://data.orchid-project.org/systems/ZR.html) | 66 | experimental 11, model 26, DFT 12, unspecified 17 | 2 | 5 | 0 | [md](https://data.orchid-project.org/systems/ZR.md) |
 | [Ag–Al](https://data.orchid-project.org/systems/AG-AL.html) | 94 | experimental 72, model 16, unspecified 6 | 31 | 0 | 5 | [md](https://data.orchid-project.org/systems/AG-AL.md) |
 | [Ag–As](https://data.orchid-project.org/systems/AG-AS.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AG-AS.md) |
@@ -91,8 +91,8 @@ Table: Chemical systems (1857)
 | [Ag–Be](https://data.orchid-project.org/systems/AG-BE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AG-BE.md) |
 | [Ag–Bi](https://data.orchid-project.org/systems/AG-BI.html) | 20 | unspecified 20 | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/AG-BI.md) |
 | [Ag–C](https://data.orchid-project.org/systems/AG-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AG-C.md) |
-| [Ag–Ca](https://data.orchid-project.org/systems/AG-CA.html) | 59 | experimental 31, model 20, unspecified 8 | 46 | 7 | 3 | [md](https://data.orchid-project.org/systems/AG-CA.md) |
-| [Ag–Cd](https://data.orchid-project.org/systems/AG-CD.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/AG-CD.md) |
+| [Ag–Ca](https://data.orchid-project.org/systems/AG-CA.html) | 87 | experimental 59, model 20, unspecified 8 | 46 | 7 | 3 | [md](https://data.orchid-project.org/systems/AG-CA.md) |
+| [Ag–Cd](https://data.orchid-project.org/systems/AG-CD.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AG-CD.md) |
 | [Ag–Ce](https://data.orchid-project.org/systems/AG-CE.html) | 30 | experimental 22, model 8 | 22 | 0 | 1 | [md](https://data.orchid-project.org/systems/AG-CE.md) |
 | [Ag–Co](https://data.orchid-project.org/systems/AG-CO.html) | 12 | experimental 6, model 6 | 12 | 0 | 2 | [md](https://data.orchid-project.org/systems/AG-CO.md) |
 | [Ag–Cr](https://data.orchid-project.org/systems/AG-CR.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/AG-CR.md) |
@@ -171,11 +171,11 @@ Table: Chemical systems (1857)
 | [Al–In](https://data.orchid-project.org/systems/AL-IN.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/AL-IN.md) |
 | [Al–Ir](https://data.orchid-project.org/systems/AL-IR.html) | 116 | experimental 43, model 37, DFT 32, unspecified 4 | 17 | 25 | 4 | [md](https://data.orchid-project.org/systems/AL-IR.md) |
 | [Al–K](https://data.orchid-project.org/systems/AL-K.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AL-K.md) |
-| [Al–La](https://data.orchid-project.org/systems/AL-LA.html) | 63 | experimental 25, model 38 | 53 | 2 | 4 | [md](https://data.orchid-project.org/systems/AL-LA.md) |
+| [Al–La](https://data.orchid-project.org/systems/AL-LA.html) | 63 | experimental 25, model 38 | 53 | 2 | 2 | [md](https://data.orchid-project.org/systems/AL-LA.md) |
 | [Al–Li](https://data.orchid-project.org/systems/AL-LI.html) | 95 | experimental 14, model 47, DFT 25, unspecified 9 | 29 | 47 | 7 | [md](https://data.orchid-project.org/systems/AL-LI.md) |
 | [Al–Mg](https://data.orchid-project.org/systems/AL-MG.html) | 147 | experimental 9, model 46, DFT 92 | 31 | 11 | 10 | [md](https://data.orchid-project.org/systems/AL-MG.md) |
 | [Al–Mn](https://data.orchid-project.org/systems/AL-MN.html) | 101 | experimental 33, model 68 | 72 | 21 | 6 | [md](https://data.orchid-project.org/systems/AL-MN.md) |
-| [Al–Mo](https://data.orchid-project.org/systems/AL-MO.html) | 203 | experimental 76, model 62, unspecified 65 | 94 | 29 | 6 | [md](https://data.orchid-project.org/systems/AL-MO.md) |
+| [Al–Mo](https://data.orchid-project.org/systems/AL-MO.html) | 203 | experimental 77, model 62, unspecified 64 | 94 | 29 | 6 | [md](https://data.orchid-project.org/systems/AL-MO.md) |
 | [Al–N](https://data.orchid-project.org/systems/AL-N.html) | 30 | experimental 14, model 4, unspecified 12 | 0 | 6 | 4 | [md](https://data.orchid-project.org/systems/AL-N.md) |
 | [Al–Na](https://data.orchid-project.org/systems/AL-NA.html) | 8 | experimental 4, model 4 | 8 | 0 | 1 | [md](https://data.orchid-project.org/systems/AL-NA.md) |
 | [Al–Nb](https://data.orchid-project.org/systems/AL-NB.html) | 86 | experimental 36, model 44, DFT 1, unspecified 5 | 67 | 0 | 6 | [md](https://data.orchid-project.org/systems/AL-NB.md) |
@@ -183,17 +183,17 @@ Table: Chemical systems (1857)
 | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | 191 | experimental 71, model 93, DFT 20, unspecified 7 | 102 | 46 | 13 | [md](https://data.orchid-project.org/systems/AL-NI.md) |
 | [Al–Np](https://data.orchid-project.org/systems/AL-NP.html) | 27 | DFT 27 | 0 | 3 | 1 | [md](https://data.orchid-project.org/systems/AL-NP.md) |
 | [Al–O](https://data.orchid-project.org/systems/AL-O.html) | 9 | model 3, DFT 3, unspecified 3 | 2 | 4 | 3 | [md](https://data.orchid-project.org/systems/AL-O.md) |
-| [Al–P](https://data.orchid-project.org/systems/AL-P.html) | 58 | experimental 16, model 40, unspecified 2 | 13 | 28 | 5 | [md](https://data.orchid-project.org/systems/AL-P.md) |
+| [Al–P](https://data.orchid-project.org/systems/AL-P.html) | 59 | experimental 16, model 40, unspecified 3 | 14 | 28 | 5 | [md](https://data.orchid-project.org/systems/AL-P.md) |
 | [Al–Pb](https://data.orchid-project.org/systems/AL-PB.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/AL-PB.md) |
 | [Al–Pd](https://data.orchid-project.org/systems/AL-PD.html) | 33 | experimental 7, model 26 | 31 | 0 | 3 | [md](https://data.orchid-project.org/systems/AL-PD.md) |
 | [Al–Pr](https://data.orchid-project.org/systems/AL-PR.html) | 29 | experimental 12, model 17 | 28 | 0 | 2 | [md](https://data.orchid-project.org/systems/AL-PR.md) |
-| [Al–Pt](https://data.orchid-project.org/systems/AL-PT.html) | 44 | experimental 10, model 34 | 15 | 0 | 2 | [md](https://data.orchid-project.org/systems/AL-PT.md) |
+| [Al–Pt](https://data.orchid-project.org/systems/AL-PT.html) | 44 | experimental 10, model 34 | 15 | 0 | 1 | [md](https://data.orchid-project.org/systems/AL-PT.md) |
 | [Al–Pu](https://data.orchid-project.org/systems/AL-PU.html) | 38 | DFT 38 | 0 | 5 | 3 | [md](https://data.orchid-project.org/systems/AL-PU.md) |
 | [Al–Re](https://data.orchid-project.org/systems/AL-RE.html) | 35 | experimental 17, model 18 | 23 | 0 | 3 | [md](https://data.orchid-project.org/systems/AL-RE.md) |
 | [Al–Ru](https://data.orchid-project.org/systems/AL-RU.html) | 15 | experimental 1, model 11, DFT 3 | 0 | 15 | 3 | [md](https://data.orchid-project.org/systems/AL-RU.md) |
 | [Al–S](https://data.orchid-project.org/systems/AL-S.html) | 31 | experimental 14, model 13, DFT 4 | 18 | 9 | 1 | [md](https://data.orchid-project.org/systems/AL-S.md) |
 | [Al–Sb](https://data.orchid-project.org/systems/AL-SB.html) | 49 | experimental 1, model 47, unspecified 1 | 17 | 8 | 3 | [md](https://data.orchid-project.org/systems/AL-SB.md) |
-| [Al–Sc](https://data.orchid-project.org/systems/AL-SC.html) | 103 | experimental 35, model 40, unspecified 28 | 70 | 0 | 3 | [md](https://data.orchid-project.org/systems/AL-SC.md) |
+| [Al–Sc](https://data.orchid-project.org/systems/AL-SC.html) | 109 | experimental 41, model 40, unspecified 28 | 70 | 6 | 3 | [md](https://data.orchid-project.org/systems/AL-SC.md) |
 | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | 13 | experimental 5, model 4, DFT 2, unspecified 2 | 5 | 5 | 1 | [md](https://data.orchid-project.org/systems/AL-SE.md) |
 | [Al–Si](https://data.orchid-project.org/systems/AL-SI.html) | 0 |  | 0 | 0 | 5 | [md](https://data.orchid-project.org/systems/AL-SI.md) |
 | [Al–Sm](https://data.orchid-project.org/systems/AL-SM.html) | 81 | experimental 31, model 26, unspecified 24 | 50 | 0 | 3 | [md](https://data.orchid-project.org/systems/AL-SM.md) |
@@ -202,7 +202,7 @@ Table: Chemical systems (1857)
 | [Al–Ta](https://data.orchid-project.org/systems/AL-TA.html) | 225 | experimental 141, model 55, DFT 1, unspecified 28 | 50 | 10 | 4 | [md](https://data.orchid-project.org/systems/AL-TA.md) |
 | [Al–Te](https://data.orchid-project.org/systems/AL-TE.html) | 33 | experimental 21, model 12 | 14 | 9 | 2 | [md](https://data.orchid-project.org/systems/AL-TE.md) |
 | [Al–Th](https://data.orchid-project.org/systems/AL-TH.html) | 30 | experimental 2, model 14, unspecified 14 | 30 | 0 | 1 | [md](https://data.orchid-project.org/systems/AL-TH.md) |
-| [Al–Ti](https://data.orchid-project.org/systems/AL-TI.html) | 365 | experimental 184, model 138, DFT 20, unspecified 23 | 160 | 49 | 5 | [md](https://data.orchid-project.org/systems/AL-TI.md) |
+| [Al–Ti](https://data.orchid-project.org/systems/AL-TI.html) | 366 | experimental 185, model 138, DFT 20, unspecified 23 | 160 | 49 | 5 | [md](https://data.orchid-project.org/systems/AL-TI.md) |
 | [Al–Tl](https://data.orchid-project.org/systems/AL-TL.html) | 7 | model 7 | 3 | 0 | 1 | [md](https://data.orchid-project.org/systems/AL-TL.md) |
 | [Al–U](https://data.orchid-project.org/systems/AL-U.html) | 57 | experimental 15, model 17, DFT 25 | 20 | 3 | 3 | [md](https://data.orchid-project.org/systems/AL-U.md) |
 | [Al–V](https://data.orchid-project.org/systems/AL-V.html) | 42 | experimental 2, model 19, DFT 21 | 6 | 17 | 8 | [md](https://data.orchid-project.org/systems/AL-V.md) |
@@ -239,7 +239,7 @@ Table: Chemical systems (1857)
 | [Au–Cu](https://data.orchid-project.org/systems/AU-CU.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AU-CU.md) |
 | [Au–Dy](https://data.orchid-project.org/systems/AU-DY.html) | 51 | experimental 27, model 24 | 29 | 0 | 3 | [md](https://data.orchid-project.org/systems/AU-DY.md) |
 | [Au–Er](https://data.orchid-project.org/systems/AU-ER.html) | 68 | experimental 20, model 11, DFT 37 | 25 | 18 | 1 | [md](https://data.orchid-project.org/systems/AU-ER.md) |
-| [Au–Fe](https://data.orchid-project.org/systems/AU-FE.html) | 10 | experimental 7, model 3 | 10 | 0 | 1 | [md](https://data.orchid-project.org/systems/AU-FE.md) |
+| [Au–Fe](https://data.orchid-project.org/systems/AU-FE.html) | 9 | experimental 7, model 2 | 9 | 0 | 1 | [md](https://data.orchid-project.org/systems/AU-FE.md) |
 | [Au–Ga](https://data.orchid-project.org/systems/AU-GA.html) | 121 | experimental 72, model 49 | 101 | 0 | 3 | [md](https://data.orchid-project.org/systems/AU-GA.md) |
 | [Au–Gd](https://data.orchid-project.org/systems/AU-GD.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AU-GD.md) |
 | [Au–Ge](https://data.orchid-project.org/systems/AU-GE.html) | 12 | experimental 9, model 2, unspecified 1 | 6 | 0 | 2 | [md](https://data.orchid-project.org/systems/AU-GE.md) |
@@ -255,7 +255,7 @@ Table: Chemical systems (1857)
 | [Au–Pr](https://data.orchid-project.org/systems/AU-PR.html) | 30 | experimental 15, model 15 | 30 | 0 | 1 | [md](https://data.orchid-project.org/systems/AU-PR.md) |
 | [Au–Pt](https://data.orchid-project.org/systems/AU-PT.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/AU-PT.md) |
 | [Au–Rh](https://data.orchid-project.org/systems/AU-RH.html) | 49 | experimental 24, model 23, unspecified 2 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/AU-RH.md) |
-| [Au–Ru](https://data.orchid-project.org/systems/AU-RU.html) | 20 | model 19, unspecified 1 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/AU-RU.md) |
+| [Au–Ru](https://data.orchid-project.org/systems/AU-RU.html) | 22 | experimental 2, model 19, unspecified 1 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/AU-RU.md) |
 | [Au–Sb](https://data.orchid-project.org/systems/AU-SB.html) | 37 | experimental 25, model 12 | 19 | 18 | 5 | [md](https://data.orchid-project.org/systems/AU-SB.md) |
 | [Au–Sc](https://data.orchid-project.org/systems/AU-SC.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/AU-SC.md) |
 | [Au–Si](https://data.orchid-project.org/systems/AU-SI.html) | 0 |  | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/AU-SI.md) |
@@ -293,13 +293,13 @@ Table: Chemical systems (1857)
 | [B–O](https://data.orchid-project.org/systems/B-O.html) | 1 | model 1 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/B-O.md) |
 | [B–Pr](https://data.orchid-project.org/systems/B-PR.html) | 39 | experimental 19, model 20 | 31 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-PR.md) |
 | [B–Re](https://data.orchid-project.org/systems/B-RE.html) | 20 | experimental 7, model 13 | 8 | 10 | 0 | [md](https://data.orchid-project.org/systems/B-RE.md) |
-| [B–Sc](https://data.orchid-project.org/systems/B-SC.html) | 34 | experimental 7, model 12, unspecified 15 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-SC.md) |
+| [B–Sc](https://data.orchid-project.org/systems/B-SC.html) | 34 | experimental 9, model 12, unspecified 13 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-SC.md) |
 | [B–Si](https://data.orchid-project.org/systems/B-SI.html) | 51 | experimental 29, model 19, unspecified 3 | 26 | 7 | 0 | [md](https://data.orchid-project.org/systems/B-SI.md) |
 | [B–Sr](https://data.orchid-project.org/systems/B-SR.html) | 10 | model 10 | 4 | 3 | 0 | [md](https://data.orchid-project.org/systems/B-SR.md) |
 | [B–Ta](https://data.orchid-project.org/systems/B-TA.html) | 74 | experimental 32, model 17, DFT 18, unspecified 7 | 60 | 14 | 0 | [md](https://data.orchid-project.org/systems/B-TA.md) |
 | [B–Ti](https://data.orchid-project.org/systems/B-TI.html) | 207 | experimental 64, model 53, DFT 19, unspecified 71 | 59 | 33 | 0 | [md](https://data.orchid-project.org/systems/B-TI.md) |
 | [B–U](https://data.orchid-project.org/systems/B-U.html) | 155 | experimental 114, model 41 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/B-U.md) |
-| [B–V](https://data.orchid-project.org/systems/B-V.html) | 21 | experimental 7, model 13, unspecified 1 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/B-V.md) |
+| [B–V](https://data.orchid-project.org/systems/B-V.html) | 20 | experimental 7, model 13 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/B-V.md) |
 | [B–W](https://data.orchid-project.org/systems/B-W.html) | 184 | experimental 102, model 31, unspecified 51 | 24 | 21 | 0 | [md](https://data.orchid-project.org/systems/B-W.md) |
 | [B–Zn](https://data.orchid-project.org/systems/B-ZN.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-ZN.md) |
 | [B–Zr](https://data.orchid-project.org/systems/B-ZR.html) | 45 | experimental 13, model 28, DFT 4 | 30 | 12 | 0 | [md](https://data.orchid-project.org/systems/B-ZR.md) |
@@ -340,7 +340,7 @@ Table: Chemical systems (1857)
 | [Bi–Cu](https://data.orchid-project.org/systems/BI-CU.html) | 1 | model 1 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/BI-CU.md) |
 | [Bi–Dy](https://data.orchid-project.org/systems/BI-DY.html) | 16 | experimental 8, model 4, DFT 4 | 8 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-DY.md) |
 | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | 145 | experimental 40, model 67, DFT 31, unspecified 7 | 38 | 61 | 3 | [md](https://data.orchid-project.org/systems/BI-ER.md) |
-| [Bi–Fe](https://data.orchid-project.org/systems/BI-FE.html) | 11 | experimental 7, model 4 | 7 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-FE.md) |
+| [Bi–Fe](https://data.orchid-project.org/systems/BI-FE.html) | 12 | experimental 8, model 4 | 7 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-FE.md) |
 | [Bi–Ga](https://data.orchid-project.org/systems/BI-GA.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-GA.md) |
 | [Bi–Gd](https://data.orchid-project.org/systems/BI-GD.html) | 48 | experimental 13, model 14, DFT 15, unspecified 6 | 17 | 19 | 1 | [md](https://data.orchid-project.org/systems/BI-GD.md) |
 | [Bi–Ge](https://data.orchid-project.org/systems/BI-GE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-GE.md) |
@@ -369,7 +369,7 @@ Table: Chemical systems (1857)
 | [Bi–Sn](https://data.orchid-project.org/systems/BI-SN.html) | 1 | experimental 1 | 1 | 0 | 6 | [md](https://data.orchid-project.org/systems/BI-SN.md) |
 | [Bi–Sr](https://data.orchid-project.org/systems/BI-SR.html) | 31 | experimental 2, model 5, DFT 5, unspecified 19 | 0 | 12 | 1 | [md](https://data.orchid-project.org/systems/BI-SR.md) |
 | [Bi–Tb](https://data.orchid-project.org/systems/BI-TB.html) | 17 | experimental 10, model 7 | 16 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-TB.md) |
-| [Bi–Te](https://data.orchid-project.org/systems/BI-TE.html) | 92 | experimental 68, model 16, unspecified 8 | 54 | 12 | 4 | [md](https://data.orchid-project.org/systems/BI-TE.md) |
+| [Bi–Te](https://data.orchid-project.org/systems/BI-TE.html) | 150 | experimental 126, model 16, unspecified 8 | 54 | 12 | 4 | [md](https://data.orchid-project.org/systems/BI-TE.md) |
 | [Bi–Ti](https://data.orchid-project.org/systems/BI-TI.html) | 30 | experimental 8, model 12, DFT 6, unspecified 4 | 14 | 2 | 2 | [md](https://data.orchid-project.org/systems/BI-TI.md) |
 | [Bi–Tl](https://data.orchid-project.org/systems/BI-TL.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-TL.md) |
 | [Bi–Tm](https://data.orchid-project.org/systems/BI-TM.html) | 50 | experimental 16, model 24, DFT 2, unspecified 8 | 28 | 8 | 2 | [md](https://data.orchid-project.org/systems/BI-TM.md) |
@@ -380,7 +380,7 @@ Table: Chemical systems (1857)
 | [Bi–Zn](https://data.orchid-project.org/systems/BI-ZN.html) | 23 | experimental 8, model 10, unspecified 5 | 13 | 0 | 5 | [md](https://data.orchid-project.org/systems/BI-ZN.md) |
 | [Bi–Zr](https://data.orchid-project.org/systems/BI-ZR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/BI-ZR.md) |
 | [C–Ce](https://data.orchid-project.org/systems/C-CE.html) | 18 | experimental 16, model 2 | 4 | 9 | 0 | [md](https://data.orchid-project.org/systems/C-CE.md) |
-| [C–Cr](https://data.orchid-project.org/systems/C-CR.html) | 118 | experimental 78, model 40 | 32 | 17 | 0 | [md](https://data.orchid-project.org/systems/C-CR.md) |
+| [C–Cr](https://data.orchid-project.org/systems/C-CR.html) | 97 | experimental 57, model 40 | 32 | 17 | 0 | [md](https://data.orchid-project.org/systems/C-CR.md) |
 | [C–Fe](https://data.orchid-project.org/systems/C-FE.html) | 12 | experimental 3, model 3, unspecified 6 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-FE.md) |
 | [C–H](https://data.orchid-project.org/systems/C-H.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/C-H.md) |
 | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | 42 | experimental 23, model 8, unspecified 11 | 15 | 13 | 0 | [md](https://data.orchid-project.org/systems/C-HF.md) |
@@ -398,10 +398,10 @@ Table: Chemical systems (1857)
 | [C–Si](https://data.orchid-project.org/systems/C-SI.html) | 11 | experimental 2, model 6, unspecified 3 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-SI.md) |
 | [C–Ta](https://data.orchid-project.org/systems/C-TA.html) | 9 | experimental 5, model 4 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-TA.md) |
 | [C–Ti](https://data.orchid-project.org/systems/C-TI.html) | 103 | experimental 55, model 37, unspecified 11 | 13 | 32 | 0 | [md](https://data.orchid-project.org/systems/C-TI.md) |
-| [C–U](https://data.orchid-project.org/systems/C-U.html) | 1321 | experimental 892, model 427, unspecified 2 | 0 | 70 | 0 | [md](https://data.orchid-project.org/systems/C-U.md) |
+| [C–U](https://data.orchid-project.org/systems/C-U.html) | 1285 | experimental 856, model 427, unspecified 2 | 0 | 70 | 0 | [md](https://data.orchid-project.org/systems/C-U.md) |
 | [C–V](https://data.orchid-project.org/systems/C-V.html) | 40 | experimental 22, model 15, unspecified 3 | 23 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-V.md) |
 | [C–W](https://data.orchid-project.org/systems/C-W.html) | 32 | experimental 12, model 20 | 24 | 3 | 0 | [md](https://data.orchid-project.org/systems/C-W.md) |
-| [C–Y](https://data.orchid-project.org/systems/C-Y.html) | 66 | experimental 42, model 13, DFT 6, unspecified 5 | 0 | 30 | 0 | [md](https://data.orchid-project.org/systems/C-Y.md) |
+| [C–Y](https://data.orchid-project.org/systems/C-Y.html) | 66 | experimental 42, model 13, DFT 8, unspecified 3 | 0 | 30 | 0 | [md](https://data.orchid-project.org/systems/C-Y.md) |
 | [C–Zn](https://data.orchid-project.org/systems/C-ZN.html) | 1 | model 1 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-ZN.md) |
 | [C–Zr](https://data.orchid-project.org/systems/C-ZR.html) | 49 | experimental 33, model 13, unspecified 3 | 17 | 6 | 0 | [md](https://data.orchid-project.org/systems/C-ZR.md) |
 | [Ca–B](https://data.orchid-project.org/systems/CA-B.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CA-B.md) |
@@ -439,7 +439,7 @@ Table: Chemical systems (1857)
 | [Cd–Ce](https://data.orchid-project.org/systems/CD-CE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CD-CE.md) |
 | [Cd–Cu](https://data.orchid-project.org/systems/CD-CU.html) | 13 | experimental 1, model 6, unspecified 6 | 12 | 0 | 1 | [md](https://data.orchid-project.org/systems/CD-CU.md) |
 | [Cd–Fe](https://data.orchid-project.org/systems/CD-FE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CD-FE.md) |
-| [Cd–Ga](https://data.orchid-project.org/systems/CD-GA.html) | 18 | experimental 18 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CD-GA.md) |
+| [Cd–Ga](https://data.orchid-project.org/systems/CD-GA.html) | 4 | experimental 4 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CD-GA.md) |
 | [Cd–Gd](https://data.orchid-project.org/systems/CD-GD.html) | 94 | experimental 43, model 43, unspecified 8 | 74 | 15 | 3 | [md](https://data.orchid-project.org/systems/CD-GD.md) |
 | [Cd–Ge](https://data.orchid-project.org/systems/CD-GE.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/CD-GE.md) |
 | [Cd–Hg](https://data.orchid-project.org/systems/CD-HG.html) | 5 | experimental 3, model 2 | 5 | 0 | 1 | [md](https://data.orchid-project.org/systems/CD-HG.md) |
@@ -479,13 +479,13 @@ Table: Chemical systems (1857)
 | [Ce–Mo](https://data.orchid-project.org/systems/CE-MO.html) | 22 | experimental 7, model 9, unspecified 6 | 12 | 0 | 1 | [md](https://data.orchid-project.org/systems/CE-MO.md) |
 | [Ce–Nd](https://data.orchid-project.org/systems/CE-ND.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/CE-ND.md) |
 | [Ce–Ni](https://data.orchid-project.org/systems/CE-NI.html) | 171 | experimental 119, model 44, unspecified 8 | 127 | 16 | 4 | [md](https://data.orchid-project.org/systems/CE-NI.md) |
-| [Ce–O](https://data.orchid-project.org/systems/CE-O.html) | 90 | experimental 51, model 29, unspecified 10 | 48 | 1 | 2 | [md](https://data.orchid-project.org/systems/CE-O.md) |
+| [Ce–O](https://data.orchid-project.org/systems/CE-O.html) | 90 | experimental 51, model 29, unspecified 10 | 48 | 1 | 1 | [md](https://data.orchid-project.org/systems/CE-O.md) |
 | [Ce–Pr](https://data.orchid-project.org/systems/CE-PR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CE-PR.md) |
 | [Ce–Pt](https://data.orchid-project.org/systems/CE-PT.html) | 29 | experimental 14, model 15 | 29 | 0 | 1 | [md](https://data.orchid-project.org/systems/CE-PT.md) |
 | [Ce–Rh](https://data.orchid-project.org/systems/CE-RH.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CE-RH.md) |
 | [Ce–Ru](https://data.orchid-project.org/systems/CE-RU.html) | 127 | experimental 1, model 86, DFT 24, unspecified 16 | 0 | 60 | 1 | [md](https://data.orchid-project.org/systems/CE-RU.md) |
 | [Ce–Sb](https://data.orchid-project.org/systems/CE-SB.html) | 15 | experimental 1, model 7, unspecified 7 | 12 | 0 | 3 | [md](https://data.orchid-project.org/systems/CE-SB.md) |
-| [Ce–Si](https://data.orchid-project.org/systems/CE-SI.html) | 159 | experimental 75, model 56, unspecified 28 | 45 | 39 | 2 | [md](https://data.orchid-project.org/systems/CE-SI.md) |
+| [Ce–Si](https://data.orchid-project.org/systems/CE-SI.html) | 159 | experimental 75, model 60, unspecified 24 | 45 | 39 | 2 | [md](https://data.orchid-project.org/systems/CE-SI.md) |
 | [Ce–Sn](https://data.orchid-project.org/systems/CE-SN.html) | 227 | experimental 43, model 82, DFT 61, unspecified 41 | 52 | 37 | 2 | [md](https://data.orchid-project.org/systems/CE-SN.md) |
 | [Ce–Te](https://data.orchid-project.org/systems/CE-TE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CE-TE.md) |
 | [Ce–Ti](https://data.orchid-project.org/systems/CE-TI.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CE-TI.md) |
@@ -516,7 +516,7 @@ Table: Chemical systems (1857)
 | [Co–Nb](https://data.orchid-project.org/systems/CO-NB.html) | 124 | experimental 79, model 44, DFT 1 | 113 | 0 | 4 | [md](https://data.orchid-project.org/systems/CO-NB.md) |
 | [Co–Nd](https://data.orchid-project.org/systems/CO-ND.html) | 38 | experimental 21, model 16, unspecified 1 | 31 | 0 | 1 | [md](https://data.orchid-project.org/systems/CO-ND.md) |
 | [Co–Ni](https://data.orchid-project.org/systems/CO-NI.html) | 25 | DFT 25 | 0 | 8 | 2 | [md](https://data.orchid-project.org/systems/CO-NI.md) |
-| [Co–O](https://data.orchid-project.org/systems/CO-O.html) | 120 | experimental 91, model 29 | 19 | 10 | 1 | [md](https://data.orchid-project.org/systems/CO-O.md) |
+| [Co–O](https://data.orchid-project.org/systems/CO-O.html) | 63 | experimental 40, model 23 | 19 | 10 | 1 | [md](https://data.orchid-project.org/systems/CO-O.md) |
 | [Co–Pd](https://data.orchid-project.org/systems/CO-PD.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/CO-PD.md) |
 | [Co–Pr](https://data.orchid-project.org/systems/CO-PR.html) | 38 | experimental 26, model 12 | 29 | 0 | 1 | [md](https://data.orchid-project.org/systems/CO-PR.md) |
 | [Co–Pt](https://data.orchid-project.org/systems/CO-PT.html) | 18 | experimental 10, model 2, DFT 6 | 0 | 3 | 3 | [md](https://data.orchid-project.org/systems/CO-PT.md) |
@@ -543,7 +543,7 @@ Table: Chemical systems (1857)
 | [Cr–Cu](https://data.orchid-project.org/systems/CR-CU.html) | 17 | experimental 9, model 8 | 15 | 0 | 6 | [md](https://data.orchid-project.org/systems/CR-CU.md) |
 | [Cr–Fe](https://data.orchid-project.org/systems/CR-FE.html) | 55 | experimental 8, model 8, DFT 37, unspecified 2 | 2 | 13 | 7 | [md](https://data.orchid-project.org/systems/CR-FE.md) |
 | [Cr–Ga](https://data.orchid-project.org/systems/CR-GA.html) | 61 | experimental 26, model 35 | 12 | 34 | 2 | [md](https://data.orchid-project.org/systems/CR-GA.md) |
-| [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.html) | 97 | experimental 61, model 36 | 59 | 16 | 3 | [md](https://data.orchid-project.org/systems/CR-GE.md) |
+| [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.html) | 97 | experimental 63, model 34 | 59 | 16 | 3 | [md](https://data.orchid-project.org/systems/CR-GE.md) |
 | [Cr–H](https://data.orchid-project.org/systems/CR-H.html) | 1 | experimental 1 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CR-H.md) |
 | [Cr–Hf](https://data.orchid-project.org/systems/CR-HF.html) | 84 | experimental 8, DFT 60, unspecified 16 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/CR-HF.md) |
 | [Cr–Ir](https://data.orchid-project.org/systems/CR-IR.html) | 6 | experimental 3, model 3 | 6 | 0 | 1 | [md](https://data.orchid-project.org/systems/CR-IR.md) |
@@ -554,8 +554,8 @@ Table: Chemical systems (1857)
 | [Cr–Mo](https://data.orchid-project.org/systems/CR-MO.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CR-MO.md) |
 | [Cr–N](https://data.orchid-project.org/systems/CR-N.html) | 6 | model 6 | 0 | 4 | 1 | [md](https://data.orchid-project.org/systems/CR-N.md) |
 | [Cr–Na](https://data.orchid-project.org/systems/CR-NA.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CR-NA.md) |
-| [Cr–Nb](https://data.orchid-project.org/systems/CR-NB.html) | 204 | experimental 155, model 14, DFT 31, unspecified 4 | 10 | 24 | 7 | [md](https://data.orchid-project.org/systems/CR-NB.md) |
-| [Cr–Ni](https://data.orchid-project.org/systems/CR-NI.html) | 42 | experimental 8, model 7, DFT 27 | 5 | 8 | 7 | [md](https://data.orchid-project.org/systems/CR-NI.md) |
+| [Cr–Nb](https://data.orchid-project.org/systems/CR-NB.html) | 193 | experimental 156, model 14, DFT 19, unspecified 4 | 10 | 24 | 7 | [md](https://data.orchid-project.org/systems/CR-NB.md) |
+| [Cr–Ni](https://data.orchid-project.org/systems/CR-NI.html) | 40 | experimental 8, model 5, DFT 27 | 5 | 8 | 7 | [md](https://data.orchid-project.org/systems/CR-NI.md) |
 | [Cr–O](https://data.orchid-project.org/systems/CR-O.html) | 3 | experimental 2, model 1 | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/CR-O.md) |
 | [Cr–P](https://data.orchid-project.org/systems/CR-P.html) | 2 | model 2 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/CR-P.md) |
 | [Cr–Pb](https://data.orchid-project.org/systems/CR-PB.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CR-PB.md) |
@@ -589,7 +589,7 @@ Table: Chemical systems (1857)
 | [Cu–Er](https://data.orchid-project.org/systems/CU-ER.html) | 29 | experimental 13, model 8, DFT 3, unspecified 5 | 12 | 8 | 1 | [md](https://data.orchid-project.org/systems/CU-ER.md) |
 | [Cu–Eu](https://data.orchid-project.org/systems/CU-EU.html) | 12 | experimental 6, model 6 | 10 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-EU.md) |
 | [Cu–Fe](https://data.orchid-project.org/systems/CU-FE.html) | 99 | experimental 68, model 22, unspecified 9 | 55 | 0 | 6 | [md](https://data.orchid-project.org/systems/CU-FE.md) |
-| [Cu–Ga](https://data.orchid-project.org/systems/CU-GA.html) | 89 | experimental 54, model 35 | 85 | 0 | 2 | [md](https://data.orchid-project.org/systems/CU-GA.md) |
+| [Cu–Ga](https://data.orchid-project.org/systems/CU-GA.html) | 88 | experimental 53, model 35 | 85 | 0 | 2 | [md](https://data.orchid-project.org/systems/CU-GA.md) |
 | [Cu–Gd](https://data.orchid-project.org/systems/CU-GD.html) | 46 | experimental 14, model 13, DFT 1, unspecified 18 | 32 | 2 | 1 | [md](https://data.orchid-project.org/systems/CU-GD.md) |
 | [Cu–Ge](https://data.orchid-project.org/systems/CU-GE.html) | 19 | experimental 10, model 9 | 14 | 3 | 2 | [md](https://data.orchid-project.org/systems/CU-GE.md) |
 | [Cu–H](https://data.orchid-project.org/systems/CU-H.html) | 1 | DFT 1 | 0 | 1 | 2 | [md](https://data.orchid-project.org/systems/CU-H.md) |
@@ -607,15 +607,15 @@ Table: Chemical systems (1857)
 | [Cu–Na](https://data.orchid-project.org/systems/CU-NA.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-NA.md) |
 | [Cu–Nb](https://data.orchid-project.org/systems/CU-NB.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-NB.md) |
 | [Cu–Nd](https://data.orchid-project.org/systems/CU-ND.html) | 49 | experimental 15, model 23, DFT 4, unspecified 7 | 9 | 27 | 3 | [md](https://data.orchid-project.org/systems/CU-ND.md) |
-| [Cu–Ni](https://data.orchid-project.org/systems/CU-NI.html) | 31 | experimental 31 | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/CU-NI.md) |
-| [Cu–O](https://data.orchid-project.org/systems/CU-O.html) | 355 | experimental 280, model 75 | 54 | 27 | 3 | [md](https://data.orchid-project.org/systems/CU-O.md) |
+| [Cu–Ni](https://data.orchid-project.org/systems/CU-NI.html) | 4 | experimental 4 | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/CU-NI.md) |
+| [Cu–O](https://data.orchid-project.org/systems/CU-O.html) | 302 | experimental 237, model 65 | 54 | 27 | 3 | [md](https://data.orchid-project.org/systems/CU-O.md) |
 | [Cu–P](https://data.orchid-project.org/systems/CU-P.html) | 11 | experimental 10, model 1 | 1 | 0 | 5 | [md](https://data.orchid-project.org/systems/CU-P.md) |
 | [Cu–Pb](https://data.orchid-project.org/systems/CU-PB.html) | 46 | experimental 28, model 15, unspecified 3 | 42 | 0 | 4 | [md](https://data.orchid-project.org/systems/CU-PB.md) |
 | [Cu–Pd](https://data.orchid-project.org/systems/CU-PD.html) | 12 | experimental 6, model 5, DFT 1 | 6 | 1 | 2 | [md](https://data.orchid-project.org/systems/CU-PD.md) |
 | [Cu–Pr](https://data.orchid-project.org/systems/CU-PR.html) | 29 | model 22, unspecified 7 | 10 | 19 | 1 | [md](https://data.orchid-project.org/systems/CU-PR.md) |
 | [Cu–Pt](https://data.orchid-project.org/systems/CU-PT.html) | 20 | experimental 2, model 11, DFT 7 | 0 | 20 | 1 | [md](https://data.orchid-project.org/systems/CU-PT.md) |
 | [Cu–Pu](https://data.orchid-project.org/systems/CU-PU.html) | 14 | experimental 7, model 7 | 14 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-PU.md) |
-| [Cu–Rh](https://data.orchid-project.org/systems/CU-RH.html) | 6 | experimental 6 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-RH.md) |
+| [Cu–Rh](https://data.orchid-project.org/systems/CU-RH.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-RH.md) |
 | [Cu–S](https://data.orchid-project.org/systems/CU-S.html) | 23 | experimental 12, model 11 | 19 | 0 | 3 | [md](https://data.orchid-project.org/systems/CU-S.md) |
 | [Cu–Sb](https://data.orchid-project.org/systems/CU-SB.html) | 55 | experimental 33, model 22 | 22 | 19 | 3 | [md](https://data.orchid-project.org/systems/CU-SB.md) |
 | [Cu–Sc](https://data.orchid-project.org/systems/CU-SC.html) | 20 | experimental 13, model 7 | 14 | 0 | 2 | [md](https://data.orchid-project.org/systems/CU-SC.md) |
@@ -635,7 +635,7 @@ Table: Chemical systems (1857)
 | [Cu–W](https://data.orchid-project.org/systems/CU-W.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/CU-W.md) |
 | [Cu–Y](https://data.orchid-project.org/systems/CU-Y.html) | 71 | experimental 51, model 20 | 36 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-Y.md) |
 | [Cu–Yb](https://data.orchid-project.org/systems/CU-YB.html) | 14 | experimental 7, model 7 | 14 | 0 | 1 | [md](https://data.orchid-project.org/systems/CU-YB.md) |
-| [Cu–Zn](https://data.orchid-project.org/systems/CU-ZN.html) | 242 | experimental 188, model 54 | 66 | 0 | 6 | [md](https://data.orchid-project.org/systems/CU-ZN.md) |
+| [Cu–Zn](https://data.orchid-project.org/systems/CU-ZN.html) | 67 | experimental 13, model 54 | 66 | 0 | 6 | [md](https://data.orchid-project.org/systems/CU-ZN.md) |
 | [Cu–Zr](https://data.orchid-project.org/systems/CU-ZR.html) | 674 | experimental 344, model 314, DFT 15, unspecified 1 | 418 | 69 | 11 | [md](https://data.orchid-project.org/systems/CU-ZR.md) |
 | [Dy–B](https://data.orchid-project.org/systems/DY-B.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/DY-B.md) |
 | [Dy–C](https://data.orchid-project.org/systems/DY-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/DY-C.md) |
@@ -669,7 +669,7 @@ Table: Chemical systems (1857)
 | [Er–Mg](https://data.orchid-project.org/systems/ER-MG.html) | 7 | unspecified 7 | 5 | 0 | 1 | [md](https://data.orchid-project.org/systems/ER-MG.md) |
 | [Er–Mn](https://data.orchid-project.org/systems/ER-MN.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ER-MN.md) |
 | [Er–Ni](https://data.orchid-project.org/systems/ER-NI.html) | 28 | experimental 14, model 14 | 24 | 0 | 1 | [md](https://data.orchid-project.org/systems/ER-NI.md) |
-| [Er–O](https://data.orchid-project.org/systems/ER-O.html) | 23 | experimental 7, model 16 | 0 | 1 | 1 | [md](https://data.orchid-project.org/systems/ER-O.md) |
+| [Er–O](https://data.orchid-project.org/systems/ER-O.html) | 22 | experimental 6, model 16 | 0 | 1 | 1 | [md](https://data.orchid-project.org/systems/ER-O.md) |
 | [Er–Pd](https://data.orchid-project.org/systems/ER-PD.html) | 52 | experimental 15, model 37 | 21 | 7 | 1 | [md](https://data.orchid-project.org/systems/ER-PD.md) |
 | [Er–Sb](https://data.orchid-project.org/systems/ER-SB.html) | 42 | experimental 23, model 19 | 28 | 6 | 1 | [md](https://data.orchid-project.org/systems/ER-SB.md) |
 | [Er–Sc](https://data.orchid-project.org/systems/ER-SC.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ER-SC.md) |
@@ -685,7 +685,7 @@ Table: Chemical systems (1857)
 | [Eu–In](https://data.orchid-project.org/systems/EU-IN.html) | 17 | experimental 6, model 9, unspecified 2 | 12 | 0 | 1 | [md](https://data.orchid-project.org/systems/EU-IN.md) |
 | [Eu–Mg](https://data.orchid-project.org/systems/EU-MG.html) | 45 | experimental 9, model 8, DFT 28 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/EU-MG.md) |
 | [Eu–Ni](https://data.orchid-project.org/systems/EU-NI.html) | 55 | experimental 18, model 37 | 27 | 14 | 1 | [md](https://data.orchid-project.org/systems/EU-NI.md) |
-| [Eu–O](https://data.orchid-project.org/systems/EU-O.html) | 31 | experimental 6, model 21, unspecified 4 | 0 | 2 | 1 | [md](https://data.orchid-project.org/systems/EU-O.md) |
+| [Eu–O](https://data.orchid-project.org/systems/EU-O.html) | 30 | experimental 6, model 21, unspecified 3 | 0 | 2 | 1 | [md](https://data.orchid-project.org/systems/EU-O.md) |
 | [Eu–Pb](https://data.orchid-project.org/systems/EU-PB.html) | 18 | experimental 9, model 9 | 12 | 0 | 1 | [md](https://data.orchid-project.org/systems/EU-PB.md) |
 | [Eu–Pd](https://data.orchid-project.org/systems/EU-PD.html) | 42 | experimental 10, model 32 | 16 | 7 | 1 | [md](https://data.orchid-project.org/systems/EU-PD.md) |
 | [Eu–Sn](https://data.orchid-project.org/systems/EU-SN.html) | 24 | experimental 15, model 9 | 18 | 0 | 1 | [md](https://data.orchid-project.org/systems/EU-SN.md) |
@@ -731,7 +731,7 @@ Table: Chemical systems (1857)
 | [Fe–Sm](https://data.orchid-project.org/systems/FE-SM.html) | 21 | experimental 10, model 7, unspecified 4 | 8 | 0 | 2 | [md](https://data.orchid-project.org/systems/FE-SM.md) |
 | [Fe–Sn](https://data.orchid-project.org/systems/FE-SN.html) | 59 | experimental 45, model 13, DFT 1 | 45 | 2 | 3 | [md](https://data.orchid-project.org/systems/FE-SN.md) |
 | [Fe–Sr](https://data.orchid-project.org/systems/FE-SR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/FE-SR.md) |
-| [Fe–Ta](https://data.orchid-project.org/systems/FE-TA.html) | 238 | experimental 139, model 79, DFT 6, unspecified 14 | 91 | 25 | 3 | [md](https://data.orchid-project.org/systems/FE-TA.md) |
+| [Fe–Ta](https://data.orchid-project.org/systems/FE-TA.html) | 236 | experimental 137, model 79, DFT 6, unspecified 14 | 91 | 25 | 3 | [md](https://data.orchid-project.org/systems/FE-TA.md) |
 | [Fe–Tb](https://data.orchid-project.org/systems/FE-TB.html) | 45 | experimental 15, model 30 | 38 | 0 | 3 | [md](https://data.orchid-project.org/systems/FE-TB.md) |
 | [Fe–Te](https://data.orchid-project.org/systems/FE-TE.html) | 56 | experimental 15, model 8, DFT 29, unspecified 4 | 0 | 8 | 2 | [md](https://data.orchid-project.org/systems/FE-TE.md) |
 | [Fe–Th](https://data.orchid-project.org/systems/FE-TH.html) | 57 | experimental 27, model 30 | 24 | 0 | 1 | [md](https://data.orchid-project.org/systems/FE-TH.md) |
@@ -769,7 +769,7 @@ Table: Chemical systems (1857)
 | [Ga–Sc](https://data.orchid-project.org/systems/GA-SC.html) | 23 | experimental 13, model 10 | 16 | 0 | 1 | [md](https://data.orchid-project.org/systems/GA-SC.md) |
 | [Ga–Se](https://data.orchid-project.org/systems/GA-SE.html) | 100 | experimental 73, model 27 | 58 | 16 | 0 | [md](https://data.orchid-project.org/systems/GA-SE.md) |
 | [Ga–Si](https://data.orchid-project.org/systems/GA-SI.html) | 12 | experimental 11, unspecified 1 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/GA-SI.md) |
-| [Ga–Sn](https://data.orchid-project.org/systems/GA-SN.html) | 154 | experimental 146, unspecified 8 | 1 | 0 | 2 | [md](https://data.orchid-project.org/systems/GA-SN.md) |
+| [Ga–Sn](https://data.orchid-project.org/systems/GA-SN.html) | 152 | experimental 145, unspecified 7 | 1 | 0 | 2 | [md](https://data.orchid-project.org/systems/GA-SN.md) |
 | [Ga–Sr](https://data.orchid-project.org/systems/GA-SR.html) | 13 | experimental 4, DFT 8, unspecified 1 | 0 | 3 | 1 | [md](https://data.orchid-project.org/systems/GA-SR.md) |
 | [Ga–Tb](https://data.orchid-project.org/systems/GA-TB.html) | 20 | experimental 12, model 8 | 18 | 0 | 1 | [md](https://data.orchid-project.org/systems/GA-TB.md) |
 | [Ga–Te](https://data.orchid-project.org/systems/GA-TE.html) | 63 | experimental 21, model 36, DFT 6 | 38 | 13 | 4 | [md](https://data.orchid-project.org/systems/GA-TE.md) |
@@ -785,11 +785,11 @@ Table: Chemical systems (1857)
 | [Gd–H](https://data.orchid-project.org/systems/GD-H.html) | 2 | model 2 | 2 | 0 | 1 | [md](https://data.orchid-project.org/systems/GD-H.md) |
 | [Gd–Li](https://data.orchid-project.org/systems/GD-LI.html) | 5 | experimental 2, model 3 | 5 | 0 | 1 | [md](https://data.orchid-project.org/systems/GD-LI.md) |
 | [Gd–Mg](https://data.orchid-project.org/systems/GD-MG.html) | 65 | experimental 35, model 30 | 44 | 8 | 5 | [md](https://data.orchid-project.org/systems/GD-MG.md) |
-| [Gd–Mn](https://data.orchid-project.org/systems/GD-MN.html) | 41 | experimental 16, model 16, unspecified 9 | 27 | 3 | 2 | [md](https://data.orchid-project.org/systems/GD-MN.md) |
+| [Gd–Mn](https://data.orchid-project.org/systems/GD-MN.html) | 53 | experimental 28, model 16, unspecified 9 | 27 | 3 | 2 | [md](https://data.orchid-project.org/systems/GD-MN.md) |
 | [Gd–Mo](https://data.orchid-project.org/systems/GD-MO.html) | 16 | experimental 9, model 6, unspecified 1 | 11 | 0 | 2 | [md](https://data.orchid-project.org/systems/GD-MO.md) |
 | [Gd–Nb](https://data.orchid-project.org/systems/GD-NB.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/GD-NB.md) |
 | [Gd–Ni](https://data.orchid-project.org/systems/GD-NI.html) | 52 | experimental 37, model 12, unspecified 3 | 38 | 0 | 3 | [md](https://data.orchid-project.org/systems/GD-NI.md) |
-| [Gd–O](https://data.orchid-project.org/systems/GD-O.html) | 43 | experimental 19, model 21, DFT 3 | 0 | 2 | 2 | [md](https://data.orchid-project.org/systems/GD-O.md) |
+| [Gd–O](https://data.orchid-project.org/systems/GD-O.html) | 41 | experimental 17, model 21, DFT 3 | 0 | 2 | 2 | [md](https://data.orchid-project.org/systems/GD-O.md) |
 | [Gd–Pb](https://data.orchid-project.org/systems/GD-PB.html) | 32 | experimental 13, model 19 | 22 | 0 | 2 | [md](https://data.orchid-project.org/systems/GD-PB.md) |
 | [Gd–Pd](https://data.orchid-project.org/systems/GD-PD.html) | 55 | experimental 17, model 38 | 26 | 7 | 1 | [md](https://data.orchid-project.org/systems/GD-PD.md) |
 | [Gd–Ru](https://data.orchid-project.org/systems/GD-RU.html) | 15 | experimental 3, model 11, DFT 1 | 2 | 6 | 1 | [md](https://data.orchid-project.org/systems/GD-RU.md) |
@@ -810,7 +810,7 @@ Table: Chemical systems (1857)
 | [Ge–Hf](https://data.orchid-project.org/systems/GE-HF.html) | 100 | experimental 57, model 20, DFT 7, unspecified 16 | 21 | 20 | 1 | [md](https://data.orchid-project.org/systems/GE-HF.md) |
 | [Ge–In](https://data.orchid-project.org/systems/GE-IN.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/GE-IN.md) |
 | [Ge–K](https://data.orchid-project.org/systems/GE-K.html) | 6 | experimental 3, unspecified 3 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/GE-K.md) |
-| [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | 311 | experimental 236, model 60, DFT 8, unspecified 7 | 71 | 29 | 2 | [md](https://data.orchid-project.org/systems/GE-LI.md) |
+| [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | 299 | experimental 224, model 60, DFT 8, unspecified 7 | 71 | 29 | 2 | [md](https://data.orchid-project.org/systems/GE-LI.md) |
 | [Ge–Lu](https://data.orchid-project.org/systems/GE-LU.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/GE-LU.md) |
 | [Ge–Mg](https://data.orchid-project.org/systems/GE-MG.html) | 4 | experimental 3, model 1 | 0 | 4 | 3 | [md](https://data.orchid-project.org/systems/GE-MG.md) |
 | [Ge–Mn](https://data.orchid-project.org/systems/GE-MN.html) | 44 | experimental 29, model 15 | 44 | 0 | 2 | [md](https://data.orchid-project.org/systems/GE-MN.md) |
@@ -852,7 +852,7 @@ Table: Chemical systems (1857)
 | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | 86 | experimental 7, model 27, DFT 41, unspecified 11 | 10 | 23 | 0 | [md](https://data.orchid-project.org/systems/H-TI.md) |
 | [H–V](https://data.orchid-project.org/systems/H-V.html) | 2 | model 2 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/H-V.md) |
 | [H–Y](https://data.orchid-project.org/systems/H-Y.html) | 44 | experimental 8, model 8, DFT 14, unspecified 14 | 10 | 12 | 0 | [md](https://data.orchid-project.org/systems/H-Y.md) |
-| [H–Zr](https://data.orchid-project.org/systems/H-ZR.html) | 115 | experimental 1, model 65, DFT 49 | 2 | 17 | 0 | [md](https://data.orchid-project.org/systems/H-ZR.md) |
+| [H–Zr](https://data.orchid-project.org/systems/H-ZR.html) | 101 | experimental 1, model 51, DFT 49 | 2 | 17 | 0 | [md](https://data.orchid-project.org/systems/H-ZR.md) |
 | [Hf–B](https://data.orchid-project.org/systems/HF-B.html) | 0 |  | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/HF-B.md) |
 | [Hf–C](https://data.orchid-project.org/systems/HF-C.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/HF-C.md) |
 | [Hf–Ir](https://data.orchid-project.org/systems/HF-IR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/HF-IR.md) |
@@ -884,7 +884,7 @@ Table: Chemical systems (1857)
 | [Ho–Mn](https://data.orchid-project.org/systems/HO-MN.html) | 12 | experimental 5, model 7 | 12 | 0 | 2 | [md](https://data.orchid-project.org/systems/HO-MN.md) |
 | [Ho–Mo](https://data.orchid-project.org/systems/HO-MO.html) | 4 | experimental 2, model 2 | 4 | 0 | 2 | [md](https://data.orchid-project.org/systems/HO-MO.md) |
 | [Ho–Ni](https://data.orchid-project.org/systems/HO-NI.html) | 149 | experimental 41, model 94, unspecified 14 | 71 | 38 | 2 | [md](https://data.orchid-project.org/systems/HO-NI.md) |
-| [Ho–O](https://data.orchid-project.org/systems/HO-O.html) | 28 | experimental 11, model 17 | 0 | 1 | 1 | [md](https://data.orchid-project.org/systems/HO-O.md) |
+| [Ho–O](https://data.orchid-project.org/systems/HO-O.html) | 27 | experimental 10, model 17 | 0 | 1 | 1 | [md](https://data.orchid-project.org/systems/HO-O.md) |
 | [Ho–Pd](https://data.orchid-project.org/systems/HO-PD.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/HO-PD.md) |
 | [Ho–Sb](https://data.orchid-project.org/systems/HO-SB.html) | 50 | experimental 13, model 20, DFT 6, unspecified 11 | 38 | 12 | 2 | [md](https://data.orchid-project.org/systems/HO-SB.md) |
 | [Ho–Sn](https://data.orchid-project.org/systems/HO-SN.html) | 23 | experimental 11, model 12 | 20 | 0 | 1 | [md](https://data.orchid-project.org/systems/HO-SN.md) |
@@ -894,7 +894,7 @@ Table: Chemical systems (1857)
 | [Ho–W](https://data.orchid-project.org/systems/HO-W.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/HO-W.md) |
 | [Ho–Zn](https://data.orchid-project.org/systems/HO-ZN.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/HO-ZN.md) |
 | [In–As](https://data.orchid-project.org/systems/IN-AS.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/IN-AS.md) |
-| [In–Ir](https://data.orchid-project.org/systems/IN-IR.html) | 27 | experimental 10, model 9, unspecified 8 | 26 | 0 | 1 | [md](https://data.orchid-project.org/systems/IN-IR.md) |
+| [In–Ir](https://data.orchid-project.org/systems/IN-IR.html) | 27 | experimental 11, model 9, unspecified 7 | 26 | 0 | 1 | [md](https://data.orchid-project.org/systems/IN-IR.md) |
 | [In–La](https://data.orchid-project.org/systems/IN-LA.html) | 27 | experimental 14, model 13 | 20 | 0 | 1 | [md](https://data.orchid-project.org/systems/IN-LA.md) |
 | [In–Li](https://data.orchid-project.org/systems/IN-LI.html) | 22 | experimental 14, model 8 | 20 | 0 | 2 | [md](https://data.orchid-project.org/systems/IN-LI.md) |
 | [In–Mn](https://data.orchid-project.org/systems/IN-MN.html) | 60 | experimental 54, model 6 | 17 | 1 | 1 | [md](https://data.orchid-project.org/systems/IN-MN.md) |
@@ -939,15 +939,15 @@ Table: Chemical systems (1857)
 | [La–B](https://data.orchid-project.org/systems/LA-B.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/LA-B.md) |
 | [La–C](https://data.orchid-project.org/systems/LA-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-C.md) |
 | [La–H](https://data.orchid-project.org/systems/LA-H.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-H.md) |
-| [La–Mg](https://data.orchid-project.org/systems/LA-MG.html) | 149 | experimental 89, model 38, unspecified 22 | 87 | 15 | 6 | [md](https://data.orchid-project.org/systems/LA-MG.md) |
+| [La–Mg](https://data.orchid-project.org/systems/LA-MG.html) | 147 | experimental 87, model 38, unspecified 22 | 85 | 15 | 6 | [md](https://data.orchid-project.org/systems/LA-MG.md) |
 | [La–Mn](https://data.orchid-project.org/systems/LA-MN.html) | 43 | experimental 34, model 4, unspecified 5 | 23 | 0 | 2 | [md](https://data.orchid-project.org/systems/LA-MN.md) |
 | [La–Mo](https://data.orchid-project.org/systems/LA-MO.html) | 4 | experimental 2, model 2 | 4 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-MO.md) |
 | [La–Nd](https://data.orchid-project.org/systems/LA-ND.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-ND.md) |
-| [La–Ni](https://data.orchid-project.org/systems/LA-NI.html) | 223 | experimental 100, model 68, unspecified 55 | 115 | 0 | 5 | [md](https://data.orchid-project.org/systems/LA-NI.md) |
+| [La–Ni](https://data.orchid-project.org/systems/LA-NI.html) | 299 | experimental 176, model 68, unspecified 55 | 115 | 0 | 5 | [md](https://data.orchid-project.org/systems/LA-NI.md) |
 | [La–O](https://data.orchid-project.org/systems/LA-O.html) | 47 | experimental 31, model 14, unspecified 2 | 0 | 17 | 2 | [md](https://data.orchid-project.org/systems/LA-O.md) |
 | [La–Pb](https://data.orchid-project.org/systems/LA-PB.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-PB.md) |
 | [La–Pr](https://data.orchid-project.org/systems/LA-PR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-PR.md) |
-| [La–Pt](https://data.orchid-project.org/systems/LA-PT.html) | 102 | experimental 72, model 30 | 15 | 23 | 1 | [md](https://data.orchid-project.org/systems/LA-PT.md) |
+| [La–Pt](https://data.orchid-project.org/systems/LA-PT.html) | 88 | experimental 58, model 30 | 15 | 23 | 1 | [md](https://data.orchid-project.org/systems/LA-PT.md) |
 | [La–Pu](https://data.orchid-project.org/systems/LA-PU.html) | 23 | experimental 15, model 8 | 23 | 0 | 1 | [md](https://data.orchid-project.org/systems/LA-PU.md) |
 | [La–Ru](https://data.orchid-project.org/systems/LA-RU.html) | 11 | experimental 2, model 9 | 0 | 5 | 0 | [md](https://data.orchid-project.org/systems/LA-RU.md) |
 | [La–Sb](https://data.orchid-project.org/systems/LA-SB.html) | 30 | experimental 15, model 13, DFT 2 | 22 | 8 | 2 | [md](https://data.orchid-project.org/systems/LA-SB.md) |
@@ -970,7 +970,7 @@ Table: Chemical systems (1857)
 | [Li–Ni](https://data.orchid-project.org/systems/LI-NI.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LI-NI.md) |
 | [Li–O](https://data.orchid-project.org/systems/LI-O.html) | 21 | experimental 10, model 11 | 8 | 9 | 1 | [md](https://data.orchid-project.org/systems/LI-O.md) |
 | [Li–Pb](https://data.orchid-project.org/systems/LI-PB.html) | 70 | experimental 34, DFT 36 | 19 | 16 | 1 | [md](https://data.orchid-project.org/systems/LI-PB.md) |
-| [Li–Sb](https://data.orchid-project.org/systems/LI-SB.html) | 401 | experimental 387, model 14 | 23 | 9 | 2 | [md](https://data.orchid-project.org/systems/LI-SB.md) |
+| [Li–Sb](https://data.orchid-project.org/systems/LI-SB.html) | 339 | experimental 325, model 14 | 23 | 9 | 2 | [md](https://data.orchid-project.org/systems/LI-SB.md) |
 | [Li–Sc](https://data.orchid-project.org/systems/LI-SC.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LI-SC.md) |
 | [Li–Si](https://data.orchid-project.org/systems/LI-SI.html) | 132 | experimental 84, model 48 | 69 | 0 | 3 | [md](https://data.orchid-project.org/systems/LI-SI.md) |
 | [Li–Sn](https://data.orchid-project.org/systems/LI-SN.html) | 181 | experimental 127, model 52, unspecified 2 | 71 | 36 | 3 | [md](https://data.orchid-project.org/systems/LI-SN.md) |
@@ -981,7 +981,7 @@ Table: Chemical systems (1857)
 | [Li–Zr](https://data.orchid-project.org/systems/LI-ZR.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/LI-ZR.md) |
 | [Lu–B](https://data.orchid-project.org/systems/LU-B.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LU-B.md) |
 | [Lu–Mn](https://data.orchid-project.org/systems/LU-MN.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LU-MN.md) |
-| [Lu–O](https://data.orchid-project.org/systems/LU-O.html) | 18 | experimental 3, model 11, unspecified 4 | 0 | 1 | 1 | [md](https://data.orchid-project.org/systems/LU-O.md) |
+| [Lu–O](https://data.orchid-project.org/systems/LU-O.html) | 17 | experimental 2, model 11, unspecified 4 | 0 | 1 | 1 | [md](https://data.orchid-project.org/systems/LU-O.md) |
 | [Lu–Pb](https://data.orchid-project.org/systems/LU-PB.html) | 30 | experimental 15, model 15 | 24 | 0 | 2 | [md](https://data.orchid-project.org/systems/LU-PB.md) |
 | [Lu–Sb](https://data.orchid-project.org/systems/LU-SB.html) | 31 | experimental 12, model 19 | 14 | 11 | 1 | [md](https://data.orchid-project.org/systems/LU-SB.md) |
 | [Lu–W](https://data.orchid-project.org/systems/LU-W.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/LU-W.md) |
@@ -998,12 +998,13 @@ Table: Chemical systems (1857)
 | [Mg–O](https://data.orchid-project.org/systems/MG-O.html) | 35 | experimental 8, model 20, DFT 3, unspecified 4 | 0 | 5 | 2 | [md](https://data.orchid-project.org/systems/MG-O.md) |
 | [Mg–Pb](https://data.orchid-project.org/systems/MG-PB.html) | 108 | experimental 75, model 8, DFT 25 | 39 | 20 | 3 | [md](https://data.orchid-project.org/systems/MG-PB.md) |
 | [Mg–Pd](https://data.orchid-project.org/systems/MG-PD.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MG-PD.md) |
-| [Mg–Pr](https://data.orchid-project.org/systems/MG-PR.html) | 103 | experimental 45, model 47, unspecified 11 | 78 | 5 | 3 | [md](https://data.orchid-project.org/systems/MG-PR.md) |
+| [Mg–Pr](https://data.orchid-project.org/systems/MG-PR.html) | 93 | experimental 35, model 47, unspecified 11 | 68 | 5 | 3 | [md](https://data.orchid-project.org/systems/MG-PR.md) |
 | [Mg–Pu](https://data.orchid-project.org/systems/MG-PU.html) | 11 | experimental 5, model 6 | 11 | 0 | 1 | [md](https://data.orchid-project.org/systems/MG-PU.md) |
 | [Mg–Ru](https://data.orchid-project.org/systems/MG-RU.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MG-RU.md) |
+| [Mg–S](https://data.orchid-project.org/systems/MG-S.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MG-S.md) |
 | [Mg–Sb](https://data.orchid-project.org/systems/MG-SB.html) | 42 | experimental 6, model 34, unspecified 2 | 15 | 16 | 3 | [md](https://data.orchid-project.org/systems/MG-SB.md) |
 | [Mg–Sc](https://data.orchid-project.org/systems/MG-SC.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/MG-SC.md) |
-| [Mg–Si](https://data.orchid-project.org/systems/MG-SI.html) | 217 | experimental 169, model 38, DFT 7, unspecified 3 | 78 | 32 | 7 | [md](https://data.orchid-project.org/systems/MG-SI.md) |
+| [Mg–Si](https://data.orchid-project.org/systems/MG-SI.html) | 216 | experimental 168, model 38, DFT 7, unspecified 3 | 78 | 32 | 7 | [md](https://data.orchid-project.org/systems/MG-SI.md) |
 | [Mg–Sm](https://data.orchid-project.org/systems/MG-SM.html) | 65 | experimental 43, model 22 | 44 | 8 | 3 | [md](https://data.orchid-project.org/systems/MG-SM.md) |
 | [Mg–Sn](https://data.orchid-project.org/systems/MG-SN.html) | 43 | experimental 27, model 14, unspecified 2 | 21 | 0 | 5 | [md](https://data.orchid-project.org/systems/MG-SN.md) |
 | [Mg–Sr](https://data.orchid-project.org/systems/MG-SR.html) | 39 | experimental 18, model 7, unspecified 14 | 24 | 6 | 2 | [md](https://data.orchid-project.org/systems/MG-SR.md) |
@@ -1015,7 +1016,7 @@ Table: Chemical systems (1857)
 | [Mg–Y](https://data.orchid-project.org/systems/MG-Y.html) | 53 | experimental 20, model 28, unspecified 5 | 25 | 10 | 5 | [md](https://data.orchid-project.org/systems/MG-Y.md) |
 | [Mg–Yb](https://data.orchid-project.org/systems/MG-YB.html) | 8 | experimental 4, model 4 | 6 | 0 | 1 | [md](https://data.orchid-project.org/systems/MG-YB.md) |
 | [Mg–Zn](https://data.orchid-project.org/systems/MG-ZN.html) | 62 | experimental 8, model 42, unspecified 12 | 35 | 0 | 6 | [md](https://data.orchid-project.org/systems/MG-ZN.md) |
-| [Mg–Zr](https://data.orchid-project.org/systems/MG-ZR.html) | 32 | experimental 5, model 14, DFT 13 | 11 | 0 | 3 | [md](https://data.orchid-project.org/systems/MG-ZR.md) |
+| [Mg–Zr](https://data.orchid-project.org/systems/MG-ZR.html) | 30 | experimental 3, model 14, DFT 13 | 11 | 0 | 3 | [md](https://data.orchid-project.org/systems/MG-ZR.md) |
 | [Mn–B](https://data.orchid-project.org/systems/MN-B.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MN-B.md) |
 | [Mn–C](https://data.orchid-project.org/systems/MN-C.html) | 0 |  | 0 | 0 | 5 | [md](https://data.orchid-project.org/systems/MN-C.md) |
 | [Mn–H](https://data.orchid-project.org/systems/MN-H.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/MN-H.md) |
@@ -1029,7 +1030,7 @@ Table: Chemical systems (1857)
 | [Mn–Pb](https://data.orchid-project.org/systems/MN-PB.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/MN-PB.md) |
 | [Mn–Pd](https://data.orchid-project.org/systems/MN-PD.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MN-PD.md) |
 | [Mn–Pr](https://data.orchid-project.org/systems/MN-PR.html) | 8 | experimental 4, model 4 | 8 | 0 | 2 | [md](https://data.orchid-project.org/systems/MN-PR.md) |
-| [Mn–S](https://data.orchid-project.org/systems/MN-S.html) | 6 | experimental 4, model 2 | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/MN-S.md) |
+| [Mn–S](https://data.orchid-project.org/systems/MN-S.html) | 6 | experimental 4, model 2 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/MN-S.md) |
 | [Mn–Sb](https://data.orchid-project.org/systems/MN-SB.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MN-SB.md) |
 | [Mn–Sc](https://data.orchid-project.org/systems/MN-SC.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MN-SC.md) |
 | [Mn–Si](https://data.orchid-project.org/systems/MN-SI.html) | 129 | experimental 79, model 41, unspecified 9 | 88 | 0 | 5 | [md](https://data.orchid-project.org/systems/MN-SI.md) |
@@ -1051,12 +1052,12 @@ Table: Chemical systems (1857)
 | [Mo–C](https://data.orchid-project.org/systems/MO-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MO-C.md) |
 | [Mo–N](https://data.orchid-project.org/systems/MO-N.html) | 43 | experimental 1, model 30, unspecified 12 | 0 | 41 | 2 | [md](https://data.orchid-project.org/systems/MO-N.md) |
 | [Mo–Nb](https://data.orchid-project.org/systems/MO-NB.html) | 0 |  | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/MO-NB.md) |
-| [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | 56 | experimental 7, model 10, DFT 39 | 16 | 39 | 5 | [md](https://data.orchid-project.org/systems/MO-NI.md) |
+| [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.html) | 57 | experimental 7, model 10, DFT 40 | 16 | 40 | 5 | [md](https://data.orchid-project.org/systems/MO-NI.md) |
 | [Mo–O](https://data.orchid-project.org/systems/MO-O.html) | 256 | experimental 49, model 10, DFT 197 | 9 | 56 | 2 | [md](https://data.orchid-project.org/systems/MO-O.md) |
 | [Mo–P](https://data.orchid-project.org/systems/MO-P.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/MO-P.md) |
 | [Mo–Pd](https://data.orchid-project.org/systems/MO-PD.html) | 47 | experimental 32, model 15 | 9 | 0 | 1 | [md](https://data.orchid-project.org/systems/MO-PD.md) |
 | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | 80 | experimental 45, model 24, DFT 11 | 17 | 28 | 1 | [md](https://data.orchid-project.org/systems/MO-PT.md) |
-| [Mo–Re](https://data.orchid-project.org/systems/MO-RE.html) | 181 | experimental 43, model 51, DFT 87 | 74 | 94 | 4 | [md](https://data.orchid-project.org/systems/MO-RE.md) |
+| [Mo–Re](https://data.orchid-project.org/systems/MO-RE.html) | 181 | experimental 43, model 51, DFT 87 | 74 | 94 | 6 | [md](https://data.orchid-project.org/systems/MO-RE.md) |
 | [Mo–Ru](https://data.orchid-project.org/systems/MO-RU.html) | 10 | experimental 3, model 7 | 9 | 0 | 3 | [md](https://data.orchid-project.org/systems/MO-RU.md) |
 | [Mo–S](https://data.orchid-project.org/systems/MO-S.html) | 57 | experimental 35, model 18, unspecified 4 | 56 | 0 | 1 | [md](https://data.orchid-project.org/systems/MO-S.md) |
 | [Mo–Sc](https://data.orchid-project.org/systems/MO-SC.html) | 4 | experimental 1, model 3 | 2 | 0 | 1 | [md](https://data.orchid-project.org/systems/MO-SC.md) |
@@ -1122,7 +1123,7 @@ Table: Chemical systems (1857)
 | [Nd–Sc](https://data.orchid-project.org/systems/ND-SC.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-SC.md) |
 | [Nd–Sn](https://data.orchid-project.org/systems/ND-SN.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/ND-SN.md) |
 | [Nd–Sr](https://data.orchid-project.org/systems/ND-SR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-SR.md) |
-| [Nd–Ti](https://data.orchid-project.org/systems/ND-TI.html) | 27 | experimental 10, model 6, unspecified 11 | 8 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-TI.md) |
+| [Nd–Ti](https://data.orchid-project.org/systems/ND-TI.html) | 27 | experimental 11, model 6, unspecified 10 | 8 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-TI.md) |
 | [Nd–U](https://data.orchid-project.org/systems/ND-U.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-U.md) |
 | [Nd–W](https://data.orchid-project.org/systems/ND-W.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-W.md) |
 | [Nd–Y](https://data.orchid-project.org/systems/ND-Y.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ND-Y.md) |
@@ -1151,7 +1152,7 @@ Table: Chemical systems (1857)
 | [Ni–Sn](https://data.orchid-project.org/systems/NI-SN.html) | 154 | experimental 55, model 81, unspecified 18 | 54 | 41 | 11 | [md](https://data.orchid-project.org/systems/NI-SN.md) |
 | [Ni–Sr](https://data.orchid-project.org/systems/NI-SR.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/NI-SR.md) |
 | [Ni–Ta](https://data.orchid-project.org/systems/NI-TA.html) | 180 | experimental 76, model 37, DFT 52, unspecified 15 | 87 | 52 | 7 | [md](https://data.orchid-project.org/systems/NI-TA.md) |
-| [Ni–Tb](https://data.orchid-project.org/systems/NI-TB.html) | 234 | experimental 118, model 80, DFT 27, unspecified 9 | 95 | 35 | 3 | [md](https://data.orchid-project.org/systems/NI-TB.md) |
+| [Ni–Tb](https://data.orchid-project.org/systems/NI-TB.html) | 265 | experimental 149, model 80, DFT 27, unspecified 9 | 95 | 35 | 3 | [md](https://data.orchid-project.org/systems/NI-TB.md) |
 | [Ni–Te](https://data.orchid-project.org/systems/NI-TE.html) | 46 | experimental 18, model 22, DFT 4, unspecified 2 | 16 | 0 | 1 | [md](https://data.orchid-project.org/systems/NI-TE.md) |
 | [Ni–Th](https://data.orchid-project.org/systems/NI-TH.html) | 32 | experimental 19, model 13 | 32 | 0 | 1 | [md](https://data.orchid-project.org/systems/NI-TH.md) |
 | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | 261 | experimental 35, model 131, DFT 79, unspecified 16 | 23 | 88 | 13 | [md](https://data.orchid-project.org/systems/NI-TI.md) |
@@ -1161,12 +1162,12 @@ Table: Chemical systems (1857)
 | [Ni–Y](https://data.orchid-project.org/systems/NI-Y.html) | 0 |  | 0 | 0 | 5 | [md](https://data.orchid-project.org/systems/NI-Y.md) |
 | [Ni–Yb](https://data.orchid-project.org/systems/NI-YB.html) | 132 | experimental 56, model 60, DFT 16 | 46 | 40 | 2 | [md](https://data.orchid-project.org/systems/NI-YB.md) |
 | [Ni–Zn](https://data.orchid-project.org/systems/NI-ZN.html) | 103 | experimental 56, model 41, unspecified 6 | 91 | 0 | 4 | [md](https://data.orchid-project.org/systems/NI-ZN.md) |
-| [Ni–Zr](https://data.orchid-project.org/systems/NI-ZR.html) | 427 | experimental 134, model 180, DFT 55, unspecified 58 | 145 | 83 | 7 | [md](https://data.orchid-project.org/systems/NI-ZR.md) |
+| [Ni–Zr](https://data.orchid-project.org/systems/NI-ZR.html) | 418 | experimental 134, model 171, DFT 55, unspecified 58 | 145 | 83 | 7 | [md](https://data.orchid-project.org/systems/NI-ZR.md) |
 | [Np–O](https://data.orchid-project.org/systems/NP-O.html) | 40 | experimental 1, model 26, unspecified 13 | 7 | 14 | 1 | [md](https://data.orchid-project.org/systems/NP-O.md) |
 | [Np–Pu](https://data.orchid-project.org/systems/NP-PU.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/NP-PU.md) |
 | [Np–U](https://data.orchid-project.org/systems/NP-U.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/NP-U.md) |
 | [Np–Zr](https://data.orchid-project.org/systems/NP-ZR.html) | 15 | experimental 8, model 7 | 14 | 0 | 4 | [md](https://data.orchid-project.org/systems/NP-ZR.md) |
-| [O–Pb](https://data.orchid-project.org/systems/O-PB.html) | 207 | experimental 147, model 37, unspecified 23 | 44 | 13 | 0 | [md](https://data.orchid-project.org/systems/O-PB.md) |
+| [O–Pb](https://data.orchid-project.org/systems/O-PB.html) | 179 | experimental 119, model 37, unspecified 23 | 44 | 13 | 0 | [md](https://data.orchid-project.org/systems/O-PB.md) |
 | [O–Pd](https://data.orchid-project.org/systems/O-PD.html) | 7 | model 7 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/O-PD.md) |
 | [O–Pm](https://data.orchid-project.org/systems/O-PM.html) | 5 | model 5 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-PM.md) |
 | [O–Pr](https://data.orchid-project.org/systems/O-PR.html) | 13 | experimental 6, model 7 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-PR.md) |
@@ -1175,16 +1176,16 @@ Table: Chemical systems (1857)
 | [O–Ru](https://data.orchid-project.org/systems/O-RU.html) | 14 | experimental 7, model 2, DFT 5 | 3 | 7 | 0 | [md](https://data.orchid-project.org/systems/O-RU.md) |
 | [O–Sc](https://data.orchid-project.org/systems/O-SC.html) | 7 | experimental 1, model 5, unspecified 1 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-SC.md) |
 | [O–Si](https://data.orchid-project.org/systems/O-SI.html) | 36 | model 2, DFT 3, unspecified 31 | 3 | 0 | 0 | [md](https://data.orchid-project.org/systems/O-SI.md) |
-| [O–Sm](https://data.orchid-project.org/systems/O-SM.html) | 27 | experimental 16, model 11 | 0 | 2 | 0 | [md](https://data.orchid-project.org/systems/O-SM.md) |
+| [O–Sm](https://data.orchid-project.org/systems/O-SM.html) | 26 | experimental 15, model 11 | 0 | 2 | 0 | [md](https://data.orchid-project.org/systems/O-SM.md) |
 | [O–Sr](https://data.orchid-project.org/systems/O-SR.html) | 24 | experimental 13, model 2, unspecified 9 | 0 | 11 | 0 | [md](https://data.orchid-project.org/systems/O-SR.md) |
 | [O–Ta](https://data.orchid-project.org/systems/O-TA.html) | 41 | experimental 23, model 6, DFT 12 | 8 | 0 | 0 | [md](https://data.orchid-project.org/systems/O-TA.md) |
-| [O–Tb](https://data.orchid-project.org/systems/O-TB.html) | 31 | experimental 13, model 18 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-TB.md) |
+| [O–Tb](https://data.orchid-project.org/systems/O-TB.html) | 30 | experimental 12, model 18 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-TB.md) |
 | [O–Th](https://data.orchid-project.org/systems/O-TH.html) | 16 | experimental 16 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/O-TH.md) |
 | [O–Ti](https://data.orchid-project.org/systems/O-TI.html) | 35 | experimental 13, model 22 | 35 | 0 | 0 | [md](https://data.orchid-project.org/systems/O-TI.md) |
-| [O–Tm](https://data.orchid-project.org/systems/O-TM.html) | 22 | experimental 6, model 16 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-TM.md) |
+| [O–Tm](https://data.orchid-project.org/systems/O-TM.html) | 21 | experimental 5, model 16 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-TM.md) |
 | [O–U](https://data.orchid-project.org/systems/O-U.html) | 916 | experimental 570, model 337, unspecified 9 | 18 | 44 | 0 | [md](https://data.orchid-project.org/systems/O-U.md) |
-| [O–Y](https://data.orchid-project.org/systems/O-Y.html) | 40 | experimental 24, model 14, unspecified 2 | 10 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-Y.md) |
-| [O–Yb](https://data.orchid-project.org/systems/O-YB.html) | 23 | experimental 6, model 10, unspecified 7 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-YB.md) |
+| [O–Y](https://data.orchid-project.org/systems/O-Y.html) | 37 | experimental 21, model 14, unspecified 2 | 10 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-Y.md) |
+| [O–Yb](https://data.orchid-project.org/systems/O-YB.html) | 22 | experimental 5, model 10, unspecified 7 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/O-YB.md) |
 | [O–Zr](https://data.orchid-project.org/systems/O-ZR.html) | 205 | experimental 117, model 85, unspecified 3 | 19 | 26 | 0 | [md](https://data.orchid-project.org/systems/O-ZR.md) |
 | [Os–C](https://data.orchid-project.org/systems/OS-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/OS-C.md) |
 | [Os–Pt](https://data.orchid-project.org/systems/OS-PT.html) | 1 | model 1 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/OS-PT.md) |
@@ -1262,7 +1263,7 @@ Table: Chemical systems (1857)
 | [Re–Ta](https://data.orchid-project.org/systems/RE-TA.html) | 38 | experimental 25, model 5, unspecified 8 | 18 | 0 | 3 | [md](https://data.orchid-project.org/systems/RE-TA.md) |
 | [Re–Ti](https://data.orchid-project.org/systems/RE-TI.html) | 11 | experimental 3, DFT 8 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/RE-TI.md) |
 | [Re–U](https://data.orchid-project.org/systems/RE-U.html) | 18 | experimental 12, model 6 | 18 | 0 | 1 | [md](https://data.orchid-project.org/systems/RE-U.md) |
-| [Re–W](https://data.orchid-project.org/systems/RE-W.html) | 11 | experimental 3, unspecified 8 | 8 | 0 | 1 | [md](https://data.orchid-project.org/systems/RE-W.md) |
+| [Re–W](https://data.orchid-project.org/systems/RE-W.html) | 11 | experimental 3, model 2, unspecified 6 | 8 | 0 | 1 | [md](https://data.orchid-project.org/systems/RE-W.md) |
 | [Re–Y](https://data.orchid-project.org/systems/RE-Y.html) | 4 | experimental 2, DFT 2 | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/RE-Y.md) |
 | [Re–Zr](https://data.orchid-project.org/systems/RE-ZR.html) | 80 | experimental 58, model 19, unspecified 3 | 36 | 0 | 2 | [md](https://data.orchid-project.org/systems/RE-ZR.md) |
 | [Rh–C](https://data.orchid-project.org/systems/RH-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/RH-C.md) |
@@ -1305,7 +1306,7 @@ Table: Chemical systems (1857)
 | [Sc–V](https://data.orchid-project.org/systems/SC-V.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/SC-V.md) |
 | [Sc–W](https://data.orchid-project.org/systems/SC-W.html) | 2 | model 2 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/SC-W.md) |
 | [Sc–Y](https://data.orchid-project.org/systems/SC-Y.html) | 12 | experimental 6, model 4, unspecified 2 | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/SC-Y.md) |
-| [Sc–Zn](https://data.orchid-project.org/systems/SC-ZN.html) | 37 | experimental 18, model 8, DFT 11 | 13 | 0 | 1 | [md](https://data.orchid-project.org/systems/SC-ZN.md) |
+| [Sc–Zn](https://data.orchid-project.org/systems/SC-ZN.html) | 37 | experimental 18, model 8, DFT 11 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/SC-ZN.md) |
 | [Sc–Zr](https://data.orchid-project.org/systems/SC-ZR.html) | 2 | model 2 | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/SC-ZR.md) |
 | [Se–Sn](https://data.orchid-project.org/systems/SE-SN.html) | 133 | experimental 108, model 10, unspecified 15 | 37 | 16 | 0 | [md](https://data.orchid-project.org/systems/SE-SN.md) |
 | [Se–Te](https://data.orchid-project.org/systems/SE-TE.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/SE-TE.md) |
@@ -1408,7 +1409,7 @@ Table: Chemical systems (1857)
 | [U–O](https://data.orchid-project.org/systems/U-O.html) | 0 |  | 0 | 0 | 6 | [md](https://data.orchid-project.org/systems/U-O.md) |
 | [U–V](https://data.orchid-project.org/systems/U-V.html) | 26 | experimental 23, model 3 | 7 | 0 | 1 | [md](https://data.orchid-project.org/systems/U-V.md) |
 | [U–W](https://data.orchid-project.org/systems/U-W.html) | 25 | experimental 3, model 22 | 9 | 0 | 2 | [md](https://data.orchid-project.org/systems/U-W.md) |
-| [U–Zr](https://data.orchid-project.org/systems/U-ZR.html) | 66 | experimental 46, model 20 | 30 | 0 | 9 | [md](https://data.orchid-project.org/systems/U-ZR.md) |
+| [U–Zr](https://data.orchid-project.org/systems/U-ZR.html) | 48 | experimental 28, model 20 | 30 | 0 | 9 | [md](https://data.orchid-project.org/systems/U-ZR.md) |
 | [V–B](https://data.orchid-project.org/systems/V-B.html) | 0 |  | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/V-B.md) |
 | [V–C](https://data.orchid-project.org/systems/V-C.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/V-C.md) |
 | [V–H](https://data.orchid-project.org/systems/V-H.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/V-H.md) |
@@ -1427,13 +1428,14 @@ Table: Chemical systems (1857)
 | [Y–H](https://data.orchid-project.org/systems/Y-H.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/Y-H.md) |
 | [Y–O](https://data.orchid-project.org/systems/Y-O.html) | 0 |  | 0 | 0 | 4 | [md](https://data.orchid-project.org/systems/Y-O.md) |
 | [Y–Zn](https://data.orchid-project.org/systems/Y-ZN.html) | 152 | experimental 76, model 55, unspecified 21 | 51 | 27 | 2 | [md](https://data.orchid-project.org/systems/Y-ZN.md) |
-| [Y–Zr](https://data.orchid-project.org/systems/Y-ZR.html) | 10 | experimental 6, model 1, unspecified 3 | 9 | 0 | 3 | [md](https://data.orchid-project.org/systems/Y-ZR.md) |
+| [Y–Zr](https://data.orchid-project.org/systems/Y-ZR.html) | 25 | experimental 21, model 1, unspecified 3 | 9 | 0 | 3 | [md](https://data.orchid-project.org/systems/Y-ZR.md) |
 | [Yb–O](https://data.orchid-project.org/systems/YB-O.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/YB-O.md) |
 | [Yb–Te](https://data.orchid-project.org/systems/YB-TE.html) | 0 |  | 0 | 0 | 2 | [md](https://data.orchid-project.org/systems/YB-TE.md) |
 | [Zn–As](https://data.orchid-project.org/systems/ZN-AS.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ZN-AS.md) |
 | [Zn–B](https://data.orchid-project.org/systems/ZN-B.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ZN-B.md) |
 | [Zn–C](https://data.orchid-project.org/systems/ZN-C.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ZN-C.md) |
 | [Zn–P](https://data.orchid-project.org/systems/ZN-P.html) | 0 |  | 0 | 0 | 3 | [md](https://data.orchid-project.org/systems/ZN-P.md) |
+| [Zn–S](https://data.orchid-project.org/systems/ZN-S.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ZN-S.md) |
 | [Zn–Se](https://data.orchid-project.org/systems/ZN-SE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ZN-SE.md) |
 | [Zn–Te](https://data.orchid-project.org/systems/ZN-TE.html) | 0 |  | 0 | 0 | 1 | [md](https://data.orchid-project.org/systems/ZN-TE.md) |
 | [Zn–Zr](https://data.orchid-project.org/systems/ZN-ZR.html) | 83 | experimental 17, model 50, DFT 16 | 40 | 42 | 2 | [md](https://data.orchid-project.org/systems/ZN-ZR.md) |
@@ -1447,14 +1449,14 @@ Table: Chemical systems (1857)
 | [Ag–Au–Ge](https://data.orchid-project.org/systems/AG-AU-GE.html) | 40 | experimental 40 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-AU-GE.md) |
 | [Ag–Au–Pb](https://data.orchid-project.org/systems/AG-AU-PB.html) | 9 | experimental 6, model 3 | 9 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-AU-PB.md) |
 | [Ag–Au–Sb](https://data.orchid-project.org/systems/AG-AU-SB.html) | 6 | experimental 3, model 3 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-AU-SB.md) |
-| [Ag–Au–Sn](https://data.orchid-project.org/systems/AG-AU-SN.html) | 45 | experimental 33, model 12 | 27 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-AU-SN.md) |
+| [Ag–Au–Sn](https://data.orchid-project.org/systems/AG-AU-SN.html) | 63 | experimental 51, model 12 | 27 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-AU-SN.md) |
 | [Ag–Bi–Ni](https://data.orchid-project.org/systems/AG-BI-NI.html) | 4 | model 4 | 4 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-BI-NI.md) |
 | [Ag–Bi–O](https://data.orchid-project.org/systems/AG-BI-O.html) | 26 | experimental 18, model 8 | 20 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-BI-O.md) |
 | [Ag–Bi–Sn](https://data.orchid-project.org/systems/AG-BI-SN.html) | 17 | experimental 3, model 14 | 17 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-BI-SN.md) |
 | [Ag–Cd–In](https://data.orchid-project.org/systems/AG-CD-IN.html) | 29 | experimental 29 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CD-IN.md) |
 | [Ag–Co–Ni](https://data.orchid-project.org/systems/AG-CO-NI.html) | 19 | experimental 19 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CO-NI.md) |
 | [Ag–Co–Sn](https://data.orchid-project.org/systems/AG-CO-SN.html) | 3 | experimental 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CO-SN.md) |
-| [Ag–Cr–Zr](https://data.orchid-project.org/systems/AG-CR-ZR.html) | 52 | experimental 30, model 22 | 12 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CR-ZR.md) |
+| [Ag–Cr–Zr](https://data.orchid-project.org/systems/AG-CR-ZR.html) | 90 | experimental 48, model 42 | 12 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CR-ZR.md) |
 | [Ag–Cu–Fe](https://data.orchid-project.org/systems/AG-CU-FE.html) | 3 | model 3 | 3 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CU-FE.md) |
 | [Ag–Cu–In](https://data.orchid-project.org/systems/AG-CU-IN.html) | 24 | experimental 17, model 7 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CU-IN.md) |
 | [Ag–Cu–Nb](https://data.orchid-project.org/systems/AG-CU-NB.html) | 12 | experimental 12 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CU-NB.md) |
@@ -1518,14 +1520,14 @@ Table: Chemical systems (1857)
 | [Al–Mg–Si](https://data.orchid-project.org/systems/AL-MG-SI.html) | 59 | experimental 22, model 37 | 59 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MG-SI.md) |
 | [Al–Mg–Sm](https://data.orchid-project.org/systems/AL-MG-SM.html) | 26 | experimental 13, model 13 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MG-SM.md) |
 | [Al–Mg–Y](https://data.orchid-project.org/systems/AL-MG-Y.html) | 31 | model 31 | 31 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MG-Y.md) |
-| [Al–Mg–Zn](https://data.orchid-project.org/systems/AL-MG-ZN.html) | 161 | experimental 94, model 46, unspecified 21 | 76 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MG-ZN.md) |
+| [Al–Mg–Zn](https://data.orchid-project.org/systems/AL-MG-ZN.html) | 165 | experimental 98, model 46, unspecified 21 | 76 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MG-ZN.md) |
 | [Al–Mo–Ni](https://data.orchid-project.org/systems/AL-MO-NI.html) | 40 | experimental 19, model 7, DFT 6, unspecified 8 | 27 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MO-NI.md) |
 | [Al–Mo–Si](https://data.orchid-project.org/systems/AL-MO-SI.html) | 33 | experimental 15, model 18 | 33 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MO-SI.md) |
 | [Al–Mo–Ti](https://data.orchid-project.org/systems/AL-MO-TI.html) | 29 | experimental 11, model 18 | 16 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MO-TI.md) |
 | [Al–Mo–U](https://data.orchid-project.org/systems/AL-MO-U.html) | 18 | model 18 | 18 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MO-U.md) |
 | [Al–Nb–O](https://data.orchid-project.org/systems/AL-NB-O.html) | 6 | experimental 3, model 3 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NB-O.md) |
 | [Al–Nb–Si](https://data.orchid-project.org/systems/AL-NB-SI.html) | 5 | model 5 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NB-SI.md) |
-| [Al–Nb–Ti](https://data.orchid-project.org/systems/AL-NB-TI.html) | 285 | experimental 175, model 96, unspecified 14 | 28 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NB-TI.md) |
+| [Al–Nb–Ti](https://data.orchid-project.org/systems/AL-NB-TI.html) | 289 | experimental 178, model 97, unspecified 14 | 28 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NB-TI.md) |
 | [Al–Ni–Pr](https://data.orchid-project.org/systems/AL-NI-PR.html) | 66 | experimental 1, model 53, DFT 12 | 37 | 29 | 0 | [md](https://data.orchid-project.org/systems/AL-NI-PR.md) |
 | [Al–Ni–Pt](https://data.orchid-project.org/systems/AL-NI-PT.html) | 24 | experimental 6, DFT 18 | 0 | 6 | 0 | [md](https://data.orchid-project.org/systems/AL-NI-PT.md) |
 | [Al–Ni–Re](https://data.orchid-project.org/systems/AL-NI-RE.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NI-RE.md) |
@@ -1534,7 +1536,7 @@ Table: Chemical systems (1857)
 | [Al–O–Ta](https://data.orchid-project.org/systems/AL-O-TA.html) | 1 | experimental 1 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-O-TA.md) |
 | [Al–O–Ti](https://data.orchid-project.org/systems/AL-O-TI.html) | 28 | experimental 23, model 3, unspecified 2 | 14 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-O-TI.md) |
 | [Al–P–Si](https://data.orchid-project.org/systems/AL-P-SI.html) | 3 | model 3 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-P-SI.md) |
-| [Al–P–Zn](https://data.orchid-project.org/systems/AL-P-ZN.html) | 23 | experimental 14, model 5, unspecified 4 | 9 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-P-ZN.md) |
+| [Al–P–Zn](https://data.orchid-project.org/systems/AL-P-ZN.html) | 22 | experimental 14, model 5, unspecified 3 | 8 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-P-ZN.md) |
 | [Al–Pu–U](https://data.orchid-project.org/systems/AL-PU-U.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-PU-U.md) |
 | [Al–Sb–Y](https://data.orchid-project.org/systems/AL-SB-Y.html) | 36 | experimental 12, model 24 | 12 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-SB-Y.md) |
 | [Al–Sc–Y](https://data.orchid-project.org/systems/AL-SC-Y.html) | 111 | experimental 48, model 58, unspecified 5 | 83 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-SC-Y.md) |
@@ -1543,11 +1545,11 @@ Table: Chemical systems (1857)
 | [Al–Y–Zn](https://data.orchid-project.org/systems/AL-Y-ZN.html) | 14 | model 14 | 14 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-Y-ZN.md) |
 | [As–Cu–Ni](https://data.orchid-project.org/systems/AS-CU-NI.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AS-CU-NI.md) |
 | [As–Fe–In](https://data.orchid-project.org/systems/AS-FE-IN.html) | 13 | model 13 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/AS-FE-IN.md) |
-| [As–Ga–Ge](https://data.orchid-project.org/systems/AS-GA-GE.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AS-GA-GE.md) |
+| [As–Ga–Ge](https://data.orchid-project.org/systems/AS-GA-GE.html) | 50 | experimental 25, model 25 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AS-GA-GE.md) |
 | [Au–Bi–Sb](https://data.orchid-project.org/systems/AU-BI-SB.html) | 23 | experimental 9, model 10, unspecified 4 | 23 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-BI-SB.md) |
-| [Au–Bi–Sn](https://data.orchid-project.org/systems/AU-BI-SN.html) | 41 | experimental 17, model 24 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-BI-SN.md) |
+| [Au–Bi–Sn](https://data.orchid-project.org/systems/AU-BI-SN.html) | 54 | experimental 30, model 24 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-BI-SN.md) |
 | [Au–Ce–Sn](https://data.orchid-project.org/systems/AU-CE-SN.html) | 60 | experimental 15, model 43, DFT 2 | 34 | 11 | 0 | [md](https://data.orchid-project.org/systems/AU-CE-SN.md) |
-| [Au–Co–Sn](https://data.orchid-project.org/systems/AU-CO-SN.html) | 30 | experimental 8, model 14, unspecified 8 | 14 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-CO-SN.md) |
+| [Au–Co–Sn](https://data.orchid-project.org/systems/AU-CO-SN.html) | 31 | experimental 9, model 15, unspecified 7 | 14 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-CO-SN.md) |
 | [Au–Cu–Sn](https://data.orchid-project.org/systems/AU-CU-SN.html) | 45 | experimental 14, model 31 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-CU-SN.md) |
 | [Au–Ga–In](https://data.orchid-project.org/systems/AU-GA-IN.html) | 31 | experimental 6, model 18, unspecified 7 | 18 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-GA-IN.md) |
 | [Au–Ge–Sb](https://data.orchid-project.org/systems/AU-GE-SB.html) | 7 | experimental 2, model 5 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-GE-SB.md) |
@@ -1572,7 +1574,7 @@ Table: Chemical systems (1857)
 | [B–Fe–Mo](https://data.orchid-project.org/systems/B-FE-MO.html) | 17 | unspecified 17 | 17 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-FE-MO.md) |
 | [B–Fe–Nd](https://data.orchid-project.org/systems/B-FE-ND.html) | 26 | experimental 4, model 15, unspecified 7 | 22 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-FE-ND.md) |
 | [B–Fe–Pr](https://data.orchid-project.org/systems/B-FE-PR.html) | 61 | experimental 33, model 18, unspecified 10 | 31 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-FE-PR.md) |
-| [B–Fe–Ti](https://data.orchid-project.org/systems/B-FE-TI.html) | 144 | experimental 109, model 16, unspecified 19 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-FE-TI.md) |
+| [B–Fe–Ti](https://data.orchid-project.org/systems/B-FE-TI.html) | 146 | experimental 111, model 16, unspecified 19 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-FE-TI.md) |
 | [B–Fe–V](https://data.orchid-project.org/systems/B-FE-V.html) | 11 | experimental 11 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-FE-V.md) |
 | [B–Hf–Ni](https://data.orchid-project.org/systems/B-HF-NI.html) | 26 | model 26 | 26 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-HF-NI.md) |
 | [B–Hf–Ti](https://data.orchid-project.org/systems/B-HF-TI.html) | 3 | unspecified 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-HF-TI.md) |
@@ -1588,10 +1590,11 @@ Table: Chemical systems (1857)
 | [B–Ti–Zr](https://data.orchid-project.org/systems/B-TI-ZR.html) | 7 | experimental 3, model 4 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-TI-ZR.md) |
 | [Ba–Ni–Ti](https://data.orchid-project.org/systems/BA-NI-TI.html) | 11 | model 11 | 11 | 0 | 0 | [md](https://data.orchid-project.org/systems/BA-NI-TI.md) |
 | [Be–C–Si](https://data.orchid-project.org/systems/BE-C-SI.html) | 20 | experimental 20 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/BE-C-SI.md) |
+| [Bi–Ca–O](https://data.orchid-project.org/systems/BI-CA-O.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-CA-O.md) |
 | [Bi–Ce–Fe](https://data.orchid-project.org/systems/BI-CE-FE.html) | 14 | model 14 | 14 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-CE-FE.md) |
 | [Bi–Co–Sn](https://data.orchid-project.org/systems/BI-CO-SN.html) | 15 | experimental 9, model 6 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-CO-SN.md) |
 | [Bi–Cu–Ni](https://data.orchid-project.org/systems/BI-CU-NI.html) | 6 | model 6 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-CU-NI.md) |
-| [Bi–Fe–Sb](https://data.orchid-project.org/systems/BI-FE-SB.html) | 12 | experimental 9, model 3 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-FE-SB.md) |
+| [Bi–Fe–Sb](https://data.orchid-project.org/systems/BI-FE-SB.html) | 35 | experimental 32, model 3 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-FE-SB.md) |
 | [Bi–Fe–Sn](https://data.orchid-project.org/systems/BI-FE-SN.html) | 6 | experimental 6 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-FE-SN.md) |
 | [Bi–Fe–Ti](https://data.orchid-project.org/systems/BI-FE-TI.html) | 23 | experimental 8, model 12, DFT 3 | 10 | 1 | 0 | [md](https://data.orchid-project.org/systems/BI-FE-TI.md) |
 | [Bi–Hg–Pb](https://data.orchid-project.org/systems/BI-HG-PB.html) | 6 | experimental 6 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-HG-PB.md) |
@@ -1599,7 +1602,7 @@ Table: Chemical systems (1857)
 | [Bi–In–Sb](https://data.orchid-project.org/systems/BI-IN-SB.html) | 10 | experimental 5, model 5 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-IN-SB.md) |
 | [Bi–In–Sn](https://data.orchid-project.org/systems/BI-IN-SN.html) | 13 | experimental 7, model 4, unspecified 2 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-IN-SN.md) |
 | [Bi–In–Sr](https://data.orchid-project.org/systems/BI-IN-SR.html) | 2 | unspecified 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-IN-SR.md) |
-| [Bi–Mg–Sb](https://data.orchid-project.org/systems/BI-MG-SB.html) | 13 | experimental 9, unspecified 4 | 5 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-MG-SB.md) |
+| [Bi–Mg–Sb](https://data.orchid-project.org/systems/BI-MG-SB.html) | 32 | experimental 28, unspecified 4 | 5 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-MG-SB.md) |
 | [Bi–Ni–Sn](https://data.orchid-project.org/systems/BI-NI-SN.html) | 21 | experimental 19, unspecified 2 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-NI-SN.md) |
 | [Bi–Pb–Sn](https://data.orchid-project.org/systems/BI-PB-SN.html) | 32 | experimental 22, model 8, unspecified 2 | 32 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-PB-SN.md) |
 | [Bi–Pb–U](https://data.orchid-project.org/systems/BI-PB-U.html) | 72 | experimental 72 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-PB-U.md) |
@@ -1617,7 +1620,7 @@ Table: Chemical systems (1857)
 | [C–Fe–W](https://data.orchid-project.org/systems/C-FE-W.html) | 98 | experimental 51, model 47 | 35 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-FE-W.md) |
 | [C–Hf–Zr](https://data.orchid-project.org/systems/C-HF-ZR.html) | 51 | experimental 27, model 12, unspecified 12 | 11 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-HF-ZR.md) |
 | [C–La–Si](https://data.orchid-project.org/systems/C-LA-SI.html) | 12 | unspecified 12 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-LA-SI.md) |
-| [C–Li–Si](https://data.orchid-project.org/systems/C-LI-SI.html) | 10 | experimental 10 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-LI-SI.md) |
+| [C–Li–Si](https://data.orchid-project.org/systems/C-LI-SI.html) | 18 | experimental 18 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-LI-SI.md) |
 | [C–Mo–Ti](https://data.orchid-project.org/systems/C-MO-TI.html) | 4 | experimental 2, model 2 | 4 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-MO-TI.md) |
 | [C–Ni–Si](https://data.orchid-project.org/systems/C-NI-SI.html) | 38 | experimental 23, model 15 | 38 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-NI-SI.md) |
 | [C–Pd–Si](https://data.orchid-project.org/systems/C-PD-SI.html) | 9 | unspecified 9 | 9 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-PD-SI.md) |
@@ -1625,7 +1628,7 @@ Table: Chemical systems (1857)
 | [C–S–Ti](https://data.orchid-project.org/systems/C-S-TI.html) | 6 | model 6 | 0 | 3 | 0 | [md](https://data.orchid-project.org/systems/C-S-TI.md) |
 | [C–Si–Y](https://data.orchid-project.org/systems/C-SI-Y.html) | 22 | experimental 15, model 1, DFT 3, unspecified 3 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/C-SI-Y.md) |
 | [C–W–Zr](https://data.orchid-project.org/systems/C-W-ZR.html) | 11 | experimental 6, model 5 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-W-ZR.md) |
-| [Ca–Ce–Mg](https://data.orchid-project.org/systems/CA-CE-MG.html) | 56 | experimental 34, model 22 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-CE-MG.md) |
+| [Ca–Ce–Mg](https://data.orchid-project.org/systems/CA-CE-MG.html) | 61 | experimental 39, model 22 | 24 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-CE-MG.md) |
 | [Ca–Fe–O](https://data.orchid-project.org/systems/CA-FE-O.html) | 72 | experimental 33, model 39 | 61 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-FE-O.md) |
 | [Ca–H–Li](https://data.orchid-project.org/systems/CA-H-LI.html) | 14 | experimental 7, model 7 | 14 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-H-LI.md) |
 | [Ca–In–Sb](https://data.orchid-project.org/systems/CA-IN-SB.html) | 21 | experimental 11, model 10 | 18 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-IN-SB.md) |
@@ -1633,10 +1636,10 @@ Table: Chemical systems (1857)
 | [Ca–Li–Na](https://data.orchid-project.org/systems/CA-LI-NA.html) | 8 | unspecified 8 | 8 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-LI-NA.md) |
 | [Ca–Mg–Ni](https://data.orchid-project.org/systems/CA-MG-NI.html) | 12 | model 12 | 12 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-MG-NI.md) |
 | [Ca–Mg–O](https://data.orchid-project.org/systems/CA-MG-O.html) | 10 | experimental 1, model 9 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-MG-O.md) |
-| [Ca–Mg–Si](https://data.orchid-project.org/systems/CA-MG-SI.html) | 63 | experimental 38, model 25 | 22 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-MG-SI.md) |
+| [Ca–Mg–Si](https://data.orchid-project.org/systems/CA-MG-SI.html) | 78 | experimental 53, model 25 | 22 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-MG-SI.md) |
 | [Ca–Mg–Sn](https://data.orchid-project.org/systems/CA-MG-SN.html) | 94 | experimental 36, model 21, DFT 4, unspecified 33 | 23 | 4 | 0 | [md](https://data.orchid-project.org/systems/CA-MG-SN.md) |
 | [Ca–Mg–Sr](https://data.orchid-project.org/systems/CA-MG-SR.html) | 7 | model 4, unspecified 3 | 4 | 1 | 0 | [md](https://data.orchid-project.org/systems/CA-MG-SR.md) |
-| [Ca–O–Si](https://data.orchid-project.org/systems/CA-O-SI.html) | 111 | experimental 51, model 49, DFT 7, unspecified 4 | 26 | 19 | 0 | [md](https://data.orchid-project.org/systems/CA-O-SI.md) |
+| [Ca–O–Si](https://data.orchid-project.org/systems/CA-O-SI.html) | 107 | experimental 47, model 49, DFT 7, unspecified 4 | 26 | 19 | 0 | [md](https://data.orchid-project.org/systems/CA-O-SI.md) |
 | [Ca–Sr–Zn](https://data.orchid-project.org/systems/CA-SR-ZN.html) | 7 | model 7 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/CA-SR-ZN.md) |
 | [Cd–Ga–In](https://data.orchid-project.org/systems/CD-GA-IN.html) | 316 | experimental 316 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CD-GA-IN.md) |
 | [Cd–Pb–Te](https://data.orchid-project.org/systems/CD-PB-TE.html) | 6 | experimental 3, model 3 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/CD-PB-TE.md) |
@@ -1653,8 +1656,8 @@ Table: Chemical systems (1857)
 | [Co–Cu–Zr](https://data.orchid-project.org/systems/CO-CU-ZR.html) | 37 | experimental 18, model 19 | 19 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-CU-ZR.md) |
 | [Co–Fe–Gd](https://data.orchid-project.org/systems/CO-FE-GD.html) | 9 | model 5, unspecified 4 | 5 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-FE-GD.md) |
 | [Co–Fe–Zr](https://data.orchid-project.org/systems/CO-FE-ZR.html) | 13 | model 13 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-FE-ZR.md) |
-| [Co–In–Sb](https://data.orchid-project.org/systems/CO-IN-SB.html) | 52 | experimental 40, unspecified 12 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-IN-SB.md) |
-| [Co–Nb–Ni](https://data.orchid-project.org/systems/CO-NB-NI.html) | 87 | experimental 12, DFT 7, unspecified 68 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-NB-NI.md) |
+| [Co–In–Sb](https://data.orchid-project.org/systems/CO-IN-SB.html) | 47 | experimental 35, unspecified 12 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-IN-SB.md) |
+| [Co–Nb–Ni](https://data.orchid-project.org/systems/CO-NB-NI.html) | 69 | experimental 12, DFT 7, unspecified 50 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-NB-NI.md) |
 | [Co–Nb–Sb](https://data.orchid-project.org/systems/CO-NB-SB.html) | 11 | experimental 11 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-NB-SB.md) |
 | [Co–Nb–Ti](https://data.orchid-project.org/systems/CO-NB-TI.html) | 61 | experimental 56, model 5 | 5 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-NB-TI.md) |
 | [Co–Nb–Zr](https://data.orchid-project.org/systems/CO-NB-ZR.html) | 81 | experimental 75, model 6 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-NB-ZR.md) |
@@ -1665,9 +1668,9 @@ Table: Chemical systems (1857)
 | [Cr–Fe–Zr](https://data.orchid-project.org/systems/CR-FE-ZR.html) | 36 | experimental 17, model 19 | 32 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-FE-ZR.md) |
 | [Cr–Hf–Ni](https://data.orchid-project.org/systems/CR-HF-NI.html) | 6 | model 6 | 6 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-HF-NI.md) |
 | [Cr–Hf–Ti](https://data.orchid-project.org/systems/CR-HF-TI.html) | 30 | experimental 5, DFT 16, unspecified 9 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-HF-TI.md) |
-| [Cr–La–O](https://data.orchid-project.org/systems/CR-LA-O.html) | 46 | experimental 27, model 19 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/CR-LA-O.md) |
+| [Cr–La–O](https://data.orchid-project.org/systems/CR-LA-O.html) | 51 | experimental 34, model 17 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/CR-LA-O.md) |
 | [Cr–Mn–O](https://data.orchid-project.org/systems/CR-MN-O.html) | 10 | experimental 7, model 3 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-MN-O.md) |
-| [Cr–Mo–N](https://data.orchid-project.org/systems/CR-MO-N.html) | 36 | experimental 18, model 18 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-MO-N.md) |
+| [Cr–Mo–N](https://data.orchid-project.org/systems/CR-MO-N.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-MO-N.md) |
 | [Cr–Mo–Ni](https://data.orchid-project.org/systems/CR-MO-NI.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-MO-NI.md) |
 | [Cr–Nb–Si](https://data.orchid-project.org/systems/CR-NB-SI.html) | 24 | experimental 1, model 2, unspecified 21 | 3 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-NB-SI.md) |
 | [Cr–Nb–Ta](https://data.orchid-project.org/systems/CR-NB-TA.html) | 73 | experimental 11, model 8, DFT 53, unspecified 1 | 0 | 21 | 0 | [md](https://data.orchid-project.org/systems/CR-NB-TA.md) |
@@ -1699,7 +1702,7 @@ Table: Chemical systems (1857)
 | [F–K–Na](https://data.orchid-project.org/systems/F-K-NA.html) | 20 | experimental 6, model 1, DFT 13 | 7 | 7 | 0 | [md](https://data.orchid-project.org/systems/F-K-NA.md) |
 | [Fe–Gd–Mo](https://data.orchid-project.org/systems/FE-GD-MO.html) | 72 | experimental 36, model 20, unspecified 16 | 19 | 0 | 0 | [md](https://data.orchid-project.org/systems/FE-GD-MO.md) |
 | [Fe–H–Sm](https://data.orchid-project.org/systems/FE-H-SM.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/FE-H-SM.md) |
-| [Fe–La–O](https://data.orchid-project.org/systems/FE-LA-O.html) | 24 | experimental 15, model 9 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/FE-LA-O.md) |
+| [Fe–La–O](https://data.orchid-project.org/systems/FE-LA-O.html) | 23 | experimental 14, model 9 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/FE-LA-O.md) |
 | [Fe–Mn–Nb](https://data.orchid-project.org/systems/FE-MN-NB.html) | 205 | experimental 30, model 27, DFT 148 | 53 | 0 | 0 | [md](https://data.orchid-project.org/systems/FE-MN-NB.md) |
 | [Fe–Mn–P](https://data.orchid-project.org/systems/FE-MN-P.html) | 8 | experimental 4, model 4 | 8 | 0 | 0 | [md](https://data.orchid-project.org/systems/FE-MN-P.md) |
 | [Fe–Mn–Si](https://data.orchid-project.org/systems/FE-MN-SI.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/FE-MN-SI.md) |
@@ -1727,7 +1730,7 @@ Table: Chemical systems (1857)
 | [Gd–Li–Mg](https://data.orchid-project.org/systems/GD-LI-MG.html) | 21 | experimental 11, model 10 | 12 | 0 | 0 | [md](https://data.orchid-project.org/systems/GD-LI-MG.md) |
 | [Gd–Mg–Sm](https://data.orchid-project.org/systems/GD-MG-SM.html) | 2 | experimental 1, model 1 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/GD-MG-SM.md) |
 | [Gd–Mg–Y](https://data.orchid-project.org/systems/GD-MG-Y.html) | 12 | experimental 1, model 11 | 11 | 0 | 0 | [md](https://data.orchid-project.org/systems/GD-MG-Y.md) |
-| [Gd–Mg–Zn](https://data.orchid-project.org/systems/GD-MG-ZN.html) | 164 | experimental 64, model 100 | 32 | 0 | 0 | [md](https://data.orchid-project.org/systems/GD-MG-ZN.md) |
+| [Gd–Mg–Zn](https://data.orchid-project.org/systems/GD-MG-ZN.html) | 178 | experimental 78, model 100 | 32 | 0 | 0 | [md](https://data.orchid-project.org/systems/GD-MG-ZN.md) |
 | [Ge–K–Na](https://data.orchid-project.org/systems/GE-K-NA.html) | 21 | experimental 9, model 9, unspecified 3 | 16 | 0 | 0 | [md](https://data.orchid-project.org/systems/GE-K-NA.md) |
 | [Ge–Nb–Si](https://data.orchid-project.org/systems/GE-NB-SI.html) | 3 | model 1, unspecified 2 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/GE-NB-SI.md) |
 | [Ge–P–Si](https://data.orchid-project.org/systems/GE-P-SI.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/GE-P-SI.md) |
@@ -1756,7 +1759,7 @@ Table: Chemical systems (1857)
 | [La–Mg–Zr](https://data.orchid-project.org/systems/LA-MG-ZR.html) | 9 | experimental 9 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/LA-MG-ZR.md) |
 | [La–Ni–O](https://data.orchid-project.org/systems/LA-NI-O.html) | 3 | unspecified 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/LA-NI-O.md) |
 | [La–Pr–Si](https://data.orchid-project.org/systems/LA-PR-SI.html) | 55 | model 14, unspecified 41 | 55 | 0 | 0 | [md](https://data.orchid-project.org/systems/LA-PR-SI.md) |
-| [Li–Mg–Si](https://data.orchid-project.org/systems/LI-MG-SI.html) | 117 | experimental 77, model 36, unspecified 4 | 19 | 0 | 0 | [md](https://data.orchid-project.org/systems/LI-MG-SI.md) |
+| [Li–Mg–Si](https://data.orchid-project.org/systems/LI-MG-SI.html) | 126 | experimental 84, model 38, unspecified 4 | 19 | 0 | 0 | [md](https://data.orchid-project.org/systems/LI-MG-SI.md) |
 | [Li–Mn–Si](https://data.orchid-project.org/systems/LI-MN-SI.html) | 10 | experimental 9, model 1 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/LI-MN-SI.md) |
 | [Mg–Nd–Sr](https://data.orchid-project.org/systems/MG-ND-SR.html) | 1 | experimental 1 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/MG-ND-SR.md) |
 | [Mg–Nd–Y](https://data.orchid-project.org/systems/MG-ND-Y.html) | 10 | experimental 10 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/MG-ND-Y.md) |
@@ -1778,16 +1781,16 @@ Table: Chemical systems (1857)
 | [Mo–Ni–V](https://data.orchid-project.org/systems/MO-NI-V.html) | 10 | experimental 2, model 8 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/MO-NI-V.md) |
 | [Na–O–U](https://data.orchid-project.org/systems/NA-O-U.html) | 179 | experimental 85, model 31, DFT 28, unspecified 35 | 14 | 18 | 0 | [md](https://data.orchid-project.org/systems/NA-O-U.md) |
 | [Na–Sb–Sn](https://data.orchid-project.org/systems/NA-SB-SN.html) | 9 | model 5, DFT 4 | 0 | 9 | 0 | [md](https://data.orchid-project.org/systems/NA-SB-SN.md) |
-| [Nb–Ni–Ti](https://data.orchid-project.org/systems/NB-NI-TI.html) | 30 | model 30 | 30 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-NI-TI.md) |
+| [Nb–Ni–Ti](https://data.orchid-project.org/systems/NB-NI-TI.html) | 38 | experimental 8, model 30 | 30 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-NI-TI.md) |
 | [Nb–Ni–Y](https://data.orchid-project.org/systems/NB-NI-Y.html) | 83 | experimental 68, model 15 | 28 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-NI-Y.md) |
-| [Nb–Ni–Zr](https://data.orchid-project.org/systems/NB-NI-ZR.html) | 10 | model 10 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-NI-ZR.md) |
+| [Nb–Ni–Zr](https://data.orchid-project.org/systems/NB-NI-ZR.html) | 16 | experimental 6, model 10 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-NI-ZR.md) |
 | [Nb–O–Zr](https://data.orchid-project.org/systems/NB-O-ZR.html) | 9 | experimental 9 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-O-ZR.md) |
 | [Nb–Si–Sn](https://data.orchid-project.org/systems/NB-SI-SN.html) | 5 | model 5 | 5 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-SI-SN.md) |
 | [Nb–Si–Ti](https://data.orchid-project.org/systems/NB-SI-TI.html) | 17 | experimental 4, unspecified 13 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-SI-TI.md) |
 | [Nb–Si–W](https://data.orchid-project.org/systems/NB-SI-W.html) | 21 | experimental 12, model 9 | 5 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-SI-W.md) |
 | [Nb–Ta–W](https://data.orchid-project.org/systems/NB-TA-W.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-TA-W.md) |
 | [Nd–O–U](https://data.orchid-project.org/systems/ND-O-U.html) | 29 | experimental 19, model 10 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/ND-O-U.md) |
-| [Ni–Sb–Sn](https://data.orchid-project.org/systems/NI-SB-SN.html) | 92 | experimental 85, unspecified 7 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/NI-SB-SN.md) |
+| [Ni–Sb–Sn](https://data.orchid-project.org/systems/NI-SB-SN.html) | 91 | experimental 84, unspecified 7 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/NI-SB-SN.md) |
 | [Ni–Si–Ti](https://data.orchid-project.org/systems/NI-SI-TI.html) | 20 | DFT 12, unspecified 8 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/NI-SI-TI.md) |
 | [Ni–Sn–Ti](https://data.orchid-project.org/systems/NI-SN-TI.html) | 21 | DFT 21 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/NI-SN-TI.md) |
 | [Ni–Ti–Zr](https://data.orchid-project.org/systems/NI-TI-ZR.html) | 10 | model 10 | 10 | 0 | 0 | [md](https://data.orchid-project.org/systems/NI-TI-ZR.md) |
@@ -1805,7 +1808,7 @@ Table: Chemical systems (1857)
 | [Pu–U–Zr](https://data.orchid-project.org/systems/PU-U-ZR.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/PU-U-ZR.md) |
 | [Ru–Si–Sn](https://data.orchid-project.org/systems/RU-SI-SN.html) | 10 | experimental 3, model 7 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/RU-SI-SN.md) |
 | [Si–Ta–V](https://data.orchid-project.org/systems/SI-TA-V.html) | 36 | experimental 33, model 2, unspecified 1 | 0 | 2 | 0 | [md](https://data.orchid-project.org/systems/SI-TA-V.md) |
-| [Sn–Ti–Zn](https://data.orchid-project.org/systems/SN-TI-ZN.html) | 17 | experimental 8, model 7, unspecified 2 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/SN-TI-ZN.md) |
+| [Sn–Ti–Zn](https://data.orchid-project.org/systems/SN-TI-ZN.html) | 26 | experimental 19, model 7 | 7 | 0 | 0 | [md](https://data.orchid-project.org/systems/SN-TI-ZN.md) |
 | [Sn–U–Zr](https://data.orchid-project.org/systems/SN-U-ZR.html) | 11 | model 11 | 11 | 0 | 0 | [md](https://data.orchid-project.org/systems/SN-U-ZR.md) |
 | [Th–U–Zr](https://data.orchid-project.org/systems/TH-U-ZR.html) | 2 | model 2 | 2 | 0 | 0 | [md](https://data.orchid-project.org/systems/TH-U-ZR.md) |
 | [Ag–Cu–Fe–V](https://data.orchid-project.org/systems/AG-CU-FE-V.html) | 8 | experimental 8 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AG-CU-FE-V.md) |
@@ -1814,9 +1817,9 @@ Table: Chemical systems (1857)
 | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | 94 | experimental 21, model 8, DFT 65 | 0 | 45 | 0 | [md](https://data.orchid-project.org/systems/AL-CO-CR-NI.md) |
 | [Al–Co–Cr–Y](https://data.orchid-project.org/systems/AL-CO-CR-Y.html) | 7 | experimental 7 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-CO-CR-Y.md) |
 | [Al–Fe–Ti–V](https://data.orchid-project.org/systems/AL-FE-TI-V.html) | 7 | experimental 7 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-FE-TI-V.md) |
-| [Al–Gd–La–Ni](https://data.orchid-project.org/systems/AL-GD-LA-NI.html) | 9 | experimental 6, unspecified 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-GD-LA-NI.md) |
+| [Al–Gd–La–Ni](https://data.orchid-project.org/systems/AL-GD-LA-NI.html) | 3 | unspecified 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-GD-LA-NI.md) |
 | [Al–Mg–P–Si](https://data.orchid-project.org/systems/AL-MG-P-SI.html) | 13 | experimental 13 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-MG-P-SI.md) |
-| [Al–Nb–Ni–Ti](https://data.orchid-project.org/systems/AL-NB-NI-TI.html) | 7 | experimental 7 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NB-NI-TI.md) |
+| [Al–Nb–Ni–Ti](https://data.orchid-project.org/systems/AL-NB-NI-TI.html) | 3 | experimental 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-NB-NI-TI.md) |
 | [Al–Np–Pu–U](https://data.orchid-project.org/systems/AL-NP-PU-U.html) | 36 | DFT 36 | 0 | 6 | 0 | [md](https://data.orchid-project.org/systems/AL-NP-PU-U.md) |
 | [Al–S–Se–Te](https://data.orchid-project.org/systems/AL-S-SE-TE.html) | 1 | experimental 1 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AL-S-SE-TE.md) |
 | [Am–Np–Pu–U](https://data.orchid-project.org/systems/AM-NP-PU-U.html) | 3 | unspecified 3 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/AM-NP-PU-U.md) |
@@ -1842,38 +1845,38 @@ Table: Chemical systems (1857)
 | [Hf–Ni–Sn–Ti](https://data.orchid-project.org/systems/HF-NI-SN-TI.html) | 20 | experimental 2, model 6, DFT 12 | 0 | 20 | 0 | [md](https://data.orchid-project.org/systems/HF-NI-SN-TI.md) |
 | [La–Np–O–Y](https://data.orchid-project.org/systems/LA-NP-O-Y.html) | 4 | model 4 | 0 | 4 | 0 | [md](https://data.orchid-project.org/systems/LA-NP-O-Y.md) |
 | [Mo–Nb–Ta–W](https://data.orchid-project.org/systems/MO-NB-TA-W.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/MO-NB-TA-W.md) |
-| [Nb–O–Ta–V](https://data.orchid-project.org/systems/NB-O-TA-V.html) | 6 | unspecified 6 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-O-TA-V.md) |
+| [Nb–O–Ta–V](https://data.orchid-project.org/systems/NB-O-TA-V.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/NB-O-TA-V.md) |
 | [O–U–W–Zr](https://data.orchid-project.org/systems/O-U-W-ZR.html) | 4 | experimental 4 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/O-U-W-ZR.md) |
 | [As–Ge–P–S–Se](https://data.orchid-project.org/systems/AS-GE-P-S-SE.html) | 32 | experimental 21, model 11 | 31 | 0 | 0 | [md](https://data.orchid-project.org/systems/AS-GE-P-S-SE.md) |
 | [B–Ba–Ca–Ga–Sr](https://data.orchid-project.org/systems/B-BA-CA-GA-SR.html) | 2 | experimental 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-BA-CA-GA-SR.md) |
 | [B–Cd–Sr–Ti–V](https://data.orchid-project.org/systems/B-CD-SR-TI-V.html) | 17 | experimental 8, model 9 | 17 | 0 | 0 | [md](https://data.orchid-project.org/systems/B-CD-SR-TI-V.md) |
 | [Bi–Ca–Cu–O–Sr](https://data.orchid-project.org/systems/BI-CA-CU-O-SR.html) | 30 | experimental 15, unspecified 15 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/BI-CA-CU-O-SR.md) |
-| [C–Co–Fe–Ni–O](https://data.orchid-project.org/systems/C-CO-FE-NI-O.html) | 21 | experimental 21 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-CO-FE-NI-O.md) |
+| [C–Co–Fe–Ni–O](https://data.orchid-project.org/systems/C-CO-FE-NI-O.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-CO-FE-NI-O.md) |
 | [C–Co–Hf–W–Zr](https://data.orchid-project.org/systems/C-CO-HF-W-ZR.html) | 12 | experimental 6, model 6 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-CO-HF-W-ZR.md) |
 | [Ce–Cu–Nd–Pr–Sm](https://data.orchid-project.org/systems/CE-CU-ND-PR-SM.html) | 18 | model 11, unspecified 7 | 0 | 18 | 0 | [md](https://data.orchid-project.org/systems/CE-CU-ND-PR-SM.md) |
 | [Co–Cr–Fe–Mn–Ni](https://data.orchid-project.org/systems/CO-CR-FE-MN-NI.html) | 22 | DFT 22 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-CR-FE-MN-NI.md) |
 | [Co–Cr–Ga–Ni–Pd](https://data.orchid-project.org/systems/CO-CR-GA-NI-PD.html) | 7 | experimental 3, model 4 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CO-CR-GA-NI-PD.md) |
 | [H–Li–Na–Sc–Sr](https://data.orchid-project.org/systems/H-LI-NA-SC-SR.html) | 2 | model 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/H-LI-NA-SC-SR.md) |
 | [C–Cr–Fe–Mo–Si–V](https://data.orchid-project.org/systems/C-CR-FE-MO-SI-V.html) | 6 | experimental 2, model 4 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-CR-FE-MO-SI-V.md) |
-| [C–Cu–Fe–H–Ni–O](https://data.orchid-project.org/systems/C-CU-FE-H-NI-O.html) | 55 | experimental 55 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-CU-FE-H-NI-O.md) |
+| [C–Cu–Fe–H–Ni–O](https://data.orchid-project.org/systems/C-CU-FE-H-NI-O.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/C-CU-FE-H-NI-O.md) |
 | [Cr–Gd–Mo–Sc–W–Zr](https://data.orchid-project.org/systems/CR-GD-MO-SC-W-ZR.html) | 9 | experimental 6, model 3 | 9 | 0 | 0 | [md](https://data.orchid-project.org/systems/CR-GD-MO-SC-W-ZR.md) |
 | [Dy–Er–Ho–O–Tm–Yb](https://data.orchid-project.org/systems/DY-ER-HO-O-TM-YB.html) | 18 | experimental 18 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-HO-O-TM-YB.md) |
 | [Ce–Gd–La–Mg–Nd–Pr–Sm](https://data.orchid-project.org/systems/CE-GD-LA-MG-ND-PR-SM.html) | 9 | experimental 9 | 0 | 9 | 0 | [md](https://data.orchid-project.org/systems/CE-GD-LA-MG-ND-PR-SM.md) |
 | [Dy–Er–Eu–Gd–Pd–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-GD-PD-Y-YB.html) | 3 | model 3 | 0 | 1 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-EU-GD-PD-Y-YB.md) |
 | [Au–Dy–Gd–Nd–Pm–Pr–Sm–Tb](https://data.orchid-project.org/systems/AU-DY-GD-ND-PM-PR-SM-TB.html) | 13 | experimental 13 | 13 | 0 | 0 | [md](https://data.orchid-project.org/systems/AU-DY-GD-ND-PM-PR-SM-TB.md) |
 | [Ce–Dy–Gd–La–Nd–Pr–Sm–Ti](https://data.orchid-project.org/systems/CE-DY-GD-LA-ND-PR-SM-TI.html) | 7 | unspecified 7 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CE-DY-GD-LA-ND-PR-SM-TI.md) |
-| [Dy–Er–Eu–Gd–Ho–O–Tb–Tm](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-O-TB-TM.html) | 2 | model 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-O-TB-TM.md) |
+| [Dy–Er–Eu–Gd–Ho–O–Tb–Tm](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-O-TB-TM.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-O-TB-TM.md) |
 | [Ce–Dy–Er–Gd–Ho–La–Nd–Pr–Sm–Tb](https://data.orchid-project.org/systems/CE-DY-ER-GD-HO-LA-ND-PR-SM-TB.html) | 1 | model 1 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CE-DY-ER-GD-HO-LA-ND-PR-SM-TB.md) |
 | [Ce–Eu–Gd–La–Nd–O–Pr–Sm–Tb–Y](https://data.orchid-project.org/systems/CE-EU-GD-LA-ND-O-PR-SM-TB-Y.html) | 4 | experimental 4 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/CE-EU-GD-LA-ND-O-PR-SM-TB-Y.md) |
 | [Dy–Er–Eu–Ho–Lu–O–Sc–Sm–Tb–Tm–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-HO-LU-O-SC-SM-TB-TM-Y-YB.html) | 9 | experimental 9 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-EU-HO-LU-O-SC-SM-TB-TM-Y-YB.md) |
-| [Dy–Er–Eu–Gd–Ho–Lu–Nd–O–Pr–Sc–Sm–Tb–Tm–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-LU-ND-O-PR-SC-SM-TB-TM-Y-YB.html) | 2 | experimental 2 | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-LU-ND-O-PR-SC-SM-TB-TM-Y-YB.md) |
+| [Dy–Er–Eu–Gd–Ho–Lu–Nd–O–Pr–Sc–Sm–Tb–Tm–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-LU-ND-O-PR-SC-SM-TB-TM-Y-YB.html) | 0 |  | 0 | 0 | 0 | [md](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-LU-ND-O-PR-SC-SM-TB-TM-Y-YB.md) |
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -1883,42 +1886,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

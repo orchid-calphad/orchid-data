@@ -66,20 +66,20 @@ Table: Enthalpies of formation, P–Si system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -39.52 kJ/mol-atom | 298.15 | unspecified | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 1938Bil_ | Table 5, p. 8, row 3; `ORC-2XRUHNMQ2N.7d5e7f` |  |
-| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -37.6 kJ/mol-atom | 298.15 | unspecified | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 1976Kor_ | Table 5, p. 8, row 4; `ORC-MP6G43JR7T.b71241` |  |
-| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -31.65 kJ/mol-atom | 298.15 | model | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014 | Table 5, p. 8, row 7; `ORC-ID3HWJIUPV.6e54b8` |  |
-| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -31.65 kJ/mol-atom | 298.15 | model | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 6; `ORC-ZCELURSFSI.3c97fc` |  |
-| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -31.61 kJ/mol-atom | 298.15 | model | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 2011Aru_ | Table 5, p. 8, row 5; `ORC-53YAL3Y255.04280c` |  |
-| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -30.95 kJ/mol-atom | 298.15 | unspecified | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 1977Bar_ | Table 5, p. 8, row 2; `ORC-JQBKPARQEG.6cb2a5` |  |
-| SiP(liq) |  | -63.746 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 1; `ORC-GBOLDEHYJP.ca21e1` |  |
-| SiP(liq) |  | -46.893 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 2; `ORC-YTEX2VAE7M.504f46` |  |
-| SiP(liq) |  | 36.202 kJ/mol (basis unstated) | 1418 | model |  |  | [2] Favre 2024 | Table 3, p. 35, row 3; `ORC-L7YZYDWIKI.ca9bcb` |  |
-| SiP(s) |  | -246.525 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 1; `ORC-GBOLDEHYJP.a19123` |  |
-| SiP(s) |  | -147.253 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 2; `ORC-YTEX2VAE7M.5f63f9` |  |
-| SiP(s) |  | -66.425 kJ/mol (basis unstated) | 1418 | model |  |  | [2] Favre 2024 | Table 3, p. 35, row 3; `ORC-L7YZYDWIKI.c9e067` |  |
-| SiP2 | [SiP2](https://data.orchid-project.org/compounds/SiP2.html) | -26.69 kJ/mol-atom | 298.15 | model | -12.072 (mp-aaaaaoum) | -27.964 (oqmd-7989) | [1] Liang 2014 | Table 5, p. 8, row 9; `ORC-THR5BHMMLZ.0b24fe` |  |
-| SiP2 | [SiP2](https://data.orchid-project.org/compounds/SiP2.html) | -26.43 kJ/mol-atom | 298.15 | model | -12.072 (mp-aaaaaoum) | -27.964 (oqmd-7989) | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 8; `ORC-27U45J3KDP.5aacdd` |  |
+| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -39.52 kJ/mol-atom | 298.15 | unspecified | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 1938Bil_ | Table 5, p. 8, row 3; `ORC-2XRUHNMQ2N.4bb9ec` |  |
+| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -37.6 kJ/mol-atom | 298.15 | unspecified | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 1976Kor_ | Table 5, p. 8, row 4; `ORC-MP6G43JR7T.f1b894` |  |
+| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -31.65 kJ/mol-atom | 298.15 | model | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014 | Table 5, p. 8, row 7; `ORC-ID3HWJIUPV.0d8e3f` |  |
+| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -31.65 kJ/mol-atom | 298.15 | model | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 6; `ORC-ZCELURSFSI.713948` |  |
+| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -31.61 kJ/mol-atom | 298.15 | model | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 2011Aru_ | Table 5, p. 8, row 5; `ORC-53YAL3Y255.c5ed15` |  |
+| SiP | [SiP](https://data.orchid-project.org/compounds/SiP.html) | -30.95 kJ/mol-atom | 298.15 | unspecified | -13.047 (mp-aaaaaedq) | -26.653 (oqmd-1784005) | [1] Liang 2014; _cites ref. 1977Bar_ | Table 5, p. 8, row 2; `ORC-JQBKPARQEG.b0f81d` |  |
+| SiP(liq) |  | -63.746 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 1; `ORC-GBOLDEHYJP.5dfddd` |  |
+| SiP(liq) |  | -46.893 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 2; `ORC-YTEX2VAE7M.58226d` |  |
+| SiP(liq) |  | 36.202 kJ/mol (basis unstated) | 1418 | model |  |  | [2] Favre 2024 | Table 3, p. 35, row 3; `ORC-L7YZYDWIKI.ee4d9f` |  |
+| SiP(s) |  | -246.525 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 1; `ORC-GBOLDEHYJP.68e1f2` |  |
+| SiP(s) |  | -147.253 kJ/mol (basis unstated) | 1443 | model |  |  | [2] Favre 2024; _cites ref. 11_ | Table 3, p. 35, row 2; `ORC-YTEX2VAE7M.59de39` |  |
+| SiP(s) |  | -66.425 kJ/mol (basis unstated) | 1418 | model |  |  | [2] Favre 2024 | Table 3, p. 35, row 3; `ORC-L7YZYDWIKI.e780c3` |  |
+| SiP2 | [SiP2](https://data.orchid-project.org/compounds/SiP2.html) | -26.69 kJ/mol-atom | 298.15 | model | -12.072 (mp-aaaaaoum) | -27.964 (oqmd-7989) | [1] Liang 2014 | Table 5, p. 8, row 9; `ORC-THR5BHMMLZ.09707f` |  |
+| SiP2 | [SiP2](https://data.orchid-project.org/compounds/SiP2.html) | -26.43 kJ/mol-atom | 298.15 | model | -12.072 (mp-aaaaaoum) | -27.964 (oqmd-7989) | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 8; `ORC-27U45J3KDP.dd041f` |  |
 
 ## Other properties
 
@@ -114,18 +114,18 @@ Table: Heat capacity / entropy / enthalpy, P–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°298(SiP, est.)_ | 65 J/mol (basis unstated)/K | 298 (>) | SiP; _alloy: Si 0.5_ | experimental | [2] Favre 2024; _cites ref. 59_ | Table 6, p. 44, row 3; `ORC-BUGEDAVF24` |  |
-| Entropy; _printed: S°298(SiP)_ | 34.78 J/mol (basis unstated)/K | 298.15 | SiP; _alloy: Si 0.5_ | experimental | [2] Favre 2024; _cites ref. 55_ | Table 6, p. 44, row 2; `ORC-2JFYAROUR7.3a38a5` |  |
-| Entropy; _printed: S°298_ | 6.3 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | unspecified | [1] Liang 2014; _cites ref. 1938Bil_ | Table 5, p. 8, row 3; `ORC-2XRUHNMQ2N.dd16ad` |  |
-| Entropy; _printed: S°298_ | 14.7 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | model | [1] Liang 2014; _cites ref. 2011Aru_ | Table 5, p. 8, row 5; `ORC-53YAL3Y255.c4cd6c` |  |
-| Entropy; _printed: S°298_ | 17.37 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | model | [1] Liang 2014 | Table 5, p. 8, row 7; `ORC-ID3HWJIUPV.18585b` |  |
-| Entropy; _printed: S°298_ | 16.3 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | unspecified | [1] Liang 2014; _cites ref. 1977Bar_ | Table 5, p. 8, row 2; `ORC-JQBKPARQEG.aa6aea` |  |
-| Entropy; _printed: S°298_ | 7.95 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | unspecified | [1] Liang 2014; _cites ref. 1976Kor_ | Table 5, p. 8, row 4; `ORC-MP6G43JR7T.225859` |  |
-| Entropy; _printed: S°298_ | 17.37 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | experimental | [1] Liang 2014; _cites ref. 1979Uga_ | Table 5, p. 8, row 1; `ORC-WR54NXQDJY` |  |
-| Entropy; _printed: S°298_ | 17.37 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | model | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 6; `ORC-ZCELURSFSI.d68042` |  |
-| Entropy; _printed: S°298_ | 22.33 J/mol-atom/K | 298.15 | SiP2; _alloy: Si 0.333333_ | model | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 8; `ORC-27U45J3KDP.d5c3c5` |  |
-| Entropy; _printed: S°298_ | 21.35 J/mol-atom/K | 298.15 | SiP2; _alloy: Si 0.333333_ | model | [1] Liang 2014 | Table 5, p. 8, row 9; `ORC-THR5BHMMLZ.3a887a` |  |
-| Heat capacity; _printed: C°p(SiP, 298 K)_ | 35.23 J/mol (basis unstated)/K | 298.15 | SiP; _alloy: Si 0.5_ | experimental | [2] Favre 2024; _cites ref. 55_ | Table 6, p. 44, row 2; `ORC-2JFYAROUR7.78fcf5` |  |
+| Entropy; _printed: S°298(SiP, est.)_ | 65 J/mol (basis unstated)/K | 298 (>) | SiP; _alloy: Si 0.5_ | experimental | [2] Favre 2024; _cites ref. 59_ | Table 6, p. 44, row 3; `ORC-BUGEDAVF24.f76073` |  |
+| Entropy; _printed: S°298(SiP)_ | 34.78 J/mol (basis unstated)/K | 298.15 | SiP; _alloy: Si 0.5_ | experimental | [2] Favre 2024; _cites ref. 55_ | Table 6, p. 44, row 2; `ORC-2JFYAROUR7.c2d2e6` |  |
+| Entropy; _printed: S°298_ | 6.3 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | unspecified | [1] Liang 2014; _cites ref. 1938Bil_ | Table 5, p. 8, row 3; `ORC-2XRUHNMQ2N.f5bb92` |  |
+| Entropy; _printed: S°298_ | 14.7 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | model | [1] Liang 2014; _cites ref. 2011Aru_ | Table 5, p. 8, row 5; `ORC-53YAL3Y255.b86cf4` |  |
+| Entropy; _printed: S°298_ | 17.37 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | model | [1] Liang 2014 | Table 5, p. 8, row 7; `ORC-ID3HWJIUPV.a868c8` |  |
+| Entropy; _printed: S°298_ | 16.3 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | unspecified | [1] Liang 2014; _cites ref. 1977Bar_ | Table 5, p. 8, row 2; `ORC-JQBKPARQEG.256748` |  |
+| Entropy; _printed: S°298_ | 7.95 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | unspecified | [1] Liang 2014; _cites ref. 1976Kor_ | Table 5, p. 8, row 4; `ORC-MP6G43JR7T.137883` |  |
+| Entropy; _printed: S°298_ | 17.37 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | experimental | [1] Liang 2014; _cites ref. 1979Uga_ | Table 5, p. 8, row 1; `ORC-WR54NXQDJY.15fea9` |  |
+| Entropy; _printed: S°298_ | 17.37 J/mol-atom/K | 298.15 | SiP; _alloy: Si 0.5_ | model | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 6; `ORC-ZCELURSFSI.1a35dc` |  |
+| Entropy; _printed: S°298_ | 22.33 J/mol-atom/K | 298.15 | SiP2; _alloy: Si 0.333333_ | model | [1] Liang 2014; _cites ref. 2012Jun_ | Table 5, p. 8, row 8; `ORC-27U45J3KDP.4b2a1c` |  |
+| Entropy; _printed: S°298_ | 21.35 J/mol-atom/K | 298.15 | SiP2; _alloy: Si 0.333333_ | model | [1] Liang 2014 | Table 5, p. 8, row 9; `ORC-THR5BHMMLZ.ea5bb6` |  |
+| Heat capacity; _printed: C°p(SiP, 298 K)_ | 35.23 J/mol (basis unstated)/K | 298.15 | SiP; _alloy: Si 0.5_ | experimental | [2] Favre 2024; _cites ref. 55_ | Table 6, p. 44, row 2; `ORC-2JFYAROUR7.41389c` |  |
 
 ### Activity / EMF / Gibbs energy (5)
 
@@ -170,9 +170,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -182,32 +182,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

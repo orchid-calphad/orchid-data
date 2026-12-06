@@ -96,14 +96,14 @@ Table: Enthalpies of formation, Au–Zn system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| α2 |  | -19.009 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 10; `ORC-FHWXTLJBTK.6e1421` |  |
-| α2 |  | -17.061 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 9; `ORC-FNSBFXKYKJ.45f7d9` |  |
-| α₁ |  | -16.944 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 8; `ORC-USBSFDV7DO.aa204a` |  |
-| α₁ |  | -16.73 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 7; `ORC-5P5SLQEDI3.209b46` |  |
-| β' |  | -25.816 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 5; `ORC-LFQTU2SQLE.60339d` |  |
-| β' |  | -25.81 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 6; `ORC-VBWPJSR5CQ.b0e2c9` |  |
-| β’ |  | -26.274 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 4; `ORC-AJ5ITFWFUZ.33888e` |  |
-| β’ |  | -25.711 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 3; `ORC-CVEJVGLXCL.36de6a` |  |
+| α2 |  | -19.009 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 10; `ORC-FHWXTLJBTK.a0d190` |  |
+| α2 |  | -17.061 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 9; `ORC-FNSBFXKYKJ.1b6f17` |  |
+| α₁ |  | -16.944 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 8; `ORC-USBSFDV7DO.6168d3` |  |
+| α₁ |  | -16.73 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 7; `ORC-5P5SLQEDI3.a81a28` |  |
+| β' |  | -25.816 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 5; `ORC-LFQTU2SQLE.7fa91d` |  |
+| β' |  | -25.81 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 6; `ORC-VBWPJSR5CQ.6997a2` |  |
+| β’ |  | -26.274 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2003 | Table 3, p. 5, row 4; `ORC-AJ5ITFWFUZ.9c1b64` |  |
+| β’ |  | -25.711 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2003; _cites Carpenter 1967_ | Table 3, p. 5, row 3; `ORC-CVEJVGLXCL.8c6190` |  |
 
 ## Other properties
 
@@ -130,10 +130,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -143,42 +143,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

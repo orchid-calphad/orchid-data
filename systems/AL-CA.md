@@ -191,71 +191,71 @@ Table: Enthalpies of formation, Al–Ca system (65)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al14Ca13 | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -26.06 kJ/mol-atom | 298.15 | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [2] ISLAM 2005 | Table V, p. 9, row 16; `ORC-V5VZIMYFHZ.c4dcbc` |  |
-| Al14Ca13 | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -22.8 kJ/mol-atom | 800 | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.7692c5` |  |
-| Al14Ca13 (AlCa) |  | -28.904 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 36; `ORC-OUCQVWPDTV.ee70fc` |  |
-| Al14Ca13 (AlCa) |  | -28.386 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 35; `ORC-7J2LUXC77P.edec96` |  |
-| Al14Ca13 (AlCa) |  | -27.689 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 39; `ORC-7FT4GX35DF.9458bf` |  |
-| Al14Ca13 (AlCa) | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -24.843 kJ/mol-atom |  | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 37; `ORC-YGPZGOLQTD.c1b062` |  |
-| Al14Ca13 (AlCa) | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -22.8 kJ/mol-atom |  | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 38; `ORC-6UZTPUZLR7.29a4ab` |  |
+| Al14Ca13 | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -26.06 kJ/mol-atom | 298.15 | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [2] ISLAM 2005 | Table V, p. 9, row 16; `ORC-V5VZIMYFHZ.0bd3a5` |  |
+| Al14Ca13 | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -22.8 kJ/mol-atom | 800 | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.5294a7` |  |
+| Al14Ca13 (AlCa) |  | -28.904 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 36; `ORC-OUCQVWPDTV.8434df` |  |
+| Al14Ca13 (AlCa) |  | -28.386 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 35; `ORC-7J2LUXC77P.95755c` |  |
+| Al14Ca13 (AlCa) |  | -27.689 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 39; `ORC-7FT4GX35DF.8ae761` |  |
+| Al14Ca13 (AlCa) | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -24.843 kJ/mol-atom |  | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 37; `ORC-YGPZGOLQTD.9d07c5` |  |
+| Al14Ca13 (AlCa) | [Al14Ca13](https://data.orchid-project.org/compounds/Al14Ca13.html) | -22.8 kJ/mol-atom |  | model | -25.073 (mp-aaacpwwt) | -25.969 (oqmd-20962) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 38; `ORC-6UZTPUZLR7.bebb91` |  |
 | Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -34.3 kJ/mol-atom ± 3.5 | 800 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005; _cites ref. 35_ | Table V, p. 9, row 3; `ORC-EVWHCHSGOM.95afda` |  |
 | Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -33.4 kJ/mol-atom ± 0.6 | 1038 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005; _cites ref. 31_ | Table V, p. 9, row 2; `ORC-VM6THGCH2Z` |  |
 | Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -31.28 kJ/mol-atom ± 0.46 | 788 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005; _cites ref. 34_ | Table V, p. 9, row 1; `ORC-4VF2YU5IU5.e8975a` |  |
-| Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.7 kJ/mol-atom | 800 | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 5; `ORC-UW6X4DZ2U2.ada1d7` |  |
+| Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.7 kJ/mol-atom | 800 | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 5; `ORC-UW6X4DZ2U2.a52a1a` |  |
 | Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.4 kJ/mol-atom ± 0.9 | 298.15 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 4; `ORC-UTECLILISV` |  |
-| Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.28 kJ/mol-atom | 298.15 | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005 | Table V, p. 9, row 6; `ORC-SNUCDIATXV.ffb8e2` |  |
-| Al3Ca8 |  | -18.705 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 41; `ORC-EFRE3KLDTL.1688b1` |  |
-| Al3Ca8 |  | -18.301 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 40; `ORC-H5Q7XJZTLL.130450` |  |
-| Al3Ca8 |  | -17.679 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 44; `ORC-LJMIPJOCL3.e94931` |  |
-| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -15.63 kJ/mol-atom | 298.15 | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [2] ISLAM 2005 | Table V, p. 9, row 14; `ORC-3VEUOFIRK3.855431` |  |
-| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -14 kJ/mol-atom |  | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 43; `ORC-WNYDTZA554.005e21` |  |
-| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -14 kJ/mol-atom | 800 | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 13; `ORC-Z2ONGEH2AN.a3e0a0` |  |
+| Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.28 kJ/mol-atom | 298.15 | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [2] ISLAM 2005 | Table V, p. 9, row 6; `ORC-SNUCDIATXV.14668e` |  |
+| Al3Ca8 |  | -18.705 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 41; `ORC-EFRE3KLDTL.284872` |  |
+| Al3Ca8 |  | -18.301 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 40; `ORC-H5Q7XJZTLL.67e1b5` |  |
+| Al3Ca8 |  | -17.679 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 44; `ORC-LJMIPJOCL3.4b213a` |  |
+| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -15.63 kJ/mol-atom | 298.15 | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [2] ISLAM 2005 | Table V, p. 9, row 14; `ORC-3VEUOFIRK3.f3775d` |  |
+| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -14 kJ/mol-atom |  | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 43; `ORC-WNYDTZA554.8075d6` |  |
+| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -14 kJ/mol-atom | 800 | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 13; `ORC-Z2ONGEH2AN.1284b4` |  |
 | Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -13.7 kJ/mol-atom ± 1.3 | 298.15 | experimental | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 45; `ORC-DJDAA52VRM.636ac4` |  |
 | Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -13.7 kJ/mol-atom ± 1.3 | 298.15 | experimental | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 12; `ORC-SS77NMX7TQ` |  |
-| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -12.83 kJ/mol-atom |  | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 42; `ORC-QW3V5BNQH2.d895ef` |  |
-| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -28.968 kJ/mol-atom |  | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Itkin 1988_ [doi](https://doi.org/10.1007/bf02883160) | Table IV, p. 5, row 4; `ORC-5BNEP3SMRJ.9e2ab6` |  |
-| Al4Ca |  | -21.615 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 3; `ORC-J5T6TBKDML.ce13f5` |  |
-| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -21 kJ/mol-atom | 800 | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 10; `ORC-PM3XOMMOPJ.ef7fa2` |  |
-| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -21 kJ/mol-atom |  | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 6; `ORC-Y4OP5S2EAC.694bd0` |  |
+| Al3Ca8 | [Al3Ca8](https://data.orchid-project.org/compounds/Al3Ca8.html) | -12.83 kJ/mol-atom |  | model | -14.913 (mp-aaacptlo) | -16.15 (oqmd-20963) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 42; `ORC-QW3V5BNQH2.71679a` |  |
+| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -28.968 kJ/mol-atom |  | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Itkin 1988_ [doi](https://doi.org/10.1007/bf02883160) | Table IV, p. 5, row 4; `ORC-5BNEP3SMRJ.939b74` |  |
+| Al4Ca |  | -21.615 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 3; `ORC-J5T6TBKDML.3d97af` |  |
+| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -21 kJ/mol-atom | 800 | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 10; `ORC-PM3XOMMOPJ.43baf6` |  |
+| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -21 kJ/mol-atom |  | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 6; `ORC-Y4OP5S2EAC.a70ca5` |  |
 | Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -20.2 kJ/mol-atom ± 0.4 | 298.15 | experimental | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Veleckis 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990098-9) | Table IV, p. 5, row 9; `ORC-IGHKVCH3WK.e8a495` |  |
 | Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -20.18 kJ/mol-atom ± 0.38 | 788 | experimental | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005; _cites ref. 34_ | Table V, p. 9, row 7; `ORC-V6C7CC5AWB.96c99b` |  |
-| Al4Ca |  | -20.034 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 7; `ORC-ARDICSAW5Q.302cb1` |  |
-| Al4Ca |  | -19.56 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 1; `ORC-72BYE267EP.c00d79` |  |
+| Al4Ca |  | -20.034 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 7; `ORC-ARDICSAW5Q.1d40f0` |  |
+| Al4Ca |  | -19.56 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 1; `ORC-72BYE267EP.7ff46f` |  |
 | Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -19.4 kJ/mol-atom ± 3.3 | 298.15 | experimental | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Notin 1982_ [doi](https://doi.org/10.1016/0364-5916%2882%2990015-3) | Table IV, p. 5, row 10; `ORC-NEIOD6VMFX.382bad` |  |
 | Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -19.4 kJ/mol-atom ± 3.3 | 800 | experimental | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005; _cites ref. 35_ | Table V, p. 9, row 9; `ORC-XCFMJUUOJ7.2df71d` |  |
-| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -19.248 kJ/mol-atom |  | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 5; `ORC-YFAK27MANA.76e24e` |  |
-| Al4Ca |  | -19.208 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 2; `ORC-2KOSDBV2KV.80c689` |  |
+| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -19.248 kJ/mol-atom |  | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 5; `ORC-YFAK27MANA.68eab3` |  |
+| Al4Ca |  | -19.208 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 2; `ORC-2KOSDBV2KV.7a7202` |  |
 | Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -18.7 kJ/mol-atom ± 0.3 | 1038 | experimental | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005; _cites ref. 31_ | Table V, p. 9, row 8; `ORC-6QKP4VARKE` |  |
 | Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -18.7 kJ/mol-atom ± 0.3 | 298.15 | experimental | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [1] Ozturk 2005; _cites Notin 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906001-0) | Table IV, p. 5, row 8; `ORC-PNDWNRMG4M.781315` |  |
-| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -17.27 kJ/mol-atom | 298.15 | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005 | Table V, p. 9, row 11; `ORC-NEVTWCUSSA.579ca6` |  |
-| AlCa | [AlCa](https://data.orchid-project.org/compounds/AlCa.html) | -22.8 kJ/mol-atom | 800 | model |  | -25.348 (oqmd-1782653) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.83d39e` |  |
+| Al4Ca | [Al4Ca](https://data.orchid-project.org/compounds/Al4Ca.html) | -17.27 kJ/mol-atom | 298.15 | model | -18.794 (mp-aaaaacph) | -18.472 (oqmd-2168879) | [2] ISLAM 2005 | Table V, p. 9, row 11; `ORC-NEVTWCUSSA.fddbb7` |  |
+| AlCa | [AlCa](https://data.orchid-project.org/compounds/AlCa.html) | -22.8 kJ/mol-atom | 800 | model |  | -25.348 (oqmd-1782653) | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.709101` |  |
 | Al₄Ca |  | -219.5 kJ/mol (basis unstated) ± 20 | 298.15 | experimental |  |  | [4] Anglezio 1994; _cites ref. 59Koc_ | Table II, p. 8, row 2; `ORC-LXRU5OQKZV.15fe71` |  |
 | Al₄Ca |  | -209 kJ/mol (basis unstated) ± 30 | 298.15 | experimental |  |  | [4] Anglezio 1994; _cites ref. 59Koc_ | Table II, p. 8, row 1; `ORC-EJFC52C5XG.dc96fc` |  |
 | Al₄Ca |  | -100.9 kJ/mol (basis unstated) ± 1.9 | 298.15 | experimental |  |  | [4] Anglezio 1994; _cites ref. 81Vel_ | Table II, p. 8, row 9; `ORC-5XLNAMXD2F.b40b90` |  |
-| Al₄Ca |  | -100.509 kJ/mol (basis unstated) | 800 | model |  |  | [4] Anglezio 1994 | Table II, p. 8, row 8; `ORC-VFOS3PDKWJ.035384` |  |
+| Al₄Ca |  | -100.509 kJ/mol (basis unstated) | 800 | model |  |  | [4] Anglezio 1994 | Table II, p. 8, row 8; `ORC-VFOS3PDKWJ.87f58f` |  |
 | Al₄Ca |  | -97 kJ/mol (basis unstated) ± 16.5 | 800 | experimental |  |  | [4] Anglezio 1994; _cites ref. 82Not2_ | Table II, p. 8, row 6; `ORC-JJXT5PKAWV.05737a` |  |
-| Al₄Ca |  | -93.5 kJ/mol (basis unstated) |  | model |  |  | [4] Anglezio 1994; _cites ref. 88Itk_ | Table II, p. 8, row 10; `ORC-QATZUPXM73.904686` |  |
+| Al₄Ca |  | -93.5 kJ/mol (basis unstated) |  | model |  |  | [4] Anglezio 1994; _cites ref. 88Itk_ | Table II, p. 8, row 10; `ORC-QATZUPXM73.d02267` |  |
 | Al₄Ca |  | -93.5 kJ/mol (basis unstated) ± 1.25 | 953 | experimental |  |  | [4] Anglezio 1994; _cites ref. 82Not1_ | Table II, p. 8, row 5; `ORC-TSGCRXNQPF.382a6d` |  |
-| C15-Al2Al |  | 14.653 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 25; `ORC-3QIK7OVINP.90029a` |  |
-| C15-Al2Al |  | 15.391 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 23; `ORC-4AIGKIGSRZ.f2f361` |  |
-| C15-Al2Al |  | 15.391 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 26; `ORC-56LEO63NHI.173bf6` |  |
-| C15-Al2Al |  | 15.57 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 24; `ORC-ZKD74CCMXO.fb87dd` |  |
-| C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -41.732 kJ/mol-atom |  | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Itkin 1988_ [doi](https://doi.org/10.1007/bf02883160) | Table IV, p. 5, row 15; `ORC-KZBC6CU7AU.9f5935` |  |
-| C15-Al2Ca |  | -36.604 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 11; `ORC-BIBOWE6FPC.9d438f` |  |
-| C15-Al2Ca |  | -36.272 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 13; `ORC-AJBLYDVVJ7.a01f20` |  |
+| C15-Al2Al |  | 14.653 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 25; `ORC-3QIK7OVINP.5cbc2b` |  |
+| C15-Al2Al |  | 15.391 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 23; `ORC-4AIGKIGSRZ.9bb600` |  |
+| C15-Al2Al |  | 15.391 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 26; `ORC-56LEO63NHI.171614` |  |
+| C15-Al2Al |  | 15.57 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 24; `ORC-ZKD74CCMXO.b7dc08` |  |
+| C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -41.732 kJ/mol-atom |  | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Itkin 1988_ [doi](https://doi.org/10.1007/bf02883160) | Table IV, p. 5, row 15; `ORC-KZBC6CU7AU.779f11` |  |
+| C15-Al2Ca |  | -36.604 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 11; `ORC-BIBOWE6FPC.de0eb3` |  |
+| C15-Al2Ca |  | -36.272 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 13; `ORC-AJBLYDVVJ7.5383f1` |  |
 | C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -34.3 kJ/mol-atom ± 3.5 | 298.15 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Notin 1982_ [doi](https://doi.org/10.1016/0364-5916%2882%2990015-3) | Table IV, p. 5, row 21; `ORC-6WOBDFQDT6.aa92cb` |  |
-| C15-Al2Ca |  | -34.018 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 14; `ORC-WAZ6UJADGF.8da616` |  |
+| C15-Al2Ca |  | -34.018 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 14; `ORC-WAZ6UJADGF.ae8b36` |  |
 | C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -33.4 kJ/mol-atom ± 0.6 | 298.15 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Notin 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906001-0) | Table IV, p. 5, row 20; `ORC-7WTP4LTZGH.dc5f91` |  |
-| C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -32.185 kJ/mol-atom |  | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 16; `ORC-DJCUAWX7H7.cca9eb` |  |
-| C15-Al2Ca |  | -32.136 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 12; `ORC-RRTXNAEBFG.4b59a8` |  |
-| C15-Al2Ca |  | -32.048 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 18; `ORC-HH5P332BD5.027576` |  |
+| C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -32.185 kJ/mol-atom |  | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Ozturk 2002_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901713-3) | Table IV, p. 5, row 16; `ORC-DJCUAWX7H7.6d3e33` |  |
+| C15-Al2Ca |  | -32.136 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 12; `ORC-RRTXNAEBFG.cfaff7` |  |
+| C15-Al2Ca |  | -32.048 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 18; `ORC-HH5P332BD5.42f0ff` |  |
 | C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -31.3 kJ/mol-atom ± 0.5 | 298.15 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Veleckis 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990098-9) | Table IV, p. 5, row 22; `ORC-FHBP4YQMQO.3fd5f4` |  |
-| C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.7 kJ/mol-atom |  | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 17; `ORC-GBNRGRM26L.98ea11` |  |
+| C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.7 kJ/mol-atom |  | model | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 17; `ORC-GBNRGRM26L.631922` |  |
 | C15-Al2Ca | [Al2Ca](https://data.orchid-project.org/compounds/Al2Ca.html) | -29.4 kJ/mol-atom ± 0.9 | 298.15 | experimental | -32.104 (mp-aaaaadom) | -32.307 (oqmd-5774) | [1] Ozturk 2005; _cites Kevorkov 2001_ | Table IV, p. 5, row 19; `ORC-TCPC77DHKK.452f64` |  |
-| C15-Ca2Al |  | 43.208 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 28; `ORC-SGGMA66RLQ.98325d` |  |
-| C15-Ca2Al |  | 43.38 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 29; `ORC-H3W2VXUOCC.dc7e94` |  |
-| C15-Ca2Al |  | 46.508 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 30; `ORC-CUGQ3IS253.0c760d` |  |
-| C15-Ca2Al |  | 46.508 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 27; `ORC-LDRKSJQLLM.0b304d` |  |
+| C15-Ca2Al |  | 43.208 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 28; `ORC-SGGMA66RLQ.30e09f` |  |
+| C15-Ca2Al |  | 43.38 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 29; `ORC-H3W2VXUOCC.9958c4` |  |
+| C15-Ca2Al |  | 46.508 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 30; `ORC-CUGQ3IS253.5bd195` |  |
+| C15-Ca2Al |  | 46.508 kJ/mol-atom | 0 | DFT |  |  | [1] Ozturk 2005 | Table IV, p. 5, row 27; `ORC-LDRKSJQLLM.dffcce` |  |
 
 ## Other properties
 
@@ -295,37 +295,37 @@ Table: Formation, Al–Ca system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -22.95 J/mol (basis unstated)/K |  | Al₄Ca | model | [4] Anglezio 1994; _cites ref. 88Itk_ | Table II, p. 8, row 10; `ORC-QATZUPXM73.5ce1bb` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.63 J/mol-atom/K | 298.15 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005 | Table V, p. 9, row 16; `ORC-V5VZIMYFHZ.93093d` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.38 J/mol-atom/K | 298.15 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005 | Table V, p. 9, row 6; `ORC-SNUCDIATXV.393dfc` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.3 J/mol-atom/K | 298.15 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005 | Table V, p. 9, row 14; `ORC-3VEUOFIRK3.9cfe81` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.24 J/mol-atom/K | 298.15 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005 | Table V, p. 9, row 11; `ORC-NEVTWCUSSA.d23112` |  |
+| Entropy of formation; _printed: ΔSf_ | -22.95 J/mol (basis unstated)/K |  | Al₄Ca | model | [4] Anglezio 1994; _cites ref. 88Itk_ | Table II, p. 8, row 10; `ORC-QATZUPXM73.36a031` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.63 J/mol-atom/K | 298.15 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005 | Table V, p. 9, row 16; `ORC-V5VZIMYFHZ.ad5b98` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.38 J/mol-atom/K | 298.15 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005 | Table V, p. 9, row 6; `ORC-SNUCDIATXV.425bf3` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.3 J/mol-atom/K | 298.15 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005 | Table V, p. 9, row 14; `ORC-3VEUOFIRK3.c95397` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.24 J/mol-atom/K | 298.15 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005 | Table V, p. 9, row 11; `ORC-NEVTWCUSSA.94f5a5` |  |
 | Entropy of formation; _printed: ΔSf_ | -21.45 J/mol (basis unstated)/K ± 3.9 | 298.15 | Al₄Ca | experimental | [4] Anglezio 1994; _cites ref. 81Vel_ | Table II, p. 8, row 9; `ORC-5XLNAMXD2F.01a6fa` |  |
 | Entropy of formation; _printed: ΔfS_ | -5.67 J/mol-atom/K ± 0.93 | 788 | Al2Ca; _alloy: Ca 0.333333_ | experimental | [2] ISLAM 2005; _cites ref. 34_ | Table V, p. 9, row 1; `ORC-4VF2YU5IU5.8d55f3` |  |
 | Entropy of formation; _printed: ΔfS_ | -4.29 J/mol-atom/K ± 0.78 | 788 | Al4Ca; _alloy: Ca 0.2_ | experimental | [2] ISLAM 2005; _cites ref. 34_ | Table V, p. 9, row 7; `ORC-V6C7CC5AWB.7a2efc` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.15 J/mol-atom/K | 800 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.931e1e` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.15 J/mol-atom/K | 800 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.0f849f` |  |
 | Entropy of formation; _printed: ΔfS_ | -6.1 J/mol-atom/K ± 1.1 | 800 | Al2Ca; _alloy: Ca 0.333333_ | experimental | [2] ISLAM 2005; _cites ref. 35_ | Table V, p. 9, row 3; `ORC-EVWHCHSGOM.38c47c` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.02 J/mol-atom/K | 800 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 5; `ORC-UW6X4DZ2U2.59a10c` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.47 J/mol-atom/K | 800 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 13; `ORC-Z2ONGEH2AN.7e02da` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.49 J/mol-atom/K | 800 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 10; `ORC-PM3XOMMOPJ.660d83` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.02 J/mol-atom/K | 800 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 5; `ORC-UW6X4DZ2U2.bfda81` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.47 J/mol-atom/K | 800 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 13; `ORC-Z2ONGEH2AN.128dbe` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.49 J/mol-atom/K | 800 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 10; `ORC-PM3XOMMOPJ.956e19` |  |
 | Entropy of formation; _printed: ΔfS_ | -1.1 J/mol-atom/K ± 0.5 | 800 | Al4Ca; _alloy: Ca 0.2_ | experimental | [2] ISLAM 2005; _cites ref. 35_ | Table V, p. 9, row 9; `ORC-XCFMJUUOJ7.6424d8` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.15 J/mol-atom/K | 800 | AlCa; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.691b75` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.15 J/mol-atom/K | 800 | AlCa; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.350629` |  |
 | Entropy of formation; _printed: ΔSf_ | -5.5 J/mol (basis unstated)/K ± 2.5 | 800 | Al₄Ca | experimental | [4] Anglezio 1994; _cites ref. 82Not2_ | Table II, p. 8, row 6; `ORC-JJXT5PKAWV.4f9b80` |  |
-| Entropy of formation; _printed: ΔSf_ | -23.85 J/mol (basis unstated)/K | 800 | Al₄Ca | model | [4] Anglezio 1994 | Table II, p. 8, row 8; `ORC-VFOS3PDKWJ.66514f` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -24.38 kJ/mol-atom | 298.15 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005 | Table V, p. 9, row 16; `ORC-V5VZIMYFHZ.805243` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -27.7 kJ/mol-atom | 298.15 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005 | Table V, p. 9, row 6; `ORC-SNUCDIATXV.f49167` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -14.94 kJ/mol-atom | 298.15 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005 | Table V, p. 9, row 14; `ORC-3VEUOFIRK3.7d7ae4` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -16.6 kJ/mol-atom | 298.15 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005 | Table V, p. 9, row 11; `ORC-NEVTWCUSSA.f9c2a1` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -21.1 kJ/mol-atom | 800 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.77d7df` |  |
+| Entropy of formation; _printed: ΔSf_ | -23.85 J/mol (basis unstated)/K | 800 | Al₄Ca | model | [4] Anglezio 1994 | Table II, p. 8, row 8; `ORC-VFOS3PDKWJ.d8b595` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -24.38 kJ/mol-atom | 298.15 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005 | Table V, p. 9, row 16; `ORC-V5VZIMYFHZ.64e9c7` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -27.7 kJ/mol-atom | 298.15 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005 | Table V, p. 9, row 6; `ORC-SNUCDIATXV.5a64f5` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -14.94 kJ/mol-atom | 298.15 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005 | Table V, p. 9, row 14; `ORC-3VEUOFIRK3.952b6f` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -16.6 kJ/mol-atom | 298.15 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005 | Table V, p. 9, row 11; `ORC-NEVTWCUSSA.6a5dd8` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -21.1 kJ/mol-atom | 800 | Al14Ca13; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.2caeff` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -28.3 kJ/mol-atom ± 0.3 | 800 | Al2Ca; _alloy: Ca 0.333333_ | experimental | [2] ISLAM 2005; _cites ref. 35_ | Table V, p. 9, row 3; `ORC-EVWHCHSGOM.4cae7b` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -25.7 kJ/mol-atom | 800 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 5; `ORC-UW6X4DZ2U2.86034d` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.6 kJ/mol-atom | 800 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 13; `ORC-Z2ONGEH2AN.48996e` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -16.6 kJ/mol-atom | 800 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 10; `ORC-PM3XOMMOPJ.3a1096` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -25.7 kJ/mol-atom | 800 | Al2Ca; _alloy: Ca 0.333333_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 5; `ORC-UW6X4DZ2U2.bcda3b` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.6 kJ/mol-atom | 800 | Al3Ca8; _alloy: Ca 0.727273_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 13; `ORC-Z2ONGEH2AN.3277c9` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -16.6 kJ/mol-atom | 800 | Al4Ca; _alloy: Ca 0.2_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 10; `ORC-PM3XOMMOPJ.de4184` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -17.8 kJ/mol-atom ± 0.14 | 800 | Al4Ca; _alloy: Ca 0.2_ | experimental | [2] ISLAM 2005; _cites ref. 35_ | Table V, p. 9, row 9; `ORC-XCFMJUUOJ7.a0179c` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -21.1 kJ/mol-atom | 800 | AlCa; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.8646cd` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -21.1 kJ/mol-atom | 800 | AlCa; _alloy: Ca 0.481481_ | model | [2] ISLAM 2005; _cites ref. 26_ | Table V, p. 9, row 15; `ORC-7RIDVI66SQ.dc79bc` |  |
 | Gibbs energy of formation; _printed: ΔGf_ | -0.089 kJ/mol (basis unstated) ± 7.000e-4 | 800 | Al₄Ca | experimental | [4] Anglezio 1994; _cites ref. 82Not2_ | Table II, p. 8, row 6; `ORC-JJXT5PKAWV.028d3b` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -81.43 kJ/mol (basis unstated) | 800 | Al₄Ca | model | [4] Anglezio 1994 | Table II, p. 8, row 8; `ORC-VFOS3PDKWJ.8e1642` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -89 kJ/mol (basis unstated) | 823 | Al₄Ca | experimental | [4] Anglezio 1994; _cites ref. 77Pre_ | Table II, p. 8, row 3; `ORC-V53CSJSTJG.9b1d99` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -81.43 kJ/mol (basis unstated) | 800 | Al₄Ca | model | [4] Anglezio 1994 | Table II, p. 8, row 8; `ORC-VFOS3PDKWJ.4ec8d6` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -89 kJ/mol (basis unstated) | 823 | Al₄Ca | experimental | [4] Anglezio 1994; _cites ref. 77Pre_ | Table II, p. 8, row 3; `ORC-V53CSJSTJG.157813` |  |
 
 ### Crystal structure (78)
 
@@ -423,10 +423,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -436,42 +436,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

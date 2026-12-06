@@ -130,16 +130,16 @@ Table: Enthalpies of formation, Mg–Y system (10)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Y5Mg24 | [Mg24Y5](https://data.orchid-project.org/compounds/Mg24Y5.html) | -7.8 kJ/mol-atom |  | model | -5.219 (mp-aaaaacym) | -5.806 (oqmd-19035) | [1] Fabrichnaya 2003 | Table 4, p. 5, row 14; `ORC-BWIEZGMPTQ.9971d6` |  |
-| Y5Mg24 | [Mg24Y5](https://data.orchid-project.org/compounds/Mg24Y5.html) | -7.53 kJ/mol-atom | 298.15 | experimental | -5.219 (mp-aaaaacym) | -5.806 (oqmd-19035) | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 12; `ORC-EX4LZX3VS4.3747c8` |  |
-| Y5Mg24 | [Mg24Y5](https://data.orchid-project.org/compounds/Mg24Y5.html) | -6.1 kJ/mol-atom | 298.15 | experimental | -5.219 (mp-aaaaacym) | -5.806 (oqmd-19035) | [1] Fabrichnaya 2003; _cites Pyagai 1990_ | Table 4, p. 5, row 13; `ORC-QHJH57VUHP.eeea42` |  |
-| YMg | [MgY](https://data.orchid-project.org/compounds/MgY.html) | -30.3 kJ/mol-atom | 298.15 | experimental | -10.689 (mp-aaaaaaxr) | -10.582 (oqmd-1221128) | [1] Fabrichnaya 2003; _cites Pyagai 1990_ | Table 4, p. 5, row 2; `ORC-762YX4YIBD.b779ea` |  |
-| YMg | [MgY](https://data.orchid-project.org/compounds/MgY.html) | -15.6 kJ/mol-atom |  | model | -10.689 (mp-aaaaaaxr) | -10.582 (oqmd-1221128) | [1] Fabrichnaya 2003 | Table 4, p. 5, row 3; `ORC-IQTZO7QPAN.879992` |  |
-| YMg | [MgY](https://data.orchid-project.org/compounds/MgY.html) | -12.6 kJ/mol-atom | 298.15 | experimental | -10.689 (mp-aaaaaaxr) | -10.582 (oqmd-1221128) | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 1; `ORC-CYC6AI774I.f54d0e` |  |
-| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -17.7 kJ/mol-atom | 298.15 | experimental | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003; _cites Bonhomme 1996_ [doi](https://doi.org/10.1016/0925-8388%2895%2901927-8) | Table 4, p. 5, row 8; `ORC-EVNB6AMIKZ.d885a5` |  |
-| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -14.2 kJ/mol-atom | 298.15 | experimental | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 6; `ORC-PLOIOQHK2J.659425` |  |
-| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -12.6 kJ/mol-atom |  | model | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003 | Table 4, p. 5, row 9; `ORC-GJVA6VEZ7Y.51933b` |  |
-| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -12 kJ/mol-atom | 298.15 | experimental | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003; _cites Pyagai 1990_ | Table 4, p. 5, row 7; `ORC-M3YG53Y6TM.465459` |  |
+| Y5Mg24 | [Mg24Y5](https://data.orchid-project.org/compounds/Mg24Y5.html) | -7.8 kJ/mol-atom |  | model | -5.219 (mp-aaaaacym) | -5.806 (oqmd-19035) | [1] Fabrichnaya 2003 | Table 4, p. 5, row 14; `ORC-BWIEZGMPTQ.1fd9a4` |  |
+| Y5Mg24 | [Mg24Y5](https://data.orchid-project.org/compounds/Mg24Y5.html) | -7.53 kJ/mol-atom | 298.15 | experimental | -5.219 (mp-aaaaacym) | -5.806 (oqmd-19035) | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 12; `ORC-EX4LZX3VS4.c0322f` |  |
+| Y5Mg24 | [Mg24Y5](https://data.orchid-project.org/compounds/Mg24Y5.html) | -6.1 kJ/mol-atom | 298.15 | experimental | -5.219 (mp-aaaaacym) | -5.806 (oqmd-19035) | [1] Fabrichnaya 2003; _cites Pyagai 1990_ | Table 4, p. 5, row 13; `ORC-QHJH57VUHP.6367c0` |  |
+| YMg | [MgY](https://data.orchid-project.org/compounds/MgY.html) | -30.3 kJ/mol-atom | 298.15 | experimental | -10.689 (mp-aaaaaaxr) | -10.582 (oqmd-1221128) | [1] Fabrichnaya 2003; _cites Pyagai 1990_ | Table 4, p. 5, row 2; `ORC-762YX4YIBD.4d50ed` |  |
+| YMg | [MgY](https://data.orchid-project.org/compounds/MgY.html) | -15.6 kJ/mol-atom |  | model | -10.689 (mp-aaaaaaxr) | -10.582 (oqmd-1221128) | [1] Fabrichnaya 2003 | Table 4, p. 5, row 3; `ORC-IQTZO7QPAN.b1d83b` |  |
+| YMg | [MgY](https://data.orchid-project.org/compounds/MgY.html) | -12.6 kJ/mol-atom | 298.15 | experimental | -10.689 (mp-aaaaaaxr) | -10.582 (oqmd-1221128) | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 1; `ORC-CYC6AI774I.6e1e17` |  |
+| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -17.7 kJ/mol-atom | 298.15 | experimental | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003; _cites Bonhomme 1996_ [doi](https://doi.org/10.1016/0925-8388%2895%2901927-8) | Table 4, p. 5, row 8; `ORC-EVNB6AMIKZ.9211eb` |  |
+| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -14.2 kJ/mol-atom | 298.15 | experimental | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 6; `ORC-PLOIOQHK2J.b1e1e1` |  |
+| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -12.6 kJ/mol-atom |  | model | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003 | Table 4, p. 5, row 9; `ORC-GJVA6VEZ7Y.58297e` |  |
+| YMg2 | [Mg2Y](https://data.orchid-project.org/compounds/Mg2Y.html) | -12 kJ/mol-atom | 298.15 | experimental | -8.564 (mp-aaacppey) | -9.233 (oqmd-35188) | [1] Fabrichnaya 2003; _cites Pyagai 1990_ | Table 4, p. 5, row 7; `ORC-M3YG53Y6TM.22b31d` |  |
 
 ## Other properties
 
@@ -149,12 +149,12 @@ Table: Activity / EMF / Gibbs energy, Mg–Y system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG_ | -7.95 kJ/mol-at |  | Y5Mg24; _alloy: Y 0.172414_ | experimental | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 15; `ORC-2WRUTRLW2O.f40eae` |  |
-| Gibbs energy; _printed: ΔG_ | -7.46 kJ/mol-at |  | Y5Mg24; _alloy: Y 0.172414_ | model | [1] Fabrichnaya 2003 | Table 4, p. 5, row 16; `ORC-KMGXL36EA4.fab39d` |  |
-| Gibbs energy; _printed: ΔG_ | -12.14 kJ/mol-at |  | YMg; _alloy: Y 0.5_ | experimental | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 4; `ORC-6HIXC6PWA5.f205f2` |  |
-| Gibbs energy; _printed: ΔG_ | -14.47 kJ/mol-at |  | YMg; _alloy: Y 0.5_ | model | [1] Fabrichnaya 2003 | Table 4, p. 5, row 5; `ORC-LCFKVBZ2SD.5c3fad` |  |
-| Gibbs energy; _printed: ΔG_ | -11.94 kJ/mol-at |  | YMg2; _alloy: Y 0.333333_ | model | [1] Fabrichnaya 2003 | Table 4, p. 5, row 11; `ORC-EVOGAAUOAQ.e002d7` |  |
-| Gibbs energy; _printed: ΔG_ | -12.56 kJ/mol-at |  | YMg2; _alloy: Y 0.333333_ | experimental | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 10; `ORC-GI7FCQSOQ6.4697ae` |  |
+| Gibbs energy; _printed: ΔG_ | -7.95 kJ/mol-at |  | Y5Mg24; _alloy: Y 0.172414_ | experimental | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 15; `ORC-2WRUTRLW2O.3a0442` |  |
+| Gibbs energy; _printed: ΔG_ | -7.46 kJ/mol-at |  | Y5Mg24; _alloy: Y 0.172414_ | model | [1] Fabrichnaya 2003 | Table 4, p. 5, row 16; `ORC-KMGXL36EA4.4ab648` |  |
+| Gibbs energy; _printed: ΔG_ | -12.14 kJ/mol-at |  | YMg; _alloy: Y 0.5_ | experimental | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 4; `ORC-6HIXC6PWA5.612c3e` |  |
+| Gibbs energy; _printed: ΔG_ | -14.47 kJ/mol-at |  | YMg; _alloy: Y 0.5_ | model | [1] Fabrichnaya 2003 | Table 4, p. 5, row 5; `ORC-LCFKVBZ2SD.9c91cf` |  |
+| Gibbs energy; _printed: ΔG_ | -11.94 kJ/mol-at |  | YMg2; _alloy: Y 0.333333_ | model | [1] Fabrichnaya 2003 | Table 4, p. 5, row 11; `ORC-EVOGAAUOAQ.7baef4` |  |
+| Gibbs energy; _printed: ΔG_ | -12.56 kJ/mol-at |  | YMg2; _alloy: Y 0.333333_ | experimental | [1] Fabrichnaya 2003; _cites Smith 1965_ | Table 4, p. 5, row 10; `ORC-GI7FCQSOQ6.172460` |  |
 
 ### Crystal structure (12)
 
@@ -187,10 +187,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -200,42 +200,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

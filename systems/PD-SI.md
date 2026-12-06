@@ -163,42 +163,42 @@ Table: Enthalpies of formation, Pd–Si system (36)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd-dia |  | 109.6 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 1; `ORC-ECXGBCPIZB.3b4b1b` |  |
-| Pd-dia |  | 109.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 1; `ORC-ECXGBCPIZB.67b285` |  |
-| Pd2Pd-γ |  | 186.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 18; `ORC-MK5LVEJWFB.b3d751` |  |
-| Pd2Pd-γ |  | 186.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 18; `ORC-MK5LVEJWFB.dc0498` |  |
-| Pd2Si-γ |  | -65.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 19; `ORC-2RLQY4V5DI.b764f4` |  |
-| Pd2Si-γ |  | -65.1 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 19; `ORC-2RLQY4V5DI.db54c7` |  |
-| Pd2Si-γ |  | -64.2 kJ/mol (basis unstated) |  | model |  |  | [2] Zhou 2016; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table I, p. 3, row 20; `ORC-VVPRJM6GMO.e9ef86` |  |
-| Pd3Pd-β |  | 44.5 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 12; `ORC-ZXEWLHRFJE.049d47` |  |
-| Pd3Pd-β |  | 44.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 12; `ORC-ZXEWLHRFJE.124c13` |  |
-| Pd3Si-β |  | -57.9 kJ/mol (basis unstated) |  | model |  |  | [2] Zhou 2016; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table I, p. 3, row 14; `ORC-ZS6QHEAMRL.012434` |  |
-| Pd3Si-β |  | -57.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 13; `ORC-DZZEZSNOQ4.1827be` |  |
-| Pd3Si-β |  | -57.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 13; `ORC-DZZEZSNOQ4.8078a5` |  |
-| Pd5Pd-μ |  | 48.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 2; `ORC-2JE3KT5AVL.c43702` |  |
-| Pd5Pd-μ |  | 48.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 2; `ORC-2JE3KT5AVL.d2d24d` |  |
-| Pd5Si-μ |  | -40.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 3; `ORC-DOWXWJJ7EG.55cebe` |  |
-| Pd5Si-μ |  | -40.5 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 3; `ORC-DOWXWJJ7EG.ce7838` |  |
-| Pd9Pd2-α |  | 24.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 7; `ORC-6BC3MSZH62.bf12fe` |  |
-| Pd9Pd2-α |  | 24.5 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 7; `ORC-6BC3MSZH62.faddc8` |  |
-| Pd9Si2-α |  | -42.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 8; `ORC-7ODOD3647J.49b4e5` |  |
-| Pd9Si2-α |  | -42.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 8; `ORC-7ODOD3647J.9388b8` |  |
-| PdPd-δ |  | 34.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 24; `ORC-NGDNRRB32E.16db56` |  |
-| PdPd-δ |  | 34.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 24; `ORC-NGDNRRB32E.71d4cf` |  |
-| PdSi-δ |  | -50.18 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 25; `ORC-DE4VEOBS56.59d955` |  |
-| PdSi-δ |  | -50.18 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 25; `ORC-DE4VEOBS56.e815bd` |  |
-| Si2Pd-γ |  | 169.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 22; `ORC-FWYYWUDL3T.24e9a0` |  |
-| Si2Pd-γ |  | 169.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 22; `ORC-FWYYWUDL3T.930af6` |  |
-| Si3Pd-β |  | 10.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 16; `ORC-36RHXJX5OE.0a00b6` |  |
-| Si3Pd-β |  | 10.6 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 16; `ORC-36RHXJX5OE.1cdaee` |  |
-| Si5Pd-μ |  | 43.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 5; `ORC-ACVP7XIWC6.5e1efc` |  |
-| Si5Pd-μ |  | 43.2 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 5; `ORC-ACVP7XIWC6.ed7bc4` |  |
-| Si9Pd2-α |  | 36.6 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 10; `ORC-M3EZSRVR73.0c0e91` |  |
-| Si9Pd2-α |  | 36.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 10; `ORC-M3EZSRVR73.77fd20` |  |
-| SiPd-δ |  | 43.17 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 27; `ORC-WGCW3MWLH2.0d7cf6` |  |
-| SiPd-δ |  | 43.17 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 27; `ORC-WGCW3MWLH2.2b25c1` |  |
-| SiSi-δ |  | 66.39 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 28; `ORC-H5SSXXWRSD.401b12` |  |
-| SiSi-δ |  | 66.39 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 28; `ORC-H5SSXXWRSD.5942dc` |  |
+| Pd-dia |  | 109.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 1; `ORC-ECXGBCPIZB.01f976` |  |
+| Pd-dia |  | 109.6 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 1; `ORC-ECXGBCPIZB.489ce5` |  |
+| Pd2Pd-γ |  | 186.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 18; `ORC-MK5LVEJWFB.7b6975` |  |
+| Pd2Pd-γ |  | 186.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 18; `ORC-MK5LVEJWFB.d9a98c` |  |
+| Pd2Si-γ |  | -65.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 19; `ORC-2RLQY4V5DI.630748` |  |
+| Pd2Si-γ |  | -65.1 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 19; `ORC-2RLQY4V5DI.c137f7` |  |
+| Pd2Si-γ |  | -64.2 kJ/mol (basis unstated) |  | model |  |  | [2] Zhou 2016; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table I, p. 3, row 20; `ORC-VVPRJM6GMO.292f37` |  |
+| Pd3Pd-β |  | 44.5 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 12; `ORC-ZXEWLHRFJE.0adf37` |  |
+| Pd3Pd-β |  | 44.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 12; `ORC-ZXEWLHRFJE.dad621` |  |
+| Pd3Si-β |  | -57.9 kJ/mol (basis unstated) |  | model |  |  | [2] Zhou 2016; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table I, p. 3, row 14; `ORC-ZS6QHEAMRL.7aec48` |  |
+| Pd3Si-β |  | -57.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 13; `ORC-DZZEZSNOQ4.4bbd6e` |  |
+| Pd3Si-β |  | -57.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 13; `ORC-DZZEZSNOQ4.96173a` |  |
+| Pd5Pd-μ |  | 48.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 2; `ORC-2JE3KT5AVL.9471d0` |  |
+| Pd5Pd-μ |  | 48.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 2; `ORC-2JE3KT5AVL.a16b7f` |  |
+| Pd5Si-μ |  | -40.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 3; `ORC-DOWXWJJ7EG.8ba8d3` |  |
+| Pd5Si-μ |  | -40.5 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 3; `ORC-DOWXWJJ7EG.95fe3b` |  |
+| Pd9Pd2-α |  | 24.5 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 7; `ORC-6BC3MSZH62.4f3e54` |  |
+| Pd9Pd2-α |  | 24.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 7; `ORC-6BC3MSZH62.ae9805` |  |
+| Pd9Si2-α |  | -42.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 8; `ORC-7ODOD3647J.48c9c6` |  |
+| Pd9Si2-α |  | -42.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 8; `ORC-7ODOD3647J.b8ab96` |  |
+| PdPd-δ |  | 34.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 24; `ORC-NGDNRRB32E.a2cf08` |  |
+| PdPd-δ |  | 34.7 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 24; `ORC-NGDNRRB32E.f6130a` |  |
+| PdSi-δ |  | -50.18 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 25; `ORC-DE4VEOBS56.992e7a` |  |
+| PdSi-δ |  | -50.18 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 25; `ORC-DE4VEOBS56.b97827` |  |
+| Si2Pd-γ |  | 169.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 22; `ORC-FWYYWUDL3T.5a25d2` |  |
+| Si2Pd-γ |  | 169.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 22; `ORC-FWYYWUDL3T.66d05e` |  |
+| Si3Pd-β |  | 10.6 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 16; `ORC-36RHXJX5OE.794472` |  |
+| Si3Pd-β |  | 10.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 16; `ORC-36RHXJX5OE.882cdd` |  |
+| Si5Pd-μ |  | 43.2 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 5; `ORC-ACVP7XIWC6.0e2f12` |  |
+| Si5Pd-μ |  | 43.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 5; `ORC-ACVP7XIWC6.7317da` |  |
+| Si9Pd2-α |  | 36.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 10; `ORC-M3EZSRVR73.498d5a` |  |
+| Si9Pd2-α |  | 36.6 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 10; `ORC-M3EZSRVR73.7eee18` |  |
+| SiPd-δ |  | 43.17 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 27; `ORC-WGCW3MWLH2.533d0f` |  |
+| SiPd-δ |  | 43.17 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 27; `ORC-WGCW3MWLH2.6d834d` |  |
+| SiSi-δ |  | 66.39 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 28; `ORC-H5SSXXWRSD.9ce84a` |  |
+| SiSi-δ |  | 66.39 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 28; `ORC-H5SSXXWRSD.bc4b55` |  |
 
 ## Other properties
 
@@ -236,10 +236,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -249,42 +249,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

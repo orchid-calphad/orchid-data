@@ -65,20 +65,20 @@ Table: Enthalpies of formation, Ca–O system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317.55 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 6; `ORC-FDK7VGPM2Z.234c60` |  |
-| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317.55 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 3; `ORC-YHMSI6IKE4.81e7a6` |  |
-| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317.3 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020 | Table 3, p. 17, row 1; `ORC-N6RZ52LOV5.b9b0c1` |  |
-| CaO(cr) |  | -317.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 5; `ORC-WIQAAOJS7J.6edd6d` |  |
-| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 2; `ORC-MOABLTWFHR.fd3a6b` |  |
+| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317.55 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 6; `ORC-FDK7VGPM2Z.82a82b` |  |
+| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317.55 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 3; `ORC-YHMSI6IKE4.a766eb` |  |
+| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317.3 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020 | Table 3, p. 17, row 1; `ORC-N6RZ52LOV5.a45ffb` |  |
+| CaO(cr) |  | -317.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 5; `ORC-WIQAAOJS7J.0746d9` |  |
+| CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317 kJ/mol-atom | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 2; `ORC-MOABLTWFHR.de1272` |  |
 | CaO(cr) | [CaO](https://data.orchid-project.org/compounds/CaO.html) | -317 kJ/mol-atom ± 0.75 | 298.15 | model | -318.981 (mp-aaaaadwf) | -308.324 (oqmd-1443085) | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 4; `ORC-XQRAM3624L` |  |
-| CaO(liq-am) |  | -300.45 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020 | Table 3, p. 17, row 7; `ORC-S7YOHYNZRJ.30327b` |  |
-| CaO(liq-am) |  | -282.8 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 8; `ORC-BWUGY4RCBI.19f6e9` |  |
-| CaO(liq-am) |  | -278.65 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 10; `ORC-2RQQARKD4D.a020f1` |  |
-| CaO(liq-am) |  | -277.8 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 9; `ORC-SAKKEEI5SE.2d0105` |  |
-| CaO2(cr) | [CaO2](https://data.orchid-project.org/compounds/CaO2.html) | -219.667 kJ/mol-atom | 298.15 | model | -212.9 (mp-aaabkddr) | -219.972 (oqmd-1367693) | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 13; `ORC-2XXL6EGLXQ.a44990` |  |
-| CaO2(cr) | [CaO2](https://data.orchid-project.org/compounds/CaO2.html) | -217.567 kJ/mol-atom | 298.15 | model | -212.9 (mp-aaabkddr) | -219.972 (oqmd-1367693) | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 12; `ORC-IOMQXHHZHX.39b429` |  |
-| CaO2(cr) |  | -216.033 kJ/mol-atom | 298.15 | DFT |  |  | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 14; `ORC-32IJWP2DCH.19497d` |  |
-| CaO2(cr) | [CaO2](https://data.orchid-project.org/compounds/CaO2.html) | -216.033 kJ/mol-atom | 298.15 | model | -212.9 (mp-aaabkddr) | -219.972 (oqmd-1367693) | [1] Deffrennes 2020 | Table 3, p. 17, row 11; `ORC-EONGZNVMF4.e5cd6e` |  |
+| CaO(liq-am) |  | -300.45 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020 | Table 3, p. 17, row 7; `ORC-S7YOHYNZRJ.3404ec` |  |
+| CaO(liq-am) |  | -282.8 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 8; `ORC-BWUGY4RCBI.edf50d` |  |
+| CaO(liq-am) |  | -278.65 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 10; `ORC-2RQQARKD4D.12071a` |  |
+| CaO(liq-am) |  | -277.8 kJ/mol-atom | 298.15 | model |  |  | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 9; `ORC-SAKKEEI5SE.9b0d14` |  |
+| CaO2(cr) | [CaO2](https://data.orchid-project.org/compounds/CaO2.html) | -219.667 kJ/mol-atom | 298.15 | model | -212.9 (mp-aaabkddr) | -219.972 (oqmd-1367693) | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 13; `ORC-2XXL6EGLXQ.c7b8d9` |  |
+| CaO2(cr) | [CaO2](https://data.orchid-project.org/compounds/CaO2.html) | -217.567 kJ/mol-atom | 298.15 | model | -212.9 (mp-aaabkddr) | -219.972 (oqmd-1367693) | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 12; `ORC-IOMQXHHZHX.ac781f` |  |
+| CaO2(cr) |  | -216.033 kJ/mol-atom | 298.15 | DFT |  |  | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 14; `ORC-32IJWP2DCH.f5081a` |  |
+| CaO2(cr) | [CaO2](https://data.orchid-project.org/compounds/CaO2.html) | -216.033 kJ/mol-atom | 298.15 | model | -212.9 (mp-aaabkddr) | -219.972 (oqmd-1367693) | [1] Deffrennes 2020 | Table 3, p. 17, row 11; `ORC-EONGZNVMF4.bb9300` |  |
 
 ## Other properties
 
@@ -121,32 +121,32 @@ Table: Heat capacity / entropy / enthalpy, Ca–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°_ | 19.105 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 6; `ORC-FDK7VGPM2Z.f0a714` |  |
-| Entropy; _printed: S°_ | 19.05 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 2; `ORC-MOABLTWFHR.008a14` |  |
-| Entropy; _printed: S°_ | 20.175 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 1; `ORC-N6RZ52LOV5.0e83c8` |  |
-| Entropy; _printed: S°_ | 20.175 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 5; `ORC-WIQAAOJS7J.0c35da` |  |
-| Entropy; _printed: S°_ | 18.875 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 3; `ORC-YHMSI6IKE4.596c0f` |  |
-| Entropy; _printed: S°_ | 31.16 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 10; `ORC-2RQQARKD4D.665e33` |  |
-| Entropy; _printed: S°_ | 29.345 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 8; `ORC-BWUGY4RCBI.61b23b` |  |
-| Entropy; _printed: S°_ | 20.175 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 7; `ORC-S7YOHYNZRJ.1c4369` |  |
-| Entropy; _printed: S°_ | 32.845 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 9; `ORC-SAKKEEI5SE.3f9ad1` |  |
-| Entropy; _printed: S°_ | 27.8933 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 13; `ORC-2XXL6EGLXQ.c1edf5` |  |
-| Entropy; _printed: S°_ | 19.8667 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 14; `ORC-32IJWP2DCH.ef3588` |  |
-| Entropy; _printed: S°_ | 19.8667 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 11; `ORC-EONGZNVMF4.0b9fce` |  |
-| Entropy; _printed: S°_ | 27.8933 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 12; `ORC-IOMQXHHZHX.057938` |  |
-| Heat capacity; _printed: Cp°_ | 21.06 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 6; `ORC-FDK7VGPM2Z.5cd21e` |  |
-| Heat capacity; _printed: Cp°_ | 21.025 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 2; `ORC-MOABLTWFHR.66cf49` |  |
-| Heat capacity; _printed: Cp°_ | 21.365 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 1; `ORC-N6RZ52LOV5.1da2a7` |  |
-| Heat capacity; _printed: Cp°_ | 21.365 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 5; `ORC-WIQAAOJS7J.2664ef` |  |
-| Heat capacity; _printed: Cp°_ | 21.01 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 3; `ORC-YHMSI6IKE4.236295` |  |
-| Heat capacity; _printed: Cp°_ | 21.06 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 10; `ORC-2RQQARKD4D.13f70e` |  |
-| Heat capacity; _printed: Cp°_ | 21.02 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 8; `ORC-BWUGY4RCBI.9258e5` |  |
-| Heat capacity; _printed: Cp°_ | 21.365 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 7; `ORC-S7YOHYNZRJ.e6a53b` |  |
-| Heat capacity; _printed: Cp°_ | 21.01 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 9; `ORC-SAKKEEI5SE.632f2b` |  |
-| Heat capacity; _printed: Cp°_ | 27.6133 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 13; `ORC-2XXL6EGLXQ.cf9c28` |  |
-| Heat capacity; _printed: Cp°_ | 20.5267 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 14; `ORC-32IJWP2DCH.821da6` |  |
-| Heat capacity; _printed: Cp°_ | 20.5433 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 11; `ORC-EONGZNVMF4.321b1e` |  |
-| Heat capacity; _printed: Cp°_ | 27.6133 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 12; `ORC-IOMQXHHZHX.013f5e` |  |
+| Entropy; _printed: S°_ | 19.105 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 6; `ORC-FDK7VGPM2Z.ba995d` |  |
+| Entropy; _printed: S°_ | 19.05 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 2; `ORC-MOABLTWFHR.3ba994` |  |
+| Entropy; _printed: S°_ | 20.175 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 1; `ORC-N6RZ52LOV5.61ba41` |  |
+| Entropy; _printed: S°_ | 20.175 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 5; `ORC-WIQAAOJS7J.9ae3a7` |  |
+| Entropy; _printed: S°_ | 18.875 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 3; `ORC-YHMSI6IKE4.f76b7a` |  |
+| Entropy; _printed: S°_ | 31.16 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 10; `ORC-2RQQARKD4D.c359b6` |  |
+| Entropy; _printed: S°_ | 29.345 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 8; `ORC-BWUGY4RCBI.6c3b7d` |  |
+| Entropy; _printed: S°_ | 20.175 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 7; `ORC-S7YOHYNZRJ.d73f0b` |  |
+| Entropy; _printed: S°_ | 32.845 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 9; `ORC-SAKKEEI5SE.8ac957` |  |
+| Entropy; _printed: S°_ | 27.8933 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 13; `ORC-2XXL6EGLXQ.d3683c` |  |
+| Entropy; _printed: S°_ | 19.8667 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 14; `ORC-32IJWP2DCH.1178c1` |  |
+| Entropy; _printed: S°_ | 19.8667 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 11; `ORC-EONGZNVMF4.bd11f1` |  |
+| Entropy; _printed: S°_ | 27.8933 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 12; `ORC-IOMQXHHZHX.75ecc3` |  |
+| Heat capacity; _printed: Cp°_ | 21.06 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 6; `ORC-FDK7VGPM2Z.a5575f` |  |
+| Heat capacity; _printed: Cp°_ | 21.025 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 2; `ORC-MOABLTWFHR.b208f9` |  |
+| Heat capacity; _printed: Cp°_ | 21.365 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 1; `ORC-N6RZ52LOV5.3e8ae6` |  |
+| Heat capacity; _printed: Cp°_ | 21.365 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 5; `ORC-WIQAAOJS7J.82900c` |  |
+| Heat capacity; _printed: Cp°_ | 21.01 J/mol-atom/K | 298.15 | CaO(cr); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 3; `ORC-YHMSI6IKE4.cc20a2` |  |
+| Heat capacity; _printed: Cp°_ | 21.06 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Chase 1998_ | Table 3, p. 17, row 10; `ORC-2RQQARKD4D.149a08` |  |
+| Heat capacity; _printed: Cp°_ | 21.02 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 8; `ORC-BWUGY4RCBI.e51895` |  |
+| Heat capacity; _printed: Cp°_ | 21.365 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 7; `ORC-S7YOHYNZRJ.ef9612` |  |
+| Heat capacity; _printed: Cp°_ | 21.01 J/mol-atom/K | 298.15 | CaO(liq-am); _alloy: O 0.5_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 9; `ORC-SAKKEEI5SE.ee0b51` |  |
+| Heat capacity; _printed: Cp°_ | 27.6133 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Lindberg 2009_ [doi](https://doi.org/10.1016/j.jct.2009.04.018) | Table 3, p. 17, row 13; `ORC-2XXL6EGLXQ.f8d279` |  |
+| Heat capacity; _printed: Cp°_ | 20.5267 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | DFT | [1] Deffrennes 2020; _cites Pisch_ | Table 3, p. 17, row 14; `ORC-32IJWP2DCH.00d4e2` |  |
+| Heat capacity; _printed: Cp°_ | 20.5433 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020 | Table 3, p. 17, row 11; `ORC-EONGZNVMF4.81284b` |  |
+| Heat capacity; _printed: Cp°_ | 27.6133 J/mol-atom/K | 298.15 | CaO2(cr); _alloy: O 0.666667_ | model | [1] Deffrennes 2020; _cites Liang 2018_ [doi](https://doi.org/10.1016/j.jeurceramsoc.2018.06.015) | Table 3, p. 17, row 12; `ORC-IOMQXHHZHX.2f4db6` |  |
 
 ## Sources
 
@@ -157,10 +157,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -170,42 +170,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

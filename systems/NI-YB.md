@@ -133,45 +133,45 @@ Table: Enthalpies of formation, Ni–Yb system (40)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -17 kJ/mol-atom ± 0.1 | 990 | experimental |  | -12.478 (oqmd-30879) | [1] Kardellass 2016; _cites Di 2002_ [doi](https://doi.org/10.1021/jp0142785) | Table 2, p. 5, row 5; `ORC-3NOZAMJ6QA.ec7216` |  |
-| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -14.8 kJ/mol-atom | 298.15 | experimental |  | -12.478 (oqmd-30879) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 4; `ORC-T6WAJSN2ID.b71772` |  |
+| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -14.8 kJ/mol-atom | 298.15 | experimental |  | -12.478 (oqmd-30879) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 4; `ORC-T6WAJSN2ID.ca6dd9` |  |
 | Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -13.9 kJ/mol-atom ± 0.3 | 298.15 | experimental |  | -12.478 (oqmd-30879) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 2; `ORC-QE7M3FV2JX.2483a3` |  |
-| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -13.15 kJ/mol-atom | 298.15 | model |  | -12.478 (oqmd-30879) | [1] Kardellass 2016 | Table 2, p. 5, row 3; `ORC-4KUVCAKG6H.7fd733` |  |
-| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -13.15 kJ/mol-atom | 298.15 | model |  | -12.478 (oqmd-30879) | [1] Kardellass 2016 | Table 4, p. 7, row 1; `ORC-PRBMETDZP5.66c793` |  |
-| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -12.7 kJ/mol-atom | 298.15 | model |  | -12.478 (oqmd-30879) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 1; `ORC-MO2BMAX3LJ.9aa63f` |  |
-| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -33.6 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 15; `ORC-HJU5LZ4HSN.200f67` |  |
+| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -13.15 kJ/mol-atom | 298.15 | model |  | -12.478 (oqmd-30879) | [1] Kardellass 2016 | Table 2, p. 5, row 3; `ORC-4KUVCAKG6H.685521` |  |
+| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -13.15 kJ/mol-atom | 298.15 | model |  | -12.478 (oqmd-30879) | [1] Kardellass 2016 | Table 4, p. 7, row 1; `ORC-PRBMETDZP5.382526` |  |
+| Ni17Yb2 | [Ni17Yb2](https://data.orchid-project.org/compounds/Ni17Yb2.html) | -12.7 kJ/mol-atom | 298.15 | model |  | -12.478 (oqmd-30879) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 1; `ORC-MO2BMAX3LJ.a0059b` |  |
+| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -33.6 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 15; `ORC-HJU5LZ4HSN.d6c83f` |  |
 | Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -32 kJ/mol-atom ± 4.6 | 298.15 | experimental |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 17; `ORC-2VYYLCJG6B.35b188` |  |
-| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -30 kJ/mol-atom | 298.15 | experimental |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 16; `ORC-5DLLBJSKHU.19c63a` |  |
-| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -23.3 kJ/mol-atom | 298.15 | experimental |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 19; `ORC-ATWHHONLGM.3eeafe` |  |
-| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -22.7 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [1] Kardellass 2016 | Table 4, p. 7, row 8; `ORC-5PEWL6ZHNP.aaf201` |  |
-| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -22.07 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [1] Kardellass 2016 | Table 2, p. 5, row 18; `ORC-YMDZIWYML2.fa394a` |  |
-| Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -28.8 kJ/mol-atom | 298.15 | model |  | -31.135 (oqmd-30878) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 11; `ORC-VSY47V74SF.4d4f85` |  |
+| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -30 kJ/mol-atom | 298.15 | experimental |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 16; `ORC-5DLLBJSKHU.6067e4` |  |
+| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -23.3 kJ/mol-atom | 298.15 | experimental |  | -38.261 (oqmd-17857) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 19; `ORC-ATWHHONLGM.d79710` |  |
+| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -22.7 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [1] Kardellass 2016 | Table 4, p. 7, row 8; `ORC-5PEWL6ZHNP.2138cf` |  |
+| Ni2Yb | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -22.07 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [1] Kardellass 2016 | Table 2, p. 5, row 18; `ORC-YMDZIWYML2.0fc567` |  |
+| Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -28.8 kJ/mol-atom | 298.15 | model |  | -31.135 (oqmd-30878) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 11; `ORC-VSY47V74SF.9dff8e` |  |
 | Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -26 kJ/mol-atom ± 4.8 | 298.15 | experimental |  | -31.135 (oqmd-30878) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 12; `ORC-FK52QONVEP.263c23` |  |
-| Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -24.8 kJ/mol-atom | 298.15 | experimental |  | -31.135 (oqmd-30878) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 14; `ORC-BDP3R2S4AJ.3d02aa` |  |
-| Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -23.42 kJ/mol-atom | 298.15 | model |  | -31.135 (oqmd-30878) | [1] Kardellass 2016 | Table 2, p. 5, row 13; `ORC-D5A4A6APNW.5c8221` |  |
-| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -22 kJ/mol-atom | 298.15 | experimental |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 10; `ORC-CROH3CJWUG.cc1425` |  |
+| Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -24.8 kJ/mol-atom | 298.15 | experimental |  | -31.135 (oqmd-30878) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 14; `ORC-BDP3R2S4AJ.c14055` |  |
+| Ni3Yb | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -23.42 kJ/mol-atom | 298.15 | model |  | -31.135 (oqmd-30878) | [1] Kardellass 2016 | Table 2, p. 5, row 13; `ORC-D5A4A6APNW.dd6b86` |  |
+| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -22 kJ/mol-atom | 298.15 | experimental |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 10; `ORC-CROH3CJWUG.42cbbd` |  |
 | Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.9 kJ/mol-atom ± 4.4 | 298.15 | experimental |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 8; `ORC-MAQJCN6KZA.38a97c` |  |
-| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.47 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016 | Table 2, p. 5, row 9; `ORC-MDOIEI5HRY.bd2665` |  |
-| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.47 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016 | Table 4, p. 7, row 4; `ORC-ZPWXP65POF.7b87e8` |  |
-| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.2 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 6; `ORC-7J5SQHZXT2.caecf3` |  |
-| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -16.4 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites Bayanov 1973_ | Table 2, p. 5, row 7; `ORC-3RLO4YRFFY.9f3bd5` |  |
-| NiYb | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -17.28 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [1] Kardellass 2016 | Table 4, p. 7, row 12; `ORC-4BEL7CKZYD.6df303` |  |
+| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.47 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016 | Table 2, p. 5, row 9; `ORC-MDOIEI5HRY.352767` |  |
+| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.47 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016 | Table 4, p. 7, row 4; `ORC-ZPWXP65POF.5136f4` |  |
+| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -20.2 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 6; `ORC-7J5SQHZXT2.3d197c` |  |
+| Ni5Yb | [Ni5Yb](https://data.orchid-project.org/compounds/Ni5Yb.html) | -16.4 kJ/mol-atom | 298.15 | model |  | -21.239 (oqmd-17858) | [1] Kardellass 2016; _cites Bayanov 1973_ | Table 2, p. 5, row 7; `ORC-3RLO4YRFFY.5aa474` |  |
+| NiYb | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -17.28 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [1] Kardellass 2016 | Table 4, p. 7, row 12; `ORC-4BEL7CKZYD.d68d09` |  |
 | NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -28 kJ/mol-atom ± 2 | 298.15 | experimental |  | -27.289 (oqmd-30880) | [1] Kardellass 2016; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | Table 2, p. 5, row 21; `ORC-KQAQJSXIUR.9e9991` |  |
-| NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -27.8 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 20; `ORC-ZLNJYGK6X4.8ce466` |  |
-| NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -18.8 kJ/mol-atom | 298.15 | experimental |  | -27.289 (oqmd-30880) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 23; `ORC-XIHXMIOGKA.f0a91e` |  |
-| NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -17.28 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [1] Kardellass 2016 | Table 2, p. 5, row 22; `ORC-A6SF6ZB2GP.ec7e29` |  |
+| NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -27.8 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [1] Kardellass 2016; _cites De 1988_ | Table 2, p. 5, row 20; `ORC-ZLNJYGK6X4.fe4750` |  |
+| NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -18.8 kJ/mol-atom | 298.15 | experimental |  | -27.289 (oqmd-30880) | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 23; `ORC-XIHXMIOGKA.2cc361` |  |
+| NiYb_LT | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -17.28 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [1] Kardellass 2016 | Table 2, p. 5, row 22; `ORC-A6SF6ZB2GP.596a51` |  |
 | Yb2Ni17 |  | -13.9 unknown ± 0.3 | 298.15 | experimental |  |  | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 9; `ORC-OT56BOWFTM` |  |
-| Yb2Ni17 |  | -12.4 kJ/mol-atom | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-CWWQ6APNAQ.3dfbb3` |  |
-| Yb2Ni17 |  | -12.4 unknown | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-CWWQ6APNAQ.478709` |  |
-| YbNi2 | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -37.6 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [2] Hu 2017 | p. 17; `ORC-IEZCL25UPS` | “The enthalpy of formation of the YbNi2 phase at 298K is predicted to be -37.6 kJ/mol-atom, which is more negative than the experimental values reported by Brutti et al. \[13\], but very close to the lower bound of the measurement uncertainty.” |
-| YbNi3 | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -30 kJ/mol-atom | 298.15 | experimental |  | -31.135 (oqmd-30878) | [2] Hu 2017; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | p. 17; `ORC-AYFHA7PT64.a54d62` | “Two preliminary DSC measurements on YbNi3 and YbNi2 have also been mentioned in the work by Brutti et al. \[13\], where the enthalpies of formation at 298K were reported to be around -30 to -32 kJ/mol-atom for YbNi3 and -30 kJ/mol-atom for YbNi2 tentatively, which slightly differ from their KE results.” |
-| YbNi3 | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -30 kJ/mol-atom | 298.15 | experimental |  | -31.135 (oqmd-30878) | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-Y4BW2O3KMU.0da045` |  |
-| YbNi3 |  | -30 unknown | 298.15 | experimental |  |  | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-Y4BW2O3KMU.6fe863` |  |
+| Yb2Ni17 |  | -12.4 kJ/mol-atom | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-CWWQ6APNAQ.74795b` |  |
+| Yb2Ni17 |  | -12.4 unknown | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-CWWQ6APNAQ.c041c9` |  |
+| YbNi2 | [Ni2Yb](https://data.orchid-project.org/compounds/Ni2Yb.html) | -37.6 kJ/mol-atom | 298.15 | model |  | -38.261 (oqmd-17857) | [2] Hu 2017 | p. 17; `ORC-IEZCL25UPS.21a468` | “The enthalpy of formation of the YbNi2 phase at 298K is predicted to be -37.6 kJ/mol-atom, which is more negative than the experimental values reported by Brutti et al. \[13\], but very close to the lower bound of the measurement uncertainty.” |
+| YbNi3 | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -30 kJ/mol-atom | 298.15 | experimental |  | -31.135 (oqmd-30878) | [2] Hu 2017; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | p. 17; `ORC-AYFHA7PT64.ed60dd` | “Two preliminary DSC measurements on YbNi3 and YbNi2 have also been mentioned in the work by Brutti et al. \[13\], where the enthalpies of formation at 298K were reported to be around -30 to -32 kJ/mol-atom for YbNi3 and -30 kJ/mol-atom for YbNi2 tentatively, which slightly differ from their KE results.” |
+| YbNi3 | [Ni3Yb](https://data.orchid-project.org/compounds/Ni3Yb.html) | -30 kJ/mol-atom | 298.15 | experimental |  | -31.135 (oqmd-30878) | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-Y4BW2O3KMU.10f304` |  |
+| YbNi3 |  | -30 unknown | 298.15 | experimental |  |  | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-Y4BW2O3KMU.aa957c` |  |
 | YbNi3 |  | -26 unknown ± 4.8 | 298.15 | experimental |  |  | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 18; `ORC-35V4MHUDB2` |  |
-| YbNi5 |  | -20.9 kJ/mol-atom | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-REP7RZE7KM.258797` |  |
-| YbNi5 |  | -20.9 unknown | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-REP7RZE7KM.e0d7a8` |  |
+| YbNi5 |  | -20.9 unknown | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-REP7RZE7KM.5b9aa6` |  |
+| YbNi5 |  | -20.9 kJ/mol-atom | 0 | DFT |  |  | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-REP7RZE7KM.b1fbea` |  |
 | YbNi5 |  | -20.9 unknown ± 4.4 | 298.15 | experimental |  |  | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 13; `ORC-WDOMC2NNEO` |  |
 | α-YbNi |  | -28 unspecified ± 2 | 298.15 | experimental |  |  | [2] Hu 2017; _cites Brutti 2002_ [doi](https://doi.org/10.1361/105497102770332207) | p. 17; `ORC-5LRPGHSEWI.d9b86e` | “Based on Eq. 16, the enthalpy of formation of the α-YbNi phase at 298K is calculated to be -27.2 kJ/mol-atom, a value which agrees well with the recent experimental results from DSC measurements (-28±2.0 kJ/molatom) by Brutti et al. \[13\].” |
-| α-YbNi | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -27.2 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [2] Hu 2017 | p. 17; `ORC-5LRPGHSEWI.d985d4` | “Based on Eq. 16, the enthalpy of formation of the α-YbNi phase at 298K is calculated to be -27.2 kJ/mol-atom, a value which agrees well with the recent experimental results from DSC measurements (-28±2.0 kJ/molatom) by Brutti et al. \[13\].” |
+| α-YbNi | [NiYb](https://data.orchid-project.org/compounds/NiYb.html) | -27.2 kJ/mol-atom | 298.15 | model |  | -27.289 (oqmd-30880) | [2] Hu 2017 | p. 17; `ORC-5LRPGHSEWI.1d68ac` | “Based on Eq. 16, the enthalpy of formation of the α-YbNi phase at 298K is calculated to be -27.2 kJ/mol-atom, a value which agrees well with the recent experimental results from DSC measurements (-28±2.0 kJ/molatom) by Brutti et al. \[13\].” |
 
 ## Other properties
 
@@ -194,14 +194,14 @@ Table: Formation, Ni–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | 0.02 J/mol-atom/K | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 23; `ORC-W3GYJNYESA` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.84 J/mol-atom/K | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 25; `ORC-EQN4H5NWDU` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -2.5 J/mol-atom/K | 298.15 | Ni17Yb2; _alloy: Yb 0.105263_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 4; `ORC-T6WAJSN2ID.418ed4` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -5.3 J/mol-atom/K | 298.15 | Ni2Yb; _alloy: Yb 0.333333_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 19; `ORC-ATWHHONLGM.d93edb` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -6 J/mol-atom/K | 298.15 | Ni3Yb; _alloy: Yb 0.25_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 14; `ORC-BDP3R2S4AJ.f9968d` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -4 J/mol-atom/K | 298.15 | Ni5Yb; _alloy: Yb 0.166667_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 10; `ORC-CROH3CJWUG.290d14` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -4 J/mol-atom/K | 298.15 | NiYb_LT; _alloy: Yb 0.5_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 23; `ORC-XIHXMIOGKA.09fc75` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.86 J/mol-atom/K | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-Y4BW2O3KMU.78d41a` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.02 J/mol-atom/K | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 23; `ORC-W3GYJNYESA.d55f96` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.84 J/mol-atom/K | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 25; `ORC-EQN4H5NWDU.acc35e` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -2.5 J/mol-atom/K | 298.15 | Ni17Yb2; _alloy: Yb 0.105263_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 4; `ORC-T6WAJSN2ID.485e55` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -5.3 J/mol-atom/K | 298.15 | Ni2Yb; _alloy: Yb 0.333333_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 19; `ORC-ATWHHONLGM.c4e633` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -6 J/mol-atom/K | 298.15 | Ni3Yb; _alloy: Yb 0.25_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 14; `ORC-BDP3R2S4AJ.c373f3` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -4 J/mol-atom/K | 298.15 | Ni5Yb; _alloy: Yb 0.166667_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 10; `ORC-CROH3CJWUG.472ef8` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -4 J/mol-atom/K | 298.15 | NiYb_LT; _alloy: Yb 0.5_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 2, p. 5, row 23; `ORC-XIHXMIOGKA.8357ac` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.86 J/mol-atom/K | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-Y4BW2O3KMU.89edb3` |  |
 | Entropy of formation; _printed: Entropies of formation_ | 1.96 J/mol-atom/K ± 0.07 | 990 | Ni17Yb2; _alloy: Yb 0.105263_ | experimental | [1] Kardellass 2016; _cites Di 2002_ [doi](https://doi.org/10.1021/jp0142785) | Table 2, p. 5, row 5; `ORC-3NOZAMJ6QA.aa656c` |  |
 
 ### Heat capacity / entropy / enthalpy (9)
@@ -210,15 +210,15 @@ Table: Heat capacity / entropy / enthalpy, Ni–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Entropies of formation_ | 33.33 J/mol-atom/K | 298.15 | Ni17Yb2; _alloy: Yb 0.105263_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 3; `ORC-4KUVCAKG6H.07d5a1` |  |
-| Entropy; _printed: Entropies of formation_ | 33.33 J/mol-atom/K | 298.15 | Ni17Yb2; _alloy: Ni 0.894737, Yb 0.105263_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 1; `ORC-PRBMETDZP5.394690` |  |
-| Entropy; _printed: Entropies of formation_ | 36.47 J/mol-atom/K | 298.15 | Ni2Yb; _alloy: Ni 0.666667, Yb 0.333333_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 8; `ORC-5PEWL6ZHNP.dab0c7` |  |
-| Entropy; _printed: Entropies of formation_ | 36.47 J/mol-atom/K | 298.15 | Ni2Yb; _alloy: Yb 0.333333_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 18; `ORC-YMDZIWYML2.5c9459` |  |
-| Entropy; _printed: Entropies of formation_ | 33.98 J/mol-atom/K | 298.15 | Ni3Yb; _alloy: Yb 0.25_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 13; `ORC-D5A4A6APNW.0ff563` |  |
-| Entropy; _printed: Entropies of formation_ | 33.5 J/mol-atom/K | 298.15 | Ni5Yb; _alloy: Yb 0.166667_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 9; `ORC-MDOIEI5HRY.1e839f` |  |
-| Entropy; _printed: Entropies of formation_ | 33.5 J/mol-atom/K | 298.15 | Ni5Yb; _alloy: Ni 0.833333, Yb 0.166667_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 4; `ORC-ZPWXP65POF.e55181` |  |
-| Entropy; _printed: Entropies of formation_ | 42.43 J/mol-atom/K | 298.15 | NiYb; _alloy: Ni 0.5, Yb 0.5_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 12; `ORC-4BEL7CKZYD.a3e0b9` |  |
-| Entropy; _printed: Entropies of formation_ | 42.43 J/mol-atom/K | 298.15 | NiYb_LT; _alloy: Yb 0.5_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 22; `ORC-A6SF6ZB2GP.e7e2c1` |  |
+| Entropy; _printed: Entropies of formation_ | 33.33 J/mol-atom/K | 298.15 | Ni17Yb2; _alloy: Yb 0.105263_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 3; `ORC-4KUVCAKG6H.c7110b` |  |
+| Entropy; _printed: Entropies of formation_ | 33.33 J/mol-atom/K | 298.15 | Ni17Yb2; _alloy: Ni 0.894737, Yb 0.105263_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 1; `ORC-PRBMETDZP5.5129cb` |  |
+| Entropy; _printed: Entropies of formation_ | 36.47 J/mol-atom/K | 298.15 | Ni2Yb; _alloy: Ni 0.666667, Yb 0.333333_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 8; `ORC-5PEWL6ZHNP.0daa29` |  |
+| Entropy; _printed: Entropies of formation_ | 36.47 J/mol-atom/K | 298.15 | Ni2Yb; _alloy: Yb 0.333333_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 18; `ORC-YMDZIWYML2.7c605d` |  |
+| Entropy; _printed: Entropies of formation_ | 33.98 J/mol-atom/K | 298.15 | Ni3Yb; _alloy: Yb 0.25_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 13; `ORC-D5A4A6APNW.7d61a3` |  |
+| Entropy; _printed: Entropies of formation_ | 33.5 J/mol-atom/K | 298.15 | Ni5Yb; _alloy: Yb 0.166667_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 9; `ORC-MDOIEI5HRY.0e8e66` |  |
+| Entropy; _printed: Entropies of formation_ | 33.5 J/mol-atom/K | 298.15 | Ni5Yb; _alloy: Ni 0.833333, Yb 0.166667_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 4; `ORC-ZPWXP65POF.0015af` |  |
+| Entropy; _printed: Entropies of formation_ | 42.43 J/mol-atom/K | 298.15 | NiYb; _alloy: Ni 0.5, Yb 0.5_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 12; `ORC-4BEL7CKZYD.c238df` |  |
+| Entropy; _printed: Entropies of formation_ | 42.43 J/mol-atom/K | 298.15 | NiYb_LT; _alloy: Yb 0.5_ | model | [1] Kardellass 2016 | Table 2, p. 5, row 22; `ORC-A6SF6ZB2GP.f74cf7` |  |
 
 ### Crystal structure (22)
 
@@ -226,28 +226,28 @@ Table: Crystal structure, Ni–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 8.324 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-AJIPCICPLF.38cf38` |  |
-| Lattice a; _printed: Lattice parameter a_ | 8.302 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 11; `ORC-RV2XADE7KH.57d1e2` |  |
-| Lattice a; _printed: Lattice parameter a_ | 4.894 Å | 0 | Yb2Ni7; _alloy: Yb 0.222222_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 17; `ORC-5T77X4FRMK.6e3272` |  |
-| Lattice a; _printed: a_ | 4.879 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 15; `ORC-5UKMW5K6D6.3c0fb8` |  |
-| Lattice a; _printed: Lattice parameter a_ | 4.899 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-JNGSWRJAGF.c7737f` |  |
-| Lattice a; _printed: a_ | 8.272 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 10; `ORC-KYOMGLHUQX.ac04cd` |  |
-| Lattice a; _printed: a_ | 8.28 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 9; `ORC-PMWFOPOIVW.97166d` |  |
-| Lattice a; _printed: a_ | 4.919 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-7R6GWRBZFC.9577d3` |  |
-| Lattice a; _printed: Lattice parameter a_ | 4.92 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 18; `ORC-GWOXR5LP5M.d89e1d` |  |
-| Lattice a; _printed: a_ | 4.847 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 13; `ORC-22V4FKY344.092266` |  |
-| Lattice a; _printed: a_ | 4.842 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 14; `ORC-ITVYXHVFS2.3e0e14` |  |
-| Lattice c; _printed: c_ | 8.064 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-AJIPCICPLF.5be997` |  |
-| Lattice c; _printed: Lattice parameter c_ | 8.043 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 11; `ORC-RV2XADE7KH.109f31` |  |
-| Lattice c; _printed: c_ | 35.79 Å | 0 | Yb2Ni7; _alloy: Yb 0.222222_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 17; `ORC-5T77X4FRMK.0c162f` |  |
-| Lattice c; _printed: c_ | 3.947 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 15; `ORC-5UKMW5K6D6.615749` |  |
-| Lattice c; _printed: c_ | 3.963 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-JNGSWRJAGF.63e34c` |  |
-| Lattice c; _printed: c_ | 8.029 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 10; `ORC-KYOMGLHUQX.1fcf10` |  |
-| Lattice c; _printed: c_ | 8.024 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 9; `ORC-PMWFOPOIVW.7ebb08` |  |
-| Lattice c; _printed: c_ | 24.14 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-7R6GWRBZFC.06cfb1` |  |
-| Lattice c; _printed: Lattice parameter c_ | 24.16 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 18; `ORC-GWOXR5LP5M.652b12` |  |
-| Lattice c; _printed: c_ | 3.962 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 13; `ORC-22V4FKY344.6b7629` |  |
-| Lattice c; _printed: c_ | 3.959 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 14; `ORC-ITVYXHVFS2.5b8f8e` |  |
+| Lattice a; _printed: a_ | 8.324 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-AJIPCICPLF.e8c191` |  |
+| Lattice a; _printed: Lattice parameter a_ | 8.302 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 11; `ORC-RV2XADE7KH.6a873a` |  |
+| Lattice a; _printed: Lattice parameter a_ | 4.894 Å | 0 | Yb2Ni7; _alloy: Yb 0.222222_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 17; `ORC-5T77X4FRMK.d89de6` |  |
+| Lattice a; _printed: a_ | 4.879 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 15; `ORC-5UKMW5K6D6.37a26e` |  |
+| Lattice a; _printed: Lattice parameter a_ | 4.899 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-JNGSWRJAGF.01e274` |  |
+| Lattice a; _printed: a_ | 8.272 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 10; `ORC-KYOMGLHUQX.414840` |  |
+| Lattice a; _printed: a_ | 8.28 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 9; `ORC-PMWFOPOIVW.b4ea02` |  |
+| Lattice a; _printed: a_ | 4.919 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-7R6GWRBZFC.9874df` |  |
+| Lattice a; _printed: Lattice parameter a_ | 4.92 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 18; `ORC-GWOXR5LP5M.cb61bd` |  |
+| Lattice a; _printed: a_ | 4.847 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 13; `ORC-22V4FKY344.cf1de0` |  |
+| Lattice a; _printed: a_ | 4.842 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 14; `ORC-ITVYXHVFS2.5a6bd6` |  |
+| Lattice c; _printed: c_ | 8.064 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 12; `ORC-AJIPCICPLF.71be3b` |  |
+| Lattice c; _printed: Lattice parameter c_ | 8.043 Å | 0 | Yb2Ni17; _alloy: Yb 0.105263_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 11; `ORC-RV2XADE7KH.7e5f73` |  |
+| Lattice c; _printed: c_ | 35.79 Å | 0 | Yb2Ni7; _alloy: Yb 0.222222_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 17; `ORC-5T77X4FRMK.748cd1` |  |
+| Lattice c; _printed: c_ | 3.947 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 15; `ORC-5UKMW5K6D6.3fcf85` |  |
+| Lattice c; _printed: c_ | 3.963 Å | 0 | YbNi5; _alloy: Yb 0.166667_ | DFT | [2] Hu 2017 | Table 3, p. 26, row 16; `ORC-JNGSWRJAGF.0afa7d` |  |
+| Lattice c; _printed: c_ | 8.029 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 10; `ORC-KYOMGLHUQX.ebd741` |  |
+| Lattice c; _printed: c_ | 8.024 Å | 298.15 | Yb2Ni17; _alloy: Yb 0.105263_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 9; `ORC-PMWFOPOIVW.3d1da1` |  |
+| Lattice c; _printed: c_ | 24.14 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 19; `ORC-7R6GWRBZFC.066d07` |  |
+| Lattice c; _printed: Lattice parameter c_ | 24.16 Å | 298.15 | YbNi3; _alloy: Yb 0.25_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 18; `ORC-GWOXR5LP5M.fa7906` |  |
+| Lattice c; _printed: c_ | 3.962 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 13; `ORC-22V4FKY344.f230bc` |  |
+| Lattice c; _printed: c_ | 3.959 Å | 298.15 | YbNi5; _alloy: Yb 0.166667_ | experimental | [2] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 14; `ORC-ITVYXHVFS2.f477ab` |  |
 
 ## Sources
 
@@ -258,10 +258,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -271,42 +271,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

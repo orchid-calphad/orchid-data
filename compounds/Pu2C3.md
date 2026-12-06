@@ -18,13 +18,13 @@ Table: Enthalpy of formation of Pu2C3 reported in the literature (12)
 | -93.3 kJ/mol (basis unstated) ± 3.3 | C3Pu2 | 298.15 | experimental | Vapour pressure measurements | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Besmann 1983_ [doi](https://doi.org/10.1111/j.1151-2916.1983.tb10562.x) | Table 2, p. 3, row 1; `ORC-HMR7YCY3RI.3a4e2e` |  |
 | -88 kJ/mol (basis unstated) ± 8 | C3Pu2 | 298.15 | experimental | Combustion calorimetry | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Lapage 1969_ | Table 2, p. 3, row 9; `ORC-L5WYOGWROC.dd9a78` |  |
 | -82.84 kJ/mol (basis unstated) ± 4 | C3Pu2 | 298.15 | experimental | Calorimetric measurements (C1.467Pu) | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Johnson 2008_ | Table 2, p. 3, row 3; `ORC-IYUP4BL2VG.1cce48` |  |
-| -73.22 kJ/mol (basis unstated) | C3Pu2 | 298.15 | experimental | Vapour pressure measurements | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Harris 1967_ | Table 2, p. 3, row 11; `ORC-RWZVX5F6SU.457e1f` |  |
+| -73.22 kJ/mol (basis unstated) | C3Pu2 | 298.15 | experimental | Vapour pressure measurements | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Harris 1967_ | Table 2, p. 3, row 11; `ORC-RWZVX5F6SU.d4b2d4` |  |
 | -67.53 kJ/mol (basis unstated) ± 4.6 | C3Pu2 | 298.15 | experimental | Knudsen cell effusion | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Battles 1970_ | Table 2, p. 3, row 6; `ORC-FAE7EX3PZP.c991ff` |  |
 | -66.53 kJ/mol (basis unstated) ± 8 | C3Pu2 | 298.15 | experimental | Knudsen cell effusion | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Marcon 1970_ [doi](https://doi.org/10.1016/0022-1902%2870%2980305-0) | Table 2, p. 3, row 7; `ORC-F3LTDTT2XZ.7d7d5d` |  |
 | -55.23 kJ/mol (basis unstated) ± 10.5 | C3Pu2 | 298.15 | experimental | Knudsen effusion and emf | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Campbell 1970_ | Table 2, p. 3, row 8; `ORC-5ANWZ6QAXS.6aba0e` |  |
-| -51.46 kJ/mol (basis unstated) | C3Pu2 | 298.15 | experimental | Vapour pressure measurements | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Olson 1967_ | Table 2, p. 3, row 10; `ORC-4H644QZFXO.d94f20` |  |
-| -77.06 kJ/mol (basis unstated) | C3Pu2 | 298.15 | model |  | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008 | Table 2, p. 3, row 14; `ORC-4ZQNQHMDP4.2f36c8` |  |
-| -84.73 kJ/mol (basis unstated) | C3Pu2 | 298.15 | unspecified | Compilation | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Barin 1995_ | Table 2, p. 3, row 13; `ORC-7MPUQBSPFQ.d625bf` |  |
+| -51.46 kJ/mol (basis unstated) | C3Pu2 | 298.15 | experimental | Vapour pressure measurements | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Olson 1967_ | Table 2, p. 3, row 10; `ORC-4H644QZFXO.0e193a` |  |
+| -77.06 kJ/mol (basis unstated) | C3Pu2 | 298.15 | model |  | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008 | Table 2, p. 3, row 14; `ORC-4ZQNQHMDP4.04464c` |  |
+| -84.73 kJ/mol (basis unstated) | C3Pu2 | 298.15 | unspecified | Compilation | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Barin 1995_ | Table 2, p. 3, row 13; `ORC-7MPUQBSPFQ.da642f` |  |
 | -74.7 kJ/mol (basis unstated) ± 8.35 | C3Pu2 | 298.15 | unspecified | Compilation | [C–Pu](https://data.orchid-project.org/systems/C-PU.html) | [1] Fischer 2008; _cites Lemire 2001_ | Table 2, p. 3, row 12; `ORC-V3YQ4FVLOK.29048e` |  |
 
 ### Uncertainty budget
@@ -54,9 +54,9 @@ Table: Uncertainty budget of the literature values of Pu2C3
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -66,33 +66,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

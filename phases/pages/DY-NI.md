@@ -42,14 +42,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:BCC_A2, tdb:DyNi-09Li.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): BCC_A2, type code %B, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): BCC_A2, type code %B, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : DY : VA : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): BCC_A2, type code %B, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): BCC_A2, type code %B, sha256 `b48694e780426b9f…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
@@ -79,14 +79,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DY2NI17, tdb:DyNi-09Li.tdb:DY2NI17
 
 ### TDB models of DY2NI17 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY2NI17, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY2NI17, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 94: PHASE DY2NI17 % 2 2 17 !
 95: CONST DY2NI17 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DY2NI17, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DY2NI17, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 94: PHASE DY2NI17 % 2 2 17 !
@@ -121,14 +121,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DY2NI7, tdb:DyNi-09Li.tdb:DY2NI7
 
 ### TDB models of DY2NI7 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY2NI7, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY2NI7, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 74: PHASE DY2NI7 % 2 2 7 !
 75: CONST DY2NI7 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DY2NI7, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DY2NI7, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 74: PHASE DY2NI7 % 2 2 7 !
@@ -156,14 +156,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DY3NI_D011, tdb:DyNi-09Li.tdb:DY3NI_D011
 
 ### TDB models of DY3NI_D011 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY3NI_D011, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY3NI_D011, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 49: PHASE DY3NI_D011 % 2 3 1 !
 50: CONST DY3NI_D011 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DY3NI_D011, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DY3NI_D011, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 49: PHASE DY3NI_D011 % 2 3 1 !
@@ -193,14 +193,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DY3NI2, tdb:DyNi-09Li.tdb:DY3NI2
 
 ### TDB models of DY3NI2 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY3NI2, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY3NI2, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 54: PHASE DY3NI2 % 2 3 2 !
 55: CONST DY3NI2 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DY3NI2, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DY3NI2, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 54: PHASE DY3NI2 % 2 3 2 !
@@ -230,14 +230,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DY4NI17, tdb:DyNi-09Li.tdb:DY4NI17
 
 ### TDB models of DY4NI17 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY4NI17, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DY4NI17, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 84: PHASE DY4NI17 % 2 4 17 !
 85: CONST DY4NI17 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DY4NI17, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DY4NI17, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 84: PHASE DY4NI17 % 2 4 17 !
@@ -268,14 +268,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DYNI_B27, tdb:DyNi-09Li.tdb:DYNI_B27
 
 ### TDB models of DYNI_B27 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI_B27, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI_B27, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 59: PHASE DYNI_B27 % 2 1 1 !
 60: CONST DYNI_B27 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DYNI_B27, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DYNI_B27, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 59: PHASE DYNI_B27 % 2 1 1 !
@@ -306,14 +306,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DYNI2_C15, tdb:DyNi-09Li.tdb:DYNI2_C15
 
 ### TDB models of DYNI2_C15 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI2_C15, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI2_C15, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 64: PHASE DYNI2_C15 % 2 1 2 !
 65: CONST DYNI2_C15 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DYNI2_C15, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DYNI2_C15, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 64: PHASE DYNI2_C15 % 2 1 2 !
@@ -343,14 +343,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DYNI3, tdb:DyNi-09Li.tdb:DYNI3
 
 ### TDB models of DYNI3 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI3, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI3, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 69: PHASE DYNI3 % 2 1 3 !
 70: CONST DYNI3 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DYNI3, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DYNI3, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 69: PHASE DYNI3 % 2 1 3 !
@@ -380,14 +380,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DYNI4, tdb:DyNi-09Li.tdb:DYNI4
 
 ### TDB models of DYNI4 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI4, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI4, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 79: PHASE DYNI4 % 2 1 4 !
 80: CONST DYNI4 : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DYNI4, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DYNI4, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 79: PHASE DYNI4 % 2 1 4 !
@@ -418,14 +418,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:DYNI5_D2D, tdb:DyNi-09Li.tdb:DYNI5_D2D
 
 ### TDB models of DYNI5_D2D (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI5_D2D, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): DYNI5_D2D, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 89: PHASE DYNI5_D2D % 2 1 5 !
 90: CONST DYNI5_D2D : DY : NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): DYNI5_D2D, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): DYNI5_D2D, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 89: PHASE DYNI5_D2D % 2 1 5 !
@@ -453,14 +453,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:FCC_A1, tdb:DyNi-09Li.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): FCC_A1, type code %A, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): FCC_A1, type code %A, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : NI : VA : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): FCC_A1, type code %A, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): FCC_A1, type code %A, sha256 `b48694e780426b9f…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
@@ -488,14 +488,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:HCP_A3, tdb:DyNi-09Li.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): HCP_A3, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): HCP_A3, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 44: PHASE HCP_A3 % 2 1 0.5 !
 45: CONST HCP_A3 : DY : VA : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): HCP_A3, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): HCP_A3, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 44: PHASE HCP_A3 % 2 1 0.5 !
@@ -522,14 +522,14 @@ _tdb: _tdb:DyNi-09Li-newDy.tdb:LIQUID, tdb:DyNi-09Li.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[DyNi-09Li-newDy.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li-newDy.tdb): LIQUID, type code %, sha256 `0488ea299b6a97c7…`
+[DyNi-09Li-newDy.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li-newDy.tdb): LIQUID, type code %, sha256 `0488ea299b6a97c7…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : DY NI : !
 ~~~~
 
-[DyNi-09Li.tdb](https://orchid-project.org/data/databases/sgte-binary/DyNi-09Li.tdb): LIQUID, type code %, sha256 `b48694e780426b9f…`
+[DyNi-09Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/DyNi-09Li.tdb): LIQUID, type code %, sha256 `b48694e780426b9f…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
@@ -543,8 +543,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -554,22 +554,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

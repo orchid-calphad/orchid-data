@@ -61,45 +61,45 @@ Table: Enthalpies of formation, Cs–O system (39)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cs2O |  | -122.367 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 10; `ORC-FTGB7HG7ZE.9b3869` |  |
-| Cs2O |  | -117.4 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Brillant 2009_ | Table 5, p. 7, row 12; `ORC-BAOM3I77FZ.ef554b` |  |
-| Cs2O |  | -116.933 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 11; `ORC-NT2QGLN5HK.e8dfa9` |  |
-| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -116.133 kJ/mol-atom | 298.15 | experimental | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 18; `ORC-43ZXOO6TFO.5bfa0b` |  |
-| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | unspecified | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 16; `ORC-2ISCIC7H7H.f0f769` |  |
-| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | model | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015 | Table 5, p. 7, row 19; `ORC-55RRRCHTNI.a09d8d` |  |
-| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | unspecified | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 14; `ORC-KXPDBPFE4W.ebb2e4` |  |
-| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | model | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 15; `ORC-QZUGH5QMOW.60d01e` |  |
-| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | experimental | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Settle 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990179-7) | Table 5, p. 7, row 17; `ORC-VICVK7W5MI.4eb1cb` |  |
-| Cs2O2 |  | -131.025 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 21; `ORC-QY5KKD4K23.6461e2` |  |
-| Cs2O2 |  | -129.05 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Brillant 2009_ | Table 5, p. 7, row 22; `ORC-LXSQ6CEKAC.47bf6a` |  |
-| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -124.4 kJ/mol-atom | 298.15 | unspecified | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 25; `ORC-55ILDIWZLJ.c51754` |  |
-| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -110 kJ/mol-atom | 298.15 | model | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 24; `ORC-4VILVIHB5A.7adb97` |  |
-| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -110 kJ/mol-atom | 298.15 | unspecified | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 23; `ORC-QDOOQ242QY.21c1ef` |  |
-| Cs2O2 |  | -97.95 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 20; `ORC-UCYL5M5YMQ.b47829` |  |
-| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -97.5 kJ/mol-atom | 298.15 | model | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015 | Table 5, p. 7, row 27; `ORC-LOSOBGLB6R.1b9c29` |  |
-| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -96.625 kJ/mol-atom | 298.15 | experimental | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 26; `ORC-RAE3344I7N.9f6f6d` |  |
-| Cs3O |  | -92.575 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 8; `ORC-ZF7CU7QGZE.7c760d` |  |
-| Cs3O | [Cs3O](https://data.orchid-project.org/compounds/Cs3O.html) | -85.475 kJ/mol-atom | 298.15 | model | -89.555 (mp-aaabdavm) | -85.555 (oqmd-2013713) | [1] Guéneau 2015 | Table 5, p. 7, row 9; `ORC-OGL6BPJQE3.4f5cf9` |  |
-| Cs3O |  | -74.125 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 7; `ORC-TSATJTWL4X.039973` |  |
-| Cs4O |  | -67.84 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 4; `ORC-XIB343EK4O.ebb941` |  |
-| Cs4O |  | -59.64 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 3; `ORC-IDEY4NU7GH.da045f` |  |
-| Cs7O | [Cs7O](https://data.orchid-project.org/compounds/Cs7O.html) | -42.5625 kJ/mol-atom | 298.15 | model | -44.374 (mp-aaabfyzf) | -43.119 (oqmd-1632) | [1] Guéneau 2015 | Table 5, p. 7, row 2; `ORC-74PDWOUQ6D.cfe15c` |  |
-| Cs7O |  | -37.475 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 1; `ORC-NGZLBXOCTJ.f74634` |  |
-| Cs7O2 |  | -682.3 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.0e3914` |  |
-| Cs7O2 |  | -576 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.872b13` |  |
-| Cs7O2 |  | -75.8111 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.d14fb0` |  |
-| Cs7O2 |  | -64 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.e1d05d` |  |
-| CsO2 |  | -129.533 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 29; `ORC-63T6UUMOMP.41ed7e` |  |
-| CsO2 |  | -117.067 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Brillant 2009_ | Table 5, p. 7, row 30; `ORC-HSFBTMJG4X.cbe28d` |  |
-| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -95.4 kJ/mol-atom | 298.15 | model | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 32; `ORC-I3KHTYFGXV.668aa4` |  |
-| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -95.4 kJ/mol-atom | 298.15 | unspecified | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 33; `ORC-SZXWPYYEN4.46a7ac` |  |
-| CsO2 |  | -84.2667 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 28; `ORC-SVOB5GY4NR.a00d38` |  |
-| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -80.4667 kJ/mol-atom | 298.15 | model | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015 | Table 5, p. 7, row 35; `ORC-7E7CJ5YOFI.290ec1` |  |
-| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -78.3 kJ/mol-atom | 298.15 | experimental | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 34; `ORC-636TFSTTTX.9fd6f2` |  |
-| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -77.7 kJ/mol-atom | 298.15 | unspecified | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 31; `ORC-YWJF45XPKP.be9b5b` |  |
-| CsO3 |  | -71 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 36; `ORC-QEFWZ76HIE.df403f` |  |
-| CsO3 | [CsO3](https://data.orchid-project.org/compounds/CsO3.html) | -68.15 kJ/mol-atom | 298.15 | model | -62.92 (mp-aaacprqh) | -84.786 (oqmd-6357) | [1] Guéneau 2015 | Table 5, p. 7, row 38; `ORC-WWB3YGRQ7H.7cd638` |  |
-| CsO3 |  | -50.175 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 37; `ORC-WLXHDHAIDP.a4c280` |  |
+| Cs2O |  | -122.367 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 10; `ORC-FTGB7HG7ZE.0a7505` |  |
+| Cs2O |  | -117.4 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Brillant 2009_ | Table 5, p. 7, row 12; `ORC-BAOM3I77FZ.fbc684` |  |
+| Cs2O |  | -116.933 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 11; `ORC-NT2QGLN5HK.b081d2` |  |
+| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -116.133 kJ/mol-atom | 298.15 | experimental | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 18; `ORC-43ZXOO6TFO.12dcf6` |  |
+| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | unspecified | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 16; `ORC-2ISCIC7H7H.fcbdee` |  |
+| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | model | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015 | Table 5, p. 7, row 19; `ORC-55RRRCHTNI.4b2940` |  |
+| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | unspecified | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 14; `ORC-KXPDBPFE4W.21fd9b` |  |
+| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | model | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 15; `ORC-QZUGH5QMOW.db43b2` |  |
+| Cs2O | [Cs2O](https://data.orchid-project.org/compounds/Cs2O.html) | -115.333 kJ/mol-atom | 298.15 | experimental | -114.685 (mp-aaaaalvg) | -107.286 (oqmd-1343720) | [1] Guéneau 2015; _cites Settle 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990179-7) | Table 5, p. 7, row 17; `ORC-VICVK7W5MI.d51c52` |  |
+| Cs2O2 |  | -131.025 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 21; `ORC-QY5KKD4K23.a47354` |  |
+| Cs2O2 |  | -129.05 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Brillant 2009_ | Table 5, p. 7, row 22; `ORC-LXSQ6CEKAC.3705ea` |  |
+| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -124.4 kJ/mol-atom | 298.15 | unspecified | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 25; `ORC-55ILDIWZLJ.08a276` |  |
+| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -110 kJ/mol-atom | 298.15 | model | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 24; `ORC-4VILVIHB5A.90d969` |  |
+| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -110 kJ/mol-atom | 298.15 | unspecified | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 23; `ORC-QDOOQ242QY.403f1a` |  |
+| Cs2O2 |  | -97.95 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 20; `ORC-UCYL5M5YMQ.2ecc75` |  |
+| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -97.5 kJ/mol-atom | 298.15 | model | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015 | Table 5, p. 7, row 27; `ORC-LOSOBGLB6R.c98535` |  |
+| Cs2O2 | [CsO](https://data.orchid-project.org/compounds/CsO.html) | -96.625 kJ/mol-atom | 298.15 | experimental | -118.726 (mp-aaaaalrs) | -117.021 (oqmd-4779) | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 26; `ORC-RAE3344I7N.5d0601` |  |
+| Cs3O |  | -92.575 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 8; `ORC-ZF7CU7QGZE.f3f4cb` |  |
+| Cs3O | [Cs3O](https://data.orchid-project.org/compounds/Cs3O.html) | -85.475 kJ/mol-atom | 298.15 | model | -89.555 (mp-aaabdavm) | -85.555 (oqmd-2013713) | [1] Guéneau 2015 | Table 5, p. 7, row 9; `ORC-OGL6BPJQE3.ce93cf` |  |
+| Cs3O |  | -74.125 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 7; `ORC-TSATJTWL4X.8d004d` |  |
+| Cs4O |  | -67.84 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 4; `ORC-XIB343EK4O.24885c` |  |
+| Cs4O |  | -59.64 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 3; `ORC-IDEY4NU7GH.8f8c6a` |  |
+| Cs7O | [Cs7O](https://data.orchid-project.org/compounds/Cs7O.html) | -42.5625 kJ/mol-atom | 298.15 | model | -44.374 (mp-aaabfyzf) | -43.119 (oqmd-1632) | [1] Guéneau 2015 | Table 5, p. 7, row 2; `ORC-74PDWOUQ6D.c13d89` |  |
+| Cs7O |  | -37.475 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 1; `ORC-NGZLBXOCTJ.ce152a` |  |
+| Cs7O2 |  | -682.3 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.d78fd9` |  |
+| Cs7O2 |  | -576 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.65bacf` |  |
+| Cs7O2 |  | -75.8111 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.89c4fa` |  |
+| Cs7O2 |  | -64 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.012777` |  |
+| CsO2 |  | -129.533 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 29; `ORC-63T6UUMOMP.9fe414` |  |
+| CsO2 |  | -117.067 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Brillant 2009_ | Table 5, p. 7, row 30; `ORC-HSFBTMJG4X.0613c1` |  |
+| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -95.4 kJ/mol-atom | 298.15 | model | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 32; `ORC-I3KHTYFGXV.ec7bce` |  |
+| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -95.4 kJ/mol-atom | 298.15 | unspecified | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 33; `ORC-SZXWPYYEN4.a8e391` |  |
+| CsO2 |  | -84.2667 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 28; `ORC-SVOB5GY4NR.c756be` |  |
+| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -80.4667 kJ/mol-atom | 298.15 | model | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015 | Table 5, p. 7, row 35; `ORC-7E7CJ5YOFI.60d55a` |  |
+| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -78.3 kJ/mol-atom | 298.15 | experimental | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 34; `ORC-636TFSTTTX.21f061` |  |
+| CsO2 | [CsO2](https://data.orchid-project.org/compounds/CsO2.html) | -77.7 kJ/mol-atom | 298.15 | unspecified | -94.541 (mp-aaaaacdl) | -103.292 (oqmd-6963) | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 31; `ORC-YWJF45XPKP.d4d1f6` |  |
+| CsO3 |  | -71 kJ/mol-atom | 298.15 | DFT |  |  | [1] Guéneau 2015 | Table 5, p. 7, row 36; `ORC-QEFWZ76HIE.c0ca21` |  |
+| CsO3 | [CsO3](https://data.orchid-project.org/compounds/CsO3.html) | -68.15 kJ/mol-atom | 298.15 | model | -62.92 (mp-aaacprqh) | -84.786 (oqmd-6357) | [1] Guéneau 2015 | Table 5, p. 7, row 38; `ORC-WWB3YGRQ7H.9d87f7` |  |
+| CsO3 |  | -50.175 kJ/mol-atom | 0 | DFT |  |  | [1] Guéneau 2015; _cites Jain 2010_ [doi](https://doi.org/10.1016/j.ces.2010.01.024) | Table 5, p. 7, row 37; `ORC-WLXHDHAIDP.83ca00` |  |
 
 ## Other properties
 
@@ -125,60 +125,60 @@ Table: Heat capacity / entropy / enthalpy, Cs–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | unspecified | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 16; `ORC-2ISCIC7H7H.fc2720` |  |
-| Entropy; _printed: S0 298.15 K_ | 38.2 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 18; `ORC-43ZXOO6TFO.9a5ff5` |  |
-| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 19; `ORC-55RRRCHTNI.4399ea` |  |
-| Entropy; _printed: S0 298.15 K_ | 52.4333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 10; `ORC-FTGB7HG7ZE.3a3f9f` |  |
-| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | unspecified | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 14; `ORC-KXPDBPFE4W.bf77cc` |  |
-| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Flotow 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990256-0) | Table 5, p. 7, row 13; `ORC-LF2XK4HKT2.58f977` |  |
-| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 15; `ORC-QZUGH5QMOW.12e4b1` |  |
-| Entropy; _printed: S0 298.15 K_ | 48.9 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Settle 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990179-7) | Table 5, p. 7, row 17; `ORC-VICVK7W5MI.87e1e2` |  |
-| Entropy; _printed: S0 298.15 K_ | 45 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 24; `ORC-4VILVIHB5A.c22e72` |  |
-| Entropy; _printed: S0 298.15 K_ | 36.075 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | unspecified | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 25; `ORC-55ILDIWZLJ.380dd3` |  |
-| Entropy; _printed: S0 298.15 K_ | 53.85 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 27; `ORC-LOSOBGLB6R.710382` |  |
-| Entropy; _printed: S0 298.15 K_ | 43.4 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | unspecified | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 23; `ORC-QDOOQ242QY.79478b` |  |
-| Entropy; _printed: S0 298.15 K_ | 53.325 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | experimental | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 26; `ORC-RAE3344I7N.7e1d0f` |  |
-| Entropy; _printed: S0 298.15 K_ | 40.925 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 20; `ORC-UCYL5M5YMQ.2be18e` |  |
-| Entropy; _printed: S0 298.15 K_ | 65.45 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 9; `ORC-OGL6BPJQE3.b1a660` |  |
-| Entropy; _printed: S0 298.15 K_ | 59.25 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 7; `ORC-TSATJTWL4X.de9739` |  |
-| Entropy; _printed: S0 298.15 K_ | 60.86 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 3; `ORC-IDEY4NU7GH.6d36ca` |  |
-| Entropy; _printed: S0 298.15 K_ | 72.84 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 4; `ORC-XIB343EK4O.441b7e` |  |
-| Entropy; _printed: S0 298.15 K_ | 78.075 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 2; `ORC-74PDWOUQ6D.6cd4d8` |  |
-| Entropy; _printed: S0 298.15 K_ | 77.1625 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 1; `ORC-NGZLBXOCTJ.89404d` |  |
-| Entropy; _printed: S0 298.15 K_ | 69.0444 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.0a54c3` |  |
-| Entropy; _printed: S0_ | 621.4 J/mol (basis unstated)/K | 298.15 | Cs7O2 | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.5baff2` |  |
-| Entropy; _printed: S0_ | 545 J/mol (basis unstated)/K | 298.15 | Cs7O2 | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.4963ce` |  |
-| Entropy; _printed: S0 298.15 K_ | 60.5556 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.6455b7` |  |
-| Entropy; _printed: S0 298.15 K_ | 57.0667 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | experimental | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 34; `ORC-636TFSTTTX.fadc13` |  |
-| Entropy; _printed: S0 298.15 K_ | 54.4 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 35; `ORC-7E7CJ5YOFI.262d70` |  |
-| Entropy; _printed: S0 298.15 K_ | 47.3333 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 32; `ORC-I3KHTYFGXV.dfb796` |  |
-| Entropy; _printed: S0 298.15 K_ | 49.1667 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 28; `ORC-SVOB5GY4NR.a974c5` |  |
-| Entropy; _printed: S0 298.15 K_ | 46.6 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | unspecified | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 33; `ORC-SZXWPYYEN4.0c40e3` |  |
-| Entropy; _printed: S0 298.15 K_ | 45.5 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | unspecified | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 31; `ORC-YWJF45XPKP.46c247` |  |
-| Entropy; _printed: S0 298.15 K_ | 36.175 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 36; `ORC-QEFWZ76HIE.a5828c` |  |
-| Entropy; _printed: S0 298.15 K_ | 42.15 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 38; `ORC-WWB3YGRQ7H.c328a5` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.2333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 19; `ORC-55RRRCHTNI.9b85fb` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 24.9333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 10; `ORC-FTGB7HG7ZE.e76623` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.3333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Flotow 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990256-0) | Table 5, p. 7, row 13; `ORC-LF2XK4HKT2.754378` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.3333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 15; `ORC-QZUGH5QMOW.0132bb` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 23.75 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 24; `ORC-4VILVIHB5A.90bdb7` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 23.375 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 27; `ORC-LOSOBGLB6R.e609e2` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 27.75 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 20; `ORC-UCYL5M5YMQ.7ecf28` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.675 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 9; `ORC-OGL6BPJQE3.e85834` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 26.7 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 7; `ORC-TSATJTWL4X.f55708` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 27.28 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 3; `ORC-IDEY4NU7GH.5fcb90` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.74 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 4; `ORC-XIB343EK4O.aff151` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 26.3 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 2; `ORC-74PDWOUQ6D.656ab0` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 26.3125 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 1; `ORC-NGZLBXOCTJ.51d7f5` |  |
-| Heat capacity; _printed: Cp0_ | 231.1 J/mol (basis unstated)/K | 298.15 | Cs7O2 | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.62559e` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.6778 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.92926b` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 25.6889 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.f524bc` |  |
-| Heat capacity; _printed: Cp0_ | 231.2 J/mol (basis unstated)/K | 298.15 | Cs7O2 | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.f73a15` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 22.8167 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 35; `ORC-7E7CJ5YOFI.424614` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 26.3 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 32; `ORC-I3KHTYFGXV.658f42` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 22.7333 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 28; `ORC-SVOB5GY4NR.1b1e5a` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 21.075 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 36; `ORC-QEFWZ76HIE.1459c2` |  |
-| Heat capacity; _printed: Cp0 298.15 K_ | 21.05 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 38; `ORC-WWB3YGRQ7H.eb34af` |  |
+| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | unspecified | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 16; `ORC-2ISCIC7H7H.a298bd` |  |
+| Entropy; _printed: S0 298.15 K_ | 38.2 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 18; `ORC-43ZXOO6TFO.88086c` |  |
+| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 19; `ORC-55RRRCHTNI.12835b` |  |
+| Entropy; _printed: S0 298.15 K_ | 52.4333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 10; `ORC-FTGB7HG7ZE.748743` |  |
+| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | unspecified | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 14; `ORC-KXPDBPFE4W.f2189d` |  |
+| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Flotow 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990256-0) | Table 5, p. 7, row 13; `ORC-LF2XK4HKT2.6452b6` |  |
+| Entropy; _printed: S0 298.15 K_ | 48.9667 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 15; `ORC-QZUGH5QMOW.19b8b4` |  |
+| Entropy; _printed: S0 298.15 K_ | 48.9 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Settle 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990179-7) | Table 5, p. 7, row 17; `ORC-VICVK7W5MI.088339` |  |
+| Entropy; _printed: S0 298.15 K_ | 45 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 24; `ORC-4VILVIHB5A.2078fe` |  |
+| Entropy; _printed: S0 298.15 K_ | 36.075 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | unspecified | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 25; `ORC-55ILDIWZLJ.bb6b3f` |  |
+| Entropy; _printed: S0 298.15 K_ | 53.85 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 27; `ORC-LOSOBGLB6R.d29519` |  |
+| Entropy; _printed: S0 298.15 K_ | 43.4 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | unspecified | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 23; `ORC-QDOOQ242QY.307006` |  |
+| Entropy; _printed: S0 298.15 K_ | 53.325 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | experimental | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 26; `ORC-RAE3344I7N.469df2` |  |
+| Entropy; _printed: S0 298.15 K_ | 40.925 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 20; `ORC-UCYL5M5YMQ.b78505` |  |
+| Entropy; _printed: S0 298.15 K_ | 65.45 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 9; `ORC-OGL6BPJQE3.88f7b2` |  |
+| Entropy; _printed: S0 298.15 K_ | 59.25 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 7; `ORC-TSATJTWL4X.bbd405` |  |
+| Entropy; _printed: S0 298.15 K_ | 60.86 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 3; `ORC-IDEY4NU7GH.368986` |  |
+| Entropy; _printed: S0 298.15 K_ | 72.84 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 4; `ORC-XIB343EK4O.60ae07` |  |
+| Entropy; _printed: S0 298.15 K_ | 78.075 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 2; `ORC-74PDWOUQ6D.0a6219` |  |
+| Entropy; _printed: S0 298.15 K_ | 77.1625 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 1; `ORC-NGZLBXOCTJ.71d41f` |  |
+| Entropy; _printed: S0 298.15 K_ | 69.0444 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.082aa5` |  |
+| Entropy; _printed: S0_ | 621.4 J/mol (basis unstated)/K | 298.15 | Cs7O2 | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.2b4a03` |  |
+| Entropy; _printed: S0 298.15 K_ | 60.5556 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.1086f1` |  |
+| Entropy; _printed: S0_ | 545 J/mol (basis unstated)/K | 298.15 | Cs7O2 | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.51e267` |  |
+| Entropy; _printed: S0 298.15 K_ | 57.0667 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | experimental | [1] Guéneau 2015; _cites Knights 1979_ [doi](https://doi.org/10.1016/0022-3115%2879%2990163-6) | Table 5, p. 7, row 34; `ORC-636TFSTTTX.f7d9bc` |  |
+| Entropy; _printed: S0 298.15 K_ | 54.4 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 35; `ORC-7E7CJ5YOFI.a4080a` |  |
+| Entropy; _printed: S0 298.15 K_ | 47.3333 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 32; `ORC-I3KHTYFGXV.e49543` |  |
+| Entropy; _printed: S0 298.15 K_ | 49.1667 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 28; `ORC-SVOB5GY4NR.d0bc28` |  |
+| Entropy; _printed: S0 298.15 K_ | 46.6 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | unspecified | [1] Guéneau 2015; _cites Lamoreaux 1984_ [doi](https://doi.org/10.1063/1.555706) | Table 5, p. 7, row 33; `ORC-SZXWPYYEN4.85885c` |  |
+| Entropy; _printed: S0 298.15 K_ | 45.5 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | unspecified | [1] Guéneau 2015; _cites Cordfunke 1990_ | Table 5, p. 7, row 31; `ORC-YWJF45XPKP.b73414` |  |
+| Entropy; _printed: S0 298.15 K_ | 36.175 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 36; `ORC-QEFWZ76HIE.cd370f` |  |
+| Entropy; _printed: S0 298.15 K_ | 42.15 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 38; `ORC-WWB3YGRQ7H.6cc113` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.2333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 19; `ORC-55RRRCHTNI.b558de` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 24.9333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 10; `ORC-FTGB7HG7ZE.96cd8b` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.3333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | experimental | [1] Guéneau 2015; _cites Flotow 1974_ [doi](https://doi.org/10.1016/0021-9614%2874%2990256-0) | Table 5, p. 7, row 13; `ORC-LF2XK4HKT2.b2128a` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.3333 J/mol-atom/K | 298.15 | Cs2O; _alloy: O 0.333333_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 15; `ORC-QZUGH5QMOW.aa4971` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 23.75 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 24; `ORC-4VILVIHB5A.e2ac4d` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 23.375 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 27; `ORC-LOSOBGLB6R.d530f1` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 27.75 J/mol-atom/K | 298.15 | Cs2O2; _alloy: O 0.5_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 20; `ORC-UCYL5M5YMQ.61f500` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.675 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 9; `ORC-OGL6BPJQE3.01d236` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 26.7 J/mol-atom/K | 298.15 | Cs3O; _alloy: O 0.25_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 7; `ORC-TSATJTWL4X.f60867` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 27.28 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 3; `ORC-IDEY4NU7GH.21ba12` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.74 J/mol-atom/K | 298.15 | Cs4O; _alloy: O 0.2_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 4; `ORC-XIB343EK4O.511aba` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 26.3 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 2; `ORC-74PDWOUQ6D.60f42f` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 26.3125 J/mol-atom/K | 298.15 | Cs7O; _alloy: O 0.125_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 1; `ORC-NGZLBXOCTJ.c3854c` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.6778 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.0b765d` |  |
+| Heat capacity; _printed: Cp0_ | 231.1 J/mol (basis unstated)/K | 298.15 | Cs7O2 | model | [1] Guéneau 2015 | Table 5, p. 7, row 6; `ORC-5JTV2YD5ZE.7ec0b0` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 25.6889 J/mol-atom/K | 298.15 | Cs7O2; _alloy: O 0.222222_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.23f8c2` |  |
+| Heat capacity; _printed: Cp0_ | 231.2 J/mol (basis unstated)/K | 298.15 | Cs7O2 | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 5; `ORC-SWEHTSC4LB.ab8f24` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 22.8167 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 35; `ORC-7E7CJ5YOFI.b17ef1` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 26.3 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | model | [1] Guéneau 2015; _cites SGTE_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 5, p. 7, row 32; `ORC-I3KHTYFGXV.cfc872` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 22.7333 J/mol-atom/K | 298.15 | CsO2; _alloy: O 0.666667_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 28; `ORC-SVOB5GY4NR.78fb99` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 21.075 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | DFT | [1] Guéneau 2015 | Table 5, p. 7, row 36; `ORC-QEFWZ76HIE.eea09a` |  |
+| Heat capacity; _printed: Cp0 298.15 K_ | 21.05 J/mol-atom/K | 298.15 | CsO3; _alloy: O 0.75_ | model | [1] Guéneau 2015 | Table 5, p. 7, row 38; `ORC-WWB3YGRQ7H.3a78c0` |  |
 
 ### Crystal structure (68)
 
@@ -263,10 +263,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -276,42 +276,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

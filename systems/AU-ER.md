@@ -96,24 +96,24 @@ Table: Enthalpies of formation, Au–Er system (18)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Au2Er |  | -88.4 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 24; `ORC-RE3YQLY53P.0333b5` |  |
-| Au2Er |  | -86 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 25; `ORC-76NYL32QDB.351d36` |  |
+| Au2Er |  | -88.4 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 24; `ORC-RE3YQLY53P.407891` |  |
+| Au2Er |  | -86 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 25; `ORC-76NYL32QDB.b89fb3` |  |
 | Au2Er | [Au2Er](https://data.orchid-project.org/compounds/Au2Er.html) | -85.9 kJ/mol-atom ± 1.9 | 298.15 | experimental | -84.933 (mp-aaaaadqw) | -85.367 (oqmd-1979285) | [1] Dong 2011 | Table 1, p. 3, row 26; `ORC-AIJSPHZUMQ.61c94f` |  |
-| Au2Er | [Au2Er](https://data.orchid-project.org/compounds/Au2Er.html) | -79 kJ/mol-atom | 298.15 | experimental | -84.933 (mp-aaaaadqw) | -85.367 (oqmd-1979285) | [1] Dong 2011 | Table 1, p. 3, row 27; `ORC-AWQNRKTQUQ.06342d` |  |
-| Au3Er |  | -73 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-ZMTXBB4D4E.4938ed` |  |
-| Au3Er |  | -71.1 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 30; `ORC-6IFUOQYTXR.7205f4` |  |
+| Au2Er | [Au2Er](https://data.orchid-project.org/compounds/Au2Er.html) | -79 kJ/mol-atom | 298.15 | experimental | -84.933 (mp-aaaaadqw) | -85.367 (oqmd-1979285) | [1] Dong 2011 | Table 1, p. 3, row 27; `ORC-AWQNRKTQUQ.abd6b7` |  |
+| Au3Er |  | -73 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-ZMTXBB4D4E.8ae1a2` |  |
+| Au3Er |  | -71.1 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 30; `ORC-6IFUOQYTXR.963c8c` |  |
 | Au3Er | [Au3Er](https://data.orchid-project.org/compounds/Au3Er.html) | -66.1 kJ/mol-atom ± 1.9 | 298.15 | experimental | -69.749 (mp-aaacjmto) | -69.851 (oqmd-28151) | [1] Dong 2011 | Table 1, p. 3, row 31; `ORC-CY7TMDI4OZ.0c04f5` |  |
-| Au3Er | [Au3Er](https://data.orchid-project.org/compounds/Au3Er.html) | -65.9 kJ/mol-atom | 298.15 | experimental | -69.749 (mp-aaacjmto) | -69.851 (oqmd-28151) | [1] Dong 2011 | Table 1, p. 3, row 32; `ORC-EBDZVT52L2.2cd065` |  |
-| Au4Er |  | -60.3 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 34; `ORC-QJ4SOM75B6.206d6e` |  |
-| Au4Er |  | -59.2 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 35; `ORC-SIKS77XTQA.1ffed3` |  |
-| AuEr2 |  | -67 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-ZPU4O4JNBG.919fa0` |  |
-| AuEr2 |  | -52.2 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 13; `ORC-O25K64JRQU.46ba14` |  |
-| αAuEr |  | -90.9 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-NBGTG6TTLI.8e23ef` |  |
+| Au3Er | [Au3Er](https://data.orchid-project.org/compounds/Au3Er.html) | -65.9 kJ/mol-atom | 298.15 | experimental | -69.749 (mp-aaacjmto) | -69.851 (oqmd-28151) | [1] Dong 2011 | Table 1, p. 3, row 32; `ORC-EBDZVT52L2.aaa1f6` |  |
+| Au4Er |  | -60.3 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 34; `ORC-QJ4SOM75B6.938d05` |  |
+| Au4Er |  | -59.2 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 35; `ORC-SIKS77XTQA.a2161a` |  |
+| AuEr2 |  | -67 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-ZPU4O4JNBG.b74d22` |  |
+| AuEr2 |  | -52.2 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 13; `ORC-O25K64JRQU.f38df8` |  |
+| αAuEr |  | -90.9 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-NBGTG6TTLI.225b9a` |  |
 | αAuEr | [AuEr](https://data.orchid-project.org/compounds/AuEr.html) | -90.2 kJ/mol-atom ± 1.9 | 298.15 | experimental | -86.805 (mp-aaaaaqql) | -86.693 (oqmd-10719) | [1] Dong 2011 | Table 1, p. 3, row 17; `ORC-RDUNR5TD3O.6b4f41` |  |
-| αAuEr |  | -77 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 16; `ORC-UBFBPG62ZH.0fbdbd` |  |
-| βAuEr |  | -88.6 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 19; `ORC-42M6HIZZ6J.691f52` |  |
-| βAuEr |  | -87.7 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 20; `ORC-4DKV4ZGXNR.358085` |  |
-| βAuEr | [AuEr](https://data.orchid-project.org/compounds/AuEr.html) | -85.1 kJ/mol-atom | 298.15 | experimental | -86.805 (mp-aaaaaqql) | -86.693 (oqmd-10719) | [1] Dong 2011 | Table 1, p. 3, row 21; `ORC-MTFVAZOC6H.a0e43d` |  |
+| αAuEr |  | -77 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 16; `ORC-UBFBPG62ZH.3f429c` |  |
+| βAuEr |  | -88.6 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 19; `ORC-42M6HIZZ6J.7a2570` |  |
+| βAuEr |  | -87.7 kJ/mol-atom |  | DFT |  |  | [1] Dong 2011 | Table 1, p. 3, row 20; `ORC-4DKV4ZGXNR.0e78f7` |  |
+| βAuEr | [AuEr](https://data.orchid-project.org/compounds/AuEr.html) | -85.1 kJ/mol-atom | 298.15 | experimental | -86.805 (mp-aaaaaqql) | -86.693 (oqmd-10719) | [1] Dong 2011 | Table 1, p. 3, row 21; `ORC-MTFVAZOC6H.6aa84a` |  |
 
 ## Other properties
 
@@ -123,31 +123,31 @@ Table: Crystal structure, Au–Er system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 10.17 Å |  | Au10Er7; _alloy: Er 0.411765_ | DFT | [1] Dong 2011; _cites Saccone 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900093-6) | Table 1, p. 3, row 23; `ORC-M3BGAJEULR.ef3674` |  |
-| Lattice a; _printed: a_ | 3.663 Å |  | Au2Er; _alloy: Er 0.333333_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 28; `ORC-6TPZ6EV43H` |  |
-| Lattice a; _printed: Lattice parameter a_ | 3.663 Å | 0 | Au2Er; _alloy: Er 0.333333_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 24; `ORC-DASKMAB2GQ.4910b9` |  |
-| Lattice a; _printed: a_ | 6.029 Å |  | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 33; `ORC-EODPKDAPHC.c54ece` |  |
-| Lattice a; _printed: a_ | 6.029 Å | 0 | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-K5PHIHVCG5.1ebdd3` |  |
-| Lattice a; _printed: a_ | 6.636 Å |  | Au4Er; _alloy: Er 0.2_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 36; `ORC-KR7QBB7C6Y` |  |
-| Lattice a; _printed: Lattice parameter a_ | 6.636 Å | 0 | Au4Er; _alloy: Er 0.2_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 34; `ORC-LWJ3FSAMAF.68ed2e` |  |
-| Lattice a; _printed: Lattice parameter a_ | 6.996 Å | 0 | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-3QC6CBXONR.260f59` |  |
-| Lattice a; _printed: a_ | 6.996 Å |  | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 14; `ORC-MC6J3IX42G.a7391f` |  |
-| Lattice a; _printed: a_ | 3.65 Å |  | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 18; `ORC-3BFKPGALMB.1bfbf7` |  |
-| Lattice a; _printed: a_ | 3.65 Å | 0 | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-MNKTGZO46U.31a99c` |  |
-| Lattice a; _printed: a_ | 3.535 Å |  | βAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 22; `ORC-26JS4K4JRU` |  |
-| Lattice a; _printed: a_ | 3.535 Å | 0 | βAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 19; `ORC-JDDIPRNN2C.0015d4` |  |
-| Lattice b; _printed: b_ | 4.949 Å |  | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 33; `ORC-EODPKDAPHC.a46931` |  |
-| Lattice b; _printed: b_ | 4.949 Å | 0 | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-K5PHIHVCG5.7e0f2a` |  |
-| Lattice b; _printed: Lattice parameter b_ | 4.869 Å | 0 | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-3QC6CBXONR.68eb57` |  |
-| Lattice b; _printed: b_ | 4.869 Å |  | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 14; `ORC-MC6J3IX42G.ce81d6` |  |
-| Lattice b; _printed: b_ | 10.81 Å |  | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 18; `ORC-3BFKPGALMB.6b3d44` |  |
-| Lattice b; _printed: b_ | 10.81 Å | 0 | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-MNKTGZO46U.0f16ee` |  |
-| Lattice c; _printed: c_ | 27.63 Å |  | Au10Er7; _alloy: Er 0.411765_ | DFT | [1] Dong 2011; _cites Saccone 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900093-6) | Table 1, p. 3, row 23; `ORC-M3BGAJEULR.3212e7` |  |
-| Lattice c; _printed: c_ | 8.916 Å | 0 | Au2Er; _alloy: Er 0.333333_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 24; `ORC-DASKMAB2GQ.97ea67` |  |
-| Lattice c; _printed: Lattice parameter c_ | 5.079 Å | 0 | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-K5PHIHVCG5.439014` |  |
-| Lattice c; _printed: c_ | 4.149 Å | 0 | Au4Er; _alloy: Er 0.2_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 34; `ORC-LWJ3FSAMAF.0740a0` |  |
-| Lattice c; _printed: Lattice parameter c_ | 8.802 Å | 0 | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-3QC6CBXONR.2cd8f0` |  |
-| Lattice c; _printed: Lattice parameter c_ | 4.58 Å | 0 | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-MNKTGZO46U.97251a` |  |
+| Lattice a; _printed: a_ | 10.17 Å |  | Au10Er7; _alloy: Er 0.411765_ | DFT | [1] Dong 2011; _cites Saccone 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900093-6) | Table 1, p. 3, row 23; `ORC-M3BGAJEULR.14c7b2` |  |
+| Lattice a; _printed: a_ | 3.663 Å |  | Au2Er; _alloy: Er 0.333333_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 28; `ORC-6TPZ6EV43H.0f1ca3` |  |
+| Lattice a; _printed: Lattice parameter a_ | 3.663 Å | 0 | Au2Er; _alloy: Er 0.333333_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 24; `ORC-DASKMAB2GQ.94b5f9` |  |
+| Lattice a; _printed: a_ | 6.029 Å |  | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 33; `ORC-EODPKDAPHC.6081d2` |  |
+| Lattice a; _printed: a_ | 6.029 Å | 0 | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-K5PHIHVCG5.9a63f6` |  |
+| Lattice a; _printed: a_ | 6.636 Å |  | Au4Er; _alloy: Er 0.2_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 36; `ORC-KR7QBB7C6Y.62d478` |  |
+| Lattice a; _printed: Lattice parameter a_ | 6.636 Å | 0 | Au4Er; _alloy: Er 0.2_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 34; `ORC-LWJ3FSAMAF.dbc1de` |  |
+| Lattice a; _printed: Lattice parameter a_ | 6.996 Å | 0 | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-3QC6CBXONR.289e5a` |  |
+| Lattice a; _printed: a_ | 6.996 Å |  | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 14; `ORC-MC6J3IX42G.d2ea8e` |  |
+| Lattice a; _printed: a_ | 3.65 Å |  | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 18; `ORC-3BFKPGALMB.0e493e` |  |
+| Lattice a; _printed: a_ | 3.65 Å | 0 | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-MNKTGZO46U.5da8e7` |  |
+| Lattice a; _printed: a_ | 3.535 Å |  | βAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 22; `ORC-26JS4K4JRU.9cd211` |  |
+| Lattice a; _printed: a_ | 3.535 Å | 0 | βAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 19; `ORC-JDDIPRNN2C.ba8406` |  |
+| Lattice b; _printed: b_ | 4.949 Å |  | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011; _cites Sadagopan 1968_ [doi](https://doi.org/10.1016/0022-5088%2868%2990033-7) | Table 1, p. 3, row 33; `ORC-EODPKDAPHC.dbfbaa` |  |
+| Lattice b; _printed: b_ | 4.949 Å | 0 | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-K5PHIHVCG5.9c6637` |  |
+| Lattice b; _printed: Lattice parameter b_ | 4.869 Å | 0 | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-3QC6CBXONR.5b1e8f` |  |
+| Lattice b; _printed: b_ | 4.869 Å |  | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 14; `ORC-MC6J3IX42G.560d93` |  |
+| Lattice b; _printed: b_ | 10.81 Å |  | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011; _cites McMasters 1971_ [doi](https://doi.org/10.1016/0022-5088%2871%2990125-1) | Table 1, p. 3, row 18; `ORC-3BFKPGALMB.25f433` |  |
+| Lattice b; _printed: b_ | 10.81 Å | 0 | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-MNKTGZO46U.331848` |  |
+| Lattice c; _printed: c_ | 27.63 Å |  | Au10Er7; _alloy: Er 0.411765_ | DFT | [1] Dong 2011; _cites Saccone 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900093-6) | Table 1, p. 3, row 23; `ORC-M3BGAJEULR.51934b` |  |
+| Lattice c; _printed: c_ | 8.916 Å | 0 | Au2Er; _alloy: Er 0.333333_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 24; `ORC-DASKMAB2GQ.284995` |  |
+| Lattice c; _printed: Lattice parameter c_ | 5.079 Å | 0 | Au3Er; _alloy: Er 0.25_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 29; `ORC-K5PHIHVCG5.d95313` |  |
+| Lattice c; _printed: c_ | 4.149 Å | 0 | Au4Er; _alloy: Er 0.2_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 34; `ORC-LWJ3FSAMAF.0eb147` |  |
+| Lattice c; _printed: Lattice parameter c_ | 8.802 Å | 0 | AuEr2; _alloy: Er 0.666667_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 12; `ORC-3QC6CBXONR.753930` |  |
+| Lattice c; _printed: Lattice parameter c_ | 4.58 Å | 0 | αAuEr; _alloy: Er 0.5_ | DFT | [1] Dong 2011 | Table 1, p. 3, row 15; `ORC-MNKTGZO46U.088ae1` |  |
 
 ## Sources
 
@@ -157,10 +157,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -170,42 +170,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

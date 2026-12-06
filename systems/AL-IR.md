@@ -141,31 +141,31 @@ Table: Enthalpies of formation, Al–Ir system (25)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -64.4 kJ/mol-atom |  | model |  | -57.448 (oqmd-1782493) | [2] Abe 2008 | Table 2, p. 3, row 8; `ORC-2LSSATLPN7.5018bb` |  |
-| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -64.1 kJ/mol-atom | 0 | model |  | -57.448 (oqmd-1782493) | [1] JIANG 2006 | Table 4, p. 4, row 2; `ORC-VVD6KBZNAZ.0affb3` |  |
-| Al13Ir4 |  | -63.5 kJ/mol-atom |  | DFT |  |  | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 9; `ORC-3T45LAF2NA.0784dc` |  |
-| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -63.5 kJ/mol-atom | 0 | model |  | -57.448 (oqmd-1782493) | [1] JIANG 2006 | Table 4, p. 4, row 2; `ORC-VVD6KBZNAZ.004cf3` |  |
-| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -62.8 kJ/mol-atom | 0 | model |  | -57.448 (oqmd-1782493) | [1] JIANG 2006 | Table 4, p. 4, row 2; `ORC-VVD6KBZNAZ.cdc32e` |  |
-| Al2.7Ir |  | -69.7 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 3; `ORC-EP63T5JKQK.48f132` |  |
-| Al2.7Ir |  | -68.8 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 6; `ORC-4F7X5PYCOO.64e7cc` |  |
+| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -64.4 kJ/mol-atom |  | model |  | -57.448 (oqmd-1782493) | [2] Abe 2008 | Table 2, p. 3, row 8; `ORC-2LSSATLPN7.a28d59` |  |
+| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -64.1 kJ/mol-atom | 0 | model |  | -57.448 (oqmd-1782493) | [1] JIANG 2006 | Table 4, p. 4, row 2; `ORC-VVD6KBZNAZ.8777c7` |  |
+| Al13Ir4 |  | -63.5 kJ/mol-atom |  | DFT |  |  | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 9; `ORC-3T45LAF2NA.4b474a` |  |
+| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -63.5 kJ/mol-atom | 0 | model |  | -57.448 (oqmd-1782493) | [1] JIANG 2006 | Table 4, p. 4, row 2; `ORC-VVD6KBZNAZ.4291db` |  |
+| Al13Ir4 | [Al13Ir4](https://data.orchid-project.org/compounds/Al13Ir4.html) | -62.8 kJ/mol-atom | 0 | model |  | -57.448 (oqmd-1782493) | [1] JIANG 2006 | Table 4, p. 4, row 2; `ORC-VVD6KBZNAZ.eedd7d` |  |
+| Al2.7Ir |  | -69.7 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 3; `ORC-EP63T5JKQK.27298b` |  |
+| Al2.7Ir |  | -68.8 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 6; `ORC-4F7X5PYCOO.52a63b` |  |
 | Al2.7Ir |  | -68.3 kJ/mol-atom ± 0.5 | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 6; `ORC-4F7X5PYCOO.8552a1` |  |
-| Al2.7Ir |  | -68.3 kJ/mol-atom |  | DFT |  |  | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 16; `ORC-IFIJC3VV2P.5646ae` |  |
-| Al2.7Ir |  | -67.8 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 6; `ORC-4F7X5PYCOO.5769a4` |  |
-| Al3Ir |  | -65.7 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 2; `ORC-CVNXZ24MQM.466f56` |  |
-| Al45Ir13 |  | -63 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 1; `ORC-VUTX73AUZN.c07346` |  |
-| Al45Ir13 |  | -61.8 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 4; `ORC-QBEOR26ZXW.1288bd` |  |
+| Al2.7Ir |  | -68.3 kJ/mol-atom |  | DFT |  |  | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 16; `ORC-IFIJC3VV2P.f42694` |  |
+| Al2.7Ir |  | -67.8 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 6; `ORC-4F7X5PYCOO.28daec` |  |
+| Al3Ir |  | -65.7 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 2; `ORC-CVNXZ24MQM.fa0f6b` |  |
+| Al45Ir13 |  | -63 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 1; `ORC-VUTX73AUZN.e03990` |  |
+| Al45Ir13 |  | -61.8 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 4; `ORC-QBEOR26ZXW.719992` |  |
 | Al45Ir13 |  | -61.4 kJ/mol-atom ± 0.3 | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 4; `ORC-QBEOR26ZXW.617fb7` |  |
-| Al45Ir13 |  | -61.1 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 4; `ORC-QBEOR26ZXW.2a082a` |  |
-| Al45Ir13 |  | -60.6 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 1; `ORC-VUTX73AUZN.972cc0` |  |
-| Al9Ir2 |  | -52 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 1; `ORC-BUMGVSBVX5.170cb9` |  |
+| Al45Ir13 |  | -61.1 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 4; `ORC-QBEOR26ZXW.346a92` |  |
+| Al45Ir13 |  | -60.6 kJ/mol-atom | 0 | model |  |  | [1] JIANG 2006 | Table 4, p. 4, row 1; `ORC-VUTX73AUZN.f680b9` |  |
+| Al9Ir2 |  | -52 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 1; `ORC-BUMGVSBVX5.2659e2` |  |
 | AlIr |  | -92.8 kJ/mol-atom ± 1.8 |  | DFT |  |  | [1] JIANG 2006; _cites Jung 1992_ | Table 1, p. 2, row 4; `ORC-3HMBRDGRLN.549cde` |  |
-| AlIr |  | -91.9 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 3; `ORC-VIRFM6Z3AP.5b4cba` |  |
-| Al–Ir fcc |  | -50.2 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 7; `ORC-B6ERSBWI3Z` |  |
-| Al–Ir fcc |  | -41.1 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 6; `ORC-QFXUWJEXZL` |  |
-| Al–Ir fcc |  | -32.4 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 8; `ORC-SIZSHGRVIH` |  |
-| Al–Ir fcc |  | -5.7 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 5; `ORC-VJ2BVR2HME` |  |
-| Al–Ir fcc |  | -3.9 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 9; `ORC-TOQHGPBPW3` |  |
-| B2-AlIr | [AlIr](https://data.orchid-project.org/compounds/AlIr.html) | -118 kJ/mol-atom | 298.15 | experimental | -92.527 (mp-aaaaacun) | -91.306 (oqmd-10480) | [2] Abe 2008; _cites Ode 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2005.01.020) | Table 2, p. 3, row 20; `ORC-V3S6RNGLPA.43a09d` |  |
+| AlIr |  | -91.9 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 3; `ORC-VIRFM6Z3AP.7d3505` |  |
+| Al–Ir fcc |  | -50.2 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 7; `ORC-B6ERSBWI3Z.5d5c15` |  |
+| Al–Ir fcc |  | -41.1 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 6; `ORC-QFXUWJEXZL.9ac61d` |  |
+| Al–Ir fcc |  | -32.4 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 8; `ORC-SIZSHGRVIH.6ee1f1` |  |
+| Al–Ir fcc |  | -5.7 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 5; `ORC-VJ2BVR2HME.1e71c8` |  |
+| Al–Ir fcc |  | -3.9 kJ/mol-atom | 0 | DFT |  |  | [1] JIANG 2006 | Table 1, p. 2, row 9; `ORC-TOQHGPBPW3.4ad241` |  |
+| B2-AlIr | [AlIr](https://data.orchid-project.org/compounds/AlIr.html) | -118 kJ/mol-atom | 298.15 | experimental | -92.527 (mp-aaaaacun) | -91.306 (oqmd-10480) | [2] Abe 2008; _cites Ode 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2005.01.020) | Table 2, p. 3, row 20; `ORC-V3S6RNGLPA.ecff83` |  |
 
 ## Other properties
 
@@ -197,53 +197,53 @@ Table: Crystal structure, Al–Ir system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 7.674 Å |  | Al2.7Ir; _alloy: Ir 0.27027_ | model | [2] Abe 2008 | Table 2, p. 3, row 15; `ORC-S5AZ76Q6DC.12527f` |  |
-| Lattice a; _printed: a_ | 12.286 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | model | [2] Abe 2008 | Table 2, p. 3, row 10; `ORC-3WJSTZEJG2.23a92a` |  |
-| Lattice a; _printed: a_ | 12.286 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | experimental | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 11; `ORC-XLNCTI6HHB.342345` |  |
-| Lattice a; _printed: a_ | 4.246 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 14; `ORC-GSLOYSA7L2.8387cb` |  |
-| Lattice a; _printed: a_ | 4.3 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 13; `ORC-OFASMCE24B.7bf638` |  |
-| Lattice a; _printed: a_ | 4.25 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | model | [2] Abe 2008 | Table 2, p. 3, row 12; `ORC-Q7PYT3IU5C.33aae1` |  |
+| Lattice a; _printed: a_ | 7.674 Å |  | Al2.7Ir; _alloy: Ir 0.27027_ | model | [2] Abe 2008 | Table 2, p. 3, row 15; `ORC-S5AZ76Q6DC.203288` |  |
+| Lattice a; _printed: a_ | 12.286 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | model | [2] Abe 2008 | Table 2, p. 3, row 10; `ORC-3WJSTZEJG2.9257fa` |  |
+| Lattice a; _printed: a_ | 12.286 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | experimental | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 11; `ORC-XLNCTI6HHB.96f3ee` |  |
+| Lattice a; _printed: a_ | 4.246 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 14; `ORC-GSLOYSA7L2.f86f8a` |  |
+| Lattice a; _printed: a_ | 4.3 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 13; `ORC-OFASMCE24B.f31abb` |  |
+| Lattice a; _printed: a_ | 4.25 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | model | [2] Abe 2008 | Table 2, p. 3, row 12; `ORC-Q7PYT3IU5C.0af56f` |  |
 | Lattice a | 4.3 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 3; `ORC-UXXW2ABWU7.d20739` |  |
-| Lattice a; _printed: a_ | 16.76 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | model | [2] Abe 2008 | Table 2, p. 3, row 6; `ORC-5LGWGBQNFJ.a57b65` |  |
-| Lattice a; _printed: a_ | 16.771 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | unspecified | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 7; `ORC-KCSALOPUUZ.19de27` |  |
-| Lattice a; _printed: a_ | 8.906 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | model | [2] Abe 2008 | Table 2, p. 3, row 3; `ORC-27TTNLXWTM.6522f5` |  |
+| Lattice a; _printed: a_ | 16.76 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | model | [2] Abe 2008 | Table 2, p. 3, row 6; `ORC-5LGWGBQNFJ.71a2b6` |  |
+| Lattice a; _printed: a_ | 16.771 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | unspecified | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 7; `ORC-KCSALOPUUZ.847f73` |  |
+| Lattice a; _printed: a_ | 8.906 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | model | [2] Abe 2008 | Table 2, p. 3, row 3; `ORC-27TTNLXWTM.68ef7c` |  |
 | Lattice a | 6.4 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 1; `ORC-4UBGI5KKAR.ee8d01` |  |
-| Lattice a; _printed: a_ | 8.732 Å |  | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [2] Abe 2008; _cites Bostrom 2005_ [doi](https://doi.org/10.1002/zaac.200400418) | Table 2, p. 3, row 5; `ORC-5ZE7DDKKOZ.4b8fd5` |  |
-| Lattice a; _printed: a_ | 8.77 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 4; `ORC-SLTJK7NL2B.a15a92` |  |
+| Lattice a; _printed: a_ | 8.732 Å |  | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [2] Abe 2008; _cites Bostrom 2005_ [doi](https://doi.org/10.1002/zaac.200400418) | Table 2, p. 3, row 5; `ORC-5ZE7DDKKOZ.688ac4` |  |
+| Lattice a; _printed: a_ | 8.77 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 4; `ORC-SLTJK7NL2B.b65a64` |  |
 | Lattice a | 3.02 Å | 0 | AlIr; _alloy: Ir 0.5_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 5; `ORC-2POO2JY5NL.e27a03` |  |
-| Lattice a; _printed: a_ | 2.985 Å | 0 | B2-AlIr; _alloy: Ir 0.5_ | unspecified | [2] Abe 2008; _cites Ferro 1968_ | Table 2, p. 3, row 19; `ORC-DHGX64IQXL.008230` |  |
-| Lattice a; _printed: a_ | 3.02 Å | 0 | B2-AlIr; _alloy: Ir 0.5_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 18; `ORC-FWVMYUOZMC.4b48cf` |  |
-| Lattice a; _printed: a_ | 3.028 Å | 0 | B2-AlIr; _alloy: Ir 0.5_ | model | [2] Abe 2008 | Table 2, p. 3, row 17; `ORC-OT3Z6GZH5Q.8c044a` |  |
-| Lattice a; _printed: a_ | 6.184 Å | 0 | B32-AlIr; _alloy: Ir 0.5_ | model | [2] Abe 2008 | Table 2, p. 3, row 28; `ORC-BW4RNJDN5R.344c81` |  |
-| Lattice a; _printed: a_ | 3.878 Å | 0 | L10-AlIr; _alloy: Ir 0.5_ | model | [2] Abe 2008 | Table 2, p. 3, row 27; `ORC-KERB34OBJZ.403eb4` |  |
-| Lattice a; _printed: a_ | 3.877 Å | 0 | L12-Al3Ir; _alloy: Ir 0.25_ | model | [2] Abe 2008 | Table 2, p. 3, row 25; `ORC-J3CO5YSR3L.1bd0d9` |  |
-| Lattice a; _printed: a_ | 3.867 Å | 0 | L12-AlIr3; _alloy: Ir 0.75_ | model | [2] Abe 2008 | Table 2, p. 3, row 26; `ORC-GWLBKKKVRT.4f611e` |  |
+| Lattice a; _printed: a_ | 2.985 Å | 0 | B2-AlIr; _alloy: Ir 0.5_ | unspecified | [2] Abe 2008; _cites Ferro 1968_ | Table 2, p. 3, row 19; `ORC-DHGX64IQXL.337a24` |  |
+| Lattice a; _printed: a_ | 3.02 Å | 0 | B2-AlIr; _alloy: Ir 0.5_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 18; `ORC-FWVMYUOZMC.58145c` |  |
+| Lattice a; _printed: a_ | 3.028 Å | 0 | B2-AlIr; _alloy: Ir 0.5_ | model | [2] Abe 2008 | Table 2, p. 3, row 17; `ORC-OT3Z6GZH5Q.8bb7ab` |  |
+| Lattice a; _printed: a_ | 6.184 Å | 0 | B32-AlIr; _alloy: Ir 0.5_ | model | [2] Abe 2008 | Table 2, p. 3, row 28; `ORC-BW4RNJDN5R.38360f` |  |
+| Lattice a; _printed: a_ | 3.878 Å | 0 | L10-AlIr; _alloy: Ir 0.5_ | model | [2] Abe 2008 | Table 2, p. 3, row 27; `ORC-KERB34OBJZ.46d674` |  |
+| Lattice a; _printed: a_ | 3.877 Å | 0 | L12-Al3Ir; _alloy: Ir 0.25_ | model | [2] Abe 2008 | Table 2, p. 3, row 25; `ORC-J3CO5YSR3L.fbfdb1` |  |
+| Lattice a; _printed: a_ | 3.867 Å | 0 | L12-AlIr3; _alloy: Ir 0.75_ | model | [2] Abe 2008 | Table 2, p. 3, row 26; `ORC-GWLBKKKVRT.9c4cb1` |  |
 | Lattice a | 4.25 Å | 298.15 | Al3Ir; _alloy: Ir 0.25_ | experimental | [1] JIANG 2006; _cites Edshammar 1967_ | Table 2, p. 2, row 4; `ORC-JXTOR7WACV.cfbe45` |  |
 | Lattice a | 6.38 Å | 298.15 | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [1] JIANG 2006; _cites Edshammar 1968_ | Table 2, p. 2, row 2; `ORC-G2LIG7PR42.b21e7c` |  |
 | Lattice a | 2.98 Å | 298.15 | AlIr; _alloy: Ir 0.5_ | experimental | [1] JIANG 2006; _cites Esslinger 1957_ | Table 2, p. 2, row 6; `ORC-ZLI6LVYJIS.410c58` |  |
 | Lattice b | 4.3 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 3; `ORC-UXXW2ABWU7.cdf4e2` |  |
-| Lattice b; _printed: b_ | 12.321 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | model | [2] Abe 2008 | Table 2, p. 3, row 6; `ORC-5LGWGBQNFJ.49b154` |  |
-| Lattice b; _printed: b_ | 12.327 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | unspecified | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 7; `ORC-KCSALOPUUZ.68ec21` |  |
-| Lattice b; _printed: b_ | 6.491 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | model | [2] Abe 2008 | Table 2, p. 3, row 3; `ORC-27TTNLXWTM.6a61f5` |  |
+| Lattice b; _printed: b_ | 12.321 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | model | [2] Abe 2008 | Table 2, p. 3, row 6; `ORC-5LGWGBQNFJ.79f660` |  |
+| Lattice b; _printed: b_ | 12.327 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | unspecified | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 7; `ORC-KCSALOPUUZ.660dbd` |  |
+| Lattice b; _printed: b_ | 6.491 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | model | [2] Abe 2008 | Table 2, p. 3, row 3; `ORC-27TTNLXWTM.4def17` |  |
 | Lattice b | 6.47 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 1; `ORC-4UBGI5KKAR.fdb3dc` |  |
-| Lattice b; _printed: b_ | 6.43 Å |  | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [2] Abe 2008; _cites Bostrom 2005_ [doi](https://doi.org/10.1002/zaac.200400418) | Table 2, p. 3, row 5; `ORC-5ZE7DDKKOZ.7c1bf6` |  |
-| Lattice b; _printed: b_ | 6.47 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 4; `ORC-SLTJK7NL2B.5bf1b5` |  |
+| Lattice b; _printed: b_ | 6.43 Å |  | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [2] Abe 2008; _cites Bostrom 2005_ [doi](https://doi.org/10.1002/zaac.200400418) | Table 2, p. 3, row 5; `ORC-5ZE7DDKKOZ.15c4ee` |  |
+| Lattice b; _printed: b_ | 6.47 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 4; `ORC-SLTJK7NL2B.47e7cf` |  |
 | Lattice b | 3.02 Å | 0 | AlIr; _alloy: Ir 0.5_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 5; `ORC-2POO2JY5NL.4974b4` |  |
 | Lattice b | 4.25 Å | 298.15 | Al3Ir; _alloy: Ir 0.25_ | experimental | [1] JIANG 2006; _cites Edshammar 1967_ | Table 2, p. 2, row 4; `ORC-JXTOR7WACV.f870f1` |  |
 | Lattice b | 6.43 Å | 298.15 | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [1] JIANG 2006; _cites Edshammar 1968_ | Table 2, p. 2, row 2; `ORC-G2LIG7PR42.22557c` |  |
 | Lattice b | 2.98 Å | 298.15 | AlIr; _alloy: Ir 0.5_ | experimental | [1] JIANG 2006; _cites Esslinger 1957_ | Table 2, p. 2, row 6; `ORC-ZLI6LVYJIS.1a0e78` |  |
-| Lattice c; _printed: c_ | 27.341 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | model | [2] Abe 2008 | Table 2, p. 3, row 10; `ORC-3WJSTZEJG2.320dcc` |  |
-| Lattice c; _printed: c_ | 27.375 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | experimental | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 11; `ORC-XLNCTI6HHB.321808` |  |
-| Lattice c; _printed: c_ | 7.756 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 14; `ORC-GSLOYSA7L2.c871b7` |  |
-| Lattice c; _printed: c_ | 7.79 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 13; `ORC-OFASMCE24B.28f451` |  |
-| Lattice c; _printed: c_ | 7.76 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | model | [2] Abe 2008 | Table 2, p. 3, row 12; `ORC-Q7PYT3IU5C.7352bd` |  |
+| Lattice c; _printed: c_ | 27.341 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | model | [2] Abe 2008 | Table 2, p. 3, row 10; `ORC-3WJSTZEJG2.fea765` |  |
+| Lattice c; _printed: c_ | 27.375 Å |  | Al28Ir9; _alloy: Ir 0.243243_ | experimental | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 11; `ORC-XLNCTI6HHB.963a5a` |  |
+| Lattice c; _printed: c_ | 7.756 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 14; `ORC-GSLOYSA7L2.ec751e` |  |
+| Lattice c; _printed: c_ | 7.79 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 13; `ORC-OFASMCE24B.1604ab` |  |
+| Lattice c; _printed: c_ | 7.76 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | model | [2] Abe 2008 | Table 2, p. 3, row 12; `ORC-Q7PYT3IU5C.25da0e` |  |
 | Lattice c | 7.79 Å | 0 | Al3Ir; _alloy: Ir 0.25_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 3; `ORC-UXXW2ABWU7.7aac5d` |  |
-| Lattice c; _printed: c_ | 17.425 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | model | [2] Abe 2008 | Table 2, p. 3, row 6; `ORC-5LGWGBQNFJ.371589` |  |
-| Lattice c; _printed: c_ | 17.437 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | unspecified | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 7; `ORC-KCSALOPUUZ.29b7c6` |  |
-| Lattice c; _printed: c_ | 6.463 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | model | [2] Abe 2008 | Table 2, p. 3, row 3; `ORC-27TTNLXWTM.115379` |  |
+| Lattice c; _printed: c_ | 17.425 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | model | [2] Abe 2008 | Table 2, p. 3, row 6; `ORC-5LGWGBQNFJ.709543` |  |
+| Lattice c; _printed: c_ | 17.437 Å |  | Al45Ir13; _alloy: Ir 0.224138_ | unspecified | [2] Abe 2008; _cites Pavlyuchkov 2008_ [doi](https://doi.org/10.1016/j.intermet.2008.03.006) | Table 2, p. 3, row 7; `ORC-KCSALOPUUZ.28d859` |  |
+| Lattice c; _printed: c_ | 6.463 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | model | [2] Abe 2008 | Table 2, p. 3, row 3; `ORC-27TTNLXWTM.ecab7b` |  |
 | Lattice c | 8.77 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 1; `ORC-4UBGI5KKAR.aeef79` |  |
-| Lattice c; _printed: c_ | 6.378 Å |  | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [2] Abe 2008; _cites Bostrom 2005_ [doi](https://doi.org/10.1002/zaac.200400418) | Table 2, p. 3, row 5; `ORC-5ZE7DDKKOZ.081761` |  |
-| Lattice c; _printed: c_ | 6.4 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 4; `ORC-SLTJK7NL2B.d71a08` |  |
+| Lattice c; _printed: c_ | 6.378 Å |  | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [2] Abe 2008; _cites Bostrom 2005_ [doi](https://doi.org/10.1002/zaac.200400418) | Table 2, p. 3, row 5; `ORC-5ZE7DDKKOZ.8bc33d` |  |
+| Lattice c; _printed: c_ | 6.4 Å | 0 | Al9Ir2; _alloy: Ir 0.181818_ | DFT | [2] Abe 2008; _cites Jiang 2006_ | Table 2, p. 3, row 4; `ORC-SLTJK7NL2B.cf6987` |  |
 | Lattice c | 3.02 Å | 0 | AlIr; _alloy: Ir 0.5_ | DFT | [1] JIANG 2006 | Table 2, p. 2, row 5; `ORC-2POO2JY5NL.c9222d` |  |
 | Lattice c | 7.76 Å | 298.15 | Al3Ir; _alloy: Ir 0.25_ | experimental | [1] JIANG 2006; _cites Edshammar 1967_ | Table 2, p. 2, row 4; `ORC-JXTOR7WACV.a28030` |  |
 | Lattice c | 8.73 Å | 298.15 | Al9Ir2; _alloy: Ir 0.181818_ | experimental | [1] JIANG 2006; _cites Edshammar 1968_ | Table 2, p. 2, row 2; `ORC-G2LIG7PR42.40c5af` |  |
@@ -267,10 +267,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -280,42 +280,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

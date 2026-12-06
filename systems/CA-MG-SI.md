@@ -1,10 +1,10 @@
 # Ca–Mg–Si system
 
-> Ca–Mg–Si system: 63 accepted literature values (invariant reaction 22, phase equilibrium 18, crystal structure 13, phase transition 9) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ca–Mg–Si system: 78 accepted literature values (phase transition 24, invariant reaction 22, phase equilibrium 18, crystal structure 13) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CA-MG-SI.html · Markdown: https://data.orchid-project.org/systems/CA-MG-SI.md
 
-63 accepted literature values from 1 paper(s) (experimental 38, model 25); 0 calculated phase diagram(s). 57 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+78 accepted literature values from 1 paper(s) (experimental 53, model 25); 0 calculated phase diagram(s). 42 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CA-MG-SI.json) · [CSV](https://data.orchid-project.org/systems/CA-MG-SI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CA-MG-SI) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CA-MG-SI.html) · [Markdown](https://data.orchid-project.org/systems/CA-MG-SI.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 38 |
+| experimental | 53 |
 | model | 25 |
 
 Table: Accepted values by property group
@@ -20,7 +20,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 22 |
-| phase transition | 9 |
+| phase transition | 24 |
 | phase equilibrium | 18 |
 | crystal structure | 13 |
 | other property | 1 |
@@ -56,14 +56,24 @@ Table: Invariant reactions reported in the literature for the Ca–Mg–Si syste
 
 ## Other properties
 
-### Phase transition (9)
+### Phase transition (24)
 
 Table: Phase transition, Ca–Mg–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
+| Phase transition | 1194.55 K | 1194.55 | E3; _alloy: Ca 0.25, Mg 0.21, Si 0.54_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 46; `ORC-36N7UEN5UQ.1249f5` |  |
+| Phase transition | 1199.65 K | 1199.65 | E3; _alloy: Ca 0.25, Mg 0.21, Si 0.54_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 49; `ORC-7DZSZUCE6B.f6f275` |  |
+| Phase transition | 1208.25 K | 1208.25 | E3; _alloy: Ca 0.25, Mg 0.21, Si 0.54_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 48; `ORC-522IDV3LLS.ce4496` |  |
+| Phase transition | 1221.15 K | 1221.15 | E3; _alloy: Ca 0.25, Mg 0.21, Si 0.54_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 47; `ORC-CASVALDWOU.39931c` |  |
+| Phase transition | 1228.45 K | 1228.45 | E3; _alloy: Ca 0.25, Mg 0.21, Si 0.54_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 45; `ORC-MMK2HSHSYH.aff8c9` |  |
+| Phase transition | 1412.85 K | 1412.85 | U2; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 12; `ORC-P5CXNAJXES.0280f2` |  |
 | Phase transition | 1413.15 K | 1413.15 | L/L + CaSi; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 7; `ORC-A7T7JBGD7Q` |  |
+| Phase transition | 1417.45 K | 1417.45 | U2; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 11; `ORC-62JLKZUFJN.1f22c2` |  |
+| Phase transition | 1423.05 K | 1423.05 | U2; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 15; `ORC-FUUE5DJL7A.71dbc2` |  |
+| Phase transition | 1423.15 K | 1423.15 | U2; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 13; `ORC-ORTE6B4XDB.053999` |  |
 | Phase transition | 1424.15 K | 1424.15 | L/L + CaSi; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 10; `ORC-2I4ZPTA7GB` |  |
+| Phase transition | 1425.05 K | 1425.05 | U2; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 14; `ORC-C5MHFLDFKL.e91790` |  |
 | Phase transition | 1446.15 K | 1446.15 | L/L + CaSi; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 6; `ORC-M4OUDFXTSX` |  |
 | Phase transition | 1447.15 K | 1447.15 | L/L + Ca2Si; _alloy: Ca 0.34, Mg 0.5, Si 0.16_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 57; `ORC-PK77FH52V7` |  |
 | Phase transition | 1447.45 K | 1447.45 | L/L + Ca2Si; _alloy: Ca 0.34, Mg 0.5, Si 0.16_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 56; `ORC-POIZWP4NQN` |  |
@@ -71,6 +81,11 @@ Table: Phase transition, Ca–Mg–Si system
 | Phase transition | 1451.15 K | 1451.15 | L/L + CaSi; _alloy: Ca 0.34, Mg 0.16, Si 0.5_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 9; `ORC-HIVBG7HVWC` |  |
 | Phase transition | 1454.75 K | 1454.75 | L/L + Ca2Si; _alloy: Ca 0.34, Mg 0.5, Si 0.16_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 55; `ORC-UGBRMARGAY` |  |
 | Phase transition | 1467.45 K | 1467.45 | L/L + Ca2Si; _alloy: Ca 0.34, Mg 0.5, Si 0.16_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 58; `ORC-5C4EGUZSD2` |  |
+| Phase transition | 1495.05 K | 1495.05 | Melting temp. CaMgSi; _alloy: Ca 0.33, Mg 0.33, Si 0.33_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 1; `ORC-HDCTL3GM2Z.421be1` |  |
+| Phase transition | 1501.05 K | 1501.05 | Melting temp. CaMgSi; _alloy: Ca 0.33, Mg 0.33, Si 0.33_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 2; `ORC-LTA2S6U4H6.6849d4` |  |
+| Phase transition | 1506.85 K | 1506.85 | Melting temp. CaMgSi; _alloy: Ca 0.33, Mg 0.33, Si 0.33_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 4; `ORC-JDOXFMMH3P.4e6485` |  |
+| Phase transition | 1507.15 K | 1507.15 | Melting temp. CaMgSi; _alloy: Ca 0.33, Mg 0.33, Si 0.33_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 3; `ORC-3ANAHGMXDE.31f32e` |  |
+| Phase transition | 1507.45 K | 1507.45 | Melting temp. CaMgSi; _alloy: Ca 0.33, Mg 0.33, Si 0.33_ | experimental | [1] Gröbner 2003 | Table 5, p. 6, row 5; `ORC-DRDC6AUWCQ.232e20` |  |
 
 ### Phase equilibrium (18)
 
@@ -133,8 +148,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -144,22 +159,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -132,17 +132,17 @@ Table: Enthalpies of formation, Co–Cr system (11)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B2 |  | 16.597 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 9; `ORC-HBJRP77ZUY.723a24` |  |
-| B2-β |  | 11.99 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 11; `ORC-VFAGMP4DJH.b72889` |  |
-| CoCr | [CoCr](https://data.orchid-project.org/compounds/CoCr.html) | 6.77 kJ/mol-atom | 473 | experimental | 14.816 (mp-aaacfmex) | 2.922 (oqmd-1484947) | [2] Liu 2015; _cites ref. 67_ | p. 9; `ORC-PTULCSFOQW` | “However, Downie and Arslan \[67\] measured the formation enthalpy of one σCoCr sample close to the composition of the end-member σ-(Co)8(Cr)18(Cr)4 at 473 K and found ΔfH = 6.77 kJ/mol-atom.” |
-| L12-γ’ |  | -10.48 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 12; `ORC-TVEF5FPR33.27003d` |  |
-| L12-γ’ |  | -5.04 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 10; `ORC-BQZ45U6GCO.1a056d` |  |
-| γ' |  | -10.48 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 12; `ORC-TVEF5FPR33.1e3809` |  |
-| γ' |  | -5.04 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 10; `ORC-BQZ45U6GCO.1a17bc` |  |
-| γ'-L12 |  | 6.475 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 27; `ORC-MG3TNZV7PT.94413f` |  |
-| γ'-L12 |  | 18.079 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 28; `ORC-Y7PZJXNHY6.b22716` |  |
-| σ |  | 6.77 per mol-atom ± 0.05 | 298.15 | experimental |  |  | [1] Liu 2016; _cites ref. 14_ | Table 5, p. 39, row 7; `ORC-RMYLUJSJJC.4c8284` |  |
-| σ |  | 6.77 kJ/mol-atom | 473 | experimental |  |  | [1] Liu 2016; _cites ref. 14_ | p. 17; `ORC-TE2V2M76I2` | “Downie and Arslan \[14\] studied the formation enthalpy of one σ-CoCr sample close to the composition of the end-member σ-(Co)8(Cr)18(Cr)4 at 473 K and measured enthalpies of formation of 6.77 kJ/molatom.” |
+| B2 |  | 16.597 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 9; `ORC-HBJRP77ZUY.11daae` |  |
+| B2-β |  | 11.99 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 11; `ORC-VFAGMP4DJH.542fa7` |  |
+| L12-γ’ |  | -10.48 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 12; `ORC-TVEF5FPR33.748040` |  |
+| L12-γ’ |  | -5.04 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 10; `ORC-BQZ45U6GCO.92bebe` |  |
+| γ' |  | -10.48 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 12; `ORC-TVEF5FPR33.f4fb4c` |  |
+| γ' |  | -5.04 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 10; `ORC-BQZ45U6GCO.7f213b` |  |
+| γ'-L12 |  | 6.475 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 27; `ORC-MG3TNZV7PT.6ba9e0` |  |
+| γ'-L12 |  | 18.079 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 28; `ORC-Y7PZJXNHY6.9d229f` |  |
+| σ |  | 6.77 kJ/mol-atom ± 0.05 | 473 | experimental |  |  | [2] Liu 2015; _cites ref. 67_ | p. 9; `ORC-PTULCSFOQW.e6e330` | “However, Downie and Arslan \[67\] measured the formation enthalpy of one σCoCr sample close to the composition of the end-member σ-(Co)8(Cr)18(Cr)4 at 473 K and found ΔfH = 6.77 kJ/mol-atom.” |
+| σ |  | 6.77 per mol-atom ± 0.05 | 473 | experimental |  |  | [1] Liu 2016; _cites ref. 14_ | Table 5, p. 39, row 7; `ORC-RMYLUJSJJC.7e0dcc` |  |
+| σ |  | 6.77 kJ/mol-atom | 473 | experimental |  |  | [1] Liu 2016; _cites ref. 14_ | p. 17; `ORC-TE2V2M76I2.21e4ea` | “Downie and Arslan \[14\] studied the formation enthalpy of one σ-CoCr sample close to the composition of the end-member σ-(Co)8(Cr)18(Cr)4 at 473 K and measured enthalpies of formation of 6.77 kJ/molatom.” |
 
 ## Other properties
 
@@ -166,12 +166,12 @@ Table: Formation, Co–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS298_ | 1.031 J/mol-atom/K | 298.15 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 9; `ORC-HBJRP77ZUY.bec66f` |  |
-| Entropy of formation; _printed: ΔfS298_ | -2.176 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 27; `ORC-MG3TNZV7PT.47ad3c` |  |
-| Entropy of formation; _printed: ΔfS298_ | 4.662 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 28; `ORC-Y7PZJXNHY6.6797f4` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 16.289 kJ/mol-atom | 298.15 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 9; `ORC-HBJRP77ZUY.61fa9d` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 7.123 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 27; `ORC-MG3TNZV7PT.31e556` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 16.69 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 28; `ORC-Y7PZJXNHY6.ff3a0d` |  |
+| Entropy of formation; _printed: ΔfS298_ | 1.031 J/mol-atom/K | 298.15 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 9; `ORC-HBJRP77ZUY.830e18` |  |
+| Entropy of formation; _printed: ΔfS298_ | -2.176 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 27; `ORC-MG3TNZV7PT.25b573` |  |
+| Entropy of formation; _printed: ΔfS298_ | 4.662 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 28; `ORC-Y7PZJXNHY6.34b2d6` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 16.289 kJ/mol-atom | 298.15 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 9; `ORC-HBJRP77ZUY.a486a6` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 7.123 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 27; `ORC-MG3TNZV7PT.071780` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 16.69 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 28; `ORC-Y7PZJXNHY6.389de8` |  |
 
 ### Mixing / partial (15)
 
@@ -179,21 +179,21 @@ Table: Mixing / partial, Co–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | 9.59 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.75_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 6; `ORC-52RX4KJCDS` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 9.99 kJ/mol-atom | 0 | A2; _alloy: Co 0.75, Cr 0.25_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 4; `ORC-5DVIFPHSFN` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 9.59 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 12; `ORC-JOQ23RZ4JF` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 11.98 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Cr 0.5_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 5; `ORC-UQKZUDGG6O` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 11.98 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 11; `ORC-VFAGMP4DJH.f7e83c` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 9.99 kJ/mol-atom | 0 | A2; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 10; `ORC-VLHDYN3XNT` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 11.99 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 19; `ORC-6OYLJDF5W6` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 11.99 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 22; `ORC-CWVXPYGUEK` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 11.99 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 8, p. 42, row 6; `ORC-GAPJTWRZML` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -7.568 kJ/mol-atom |  | fcc; _alloy: Co 0.5, Cr 0.5_ | DFT | [4] Bracq 2021 | Table 1, p. 4, row 1; `ORC-4D6QTOCWEW.cd49a1` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -5.46 kJ/mol-atom | 0 | γ; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 11; `ORC-5I6MP4KN2N` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.9 kJ/mol-atom | 0 | γ; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 10; `ORC-BQZ45U6GCO.c1d891` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -6.86 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 12; `ORC-TVEF5FPR33.0f9888` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -10.48 kJ/mol-atom | 0 | γ’; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 6; `ORC-I5JKIVXLI4` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -5.04 kJ/mol-atom | 0 | γ’; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 9; `ORC-RUQIJPW7LX` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 9.59 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.75_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 6; `ORC-52RX4KJCDS.ad3fc2` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 9.99 kJ/mol-atom | 0 | A2; _alloy: Co 0.75, Cr 0.25_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 4; `ORC-5DVIFPHSFN.8ec716` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 9.59 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 12; `ORC-JOQ23RZ4JF.a0fa96` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 11.98 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Cr 0.5_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 5; `ORC-UQKZUDGG6O.f47e6b` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 11.98 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 11; `ORC-VFAGMP4DJH.09871b` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 9.99 kJ/mol-atom | 0 | A2; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 10; `ORC-VLHDYN3XNT.9b0b7f` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 11.99 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [2] Liu 2015 | Table 4, p. 13, row 19; `ORC-6OYLJDF5W6.9bcc32` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 11.99 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 22; `ORC-CWVXPYGUEK.ab8166` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 11.99 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016; _cites Al11Cr2_ | Table 8, p. 42, row 6; `ORC-GAPJTWRZML.93be87` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -7.568 kJ/mol-atom |  | fcc; _alloy: Co 0.5, Cr 0.5_ | DFT | [4] Bracq 2021 | Table 1, p. 4, row 1; `ORC-4D6QTOCWEW.227246` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -5.46 kJ/mol-atom | 0 | γ; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 11; `ORC-5I6MP4KN2N.4a6732` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.9 kJ/mol-atom | 0 | γ; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 10; `ORC-BQZ45U6GCO.3ee6cc` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -6.86 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 12; `ORC-TVEF5FPR33.9202be` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -10.48 kJ/mol-atom | 0 | γ’; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 6; `ORC-I5JKIVXLI4.b676a6` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -5.04 kJ/mol-atom | 0 | γ’; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 9; `ORC-RUQIJPW7LX.a87d2d` |  |
 
 ### Activity / EMF / Gibbs energy (2)
 
@@ -201,8 +201,8 @@ Table: Activity / EMF / Gibbs energy, Co–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| gibbs energy contribution; _printed: magG Co_ | -9.917 kJ/mol | 0.1 | HCP | model | [5] Wang 2019; _cites Fernandez 1987_ [doi](https://doi.org/10.1007/bf00567107) | p. 4; `ORC-Q4L27QR5TB.a380fa` | “Using the current CALPHAD description of Co \[50\], the magnetic contribution HCP to the total Gibbs energy of the HCP Co, magG Co , is -8.531 kJ/mol at 0 K and -6.417 kJ/mol at 298.25 K compared to -9.917 kJ/mol at 0.1 K if the experimental magnetic moment is used.” |
-| gibbs energy contribution; _printed: magG Co_ | -6.417 kJ/mol | 298.25 | HCP | model | [5] Wang 2019; _cites Fernandez 1987_ [doi](https://doi.org/10.1007/bf00567107) | p. 4; `ORC-Q4L27QR5TB.811a72` | “Using the current CALPHAD description of Co \[50\], the magnetic contribution HCP to the total Gibbs energy of the HCP Co, magG Co , is -8.531 kJ/mol at 0 K and -6.417 kJ/mol at 298.25 K compared to -9.917 kJ/mol at 0.1 K if the experimental magnetic moment is used.” |
+| gibbs energy contribution; _printed: magG Co_ | -9.917 kJ/mol | 0.1 | HCP | model | [5] Wang 2019; _cites Fernandez 1987_ [doi](https://doi.org/10.1007/bf00567107) | p. 4; `ORC-Q4L27QR5TB.101ebe` | “Using the current CALPHAD description of Co \[50\], the magnetic contribution HCP to the total Gibbs energy of the HCP Co, magG Co , is -8.531 kJ/mol at 0 K and -6.417 kJ/mol at 298.25 K compared to -9.917 kJ/mol at 0.1 K if the experimental magnetic moment is used.” |
+| gibbs energy contribution; _printed: magG Co_ | -6.417 kJ/mol | 298.25 | HCP | model | [5] Wang 2019; _cites Fernandez 1987_ [doi](https://doi.org/10.1007/bf00567107) | p. 4; `ORC-Q4L27QR5TB.c15f82` | “Using the current CALPHAD description of Co \[50\], the magnetic contribution HCP to the total Gibbs energy of the HCP Co, magG Co , is -8.531 kJ/mol at 0 K and -6.417 kJ/mol at 298.25 K compared to -9.917 kJ/mol at 0.1 K if the experimental magnetic moment is used.” |
 
 ### Crystal structure (3)
 
@@ -210,9 +210,9 @@ Table: Crystal structure, Co–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Molar volume; _printed: V0_ | 11.6 Å3/atom | 298.15 | B2 CoCr; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 13; `ORC-FUNVIZITEW` |  |
-| Molar volume; _printed: V0_ | 10.56 Å3/atom | 298.15 | γ'-L12 Co3Cr; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 29; `ORC-5Y7U5ERUWP` |  |
-| Molar volume; _printed: V0_ | 11.367 Å3/atom | 298.15 | γ'-L12 Cr3Co; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 30; `ORC-5Z6G66MRKW` |  |
+| Molar volume; _printed: V0_ | 11.6 Å3/atom | 298.15 | B2 CoCr; _alloy: Co 0.5, Cr 0.5_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 13; `ORC-FUNVIZITEW.1a9942` |  |
+| Molar volume; _printed: V0_ | 10.56 Å3/atom | 298.15 | γ'-L12 Co3Cr; _alloy: Co 0.75, Cr 0.25_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 29; `ORC-5Y7U5ERUWP.42718c` |  |
+| Molar volume; _printed: V0_ | 11.367 Å3/atom | 298.15 | γ'-L12 Cr3Co; _alloy: Co 0.25, Cr 0.75_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 30; `ORC-5Z6G66MRKW.2dc4af` |  |
 
 ## Sources
 
@@ -226,10 +226,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -239,42 +239,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

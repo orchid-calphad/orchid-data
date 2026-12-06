@@ -1,10 +1,10 @@
 # Mn–S system
 
-> Mn–S system: 6 accepted literature values (phase transition 6) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Mn–S system: 6 accepted literature values (phase transition 6) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/MN-S.html · Markdown: https://data.orchid-project.org/systems/MN-S.md
 
-6 accepted literature values from 2 paper(s) (experimental 4, model 2); 3 calculated phase diagram(s). 8 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+6 accepted literature values from 2 paper(s) (experimental 4, model 2); 2 calculated phase diagram(s). 8 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/MN-S.json) · [CSV](https://data.orchid-project.org/systems/MN-S.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#MN-S) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#MN-S/MnS-00Oht.json) · [phases (11)](https://data.orchid-project.org/phases/pages/MN-S.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/MN-S.html) · [Markdown](https://data.orchid-project.org/systems/MN-S.md)
 
@@ -30,28 +30,21 @@ Table: Assessments with a calculated phase diagram
 | TDB file | Assessment | SHA-256 | Links |
 |---|---|---|---|
 | MnS-00Oht.tdb | H. Ohtani, K. Oikawa, K. Ishida, High Temp. Mater. Proc., 19, 197-210(2000). [doi:10.1515/HTMP.2000.19.3-4.197](https://doi.org/10.1515/HTMP.2000.19.3-4.197) | `327a611384ae600b84805454abbd0fdb2a12073a0f9faf089c645e87db8f34d8` | [viewer](https://orchid-project.org/phase-diagrams/#MN-S/MnS-00Oht.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/MnS-00Oht.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/MnS-00Oht.json) |
-| MnS-15Dil.tdb | D. Dilner, H. Mao, M. Selleby, Calphad, 48, 95-105(2015). [doi:10.1016/j.calphad.2014.11.004](https://doi.org/10.1016/j.calphad.2014.11.004) | `1bae6a84eb44ebb458c32ab26e979e7f55744d2fc27ad30dc5d43d7d942da1e3` | [viewer](https://orchid-project.org/phase-diagrams/#MN-S/MnS-15Dil.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/MnS-15Dil.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/MnS-15Dil.json) |
 | MnS-98Mie.tdb | J. Miettinen, B. Hallstedt, Calphad, 22, 257-73(1998). [doi:10.1016/S0364-5916(98)00027-3](https://doi.org/10.1016/S0364-5916%2898%2900027-3) | `345407844111fa7def86ff4c462f96782891aae174813cc448670541cf04bea5` | [viewer](https://orchid-project.org/phase-diagrams/#MN-S/MnS-98Mie.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/MnS-98Mie.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/MnS-98Mie.json) |
 
 Table: Calculated three-phase invariants (model, mole fraction of the second component)
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
-| MnS-00Oht.tdb | 1927.32 | LIQUID (x(S) 0.5) + MNS_B1 (x(S) 0.5) + ORTHORHOMBIC_S (x(S) 1) |
+| MnS-00Oht.tdb | 1927.32 | MNS_B1 (x(S) 0.5) + LIQUID (x(S) 0.5) + MONOCLINIC_S (x(S) 1) |
+| MnS-00Oht.tdb | 1927.32 | LIQUID (x(S) 0.5) + MNS_B1 (x(S) 0.5) + MONOCLINIC_S (x(S) 1) |
 | MnS-00Oht.tdb | 1839.54 | LIQUID (x(S) 0.00839) + LIQUID#2 (x(S) 0.47377) + MNS_B1 (x(S) 0.5) |
 | MnS-00Oht.tdb | 1516.45 | BCC_A2 (x(S) 0) + LIQUID (x(S) 0.00174) + MNS_B1 (x(S) 0.5) |
 | MnS-00Oht.tdb | 1411.01 | BCC_A2 (x(S) 0) + FCC_A1 (x(S) 0) + MNS_B1 (x(S) 0.5) |
 | MnS-00Oht.tdb | 1359.99 | CUB_A13 (x(S) 0) + FCC_A1 (x(S) 0) + MNS_B1 (x(S) 0.5) |
 | MnS-00Oht.tdb | 980 | CUB_A13 (x(S) 0) + CBCC_A12 (x(S) 0) + MNS_B1 (x(S) 0.5) |
-| MnS-15Dil.tdb | 1853.05 | ION#2 (x(S) 0.00869) + ION (x(S) 0.49518) + MNS_B1 (x(S) 0.5) |
-| MnS-15Dil.tdb | 1516.18 | BCC_A2 (x(S) 0) + ION (x(S) 0.00192) + MNS_B1 (x(S) 0.5) |
-| MnS-15Dil.tdb | 1411.01 | BCC_A2 (x(S) 0) + FCC_A1 (x(S) 0) + MNS_B1 (x(S) 0.5) |
-| MnS-15Dil.tdb | 1359.99 | CUB_A13 (x(S) 0) + FCC_A1 (x(S) 0) + MNS_B1 (x(S) 0.5) |
-| MnS-15Dil.tdb | 1285.17 | MNS_B1 (x(S) 0.5) + ION (x(S) 0.5834) + ION#2 (x(S) 0.99847) |
-| MnS-15Dil.tdb | 980 | CUB_A13 (x(S) 0) + CBCC_A12 (x(S) 0) + MNS_B1 (x(S) 0.5) |
-| MnS-15Dil.tdb | 567.18 | MNS_B1 (x(S) 0.5) + MNS2_C2 (x(S) 0.66667) + ION (x(S) 1) |
-| MnS-15Dil.tdb | 384.34 | MNS2_C2 (x(S) 0.66667) + ORTHORHOMBIC_S (x(S) 1) + ION (x(S) 1) |
-| MnS-98Mie.tdb | 1970.41 | LIQUID (x(S) 0.5) + MNS_B1 (x(S) 0.5) + ORTHORHOMBIC_S (x(S) 1) |
+| MnS-00Oht.tdb | 368.33 | MNS_B1 (x(S) 0.5) + ORTHORHOMBIC_S (x(S) 1) + MONOCLINIC_S (x(S) 1) |
+| MnS-98Mie.tdb | 1970.41 | MNS_B1 (x(S) 0.5) + LIQUID (x(S) 0.5) + MONOCLINIC_S (x(S) 1) |
 | MnS-98Mie.tdb | 1844.44 | LIQUID (x(S) 0.00801) + LIQUID#2 (x(S) 0.47217) + MNS_B1 (x(S) 0.5) |
 | MnS-98Mie.tdb | 1518.71 | BCC_A2 (x(S) 0.00156) + LIQUID (x(S) 0.00182) + MNS_B1 (x(S) 0.5) |
 | MnS-98Mie.tdb | 1412.1 | BCC_A2 (x(S) 0.00146) + FCC_A1 (x(S) 0.00158) + MNS_B1 (x(S) 0.5) |
@@ -61,6 +54,7 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | MnS-98Mie.tdb | 1349.37 | CUB_A13 (x(S) 0) + FCC_A1 (x(S) 0.00148) + MNS_B1 (x(S) 0.5) |
 | MnS-98Mie.tdb | 1349.36 | CUB_A13 (x(S) 0) + FCC_A1 (x(S) 0.00146) + MNS_B1 (x(S) 0.5) |
 | MnS-98Mie.tdb | 980 | CUB_A13 (x(S) 0) + CBCC_A12 (x(S) 0) + MNS_B1 (x(S) 0.5) |
+| MnS-98Mie.tdb | 368.33 | MNS_B1 (x(S) 0.5) + ORTHORHOMBIC_S (x(S) 1) + MONOCLINIC_S (x(S) 1) |
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/MN/MN-S.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/MN/MN-S.json) · [CALPHAD hull MnS-00Oht](https://data.orchid-project.org/hulls/calphad-sgte/MN/MN-S--MnS-00Oht.json) · [CALPHAD hull MnS-98Mie](https://data.orchid-project.org/hulls/calphad-sgte/MN/MN-S--MnS-98Mie.json)
 
@@ -88,10 +82,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -101,42 +95,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

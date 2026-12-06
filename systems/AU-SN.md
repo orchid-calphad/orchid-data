@@ -264,20 +264,20 @@ Table: Enthalpies of formation, Au–Sn system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| AuSn |  | -18.77 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-2IBLN5L776.18fe42` |  |
-| AuSn |  | -15.75 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 6; `ORC-TW7ETN7RCX.1fad08` |  |
-| AuSn |  | -15.69 kJ/mol (basis unstated) | 78 | experimental |  |  | [4] Dong 2009 | Table II, p. 4, row 3; `ORC-6ZSMMADQ6T.80400b` |  |
-| AuSn |  | -15.69 kJ/mol (basis unstated) | 78 | model |  |  | [5] Hu 2022; _cites Dong 2009_ [doi](https://doi.org/10.1007/s11664-009-0874-4) | p. 4; `ORC-ZBM64AUPWR` | “In order to compare the accuracy of two results, Dong et al \[13\] took BCT-type Sn as the reference state and the experimental value of AuSn at 78K was set to -15.69 kJ mol-1 but there was still a certain deviation from the calculated value of -18.77 kJ mol-1.” |
-| AuSn |  | -14.88 kJ/mol (basis unstated) | 78 | experimental |  |  | [4] Dong 2009; _cites Jena 1979_ [doi](https://doi.org/10.1007/bf02662555) | Table II, p. 4, row 4; `ORC-6LD53PH6EE.1bb395` |  |
-| AuSn2 |  | -13.38 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 8; `ORC-AKLXBKBF5F.00a1c2` |  |
-| AuSn2 | [AuSn2](https://data.orchid-project.org/compounds/AuSn2.html) | -13.38 kJ/mol-atom |  | model | -12.827 (mp-aaaaaceg) | -18.403 (oqmd-10801) | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 5; `ORC-BLSKDX5HCD` |  |
-| AuSn2 |  | -13.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-DEOGVC45WU.1fcb3d` |  |
-| AuSn2 |  | -13.1 kJ/mol-atom | 0 | DFT |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 4; `ORC-XGZZYGM7HQ` |  |
-| AuSn4 | [AuSn4](https://data.orchid-project.org/compounds/AuSn4.html) | -7.2 kJ/mol-atom |  | model | -7.214 (mp-aaaaacbp) | -13.929 (oqmd-19456) | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 7; `ORC-4GAKBU4NV4` |  |
-| AuSn4 |  | -7.19 kJ/mol-atom | 0 | DFT |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 6; `ORC-44RSKX6UYU` |  |
-| NiAs-type AuSn |  | -18.77 kJ/mol-atom | 0 | DFT |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 2; `ORC-NQV4V7MQKW` |  |
-| NiAs-type AuSn |  | -15.75 kJ/mol-atom |  | model |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 3; `ORC-RIJYLMW6P5` |  |
-| NiAs-type AuSn |  | -15.69 kJ/mol-atom | 78 | experimental |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 1; `ORC-DDX4WWUX3A` |  |
+| AuSn |  | -18.77 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-2IBLN5L776.ed28f4` |  |
+| AuSn |  | -15.75 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 6; `ORC-TW7ETN7RCX.3ea4c6` |  |
+| AuSn |  | -15.69 kJ/mol (basis unstated) | 78 | experimental |  |  | [4] Dong 2009 | Table II, p. 4, row 3; `ORC-6ZSMMADQ6T.50dcf2` |  |
+| AuSn |  | -15.69 kJ/mol (basis unstated) | 78 | model |  |  | [5] Hu 2022; _cites Dong 2009_ [doi](https://doi.org/10.1007/s11664-009-0874-4) | p. 4; `ORC-ZBM64AUPWR.feeb7e` | “In order to compare the accuracy of two results, Dong et al \[13\] took BCT-type Sn as the reference state and the experimental value of AuSn at 78K was set to -15.69 kJ mol-1 but there was still a certain deviation from the calculated value of -18.77 kJ mol-1.” |
+| AuSn |  | -14.88 kJ/mol (basis unstated) | 78 | experimental |  |  | [4] Dong 2009; _cites Jena 1979_ [doi](https://doi.org/10.1007/bf02662555) | Table II, p. 4, row 4; `ORC-6LD53PH6EE.dcda4e` |  |
+| AuSn2 |  | -13.38 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 8; `ORC-AKLXBKBF5F.413fa1` |  |
+| AuSn2 | [AuSn2](https://data.orchid-project.org/compounds/AuSn2.html) | -13.38 kJ/mol-atom |  | model | -12.827 (mp-aaaaaceg) | -18.403 (oqmd-10801) | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 5; `ORC-BLSKDX5HCD.4ba528` |  |
+| AuSn2 |  | -13.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-DEOGVC45WU.78bf7c` |  |
+| AuSn2 |  | -13.1 kJ/mol-atom | 0 | DFT |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 4; `ORC-XGZZYGM7HQ.bf7159` |  |
+| AuSn4 | [AuSn4](https://data.orchid-project.org/compounds/AuSn4.html) | -7.2 kJ/mol-atom |  | model | -7.214 (mp-aaaaacbp) | -13.929 (oqmd-19456) | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 7; `ORC-4GAKBU4NV4.018295` |  |
+| AuSn4 |  | -7.19 kJ/mol-atom | 0 | DFT |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 6; `ORC-44RSKX6UYU.de7824` |  |
+| NiAs-type AuSn |  | -18.77 kJ/mol-atom | 0 | DFT |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 2; `ORC-NQV4V7MQKW.81b8da` |  |
+| NiAs-type AuSn |  | -15.75 kJ/mol-atom |  | model |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 3; `ORC-RIJYLMW6P5.2971b1` |  |
+| NiAs-type AuSn |  | -15.69 kJ/mol-atom | 78 | experimental |  |  | [5] Hu 2022; _cites Dong 2009_ | Table 3, p. 4, row 1; `ORC-DDX4WWUX3A.32df50` |  |
 
 ## Other properties
 
@@ -311,9 +311,9 @@ Table: Crystal structure, Au–Sn system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 5.465 Å | 0 | Au5Sn; _alloy: Sn 0.166667_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 7; `ORC-KIWM4RBABW.ba5472` |  |
-| Lattice a; _printed: a_ | 3.824 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-W4EOYM4IQN.a83e42` |  |
+| Lattice a; _printed: a_ | 3.824 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-W4EOYM4IQN.8e7d73` |  |
 | Lattice a | 4.397 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 1; `ORC-YMPQAXXXGU.8071ad` |  |
-| Lattice a; _printed: a_ | 7.025 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-CWS4QMYDMG.c2e86c` |  |
+| Lattice a; _printed: a_ | 7.025 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-CWS4QMYDMG.dbd7e7` |  |
 | Lattice a | 7.128 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 3; `ORC-KYUPMVCJRL.60c1d9` |  |
 | Lattice a | 6.664 Å | 0 | AuSn4; _alloy: Sn 0.8_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 5; `ORC-6BNOUXIRQA.b911f7` |  |
 | Lattice a | 5.092 Å | 298.15 | Au5Sn; _alloy: Sn 0.166667_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 8; `ORC-XVZETJX6FG.223fcd` |  |
@@ -321,9 +321,9 @@ Table: Crystal structure, Au–Sn system
 | Lattice a | 6.898 Å | 298.15 | AuSn2; _alloy: Sn 0.666667_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 4; `ORC-6K5G6ONCDH.a88316` |  |
 | Lattice a | 6.512 Å | 298.15 | AuSn4; _alloy: Sn 0.8_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 6; `ORC-QXLTKNNPOY.8247b2` |  |
 | Lattice b | 5.465 Å | 0 | Au5Sn; _alloy: Sn 0.166667_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 7; `ORC-KIWM4RBABW.3167fb` |  |
-| Lattice b; _printed: b_ | 2.208 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-W4EOYM4IQN.67311b` |  |
+| Lattice b; _printed: b_ | 2.208 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-W4EOYM4IQN.a2f799` |  |
 | Lattice b | 4.397 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 1; `ORC-YMPQAXXXGU.f52b3c` |  |
-| Lattice b; _printed: b_ | 7.182 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-CWS4QMYDMG.041e03` |  |
+| Lattice b; _printed: b_ | 7.182 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-CWS4QMYDMG.b19b12` |  |
 | Lattice b | 7.25 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 3; `ORC-KYUPMVCJRL.4fa82d` |  |
 | Lattice b | 6.534 Å | 0 | AuSn4; _alloy: Sn 0.8_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 5; `ORC-6BNOUXIRQA.cb5464` |  |
 | Lattice b | 5.092 Å | 298.15 | Au5Sn; _alloy: Sn 0.166667_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 8; `ORC-XVZETJX6FG.4242b6` |  |
@@ -331,9 +331,9 @@ Table: Crystal structure, Au–Sn system
 | Lattice b | 7.011 Å | 298.15 | AuSn2; _alloy: Sn 0.666667_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 4; `ORC-6K5G6ONCDH.69fb2b` |  |
 | Lattice b | 6.516 Å | 298.15 | AuSn4; _alloy: Sn 0.8_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 6; `ORC-QXLTKNNPOY.6d8a4e` |  |
 | Lattice c | 13.669 Å | 0 | Au5Sn; _alloy: Sn 0.166667_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 7; `ORC-KIWM4RBABW.8dc5aa` |  |
-| Lattice c; _printed: c_ | 5.677 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-W4EOYM4IQN.48b6e3` |  |
+| Lattice c; _printed: c_ | 5.677 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 5; `ORC-W4EOYM4IQN.85f53b` |  |
 | Lattice c | 5.758 Å | 0 | AuSn; _alloy: Sn 0.5_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 1; `ORC-YMPQAXXXGU.9e97c5` |  |
-| Lattice c; _printed: c_ | 12.12 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-CWS4QMYDMG.440f71` |  |
+| Lattice c; _printed: c_ | 12.12 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [4] Dong 2009 | Table II, p. 4, row 7; `ORC-CWS4QMYDMG.edcaef` |  |
 | Lattice c | 11.788 Å | 0 | AuSn2; _alloy: Sn 0.666667_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 3; `ORC-KYUPMVCJRL.edcc1e` |  |
 | Lattice c | 11.917 Å | 0 | AuSn4; _alloy: Sn 0.8_ | DFT | [5] Hu 2022 | Table 6, p. 8, row 5; `ORC-6BNOUXIRQA.b47c9b` |  |
 | Lattice c | 14.333 Å | 298.15 | Au5Sn; _alloy: Sn 0.166667_ | experimental | [5] Hu 2022; _cites Chevalier 1988_ | Table 6, p. 8, row 8; `ORC-XVZETJX6FG.69b33c` |  |
@@ -354,10 +354,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -367,42 +367,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

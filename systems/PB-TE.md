@@ -82,16 +82,16 @@ Table: Enthalpies of formation, Pb–Te system (10)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| PbTe |  | -47.2 kJ/mol (basis unstated) | 737 | experimental |  |  | [1] Gierlotka 2009; _cites Castanet 1972_ | Table 4, p. 5, row 5; `ORC-EH56QZYTLP` |  |
-| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -36.05 kJ/mol-atom | 298.15 | experimental | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009; _cites Castanet 1972_ | Table IV, p. 9, row 3; `ORC-MWOCPT64QD` |  |
-| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -35.15 kJ/mol-atom | 298.15 | experimental | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009; _cites McAteer 1936_ [doi](https://doi.org/10.1021/ja01302a002) | Table IV, p. 9, row 1; `ORC-O72NGXRE2T` |  |
-| PbTe |  | -35.146 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gierlotka 2009; _cites Hirayama 1964_ [doi](https://doi.org/10.1021/je60020a019) | Table 4, p. 5, row 2; `ORC-SKBLF2RDFS` |  |
-| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -34.4 kJ/mol-atom | 298.15 | model | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009 | Table IV, p. 9, row 4; `ORC-KVLT4TSY4A` |  |
-| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -34.3 kJ/mol-atom | 298.15 | experimental | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009; _cites Robinson 1966_ | Table IV, p. 9, row 2; `ORC-AIHG5W6NQB` |  |
-| PbTe |  | -34.267 kJ/mol (basis unstated) | 273 | experimental |  |  | [1] Gierlotka 2009; _cites Robinson 1966_ | Table 4, p. 5, row 4; `ORC-LE4BQX6TZO` |  |
-| PbTe |  | -32.532 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Gierlotka 2009 | Table 4, p. 5, row 1; `ORC-GX24ALHEMN` |  |
-| PbTe |  | -32.532 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Gierlotka 2009 | p. 5; `ORC-UNEVKCBZOW` | “Calculated enthalpy of formation of PbTe intermetallic compound at 298 K is equal -32532 J/mol which shows very good agreement with the values reported in the literature.” |
-| PbTe |  | -23.809 kJ/mol (basis unstated) | 295 | experimental |  |  | [1] Gierlotka 2009; _cites Fabre 1887_ | Table 4, p. 5, row 3; `ORC-QXUBI36URW` |  |
+| PbTe |  | -47.2 kJ/mol (basis unstated) | 737 | experimental |  |  | [1] Gierlotka 2009; _cites Castanet 1972_ | Table 4, p. 5, row 5; `ORC-EH56QZYTLP.3b5c60` |  |
+| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -36.05 kJ/mol-atom | 298.15 | experimental | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009; _cites Castanet 1972_ | Table IV, p. 9, row 3; `ORC-MWOCPT64QD.f37816` |  |
+| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -35.15 kJ/mol-atom | 298.15 | experimental | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009; _cites McAteer 1936_ [doi](https://doi.org/10.1021/ja01302a002) | Table IV, p. 9, row 1; `ORC-O72NGXRE2T.377873` |  |
+| PbTe |  | -35.146 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Gierlotka 2009; _cites Hirayama 1964_ [doi](https://doi.org/10.1021/je60020a019) | Table 4, p. 5, row 2; `ORC-SKBLF2RDFS.94c668` |  |
+| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -34.4 kJ/mol-atom | 298.15 | model | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009 | Table IV, p. 9, row 4; `ORC-KVLT4TSY4A.959d62` |  |
+| PbTe | [PbTe](https://data.orchid-project.org/compounds/PbTe.html) | -34.3 kJ/mol-atom | 298.15 | experimental | -39.148 (mp-aaaabdej) | -39.511 (oqmd-1856648) | [3] Liu 2009; _cites Robinson 1966_ | Table IV, p. 9, row 2; `ORC-AIHG5W6NQB.0c6d3e` |  |
+| PbTe |  | -34.267 kJ/mol (basis unstated) | 273 | experimental |  |  | [1] Gierlotka 2009; _cites Robinson 1966_ | Table 4, p. 5, row 4; `ORC-LE4BQX6TZO.6303c3` |  |
+| PbTe |  | -32.532 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Gierlotka 2009 | Table 4, p. 5, row 1; `ORC-GX24ALHEMN.1a6ac9` |  |
+| PbTe |  | -32.532 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Gierlotka 2009 | p. 5; `ORC-UNEVKCBZOW.3a99e6` | “Calculated enthalpy of formation of PbTe intermetallic compound at 298 K is equal -32532 J/mol which shows very good agreement with the values reported in the literature.” |
+| PbTe |  | -23.809 kJ/mol (basis unstated) | 295 | experimental |  |  | [1] Gierlotka 2009; _cites Fabre 1887_ | Table 4, p. 5, row 3; `ORC-QXUBI36URW.8d44ab` |  |
 
 ## Other properties
 
@@ -115,18 +115,18 @@ Table: Formation, Pb–Te system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| defect formation energy; _printed: ΔHd,q_ | 2.71 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 5; `ORC-7SOG4AU5RE` |  |
-| defect formation energy; _printed: ΔHd,q_ | 0.35 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 7; `ORC-AZJHBJHAL2` |  |
-| defect formation energy; _printed: ΔHd,q_ | 0.72 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 1; `ORC-C2FFFPOLG4` |  |
-| defect formation energy; _printed: ΔHd,q_ | 1.32 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 9; `ORC-I4BMLHPMCG` |  |
-| defect formation energy; _printed: ΔHd,q_ | 1.49 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 4; `ORC-IZBWKP26AO` |  |
-| defect formation energy; _printed: ΔHd,q_ | 2.04 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 10; `ORC-KAGKYZDHM6` |  |
-| defect formation energy; _printed: ΔHd,q_ | 3.29 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 12; `ORC-MW4B7TLBWP` |  |
-| defect formation energy; _printed: ΔHd,q_ | 0.95 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 2; `ORC-OUCFKEDWEO` |  |
-| defect formation energy; _printed: ΔHd,q_ | 3.73 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 6; `ORC-OYYN7S5JUO` |  |
-| defect formation energy; _printed: ΔHd,q_ | 0.87 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 8; `ORC-SA6SBCITUO` |  |
-| defect formation energy; _printed: ΔHd,q_ | 1.44 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 3; `ORC-ZICNHNBTB4` |  |
-| defect formation energy; _printed: ΔHd,q_ | 2.78 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 11; `ORC-ZQEVCVKZC2` |  |
+| defect formation energy; _printed: ΔHd,q_ | 2.71 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 5; `ORC-7SOG4AU5RE.f82e4d` |  |
+| defect formation energy; _printed: ΔHd,q_ | 0.35 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 7; `ORC-AZJHBJHAL2.002770` |  |
+| defect formation energy; _printed: ΔHd,q_ | 0.72 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 1; `ORC-C2FFFPOLG4.71d28c` |  |
+| defect formation energy; _printed: ΔHd,q_ | 1.32 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 9; `ORC-I4BMLHPMCG.7a6fbf` |  |
+| defect formation energy; _printed: ΔHd,q_ | 1.49 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 4; `ORC-IZBWKP26AO.bc0e35` |  |
+| defect formation energy; _printed: ΔHd,q_ | 2.04 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 10; `ORC-KAGKYZDHM6.444540` |  |
+| defect formation energy; _printed: ΔHd,q_ | 3.29 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 12; `ORC-MW4B7TLBWP.bab9d8` |  |
+| defect formation energy; _printed: ΔHd,q_ | 0.95 eV/defect | 300 | PbTe; _alloy: Te 0.5_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 2; `ORC-OUCFKEDWEO.888e69` |  |
+| defect formation energy; _printed: ΔHd,q_ | 3.73 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 6; `ORC-OYYN7S5JUO.bb355a` |  |
+| defect formation energy; _printed: ΔHd,q_ | 0.87 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 8; `ORC-SA6SBCITUO.d535a0` |  |
+| defect formation energy; _printed: ΔHd,q_ | 1.44 eV/defect | 300 | PbTe; _alloy: Te 0_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 3; `ORC-ZICNHNBTB4.651bb0` |  |
+| defect formation energy; _printed: ΔHd,q_ | 2.78 eV/defect | 300 | PbTe; _alloy: Te 1_ | DFT | [4] Bajaj 2015 | Table 1, p. 6, row 11; `ORC-ZQEVCVKZC2.fab21e` |  |
 
 ## Sources
 
@@ -139,10 +139,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -152,42 +152,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

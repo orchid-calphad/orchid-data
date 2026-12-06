@@ -138,25 +138,25 @@ Table: Enthalpies of formation, Cu–Sb system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| γ |  | -2.845 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 3; `ORC-3YBLUPYMGP` |  |
-| γ |  | -2.68 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 4; `ORC-CPRS4FVLU4` |  |
-| γ(Cu17Sb3) |  | -2.68 kJ/mol-atom |  | model |  |  | [2] Liu 2000 | Table 2, p. 3, row 1; `ORC-TPKUCFMJKA.ff4e17` |  |
-| γ(Cu17Sb3) |  | -0.27 kJ/mol-atom | 775.15 | experimental |  |  | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 3, row 2; `ORC-7WOTLSFIUO.020802` |  |
-| δ |  | -5.486 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 1; `ORC-QLDIVPWYGE` |  |
-| δ |  | -5.142 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 2; `ORC-WXNLWZBRT7` |  |
-| δ(Cu4Sb) |  | -5.142 kJ/mol-atom |  | model |  |  | [2] Liu 2000 | Table 2, p. 3, row 3; `ORC-CRHSG3GA6C.19ce75` |  |
-| ε |  | -5.282 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 5; `ORC-ORULJ4SQES` |  |
-| ε |  | -4.718 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 6; `ORC-H46LQCXH6M` |  |
-| ε(Cu3Sb) | [Cu3Sb](https://data.orchid-project.org/compounds/Cu3Sb.html) | -4.718 kJ/mol-atom |  | model | 3.13 (mp-aaaabexw) | 6.48 (oqmd-320322) | [2] Liu 2000 | Table 2, p. 3, row 4; `ORC-XLTIVDRTXK.120f23` |  |
-| ζ |  | -5.513 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 9; `ORC-AJAUBT6KOJ` |  |
-| ζ |  | -4.936 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 10; `ORC-5YIOBMDJP2` |  |
-| ζ(Cu10Sb3) | [Cu10Sb3](https://data.orchid-project.org/compounds/Cu10Sb3.html) | -4.936 kJ/mol-atom |  | model | 2.094 (mp-aaaaaczc) | 5.616 (oqmd-8425) | [2] Liu 2000 | Table 2, p. 3, row 5; `ORC-X2KCSO7KLU.1b7401` |  |
-| η |  | -4.753 kJ/mol (basis unstated) | 773 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 7; `ORC-5EFTYSPONN` |  |
-| η |  | -4.23 kJ/mol (basis unstated) | 773 | experimental |  |  | [1] Gierlotka 2009; _cites Vecher 1958_ | Table 5, p. 5, row 8; `ORC-KQZNCUFPPF` |  |
-| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -4.351 kJ/mol-atom |  | model | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000 | Table 2, p. 3, row 6; `ORC-6KC4U5T6B6.38774d` |  |
-| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -4.23 kJ/mol-atom | 723.15 | experimental | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a005) | Table 2, p. 3, row 7; `ORC-W3QZAQ62R7.d6a452` |  |
-| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -4.205 kJ/mol-atom | 775.15 | experimental | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 3, row 8; `ORC-7TGOGMZCN7.438199` |  |
-| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -1.35 kJ/mol-atom | 773.15 | experimental | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000; _cites Brodowski 1982_ | Table 2, p. 3, row 9; `ORC-FCDAWNL3P5.5af3a5` |  |
+| γ |  | -2.845 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 3; `ORC-3YBLUPYMGP.206eb2` |  |
+| γ |  | -2.68 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 4; `ORC-CPRS4FVLU4.c23478` |  |
+| γ(Cu17Sb3) |  | -2.68 kJ/mol-atom |  | model |  |  | [2] Liu 2000 | Table 2, p. 3, row 1; `ORC-TPKUCFMJKA.993d30` |  |
+| γ(Cu17Sb3) |  | -0.27 kJ/mol-atom | 775.15 | experimental |  |  | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 3, row 2; `ORC-7WOTLSFIUO.a7731b` |  |
+| δ |  | -5.486 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 1; `ORC-QLDIVPWYGE.ad94f0` |  |
+| δ |  | -5.142 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 2; `ORC-WXNLWZBRT7.ffa455` |  |
+| δ(Cu4Sb) |  | -5.142 kJ/mol-atom |  | model |  |  | [2] Liu 2000 | Table 2, p. 3, row 3; `ORC-CRHSG3GA6C.8cc473` |  |
+| ε |  | -5.282 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 5; `ORC-ORULJ4SQES.fa7dd7` |  |
+| ε |  | -4.718 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 6; `ORC-H46LQCXH6M.54d04d` |  |
+| ε(Cu3Sb) | [Cu3Sb](https://data.orchid-project.org/compounds/Cu3Sb.html) | -4.718 kJ/mol-atom |  | model | 3.13 (mp-aaaabexw) | 6.48 (oqmd-320322) | [2] Liu 2000 | Table 2, p. 3, row 4; `ORC-XLTIVDRTXK.925caf` |  |
+| ζ |  | -5.513 kJ/mol (basis unstated) | 775 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 9; `ORC-AJAUBT6KOJ.162772` |  |
+| ζ |  | -4.936 kJ/mol (basis unstated) | 775 | experimental |  |  | [1] Gierlotka 2009; _cites Murakami 1936_ | Table 5, p. 5, row 10; `ORC-5YIOBMDJP2.52e148` |  |
+| ζ(Cu10Sb3) | [Cu10Sb3](https://data.orchid-project.org/compounds/Cu10Sb3.html) | -4.936 kJ/mol-atom |  | model | 2.094 (mp-aaaaaczc) | 5.616 (oqmd-8425) | [2] Liu 2000 | Table 2, p. 3, row 5; `ORC-X2KCSO7KLU.a302a5` |  |
+| η |  | -4.753 kJ/mol (basis unstated) | 773 | model |  |  | [1] Gierlotka 2009 | Table 5, p. 5, row 7; `ORC-5EFTYSPONN.ce5cbf` |  |
+| η |  | -4.23 kJ/mol (basis unstated) | 773 | experimental |  |  | [1] Gierlotka 2009; _cites Vecher 1958_ | Table 5, p. 5, row 8; `ORC-KQZNCUFPPF.6826fe` |  |
+| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -4.351 kJ/mol-atom |  | model | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000 | Table 2, p. 3, row 6; `ORC-6KC4U5T6B6.ee08a7` |  |
+| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -4.23 kJ/mol-atom | 723.15 | experimental | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a005) | Table 2, p. 3, row 7; `ORC-W3QZAQ62R7.2067ad` |  |
+| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -4.205 kJ/mol-atom | 775.15 | experimental | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 3, row 8; `ORC-7TGOGMZCN7.739292` |  |
+| η(Cu2Sb) | [Cu2Sb](https://data.orchid-project.org/compounds/Cu2Sb.html) | -1.35 kJ/mol-atom | 773.15 | experimental | -3.932 (mp-aaaaacsf) | 1.093 (oqmd-3607) | [2] Liu 2000; _cites Brodowski 1982_ | Table 2, p. 3, row 9; `ORC-FCDAWNL3P5.ae420b` |  |
 
 ## Other properties
 
@@ -198,10 +198,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -211,42 +211,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

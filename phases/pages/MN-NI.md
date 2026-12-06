@@ -40,91 +40,91 @@ _tdb: _tdb:MnNi-01Mie.tdb:BCC_A2, tdb:MnNi-07Fra-2SL.tdb:A2_BCC, tdb:MnNi-07Fra-
 
 ### TDB models of BCC_A2 (13): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): BCC_A2, type code %B, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): BCC_A2, type code %B, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): A2_BCC, type code %B, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): A2_BCC, type code %B, sha256 `0484cb934a365f17…`
 
 ~~~~text
 62: PHASE A2_BCC %B 2 1 3 !
 63: CONST A2_BCC : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): BCC_A2, type code %B, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): BCC_A2, type code %B, sha256 `0484cb934a365f17…`
 
 ~~~~text
 57: PHASE BCC_A2 %B 2 1 3 !
 58: CONST BCC_A2 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): A2_BCC, type code %B, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): A2_BCC, type code %B, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 57: PHASE A2_BCC %B 2 1 3 !
 58: CONST A2_BCC : MN NI VA : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): BCC_A2, type code %B, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): BCC_A2, type code %B, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 52: PHASE BCC_A2 %B 2 1 3 !
 53: CONST BCC_A2 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): A2_BCC, type code %B, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): A2_BCC, type code %B, sha256 `558d698d326d88c8…`
 
 ~~~~text
 58: PHASE A2_BCC %B 2 1 3 !
 59: CONST A2_BCC : MN NI VA : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): BCC_A2, type code %B, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): BCC_A2, type code %B, sha256 `558d698d326d88c8…`
 
 ~~~~text
 53: PHASE BCC_A2 %B 2 1 3 !
 54: CONST BCC_A2 : MN% NI : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): A2_BCC, type code %B, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): A2_BCC, type code %B, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 72: PHASE A2_BCC %B 2 1 3 !
 73: CONST A2_BCC : MN NI VA : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): BCC_A2, type code %B, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): BCC_A2, type code %B, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 67: PHASE BCC_A2 %B 2 1 3 !
 68: CONST BCC_A2 : MN% NI : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): A2_BCC, type code %B, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): A2_BCC, type code %B, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 65: PHASE A2_BCC %B 2 1 3 !
 66: CONST A2_BCC : MN NI VA : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): BCC_A2, type code %B, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): BCC_A2, type code %B, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 60: PHASE BCC_A2 %B 2 1 3 !
 61: CONST BCC_A2 : MN% NI : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): A2_BCC, type code %B, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): A2_BCC, type code %B, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 74: PHASE A2_BCC %B 2 1 3 !
 75: CONST A2_BCC : MN NI VA : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): BCC_A2, type code %B, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): BCC_A2, type code %B, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 69: PHASE BCC_A2 %B 2 1 3 !
@@ -166,42 +166,42 @@ _tdb: _tdb:MnNi-07Fra-2SL.tdb:B2_BCC, tdb:MnNi-07Fra-no-wildcards.tdb:B2_BCC, td
 
 ### TDB models of B2_BCC (6): PHASE and CONSTITUENT statements as written
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): B2_BCC, type code %BO, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): B2_BCC, type code %BO, sha256 `0484cb934a365f17…`
 
 ~~~~text
 67: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 68: CONST B2_BCC : MN% NI : MN NI% : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): B2_BCC, type code %BO, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): B2_BCC, type code %BO, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 62: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 63: CONST B2_BCC : MN% NI VA : MN NI% VA : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): B2_BCC, type code %BO, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): B2_BCC, type code %BO, sha256 `558d698d326d88c8…`
 
 ~~~~text
 63: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 64: CONST B2_BCC : MN% NI VA : MN NI% VA : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): B2_BCC, type code %BO, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): B2_BCC, type code %BO, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 77: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 78: CONST B2_BCC : MN% NI VA : MN NI% VA : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): B2_BCC, type code %BO, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): B2_BCC, type code %BO, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 70: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 71: CONST B2_BCC : MN% NI VA : MN NI% VA : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): B2_BCC, type code %BO, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): B2_BCC, type code %BO, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 79: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -229,49 +229,49 @@ _tdb: _tdb:MnNi-01Mie.tdb:CBCC_A12, tdb:MnNi-07Fra-2SL.tdb:CBCC_A12, tdb:MnNi-07
 
 ### TDB models of CBCC_A12 (7): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): CBCC_A12, type code %A, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): CBCC_A12, type code %A, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 43: PHASE CBCC_A12 %A 2 1 1 !
 44: CONST CBCC_A12 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): CBCC_A12, type code %, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): CBCC_A12, type code %, sha256 `0484cb934a365f17…`
 
 ~~~~text
 77: PHASE CBCC_A12 % 2 1 1 !
 78: CONST CBCC_A12 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): CBCC_A12, type code %A, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): CBCC_A12, type code %A, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 72: PHASE CBCC_A12 %A 2 1 1 !
 73: CONST CBCC_A12 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): CBCC_A12, type code %A, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): CBCC_A12, type code %A, sha256 `558d698d326d88c8…`
 
 ~~~~text
 73: PHASE CBCC_A12 %A 2 1 1 !
 74: CONST CBCC_A12 : MN% NI : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): CBCC_A12, type code %, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): CBCC_A12, type code %, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 87: PHASE CBCC_A12 % 2 1 1 !
 88: CONST CBCC_A12 : MN% NI : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): CBCC_A12, type code %, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): CBCC_A12, type code %, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 80: PHASE CBCC_A12 % 2 1 1 !
 81: CONST CBCC_A12 : MN% NI : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): CBCC_A12, type code %, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): CBCC_A12, type code %, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 89: PHASE CBCC_A12 % 2 1 1 !
@@ -301,49 +301,49 @@ _tdb: _tdb:MnNi-01Mie.tdb:CUB_A13, tdb:MnNi-07Fra-2SL.tdb:CUB_A13, tdb:MnNi-07Fr
 
 ### TDB models of CUB_A13 (7): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): CUB_A13, type code %, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): CUB_A13, type code %, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 48: PHASE CUB_A13 % 2 1 1 !
 49: CONST CUB_A13 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): CUB_A13, type code %, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): CUB_A13, type code %, sha256 `0484cb934a365f17…`
 
 ~~~~text
 82: PHASE CUB_A13 % 2 1 1 !
 83: CONST CUB_A13 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): CUB_A13, type code %, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): CUB_A13, type code %, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 77: PHASE CUB_A13 % 2 1 1 !
 78: CONST CUB_A13 : MN% NI : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): CUB_A13, type code %, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): CUB_A13, type code %, sha256 `558d698d326d88c8…`
 
 ~~~~text
 78: PHASE CUB_A13 % 2 1 1 !
 79: CONST CUB_A13 : MN% NI : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): CUB_A13, type code %, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): CUB_A13, type code %, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 92: PHASE CUB_A13 % 2 1 1 !
 93: CONST CUB_A13 : MN% NI : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): CUB_A13, type code %, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): CUB_A13, type code %, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 85: PHASE CUB_A13 % 2 1 1 !
 86: CONST CUB_A13 : MN% NI : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): CUB_A13, type code %, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): CUB_A13, type code %, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 94: PHASE CUB_A13 % 2 1 1 !
@@ -381,21 +381,21 @@ _tdb: _tdb:MnNi-07Fra-no-wildcards.tdb:FCC_4SL, tdb:MnNi-07Fra.tdb:FCC_4SL, tdb:
 
 ### TDB models of FCC_4SL (3): PHASE and CONSTITUENT statements as written
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): FCC_4SL, type code %AY, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): FCC_4SL, type code %AY, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 47: PHASE FCC_4SL %AY 5 0.25 0.25 0.25 0.25 1 !
 48: CONST FCC_4SL : MN NI : MN NI : MN NI : MN NI : VA :  !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): FCC_4SL, type code %AY, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): FCC_4SL, type code %AY, sha256 `558d698d326d88c8…`
 
 ~~~~text
 48: PHASE FCC_4SL:F %AY 5 0.25 0.25 0.25 0.25 1 !
 49: CONST FCC_4SL:F : MN NI : MN NI : MN NI : MN NI : VA :  !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): FCC_4SL, type code %AY, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): FCC_4SL, type code %AY, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 55: PHASE FCC_4SL:F %AY 5 0.25 0.25 0.25 0.25 1 !
@@ -423,91 +423,91 @@ _tdb: _tdb:MnNi-01Mie.tdb:FCC_A1, tdb:MnNi-07Fra-2SL.tdb:A1_FCC, tdb:MnNi-07Fra-
 
 ### TDB models of FCC_A1 (13): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): FCC_A1, type code %A, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): FCC_A1, type code %A, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : MN% NI% : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): A1_FCC, type code %A, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): A1_FCC, type code %A, sha256 `0484cb934a365f17…`
 
 ~~~~text
 42: PHASE A1_FCC %A 2 1 1 !
 43: CONST A1_FCC : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): FCC_A1, type code %A, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): FCC_A1, type code %A, sha256 `0484cb934a365f17…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : MN% NI% : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): A1_FCC, type code %A, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): A1_FCC, type code %A, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 42: PHASE A1_FCC %A 2 1 1 !
 43: CONST A1_FCC : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): FCC_A1, type code %A, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): FCC_A1, type code %A, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : MN% NI% : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): A1_FCC, type code %A, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): A1_FCC, type code %A, sha256 `558d698d326d88c8…`
 
 ~~~~text
 43: PHASE A1_FCC %A 2 1 1 !
 44: CONST A1_FCC : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): FCC_A1, type code %A, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): FCC_A1, type code %A, sha256 `558d698d326d88c8…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
 39: CONST FCC_A1 : MN% NI% : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): A1_FCC, type code %A, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): A1_FCC, type code %A, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 52: PHASE A1_FCC %A 2 1 1 !
 53: CONST A1_FCC : MN NI : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): FCC_A1, type code %A, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): FCC_A1, type code %A, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 47: PHASE FCC_A1 %A 2 1 1 !
 48: CONST FCC_A1 : MN% NI% : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): A1_FCC, type code %A, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): A1_FCC, type code %A, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 50: PHASE A1_FCC %A 2 1 1 !
 51: CONST A1_FCC : MN NI : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): FCC_A1, type code %A, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): FCC_A1, type code %A, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 45: PHASE FCC_A1 %A 2 1 1 !
 46: CONST FCC_A1 : MN% NI% : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): A1_FCC, type code %A, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): A1_FCC, type code %A, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 54: PHASE A1_FCC %A 2 1 1 !
 55: CONST A1_FCC : MN NI : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): FCC_A1, type code %A, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): FCC_A1, type code %A, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 49: PHASE FCC_A1 %A 2 1 1 !
@@ -543,21 +543,21 @@ _tdb: _tdb:MnNi-07Fra-2SL.tdb:L12_FCC, tdb:MnNi-08Liu.tdb:L12_FCC, tdb:MnNi-19Wa
 
 ### TDB models of L12_FCC (3): PHASE and CONSTITUENT statements as written
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): L12_FCC, type code %AY, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): L12_FCC, type code %AY, sha256 `0484cb934a365f17…`
 
 ~~~~text
 47: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 48: CONST L12_FCC : MN NI : MN NI : VA :  !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): L12_FCC, type code %AY, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): L12_FCC, type code %AY, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 57: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 58: CONST L12_FCC : MN NI : MN NI : VA :  !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): L12_FCC, type code %AY, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): L12_FCC, type code %AY, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 59: PHASE L12_FCC %AY 3 0.75 0.25 1 !
@@ -585,49 +585,49 @@ _tdb: _tdb:MnNi-01Mie.tdb:HCP_A3, tdb:MnNi-07Fra-2SL.tdb:HCP_A3, tdb:MnNi-07Fra-
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): HCP_A3, type code %A, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): HCP_A3, type code %A, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): HCP_A3, type code %, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): HCP_A3, type code %, sha256 `0484cb934a365f17…`
 
 ~~~~text
 72: PHASE HCP_A3 % 2 1 0.5 !
 73: CONST HCP_A3 : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): HCP_A3, type code %A, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): HCP_A3, type code %A, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 67: PHASE HCP_A3 %A 2 1 0.5 !
 68: CONST HCP_A3 : MN NI : VA : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): HCP_A3, type code %A, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): HCP_A3, type code %A, sha256 `558d698d326d88c8…`
 
 ~~~~text
 68: PHASE HCP_A3 %A 2 1 0.5 !
 69: CONST HCP_A3 : MN NI : VA : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): HCP_A3, type code %, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): HCP_A3, type code %, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 82: PHASE HCP_A3 % 2 1 0.5 !
 83: CONST HCP_A3 : MN NI : VA : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): HCP_A3, type code %, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): HCP_A3, type code %, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 75: PHASE HCP_A3 % 2 1 0.5 !
 76: CONST HCP_A3 : MN NI : VA : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): HCP_A3, type code %, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): HCP_A3, type code %, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 84: PHASE HCP_A3 % 2 1 0.5 !
@@ -662,21 +662,21 @@ _tdb: _tdb:MnNi-07Fra-2SL.tdb:L10_SOLO, tdb:MnNi-08Liu.tdb:L10_SOLO, tdb:MnNi-19
 
 ### TDB models of L10_SOLO (3): PHASE and CONSTITUENT statements as written
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): L10_SOLO, type code %A, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): L10_SOLO, type code %A, sha256 `0484cb934a365f17…`
 
 ~~~~text
 52: PHASE L10_SOLO %A 2 0.5 0.5 !
 53: CONST L10_SOLO : MN NI : MN NI :  !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): L10_SOLO, type code %A, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): L10_SOLO, type code %A, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 62: PHASE L10_SOLO %A 2 0.5 0.5 !
 63: CONST L10_SOLO : MN NI : MN NI :  !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): L10_SOLO, type code %A, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): L10_SOLO, type code %A, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 64: PHASE L10_SOLO %A 2 0.5 0.5 !
@@ -704,49 +704,49 @@ _tdb: _tdb:MnNi-01Mie.tdb:LIQUID, tdb:MnNi-07Fra-2SL.tdb:LIQUID, tdb:MnNi-07Fra-
 
 ### TDB models of LIQUID (7): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): LIQUID, type code %, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): LIQUID, type code %, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : MN NI : !
 ~~~~
 
-[MnNi-07Fra-2SL.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-2SL.tdb): LIQUID, type code %, sha256 `0484cb934a365f17…`
+[MnNi-07Fra-2SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-2SL.tdb): LIQUID, type code %, sha256 `0484cb934a365f17…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : MN NI : !
 ~~~~
 
-[MnNi-07Fra-no-wildcards.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): LIQUID, type code %, sha256 `d0981ad5d93e9872…`
+[MnNi-07Fra-no-wildcards.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra-no-wildcards.tdb): LIQUID, type code %, sha256 `d0981ad5d93e9872…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : MN NI : !
 ~~~~
 
-[MnNi-07Fra.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-07Fra.tdb): LIQUID, type code %, sha256 `558d698d326d88c8…`
+[MnNi-07Fra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-07Fra.tdb): LIQUID, type code %, sha256 `558d698d326d88c8…`
 
 ~~~~text
 33: PHASE LIQUID:L % 1 1 !
 34: CONST LIQUID:L : MN NI : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): LIQUID, type code %, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): LIQUID, type code %, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 42: PHASE LIQUID:L % 1 1 !
 43: CONST LIQUID:L : MN NI : !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): LIQUID, type code %, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): LIQUID, type code %, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 40: PHASE LIQUID:L % 1 1 !
 41: CONST LIQUID:L : MN NI : !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): LIQUID, type code %, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): LIQUID, type code %, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 44: PHASE LIQUID:L % 1 1 !
@@ -777,7 +777,7 @@ _tdb: _tdb:MnNi-01Mie.tdb:MN2NI
 
 ### TDB models of MN2NI (1): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): MN2NI, type code %, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): MN2NI, type code %, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 53: PHASE MN2NI % 2 2 1 !
@@ -805,7 +805,7 @@ _tdb: _tdb:MnNi-01Mie.tdb:MNNI
 
 ### TDB models of MNNI (1): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): MNNI, type code %, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): MNNI, type code %, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 58: PHASE MNNI % 2 1 1 !
@@ -832,28 +832,28 @@ _tdb: _tdb:MnNi-01Mie.tdb:MNNI2, tdb:MnNi-08Liu.tdb:MNNI2, tdb:MnNi-19Wal-4sl.td
 
 ### TDB models of MNNI2 (4): PHASE and CONSTITUENT statements as written
 
-[MnNi-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-01Mie.tdb): MNNI2, type code %, sha256 `e2b0b529a311eb05…`
+[MnNi-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-01Mie.tdb): MNNI2, type code %, sha256 `e2b0b529a311eb05…`
 
 ~~~~text
 63: PHASE MNNI2 % 2 1 2 !
 64: CONST MNNI2 : MN : NI : !
 ~~~~
 
-[MnNi-08Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-08Liu.tdb): MNNI2, type code %, sha256 `7bcf108656ae69db…`
+[MnNi-08Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-08Liu.tdb): MNNI2, type code %, sha256 `7bcf108656ae69db…`
 
 ~~~~text
 97: PHASE MNNI2 % 2 1 2 !
 98: CONST MNNI2 : MN NI : NI :  !
 ~~~~
 
-[MnNi-19Wal-4sl.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal-4sl.tdb): MNNI2, type code %, sha256 `6d03ce76bc9ea5d6…`
+[MnNi-19Wal-4sl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal-4sl.tdb): MNNI2, type code %, sha256 `6d03ce76bc9ea5d6…`
 
 ~~~~text
 90: PHASE MNNI2 % 2 1 2 !
 91: CONST MNNI2 : MN NI : NI :  !
 ~~~~
 
-[MnNi-19Wal.tdb](https://orchid-project.org/data/databases/sgte-binary/MnNi-19Wal.tdb): MNNI2, type code %, sha256 `a1c3320a40c90e99…`
+[MnNi-19Wal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnNi-19Wal.tdb): MNNI2, type code %, sha256 `a1c3320a40c90e99…`
 
 ~~~~text
 99: PHASE MNNI2 % 2 1 2 !
@@ -869,8 +869,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -880,22 +880,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

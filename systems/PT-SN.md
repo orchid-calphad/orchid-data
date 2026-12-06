@@ -189,42 +189,42 @@ Table: Enthalpies of formation, Pt–Sn system (36)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -54.5 kJ/mol-atom | 298.15 | experimental | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 20; `ORC-ZVCXMD3N6Q` |  |
-| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -54.4 kJ/mol-atom | 298.15 | experimental | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 19; `ORC-RKWRFSOERU` |  |
-| Pt2Sn3 |  | -52.32 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 3; `ORC-7NHWJLWLJX.fcad53` |  |
-| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -52.2778 kJ/mol-atom |  | model | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [4] Hu 2022 | Table 9, p. 10, row 3; `ORC-7NHWJLWLJX.e633a1` |  |
-| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -51.8 kJ/mol-atom | 298.15 | model | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021 | Table 5, p. 10, row 18; `ORC-XHKVLT6SJV` |  |
-| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -51.7 kJ/mol-atom | 298.15 | model | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021 | Table 5, p. 10, row 17; `ORC-FJL477GZQI` |  |
-| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -55.3 kJ/mol-atom | 1659.15 | experimental | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021; _cites Anres 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900682-3) | Table 5, p. 10, row 3; `ORC-5NP6TAOXPV` |  |
-| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -55.3 kJ/mol-atom | 1659.15 | model | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021 | Table 5, p. 10, row 1; `ORC-OVQ3F762FA` |  |
-| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -50.2 kJ/mol-atom | 298.15 | experimental | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 6; `ORC-WYHM2BPH2B` |  |
-| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -43 kJ/mol-atom | 298.15 | experimental | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 7; `ORC-4UKR7EBTLD` |  |
-| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -37.2 kJ/mol-atom | 298.15 | model | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021 | Table 5, p. 10, row 4; `ORC-H55JFYISPF` |  |
-| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -35.9403 kJ/mol-atom |  | model | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [4] Hu 2022 | Table 9, p. 10, row 1; `ORC-FTZCRBAUGU.2bc75f` |  |
-| Pt3Sn |  | -35.904 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 1; `ORC-FTZCRBAUGU.c974d3` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -74.2 kJ/mol-atom | 1354.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 8; `ORC-XNIV7NZWXM` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -74 kJ/mol-atom | 1354.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Anres 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900682-3) | Table 5, p. 10, row 10; `ORC-7BLRFYPELH` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -74 kJ/mol-atom | 1354.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 9; `ORC-TI4LDG5LQM` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -61.8 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 15; `ORC-AFAH6QGRJ2` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.9466 kJ/mol-atom |  | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [4] Hu 2022 | Table 9, p. 10, row 2; `ORC-4BCCJZK3NB.48bbc7` |  |
-| PtSn |  | -58.944 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 2; `ORC-4BCCJZK3NB.8c730a` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.8 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900467-x) | Table 5, p. 10, row 13; `ORC-ZZ437YPDST` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.7 kJ/mol-atom | 298.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 11; `ORC-AZ4I7RTXPT` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.6 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 14; `ORC-CXG4JUUZUX` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.5 kJ/mol-atom | 298.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 12; `ORC-HJEB3CEWOJ` |  |
-| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.4 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Colinet 2016_ [doi](https://doi.org/10.1016/j.calphad.2016.05.001) | Table 5, p. 10, row 16; `ORC-SO7S3UWQX3` |  |
-| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -52.3 kJ/mol-atom | 298.15 | experimental | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 23; `ORC-IGQOY5GPTD` |  |
-| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -50 kJ/mol-atom | 298.15 | experimental | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 24; `ORC-VSGKWWKYKO` |  |
-| PtSn2 |  | -47.712 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 4; `ORC-STFMXXG5YZ.3b7717` |  |
-| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -47.1 kJ/mol-atom | 298.15 | model | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021 | Table 5, p. 10, row 21; `ORC-INHSYMQERP` |  |
-| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -47.0371 kJ/mol-atom |  | model | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [4] Hu 2022 | Table 9, p. 10, row 4; `ORC-STFMXXG5YZ.363307` |  |
-| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -46.2 kJ/mol-atom | 298.15 | model | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021 | Table 5, p. 10, row 22; `ORC-PHNX3RKBNN` |  |
-| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -32.9 kJ/mol-atom | 298.15 | experimental | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 28; `ORC-AVKISVQWKN` |  |
-| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -31.9 kJ/mol-atom | 298.15 | model | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021 | Table 5, p. 10, row 25; `ORC-QQHNEVXSKW` |  |
-| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -31.3633 kJ/mol-atom |  | model | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [4] Hu 2022 | Table 9, p. 10, row 5; `ORC-QI4EQ7APEJ.c65b43` |  |
-| PtSn4 |  | -30.816 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 5; `ORC-QI4EQ7APEJ.2a80b2` |  |
-| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -28.1 kJ/mol-atom | 298.15 | model | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021 | Table 5, p. 10, row 26; `ORC-RFQAYHW6DB` |  |
-| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -27.2 kJ/mol-atom | 298.15 | experimental | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 27; `ORC-AGQDI4SAXU` |  |
+| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -54.5 kJ/mol-atom | 298.15 | experimental | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 20; `ORC-ZVCXMD3N6Q.45ccf6` |  |
+| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -54.4 kJ/mol-atom | 298.15 | experimental | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 19; `ORC-RKWRFSOERU.f75e54` |  |
+| Pt2Sn3 |  | -52.32 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 3; `ORC-7NHWJLWLJX.9742a1` |  |
+| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -52.2778 kJ/mol-atom |  | model | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [4] Hu 2022 | Table 9, p. 10, row 3; `ORC-7NHWJLWLJX.d4e355` |  |
+| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -51.8 kJ/mol-atom | 298.15 | model | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021 | Table 5, p. 10, row 18; `ORC-XHKVLT6SJV.93f25c` |  |
+| Pt2Sn3 | [Pt2Sn3](https://data.orchid-project.org/compounds/Pt2Sn3.html) | -51.7 kJ/mol-atom | 298.15 | model | -48.526 (mp-aaaabtqk) | -54.42 (oqmd-18003) | [1] Cui 2021 | Table 5, p. 10, row 17; `ORC-FJL477GZQI.abd345` |  |
+| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -55.3 kJ/mol-atom | 1659.15 | experimental | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021; _cites Anres 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900682-3) | Table 5, p. 10, row 3; `ORC-5NP6TAOXPV.ccd974` |  |
+| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -55.3 kJ/mol-atom | 1659.15 | model | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021 | Table 5, p. 10, row 1; `ORC-OVQ3F762FA.eacd8c` |  |
+| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -50.2 kJ/mol-atom | 298.15 | experimental | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 6; `ORC-WYHM2BPH2B.cb791d` |  |
+| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -43 kJ/mol-atom | 298.15 | experimental | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 7; `ORC-4UKR7EBTLD.5edc49` |  |
+| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -37.2 kJ/mol-atom | 298.15 | model | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [1] Cui 2021 | Table 5, p. 10, row 4; `ORC-H55JFYISPF.f8dc91` |  |
+| Pt3Sn | [Pt3Sn](https://data.orchid-project.org/compounds/Pt3Sn.html) | -35.9403 kJ/mol-atom |  | model | -36.358 (mp-aaaabfap) | -39.46 (oqmd-18004) | [4] Hu 2022 | Table 9, p. 10, row 1; `ORC-FTZCRBAUGU.2db95d` |  |
+| Pt3Sn |  | -35.904 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 1; `ORC-FTZCRBAUGU.88cf36` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -74.2 kJ/mol-atom | 1354.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 8; `ORC-XNIV7NZWXM.e8b135` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -74 kJ/mol-atom | 1354.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Anres 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900682-3) | Table 5, p. 10, row 10; `ORC-7BLRFYPELH.f4b452` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -74 kJ/mol-atom | 1354.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 9; `ORC-TI4LDG5LQM.ab3ae0` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -61.8 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 15; `ORC-AFAH6QGRJ2.82ae7c` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.9466 kJ/mol-atom |  | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [4] Hu 2022 | Table 9, p. 10, row 2; `ORC-4BCCJZK3NB.5fcedb` |  |
+| PtSn |  | -58.944 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 2; `ORC-4BCCJZK3NB.51687c` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.8 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900467-x) | Table 5, p. 10, row 13; `ORC-ZZ437YPDST.545743` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.7 kJ/mol-atom | 298.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 11; `ORC-AZ4I7RTXPT.a8315c` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.6 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 14; `ORC-CXG4JUUZUX.4d1a40` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.5 kJ/mol-atom | 298.15 | model | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021 | Table 5, p. 10, row 12; `ORC-HJEB3CEWOJ.e7044e` |  |
+| PtSn | [PtSn](https://data.orchid-project.org/compounds/PtSn.html) | -58.4 kJ/mol-atom | 298.15 | experimental | -55.215 (mp-aaaabdjs) | -60.58 (oqmd-7829) | [1] Cui 2021; _cites Colinet 2016_ [doi](https://doi.org/10.1016/j.calphad.2016.05.001) | Table 5, p. 10, row 16; `ORC-SO7S3UWQX3.53222e` |  |
+| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -52.3 kJ/mol-atom | 298.15 | experimental | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 23; `ORC-IGQOY5GPTD.2a683d` |  |
+| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -50 kJ/mol-atom | 298.15 | experimental | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 24; `ORC-VSGKWWKYKO.751ad8` |  |
+| PtSn2 |  | -47.712 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 4; `ORC-STFMXXG5YZ.c78e2f` |  |
+| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -47.1 kJ/mol-atom | 298.15 | model | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021 | Table 5, p. 10, row 21; `ORC-INHSYMQERP.4a4283` |  |
+| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -47.0371 kJ/mol-atom |  | model | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [4] Hu 2022 | Table 9, p. 10, row 4; `ORC-STFMXXG5YZ.a8c6e4` |  |
+| PtSn2 | [PtSn2](https://data.orchid-project.org/compounds/PtSn2.html) | -46.2 kJ/mol-atom | 298.15 | model | -43.179 (mp-aaaabdnu) | -49.842 (oqmd-18001) | [1] Cui 2021 | Table 5, p. 10, row 22; `ORC-PHNX3RKBNN.e1165c` |  |
+| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -32.9 kJ/mol-atom | 298.15 | experimental | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021; _cites Zhou 2009_ [doi](https://doi.org/10.1016/j.commatsci.2009.04.044) | Table 5, p. 10, row 28; `ORC-AVKISVQWKN.41193e` |  |
+| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -31.9 kJ/mol-atom | 298.15 | model | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021 | Table 5, p. 10, row 25; `ORC-QQHNEVXSKW.00efd8` |  |
+| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -31.3633 kJ/mol-atom |  | model | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [4] Hu 2022 | Table 9, p. 10, row 5; `ORC-QI4EQ7APEJ.399562` |  |
+| PtSn4 |  | -30.816 kJ/mol-atom |  | DFT |  |  | [4] Hu 2022 | Table 9, p. 10, row 5; `ORC-QI4EQ7APEJ.31eb7e` |  |
+| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -28.1 kJ/mol-atom | 298.15 | model | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021 | Table 5, p. 10, row 26; `ORC-RFQAYHW6DB.cef863` |  |
+| PtSn4 | [PtSn4](https://data.orchid-project.org/compounds/PtSn4.html) | -27.2 kJ/mol-atom | 298.15 | experimental | -27.109 (mp-aaaabeos) | -34.107 (oqmd-647912) | [1] Cui 2021; _cites Ferro 1973_ | Table 5, p. 10, row 27; `ORC-AGQDI4SAXU.0f3d3b` |  |
 
 ## Other properties
 
@@ -330,10 +330,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -343,42 +343,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -6,7 +6,7 @@ HTML: https://data.orchid-project.org/systems/FE-TI.html · Markdown: https://da
 
 505 accepted literature values from 10 paper(s) (experimental 107, model 308, DFT 40, unspecified 50); 15 calculated phase diagram(s). 3 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
-Data: [JSON](https://data.orchid-project.org/literature/systems/FE-TI.json) · [CSV](https://data.orchid-project.org/systems/FE-TI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#FE-TI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#FE-TI/FeTi-09Key.json) · [phases (10)](https://data.orchid-project.org/phases/pages/FE-TI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/FE-TI.html) · [Markdown](https://data.orchid-project.org/systems/FE-TI.md)
+Data: [JSON part 1](https://data.orchid-project.org/literature/systems/FE-TI.json) · [JSON part 2](https://data.orchid-project.org/literature/systems/FE-TI.part2.json) · [CSV](https://data.orchid-project.org/systems/FE-TI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#FE-TI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#FE-TI/FeTi-09Key.json) · [phases (10)](https://data.orchid-project.org/phases/pages/FE-TI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/FE-TI.html) · [Markdown](https://data.orchid-project.org/systems/FE-TI.md)
 
 Table: Accepted values by evidence class
 
@@ -56,18 +56,25 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
+| FeTi-09Key.tdb | 1667.47 | FCC_4SL (x(Ti) 0) + BCC_A2 (x(Ti) 0) + B2_BCC (x(Ti) 0) |
+| FeTi-09Key.tdb | 1667.47 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
 | FeTi-09Key.tdb | 1578.38 | C14_LAVES (x(Ti) 0.35995) + B2_BCC (x(Ti) 0.50022) + LIQUID (x(Ti) 0.50433) |
 | FeTi-09Key.tdb | 1578.38 | C14_LAVES (x(Ti) 0.35995) + B2_BCC (x(Ti) 0.50022) + LIQUID (x(Ti) 0.50433) |
+| FeTi-09Key.tdb | 1577.77 | C14_LAVES (x(Ti) 0.36002) + B2_BCC (x(Ti) 0.50027) + LIQUID (x(Ti) 0.50472) |
+| FeTi-09Key.tdb | 1577.77 | C14_LAVES (x(Ti) 0.36002) + B2_BCC (x(Ti) 0.50027) + LIQUID (x(Ti) 0.50472) |
 | FeTi-09Key.tdb | 1565.15 | B2_BCC (x(Ti) 0.09821) + LIQUID (x(Ti) 0.15707) + C14_LAVES (x(Ti) 0.27486) |
-| FeTi-09Key.tdb | 1354.58 | B2_BCC#2 (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + B2_BCC (x(Ti) 0.76715) |
+| FeTi-09Key.tdb | 1565.15 | BCC_A2 (x(Ti) 0.09821) + LIQUID (x(Ti) 0.15707) + C14_LAVES (x(Ti) 0.27486) |
+| FeTi-09Key.tdb | 1354.58 | B2_BCC (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + BCC_A2 (x(Ti) 0.76715) |
 | FeTi-09Key.tdb | 1354.58 | B2_BCC (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + B2_BCC#2 (x(Ti) 0.76715) |
-| FeTi-09Key.tdb | 1354.58 | B2_BCC (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + BCC_A2 (x(Ti) 0.76715) |
-| FeTi-09Key.tdb | 1354.58 | B2_BCC (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + BCC_A2 (x(Ti) 0.76715) |
+| FeTi-09Key.tdb | 1354.17 | B2_BCC#2 (x(Ti) 0.51938) + LIQUID (x(Ti) 0.71827) + B2_BCC (x(Ti) 0.76678) |
+| FeTi-09Key.tdb | 1354.17 | B2_BCC#2 (x(Ti) 0.51938) + LIQUID (x(Ti) 0.71827) + B2_BCC (x(Ti) 0.76678) |
+| FeTi-09Key.tdb | 1184.81 | FCC_4SL (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
+| FeTi-09Key.tdb | 1184.81 | B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) + FCC_A1 (x(Ti) 0) |
 | FeTi-09Key.tdb | 1154.99 | HCP_A3 (x(Ti) 1) + B2_BCC (x(Ti) 1) + BCC_A2 (x(Ti) 1) |
-| FeTi-09Key.tdb | 861.46 | B2_BCC (x(Ti) 0.50786) + B2_BCC#2 (x(Ti) 0.86926) + HCP_A3 (x(Ti) 0.99944) |
 | FeTi-09Key.tdb | 861.46 | B2_BCC (x(Ti) 0.50786) + BCC_A2 (x(Ti) 0.86926) + HCP_A3 (x(Ti) 0.99944) |
-| FeTi-09Key.tdb | 861.46 | B2_BCC (x(Ti) 0.50786) + BCC_A2 (x(Ti) 0.86926) + HCP_A3 (x(Ti) 0.99944) |
-| FeTi-09Key.tdb | 861.46 | B2_BCC (x(Ti) 0.50786) + B2_BCC#2 (x(Ti) 0.86926) + HCP_A3 (x(Ti) 0.99944) |
+| FeTi-09Key.tdb | 861.46 | B2_BCC#2 (x(Ti) 0.50786) + B2_BCC (x(Ti) 0.86926) + HCP_A3 (x(Ti) 0.99944) |
+| FeTi-09Key.tdb | 857.61 | B2_BCC (x(Ti) 0.50877) + B2_BCC#2 (x(Ti) 0.8676) + HCP_A3 (x(Ti) 0.99944) |
+| FeTi-09Key.tdb | 857.61 | B2_BCC (x(Ti) 0.50877) + B2_BCC#2 (x(Ti) 0.8676) + HCP_A3 (x(Ti) 0.99944) |
 | FeTi-11Wan.tdb | 1590.53 | C14_LAVES (x(Ti) 0.36149) + FETI_B2 (x(Ti) 0.50356) + LIQUID (x(Ti) 0.50469) |
 | FeTi-11Wan.tdb | 1590.53 | C14_LAVES (x(Ti) 0.36149) + FETI_B2 (x(Ti) 0.50356) + LIQUID (x(Ti) 0.50469) |
 | FeTi-11Wan.tdb | 1564.47 | BCC_A2 (x(Ti) 0.10142) + LIQUID (x(Ti) 0.15543) + C14_LAVES (x(Ti) 0.28116) |
@@ -85,12 +92,20 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | FeTi-12Guo.tdb | 1667.47 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
 | FeTi-12Guo.tdb | 1576.72 | C14_LAVES (x(Ti) 0.37001) + B2_BCC (x(Ti) 0.50031) + LIQUID (x(Ti) 0.50445) |
 | FeTi-12Guo.tdb | 1576.72 | C14_LAVES (x(Ti) 0.37001) + B2_BCC (x(Ti) 0.50031) + LIQUID (x(Ti) 0.50445) |
+| FeTi-12Guo.tdb | 1576.16 | C14_LAVES (x(Ti) 0.3701) + B2_BCC (x(Ti) 0.50036) + LIQUID (x(Ti) 0.50481) |
+| FeTi-12Guo.tdb | 1576.16 | C14_LAVES (x(Ti) 0.3701) + B2_BCC (x(Ti) 0.50036) + LIQUID (x(Ti) 0.50481) |
 | FeTi-12Guo.tdb | 1567.04 | B2_BCC (x(Ti) 0.09695) + LIQUID (x(Ti) 0.15598) + C14_LAVES (x(Ti) 0.26386) |
-| FeTi-12Guo.tdb | 1353.51 | B2_BCC#2 (x(Ti) 0.51934) + LIQUID (x(Ti) 0.71945) + B2_BCC (x(Ti) 0.76885) |
+| FeTi-12Guo.tdb | 1567.04 | BCC_A2 (x(Ti) 0.09695) + LIQUID (x(Ti) 0.15598) + C14_LAVES (x(Ti) 0.26386) |
+| FeTi-12Guo.tdb | 1353.51 | B2_BCC (x(Ti) 0.51934) + LIQUID (x(Ti) 0.71945) + BCC_A2 (x(Ti) 0.76885) |
 | FeTi-12Guo.tdb | 1353.51 | B2_BCC (x(Ti) 0.51934) + LIQUID (x(Ti) 0.71945) + B2_BCC#2 (x(Ti) 0.76885) |
-| FeTi-12Guo.tdb | 1184.81 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
-| FeTi-12Guo.tdb | 857.22 | B2_BCC (x(Ti) 0.50948) + B2_BCC#2 (x(Ti) 0.85794) + HCP_A3 (x(Ti) 0.9993) |
+| FeTi-12Guo.tdb | 1353.06 | B2_BCC#2 (x(Ti) 0.51957) + LIQUID (x(Ti) 0.71919) + B2_BCC (x(Ti) 0.76849) |
+| FeTi-12Guo.tdb | 1353.06 | B2_BCC (x(Ti) 0.51957) + LIQUID (x(Ti) 0.71919) + BCC_A2 (x(Ti) 0.76849) |
+| FeTi-12Guo.tdb | 1353.06 | B2_BCC (x(Ti) 0.51957) + LIQUID (x(Ti) 0.71919) + B2_BCC#2 (x(Ti) 0.76849) |
+| FeTi-12Guo.tdb | 1154.99 | HCP_A3 (x(Ti) 1) + B2_BCC (x(Ti) 1) + BCC_A2 (x(Ti) 1) |
+| FeTi-12Guo.tdb | 857.22 | B2_BCC (x(Ti) 0.50948) + BCC_A2 (x(Ti) 0.85794) + HCP_A3 (x(Ti) 0.9993) |
 | FeTi-12Guo.tdb | 857.22 | B2_BCC#2 (x(Ti) 0.50948) + B2_BCC (x(Ti) 0.85794) + HCP_A3 (x(Ti) 0.9993) |
+| FeTi-12Guo.tdb | 852.84 | B2_BCC (x(Ti) 0.51068) + B2_BCC#2 (x(Ti) 0.8559) + HCP_A3 (x(Ti) 0.9993) |
+| FeTi-12Guo.tdb | 852.84 | B2_BCC (x(Ti) 0.51068) + B2_BCC#2 (x(Ti) 0.8559) + HCP_A3 (x(Ti) 0.9993) |
 | FeTi-19Wit.tdb | 1588.43 | C14_LAVES (x(Ti) 0.37405) + B2_BCC (x(Ti) 0.49725) + LIQUID (x(Ti) 0.49743) |
 | FeTi-19Wit.tdb | 1588.43 | C14_LAVES (x(Ti) 0.37405) + B2_BCC (x(Ti) 0.49725) + LIQUID (x(Ti) 0.49743) |
 | FeTi-19Wit.tdb | 1556.73 | B2_BCC (x(Ti) 0.09473) + LIQUID (x(Ti) 0.15795) + C14_LAVES (x(Ti) 0.27326) |
@@ -99,38 +114,52 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | FeTi-19Wit.tdb | 857.01 | B2_BCC (x(Ti) 0.51498) + B2_BCC#2 (x(Ti) 0.86515) + HCP_A3 (x(Ti) 0.99953) |
 | FeTi-19Wit.tdb | 857.01 | B2_BCC#2 (x(Ti) 0.51498) + B2_BCC (x(Ti) 0.86515) + HCP_A3 (x(Ti) 0.99953) |
 | FeTi-21San.tdb | 1667.47 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
-| FeTi-21San.tdb | 1574.46 | C14_LAVES (x(Ti) 0.35981) + B2_BCC (x(Ti) 0.50014) + LIQUID (x(Ti) 0.50317) |
-| FeTi-21San.tdb | 1574.46 | C14_LAVES (x(Ti) 0.35981) + B2_BCC (x(Ti) 0.50014) + LIQUID (x(Ti) 0.50317) |
+| FeTi-21San.tdb | 1573.85 | C14_LAVES (x(Ti) 0.3599) + B2_BCC (x(Ti) 0.50019) + LIQUID (x(Ti) 0.50358) |
+| FeTi-21San.tdb | 1573.85 | C14_LAVES (x(Ti) 0.3599) + B2_BCC (x(Ti) 0.50019) + LIQUID (x(Ti) 0.50358) |
 | FeTi-21San.tdb | 1562.2 | B2_BCC (x(Ti) 0.09858) + LIQUID (x(Ti) 0.15788) + C14_LAVES (x(Ti) 0.2762) |
-| FeTi-21San.tdb | 1395.76 | C14_LAVES (x(Ti) 0.34547) + FE2TI_C14 (x(Ti) 0.47774) + B2_BCC (x(Ti) 0.49964) |
-| FeTi-21San.tdb | 1395.76 | C14_LAVES (x(Ti) 0.34547) + FE2TI_C14 (x(Ti) 0.47774) + B2_BCC (x(Ti) 0.49964) |
-| FeTi-21San.tdb | 1352.03 | B2_BCC#2 (x(Ti) 0.51911) + LIQUID (x(Ti) 0.71781) + B2_BCC (x(Ti) 0.7665) |
-| FeTi-21San.tdb | 1352.03 | B2_BCC#2 (x(Ti) 0.51911) + LIQUID (x(Ti) 0.71781) + B2_BCC (x(Ti) 0.7665) |
-| FeTi-21San.tdb | 1352.03 | B2_BCC (x(Ti) 0.51911) + LIQUID (x(Ti) 0.71781) + BCC_A2 (x(Ti) 0.7665) |
+| FeTi-21San.tdb | 1562.2 | BCC_A2 (x(Ti) 0.09858) + LIQUID (x(Ti) 0.15788) + C14_LAVES (x(Ti) 0.2762) |
+| FeTi-21San.tdb | 1400.52 | C14_LAVES (x(Ti) 0.34587) + FE2TI_C14 (x(Ti) 0.47795) + B2_BCC (x(Ti) 0.49968) |
+| FeTi-21San.tdb | 1400.52 | C14_LAVES (x(Ti) 0.34587) + FE2TI_C14 (x(Ti) 0.47795) + B2_BCC (x(Ti) 0.49968) |
+| FeTi-21San.tdb | 1351.61 | B2_BCC#2 (x(Ti) 0.51934) + LIQUID (x(Ti) 0.71753) + B2_BCC (x(Ti) 0.76612) |
+| FeTi-21San.tdb | 1351.61 | B2_BCC (x(Ti) 0.51934) + LIQUID (x(Ti) 0.71753) + B2_BCC#2 (x(Ti) 0.76612) |
+| FeTi-21San.tdb | 1351.61 | B2_BCC (x(Ti) 0.51934) + LIQUID (x(Ti) 0.71753) + BCC_A2 (x(Ti) 0.76612) |
 | FeTi-21San.tdb | 1184.81 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
+| FeTi-21San.tdb | 1169.36 | FE2TI_C14 (x(Ti) 0.49972) + B2_BCC (x(Ti) 0.51688) + B2_BCC#2 (x(Ti) 0.80454) |
+| FeTi-21San.tdb | 1169.36 | FE2TI_C14 (x(Ti) 0.49972) + B2_BCC (x(Ti) 0.51688) + B2_BCC#2 (x(Ti) 0.80454) |
+| FeTi-21San.tdb | 1169.36 | FE2TI_C14 (x(Ti) 0.49972) + B2_BCC (x(Ti) 0.51688) + BCC_A2 (x(Ti) 0.80454) |
 | FeTi-21San.tdb | 1154.99 | HCP_A3 (x(Ti) 1) + B2_BCC (x(Ti) 1) + BCC_A2 (x(Ti) 1) |
-| FeTi-21San.tdb | 1113.51 | FE2TI_C14 (x(Ti) 0.49983) + B2_BCC (x(Ti) 0.51513) + B2_BCC#2 (x(Ti) 0.81651) |
-| FeTi-21San.tdb | 1113.51 | FE2TI_C14 (x(Ti) 0.49983) + B2_BCC (x(Ti) 0.51513) + B2_BCC#2 (x(Ti) 0.81651) |
-| FeTi-21San.tdb | 1113.51 | FE2TI_C14 (x(Ti) 0.49983) + B2_BCC (x(Ti) 0.51513) + BCC_A2 (x(Ti) 0.81651) |
 | FeTi-21San.tdb | 1044.99 | FE2TI_C14 (x(Ti) 0.49991) + B2_BCC (x(Ti) 0.51333) + B2_BCC#2 (x(Ti) 0.83023) |
 | FeTi-21San.tdb | 1044.99 | FE2TI_C14 (x(Ti) 0.49991) + B2_BCC (x(Ti) 0.51333) + B2_BCC#2 (x(Ti) 0.83023) |
 | FeTi-21San.tdb | 1044.99 | FE2TI_C14 (x(Ti) 0.49991) + B2_BCC (x(Ti) 0.51333) + BCC_A2 (x(Ti) 0.83023) |
-| FeTi-21San.tdb | 860.21 | B2_BCC (x(Ti) 0.50786) + B2_BCC#2 (x(Ti) 0.86879) + HCP_A3 (x(Ti) 0.99958) |
+| FeTi-21San.tdb | 943.47 | FE2TI_C14 (x(Ti) 0.49997) + B2_BCC (x(Ti) 0.51122) + B2_BCC#2 (x(Ti) 0.8492) |
+| FeTi-21San.tdb | 943.47 | FE2TI_C14 (x(Ti) 0.49997) + B2_BCC (x(Ti) 0.51122) + B2_BCC#2 (x(Ti) 0.84921) |
+| FeTi-21San.tdb | 943.47 | FE2TI_C14 (x(Ti) 0.49997) + B2_BCC (x(Ti) 0.51122) + BCC_A2 (x(Ti) 0.84921) |
+| FeTi-21San.tdb | 860.21 | B2_BCC#2 (x(Ti) 0.50786) + B2_BCC (x(Ti) 0.86879) + HCP_A3 (x(Ti) 0.99958) |
 | FeTi-21San.tdb | 860.21 | B2_BCC#2 (x(Ti) 0.50786) + B2_BCC (x(Ti) 0.86879) + HCP_A3 (x(Ti) 0.99958) |
 | FeTi-21San.tdb | 860.21 | B2_BCC (x(Ti) 0.50786) + BCC_A2 (x(Ti) 0.86879) + HCP_A3 (x(Ti) 0.99958) |
+| FeTi-21San.tdb | 856.32 | B2_BCC (x(Ti) 0.50878) + B2_BCC#2 (x(Ti) 0.86712) + HCP_A3 (x(Ti) 0.99959) |
+| FeTi-21San.tdb | 856.32 | B2_BCC (x(Ti) 0.50878) + B2_BCC#2 (x(Ti) 0.86712) + HCP_A3 (x(Ti) 0.99959) |
+| FeTi-21San.tdb | 856.32 | B2_BCC (x(Ti) 0.50878) + BCC_A2 (x(Ti) 0.86712) + HCP_A3 (x(Ti) 0.99959) |
 | FeTi-21San.tdb | 778.14 | C14_LAVES (x(Ti) 0.33338) + FE2TI_C14 (x(Ti) 0.45486) + B2_BCC (x(Ti) 0.49998) |
 | FeTi-21San.tdb | 778.14 | C14_LAVES (x(Ti) 0.33338) + FE2TI_C14 (x(Ti) 0.45486) + B2_BCC (x(Ti) 0.49998) |
-| FeTi-21Zha.tdb | 1667.47 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
+| FeTi-21San.tdb | 712.45 | C14_LAVES (x(Ti) 0.33335) + FE2TI_C14 (x(Ti) 0.45479) + B2_BCC (x(Ti) 0.49999) |
+| FeTi-21San.tdb | 712.45 | C14_LAVES (x(Ti) 0.33335) + FE2TI_C14 (x(Ti) 0.45479) + B2_BCC (x(Ti) 0.49999) |
+| FeTi-21San.tdb | 712.45 | C14_LAVES (x(Ti) 0.33335) + FE2TI_C14 (x(Ti) 0.45479) + B2_BCC (x(Ti) 0.49999) |
 | FeTi-21Zha.tdb | 1596.49 | C14_LAVES (x(Ti) 0.36865) + LIQUID (x(Ti) 0.47879) + B2_BCC (x(Ti) 0.50175) |
 | FeTi-21Zha.tdb | 1596.49 | C14_LAVES (x(Ti) 0.36865) + LIQUID (x(Ti) 0.47879) + B2_BCC (x(Ti) 0.50175) |
+| FeTi-21Zha.tdb | 1595.95 | C14_LAVES (x(Ti) 0.36875) + LIQUID (x(Ti) 0.47919) + B2_BCC (x(Ti) 0.50177) |
+| FeTi-21Zha.tdb | 1595.95 | C14_LAVES (x(Ti) 0.36875) + LIQUID (x(Ti) 0.47919) + B2_BCC (x(Ti) 0.50177) |
 | FeTi-21Zha.tdb | 1551.4 | B2_BCC (x(Ti) 0.08144) + LIQUID (x(Ti) 0.15035) + C14_LAVES (x(Ti) 0.2589) |
-| FeTi-21Zha.tdb | 1349.2 | B2_BCC#2 (x(Ti) 0.52253) + LIQUID (x(Ti) 0.72073) + B2_BCC (x(Ti) 0.78625) |
+| FeTi-21Zha.tdb | 1551.4 | BCC_A2 (x(Ti) 0.08144) + LIQUID (x(Ti) 0.15035) + C14_LAVES (x(Ti) 0.2589) |
+| FeTi-21Zha.tdb | 1349.2 | B2_BCC (x(Ti) 0.52253) + LIQUID (x(Ti) 0.72073) + B2_BCC#2 (x(Ti) 0.78625) |
 | FeTi-21Zha.tdb | 1349.2 | B2_BCC (x(Ti) 0.52253) + LIQUID (x(Ti) 0.72073) + BCC_A2 (x(Ti) 0.78625) |
-| FeTi-21Zha.tdb | 1349.2 | B2_BCC (x(Ti) 0.52253) + LIQUID (x(Ti) 0.72073) + BCC_A2 (x(Ti) 0.78625) |
-| FeTi-21Zha.tdb | 1184.81 | FCC_A1 (x(Ti) 0) + B2_BCC (x(Ti) 0) + BCC_A2 (x(Ti) 0) |
-| FeTi-21Zha.tdb | 860.73 | B2_BCC (x(Ti) 0.50709) + B2_BCC#2 (x(Ti) 0.86471) + HCP_A3 (x(Ti) 0.99945) |
+| FeTi-21Zha.tdb | 1348.66 | B2_BCC#2 (x(Ti) 0.52285) + LIQUID (x(Ti) 0.72047) + B2_BCC (x(Ti) 0.78588) |
+| FeTi-21Zha.tdb | 1348.66 | B2_BCC (x(Ti) 0.52285) + LIQUID (x(Ti) 0.72047) + B2_BCC#2 (x(Ti) 0.78588) |
+| FeTi-21Zha.tdb | 1154.99 | HCP_A3 (x(Ti) 1) + B2_BCC (x(Ti) 1) + BCC_A2 (x(Ti) 1) |
+| FeTi-21Zha.tdb | 860.73 | B2_BCC#2 (x(Ti) 0.50709) + B2_BCC (x(Ti) 0.86471) + HCP_A3 (x(Ti) 0.99945) |
 | FeTi-21Zha.tdb | 860.73 | B2_BCC (x(Ti) 0.50709) + BCC_A2 (x(Ti) 0.86471) + HCP_A3 (x(Ti) 0.99945) |
-| FeTi-21Zha.tdb | 860.73 | B2_BCC (x(Ti) 0.50709) + BCC_A2 (x(Ti) 0.86471) + HCP_A3 (x(Ti) 0.99945) |
+| FeTi-21Zha.tdb | 856.38 | B2_BCC (x(Ti) 0.5079) + B2_BCC#2 (x(Ti) 0.86276) + HCP_A3 (x(Ti) 0.99944) |
+| FeTi-21Zha.tdb | 856.38 | B2_BCC (x(Ti) 0.5079) + B2_BCC#2 (x(Ti) 0.86276) + HCP_A3 (x(Ti) 0.99944) |
 | FeTi-22Kri.tdb | 1588.35 | C14_LAVES (x(Ti) 0.35631) + FETI_B2 (x(Ti) 0.49594) + LIQUID (x(Ti) 0.50736) |
 | FeTi-22Kri.tdb | 1588.35 | C14_LAVES (x(Ti) 0.35631) + FETI_B2 (x(Ti) 0.49594) + LIQUID (x(Ti) 0.50736) |
 | FeTi-22Kri.tdb | 1564.24 | BCC_A2 (x(Ti) 0.08639) + LIQUID (x(Ti) 0.14806) + C14_LAVES (x(Ti) 0.27718) |
@@ -141,11 +170,16 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | FeTi-24Lia.tdb | 1655.43 | C14_LAVES (x(Ti) 0.37021) + LIQUID (x(Ti) 0.47042) + BCC_4SL (x(Ti) 0.49666) |
 | FeTi-24Lia.tdb | 1655.43 | C14_LAVES (x(Ti) 0.37021) + LIQUID (x(Ti) 0.47042) + BCC_4SL (x(Ti) 0.49666) |
 | FeTi-24Lia.tdb | 1580.79 | BCC_A2 (x(Ti) 0.08001) + LIQUID (x(Ti) 0.1461) + C14_LAVES (x(Ti) 0.26419) |
+| FeTi-24Lia.tdb | 1580.22 | C14_LAVES (x(Ti) 0.37664) + BCC_4SL (x(Ti) 0.49717) + LIQUID (x(Ti) 0.51656) |
+| FeTi-24Lia.tdb | 1580.22 | C14_LAVES (x(Ti) 0.37664) + BCC_4SL (x(Ti) 0.49717) + LIQUID (x(Ti) 0.51656) |
 | FeTi-24Lia.tdb | 1398.21 | BCC_4SL (x(Ti) 0.50252) + LIQUID (x(Ti) 0.75188) + BCC_A2 (x(Ti) 0.81961) |
 | FeTi-24Lia.tdb | 1398.21 | BCC_4SL (x(Ti) 0.50252) + LIQUID (x(Ti) 0.75188) + BCC_A2 (x(Ti) 0.81961) |
+| FeTi-24Lia.tdb | 1339.5 | BCC_4SL (x(Ti) 0.52094) + LIQUID (x(Ti) 0.71678) + BCC_A2 (x(Ti) 0.7713) |
+| FeTi-24Lia.tdb | 1339.5 | BCC_4SL (x(Ti) 0.52094) + LIQUID (x(Ti) 0.71678) + BCC_A2 (x(Ti) 0.7713) |
 | FeTi-24Lia.tdb | 999.34 | BCC_4SL (x(Ti) 0.50046) + BCC_A2 (x(Ti) 0.93246) + HCP_A3 (x(Ti) 0.99998) |
 | FeTi-24Lia.tdb | 999.34 | BCC_4SL (x(Ti) 0.50046) + BCC_A2 (x(Ti) 0.93246) + HCP_A3 (x(Ti) 0.99998) |
-| FeTi-24Lia.tdb | 999.34 | BCC_4SL (x(Ti) 0.50046) + BCC_A2 (x(Ti) 0.93246) + HCP_A3 (x(Ti) 0.99998) |
+| FeTi-24Lia.tdb | 839.26 | BCC_4SL (x(Ti) 0.50957) + BCC_A2 (x(Ti) 0.86094) + HCP_A3 (x(Ti) 0.99999) |
+| FeTi-24Lia.tdb | 839.26 | BCC_4SL (x(Ti) 0.50956) + BCC_A2 (x(Ti) 0.86094) + HCP_A3 (x(Ti) 0.99999) |
 | FeTi-24Lia.tdb | 367.09 | BCC_A2 (x(Ti) 0) + C14_LAVES (x(Ti) 0.33328) + BCC_4SL (x(Ti) 0.43339) |
 | FeTi-24Lia.tdb | 367.09 | BCC_A2 (x(Ti) 0) + C14_LAVES (x(Ti) 0.33328) + BCC_4SL (x(Ti) 0.43339) |
 | FeTi-89Bal.tdb | 1560.22 | BCC_A2 (x(Ti) 0.10082) + LIQUID (x(Ti) 0.15704) + C14_LAVES (x(Ti) 0.33333) |
@@ -174,11 +208,14 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | FeTi-98Dum.tdb | 856.41 | FETI_B2 (x(Ti) 0.5) + BCC_A2 (x(Ti) 0.87375) + HCP_A3 (x(Ti) 0.9995) |
 | FeTi-98Har-LB.tdb | 1578.35 | C14_LAVES (x(Ti) 0.36327) + B2_BCC (x(Ti) 0.50025) + LIQUID (x(Ti) 0.50491) |
 | FeTi-98Har-LB.tdb | 1578.35 | C14_LAVES (x(Ti) 0.36327) + B2_BCC (x(Ti) 0.50025) + LIQUID (x(Ti) 0.50491) |
+| FeTi-98Har-LB.tdb | 1577.75 | C14_LAVES (x(Ti) 0.36336) + B2_BCC (x(Ti) 0.5003) + LIQUID (x(Ti) 0.50531) |
 | FeTi-98Har-LB.tdb | 1564.97 | B2_BCC (x(Ti) 0.0983) + LIQUID (x(Ti) 0.15717) + C14_LAVES (x(Ti) 0.27505) |
-| FeTi-98Har-LB.tdb | 1354.58 | B2_BCC#2 (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + B2_BCC (x(Ti) 0.76715) |
 | FeTi-98Har-LB.tdb | 1354.58 | B2_BCC (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + B2_BCC#2 (x(Ti) 0.76715) |
-| FeTi-98Har-LB.tdb | 861.36 | B2_BCC (x(Ti) 0.50785) + B2_BCC#2 (x(Ti) 0.86928) + HCP_A3 (x(Ti) 0.99958) |
+| FeTi-98Har-LB.tdb | 1354.58 | B2_BCC (x(Ti) 0.51916) + LIQUID (x(Ti) 0.71855) + B2_BCC#2 (x(Ti) 0.76715) |
+| FeTi-98Har-LB.tdb | 1354.17 | B2_BCC#2 (x(Ti) 0.51938) + LIQUID (x(Ti) 0.71827) + B2_BCC (x(Ti) 0.76678) |
 | FeTi-98Har-LB.tdb | 861.36 | B2_BCC#2 (x(Ti) 0.50785) + B2_BCC (x(Ti) 0.86928) + HCP_A3 (x(Ti) 0.99958) |
+| FeTi-98Har-LB.tdb | 861.36 | B2_BCC#2 (x(Ti) 0.50785) + B2_BCC (x(Ti) 0.86928) + HCP_A3 (x(Ti) 0.99958) |
+| FeTi-98Har-LB.tdb | 857.5 | B2_BCC (x(Ti) 0.50877) + B2_BCC#2 (x(Ti) 0.86762) + HCP_A3 (x(Ti) 0.99959) |
 | FeTi-98Jon.tdb | 1589.68 | C14_LAVES (x(Ti) 0.3907) + FETI_B2 (x(Ti) 0.5) + LIQUID (x(Ti) 0.5141) |
 | FeTi-98Jon.tdb | 1589.68 | C14_LAVES (x(Ti) 0.39071) + FETI_B2 (x(Ti) 0.5) + LIQUID (x(Ti) 0.51412) |
 | FeTi-98Jon.tdb | 1563 | BCC_A2 (x(Ti) 0.11373) + LIQUID (x(Ti) 0.16431) + C14_LAVES (x(Ti) 0.30575) |
@@ -399,132 +436,132 @@ Table: Enthalpies of formation, Fe–Ti system (126)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| AlTi |  | -41.5863 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 38; `ORC-X7SJRH4LBO` |  |
-| AlTi |  | -41.5863 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 39; `ORC-XHFZU53UUV` |  |
-| AlTi3 |  | -7.04361 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 37; `ORC-EM2ZOYIAPO` |  |
-| AlTi3 |  | -7.04361 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 36; `ORC-LG2FEFJIZQ` |  |
-| AlTi3 |  | -2.12273 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 34; `ORC-HQNAJG7AYQ` |  |
-| AlTi3 |  | 2.12273 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 35; `ORC-NM7M2OQ7NH` |  |
-| BCC_4SL |  | -40.3128 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 3; `ORC-K457YEY7TF` |  |
-| BCC_4SL |  | -40.3111 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 1; `ORC-4RX563OOG6` |  |
-| BCC_4SL |  | -24.5885 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 2; `ORC-M4J4XOAFAK` |  |
-| BCC_4SL |  | -19.0696 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 9; `ORC-2BA2HJIOZO` |  |
-| BCC_4SL |  | -18.9944 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 8; `ORC-2OIJL5F67E` |  |
-| BCC_4SL |  | -12.9161 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 5; `ORC-A2ROQMRCRY` |  |
-| BCC_4SL |  | -12.7355 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 4; `ORC-K64AAXX63O` |  |
-| BCC_4SL |  | -4.53706 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 7; `ORC-H6YEUBPTXU` |  |
-| BCC_4SL |  | -4.35467 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 6; `ORC-VJHBVPJYLT` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -34.52 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 31; `ORC-G5H7WB2DTJ.02734c` |  |
-| Fe2Ti |  | -34.3 kJ/mol (basis unstated) | 1413.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 13; `ORC-RLQBXFCWLQ` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -34.168 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 29; `ORC-NET4DEKXCP.39cc72` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -33.93 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 32; `ORC-67PMJG5U64.44461e` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -33.9 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [4] Jonsson 1998 | Table I, p. 2, row 10; `ORC-RLSDTO2JWE.51559e` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.84 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 30; `ORC-RDK7OZGCSW.9a9247` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.815 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 24; `ORC-T4UHOC4DHM.6fe47c` |  |
-| Fe2Ti |  | -31.6 kJ/mol (basis unstated) | 1514.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 9; `ORC-L5HBF3AFTE` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.513 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 25; `ORC-QDVF7Z3NKD.0c6042` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.5 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [4] Jonsson 1998 | Table I, p. 2, row 8; `ORC-HKVUXEMB2Q.104a7c` |  |
-| Fe2Ti |  | -30.8 kJ/mol (basis unstated) | 973.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 11; `ORC-KDNZ5APPKO` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -30.13 kJ/mol-atom | 0 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 10; `ORC-Z47EMNVNOU` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -29.752 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 23; `ORC-I42D5AZQH2.97173b` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -29.273 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998 | Table 3, p. 4, row 33; `ORC-YA5XQ5LCYS.1ab5cb` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -29.11 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 7; `ORC-NWZEPHGB45` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -28.42 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 4; `ORC-DDCH6754G7` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -27.6 kJ/mol-atom | 1514 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Gachon 1983_ | Table 8, p. 8, row 9; `ORC-GOVAUFJIFS` |  |
+| AlTi |  | -41.5863 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 38; `ORC-X7SJRH4LBO.458ad2` |  |
+| AlTi |  | -41.5863 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 39; `ORC-XHFZU53UUV.25de0b` |  |
+| AlTi3 |  | -7.04361 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 37; `ORC-EM2ZOYIAPO.16e1fb` |  |
+| AlTi3 |  | -7.04361 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 36; `ORC-LG2FEFJIZQ.f8ae1b` |  |
+| AlTi3 |  | -2.12273 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 34; `ORC-HQNAJG7AYQ.575dba` |  |
+| AlTi3 |  | 2.12273 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 35; `ORC-NM7M2OQ7NH.251a67` |  |
+| BCC_4SL |  | -40.3128 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 3; `ORC-K457YEY7TF.1b09b1` |  |
+| BCC_4SL |  | -40.3111 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 1; `ORC-4RX563OOG6.38eed5` |  |
+| BCC_4SL |  | -24.5885 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 2; `ORC-M4J4XOAFAK.8abc08` |  |
+| BCC_4SL |  | -19.0696 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 9; `ORC-2BA2HJIOZO.a35cdb` |  |
+| BCC_4SL |  | -18.9944 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 8; `ORC-2OIJL5F67E.128abc` |  |
+| BCC_4SL |  | -12.9161 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 5; `ORC-A2ROQMRCRY.9a17fb` |  |
+| BCC_4SL |  | -12.7355 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 4; `ORC-K64AAXX63O.92dd47` |  |
+| BCC_4SL |  | -4.53706 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 7; `ORC-H6YEUBPTXU.8ef200` |  |
+| BCC_4SL |  | -4.35467 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 4, p. 9, row 6; `ORC-VJHBVPJYLT.f33653` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -34.52 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 31; `ORC-G5H7WB2DTJ.7a2821` |  |
+| Fe2Ti |  | -34.3 kJ/mol (basis unstated) | 1413.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 13; `ORC-RLQBXFCWLQ.32be17` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -34.168 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 29; `ORC-NET4DEKXCP.9eaf1c` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -33.93 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 32; `ORC-67PMJG5U64.1719b2` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -33.9 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [4] Jonsson 1998 | Table I, p. 2, row 10; `ORC-RLSDTO2JWE.606d03` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.84 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 30; `ORC-RDK7OZGCSW.2c82c5` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.815 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 24; `ORC-T4UHOC4DHM.a38947` |  |
+| Fe2Ti |  | -31.6 kJ/mol (basis unstated) | 1514.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 9; `ORC-L5HBF3AFTE.51e8cf` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.513 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 25; `ORC-QDVF7Z3NKD.f1f34e` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -31.5 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [4] Jonsson 1998 | Table I, p. 2, row 8; `ORC-HKVUXEMB2Q.8f8079` |  |
+| Fe2Ti |  | -30.8 kJ/mol (basis unstated) | 973.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 11; `ORC-KDNZ5APPKO.06fd5a` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -30.13 kJ/mol-atom | 0 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 10; `ORC-Z47EMNVNOU.c40435` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -29.752 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 23; `ORC-I42D5AZQH2.b9050c` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -29.273 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998 | Table 3, p. 4, row 33; `ORC-YA5XQ5LCYS.f7be3c` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -29.11 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 7; `ORC-NWZEPHGB45.f14c0b` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -28.42 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 4; `ORC-DDCH6754G7.22e802` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -27.6 kJ/mol-atom | 1514 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Gachon 1983_ | Table 8, p. 8, row 9; `ORC-GOVAUFJIFS.dc995d` |  |
 | Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -27.6 kJ/mol-atom ± 1 | 1514 | experimental | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [4] Jonsson 1998; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table I, p. 2, row 7; `ORC-KGFHLLF5NI.7efd8a` |  |
-| Fe2Ti |  | -27.6 kJ/mol (basis unstated) | 1514.15 | experimental |  |  | [7] Wang 2011; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 4, p. 6, row 10; `ORC-SGNIH44YCN` |  |
+| Fe2Ti |  | -27.6 kJ/mol (basis unstated) | 1514.15 | experimental |  |  | [7] Wang 2011; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 4, p. 6, row 10; `ORC-SGNIH44YCN.8c8562` |  |
 | Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -27.6 kJ/mol-atom ± 1 | 1514 | experimental | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 3, p. 4, row 22; `ORC-WXRAG23JHL.893a3e` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -26.863 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998 | Table 3, p. 4, row 26; `ORC-YHCCMOHQXS.0f28df` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -26.13 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 8; `ORC-PMICVUNWQI` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -26.01 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 5; `ORC-MJZWAIWQCB` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -26.863 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998 | Table 3, p. 4, row 26; `ORC-YHCCMOHQXS.c8c435` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -26.13 kJ/mol-atom | 1514 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 8; `ORC-PMICVUNWQI.8cc850` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -26.01 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 5; `ORC-MJZWAIWQCB.a474d2` |  |
 | Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -25.4 kJ/mol-atom ± 2 | 1413 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [4] Jonsson 1998; _cites Dinsdale 1981_ | Table I, p. 2, row 9; `ORC-DJCHWQNF3R.58497e` |  |
 | Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -25.4 kJ/mol-atom ± 2 | 1413 | experimental | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Dinsdale 1985_ | Table 3, p. 4, row 27; `ORC-L33SZH2T6B.074a20` |  |
-| Fe2Ti |  | -25.394 kJ/mol (basis unstated) | 1413.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 14; `ORC-PTQB4ZYDK3` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -25.39 kJ/mol-atom | 1413 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 6; `ORC-P4WCM62ZDX` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -25 kJ/mol-atom | 0 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Miedema 1981_ | Table 8, p. 8, row 11; `ORC-VPHAKU5GGH` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -22.4 kJ/mol-atom | 973 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 1; `ORC-T7BNVZPSWU` |  |
-| Fe2Ti |  | -21.294 kJ/mol (basis unstated) | 973.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 12; `ORC-C6OTHNBHHQ` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -21.29 kJ/mol-atom | 973 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 3; `ORC-4OG4MKELM3` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -21.26 kJ/mol-atom | 973 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 2; `ORC-VYALI4MXIW` |  |
-| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | 7.179 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 28; `ORC-Y5NZC5TFL6.2d4fb1` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -50.17 kJ/mol-atom | 0 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Watson 1998_ [doi](https://doi.org/10.1103/physrevb.58.5981) | Table 8, p. 8, row 23; `ORC-CDUB5MQB5C` |  |
-| FeTi |  | -46.5 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021; _cites Ohtani 2004_ [doi](https://doi.org/10.2355/isijinternational.44.1738) | Table 8, p. 8, row 22; `ORC-2TSCNYFR7T` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -44.58 kJ/mol-atom | 0 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 20; `ORC-DB6C7WDW2X` |  |
-| FeTi |  | -44.58 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 16; `ORC-HB35ZYPL3C.6be2ff` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -32.19 kJ/mol-atom | 1440 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 16; `ORC-ILT34YSRNK` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -32.1 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 18; `ORC-UR2A2KBUF4` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.7 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998 | Table I, p. 2, row 4; `ORC-JLO6JNNFPW.0fc07e` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.691 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 13; `ORC-E2UZS5F742.3308d7` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.639 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 20; `ORC-I7AYMGBTKI.10fc7a` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.6 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998 | Table I, p. 2, row 6; `ORC-EYG3LVACYB.987171` |  |
+| Fe2Ti |  | -25.394 kJ/mol (basis unstated) | 1413.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 14; `ORC-PTQB4ZYDK3.3f5845` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -25.39 kJ/mol-atom | 1413 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 6; `ORC-P4WCM62ZDX.9ae385` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -25 kJ/mol-atom | 0 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Miedema 1981_ | Table 8, p. 8, row 11; `ORC-VPHAKU5GGH.0a8d87` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -22.4 kJ/mol-atom | 973 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 1; `ORC-T7BNVZPSWU.da3484` |  |
+| Fe2Ti |  | -21.294 kJ/mol (basis unstated) | 973.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 12; `ORC-C6OTHNBHHQ.c2f8d6` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -21.29 kJ/mol-atom | 973 | experimental | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 3; `ORC-4OG4MKELM3.6a030b` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | -21.26 kJ/mol-atom | 973 | model | -27.342 (mp-aaaaadqk) | -29.56 (oqmd-1590944) | [8] Santhy 2021 | Table 8, p. 8, row 2; `ORC-VYALI4MXIW.eb662a` |  |
+| Fe2Ti | [Fe2Ti](https://data.orchid-project.org/compounds/Fe2Ti.html) | 7.179 kJ/mol-atom | 1413 | model | -27.342 (mp-aaaaadqk) | -28.736 (oqmd-18688) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 28; `ORC-Y5NZC5TFL6.e365d5` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -50.17 kJ/mol-atom | 0 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Watson 1998_ [doi](https://doi.org/10.1103/physrevb.58.5981) | Table 8, p. 8, row 23; `ORC-CDUB5MQB5C.84e88a` |  |
+| FeTi |  | -46.5 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021; _cites Ohtani 2004_ [doi](https://doi.org/10.2355/isijinternational.44.1738) | Table 8, p. 8, row 22; `ORC-2TSCNYFR7T.ab4913` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -44.58 kJ/mol-atom | 0 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 20; `ORC-DB6C7WDW2X.dcd5a3` |  |
+| FeTi |  | -44.58 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 16; `ORC-HB35ZYPL3C.639ef0` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -32.19 kJ/mol-atom | 1440 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 16; `ORC-ILT34YSRNK.340fec` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -32.1 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 18; `ORC-UR2A2KBUF4.073808` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.7 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998 | Table I, p. 2, row 4; `ORC-JLO6JNNFPW.6f25aa` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.691 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 13; `ORC-E2UZS5F742.f95149` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.639 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 20; `ORC-I7AYMGBTKI.bcc1b2` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.6 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998 | Table I, p. 2, row 6; `ORC-EYG3LVACYB.b0836c` |  |
 | FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.1 kJ/mol-atom ± 1.3 | 1450 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table I, p. 2, row 3; `ORC-333NWOR5VO.44d4cd` |  |
 | FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31.1 kJ/mol-atom ± 1.3 | 1450 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 3, p. 4, row 8; `ORC-F3UZL4Y5XM.045101` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31 kJ/mol-atom | 1440 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Gachon 1983_ | Table 8, p. 8, row 17; `ORC-HLBWFQ6H5F` |  |
-| FeTi |  | -31 kJ/mol (basis unstated) | 1450.15 | experimental |  |  | [7] Wang 2011; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 4, p. 6, row 4; `ORC-N6K6R6QI7P` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -29.868 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998 | Table 3, p. 4, row 14; `ORC-2PW3YY65TB.a3f75e` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -29.816 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998 | Table 3, p. 4, row 21; `ORC-FWATVTZYBW.2e53a3` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -29.59 kJ/mol-atom | 973 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 15; `ORC-7575BCM6YD` |  |
-| FeTi |  | -29.588 kJ/mol (basis unstated) | 973.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 6; `ORC-L5N7JXCMOZ` |  |
-| FeTi |  | -28.4 kJ/mol (basis unstated) | 1450.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 3; `ORC-6MF5JBGZE3` |  |
-| FeTi |  | -28.3 kJ/mol (basis unstated) | 1513.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 7; `ORC-UFBCATG7VN` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -28 kJ/mol-atom | 0 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Miedema 1981_ | Table 8, p. 8, row 21; `ORC-32JE3R52ZF` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.81 kJ/mol-atom | 1513 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 19; `ORC-EA7GPT2L22` |  |
-| FeTi |  | -27.807 kJ/mol (basis unstated) | 1513.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 8; `ORC-FSGELE3STJ` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -31 kJ/mol-atom | 1440 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Gachon 1983_ | Table 8, p. 8, row 17; `ORC-HLBWFQ6H5F.5b7777` |  |
+| FeTi |  | -31 kJ/mol (basis unstated) | 1450.15 | experimental |  |  | [7] Wang 2011; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 4, p. 6, row 4; `ORC-N6K6R6QI7P.aff3cc` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -29.868 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998 | Table 3, p. 4, row 14; `ORC-2PW3YY65TB.ef9aba` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -29.816 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998 | Table 3, p. 4, row 21; `ORC-FWATVTZYBW.51bc55` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -29.59 kJ/mol-atom | 973 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 15; `ORC-7575BCM6YD.d502af` |  |
+| FeTi |  | -29.588 kJ/mol (basis unstated) | 973.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 6; `ORC-L5N7JXCMOZ.fe3b2e` |  |
+| FeTi |  | -28.4 kJ/mol (basis unstated) | 1450.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 3; `ORC-6MF5JBGZE3.aeaf4a` |  |
+| FeTi |  | -28.3 kJ/mol (basis unstated) | 1513.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 7; `ORC-UFBCATG7VN.90225c` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -28 kJ/mol-atom | 0 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Miedema 1981_ | Table 8, p. 8, row 21; `ORC-32JE3R52ZF.275ea4` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.81 kJ/mol-atom | 1513 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 19; `ORC-EA7GPT2L22.4c85e9` |  |
+| FeTi |  | -27.807 kJ/mol (basis unstated) | 1513.15 | experimental |  |  | [7] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 8; `ORC-FSGELE3STJ.85e7be` |  |
 | FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.8 kJ/mol-atom ± 4 | 1513 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998; _cites Dinsdale 1981_ | Table I, p. 2, row 5; `ORC-T33M5YU6FU.28aef2` |  |
 | FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.8 kJ/mol-atom ± 4 | 1513 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Dinsdale 1985_ | Table 3, p. 4, row 15; `ORC-XQVQVNRKYW.f8b656` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.67 kJ/mol-atom | 973 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 14; `ORC-IURYUQW3MJ` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.51 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 12; `ORC-RSWVCMOEVI.7454dd` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.297 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 19; `ORC-FYWZAMRWD7.4ba14c` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -25.692 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 11; `ORC-236QMIRS5C.5729eb` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -25.639 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 18; `ORC-N3FY4BGZC3.098868` |  |
-| FeTi |  | -25.6 kJ/mol (basis unstated) | 973.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 5; `ORC-OWNEPKJKT2` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.58 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 12; `ORC-S2FW6FYPA3` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.486 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 10; `ORC-HYIEUUDHXK.05ac8b` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.4 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998 | Table I, p. 2, row 2; `ORC-RDRHNUXZ4D.b0b4c2` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.399 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 6; `ORC-B7LRK5Z3DT.37f5a2` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.272 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 17; `ORC-JG2KXG2NVF.1bba01` |  |
-| FeTi |  | -23.6 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 1; `ORC-7EBY6MPQAK` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -22.576 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998 | Table 3, p. 4, row 7; `ORC-7I5GUHWASY.d300c3` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -22.25 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 5; `ORC-CJ5EJU35L4.3107fa` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.67 kJ/mol-atom | 973 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 14; `ORC-IURYUQW3MJ.687bbc` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.51 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 12; `ORC-RSWVCMOEVI.8af994` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -27.297 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 19; `ORC-FYWZAMRWD7.640d4b` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -25.692 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 11; `ORC-236QMIRS5C.5942e5` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -25.639 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 18; `ORC-N3FY4BGZC3.810707` |  |
+| FeTi |  | -25.6 kJ/mol (basis unstated) | 973.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 5; `ORC-OWNEPKJKT2.a32a39` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.58 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021 | Table 8, p. 8, row 12; `ORC-S2FW6FYPA3.641d53` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.486 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 10; `ORC-HYIEUUDHXK.dbdeec` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.4 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998 | Table I, p. 2, row 2; `ORC-RDRHNUXZ4D.29d362` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.399 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 6; `ORC-B7LRK5Z3DT.0c54e4` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -24.272 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 17; `ORC-JG2KXG2NVF.dbb938` |  |
+| FeTi |  | -23.6 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [7] Wang 2011 | Table 4, p. 6, row 1; `ORC-7EBY6MPQAK.4b144f` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -22.576 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998 | Table 3, p. 4, row 7; `ORC-7I5GUHWASY.0f0a9e` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -22.25 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 5; `ORC-CJ5EJU35L4.5e956c` |  |
 | FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -20.3 kJ/mol-atom ± 0.6 | 298.15 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [4] Jonsson 1998; _cites Kubaschewski 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990038-9) | Table I, p. 2, row 1; `ORC-MYG3MH7EK6.693c29` |  |
 | FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -20.3 kJ/mol-atom ± 0.6 | 298.15 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Kubaschewski 1957_ | Table 3, p. 4, row 1; `ORC-UI3EU3RWNT.09590c` |  |
-| FeTi |  | -20.292 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [7] Wang 2011; _cites Kubaschewski 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990038-9) | Table 4, p. 6, row 2; `ORC-XQXCDCVC7C` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -20.29 kJ/mol-atom | 298.15 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Dench 1955_ | Table 8, p. 8, row 13; `ORC-5H62YTPU5X` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -19.225 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 3; `ORC-6Y7Y4MB4LQ.8caf08` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -18.39 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 4; `ORC-Y5KLP2OYWJ.9fd02f` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -16.824 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 2; `ORC-2SUJ4KAEJS.2f74e8` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | 12.055 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 9; `ORC-RQ4BFCC5WQ.beef01` |  |
-| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | 16.375 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 16; `ORC-AVMJJOFCI6.aa805e` |  |
-| FeTi |  | 74.45 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 18; `ORC-4PASNXFJ6A.3c2458` |  |
-| FeTi |  | 95 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 17; `ORC-QY5OC3G4CV.cb68b7` |  |
-| Fe₂Ti |  | -30.131 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 10; `ORC-HDFGUJ7UVH.db3c2b` |  |
-| Fe₂Ti |  | -29.817 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 11; `ORC-DEHQQTXKH3.6bdb2d` |  |
-| Fe₂Ti |  | -27.134 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 12; `ORC-JMRBMLSGXJ.d3ce5b` |  |
-| Fe₂Ti |  | -23.678 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 15; `ORC-AY6WYV5N4N.5d48dc` |  |
-| Fe₂Ti |  | 26.931 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 13; `ORC-FTSSDAMRWK.3331a5` |  |
-| Fe₂Ti |  | 37.039 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 14; `ORC-RYYYSEVZSO.c3a675` |  |
-| Laves C14 |  | -32.6129 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 12; `ORC-4EW4A7MBKA` |  |
-| Laves C14 |  | -32.6129 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 10; `ORC-JIMQMFESEV` |  |
-| Laves C14 |  | -26.4801 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 28; `ORC-3E4DHARQRM` |  |
-| Laves C14 |  | -26.4801 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 30; `ORC-VSCOXFNJ2Z` |  |
-| Laves C14 |  | -24.4396 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 11; `ORC-JNIGFI2I5X` |  |
-| Laves C14 |  | -9.57942 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 14; `ORC-73ZEDSFESH` |  |
-| Laves C14 |  | -8.68391 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 25; `ORC-6QIKYAVLWG` |  |
-| Laves C14 |  | -8.68391 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 27; `ORC-EARHIT5OLM` |  |
-| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 29; `ORC-5ZMFUN6KS3` |  |
-| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 23; `ORC-COPUNZHD3Q` |  |
-| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 26; `ORC-COWH5RPDEW` |  |
-| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 20; `ORC-NPZBIVBVQK` |  |
-| Laves C14 |  | 19.3941 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 33; `ORC-EVPTENFSDG` |  |
-| Laves C14 |  | 19.3941 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 31; `ORC-PYSDJH5JFG` |  |
-| Laves C14 |  | 20.9002 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 24; `ORC-CVL27QAEZI` |  |
-| Laves C14 |  | 20.9002 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 22; `ORC-YUM7LXECGI` |  |
-| Laves C14 |  | 28.3674 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 21; `ORC-AU6ESHZBSR` |  |
-| Laves C14 |  | 28.3674 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 19; `ORC-MZXHASSQC4` |  |
-| Laves C14 |  | 44.5977 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 15; `ORC-7YYUU3UA6W` |  |
-| Laves C14 |  | 44.5977 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 13; `ORC-TFJADXUVU5` |  |
-| τ3 |  | -10.0347 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 40; `ORC-7RW2COGA5F` |  |
-| τ3 |  | -10.0347 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 41; `ORC-JJOY5TEKQF` |  |
+| FeTi |  | -20.292 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [7] Wang 2011; _cites Kubaschewski 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990038-9) | Table 4, p. 6, row 2; `ORC-XQXCDCVC7C.0ecd74` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -20.29 kJ/mol-atom | 298.15 | experimental | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [8] Santhy 2021; _cites Dench 1955_ | Table 8, p. 8, row 13; `ORC-5H62YTPU5X.2e2da7` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -19.225 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 3; `ORC-6Y7Y4MB4LQ.175b94` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -18.39 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 4; `ORC-Y5KLP2OYWJ.a0b00c` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | -16.824 kJ/mol-atom | 298.15 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 2; `ORC-2SUJ4KAEJS.ece61d` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | 12.055 kJ/mol-atom | 1450 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 9; `ORC-RQ4BFCC5WQ.b0f82c` |  |
+| FeTi | [FeTi](https://data.orchid-project.org/compounds/FeTi.html) | 16.375 kJ/mol-atom | 1513 | model | -40.604 (mp-aaaaaalt) | -43.34 (oqmd-19423) | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 16; `ORC-AVMJJOFCI6.c72fbe` |  |
+| FeTi |  | 74.45 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 18; `ORC-4PASNXFJ6A.d06ebb` |  |
+| FeTi |  | 95 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 17; `ORC-QY5OC3G4CV.64663f` |  |
+| Fe₂Ti |  | -30.131 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 10; `ORC-HDFGUJ7UVH.c59c7d` |  |
+| Fe₂Ti |  | -29.817 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 11; `ORC-DEHQQTXKH3.3515dc` |  |
+| Fe₂Ti |  | -27.134 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 12; `ORC-JMRBMLSGXJ.9f2ab1` |  |
+| Fe₂Ti |  | -23.678 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 15; `ORC-AY6WYV5N4N.307b78` |  |
+| Fe₂Ti |  | 26.931 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 13; `ORC-FTSSDAMRWK.43d80a` |  |
+| Fe₂Ti |  | 37.039 kJ/mol-atom | 0 | DFT |  |  | [8] Santhy 2021 | Table 5, p. 3, row 14; `ORC-RYYYSEVZSO.e6a558` |  |
+| Laves C14 |  | -32.6129 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 12; `ORC-4EW4A7MBKA.f3f086` |  |
+| Laves C14 |  | -32.6129 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 10; `ORC-JIMQMFESEV.7a9f00` |  |
+| Laves C14 |  | -26.4801 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 28; `ORC-3E4DHARQRM.dc88ee` |  |
+| Laves C14 |  | -26.4801 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 30; `ORC-VSCOXFNJ2Z.05dc36` |  |
+| Laves C14 |  | -24.4396 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 11; `ORC-JNIGFI2I5X.745126` |  |
+| Laves C14 |  | -9.57942 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 14; `ORC-73ZEDSFESH.3ce2dc` |  |
+| Laves C14 |  | -8.68391 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 25; `ORC-6QIKYAVLWG.6b4fc3` |  |
+| Laves C14 |  | -8.68391 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 27; `ORC-EARHIT5OLM.bb959c` |  |
+| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 29; `ORC-5ZMFUN6KS3.59131e` |  |
+| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 23; `ORC-COPUNZHD3Q.84083f` |  |
+| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 26; `ORC-COWH5RPDEW.6ddd9a` |  |
+| Laves C14 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [9] Liang 2024; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 4, p. 9, row 20; `ORC-NPZBIVBVQK.6479a4` |  |
+| Laves C14 |  | 19.3941 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 33; `ORC-EVPTENFSDG.68854e` |  |
+| Laves C14 |  | 19.3941 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 31; `ORC-PYSDJH5JFG.918dc6` |  |
+| Laves C14 |  | 20.9002 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 24; `ORC-CVL27QAEZI.8449d8` |  |
+| Laves C14 |  | 20.9002 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 22; `ORC-YUM7LXECGI.6ecd25` |  |
+| Laves C14 |  | 28.3674 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 21; `ORC-AU6ESHZBSR.0a87ed` |  |
+| Laves C14 |  | 28.3674 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 19; `ORC-MZXHASSQC4.d75b5c` |  |
+| Laves C14 |  | 44.5977 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 15; `ORC-7YYUU3UA6W.5244af` |  |
+| Laves C14 |  | 44.5977 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 13; `ORC-TFJADXUVU5.976cb1` |  |
+| τ3 |  | -10.0347 kJ/mol (basis unstated) |  | DFT |  |  | [9] Liang 2024; _cites Kirklin 1995_ | Table 4, p. 9, row 40; `ORC-7RW2COGA5F.f557eb` |  |
+| τ3 |  | -10.0347 kJ/mol (basis unstated) | 0 | DFT |  |  | [9] Liang 2024 | Table 4, p. 9, row 41; `ORC-JJOY5TEKQF.b6f492` |  |
 
 ## Other properties
 
@@ -561,101 +598,101 @@ Table: Mixing / partial, Fe–Ti system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Partial enthalpy; _printed: H_M^Me_ | -8.6 kJ/mol-atom ± 5.4 | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table II, p. 2, row 11; `ORC-HFAF7US7ZR.33804f` |  |
-| Partial enthalpy; _printed: H_M^Me_ | -55.5 kJ/mol-atom | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [4] Jonsson 1998 | Table II, p. 2, row 12; `ORC-IREPOLIGI7.6e0a03` |  |
-| Partial enthalpy; _printed: H_M^Me_ | -61 kJ/mol-atom | 1600 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [4] Jonsson 1998 | Table II, p. 2, row 10; `ORC-QEL55QQOVV.7b04cc` |  |
+| Partial enthalpy; _printed: H_M^Me_ | -55.5 kJ/mol-atom | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [4] Jonsson 1998 | Table II, p. 2, row 12; `ORC-IREPOLIGI7.ddfe61` |  |
+| Partial enthalpy; _printed: H_M^Me_ | -61 kJ/mol-atom | 1600 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [4] Jonsson 1998 | Table II, p. 2, row 10; `ORC-QEL55QQOVV.ba69b3` |  |
 | Partial enthalpy; _printed: H_M^Me_ | -24.4 kJ/mol-atom ± 6.7 | 1600 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table II, p. 2, row 9; `ORC-U6KXEFLWTC.043cc8` |  |
 | Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -24.4 kJ/mol-atom ± 6.7 | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 1, p. 3, row 29; `ORC-246DTVM2U6.42604c` |  |
 | Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -24.4 kJ/mol-atom ± 6.7 | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 1, p. 3, row 29; `ORC-246DTVM2U6.c373e5` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -55.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 41; `ORC-5CDYN7WYXA.5c68d7` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -55.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 41; `ORC-5CDYN7WYXA.98d818` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -47.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 42; `ORC-BDHWWLBZSE.229e14` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -47.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 42; `ORC-BDHWWLBZSE.f2510f` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -61 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 34; `ORC-COYMVW32YD.00b610` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -61 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 34; `ORC-COYMVW32YD.f19fd1` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -47.4 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 39; `ORC-DASKN6DIA4.2b8d99` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -47.4 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 39; `ORC-DASKN6DIA4.ffd2dd` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 33; `ORC-EF76QMMBUI.5f4a04` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 33; `ORC-EF76QMMBUI.a5443a` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -52.1 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 40; `ORC-FXQZVA7YU7.476e5a` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -52.1 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 40; `ORC-FXQZVA7YU7.b8f0da` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -50.9 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 32; `ORC-GONEFJSMMV.2f2ab7` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -50.9 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 32; `ORC-GONEFJSMMV.c0b2e1` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -65.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 30; `ORC-IIR7LKJIR4.756973` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -65.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 30; `ORC-IIR7LKJIR4.f3c41b` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -59.7 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 37; `ORC-LLK7E7NABM.cd0068` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -59.7 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 37; `ORC-LLK7E7NABM.da8ddb` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -49.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 35; `ORC-N2NC7GVBQZ.905e65` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -49.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 35; `ORC-N2NC7GVBQZ.b299ad` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -53.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 38; `ORC-OYLOJ4OCWY.5d53df` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -53.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 38; `ORC-OYLOJ4OCWY.9c5d19` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -57.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 31; `ORC-XMKLI4QF36.0c8b3a` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -57.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 31; `ORC-XMKLI4QF36.d6f428` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -55.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 41; `ORC-5CDYN7WYXA.100521` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -55.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 41; `ORC-5CDYN7WYXA.1d46a7` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -47.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 42; `ORC-BDHWWLBZSE.cf332b` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -47.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 42; `ORC-BDHWWLBZSE.d504ff` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -61 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 34; `ORC-COYMVW32YD.c6b23f` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -61 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 34; `ORC-COYMVW32YD.fc35bb` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -47.4 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 39; `ORC-DASKN6DIA4.37dd33` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -47.4 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 39; `ORC-DASKN6DIA4.9d35c3` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 33; `ORC-EF76QMMBUI.7f883c` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 33; `ORC-EF76QMMBUI.88efe7` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -52.1 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 40; `ORC-FXQZVA7YU7.586c2d` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -52.1 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 40; `ORC-FXQZVA7YU7.5a183a` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -50.9 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 32; `ORC-GONEFJSMMV.1fb083` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -50.9 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 32; `ORC-GONEFJSMMV.dc40bc` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -65.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 30; `ORC-IIR7LKJIR4.81ebd9` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -65.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 30; `ORC-IIR7LKJIR4.83db36` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -59.7 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 37; `ORC-LLK7E7NABM.a84263` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -59.7 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 37; `ORC-LLK7E7NABM.d5266b` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -49.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 35; `ORC-N2NC7GVBQZ.60c14d` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -49.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 35; `ORC-N2NC7GVBQZ.6e419a` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -53.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 38; `ORC-OYLOJ4OCWY.419c5b` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -53.5 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 38; `ORC-OYLOJ4OCWY.ed9e02` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -57.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 31; `ORC-XMKLI4QF36.21049b` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -57.6 kJ/mol-atom | 1600 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 31; `ORC-XMKLI4QF36.881344` |  |
 | Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -8.6 kJ/mol-atom ± 5.4 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 1, p. 3, row 36; `ORC-ZYQ4T6J2ZL.250828` |  |
 | Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -8.6 kJ/mol-atom ± 5.4 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 1, p. 3, row 36; `ORC-ZYQ4T6J2ZL.a92b61` |  |
 | Partial enthalpy; _printed: H_M^Me_ | -52 kJ/mol-atom ± 3 | 1823 | L; _alloy: Fe 1, Ti 0_ | experimental | [4] Jonsson 1998; _cites Dyubanov 1975_ | Table II, p. 2, row 1; `ORC-43N3Q2TLIT.9218a9` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -96.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 2; `ORC-4FMYLS7E53.51869c` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -96.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 2; `ORC-4FMYLS7E53.ada29a` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 4; `ORC-6EBYVZVD5N.1aab4a` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -67.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 4; `ORC-6EBYVZVD5N.4f8028` |  |
-| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [4] Jonsson 1998 | Table II, p. 2, row 2; `ORC-7RQHJZDHP6.16b751` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -64.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 6; `ORC-IYLCMIRVAR.07747a` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 6; `ORC-IYLCMIRVAR.189f4b` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -96.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 2; `ORC-4FMYLS7E53.11cc7f` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -96.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 2; `ORC-4FMYLS7E53.cbc3a7` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -67.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 4; `ORC-6EBYVZVD5N.77f4c2` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 4; `ORC-6EBYVZVD5N.e0320f` |  |
+| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [4] Jonsson 1998 | Table II, p. 2, row 2; `ORC-7RQHJZDHP6.f4e356` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 6; `ORC-IYLCMIRVAR.8e5cd5` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -64.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 6; `ORC-IYLCMIRVAR.da8417` |  |
 | Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -52 kJ/mol-atom ± 3 | 1823 | L; _alloy: Fe 1, Ti 0_ | experimental | [5] Dumitrescu 1998; _cites Dyubanov 1975_ | Table 1, p. 3, row 1; `ORC-M63K7WLSVW.275171` |  |
 | Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -52 kJ/mol-atom ± 3 | 1823 | L; _alloy: Fe 1, Ti 0_ | experimental | [5] Dumitrescu 1998; _cites Dyubanov 1975_ | Table 1, p. 3, row 1; `ORC-M63K7WLSVW.a179f8` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -51.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 7; `ORC-OEP3JID5O4.a21936` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -51.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 7; `ORC-OEP3JID5O4.bc670a` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 3; `ORC-RPUYELLDAU.ef6c61` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 3; `ORC-RPUYELLDAU.f9ecb0` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -72.3 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 5; `ORC-SCD7EMOXBS.eba0d8` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -72.3 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 5; `ORC-SCD7EMOXBS.fb15d2` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 10; `ORC-3THWOP2MMD.810791` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 10; `ORC-3THWOP2MMD.854830` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -62.9 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 26; `ORC-4K4VRNHX6F.9baa4a` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -62.9 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 26; `ORC-4K4VRNHX6F.a801e2` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -96.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 9; `ORC-4SNSKXBADM.026a1c` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -96.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 9; `ORC-4SNSKXBADM.530b5f` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -72.3 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 12; `ORC-DNY32WEWCY.101718` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -72.3 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 12; `ORC-DNY32WEWCY.594682` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 13; `ORC-ECRYNMSRSC.5f112c` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 13; `ORC-ECRYNMSRSC.841e68` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -67.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 11; `ORC-F6H6BXPODG.5261cb` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 11; `ORC-F6H6BXPODG.e788de` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -51.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 7; `ORC-OEP3JID5O4.055452` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -51.8 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 7; `ORC-OEP3JID5O4.f7eaee` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 3; `ORC-RPUYELLDAU.8a5165` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.5 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 3; `ORC-RPUYELLDAU.d86b93` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -72.3 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 5; `ORC-SCD7EMOXBS.0e662a` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -72.3 kJ/mol-atom | 1823 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 5; `ORC-SCD7EMOXBS.a52974` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 10; `ORC-3THWOP2MMD.24cb38` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 10; `ORC-3THWOP2MMD.9c18b5` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -62.9 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 26; `ORC-4K4VRNHX6F.6b60eb` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -62.9 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 26; `ORC-4K4VRNHX6F.e26353` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -96.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 9; `ORC-4SNSKXBADM.441a39` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -96.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 9; `ORC-4SNSKXBADM.5f0cd6` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -72.3 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 12; `ORC-DNY32WEWCY.4af25c` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -72.3 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 12; `ORC-DNY32WEWCY.566d1d` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 13; `ORC-ECRYNMSRSC.a6d8ea` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 13; `ORC-ECRYNMSRSC.ac37f5` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -67.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 11; `ORC-F6H6BXPODG.512b40` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 11; `ORC-F6H6BXPODG.abb1e8` |  |
 | Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.4 kJ/mol-atom ± 13 | 1873 | L; _alloy: Fe 0, Ti 1_ | experimental | [5] Dumitrescu 1998; _cites Furukawa 1976_ | Table 1, p. 3, row 22; `ORC-I7XNUTJSOQ.b707f1` |  |
 | Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -67.4 kJ/mol-atom ± 13 | 1873 | L; _alloy: Fe 0, Ti 1_ | experimental | [5] Dumitrescu 1998; _cites Furukawa 1976_ | Table 1, p. 3, row 22; `ORC-I7XNUTJSOQ.c7a008` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 27; `ORC-IEILNG73VB.6908b6` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 27; `ORC-IEILNG73VB.7f3966` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -64.3 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 23; `ORC-ITZBM4GG4C.6c8c70` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.3 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 23; `ORC-ITZBM4GG4C.d98089` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -45.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 24; `ORC-JBSCXFWZN5.2b3758` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -45.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 24; `ORC-JBSCXFWZN5.8008fb` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 27; `ORC-IEILNG73VB.45a102` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 27; `ORC-IEILNG73VB.67dfdd` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.3 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 23; `ORC-ITZBM4GG4C.771f03` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -64.3 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 23; `ORC-ITZBM4GG4C.a818ab` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -45.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 24; `ORC-JBSCXFWZN5.1a6c1f` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -45.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 24; `ORC-JBSCXFWZN5.f84a97` |  |
 | Partial enthalpy; _printed: H_M^Me_ | -65.7 kJ/mol-atom ± 4 | 1873 | L; _alloy: Fe 1, Ti 0_ | experimental | [4] Jonsson 1998; _cites Furukawa 1976_ | Table II, p. 2, row 3; `ORC-JVRCKFQABG.6d5e91` |  |
 | Partial enthalpy; _printed: H_M^Me_ | -67.4 kJ/mol-atom ± 13 | 1873 | L; _alloy: Fe 0, Ti 1_ | experimental | [4] Jonsson 1998; _cites Furukawa 1976_ | Table II, p. 2, row 7; `ORC-LZFI53LDYH.a3893d` |  |
-| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [4] Jonsson 1998 | Table II, p. 2, row 8; `ORC-MT7QUGLYAX.1d98ec` |  |
-| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [4] Jonsson 1998 | Table II, p. 2, row 4; `ORC-OQH3ZF7CBP.3bd60a` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -66.6 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 28; `ORC-OUJAGABYTA.92e8e2` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -66.6 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 28; `ORC-OUJAGABYTA.c8f5a9` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -56.7 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 25; `ORC-UW6QGED7MK.451591` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.7 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 25; `ORC-UW6QGED7MK.7f54f0` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -51.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 14; `ORC-V7UPMB7CRD.9c3207` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -51.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 14; `ORC-V7UPMB7CRD.cd225e` |  |
+| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [4] Jonsson 1998 | Table II, p. 2, row 8; `ORC-MT7QUGLYAX.642374` |  |
+| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [4] Jonsson 1998 | Table II, p. 2, row 4; `ORC-OQH3ZF7CBP.22a184` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -66.6 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 28; `ORC-OUJAGABYTA.933f4c` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -66.6 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 28; `ORC-OUJAGABYTA.c35317` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Fe)_ | -56.7 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 25; `ORC-UW6QGED7MK.2da1c3` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.7 kJ/mol-atom | 1873 | L; _alloy: Fe 0, Ti 1_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 25; `ORC-UW6QGED7MK.c06dfc` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -51.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 14; `ORC-V7UPMB7CRD.33f372` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -51.8 kJ/mol-atom | 1873 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 14; `ORC-V7UPMB7CRD.c162cc` |  |
 | Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -65.7 kJ/mol-atom ± 4 | 1873 | L; _alloy: Fe 1, Ti 0_ | experimental | [5] Dumitrescu 1998; _cites Furukawa 1976_ | Table 1, p. 3, row 8; `ORC-WHO34NLR7N.7f2340` |  |
 | Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -65.7 kJ/mol-atom ± 4 | 1873 | L; _alloy: Fe 1, Ti 0_ | experimental | [5] Dumitrescu 1998; _cites Furukawa 1976_ | Table 1, p. 3, row 8; `ORC-WHO34NLR7N.e09946` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 17; `ORC-3SOBXAYE23.2278f0` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 17; `ORC-3SOBXAYE23.d64be2` |  |
-| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [4] Jonsson 1998 | Table II, p. 2, row 6; `ORC-43YK557PLE.1b0ae6` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -56.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 17; `ORC-3SOBXAYE23.149251` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -56.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 1, p. 3, row 17; `ORC-3SOBXAYE23.63d8e6` |  |
+| Partial enthalpy; _printed: H_M^Me_ | -64.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [4] Jonsson 1998 | Table II, p. 2, row 6; `ORC-43YK557PLE.2ff2ed` |  |
 | Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -63.2 kJ/mol-atom ± 3.6 | 2000 | L; _alloy: Fe 1, Ti 0_ | experimental | [5] Dumitrescu 1998; _cites Y 1981_ | Table 1, p. 3, row 15; `ORC-5G3XCTEXQS.370980` |  |
 | Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -63.2 kJ/mol-atom ± 3.6 | 2000 | L; _alloy: Fe 1, Ti 0_ | experimental | [5] Dumitrescu 1998; _cites Y 1981_ | Table 1, p. 3, row 15; `ORC-5G3XCTEXQS.e2e36d` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -96.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 16; `ORC-6MRBP3R76J.a0e0e2` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -96.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 16; `ORC-6MRBP3R76J.baa1f6` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -72.3 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 19; `ORC-BNYE6UEKPH.280f02` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -72.3 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 19; `ORC-BNYE6UEKPH.bd3b56` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -64.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 20; `ORC-FQW73EA6E7.462d23` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 20; `ORC-FQW73EA6E7.5753b4` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -96.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 16; `ORC-6MRBP3R76J.5bf0ed` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -96.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 1, p. 3, row 16; `ORC-6MRBP3R76J.d7f862` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -72.3 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 19; `ORC-BNYE6UEKPH.7227be` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -72.3 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 1, p. 3, row 19; `ORC-BNYE6UEKPH.c800e4` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -64.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 20; `ORC-FQW73EA6E7.c0488c` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -64.5 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 1, p. 3, row 20; `ORC-FQW73EA6E7.eb0934` |  |
 | Partial enthalpy; _printed: H_M^Me_ | -63.2 kJ/mol-atom ± 3.6 | 2000 | L; _alloy: Fe 1, Ti 0_ | experimental | [4] Jonsson 1998; _cites Esin 1981_ | Table II, p. 2, row 5; `ORC-JGEML25RHM.7c914a` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -51.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 21; `ORC-QPM6KQLHIL.753a77` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -51.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 21; `ORC-QPM6KQLHIL.b088fb` |  |
-| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 18; `ORC-W4TIDZ4VNZ.088820` |  |
-| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -67.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 18; `ORC-W4TIDZ4VNZ.a61d14` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -51.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 21; `ORC-QPM6KQLHIL.5a3188` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -51.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998 | Table 1, p. 3, row 21; `ORC-QPM6KQLHIL.c305cc` |  |
+| Partial enthalpy; _printed: HMe - 0HMe(T) (Me = Ti)_ | -67.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 18; `ORC-W4TIDZ4VNZ.0f70a7` |  |
+| Partial enthalpy; _printed: H_Me - ^0H_Me (T)_ | -67.8 kJ/mol-atom | 2000 | L; _alloy: Fe 1, Ti 0_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 1, p. 3, row 18; `ORC-W4TIDZ4VNZ.5159bb` |  |
 
 ### Activity / EMF / Gibbs energy (72)
 
@@ -663,78 +700,78 @@ Table: Activity / EMF / Gibbs energy, Fe–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Ti; _printed: aTi · 10^3_ | 0.0016 1 | 1550 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [4] Jonsson 1998 | Table III, p. 2, row 10; `ORC-5A2V6DBUUN.72b00e` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.0042 1 | 1550 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 11; `ORC-HSVROZ4SVW.b0d6d4` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.0021 1 | 1550 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 9; `ORC-N47CRZXOCP.66a9d3` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.0031 1 | 1550 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [4] Jonsson 1998 | Table III, p. 2, row 12; `ORC-QR4EVDV62L.74fdf2` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0031 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 41; `ORC-5T3E7HG7HA` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0027 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 32; `ORC-B3EUSBK45S` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00299 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 33; `ORC-EK2UADHXTZ` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0033 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 37; `ORC-EPZKJBDIC3` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0032 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 31; `ORC-F6CVXZKNQY` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0042 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 36; `ORC-QND2SCLWKB` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0016 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 34; `ORC-QX7E7B6SFB` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0044 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 35; `ORC-RUMNCLTJME` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0054 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 39; `ORC-THN2BN7DO6` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0021 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 29; `ORC-TX5HIWNLDH` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0071 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 42; `ORC-UAGF76IGGZ` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0063 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 38; `ORC-VFUCEC6CBO` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0059 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 40; `ORC-VGFFTY5K3T` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0014 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 30; `ORC-Y4LEXDCMIH` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.0035 1 | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [4] Jonsson 1998 | Table III, p. 2, row 16; `ORC-2RVALMOJYD.1bb6a6` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.0043 1 | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 15; `ORC-XLAOWBKMFH.3758f0` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0038 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 51; `ORC-3FBJN6RUZO` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0079 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 56; `ORC-4DELOUJQP4` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.006 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 53; `ORC-E634V2TAKQ` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0043 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 50; `ORC-EKYGVHERRU` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0072 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 52; `ORC-KLGKYBOFOV` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0066 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 54; `ORC-MGTPDNCJRI` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0035 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 55; `ORC-WEGM2PCY6V` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.0023 1 | 1650 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 13; `ORC-B4QS27QZBY.818957` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.0021 1 | 1650 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [4] Jonsson 1998 | Table III, p. 2, row 14; `ORC-JZVDPO4YPO.9cb020` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0035 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 46; `ORC-2TLUDFXOHJ` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0023 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 43; `ORC-7CR6KUYW66` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0042 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 45; `ORC-EHICQ347AF` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00196 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 44; `ORC-KYK2WKEPB3` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0021 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 48; `ORC-XIPW7P3AMK` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0039 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 47; `ORC-YOYEPJBX3R` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0056 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 49; `ORC-ZDXXD4EO7E` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.01134 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 23; `ORC-3WRE4462JG` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00296 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 13; `ORC-4RTFJM7VZ5` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.01243 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 24; `ORC-5HCQUENKDU` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00706 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 27; `ORC-5VYZXG5NWM` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00184 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 6; `ORC-62AM2ETURD` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00316 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 1; `ORC-7WSFDPW275` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00486 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 11; `ORC-AEZDMARBIG` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00933 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 17; `ORC-AGJ4JQPLT6` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00567 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 12; `ORC-CGRKUVAPTN` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00356 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 5; `ORC-CNN2UOIVPJ` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00503 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 10; `ORC-CSZ76VMUQG` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.0066 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 15; `ORC-DQ3GXD66WX` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.00551 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [4] Jonsson 1998 | Table III, p. 2, row 6; `ORC-FDXALNGQP6.1dd219` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00924 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 21; `ORC-HJZMS5VXKS` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00905 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 18; `ORC-JSUCMTPG7Q` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.01316 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 26; `ORC-JV5IYFAUU5` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00551 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 20; `ORC-KTIYLIRT3Y` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00845 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 16; `ORC-KZ6KZSGBJ2` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00589 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 14; `ORC-LDBWEUCS7Q` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00312 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 3; `ORC-LKXESL7Q4K` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.01158 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 25; `ORC-MEVX7ERGIR` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00417 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 7; `ORC-MRCAVADAZG` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.00316 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 1; `ORC-NNRZ2XZQMO.460f91` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00437 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 8; `ORC-NSB7NU6SWX` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00245 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 2; `ORC-O6NLZGRIOF` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.01036 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 19; `ORC-OFRK6I3JTM` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.00813 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 7; `ORC-RRDGITWNOH.b8c8f8` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.0066 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 5; `ORC-SOYYFWW4R4.0c9800` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.00296 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [4] Jonsson 1998 | Table III, p. 2, row 4; `ORC-TJ7J2Q7B3U.05ade3` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.01109 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 28; `ORC-UQIDE7E3SJ` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.00706 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [4] Jonsson 1998 | Table III, p. 2, row 8; `ORC-VHP44YINHQ.3e7f41` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00813 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 22; `ORC-X3O6VV33H6` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00302 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 4; `ORC-XFXC7VPVLG` |  |
-| Activity Ti; _printed: aTi · 10^3_ | 0.00437 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 3; `ORC-XH3HOVMUTJ.a7c2f4` |  |
-| Activity Ti; _printed: aTi x 10^3_ | 0.00419 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 9; `ORC-XVUGY4UWY5` |  |
-| Activity Ti; _printed: a_Ti·10^3_ | 0.00184 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [4] Jonsson 1998 | Table III, p. 2, row 2; `ORC-YRJRLIIKUB.7c6e02` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.0016 1 | 1550 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [4] Jonsson 1998 | Table III, p. 2, row 10; `ORC-5A2V6DBUUN.b78b6e` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.0042 1 | 1550 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 11; `ORC-HSVROZ4SVW.d18e39` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.0021 1 | 1550 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 9; `ORC-N47CRZXOCP.c7a301` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.0031 1 | 1550 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [4] Jonsson 1998 | Table III, p. 2, row 12; `ORC-QR4EVDV62L.21c8f1` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0031 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 41; `ORC-5T3E7HG7HA.7138ba` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0027 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 32; `ORC-B3EUSBK45S.da0f34` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00299 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 33; `ORC-EK2UADHXTZ.17bedf` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0033 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 37; `ORC-EPZKJBDIC3.0dc822` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0032 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 31; `ORC-F6CVXZKNQY.6ce938` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0042 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 36; `ORC-QND2SCLWKB.572bff` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0016 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 34; `ORC-QX7E7B6SFB.97d5b5` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0044 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 35; `ORC-RUMNCLTJME.a39bc4` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0054 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 39; `ORC-THN2BN7DO6.999e70` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0021 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 29; `ORC-TX5HIWNLDH.a5c822` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0071 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 42; `ORC-UAGF76IGGZ.82ca6e` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0063 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 38; `ORC-VFUCEC6CBO.945cf2` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0059 1 | 1550 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 40; `ORC-VGFFTY5K3T.94b3a8` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0014 1 | 1550 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 30; `ORC-Y4LEXDCMIH.3812b0` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.0035 1 | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [4] Jonsson 1998 | Table III, p. 2, row 16; `ORC-2RVALMOJYD.1ae8f3` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.0043 1 | 1600 | Bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 15; `ORC-XLAOWBKMFH.e3aff9` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0038 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 51; `ORC-3FBJN6RUZO.bf45ee` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0079 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 56; `ORC-4DELOUJQP4.576c36` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.006 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 53; `ORC-E634V2TAKQ.c739b8` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0043 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 50; `ORC-EKYGVHERRU.8c4f99` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0072 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 52; `ORC-KLGKYBOFOV.c0bbfb` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0066 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 54; `ORC-MGTPDNCJRI.f5c5e2` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0035 1 | 1600 | bcc; _alloy: Fe 0.9238, Ti 0.0762_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 55; `ORC-WEGM2PCY6V.f1abed` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.0023 1 | 1650 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [4] Jonsson 1998; _cites Robinson 1976_ | Table III, p. 2, row 13; `ORC-B4QS27QZBY.815b0a` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.0021 1 | 1650 | Bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [4] Jonsson 1998 | Table III, p. 2, row 14; `ORC-JZVDPO4YPO.5aa088` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0035 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 46; `ORC-2TLUDFXOHJ.61d77e` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0023 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | experimental | [5] Dumitrescu 1998; _cites Robinson 1976_ | Table 2, p. 4, row 43; `ORC-7CR6KUYW66.2efcae` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0042 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 45; `ORC-EHICQ347AF.c7bf62` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00196 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 44; `ORC-KYK2WKEPB3.6817b2` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0021 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 48; `ORC-XIPW7P3AMK.4742a7` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0039 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 47; `ORC-YOYEPJBX3R.aa676b` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0056 1 | 1650 | bcc; _alloy: Fe 0.952, Ti 0.048_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 49; `ORC-ZDXXD4EO7E.9dddfa` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.01134 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 23; `ORC-3WRE4462JG.f49a38` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00296 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 13; `ORC-4RTFJM7VZ5.5fe707` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.01243 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 24; `ORC-5HCQUENKDU.606d23` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00706 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 27; `ORC-5VYZXG5NWM.ebc567` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00184 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 6; `ORC-62AM2ETURD.8a8b11` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00316 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 1; `ORC-7WSFDPW275.8fccdc` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00486 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 11; `ORC-AEZDMARBIG.0fd59a` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00933 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 17; `ORC-AGJ4JQPLT6.0fad61` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00567 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 12; `ORC-CGRKUVAPTN.496e0c` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00356 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 5; `ORC-CNN2UOIVPJ.deddd9` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00503 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 10; `ORC-CSZ76VMUQG.69f33c` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.0066 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 15; `ORC-DQ3GXD66WX.f04028` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.00551 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [4] Jonsson 1998 | Table III, p. 2, row 6; `ORC-FDXALNGQP6.e9cbbf` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00924 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 21; `ORC-HJZMS5VXKS.0c74f1` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00905 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 18; `ORC-JSUCMTPG7Q.7dc651` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.01316 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 26; `ORC-JV5IYFAUU5.9a2b13` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00551 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Jonsson 1998_ | Table 2, p. 4, row 20; `ORC-KTIYLIRT3Y.484ec2` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00845 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 16; `ORC-KZ6KZSGBJ2.69b25f` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00589 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 14; `ORC-LDBWEUCS7Q.fb26cd` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00312 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 2, p. 4, row 3; `ORC-LKXESL7Q4K.8c7413` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.01158 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 25; `ORC-MEVX7ERGIR.730568` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00417 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 7; `ORC-MRCAVADAZG.9f23db` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.00316 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 1; `ORC-NNRZ2XZQMO.6b5fa4` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00437 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 8; `ORC-NSB7NU6SWX.e695db` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00245 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 2; `ORC-O6NLZGRIOF.d93c3b` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.01036 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | model | [5] Dumitrescu 1998; _cites Haft 1994_ | Table 2, p. 4, row 19; `ORC-OFRK6I3JTM.fda122` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.00813 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 7; `ORC-RRDGITWNOH.9a771b` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.0066 1 | 1873 | L; _alloy: Fe 0.874, Ti 0.126_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 5; `ORC-SOYYFWW4R4.c5baa2` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.00296 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [4] Jonsson 1998 | Table III, p. 2, row 4; `ORC-TJ7J2Q7B3U.f41bd0` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.01109 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [5] Dumitrescu 1998 | Table 2, p. 4, row 28; `ORC-UQIDE7E3SJ.f9b8d4` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.00706 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | model | [4] Jonsson 1998 | Table III, p. 2, row 8; `ORC-VHP44YINHQ.8c8254` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00813 1 | 1873 | L; _alloy: Fe 0.857, Ti 0.143_ | experimental | [5] Dumitrescu 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf02643418) | Table 2, p. 4, row 22; `ORC-X3O6VV33H6.f16cda` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00302 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [5] Dumitrescu 1998; _cites Rand 1998_ | Table 2, p. 4, row 4; `ORC-XFXC7VPVLG.4a6558` |  |
+| Activity Ti; _printed: aTi · 10^3_ | 0.00437 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | experimental | [4] Jonsson 1998; _cites Fruehan 1970_ [doi](https://doi.org/10.1007/bf03037871) | Table III, p. 2, row 3; `ORC-XH3HOVMUTJ.b64829` |  |
+| Activity Ti; _printed: aTi x 10^3_ | 0.00419 1 | 1873 | L; _alloy: Fe 0.911, Ti 0.089_ | model | [5] Dumitrescu 1998; _cites Murray 1987_ | Table 2, p. 4, row 9; `ORC-XVUGY4UWY5.2ff054` |  |
+| Activity Ti; _printed: a_Ti·10^3_ | 0.00184 1 | 1873 | L; _alloy: Fe 0.934, Ti 0.066_ | model | [4] Jonsson 1998 | Table III, p. 2, row 2; `ORC-YRJRLIIKUB.c91ca6` |  |
 
 ### Crystal structure (4)
 
@@ -764,10 +801,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -777,42 +814,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

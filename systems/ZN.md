@@ -1,10 +1,10 @@
 # Zn system
 
-> Zn system: 34 accepted literature values (crystal structure 19, invariant reaction 9, other property 3, phase transition 3) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Zn system: 32 accepted literature values (crystal structure 17, invariant reaction 9, other property 3, phase transition 3) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/ZN.html · Markdown: https://data.orchid-project.org/systems/ZN.md
 
-34 accepted literature values from 11 paper(s) (experimental 14, model 6, DFT 8, unspecified 6); 0 calculated phase diagram(s).
+32 accepted literature values from 10 paper(s) (experimental 14, model 4, DFT 8, unspecified 6); 0 calculated phase diagram(s). 2 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/ZN.json) · [CSV](https://data.orchid-project.org/systems/ZN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#ZN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/ZN.html) · [Markdown](https://data.orchid-project.org/systems/ZN.md)
 
@@ -13,7 +13,7 @@ Table: Accepted values by evidence class
 | Evidence class | Values |
 |---|---:|
 | experimental | 14 |
-| model | 6 |
+| model | 4 |
 | DFT | 8 |
 | unspecified | 6 |
 
@@ -23,7 +23,7 @@ Table: Accepted values by property group
 |---|---:|
 | invariant reaction | 9 |
 | phase transition | 3 |
-| crystal structure | 19 |
+| crystal structure | 17 |
 | other property | 3 |
 
 ## Invariant reactions (literature)
@@ -54,7 +54,7 @@ Table: Phase transition, Zn system
 | Phase transition | 692.58 K | 692.58 | congruent melting: L \<-> (Zn); _L: Zn 1; (Zn): Zn 1_ | experimental | [5] Liu 2009; _cites Adjadj 2007_ [doi](https://doi.org/10.1016/j.jallcom.2006.04.051) | Table 6, p. 5, row 1; `ORC-ENW7KJARKK` |  |
 | Phase transition | 703.15 K | 703.15 | Solubility in the liquid phase; _L: Zn 0.995_ | experimental | [6] Reumont 2003 | Table 1, p. 3, row 3; `ORC-QPX3DY2O2E` |  |
 
-### Crystal structure (19)
+### Crystal structure (17)
 
 Table: Crystal structure, Zn system
 
@@ -74,11 +74,9 @@ Table: Crystal structure, Zn system
 | Lattice c | 5.0268 Å | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022 | Table 3, p. 29, row 3; `ORC-ZGCPMHB342.60aa4c` |  |
 | Lattice c | 4.9251 Å | 291.15 | Zn; _Zn: Zn 1_ | unspecified | [10] Dutkiewicz 1990; _cites ref. 65Dav_ | Table 4, p. 4, row 6; `ORC-W6WIBAJMEI.9fcee4` |  |
 | Lattice c | 0.49641 Å | 298.15 | (Zn); _alloy: Zn 1_ | model | [7] Chang 2010; _cites Villars 1991_ | Table 1, p. 2, row 3; `ORC-4ZBVWU5F4I.cf080e` |  |
-| Molar volume; _printed: Vm,X_ | 9.94 10^-6 m^3/mol | 693 | UNKNOWN; _alloy: Zn 1_ | model | [11] Doi 2006; _cites Tanaka 1994_ [doi](https://doi.org/10.1002/srin.199400921) | Table 7, p. 10, row 3; `ORC-BBSZGAHZ7B.fee6c0` |  |
-| Molar volume; _printed: VX at 723 K_ | 9.98 10^-6 m^3/mol | 723 | UNKNOWN; _alloy: Zn 1_ | model | [11] Doi 2006; _cites Tanaka 1994_ [doi](https://doi.org/10.1002/srin.199400921) | Table 7, p. 10, row 3; `ORC-BBSZGAHZ7B.8ea17d` |  |
-| volume; _printed: V0_ | 15.185 Å3/atom |  | Zn; _alloy: Zn 1_ | experimental | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 6; `ORC-4G7IEAWFVU.54c06b` |  |
-| volume; _printed: V0_ | 15.491 Å3/atom | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 5; `ORC-4RPAEUYDDW.cb0992` |  |
-| volume; _printed: V0_ | 15.336 Å3/atom | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022 | Table 4, p. 30, row 4; `ORC-KXOQKMERLJ.996397` |  |
+| volume; _printed: V0_ | 15.185 Å3/atom |  | Zn; _alloy: Zn 1_ | experimental | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 6; `ORC-4G7IEAWFVU.410523` |  |
+| volume; _printed: V0_ | 15.491 Å3/atom | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 5; `ORC-4RPAEUYDDW.97c6c4` |  |
+| volume; _printed: V0_ | 15.336 Å3/atom | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022 | Table 4, p. 30, row 4; `ORC-KXOQKMERLJ.699af8` |  |
 
 ### Other property (3)
 
@@ -86,9 +84,9 @@ Table: Other property, Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B_ | 73.2 GPa |  | Zn; _alloy: Zn 1_ | experimental | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 6; `ORC-4G7IEAWFVU.b7bb63` |  |
-| bulk modulus; _printed: B_ | 58.6 GPa | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 5; `ORC-4RPAEUYDDW.c68682` |  |
-| bulk modulus; _printed: B_ | 57.5 GPa | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022 | Table 4, p. 30, row 4; `ORC-KXOQKMERLJ.91ef7f` |  |
+| bulk modulus; _printed: B_ | 73.2 GPa |  | Zn; _alloy: Zn 1_ | experimental | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 6; `ORC-4G7IEAWFVU.532ba0` |  |
+| bulk modulus; _printed: B_ | 58.6 GPa | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022; _cites ref. 43_ | Table 4, p. 30, row 5; `ORC-4RPAEUYDDW.f67516` |  |
+| bulk modulus; _printed: B_ | 57.5 GPa | 0 | Zn; _alloy: Zn 1_ | DFT | [9] Gong 2022 | Table 4, p. 30, row 4; `ORC-KXOQKMERLJ.020574` |  |
 
 ## Sources
 
@@ -104,12 +102,11 @@ Reporting papers the values were read from (a value cited from another work name
 8. C. Tang, P. Zhou, D.D. Zhao, X.M. Yuan, Y. Tang, P.S. Wang et al., Thermodynamic modeling of the Sc-Zn system coupled with first-principles calculation, J min metall B Metall 48, 123-130 (2012). [doi:10.2298/jmmb110909017t](https://doi.org/10.2298/jmmb110909017t)
 9. Rushi Gong, Shun-Li Shang, Hui Sun, Michael J. Janik, Zi-Kui Liu, Thermodynamic modeling of the Pd–Zn system with uncertainty quantification and its implication to tailor catalysts, Calphad 79, 102491 (2022). [doi:10.1016/j.calphad.2022.102491](https://doi.org/10.1016/j.calphad.2022.102491)
 10. J. Dutkiewicz, Z. Moser, L. Zabdyr, D. D. Gohil, T. G. Chart, I. Ansara et al., The Ga-Zn (Gallium-Zinc) system, Bulletin of Alloy Phase Diagrams 11, 77-82 (1990). [doi:10.1007/bf02841587](https://doi.org/10.1007/bf02841587)
-11. K. Doi, S. Ono, H. Ohtani, M. Hasebe, Thermodynamic study of the phase equilibria in the Sn−Ti−Zn ternary system, JPED 27, 63-74 (2006). [doi:10.1361/105497106x92826](https://doi.org/10.1361/105497106x92826)
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -119,22 +116,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

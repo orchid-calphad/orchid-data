@@ -15,15 +15,15 @@ Table: Enthalpy of formation of Cu10Hf7 reported in the literature (10)
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
 | -12.64 kJ/mol (basis unstated) ± 0.49 | Cu10Hf7 | 298.15 | experimental |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [1] Turchanin 2008; _cites ref. 20_ | Table 2, p. 6, row 9; `ORC-FEUZZU5CX3` |  |
-| -12.64 kJ/mol-atom | Cu10Hf7 | 298.15 | experimental |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 14; `ORC-HU6TGEN7ZU.a8618c` |  |
-| -16 kJ/mol-atom | Cu10Hf7 |  | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 17; `ORC-6H4GCYSRVL.53d0fd` |  |
-| -15.5 kJ/mol-atom | Cu10Hf7 |  | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 16; `ORC-DICKHYYEVP.69896d` |  |
-| -15.499 kJ/mol (basis unstated) | Cu10Hf7 | 298.15 | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [1] Turchanin 2008 | Table 2, p. 6, row 11; `ORC-CHVOUIL3BY.d36735` |  |
-| -4.15 kJ/mol-atom | Cu10Hf7 |  | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 15; `ORC-NBO4YVSDLI.253d5d` |  |
-| -19.2 kJ/mol-atom | Cu10Hf7 |  | DFT | USPP-GGA F-P | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 18; `ORC-O37ALFLERL.9b94c3` |  |
-| -18.73 kJ/mol-atom | Cu10Hf7 | 0 | DFT | USPP-GGA | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013 | Table 2, p. 7, row 19; `ORC-ZJA3T3IAMD.1f21b1` |  |
-| -16.42 kJ/mol-atom | Cu10Hf7 | 0 | DFT | PBE | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013 | Table 2, p. 7, row 20; `ORC-CSJHRFNNEC.2c74cd` |  |
-| -4.15 kJ/mol (basis unstated) | Cu10Hf7 | 298.15 | unspecified |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [1] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 10; `ORC-6LCYHKLJMC` |  |
+| -12.64 kJ/mol-atom | Cu10Hf7 | 298.15 | experimental |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 14; `ORC-HU6TGEN7ZU.b0e545` |  |
+| -16 kJ/mol-atom | Cu10Hf7 |  | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 17; `ORC-6H4GCYSRVL.d360c3` |  |
+| -15.5 kJ/mol-atom | Cu10Hf7 |  | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 16; `ORC-DICKHYYEVP.8100b7` |  |
+| -15.499 kJ/mol (basis unstated) | Cu10Hf7 | 298.15 | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [1] Turchanin 2008 | Table 2, p. 6, row 11; `ORC-CHVOUIL3BY.5d1700` |  |
+| -4.15 kJ/mol-atom | Cu10Hf7 |  | model |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 15; `ORC-NBO4YVSDLI.12858a` |  |
+| -19.2 kJ/mol-atom | Cu10Hf7 |  | DFT | USPP-GGA F-P | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 18; `ORC-O37ALFLERL.0d6e25` |  |
+| -18.73 kJ/mol-atom | Cu10Hf7 | 0 | DFT | USPP-GGA | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013 | Table 2, p. 7, row 19; `ORC-ZJA3T3IAMD.cba398` |  |
+| -16.42 kJ/mol-atom | Cu10Hf7 | 0 | DFT | PBE | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [2] Zhong 2013 | Table 2, p. 7, row 20; `ORC-CSJHRFNNEC.d93afd` |  |
+| -4.15 kJ/mol (basis unstated) | Cu10Hf7 | 298.15 | unspecified |  | [Cu–Hf](https://data.orchid-project.org/systems/CU-HF.html) | [1] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 10; `ORC-6LCYHKLJMC.00d8ee` |  |
 
 ### Uncertainty budget
 
@@ -64,9 +64,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -76,33 +76,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -121,67 +121,67 @@ Table: Enthalpies of formation, Bi–Er system (61)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Bi3Er5 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -81 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [2] Wang 2013; _cites Petrashkevich 1976_ | Table 4, p. 4, row 1; `ORC-XB7Q5N5BIW` |  |
-| Bi3Er5 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -77 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [2] Wang 2013; _cites Yamshchikov 1979_ | Table 4, p. 4, row 2; `ORC-6PH6DFEBQC` |  |
-| Bi3Er5 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -69 kJ/mol-atom | 0 | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [2] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 4, p. 4, row 4; `ORC-VBNO6R7IGV` |  |
-| Bi3Er5 |  | -66.035 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2013 | Table 4, p. 4, row 3; `ORC-6RCIZWHPCE` |  |
-| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -109 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Petrashkevich 1976_ | Table 4, p. 4, row 6; `ORC-5PXJYOITEU` |  |
-| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -103 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Yamshchikov 1979_ | Table 4, p. 4, row 7; `ORC-N65XYEEHES` |  |
-| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -90 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Borzone 1993_ [doi](https://doi.org/10.1007/bf02671968) | Table 4, p. 4, row 5; `ORC-OR35V2GB75` |  |
-| BiEr |  | -82.069 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2013 | Table 4, p. 4, row 8; `ORC-CWNSNQEM3C` |  |
-| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -75 kJ/mol-atom | 0 | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 4, p. 4, row 9; `ORC-33LM5FGD4E` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -81 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017; _cites Petrashkevich 1976_ | Table 9, p. 7, row 7; `ORC-C6VB6CISVZ` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -77 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017; _cites Yamshchikov 1979_ | Table 9, p. 7, row 8; `ORC-BHVDCM4D65` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -70.28 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 21; `ORC-KQRUEKVUZ2` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -69 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 23; `ORC-DP5TQ73QNF` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -69 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 9, p. 7, row 6; `ORC-RDKNFZEWL2` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -66.486 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022; _cites Wang 2017_ [doi](https://doi.org/10.1016/j.jnucmat.2017.08.016) | Table 2, p. 5, row 22; `ORC-NCVLRI3P2J` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -66.486 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017 | Table 9, p. 7, row 9; `ORC-Z6MHRZQXDW` |  |
-| Er5Bi3 |  | -66.035 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 20; `ORC-PDVG7NZMQP` |  |
-| Er5Bi3 |  | -64.084 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 18; `ORC-Y4V2F5Q4GG` |  |
-| Er5Bi3 |  | -63.496 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 16; `ORC-5MVWEQDFIK` |  |
-| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -62.917 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022 | Table 2, p. 5, row 17; `ORC-BKIPLWISGK` |  |
-| Er5Bi3 |  | -62.157 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 19; `ORC-IDWAU4QYRP` |  |
-| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -109 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Petrashkevich 1976_ | Table 9, p. 7, row 2; `ORC-5QDJXROM6K` |  |
-| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -103 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Yamshchikov 1979_ | Table 9, p. 7, row 4; `ORC-JMEDK7TWUJ` |  |
-| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -90 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Borzone 1993_ [doi](https://doi.org/10.1007/bf02671968) | Table 9, p. 7, row 3; `ORC-WKRHFIUBRH` |  |
-| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -80.35 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017 | Table 9, p. 7, row 5; `ORC-YRUKERP3MD` |  |
-| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -75 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 9, p. 7, row 1; `ORC-5ZVDHF66MC` |  |
-| ErBi2 | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -59 kJ/mol-atom |  | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 3; `ORC-B4YW6VQB2Q` |  |
-| ErBi2 | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -53.528 kJ/mol-atom |  | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 2, p. 5, row 2; `ORC-A2M3U4FPBD` |  |
-| ErBi2 |  | -45.237 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 1; `ORC-T73W2Q7GQU` |  |
-| ErBi2 | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -45.2102 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.bfef1d` |  |
-| ErBi2 (Ag2Se-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -21.1173 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 5; `ORC-EU6UM5CD5I.82e8c9` |  |
-| ErBi2 (Al2Cu-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -38.4406 kJ/mol-atom | 0 | model |  | -38.396 (oqmd-1039322) | [1] Bennoui 2022 | Table 3, p. 6, row 12; `ORC-FDHWA2ZJZ2.162694` |  |
-| ErBi2 (AuTe2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -35.9422 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 11; `ORC-CX5BIIX36H.fe3002` |  |
-| ErBi2 (CaSb2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -45.9664 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 17; `ORC-PI4ZPT7CTE.d7bbce` |  |
-| ErBi2 (CdI2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | 39.6679 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 1; `ORC-JGZ6JOX4UO.9c10e5` |  |
-| ErBi2 (Co2Si-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -45.1803 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 15; `ORC-74E3X52I5V.051343` |  |
-| ErBi2 (CoSi2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -23.1992 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 6; `ORC-2YZ6I2ZUQR.aa9069` |  |
-| ErBi2 (ErSb2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -16.5698 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 4; `ORC-BSP5HVTKXE.5b5e32` |  |
-| ErBi2 (ErSn2-type) |  | -45.2102 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.750eda` |  |
-| ErBi2 (ErTe2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -43.2532 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 13; `ORC-5EJ2FPR4WK.65e58d` |  |
-| ErBi2 (Fe2P-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -25.1344 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 8; `ORC-W3SWCX6L7M.00c7b5` |  |
-| ErBi2 (FeS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -25.414 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 9; `ORC-GEYUFNWOTH.d937cf` |  |
-| ErBi2 (FeS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -15.4151 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 3; `ORC-O5HWMT2XBK.6b6e69` |  |
-| ErBi2 (LaAs2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -43.6048 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 14; `ORC-UFI35ARGNT.33d659` |  |
-| ErBi2 (MoS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -23.4701 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 7; `ORC-PMTDM2PKPR.365482` |  |
-| ErBi2 (MoS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | 15.2241 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 2; `ORC-EKJ27B36M7.ea7c62` |  |
-| ErBi2 (MoSi2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -33.6478 kJ/mol-atom | 0 | model |  | -33.717 (oqmd-1040064) | [1] Bennoui 2022 | Table 3, p. 6, row 10; `ORC-NLXQVFAVSW.def94e` |  |
-| ErBi2 (NdAs2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -48.2365 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 19; `ORC-YREA7LF56F.58970b` |  |
-| ErBi2 (SmSb2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -47.7533 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 18; `ORC-QFM5YOHCMB.7da6f4` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -109 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Petrashkevich 1976_ | Table 2, p. 5, row 12; `ORC-R3XMVG3435` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -103 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Yamshchikov 1979_ | Table 2, p. 5, row 11; `ORC-TNA42H5AGZ` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -101.3 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Sidorko 2011_ [doi](https://doi.org/10.1007/s11106-011-9339-4) | Table 2, p. 5, row 14; `ORC-3SDDAYGON5` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -90 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Borzone 1993_ [doi](https://doi.org/10.1007/bf02671968) | Table 2, p. 5, row 13; `ORC-IGNPH6MP2Y` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -83.62 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 9; `ORC-2TNNH45GCL` |  |
-| α-ErBi |  | -82.069 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 8; `ORC-6Y27WU6GQL` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -80.35 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Wang 2017_ [doi](https://doi.org/10.1016/j.jnucmat.2017.08.016) | Table 2, p. 5, row 10; `ORC-DANVKKXKVT` |  |
-| α-ErBi |  | -80.274 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 6; `ORC-VLAU4J4473` |  |
-| α-ErBi |  | -80.005 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 4; `ORC-KM5XSP6HBL` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -79.131 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022 | Table 2, p. 5, row 5; `ORC-F6ESKCLDLJ` |  |
-| α-ErBi |  | -77.576 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 7; `ORC-SZ4KGQXW6V` |  |
-| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -75 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 15; `ORC-A4NVSZTRLB` |  |
+| Bi3Er5 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -81 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [2] Wang 2013; _cites Petrashkevich 1976_ | Table 4, p. 4, row 1; `ORC-XB7Q5N5BIW.f7352c` |  |
+| Bi3Er5 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -77 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [2] Wang 2013; _cites Yamshchikov 1979_ | Table 4, p. 4, row 2; `ORC-6PH6DFEBQC.3c94fb` |  |
+| Bi3Er5 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -69 kJ/mol-atom | 0 | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [2] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 4, p. 4, row 4; `ORC-VBNO6R7IGV.d469b1` |  |
+| Bi3Er5 |  | -66.035 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2013 | Table 4, p. 4, row 3; `ORC-6RCIZWHPCE.221091` |  |
+| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -109 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Petrashkevich 1976_ | Table 4, p. 4, row 6; `ORC-5PXJYOITEU.73199f` |  |
+| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -103 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Yamshchikov 1979_ | Table 4, p. 4, row 7; `ORC-N65XYEEHES.ddb429` |  |
+| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -90 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Borzone 1993_ [doi](https://doi.org/10.1007/bf02671968) | Table 4, p. 4, row 5; `ORC-OR35V2GB75.a240c8` |  |
+| BiEr |  | -82.069 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2013 | Table 4, p. 4, row 8; `ORC-CWNSNQEM3C.ad3691` |  |
+| BiEr | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -75 kJ/mol-atom | 0 | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [2] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 4, p. 4, row 9; `ORC-33LM5FGD4E.09197a` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -81 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017; _cites Petrashkevich 1976_ | Table 9, p. 7, row 7; `ORC-C6VB6CISVZ.c7ac16` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -77 kJ/mol-atom | 298.15 | experimental | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017; _cites Yamshchikov 1979_ | Table 9, p. 7, row 8; `ORC-BHVDCM4D65.12695d` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -70.28 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 21; `ORC-KQRUEKVUZ2.fb0274` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -69 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 23; `ORC-DP5TQ73QNF.b05490` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -69 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 9, p. 7, row 6; `ORC-RDKNFZEWL2.ac39e4` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -66.486 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022; _cites Wang 2017_ [doi](https://doi.org/10.1016/j.jnucmat.2017.08.016) | Table 2, p. 5, row 22; `ORC-NCVLRI3P2J.11e1fc` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -66.486 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [3] Wang 2017 | Table 9, p. 7, row 9; `ORC-Z6MHRZQXDW.bc5295` |  |
+| Er5Bi3 |  | -66.035 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 20; `ORC-PDVG7NZMQP.1597ac` |  |
+| Er5Bi3 |  | -64.084 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 18; `ORC-Y4V2F5Q4GG.2cadf6` |  |
+| Er5Bi3 |  | -63.496 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 16; `ORC-5MVWEQDFIK.b0e165` |  |
+| Er5Bi3 | [Bi3Er5](https://data.orchid-project.org/compounds/Bi3Er5.html) | -62.917 kJ/mol-atom |  | model | -62.124 (mp-aaaabuog) | -64.128 (oqmd-18567) | [1] Bennoui 2022 | Table 2, p. 5, row 17; `ORC-BKIPLWISGK.eea968` |  |
+| Er5Bi3 |  | -62.157 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 19; `ORC-IDWAU4QYRP.1e3f55` |  |
+| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -109 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Petrashkevich 1976_ | Table 9, p. 7, row 2; `ORC-5QDJXROM6K.4a137f` |  |
+| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -103 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Yamshchikov 1979_ | Table 9, p. 7, row 4; `ORC-JMEDK7TWUJ.05d2eb` |  |
+| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -90 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Borzone 1993_ [doi](https://doi.org/10.1007/bf02671968) | Table 9, p. 7, row 3; `ORC-WKRHFIUBRH.2f1f26` |  |
+| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -80.35 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017 | Table 9, p. 7, row 5; `ORC-YRUKERP3MD.8d6839` |  |
+| ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -75 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [3] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 9, p. 7, row 1; `ORC-5ZVDHF66MC.a8852a` |  |
+| ErBi2 | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -59 kJ/mol-atom |  | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 3; `ORC-B4YW6VQB2Q.29e1ea` |  |
+| ErBi2 | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -53.528 kJ/mol-atom |  | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 2, p. 5, row 2; `ORC-A2M3U4FPBD.349eeb` |  |
+| ErBi2 |  | -45.237 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 1; `ORC-T73W2Q7GQU.b431a4` |  |
+| ErBi2 | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -45.2102 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.fe5a79` |  |
+| ErBi2 (Ag2Se-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -21.1173 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 5; `ORC-EU6UM5CD5I.0d773c` |  |
+| ErBi2 (Al2Cu-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -38.4406 kJ/mol-atom | 0 | model |  | -38.396 (oqmd-1039322) | [1] Bennoui 2022 | Table 3, p. 6, row 12; `ORC-FDHWA2ZJZ2.a23330` |  |
+| ErBi2 (AuTe2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -35.9422 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 11; `ORC-CX5BIIX36H.dcf4d0` |  |
+| ErBi2 (CaSb2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -45.9664 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 17; `ORC-PI4ZPT7CTE.9dff25` |  |
+| ErBi2 (CdI2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | 39.6679 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 1; `ORC-JGZ6JOX4UO.87bc24` |  |
+| ErBi2 (Co2Si-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -45.1803 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 15; `ORC-74E3X52I5V.08ae74` |  |
+| ErBi2 (CoSi2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -23.1992 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 6; `ORC-2YZ6I2ZUQR.7c4884` |  |
+| ErBi2 (ErSb2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -16.5698 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 4; `ORC-BSP5HVTKXE.d0bc68` |  |
+| ErBi2 (ErSn2-type) |  | -45.2102 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 3, p. 6, row 16; `ORC-RNQLUP2DQ2.079eea` |  |
+| ErBi2 (ErTe2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -43.2532 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 13; `ORC-5EJ2FPR4WK.fdb042` |  |
+| ErBi2 (Fe2P-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -25.1344 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 8; `ORC-W3SWCX6L7M.e78885` |  |
+| ErBi2 (FeS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -25.414 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 9; `ORC-GEYUFNWOTH.9b1710` |  |
+| ErBi2 (FeS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -15.4151 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 3; `ORC-O5HWMT2XBK.7ac373` |  |
+| ErBi2 (LaAs2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -43.6048 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 14; `ORC-UFI35ARGNT.659e3d` |  |
+| ErBi2 (MoS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -23.4701 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 7; `ORC-PMTDM2PKPR.6b89bf` |  |
+| ErBi2 (MoS2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | 15.2241 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 2; `ORC-EKJ27B36M7.84513a` |  |
+| ErBi2 (MoSi2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -33.6478 kJ/mol-atom | 0 | model |  | -33.717 (oqmd-1040064) | [1] Bennoui 2022 | Table 3, p. 6, row 10; `ORC-NLXQVFAVSW.05db56` |  |
+| ErBi2 (NdAs2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -48.2365 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 19; `ORC-YREA7LF56F.0ba46f` |  |
+| ErBi2 (SmSb2-type) | [Bi2Er](https://data.orchid-project.org/compounds/Bi2Er.html) | -47.7533 kJ/mol-atom | 0 | model |  | -46.37 (oqmd-1800946) | [1] Bennoui 2022 | Table 3, p. 6, row 18; `ORC-QFM5YOHCMB.307e31` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -109 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Petrashkevich 1976_ | Table 2, p. 5, row 12; `ORC-R3XMVG3435.6e97fe` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -103 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Yamshchikov 1979_ | Table 2, p. 5, row 11; `ORC-TNA42H5AGZ.b7042d` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -101.3 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Sidorko 2011_ [doi](https://doi.org/10.1007/s11106-011-9339-4) | Table 2, p. 5, row 14; `ORC-3SDDAYGON5.a64c22` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -90 kJ/mol-atom | 298.15 | experimental | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Borzone 1993_ [doi](https://doi.org/10.1007/bf02671968) | Table 2, p. 5, row 13; `ORC-IGNPH6MP2Y.d1119a` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -83.62 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 9; `ORC-2TNNH45GCL.897025` |  |
+| α-ErBi |  | -82.069 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 8; `ORC-6Y27WU6GQL.79f4c5` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -80.35 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Wang 2017_ [doi](https://doi.org/10.1016/j.jnucmat.2017.08.016) | Table 2, p. 5, row 10; `ORC-DANVKKXKVT.73b6a1` |  |
+| α-ErBi |  | -80.274 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 6; `ORC-VLAU4J4473.a2f455` |  |
+| α-ErBi |  | -80.005 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 4; `ORC-KM5XSP6HBL.8e81e4` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -79.131 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022 | Table 2, p. 5, row 5; `ORC-F6ESKCLDLJ.096713` |  |
+| α-ErBi |  | -77.576 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 7; `ORC-SZ4KGQXW6V.4213f1` |  |
+| α-ErBi | [BiEr](https://data.orchid-project.org/compounds/BiEr.html) | -75 kJ/mol-atom |  | model | -77.511 (mp-aaaabikb) | -80.472 (oqmd-1926318) | [1] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 15; `ORC-A4NVSZTRLB.a4519a` |  |
 
 ## Other properties
 
@@ -201,8 +201,8 @@ Table: Formation, Bi–Er system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -2.54 J/mol (basis unstated)/K |  | Er5Bi3; _alloy: Er 0.625_ | model | [3] Wang 2017 | Table 10, p. 7, row 12; `ORC-S2ZZSUWKJO` |  |
-| Entropy of formation; _printed: ΔSf_ | -1.93 J/mol (basis unstated)/K |  | ErBi; _alloy: Er 0.5_ | model | [3] Wang 2017 | Table 10, p. 7, row 11; `ORC-GCWN3OAVTA` |  |
+| Entropy of formation; _printed: ΔSf_ | -2.54 J/mol (basis unstated)/K |  | Er5Bi3; _alloy: Er 0.625_ | model | [3] Wang 2017 | Table 10, p. 7, row 12; `ORC-S2ZZSUWKJO.25187e` |  |
+| Entropy of formation; _printed: ΔSf_ | -1.93 J/mol (basis unstated)/K |  | ErBi; _alloy: Er 0.5_ | model | [3] Wang 2017 | Table 10, p. 7, row 11; `ORC-GCWN3OAVTA.798b2a` |  |
 
 ### Activity / EMF / Gibbs energy (12)
 
@@ -210,18 +210,18 @@ Table: Activity / EMF / Gibbs energy, Bi–Er system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.47 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 3; `ORC-JUDBIEPS5Z.458ca9` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -9.01 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 3; `ORC-JUDBIEPS5Z.4baa3a` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -9.21 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Hajimu 2001_ | Table 12, p. 9, row 1; `ORC-V7HQZ55TV7.223b3a` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -9.14 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Gschneidner 1989_ [doi](https://doi.org/10.1007/bf02882364) | Table 12, p. 9, row 2; `ORC-VCN4FMLCEO.17dbaa` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.02 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 6; `ORC-DDP5XB3W4O.3f38c7` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.52 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 6; `ORC-DDP5XB3W4O.52c48d` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.62 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Hajimu 2001_ | Table 12, p. 9, row 4; `ORC-MQGLWPDFXC.7e48db` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.73 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Gschneidner 1989_ [doi](https://doi.org/10.1007/bf02882364) | Table 12, p. 9, row 5; `ORC-RFJRJLU5FE.fabe2a` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.09 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 9; `ORC-6J2DTN6ZTV.20bfb6` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -7.6 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 9; `ORC-6J2DTN6ZTV.5cacda` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.37 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Gschneidner 1989_ [doi](https://doi.org/10.1007/bf02882364) | Table 12, p. 9, row 8; `ORC-VO6462E7PY.0874a6` |  |
-| Activity coefficient; _printed: Log(activity coefficient)_ | -8.08 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Hajimu 2001_ | Table 12, p. 9, row 7; `ORC-YFPCZ7JDGD.8219b4` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -9.01 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 3; `ORC-JUDBIEPS5Z.1d2f07` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.47 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 3; `ORC-JUDBIEPS5Z.7476ab` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -9.21 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Hajimu 2001_ | Table 12, p. 9, row 1; `ORC-V7HQZ55TV7.3c5871` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -9.14 unknown | 873 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Gschneidner 1989_ [doi](https://doi.org/10.1007/bf02882364) | Table 12, p. 9, row 2; `ORC-VCN4FMLCEO.a1f0ad` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.52 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 6; `ORC-DDP5XB3W4O.408b7e` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.02 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 6; `ORC-DDP5XB3W4O.e71528` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.62 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Hajimu 2001_ | Table 12, p. 9, row 4; `ORC-MQGLWPDFXC.84440c` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.73 unknown | 923 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Gschneidner 1989_ [doi](https://doi.org/10.1007/bf02882364) | Table 12, p. 9, row 5; `ORC-RFJRJLU5FE.331de1` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.09 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 9; `ORC-6J2DTN6ZTV.14b145` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -7.6 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017 | Table 12, p. 9, row 9; `ORC-6J2DTN6ZTV.6470af` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.37 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Gschneidner 1989_ [doi](https://doi.org/10.1007/bf02882364) | Table 12, p. 9, row 8; `ORC-VO6462E7PY.1d6a5c` |  |
+| Activity coefficient; _printed: Log(activity coefficient)_ | -8.08 unknown | 973 | liquid Bi; _alloy: Er 0_ | model | [3] Wang 2017; _cites Hajimu 2001_ | Table 12, p. 9, row 7; `ORC-YFPCZ7JDGD.a1eee2` |  |
 
 ### Crystal structure (29)
 
@@ -269,10 +269,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -282,42 +282,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

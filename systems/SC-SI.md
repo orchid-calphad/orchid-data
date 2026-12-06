@@ -97,18 +97,18 @@ Table: Enthalpies of formation, Sc–Si system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | -161.1 kJ/mol-atom | 298.15 | experimental | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015; _cites Golutvin 1984_ | Table 2, p. 3, row 1; `ORC-SB22WLDX3O.343415` |  |
+| Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | -161.1 kJ/mol-atom | 298.15 | experimental | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015; _cites Golutvin 1984_ | Table 2, p. 3, row 1; `ORC-SB22WLDX3O.af14e9` |  |
 | Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | -102.8 kJ/mol-atom ± 3.8 | 935 | experimental | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015; _cites Lukashenko 1992_ [doi](https://doi.org/10.1016/0925-8388%2892%2990229-3) | Table 2, p. 3, row 3; `ORC-GZV46W4OLK.30aa86` |  |
-| Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | -90.3 kJ/mol-atom | 298.15 | model | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015 | Table 2, p. 3, row 7; `ORC-A4XBUGH2M5.4b4a26` |  |
+| Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | -90.3 kJ/mol-atom | 298.15 | model | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015 | Table 2, p. 3, row 7; `ORC-A4XBUGH2M5.27eec2` |  |
 | Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | -89.9 kJ/mol-atom ± 4.3 | 298.15 | experimental | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015; _cites Topor 1989_ [doi](https://doi.org/10.1007/bf02670193) | Table 2, p. 3, row 2; `ORC-2OWPACNVAE` |  |
-| Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | 4.236 kJ/mol-atom | 298.15 | model | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015; _cites Sychev 1980_ | Table 2, p. 3, row 6; `ORC-5UUHBBHP6L` |  |
-| ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -117.2 kJ/mol-atom | 298.15 | experimental | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015; _cites Golutvin 1984_ | Table 2, p. 3, row 1; `ORC-SB22WLDX3O.1df120` |  |
+| Sc5Si3 | [Sc5Si3](https://data.orchid-project.org/compounds/Sc5Si3.html) | 4.236 kJ/mol-atom | 298.15 | model | -71.535 (mp-aaaaalow) | -74.229 (oqmd-4475) | [1] Qin 2015; _cites Sychev 1980_ | Table 2, p. 3, row 6; `ORC-5UUHBBHP6L.dc59a8` |  |
+| ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -117.2 kJ/mol-atom | 298.15 | experimental | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015; _cites Golutvin 1984_ | Table 2, p. 3, row 1; `ORC-SB22WLDX3O.8ee670` |  |
 | ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -87.21 kJ/mol-atom ± 2.1 | 935 | experimental | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015; _cites Lukashenko 1992_ [doi](https://doi.org/10.1016/0925-8388%2892%2990229-3) | Table 2, p. 3, row 3; `ORC-GZV46W4OLK.6592b0` |  |
 | ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -82.3 kJ/mol-atom ± 2.1 | 298.15 | experimental | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 3, row 4; `ORC-C74MOBFIIP` |  |
-| ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -81.2 kJ/mol-atom | 298.15 | model | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015 | Table 2, p. 3, row 7; `ORC-A4XBUGH2M5.d499f5` |  |
-| ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -80 kJ/mol-atom | 0 | model | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015; _cites Niessen 1981_ | Table 2, p. 3, row 5; `ORC-FFJ6YZODND` |  |
-| αSc3Si5 |  | -71.2 kJ/mol-atom | 298.15 | experimental |  |  | [1] Qin 2015; _cites Golutvin 1984_ | Table 2, p. 3, row 1; `ORC-SB22WLDX3O.c0fe37` |  |
-| αSc3Si5 |  | -60.9 kJ/mol-atom | 298.15 | model |  |  | [1] Qin 2015 | Table 2, p. 3, row 7; `ORC-A4XBUGH2M5.bd8f2b` |  |
+| ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -81.2 kJ/mol-atom | 298.15 | model | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015 | Table 2, p. 3, row 7; `ORC-A4XBUGH2M5.5f6e35` |  |
+| ScSi | [ScSi](https://data.orchid-project.org/compounds/ScSi.html) | -80 kJ/mol-atom | 0 | model | -77.326 (mp-aaaaaotl) | -80.839 (oqmd-7936) | [1] Qin 2015; _cites Niessen 1981_ | Table 2, p. 3, row 5; `ORC-FFJ6YZODND.937677` |  |
+| αSc3Si5 |  | -71.2 kJ/mol-atom | 298.15 | experimental |  |  | [1] Qin 2015; _cites Golutvin 1984_ | Table 2, p. 3, row 1; `ORC-SB22WLDX3O.f3e07d` |  |
+| αSc3Si5 |  | -60.9 kJ/mol-atom | 298.15 | model |  |  | [1] Qin 2015 | Table 2, p. 3, row 7; `ORC-A4XBUGH2M5.a89580` |  |
 
 ## Other properties
 
@@ -158,10 +158,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -171,42 +171,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

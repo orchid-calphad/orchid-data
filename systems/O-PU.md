@@ -87,17 +87,17 @@ Table: Enthalpies of formation, O–Pu system (18)
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -337 kJ/mol-atom ± 5 | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008; _cites Markin 1966_ | Table 5, p. 12, row 5; `ORC-T2HFJI5UOJ.f8a95c` |  |
 | Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -334 kJ/mol-atom ± 4 | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008; _cites Glushko 1982_ | Table 5, p. 12, row 6; `ORC-GFASNJZHCC.2aad51` |  |
-| Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -331.24 kJ/mol-atom | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008 | Table 5, p. 12, row 1; `ORC-LWEXDRW5FQ.b063b7` |  |
-| Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -331.2 kJ/mol-atom | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008; _cites Besmann 1987_ [doi](https://doi.org/10.1016/0022-3115%2887%2990289-3) | Table 5, p. 12, row 3; `ORC-SENC6YVBRT` |  |
+| Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -331.24 kJ/mol-atom | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008 | Table 5, p. 12, row 1; `ORC-LWEXDRW5FQ.2a249d` |  |
+| Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -331.2 kJ/mol-atom | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008; _cites Besmann 1987_ [doi](https://doi.org/10.1016/0022-3115%2887%2990289-3) | Table 5, p. 12, row 3; `ORC-SENC6YVBRT.0689d9` |  |
 | Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -331.2 kJ/mol-atom ± 2 | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 7; `ORC-VU2ABEKVOK.2f612b` |  |
 | Pu2O3 | [Pu2O3](https://data.orchid-project.org/compounds/Pu2O3.html) | -330.8 kJ/mol-atom ± 4 | 298.15 | model | -328.25 (mp-aaaabfrz) | -350.52 (oqmd-12710) | [1] Guéneau 2008; _cites Chereau 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990040-4) | Table 5, p. 12, row 4; `ORC-IDGMWCWEQD.54dec8` |  |
 | PuO1,52 |  | -335.317 kJ/mol-atom ± 3.96825 | 298.15 | model |  |  | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 9; `ORC-BQ7EBIS6BA.4474ae` |  |
-| PuO1,52 |  | -332.54 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2008 | Table 5, p. 12, row 8; `ORC-EBMTXVKTB3.dc77b1` |  |
+| PuO1,52 |  | -332.54 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2008 | Table 5, p. 12, row 8; `ORC-EBMTXVKTB3.143976` |  |
 | PuO1,61 |  | -342.912 kJ/mol-atom ± 2.29885 | 298.15 | model |  |  | [1] Guéneau 2008; _cites Markin 1966_ | Table 5, p. 12, row 11; `ORC-IW4K2IGBVB.07daca` |  |
 | PuO1,61 |  | -338.889 kJ/mol-atom ± 6.39847 | 298.15 | model |  |  | [1] Guéneau 2008; _cites Chereau 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990040-4) | Table 5, p. 12, row 12; `ORC-O2MKQDICEJ.012a44` |  |
 | PuO1,61 |  | -335.441 kJ/mol-atom ± 3.83142 | 298.15 | model |  |  | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 13; `ORC-QX5Z74ABJL.0e15ad` |  |
-| PuO1,61 |  | -332.261 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2008 | Table 5, p. 12, row 10; `ORC-3UQSOYYDZ5.ba5118` |  |
-| PuO2 | [PuO2](https://data.orchid-project.org/compounds/PuO2.html) | -353.433 kJ/mol-atom | 298.15 | model | -352.148 (mp-aaaaacxj) | -314.622 (oqmd-6102) | [1] Guéneau 2008 | Table 5, p. 12, row 14; `ORC-GDXU3MPORQ.1fe2e7` |  |
+| PuO1,61 |  | -332.261 kJ/mol-atom | 298.15 | model |  |  | [1] Guéneau 2008 | Table 5, p. 12, row 10; `ORC-3UQSOYYDZ5.9bb1a2` |  |
+| PuO2 | [PuO2](https://data.orchid-project.org/compounds/PuO2.html) | -353.433 kJ/mol-atom | 298.15 | model | -352.148 (mp-aaaaacxj) | -314.622 (oqmd-6102) | [1] Guéneau 2008 | Table 5, p. 12, row 14; `ORC-GDXU3MPORQ.aad1b0` |  |
 | PuO2 | [PuO2](https://data.orchid-project.org/compounds/PuO2.html) | -352.667 kJ/mol-atom ± 0.533333 | 298.15 | model | -352.148 (mp-aaaaacxj) | -314.622 (oqmd-6102) | [1] Guéneau 2008; _cites Holley 1958_ | Table 5, p. 12, row 16; `ORC-5YUIRMEX4S.3fe5f1` |  |
 | PuO2 | [PuO2](https://data.orchid-project.org/compounds/PuO2.html) | -352 kJ/mol-atom ± 1.33333 | 298.15 | model | -352.148 (mp-aaaaacxj) | -314.622 (oqmd-6102) | [1] Guéneau 2008; _cites Popov 1957_ [doi](https://doi.org/10.1007/bf01489634) | Table 5, p. 12, row 15; `ORC-FPCN67JW5P.3dc6bb` |  |
 | PuO2 | [PuO2](https://data.orchid-project.org/compounds/PuO2.html) | -351.933 kJ/mol-atom ± 0.266667 | 298.15 | model | -352.148 (mp-aaaaacxj) | -314.622 (oqmd-6102) | [1] Guéneau 2008; _cites Glushko 1982_ | Table 5, p. 12, row 19; `ORC-ZNNFD6KEAX.1512be` |  |
@@ -121,27 +121,27 @@ Table: Heat capacity / entropy / enthalpy, O–Pu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S (298.15 K)_ | 32.6 J/mol-atom/K | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Glushko 1982_ | Table 5, p. 12, row 6; `ORC-GFASNJZHCC.4f31a2` |  |
+| Entropy; _printed: S (298.15 K)_ | 32.6 J/mol-atom/K | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Glushko 1982_ | Table 5, p. 12, row 6; `ORC-GFASNJZHCC.f6d14e` |  |
 | Entropy; _printed: S (298.15 K)_ | 31.88 J/mol-atom/K ± 5.02 | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Chereau 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990040-4) | Table 5, p. 12, row 4; `ORC-IDGMWCWEQD.e9ceea` |  |
-| Entropy; _printed: S (298.15 K)_ | 32.68 J/mol-atom/K | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 1; `ORC-LWEXDRW5FQ.6fea97` |  |
+| Entropy; _printed: S (298.15 K)_ | 32.68 J/mol-atom/K | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 1; `ORC-LWEXDRW5FQ.649877` |  |
 | Entropy; _printed: S (298.15 K)_ | 28.44 J/mol-atom/K ± 4.18 | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Markin 1966_ | Table 5, p. 12, row 5; `ORC-T2HFJI5UOJ.aea71c` |  |
 | Entropy; _printed: S (298.15 K)_ | 32.6 J/mol-atom/K ± 0.12 | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 7; `ORC-VU2ABEKVOK.09c9f8` |  |
 | Entropy; _printed: S (298.15 K)_ | 32.64 J/mol-atom/K ± 0.12 | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Flotow 1981_ [doi](https://doi.org/10.1063/1.441691) | Table 5, p. 12, row 2; `ORC-ZTIH5QJ4FR.2f7511` |  |
-| Entropy; _printed: S (298.15 K)_ | 31.9048 J/mol-atom/K | 298.15 | PuO1,52; _alloy: O 0.603175, Pu 0.396825_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 8; `ORC-EBMTXVKTB3.2fca80` |  |
-| Entropy; _printed: S (298.15 K)_ | 31.1111 J/mol-atom/K | 298.15 | PuO1,61; _alloy: O 0.616858, Pu 0.383142_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 10; `ORC-3UQSOYYDZ5.7953e9` |  |
+| Entropy; _printed: S (298.15 K)_ | 31.9048 J/mol-atom/K | 298.15 | PuO1,52; _alloy: O 0.603175, Pu 0.396825_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 8; `ORC-EBMTXVKTB3.a336b0` |  |
+| Entropy; _printed: S (298.15 K)_ | 31.1111 J/mol-atom/K | 298.15 | PuO1,61; _alloy: O 0.616858, Pu 0.383142_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 10; `ORC-3UQSOYYDZ5.9c5e2d` |  |
 | Entropy; _printed: S (298.15 K)_ | 30.7663 J/mol-atom/K ± 4.02299 | 298.15 | PuO1,61; _alloy: O 0.616858, Pu 0.383142_ | model | [1] Guéneau 2008; _cites Markin 1966_ | Table 5, p. 12, row 11; `ORC-IW4K2IGBVB.4695a2` |  |
 | Entropy; _printed: S (298.15 K)_ | 33.3333 J/mol-atom/K ± 6.39847 | 298.15 | PuO1,61; _alloy: O 0.616858, Pu 0.383142_ | model | [1] Guéneau 2008; _cites Chereau 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990040-4) | Table 5, p. 12, row 12; `ORC-O2MKQDICEJ.1b990c` |  |
 | Entropy; _printed: S (298.15 K)_ | 31.8008 J/mol-atom/K ± 1.91571 | 298.15 | PuO1,61; _alloy: O 0.616858, Pu 0.383142_ | model | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 13; `ORC-QX5Z74ABJL.48d6f5` |  |
 | Entropy; _printed: S (298.15 K)_ | 22.0433 J/mol-atom/K ± 0.1 | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Flotow 1981_ [doi](https://doi.org/10.1063/1.441691) | Table 5, p. 12, row 18; `ORC-FHXHVDNJPC.609ee9` |  |
-| Entropy; _printed: S (298.15 K)_ | 22.0433 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 14; `ORC-GDXU3MPORQ.e569c2` |  |
-| Entropy; _printed: S (298.15 K)_ | 22.0433 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Glushko 1982_ | Table 5, p. 12, row 19; `ORC-ZNNFD6KEAX.128244` |  |
+| Entropy; _printed: S (298.15 K)_ | 22.0433 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 14; `ORC-GDXU3MPORQ.558719` |  |
+| Entropy; _printed: S (298.15 K)_ | 22.0433 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Glushko 1982_ | Table 5, p. 12, row 19; `ORC-ZNNFD6KEAX.f14fc7` |  |
 | Entropy; _printed: S (298.15 K)_ | 22.0433 J/mol-atom/K ± 0.0866667 | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 20; `ORC-ZXLORLKZVH.17603b` |  |
-| Heat capacity; _printed: Cp (298.15 K)_ | 23.4 J/mol-atom/K | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 1; `ORC-LWEXDRW5FQ.28cd23` |  |
+| Heat capacity; _printed: Cp (298.15 K)_ | 23.4 J/mol-atom/K | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 1; `ORC-LWEXDRW5FQ.186a2d` |  |
 | Heat capacity; _printed: Cp (298.15 K)_ | 23.4 J/mol-atom/K ± 0.1 | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 7; `ORC-VU2ABEKVOK.0bcae7` |  |
 | Heat capacity; _printed: Cp (298.15 K)_ | 23.4 J/mol-atom/K ± 0.1 | 298.15 | Pu2O3; _alloy: Pu 0.4_ | model | [1] Guéneau 2008; _cites Flotow 1981_ [doi](https://doi.org/10.1063/1.441691) | Table 5, p. 12, row 2; `ORC-ZTIH5QJ4FR.2f42cd` |  |
 | Heat capacity; _printed: Cp (298.15 K)_ | 23.4483 J/mol-atom/K ± 1.91571 | 298.15 | PuO1,61; _alloy: O 0.616858, Pu 0.383142_ | model | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 13; `ORC-QX5Z74ABJL.8b0d06` |  |
-| Heat capacity; _printed: Cp (298.15 K)_ | 22.08 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Flotow 1981_ [doi](https://doi.org/10.1063/1.441691) | Table 5, p. 12, row 18; `ORC-FHXHVDNJPC.371307` |  |
-| Heat capacity; _printed: Cp (298.15 K)_ | 22.0833 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 14; `ORC-GDXU3MPORQ.8f2c71` |  |
+| Heat capacity; _printed: Cp (298.15 K)_ | 22.08 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Flotow 1981_ [doi](https://doi.org/10.1063/1.441691) | Table 5, p. 12, row 18; `ORC-FHXHVDNJPC.d7f0bb` |  |
+| Heat capacity; _printed: Cp (298.15 K)_ | 22.0833 J/mol-atom/K | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008 | Table 5, p. 12, row 14; `ORC-GDXU3MPORQ.0085b7` |  |
 | Heat capacity; _printed: Cp (298.15 K)_ | 22.0833 J/mol-atom/K ± 0.0866667 | 298.15 | PuO2; _alloy: Pu 0.333333_ | model | [1] Guéneau 2008; _cites Lemire 2001_ | Table 5, p. 12, row 20; `ORC-ZXLORLKZVH.1f1a1b` |  |
 
 ### Crystal structure (5)
@@ -164,9 +164,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -176,32 +176,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -39,14 +39,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:RHOMBOHEDRAL_A7, tdb:LaSb-13Wan.tdb:RHOMBOHEDRAL_A7
 
 ### TDB models of RHOMBOHEDRAL_A7 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 45: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 46: CONST RHOMBOHEDRAL_A7 : SB : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 58: PHASE RHOMBOHEDRAL_A7 % 1 1 !
@@ -74,14 +74,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:BCC_A2, tdb:LaSb-13Wan.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): BCC_A2, type code %B, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): BCC_A2, type code %B, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : LA% SB : VA : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): BCC_A2, type code %B, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): BCC_A2, type code %B, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 43: PHASE BCC_A2 %B 2 1 3 !
@@ -110,14 +110,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:DHCP, tdb:LaSb-13Wan.tdb:DHCP
 
 ### TDB models of DHCP (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): DHCP, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): DHCP, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 40: PHASE DHCP % 1 1 !
 41: CONST DHCP : LA : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): DHCP, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): DHCP, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 53: PHASE DHCP % 1 1 !
@@ -146,14 +146,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:FCC_A1, tdb:LaSb-13Wan.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): FCC_A1, type code %A, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): FCC_A1, type code %A, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : LA% SB : VA : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): FCC_A1, type code %A, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): FCC_A1, type code %A, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
@@ -182,14 +182,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:HCP_A3, tdb:LaSb-13Wan.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): HCP_A3, type code %A, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): HCP_A3, type code %A, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
 36: CONST HCP_A3 : SB : VA : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): HCP_A3, type code %A, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): HCP_A3, type code %A, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 48: PHASE HCP_A3 %A 2 1 0.5 !
@@ -221,14 +221,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:LA2SB, tdb:LaSb-13Wan.tdb:LA2SB
 
 ### TDB models of LA2SB (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): LA2SB, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): LA2SB, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 50: PHASE LA2SB % 2 2 1 !
 51: CONST LA2SB : LA : SB : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): LA2SB, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): LA2SB, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 63: PHASE LA2SB % 2 2 1 !
@@ -264,14 +264,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:LA3SB2, tdb:LaSb-13Wan.tdb:LA3SB2
 
 ### TDB models of LA3SB2 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): LA3SB2, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): LA3SB2, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 55: PHASE LA3SB2 % 2 3 2 !
 56: CONST LA3SB2 : LA : SB : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): LA3SB2, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): LA3SB2, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 68: PHASE LA3SB2 % 2 3 2 !
@@ -304,14 +304,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:LASB_B1, tdb:LaSb-13Wan.tdb:LASB_B1
 
 ### TDB models of LASB_B1 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): LASB_B1, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): LASB_B1, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 60: PHASE LASB_B1 % 2 1 1 !
 61: CONST LASB_B1 : LA : SB : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): LASB_B1, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): LASB_B1, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 73: PHASE LASB_B1 % 2 1 1 !
@@ -343,14 +343,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:LASB2, tdb:LaSb-13Wan.tdb:LASB2
 
 ### TDB models of LASB2 (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): LASB2, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): LASB2, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 65: PHASE LASB2 % 2 1 2 !
 66: CONST LASB2 : LA : SB : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): LASB2, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): LASB2, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 78: PHASE LASB2 % 2 1 2 !
@@ -379,14 +379,14 @@ _tdb: _tdb:LaSb-12Gao.tdb:LIQUID, tdb:LaSb-13Wan.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[LaSb-12Gao.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-12Gao.tdb): LIQUID, type code %, sha256 `5689268b3e6623ac…`
+[LaSb-12Gao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-12Gao.tdb): LIQUID, type code %, sha256 `5689268b3e6623ac…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : LA SB : !
 ~~~~
 
-[LaSb-13Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSb-13Wan.tdb): LIQUID, type code %, sha256 `301a2f87ebb4bfc1…`
+[LaSb-13Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSb-13Wan.tdb): LIQUID, type code %, sha256 `301a2f87ebb4bfc1…`
 
 ~~~~text
 33: PHASE LIQUID:L % 1 1 !
@@ -402,8 +402,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -413,22 +413,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

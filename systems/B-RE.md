@@ -49,14 +49,14 @@ Table: Enthalpies of formation, B–Re system (10)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -32.22 kJ/mol-atom ± 2.5 | 298.15 | experimental | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010; _cites Baehren 1969_ | Table 2, p. 3, row 19; `ORC-2U6G7L7WMB` |  |
-| Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -21 kJ/mol-atom |  | model | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010 | Table 2, p. 3, row 20; `ORC-T2PPPBR44I` |  |
-| Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -20 kJ/mol-atom |  | model | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010; _cites Boer 1989_ | Table 2, p. 3, row 18; `ORC-EDHYJIIG7O` |  |
-| Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -19.2975 kJ/mol-atom |  | model | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010; _cites Gou 2009_ | Table 2, p. 3, row 17; `ORC-KJ7EHRV73H` |  |
-| Re7B3 | [Re7B3](https://data.orchid-project.org/compounds/Re7B3.html) | -24 kJ/mol-atom |  | model | -21.423 (mp-aaackyjk) | -20.395 (oqmd-28588) | [1] Yang 2010 | Table 2, p. 3, row 22; `ORC-XSTPTIRC72` |  |
-| Re7B3 | [Re7B3](https://data.orchid-project.org/compounds/Re7B3.html) | -22.29 kJ/mol-atom |  | model | -21.423 (mp-aaackyjk) | -20.395 (oqmd-28588) | [1] Yang 2010; _cites Gou 2009_ | Table 2, p. 3, row 21; `ORC-TOAIGARHF5` |  |
-| ReB2 | [ReB2](https://data.orchid-project.org/compounds/ReB2.html) | -43.1 kJ/mol-atom |  | model | -41.281 (mp-aaaaacqf) | -40.537 (oqmd-4449) | [1] Yang 2010; _cites Gou 2009_ | Table 2, p. 3, row 23; `ORC-IDNW5CNYZG` |  |
-| ReB2 | [ReB2](https://data.orchid-project.org/compounds/ReB2.html) | -40 kJ/mol-atom |  | model | -41.281 (mp-aaaaacqf) | -40.537 (oqmd-4449) | [1] Yang 2010 | Table 2, p. 3, row 26; `ORC-UK2BBMFRLS` |  |
-| ReB2 | [ReB2](https://data.orchid-project.org/compounds/ReB2.html) | -28 kJ/mol-atom |  | model | -41.281 (mp-aaaaacqf) | -40.537 (oqmd-4449) | [1] Yang 2010; _cites Boer 1989_ | Table 2, p. 3, row 24; `ORC-2NHQ743V2P` |  |
+| Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -21 kJ/mol-atom |  | model | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010 | Table 2, p. 3, row 20; `ORC-T2PPPBR44I.51a529` |  |
+| Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -20 kJ/mol-atom |  | model | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010; _cites Boer 1989_ | Table 2, p. 3, row 18; `ORC-EDHYJIIG7O.9a7c13` |  |
+| Re3B | [Re3B](https://data.orchid-project.org/compounds/Re3B.html) | -19.2975 kJ/mol-atom |  | model | -19.625 (mp-aaaaaxet) | -18.988 (oqmd-8178) | [1] Yang 2010; _cites Gou 2009_ | Table 2, p. 3, row 17; `ORC-KJ7EHRV73H.ce4b0b` |  |
+| Re7B3 | [Re7B3](https://data.orchid-project.org/compounds/Re7B3.html) | -24 kJ/mol-atom |  | model | -21.423 (mp-aaackyjk) | -20.395 (oqmd-28588) | [1] Yang 2010 | Table 2, p. 3, row 22; `ORC-XSTPTIRC72.2b5a66` |  |
+| Re7B3 | [Re7B3](https://data.orchid-project.org/compounds/Re7B3.html) | -22.29 kJ/mol-atom |  | model | -21.423 (mp-aaackyjk) | -20.395 (oqmd-28588) | [1] Yang 2010; _cites Gou 2009_ | Table 2, p. 3, row 21; `ORC-TOAIGARHF5.f6a6fb` |  |
+| ReB2 | [ReB2](https://data.orchid-project.org/compounds/ReB2.html) | -43.1 kJ/mol-atom |  | model | -41.281 (mp-aaaaacqf) | -40.537 (oqmd-4449) | [1] Yang 2010; _cites Gou 2009_ | Table 2, p. 3, row 23; `ORC-IDNW5CNYZG.2c8a21` |  |
+| ReB2 | [ReB2](https://data.orchid-project.org/compounds/ReB2.html) | -40 kJ/mol-atom |  | model | -41.281 (mp-aaaaacqf) | -40.537 (oqmd-4449) | [1] Yang 2010 | Table 2, p. 3, row 26; `ORC-UK2BBMFRLS.61e277` |  |
+| ReB2 | [ReB2](https://data.orchid-project.org/compounds/ReB2.html) | -28 kJ/mol-atom |  | model | -41.281 (mp-aaaaacqf) | -40.537 (oqmd-4449) | [1] Yang 2010; _cites Boer 1989_ | Table 2, p. 3, row 24; `ORC-2NHQ743V2P.63466c` |  |
 | ReB2.5 |  | -21.5 kJ/mol-atom ± 0.5 | 298.15 | experimental |  |  | [1] Yang 2010; _cites Meschel 1993_ [doi](https://doi.org/10.1007/bf02656515) | Table 2, p. 3, row 25; `ORC-SBOUAU367H` |  |
 
 ## Other properties
@@ -78,9 +78,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -90,32 +90,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

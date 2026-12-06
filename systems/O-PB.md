@@ -1,10 +1,10 @@
 # O–Pb system
 
-> O–Pb system: 207 accepted literature values (model expression 65, invariant reaction 44, heat capacity / entropy / enthalpy 33, phase transition 32) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> O–Pb system: 179 accepted literature values (invariant reaction 44, model expression 37, heat capacity / entropy / enthalpy 33, phase transition 32) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/O-PB.html · Markdown: https://data.orchid-project.org/systems/O-PB.md
 
-207 accepted literature values from 1 paper(s) (experimental 147, model 37, unspecified 23); 0 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+179 accepted literature values from 1 paper(s) (experimental 119, model 37, unspecified 23); 0 calculated phase diagram(s). 40 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/O-PB.json) · [CSV](https://data.orchid-project.org/systems/O-PB.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#O-PB) · [phases (13)](https://data.orchid-project.org/phases/pages/O-PB.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/O-PB.html) · [Markdown](https://data.orchid-project.org/systems/O-PB.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 147 |
+| experimental | 119 |
 | model | 37 |
 | unspecified | 23 |
 
@@ -25,7 +25,7 @@ Table: Accepted values by property group
 | formation | 31 |
 | heat capacity / entropy / enthalpy | 33 |
 | activity / EMF / Gibbs energy | 2 |
-| model expression | 65 |
+| model expression | 37 |
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/O/O-PB.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/O/O-PB.json)
 
@@ -88,19 +88,19 @@ Table: Enthalpies of formation, O–Pb system (13)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pb12O17 |  | -104.58 kJ/mol-atom | 298.15 | model |  |  | [1] Risold 1998 | Table 1, p. 1, row 17; `ORC-T6L73NMWAY.13d2d0` |  |
-| Pb12O19 |  | -100.368 kJ/mol-atom | 298.15 | model |  |  | [1] Risold 1998 | Table 1, p. 1, row 18; `ORC-GBISJLEMBL.0f5ba0` |  |
-| Pb3O4-T | [Pb3O4](https://data.orchid-project.org/compounds/Pb3O4.html) | -104.839 kJ/mol-atom | 298.15 | model | -139.612 (mp-aaaabhmn) | -123.983 (oqmd-669607) | [1] Risold 1998 | Table 1, p. 1, row 14; `ORC-Y2WSRB4DLG.15a3c1` |  |
-| Pb3O4-T | [Pb3O4](https://data.orchid-project.org/compounds/Pb3O4.html) | -102.669 kJ/mol-atom | 298.15 | experimental | -139.612 (mp-aaaabhmn) | -123.983 (oqmd-669607) | [1] Risold 1998; _cites Espada 1970_ [doi](https://doi.org/10.1016/0021-9614%2870%2990039-x) | Table 1, p. 1, row 12; `ORC-OMX5IAEZKZ.9bd070` |  |
-| Pb3O4-T | [Pb3O4](https://data.orchid-project.org/compounds/Pb3O4.html) | -102.669 kJ/mol-atom | 298.15 | unspecified | -139.612 (mp-aaaabhmn) | -123.983 (oqmd-669607) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 13; `ORC-Y6RXZK3NHU.44ced2` |  |
-| PbO-L | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.704 kJ/mol-atom | 298.15 | unspecified | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 1; `ORC-WJSD3QZ4PX.45c8da` |  |
-| PbO-L | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.528 kJ/mol-atom | 298.15 | model | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998 | Table 1, p. 1, row 2; `ORC-2NEHG54LHP.72b531` |  |
-| PbO-M | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.031 kJ/mol-atom | 298.15 | experimental | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998; _cites Espada 1970_ [doi](https://doi.org/10.1016/0021-9614%2870%2990039-x) | Table 1, p. 1, row 6; `ORC-DV5UE3EBHF.3a34d8` |  |
-| PbO-M | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.031 kJ/mol-atom | 298.15 | unspecified | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 7; `ORC-YPJWHM6ZHU.3e52c7` |  |
-| PbO-M | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -108.721 kJ/mol-atom | 298.15 | model | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998 | Table 1, p. 1, row 8; `ORC-XYFQXGYQGO.9e2ed3` |  |
-| PbO2-I. | [PbO2](https://data.orchid-project.org/compounds/PbO2.html) | -93.9067 kJ/mol-atom | 298.15 | model | -125.396 (mp-aaaaberd) | -107.539 (oqmd-4264) | [1] Risold 1998 | Table 1, p. 1, row 22; `ORC-CLUULVACZM.4a06e2` |  |
-| PbO2-I. | [PbO2](https://data.orchid-project.org/compounds/PbO2.html) | -91.504 kJ/mol-atom | 298.15 | experimental | -125.396 (mp-aaaaberd) | -107.539 (oqmd-4264) | [1] Risold 1998; _cites Espada 1970_ [doi](https://doi.org/10.1016/0021-9614%2870%2990039-x) | Table 1, p. 1, row 20; `ORC-TGORSEP3OM.218b0c` |  |
-| PbO2-I. | [PbO2](https://data.orchid-project.org/compounds/PbO2.html) | -91.49 kJ/mol-atom | 298.15 | unspecified | -125.396 (mp-aaaaberd) | -107.539 (oqmd-4264) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 21; `ORC-XBKUWNAOEM.2feedc` |  |
+| Pb12O17 |  | -104.58 kJ/mol-atom | 298.15 | model |  |  | [1] Risold 1998 | Table 1, p. 1, row 17; `ORC-T6L73NMWAY.4d3d7d` |  |
+| Pb12O19 |  | -100.368 kJ/mol-atom | 298.15 | model |  |  | [1] Risold 1998 | Table 1, p. 1, row 18; `ORC-GBISJLEMBL.7b8a0f` |  |
+| Pb3O4-T | [Pb3O4](https://data.orchid-project.org/compounds/Pb3O4.html) | -104.839 kJ/mol-atom | 298.15 | model | -139.612 (mp-aaaabhmn) | -123.983 (oqmd-669607) | [1] Risold 1998 | Table 1, p. 1, row 14; `ORC-Y2WSRB4DLG.758cbe` |  |
+| Pb3O4-T | [Pb3O4](https://data.orchid-project.org/compounds/Pb3O4.html) | -102.669 kJ/mol-atom | 298.15 | experimental | -139.612 (mp-aaaabhmn) | -123.983 (oqmd-669607) | [1] Risold 1998; _cites Espada 1970_ [doi](https://doi.org/10.1016/0021-9614%2870%2990039-x) | Table 1, p. 1, row 12; `ORC-OMX5IAEZKZ.aa5261` |  |
+| Pb3O4-T | [Pb3O4](https://data.orchid-project.org/compounds/Pb3O4.html) | -102.669 kJ/mol-atom | 298.15 | unspecified | -139.612 (mp-aaaabhmn) | -123.983 (oqmd-669607) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 13; `ORC-Y6RXZK3NHU.9eb379` |  |
+| PbO-L | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.704 kJ/mol-atom | 298.15 | unspecified | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 1; `ORC-WJSD3QZ4PX.a46288` |  |
+| PbO-L | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.528 kJ/mol-atom | 298.15 | model | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998 | Table 1, p. 1, row 2; `ORC-2NEHG54LHP.bea312` |  |
+| PbO-M | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.031 kJ/mol-atom | 298.15 | experimental | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998; _cites Espada 1970_ [doi](https://doi.org/10.1016/0021-9614%2870%2990039-x) | Table 1, p. 1, row 6; `ORC-DV5UE3EBHF.e84ae7` |  |
+| PbO-M | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -109.031 kJ/mol-atom | 298.15 | unspecified | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 7; `ORC-YPJWHM6ZHU.57693d` |  |
+| PbO-M | [PbO](https://data.orchid-project.org/compounds/PbO.html) | -108.721 kJ/mol-atom | 298.15 | model | -141.744 (mp-aaabmglh) | -128.56 (oqmd-2074732) | [1] Risold 1998 | Table 1, p. 1, row 8; `ORC-XYFQXGYQGO.922e1f` |  |
+| PbO2-I. | [PbO2](https://data.orchid-project.org/compounds/PbO2.html) | -93.9067 kJ/mol-atom | 298.15 | model | -125.396 (mp-aaaaberd) | -107.539 (oqmd-4264) | [1] Risold 1998 | Table 1, p. 1, row 22; `ORC-CLUULVACZM.10c8a2` |  |
+| PbO2-I. | [PbO2](https://data.orchid-project.org/compounds/PbO2.html) | -91.504 kJ/mol-atom | 298.15 | experimental | -125.396 (mp-aaaaberd) | -107.539 (oqmd-4264) | [1] Risold 1998; _cites Espada 1970_ [doi](https://doi.org/10.1016/0021-9614%2870%2990039-x) | Table 1, p. 1, row 20; `ORC-TGORSEP3OM.f70c3b` |  |
+| PbO2-I. | [PbO2](https://data.orchid-project.org/compounds/PbO2.html) | -91.49 kJ/mol-atom | 298.15 | unspecified | -125.396 (mp-aaaaberd) | -107.539 (oqmd-4264) | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 21; `ORC-XBKUWNAOEM.cb6e2a` |  |
 
 ## Other properties
 
@@ -149,24 +149,24 @@ Table: Formation, O–Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔS (transformation)_ | 2.39 J/mol (basis unstated)/K | 298.15 | PbO; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 3, p. 3, row 3; `ORC-T44PFMHWIK.4b9fb9` |  |
-| Entropy of formation; _printed: ΔS (transformation)_ | 1.35 J/mol (basis unstated)/K | 762 | PbO; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 3, p. 3, row 4; `ORC-CUWLAZZ6ON.36966e` |  |
-| Entropy of formation; _printed: ΔS (transformation)_ | 0.79 J/mol (basis unstated)/K | 816 | PbO; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites White 1961_ | Table 3, p. 3, row 5; `ORC-RAROPLC3YN.75240a` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -86.5045 kJ/mol-atom | 298.15 | Pb12O17; _alloy: Pb 0.413793_ | model | [1] Risold 1998 | Table 1, p. 1, row 17; `ORC-T6L73NMWAY.954211` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -82.3885 kJ/mol-atom | 298.15 | Pb12O19; _alloy: Pb 0.387097_ | model | [1] Risold 1998 | Table 1, p. 1, row 25; `ORC-DQCJLROPIQ` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -81.74 kJ/mol-atom | 298.15 | Pb12O19; _alloy: Pb 0.387097_ | experimental | [1] Risold 1998; _cites E Chattier 1963_ | Table 1, p. 1, row 19; `ORC-GSPOWJBXIK.0d6e4f` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -88.17 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | experimental | [1] Risold 1998; _cites E Chattier 1963_ | Table 1, p. 1, row 16; `ORC-H6CAMZNZB6.9934b5` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -85.3297 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | experimental | [1] Risold 1998; _cites Andrews 1934_ [doi](https://doi.org/10.1021/ja01317a032) | Table 1, p. 1, row 15; `ORC-SRQYCLOPWT.a90ea0` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -87.8996 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | model | [1] Risold 1998 | Table 1, p. 1, row 14; `ORC-Y2WSRB4DLG.ca1e8f` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -85.9437 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 13; `ORC-Y6RXZK3NHU.83b608` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -94.4685 kJ/mol-atom | 298.15 | PbO-L; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 2; `ORC-2NEHG54LHP.d715d7` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -94.5205 kJ/mol-atom | 298.15 | PbO-L; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites D 1923_ | Table 1, p. 1, row 3; `ORC-GHCN4AU6KY.0f4f25` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -94.6415 kJ/mol-atom | 298.15 | PbO-L; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 1; `ORC-WJSD3QZ4PX.2c03e5` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -94.018 kJ/mol-atom | 298.15 | PbO-M; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 8; `ORC-XYFQXGYQGO.cc9039` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -94.3235 kJ/mol-atom | 298.15 | PbO-M; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 7; `ORC-YPJWHM6ZHU.172eec` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -74.2247 kJ/mol-atom | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | model | [1] Risold 1998 | Table 1, p. 1, row 22; `ORC-CLUULVACZM.8d65ee` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -72.983 kJ/mol-atom | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites ref. 29Mil_ | Table 1, p. 1, row 23; `ORC-EEZPHU7IHB.321212` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -71.799 kJ/mol-atom | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 21; `ORC-XBKUWNAOEM.2a4caf` |  |
+| Entropy of formation; _printed: ΔS (transformation)_ | 2.39 J/mol (basis unstated)/K | 298.15 | PbO; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 3, p. 3, row 3; `ORC-T44PFMHWIK.d9f8e2` |  |
+| Entropy of formation; _printed: ΔS (transformation)_ | 1.35 J/mol (basis unstated)/K | 762 | PbO; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 3, p. 3, row 4; `ORC-CUWLAZZ6ON.31c8f5` |  |
+| Entropy of formation; _printed: ΔS (transformation)_ | 0.79 J/mol (basis unstated)/K | 816 | PbO; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites White 1961_ | Table 3, p. 3, row 5; `ORC-RAROPLC3YN.3c4fcc` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -86.5045 kJ/mol-atom | 298.15 | Pb12O17; _alloy: Pb 0.413793_ | model | [1] Risold 1998 | Table 1, p. 1, row 17; `ORC-T6L73NMWAY.96216f` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -82.3885 kJ/mol-atom | 298.15 | Pb12O19; _alloy: Pb 0.387097_ | model | [1] Risold 1998 | Table 1, p. 1, row 25; `ORC-DQCJLROPIQ.1dbfe0` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -81.74 kJ/mol-atom | 298.15 | Pb12O19; _alloy: Pb 0.387097_ | experimental | [1] Risold 1998; _cites E Chattier 1963_ | Table 1, p. 1, row 19; `ORC-GSPOWJBXIK.81f2f1` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -88.17 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | experimental | [1] Risold 1998; _cites E Chattier 1963_ | Table 1, p. 1, row 16; `ORC-H6CAMZNZB6.41cd6e` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -85.3297 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | experimental | [1] Risold 1998; _cites Andrews 1934_ [doi](https://doi.org/10.1021/ja01317a032) | Table 1, p. 1, row 15; `ORC-SRQYCLOPWT.8e7364` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -87.8996 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | model | [1] Risold 1998 | Table 1, p. 1, row 14; `ORC-Y2WSRB4DLG.3d1a88` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -85.9437 kJ/mol-atom | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 13; `ORC-Y6RXZK3NHU.fe6119` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -94.4685 kJ/mol-atom | 298.15 | PbO-L; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 2; `ORC-2NEHG54LHP.af779e` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -94.5205 kJ/mol-atom | 298.15 | PbO-L; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites D 1923_ | Table 1, p. 1, row 3; `ORC-GHCN4AU6KY.021894` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -94.6415 kJ/mol-atom | 298.15 | PbO-L; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 1; `ORC-WJSD3QZ4PX.e3c956` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -94.018 kJ/mol-atom | 298.15 | PbO-M; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 8; `ORC-XYFQXGYQGO.d54abb` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -94.3235 kJ/mol-atom | 298.15 | PbO-M; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 7; `ORC-YPJWHM6ZHU.e9e9b2` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -74.2247 kJ/mol-atom | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | model | [1] Risold 1998 | Table 1, p. 1, row 22; `ORC-CLUULVACZM.66b461` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -72.983 kJ/mol-atom | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites ref. 29Mil_ | Table 1, p. 1, row 23; `ORC-EEZPHU7IHB.598e00` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -71.799 kJ/mol-atom | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 21; `ORC-XBKUWNAOEM.7b8430` |  |
 
 ### Heat capacity / entropy / enthalpy (33)
 
@@ -174,39 +174,39 @@ Table: Heat capacity / entropy / enthalpy, O–Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔS_ | 21.2 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 6, p. 5, row 6; `ORC-4NH7VN6F22.4753ae` |  |
-| Entropy; _printed: ΔS_ | 23.6 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 6, p. 5, row 5; `ORC-7NOF4LASPF.80c70b` |  |
-| Entropy; _printed: ΔS_ | 21.9 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Rodigina 1961_ | Table 6, p. 5, row 3; `ORC-B45LUILISO.51b479` |  |
-| Entropy; _printed: ΔS_ | 24.9 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 6, p. 5, row 13; `ORC-E33QZC6IKY.3805c4` |  |
-| Entropy; _printed: ΔS_ | 24.7 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 6, p. 5, row 10; `ORC-EXSY5A4DC5.235408` |  |
-| Entropy; _printed: ΔS_ | 26.4 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 6, p. 5, row 12; `ORC-GHZY3JAHKD.c44b0b` |  |
-| Entropy; _printed: ΔS_ | 22.2 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 6, p. 5, row 15; `ORC-KTVHLROLEW.1c4a9a` |  |
-| Entropy; _printed: ΔS_ | 24.5 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charl 1976_ | Table 6, p. 5, row 14; `ORC-MLLJ3IOJOS.a0fa19` |  |
-| Entropy; _printed: ΔS_ | 25.1 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 55Ric_ | Table 6, p. 5, row 2; `ORC-MQC7B4OWDN.8e4e5f` |  |
-| Entropy; _printed: ΔS_ | 21.3 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Szware 1972_ | Table 6, p. 5, row 9; `ORC-SQBE2BCVQG.5ac2b6` |  |
-| Entropy; _printed: ΔS_ | 24.3 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 6, p. 5, row 11; `ORC-TN7CTSM6H4.c8f2f7` |  |
-| Entropy; _printed: ΔS_ | 24 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 6, p. 5, row 7; `ORC-TRCPTRZ2OI.e2afed` |  |
-| Entropy; _printed: ΔS_ | 22.9 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 6, p. 5, row 16; `ORC-WCIZIQ7RTN.5d1234` |  |
+| Entropy; _printed: ΔS_ | 21.2 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 6, p. 5, row 6; `ORC-4NH7VN6F22.66207d` |  |
+| Entropy; _printed: ΔS_ | 23.6 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 6, p. 5, row 5; `ORC-7NOF4LASPF.1a8f71` |  |
+| Entropy; _printed: ΔS_ | 21.9 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Rodigina 1961_ | Table 6, p. 5, row 3; `ORC-B45LUILISO.04019a` |  |
+| Entropy; _printed: ΔS_ | 24.9 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 6, p. 5, row 13; `ORC-E33QZC6IKY.eef85d` |  |
+| Entropy; _printed: ΔS_ | 24.7 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 6, p. 5, row 10; `ORC-EXSY5A4DC5.626189` |  |
+| Entropy; _printed: ΔS_ | 26.4 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 6, p. 5, row 12; `ORC-GHZY3JAHKD.ff99dd` |  |
+| Entropy; _printed: ΔS_ | 22.2 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 6, p. 5, row 15; `ORC-KTVHLROLEW.5433d2` |  |
+| Entropy; _printed: ΔS_ | 24.5 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charl 1976_ | Table 6, p. 5, row 14; `ORC-MLLJ3IOJOS.a6a80b` |  |
+| Entropy; _printed: ΔS_ | 25.1 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 55Ric_ | Table 6, p. 5, row 2; `ORC-MQC7B4OWDN.6db9cd` |  |
+| Entropy; _printed: ΔS_ | 21.3 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Szware 1972_ | Table 6, p. 5, row 9; `ORC-SQBE2BCVQG.d6bda9` |  |
+| Entropy; _printed: ΔS_ | 24.3 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 6, p. 5, row 11; `ORC-TN7CTSM6H4.25aaae` |  |
+| Entropy; _printed: ΔS_ | 24 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 6, p. 5, row 7; `ORC-TRCPTRZ2OI.c9164d` |  |
+| Entropy; _printed: ΔS_ | 22.9 J/mol·K |  | PbO-M; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 6, p. 5, row 16; `ORC-WCIZIQ7RTN.99bfa8` |  |
 | Entropy; _printed: S_ | 76.4 J/mol 9K | 298.15 |  | experimental | [1] Risold 1998; _cites ref. 29Mil_ | p. 12; `ORC-GFKCNZ5MZQ.787df6` | “The data of \[29Mil\] led to the value of 76.4 J/mol 9K for the entropy at 298 K, whereas \[68Dui\] obtained the value 71.8 J/mol. K.” |
 | Entropy; _printed: S_ | 71.8 J/mol. K | 298.15 |  | experimental | [1] Risold 1998; _cites Duisman 1968_ [doi](https://doi.org/10.1021/j100848a030) | p. 12; `ORC-GFKCNZ5MZQ.b9ac93` | “The data of \[29Mil\] led to the value of 76.4 J/mol 9K for the entropy at 298 K, whereas \[68Dui\] obtained the value 71.8 J/mol. K.” |
-| Entropy; _printed: S298_ | 27.2759 J/mol-atom/K | 298.15 | Pb12O17; _alloy: Pb 0.413793_ | model | [1] Risold 1998 | Table 1, p. 1, row 17; `ORC-T6L73NMWAY.96b512` |  |
-| Entropy; _printed: S298_ | 27.6129 J/mol-atom/K | 298.15 | Pb12O19; _alloy: Pb 0.387097_ | model | [1] Risold 1998 | Table 1, p. 1, row 18; `ORC-GBISJLEMBL.06b0c2` |  |
-| Entropy; _printed: S298_ | 29.5714 J/mol-atom/K | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | model | [1] Risold 1998 | Table 1, p. 1, row 14; `ORC-Y2WSRB4DLG.7e51f5` |  |
-| Entropy; _printed: S298_ | 30.2857 J/mol-atom/K | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 13; `ORC-Y6RXZK3NHU.bfbd6c` |  |
-| Entropy; _printed: S298_ | 33.15 J/mol-atom/K | 298.15 | PbO-L; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 2; `ORC-2NEHG54LHP.180250` |  |
-| Entropy; _printed: S298_ | 32.65 J/mol-atom/K | 298.15 | PbO-L; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites King 1958_ [doi](https://doi.org/10.1021/ja01543a014) | Table 1, p. 1, row 5; `ORC-AC5XP45GUD.931f48` |  |
-| Entropy; _printed: S298_ | 33.15 J/mol-atom/K | 298.15 | PbO-L; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 1; `ORC-WJSD3QZ4PX.dacb82` |  |
-| Entropy; _printed: ΔS_ | 2.39 J/mol · K | 298.15 | PbO-L + PbO-M | model | [1] Risold 1998 | Table 3, p. 3, row 3; `ORC-T44PFMHWIK.072ffe` |  |
-| Entropy; _printed: S298_ | 34.35 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kostryukov 1960_ | Table 1, p. 1, row 11; `ORC-EJXJD4ZJTD.186c36` |  |
-| Entropy; _printed: S298_ | 33.7 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites King 1958_ [doi](https://doi.org/10.1021/ja01543a014) | Table 1, p. 1, row 10; `ORC-QVWYFNMTFW.25576d` |  |
-| Entropy; _printed: S298_ | 34.35 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 8; `ORC-XYFQXGYQGO.a16b2a` |  |
-| Entropy; _printed: S298_ | 34.35 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 7; `ORC-YPJWHM6ZHU.fed808` |  |
-| Entropy; _printed: S298_ | 23.9333 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | model | [1] Risold 1998 | Table 1, p. 1, row 22; `ORC-CLUULVACZM.85e916` |  |
-| Entropy; _printed: S298_ | 23.9333 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | experimental | [1] Risold 1998; _cites Duisman 1968_ [doi](https://doi.org/10.1021/j100848a030) | Table 1, p. 1, row 24; `ORC-CZYMM2JLMK.6d7ee3` |  |
-| Entropy; _printed: S298_ | 25.4667 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites ref. 29Mil_ | Table 1, p. 1, row 23; `ORC-EEZPHU7IHB.bf7c90` |  |
-| Entropy; _printed: S298_ | 23.9333 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 21; `ORC-XBKUWNAOEM.c3910c` |  |
-| Entropy; _printed: ΔS_ | 1.35 J/mol · K | 762 | PbO-L + PbO-M | model | [1] Risold 1998 | Table 3, p. 3, row 4; `ORC-CUWLAZZ6ON.832cda` |  |
-| Entropy; _printed: ΔS_ | 0.79 J/mol · K | 816 | PbO-L + PbO-M | experimental | [1] Risold 1998; _cites White 1961_ | Table 3, p. 3, row 5; `ORC-RAROPLC3YN.331b5b` |  |
+| Entropy; _printed: S298_ | 27.2759 J/mol-atom/K | 298.15 | Pb12O17; _alloy: Pb 0.413793_ | model | [1] Risold 1998 | Table 1, p. 1, row 17; `ORC-T6L73NMWAY.1f9a22` |  |
+| Entropy; _printed: S298_ | 27.6129 J/mol-atom/K | 298.15 | Pb12O19; _alloy: Pb 0.387097_ | model | [1] Risold 1998 | Table 1, p. 1, row 18; `ORC-GBISJLEMBL.39eb42` |  |
+| Entropy; _printed: S298_ | 29.5714 J/mol-atom/K | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | model | [1] Risold 1998 | Table 1, p. 1, row 14; `ORC-Y2WSRB4DLG.53a3df` |  |
+| Entropy; _printed: S298_ | 30.2857 J/mol-atom/K | 298.15 | Pb3O4-T; _alloy: Pb 0.428571_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 13; `ORC-Y6RXZK3NHU.d84eb1` |  |
+| Entropy; _printed: S298_ | 33.15 J/mol-atom/K | 298.15 | PbO-L; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 2; `ORC-2NEHG54LHP.27b87e` |  |
+| Entropy; _printed: S298_ | 32.65 J/mol-atom/K | 298.15 | PbO-L; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites King 1958_ [doi](https://doi.org/10.1021/ja01543a014) | Table 1, p. 1, row 5; `ORC-AC5XP45GUD.b9bdef` |  |
+| Entropy; _printed: S298_ | 33.15 J/mol-atom/K | 298.15 | PbO-L; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 1; `ORC-WJSD3QZ4PX.b01600` |  |
+| Entropy; _printed: ΔS_ | 2.39 J/mol · K | 298.15 | PbO-L + PbO-M | model | [1] Risold 1998 | Table 3, p. 3, row 3; `ORC-T44PFMHWIK.281552` |  |
+| Entropy; _printed: S298_ | 34.35 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kostryukov 1960_ | Table 1, p. 1, row 11; `ORC-EJXJD4ZJTD.a8464b` |  |
+| Entropy; _printed: S298_ | 33.7 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites King 1958_ [doi](https://doi.org/10.1021/ja01543a014) | Table 1, p. 1, row 10; `ORC-QVWYFNMTFW.15106a` |  |
+| Entropy; _printed: S298_ | 34.35 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | model | [1] Risold 1998 | Table 1, p. 1, row 8; `ORC-XYFQXGYQGO.2259ce` |  |
+| Entropy; _printed: S298_ | 34.35 J/mol-atom/K | 298.15 | PbO-M; _alloy: Pb 0.5_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 7; `ORC-YPJWHM6ZHU.54c27a` |  |
+| Entropy; _printed: S298_ | 23.9333 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | model | [1] Risold 1998 | Table 1, p. 1, row 22; `ORC-CLUULVACZM.b19085` |  |
+| Entropy; _printed: S298_ | 23.9333 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | experimental | [1] Risold 1998; _cites Duisman 1968_ [doi](https://doi.org/10.1021/j100848a030) | Table 1, p. 1, row 24; `ORC-CZYMM2JLMK.d969f0` |  |
+| Entropy; _printed: S298_ | 25.4667 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites ref. 29Mil_ | Table 1, p. 1, row 23; `ORC-EEZPHU7IHB.d0858e` |  |
+| Entropy; _printed: S298_ | 23.9333 J/mol-atom/K | 298.15 | PbO2-I.; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites Chase 1985_ | Table 1, p. 1, row 21; `ORC-XBKUWNAOEM.25341a` |  |
+| Entropy; _printed: ΔS_ | 1.35 J/mol · K | 762 | PbO-L + PbO-M | model | [1] Risold 1998 | Table 3, p. 3, row 4; `ORC-CUWLAZZ6ON.fb29ef` |  |
+| Entropy; _printed: ΔS_ | 0.79 J/mol · K | 816 | PbO-L + PbO-M | experimental | [1] Risold 1998; _cites White 1961_ | Table 3, p. 3, row 5; `ORC-RAROPLC3YN.52172a` |  |
 
 ### Activity / EMF / Gibbs energy (2)
 
@@ -215,79 +215,51 @@ Table: Activity / EMF / Gibbs energy, O–Pb system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Vapour pressure; _printed: p(O2)_ | 0.59 bar 02 | 515 |  | experimental | [1] Risold 1998 | p. 13; `ORC-HV7J6ATSWX` | “This evolution of oxygen was so slow that a precise value for the equilibrium oxygen pressure could not be obtained; however, it gives a limiting interval of 0.59 to 1.19 bar 02 at 515 K.” |
-| Vapour pressure; _printed: p(O2)_ | 2 bar | 653 | Pb3Oa-T + Pb12017 + Pb\]2019 | experimental | [1] Risold 1998; _cites White 1964_ | p. 12; `ORC-ZSJFSYRUEL` | “The three phase Pb3Oa-T, Pb12017, and Pb\]2019 have been predicted to be in equilibrium at about 653 K and 2 bar 02 based on the XRD analysis of annealed samples \[64Whi, 65Roy\].” |
+| Vapour pressure; _printed: p(O2)_ | 2 bar | 653 | Pb3Oa-T + Pb12017 + Pb\]2019 | experimental | [1] Risold 1998; _cites White 1964_ | p. 12; `ORC-ZSJFSYRUEL.0cc81b` | “The three phase Pb3Oa-T, Pb12017, and Pb\]2019 have been predicted to be in equilibrium at about 653 K and 2 bar 02 based on the XRD analysis of annealed samples \[64Whi, 65Roy\].” |
 
-### Model expression (65)
+### Model expression (37)
 
 Table: Model expression, O–Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -189851 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 7, p. 6, row 38; `ORC-6JENYV5NM4.72d047` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.36 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 7, p. 6, row 38; `ORC-6JENYV5NM4.932bc1` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -191753 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sridhar 1967_ | Table 7, p. 6, row 22; `ORC-7SRELQNYZO` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -188615 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charl 1976_ | Table 7, p. 6, row 33; `ORC-B6YVTDHZ2O` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -191350 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sugawara 1977_ [doi](https://doi.org/10.1007/bf02696940) | Table 7, p. 6, row 37; `ORC-BKOUCOUWOQ.463019` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.6 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sugawara 1977_ [doi](https://doi.org/10.1007/bf02696940) | Table 7, p. 6, row 37; `ORC-BKOUCOUWOQ.892501` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.91 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 7, p. 6, row 24; `ORC-CAXLFA76XZ.0557d5` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -191008 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 7, p. 6, row 24; `ORC-CAXLFA76XZ.0686b1` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -191209 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1973_ [doi](https://doi.org/10.1179/cmq.1973.12.2.137) | Table 7, p. 6, row 28; `ORC-FDMTHP3D4Q.0e7ddf` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 73.64 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1973_ [doi](https://doi.org/10.1179/cmq.1973.12.2.137) | Table 7, p. 6, row 28; `ORC-FDMTHP3D4Q.89c56f` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -180761 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1971_ [doi](https://doi.org/10.1080/00305316.1971.10434031) | Table 7, p. 6, row 25; `ORC-G2USQ5HTNL.93dbe7` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 65.44 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1971_ [doi](https://doi.org/10.1080/00305316.1971.10434031) | Table 7, p. 6, row 25; `ORC-G2USQ5HTNL.e5e9c5` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 79.89 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Minenko 1963_ | Table 7, p. 6, row 20; `ORC-I3FO263E6Z.3cc329` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -191093 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Minenko 1963_ | Table 7, p. 6, row 20; `ORC-I3FO263E6Z.3f4ada` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 94.14 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Perrot 1976_ | Table 7, p. 6, row 35; `ORC-JCQ45TXHIZ.6746c4` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -214430 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Perrot 1976_ | Table 7, p. 6, row 35; `ORC-JCQ45TXHIZ.ec0e54` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 71.38 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 7, p. 6, row 30; `ORC-KYEOEL7CKE.2bdc7b` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -185891 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 7, p. 6, row 30; `ORC-KYEOEL7CKE.ee05d0` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -190623 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Szware 1972_ | Table 7, p. 6, row 27; `ORC-MR3BS3Q4M7` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -184700 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 7, p. 6, row 31; `ORC-OFGUGQTWUW.9b54e1` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 70.92 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 7, p. 6, row 31; `ORC-OFGUGQTWUW.f2f98b` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -214430 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Codron 1972_ | Table 7, p. 6, row 26; `ORC-QKKZCF7ATX.3b58a4` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 91.14 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Codron 1972_ | Table 7, p. 6, row 26; `ORC-QKKZCF7ATX.f7837d` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 69.45 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 7, p. 6, row 29; `ORC-RJ4Y7ATZDE.b7c67b` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -185226 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 7, p. 6, row 29; `ORC-RJ4Y7ATZDE.ec7964` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 75.15 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 7, p. 6, row 23; `ORC-S7FJWUCXT5.72a067` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -190623 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 7, p. 6, row 23; `ORC-S7FJWUCXT5.c3c71b` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 81.3 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Suito 1976_ [doi](https://doi.org/10.2320/matertrans1960.17.819) | Table 7, p. 6, row 36; `ORC-U3XUDFW34N.654c11` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -194472 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Suito 1976_ [doi](https://doi.org/10.2320/matertrans1960.17.819) | Table 7, p. 6, row 36; `ORC-U3XUDFW34N.9c122e` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.56 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 7, p. 6, row 21; `ORC-X5TFHMYIWT.8a3587` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -191229 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 7, p. 6, row 21; `ORC-X5TFHMYIWT.f4a4ad` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -189410 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 7, p. 6, row 32; `ORC-XAIFWDJOFR.081018` |  |
-| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 72.63 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 7, p. 6, row 32; `ORC-XAIFWDJOFR.ef3168` |  |
-| gibbs energy expression term; _printed: ΔG0 constant term_ | -189037 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Leung 1976_ [doi](https://doi.org/10.1179/cmq.1976.15.3.227) | Table 7, p. 6, row 34; `ORC-XCRL2B5SLN` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 95.65 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 4, p. 4, row 21; `ORC-3KEZUDCW43.124339` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -214660 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 4, p. 4, row 21; `ORC-3KEZUDCW43.f449ce` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -218279 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 4, p. 4, row 23; `ORC-45TNHIY2CV.0adfe8` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 97.49 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 4, p. 4, row 23; `ORC-45TNHIY2CV.76d62a` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 97.4 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sugimoto 1980_ [doi](https://doi.org/10.2320/jinstmet1952.44.6_644) | Table 4, p. 4, row 26; `ORC-5DGXFVL2W6.870951` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -216000 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sugimoto 1980_ [doi](https://doi.org/10.2320/jinstmet1952.44.6_644) | Table 4, p. 4, row 26; `ORC-5DGXFVL2W6.db75c8` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -220010 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 84Ban_ | Table 4, p. 4, row 27; `ORC-7WY7KD3DQA.554ef4` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 100.91 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 84Ban_ | Table 4, p. 4, row 27; `ORC-7WY7KD3DQA.ba08cc` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -218099 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 4, p. 4, row 18; `ORC-FT7FRB74NH.73bae1` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 98.89 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 4, p. 4, row 18; `ORC-FT7FRB74NH.e4c58a` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 92.54 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mallika 1995_ | Table 4, p. 4, row 28; `ORC-GMY4XJ34JG.549d09` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -212640 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mallika 1995_ | Table 4, p. 4, row 28; `ORC-GMY4XJ34JG.c28a5e` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 96.39 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 4, p. 4, row 17; `ORC-GQFCYEYJV5.5c7230` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -215058 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 4, p. 4, row 17; `ORC-GQFCYEYJV5.c458ca` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -215231 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 4, p. 4, row 25; `ORC-HWYBORPRBG.720909` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 96.54 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 4, p. 4, row 25; `ORC-HWYBORPRBG.7cd3a5` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -219367 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Alc_ | Table 4, p. 4, row 15; `ORC-IGSS4VJVDZ.9d22a0` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 100.92 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Alc_ | Table 4, p. 4, row 15; `ORC-IGSS4VJVDZ.eccd18` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 97.28 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 4, p. 4, row 22; `ORC-M2OQMZXN24.0d5918` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -215000 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 4, p. 4, row 22; `ORC-M2OQMZXN24.54259e` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -215058 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Szware 1972_ | Table 4, p. 4, row 19; `ORC-Q6R43IXJHI.5fab91` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 96.23 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Szware 1972_ | Table 4, p. 4, row 19; `ORC-Q6R43IXJHI.c48494` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 98.03 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charl 1976_ | Table 4, p. 4, row 24; `ORC-RB5SGMXE2K.ea7d76` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -216606 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charl 1976_ | Table 4, p. 4, row 24; `ORC-RB5SGMXE2K.eef970` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 94.14 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 4, p. 4, row 20; `ORC-T5EZPWHW3M.6b89f9` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -214095 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 4, p. 4, row 20; `ORC-T5EZPWHW3M.f91a9f` |  |
-| gibbs energy expression term; _printed: ΔG0 (constant term)_ | -218059 J/mol |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 4, p. 4, row 16; `ORC-Y2NEVWGGZX.236a32` |  |
-| gibbs energy expression term; _printed: ΔG0 (T coefficient)_ | 98.2 J/mol/K |  | UNKNOWN; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 4, p. 4, row 16; `ORC-Y2NEVWGGZX.b54ebb` |  |
-| gm form expression term; _printed: ΔfG298 (a)_ | -94.659 kJ/mol-atom |  | PbO-L; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Spencer 1932_ [doi](https://doi.org/10.1021/ja01351a018) | Table 1, p. 1, row 4; `ORC-RQM5UTYKXI.4dfee6` |  |
-| gm form expression term; _printed: ΔfG298 (a)_ | -94.3555 kJ/mol-atom |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Spencer 1932_ [doi](https://doi.org/10.1021/ja01351a018) | Table 1, p. 1, row 9; `ORC-FTEQRLKT76.6d8dd4` |  |
-| gm form expression term; _printed: ΔfG298 (a)_ | -72.983 kJ/mol-atom |  | PbO2-I; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites ref. 29Mil_ | Table 1, p. 1, row 23; `ORC-EEZPHU7IHB.a28455` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -189851 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 7, p. 6, row 38; `ORC-6JENYV5NM4.b559b3` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.36 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Taskinen 1979_ | Table 7, p. 6, row 38; `ORC-6JENYV5NM4.e8de8f` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -191753 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sridhar 1967_ | Table 7, p. 6, row 22; `ORC-7SRELQNYZO.44c1aa` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -188615 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charl 1976_ | Table 7, p. 6, row 33; `ORC-B6YVTDHZ2O.38d55f` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -191350 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sugawara 1977_ [doi](https://doi.org/10.1007/bf02696940) | Table 7, p. 6, row 37; `ORC-BKOUCOUWOQ.18562b` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.6 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Sugawara 1977_ [doi](https://doi.org/10.1007/bf02696940) | Table 7, p. 6, row 37; `ORC-BKOUCOUWOQ.3e2224` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.91 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 7, p. 6, row 24; `ORC-CAXLFA76XZ.084b3b` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -191008 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ICT 1971_ | Table 7, p. 6, row 24; `ORC-CAXLFA76XZ.bda700` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 73.64 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1973_ [doi](https://doi.org/10.1179/cmq.1973.12.2.137) | Table 7, p. 6, row 28; `ORC-FDMTHP3D4Q.36bd5a` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -191209 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1973_ [doi](https://doi.org/10.1179/cmq.1973.12.2.137) | Table 7, p. 6, row 28; `ORC-FDMTHP3D4Q.b0beb7` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -180761 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1971_ [doi](https://doi.org/10.1080/00305316.1971.10434031) | Table 7, p. 6, row 25; `ORC-G2USQ5HTNL.081ea9` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 65.44 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Kapoor 1971_ [doi](https://doi.org/10.1080/00305316.1971.10434031) | Table 7, p. 6, row 25; `ORC-G2USQ5HTNL.10328f` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 79.89 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Minenko 1963_ | Table 7, p. 6, row 20; `ORC-I3FO263E6Z.9caad8` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -191093 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Minenko 1963_ | Table 7, p. 6, row 20; `ORC-I3FO263E6Z.e36ec4` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -214430 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Perrot 1976_ | Table 7, p. 6, row 35; `ORC-JCQ45TXHIZ.c573dd` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 94.14 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Perrot 1976_ | Table 7, p. 6, row 35; `ORC-JCQ45TXHIZ.c7f4a1` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -185891 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 7, p. 6, row 30; `ORC-KYEOEL7CKE.6f2ede` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 71.38 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 75Cal_ | Table 7, p. 6, row 30; `ORC-KYEOEL7CKE.fdea7f` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -190623 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Szware 1972_ | Table 7, p. 6, row 27; `ORC-MR3BS3Q4M7.d09c15` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -184700 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 7, p. 6, row 31; `ORC-OFGUGQTWUW.2b9de9` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 70.92 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Iwase 1975_ [doi](https://doi.org/10.2320/jinstmet1952.39.11_1118) | Table 7, p. 6, row 31; `ORC-OFGUGQTWUW.98de64` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 91.14 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Codron 1972_ | Table 7, p. 6, row 26; `ORC-QKKZCF7ATX.86f0a1` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -214430 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Codron 1972_ | Table 7, p. 6, row 26; `ORC-QKKZCF7ATX.c77740` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -185226 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 7, p. 6, row 29; `ORC-RJ4Y7ATZDE.adf6d8` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 69.45 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1973_ [doi](https://doi.org/10.1016/0036-9748%2873%2990012-4) | Table 7, p. 6, row 29; `ORC-RJ4Y7ATZDE.efe3c3` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -190623 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 7, p. 6, row 23; `ORC-S7FJWUCXT5.61a554` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 75.15 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Charette 1968_ [doi](https://doi.org/10.1149/1.2411434) | Table 7, p. 6, row 23; `ORC-S7FJWUCXT5.638d22` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 81.3 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Suito 1976_ [doi](https://doi.org/10.2320/matertrans1960.17.819) | Table 7, p. 6, row 36; `ORC-U3XUDFW34N.44f922` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -194472 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Suito 1976_ [doi](https://doi.org/10.2320/matertrans1960.17.819) | Table 7, p. 6, row 36; `ORC-U3XUDFW34N.c6e3f0` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 74.56 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 7, p. 6, row 21; `ORC-X5TFHMYIWT.693b9c` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -191229 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites ref. 64Mat1_ | Table 7, p. 6, row 21; `ORC-X5TFHMYIWT.93203d` |  |
+| gibbs energy expression term; _printed: ΔG0 coefficient of T_ | 72.63 J/mol/K |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 7, p. 6, row 32; `ORC-XAIFWDJOFR.66a67b` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -189410 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Mehrotra 1975_ | Table 7, p. 6, row 32; `ORC-XAIFWDJOFR.7c8346` |  |
+| gibbs energy expression term; _printed: ΔG0 constant term_ | -189037 J/mol |  | PbO(liq); _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Leung 1976_ [doi](https://doi.org/10.1179/cmq.1976.15.3.227) | Table 7, p. 6, row 34; `ORC-XCRL2B5SLN.17800e` |  |
+| gm form expression term; _printed: ΔfG298 (a)_ | -94.659 kJ/mol-atom |  | PbO-L; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Spencer 1932_ [doi](https://doi.org/10.1021/ja01351a018) | Table 1, p. 1, row 4; `ORC-RQM5UTYKXI.c443f3` |  |
+| gm form expression term; _printed: ΔfG298 (a)_ | -94.3555 kJ/mol-atom |  | PbO-M; _alloy: Pb 0.5_ | experimental | [1] Risold 1998; _cites Spencer 1932_ [doi](https://doi.org/10.1021/ja01351a018) | Table 1, p. 1, row 9; `ORC-FTEQRLKT76.0abc7e` |  |
+| gm form expression term; _printed: ΔfG298 (a)_ | -72.983 kJ/mol-atom |  | PbO2-I; _alloy: Pb 0.333333_ | unspecified | [1] Risold 1998; _cites ref. 29Mil_ | Table 1, p. 1, row 23; `ORC-EEZPHU7IHB.218c4a` |  |
 
 ## Sources
 
@@ -297,9 +269,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -309,32 +281,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

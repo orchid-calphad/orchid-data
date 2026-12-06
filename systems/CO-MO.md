@@ -96,18 +96,18 @@ Table: Enthalpies of formation, Co–Mo system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| ε |  | -5.36 kJ/mol-atom | 298.15 | model |  |  | [1] Davydov 2003 | Table 2, p. 3, row 1; `ORC-33GR4YJQZT.88ef02` |  |
-| ε |  | -5.36 kJ/mol-atom | 298.15 | model |  |  | [2] Davydov 1999 | Table 5, p. 10, row 1; `ORC-L3M5CZSTT3.09a84e` |  |
+| ε |  | -5.36 kJ/mol-atom | 298.15 | model |  |  | [1] Davydov 2003 | Table 2, p. 3, row 1; `ORC-33GR4YJQZT.c4a719` |  |
+| ε |  | -5.36 kJ/mol-atom | 298.15 | model |  |  | [2] Davydov 1999 | Table 5, p. 10, row 1; `ORC-L3M5CZSTT3.4581c5` |  |
 | ε |  | -5.3 kJ/mol-atom ± 1.2 | 298.15 | model |  |  | [1] Davydov 2003; _cites Brewer 1980_ [doi](https://doi.org/10.1007/bf02881194) | Table 2, p. 3, row 2; `ORC-ITVCTP7K5O.1ae7fc` |  |
 | ε |  | -5.3 kJ/mol-atom ± 1.2 | 298.15 | model |  |  | [2] Davydov 1999; _cites Brewer 1980_ | Table 5, p. 10, row 2; `ORC-RXBCORCI3T.3c6620` |  |
 | μ |  | -3.8 kJ/mol-atom ± 0.4 | 298.15 | model |  |  | [1] Davydov 2003; _cites Brewer 1980_ [doi](https://doi.org/10.1007/bf02881194) | Table 2, p. 3, row 4; `ORC-BF4EP3LAC2.05ad8c` |  |
 | μ |  | -3.8 kJ/mol-atom ± 0.4 | 298.15 | model |  |  | [2] Davydov 1999; _cites Brewer 1980_ | Table 5, p. 10, row 4; `ORC-DHLIKGMBMD.93bf87` |  |
-| μ |  | -3.53 kJ/mol-atom | 298.15 | model |  |  | [2] Davydov 1999 | Table 5, p. 10, row 3; `ORC-Z3OW525ZME.26efe9` |  |
-| μ |  | -3.434 kJ/mol-atom | 298.15 | model |  |  | [1] Davydov 2003 | Table 2, p. 3, row 3; `ORC-3VZ3KNXWII.6b51a5` |  |
+| μ |  | -3.53 kJ/mol-atom | 298.15 | model |  |  | [2] Davydov 1999 | Table 5, p. 10, row 3; `ORC-Z3OW525ZME.fc1010` |  |
+| μ |  | -3.434 kJ/mol-atom | 298.15 | model |  |  | [1] Davydov 2003 | Table 2, p. 3, row 3; `ORC-3VZ3KNXWII.a74368` |  |
 | σ |  | -1.9 kJ/mol-atom ± 2.5 | 298.15 | model |  |  | [1] Davydov 2003; _cites Brewer 1980_ [doi](https://doi.org/10.1007/bf02881194) | Table 2, p. 3, row 6; `ORC-KOCE3OJSCW.342f33` |  |
 | σ |  | -1.9 kJ/mol-atom ± 2.5 | 298.15 | model |  |  | [2] Davydov 1999; _cites Brewer 1980_ | Table 5, p. 10, row 6; `ORC-MOED6WKCD5.3082b1` |  |
-| σ |  | -0.94 kJ/mol-atom | 298.15 | model |  |  | [2] Davydov 1999 | Table 5, p. 10, row 5; `ORC-ZX22253LET.1e9b7e` |  |
-| σ |  | -0.711 kJ/mol-atom | 298.15 | model |  |  | [1] Davydov 2003 | Table 2, p. 3, row 5; `ORC-GCTW4OD7V3.4f314f` |  |
+| σ |  | -0.94 kJ/mol-atom | 298.15 | model |  |  | [2] Davydov 1999 | Table 5, p. 10, row 5; `ORC-ZX22253LET.7fbf85` |  |
+| σ |  | -0.711 kJ/mol-atom | 298.15 | model |  |  | [1] Davydov 2003 | Table 2, p. 3, row 5; `ORC-GCTW4OD7V3.ba255f` |  |
 
 ## Other properties
 
@@ -125,18 +125,18 @@ Table: Formation, Co–Mo system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS298_ | 0.1 unknown | 298.15 | ε; _alloy: Co 0.75, Mo 0.25_ | model | [1] Davydov 2003 | Table 2, p. 3, row 1; `ORC-33GR4YJQZT.b2886e` |  |
+| Entropy of formation; _printed: ΔfS298_ | 0.1 unknown | 298.15 | ε; _alloy: Co 0.75, Mo 0.25_ | model | [1] Davydov 2003 | Table 2, p. 3, row 1; `ORC-33GR4YJQZT.8d343d` |  |
 | Entropy of formation; _printed: ΔfS298_ | -1.3 unknown ± 0.8 | 298.15 | ε; _alloy: Co 0.75, Mo 0.25_ | model | [1] Davydov 2003; _cites Brewer 1980_ [doi](https://doi.org/10.1007/bf02881194) | Table 2, p. 3, row 2; `ORC-ITVCTP7K5O.e57611` |  |
-| Entropy of formation; _printed: ΔfS298_ | 0.1 J/mol-atom/K | 298.15 | ε; _alloy: Mo 0.25_ | model | [2] Davydov 1999 | Table 5, p. 10, row 1; `ORC-L3M5CZSTT3.3ebb9e` |  |
+| Entropy of formation; _printed: ΔfS298_ | 0.1 J/mol-atom/K | 298.15 | ε; _alloy: Mo 0.25_ | model | [2] Davydov 1999 | Table 5, p. 10, row 1; `ORC-L3M5CZSTT3.88ea37` |  |
 | Entropy of formation; _printed: ΔfS^298_ | -1.3 J/mol-atom/K ± 0.8 | 298.15 | ε; _alloy: Mo 0.25_ | model | [2] Davydov 1999; _cites Brewer 1980_ | Table 5, p. 10, row 2; `ORC-RXBCORCI3T.24a0c0` |  |
-| Entropy of formation; _printed: ΔfS298_ | 2.5 unknown | 298.15 | μ; _alloy: Co 0.52, Mo 0.48_ | model | [1] Davydov 2003 | Table 2, p. 3, row 3; `ORC-3VZ3KNXWII.fb5a48` |  |
+| Entropy of formation; _printed: ΔfS298_ | 2.5 unknown | 298.15 | μ; _alloy: Co 0.52, Mo 0.48_ | model | [1] Davydov 2003 | Table 2, p. 3, row 3; `ORC-3VZ3KNXWII.1811d9` |  |
 | Entropy of formation; _printed: ΔfS298_ | 1.8 unknown ± 0.8 | 298.15 | μ; _alloy: Co 0.52, Mo 0.48_ | model | [1] Davydov 2003; _cites Brewer 1980_ [doi](https://doi.org/10.1007/bf02881194) | Table 2, p. 3, row 4; `ORC-BF4EP3LAC2.7d544f` |  |
 | Entropy of formation; _printed: ΔfS298_ | 1.8 J/mol-atom/K ± 0.8 | 298.15 | μ; _alloy: Mo 0.48_ | model | [2] Davydov 1999; _cites Brewer 1980_ | Table 5, p. 10, row 4; `ORC-DHLIKGMBMD.d243a8` |  |
-| Entropy of formation; _printed: ΔfS^298_ | 2.4 J/mol-atom/K | 298.15 | μ; _alloy: Mo 0.48_ | model | [2] Davydov 1999 | Table 5, p. 10, row 3; `ORC-Z3OW525ZME.446ec0` |  |
-| Entropy of formation; _printed: ΔfS298_ | 2.1 J/mol-atom/K | 298.15 | σ; _alloy: Co 0.37, Mo 0.63_ | model | [1] Davydov 2003 | Table 2, p. 3, row 5; `ORC-GCTW4OD7V3.e03ed5` |  |
+| Entropy of formation; _printed: ΔfS^298_ | 2.4 J/mol-atom/K | 298.15 | μ; _alloy: Mo 0.48_ | model | [2] Davydov 1999 | Table 5, p. 10, row 3; `ORC-Z3OW525ZME.38b004` |  |
+| Entropy of formation; _printed: ΔfS298_ | 2.1 J/mol-atom/K | 298.15 | σ; _alloy: Co 0.37, Mo 0.63_ | model | [1] Davydov 2003 | Table 2, p. 3, row 5; `ORC-GCTW4OD7V3.c0b7a7` |  |
 | Entropy of formation; _printed: ΔfS298_ | 3.3 unknown ± 1.2 | 298.15 | σ; _alloy: Co 0.37, Mo 0.63_ | model | [1] Davydov 2003; _cites Brewer 1980_ [doi](https://doi.org/10.1007/bf02881194) | Table 2, p. 3, row 6; `ORC-KOCE3OJSCW.c51c25` |  |
 | Entropy of formation; _printed: ΔfS^298_ | 3.3 J/mol-atom/K ± 1.2 | 298.15 | σ; _alloy: Mo 0.63_ | model | [2] Davydov 1999; _cites Brewer 1980_ | Table 5, p. 10, row 6; `ORC-MOED6WKCD5.91b49f` |  |
-| Entropy of formation; _printed: ΔfS298_ | 3 J/mol-atom/K | 298.15 | σ; _alloy: Mo 0.63_ | model | [2] Davydov 1999 | Table 5, p. 10, row 5; `ORC-ZX22253LET.86fa54` |  |
+| Entropy of formation; _printed: ΔfS298_ | 3 J/mol-atom/K | 298.15 | σ; _alloy: Mo 0.63_ | model | [2] Davydov 1999 | Table 5, p. 10, row 5; `ORC-ZX22253LET.7cb409` |  |
 
 ### Crystal structure (4)
 
@@ -166,10 +166,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -179,42 +179,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

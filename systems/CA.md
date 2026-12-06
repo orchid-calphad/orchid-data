@@ -44,11 +44,11 @@ Table: Enthalpies of formation, Ca system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C15-Ca2Ca |  | 8.182 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 33; `ORC-4T6PPMNMVH.c19ed3` |  |
-| C15-Ca2Ca |  | 8.201 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 31; `ORC-OHVOHPTKPU.3d337a` |  |
-| C15-Ca2Ca |  | 8.201 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 34; `ORC-RBRLISTFX3.c24d82` |  |
-| C15-Ca2Ca |  | 8.708 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 32; `ORC-RU5SWY7JGW.072bed` |  |
-| fcc-Ca |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 2, p. 4, row 22; `ORC-EL47KI3BKF.a48b69` |  |
+| C15-Ca2Ca |  | 8.182 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 33; `ORC-4T6PPMNMVH.2dd320` |  |
+| C15-Ca2Ca |  | 8.201 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 31; `ORC-OHVOHPTKPU.5c6599` |  |
+| C15-Ca2Ca |  | 8.201 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 34; `ORC-RBRLISTFX3.8ed5bb` |  |
+| C15-Ca2Ca |  | 8.708 kJ/mol-atom | 0 | DFT |  |  | [2] Ozturk 2005 | Table IV, p. 5, row 32; `ORC-RU5SWY7JGW.2968ed` |  |
+| fcc-Ca |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 2, p. 4, row 22; `ORC-EL47KI3BKF.06d18e` |  |
 
 ## Other properties
 
@@ -77,10 +77,10 @@ Table: Heat capacity / entropy / enthalpy, Ca system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S,298_ | 43.38 J/mol (basis unstated)/K | 0 | α-Ca | DFT | [7] OHNO 2006 | Table 2, p. 4, row 1; `ORC-QIKY35G52Q.bc4707` |  |
-| Entropy; _printed: S,298_ | 41.42 J/mol (basis unstated)/K | 298.15 | α-Ca | experimental | [7] OHNO 2006; _cites Dederichs 1981_ | Table 2, p. 4, row 2; `ORC-4JALEXMPCB.8d551f` |  |
-| Heat capacity; _printed: CP298_ | 25.98 J/mol (basis unstated)/K | 0 | α-Ca | DFT | [7] OHNO 2006 | Table 2, p. 4, row 1; `ORC-QIKY35G52Q.86e542` |  |
-| Heat capacity; _printed: CP298_ | 25.31 J/mol (basis unstated)/K | 298.15 | α-Ca | experimental | [7] OHNO 2006; _cites Dederichs 1981_ | Table 2, p. 4, row 2; `ORC-4JALEXMPCB.1c7d60` |  |
+| Entropy; _printed: S,298_ | 43.38 J/mol (basis unstated)/K | 0 | α-Ca | DFT | [7] OHNO 2006 | Table 2, p. 4, row 1; `ORC-QIKY35G52Q.77ca98` |  |
+| Entropy; _printed: S,298_ | 41.42 J/mol (basis unstated)/K | 298.15 | α-Ca | experimental | [7] OHNO 2006; _cites Dederichs 1981_ | Table 2, p. 4, row 2; `ORC-4JALEXMPCB.11afb8` |  |
+| Heat capacity; _printed: CP298_ | 25.98 J/mol (basis unstated)/K | 0 | α-Ca | DFT | [7] OHNO 2006 | Table 2, p. 4, row 1; `ORC-QIKY35G52Q.86ffe1` |  |
+| Heat capacity; _printed: CP298_ | 25.31 J/mol (basis unstated)/K | 298.15 | α-Ca | experimental | [7] OHNO 2006; _cites Dederichs 1981_ | Table 2, p. 4, row 2; `ORC-4JALEXMPCB.d384e0` |  |
 
 ### Crystal structure (45)
 
@@ -102,7 +102,7 @@ Table: Crystal structure, Ca system
 | Lattice a | 5.344 Å | 0 | fcc (A1); _alloy: Ca 1_ | DFT | [2] Ozturk 2005 | Table I, p. 3, row 19; `ORC-IDAHEKSNRA` |  |
 | Lattice a | 5.331 Å | 0 | fcc (A1); _alloy: Ca 1_ | DFT | [2] Ozturk 2005 | Table I, p. 3, row 17; `ORC-N36H7XSYCP` |  |
 | Lattice a | 5.5884 Å |  | fcc (A1); _alloy: Ca 1_ | experimental | [2] Ozturk 2005; _cites Bernstein 1959_ [doi](https://doi.org/10.1107/s0365110x59001268) | Table I, p. 3, row 21; `ORC-OY3LODTBMN` |  |
-| Lattice a; _printed: a_ | 5.486 Å | 0 | fcc-Ca | unspecified | [3] Zhong 2006 | Table 2, p. 4, row 22; `ORC-CRPEQOGZOL.85cef9` |  |
+| Lattice a; _printed: a_ | 5.486 Å | 0 | fcc-Ca | unspecified | [3] Zhong 2006 | Table 2, p. 4, row 22; `ORC-CRPEQOGZOL.6ff715` |  |
 | Lattice a | 3.769 Å | 0 | hcp (A3); _alloy: Ca 1_ | DFT | [2] Ozturk 2005 | Table I, p. 3, row 26; `ORC-3MKCPUK6W3.652dc5` |  |
 | Lattice a | 3.775 Å | 0 | hcp (A3); _alloy: Ca 1_ | DFT | [2] Ozturk 2005 | Table I, p. 3, row 25; `ORC-POICVVOORU.c1b3bc` |  |
 | Lattice a | 3.864 Å | 0 | hcp (A3); _alloy: Ca 1_ | DFT | [2] Ozturk 2005 | Table I, p. 3, row 27; `ORC-SHBTP7FLCM.cec73e` |  |
@@ -131,8 +131,8 @@ Table: Crystal structure, Ca system
 | Lattice c | 6.411 Å | 2 | hcp (A3); _alloy: Ca 1_ | DFT | [10] Zhong 2006 | Table 1, p. 4, row 21; `ORC-FPEZO3OFRK.f34c18` |  |
 | Lattice c | 6.228 Å | 2 | hcp (A3); _alloy: Ca 1_ | DFT | [10] Zhong 2006 | Table 1, p. 4, row 6; `ORC-Y22VO4OTBZ.17db4f` |  |
 | Lattice c | 6.263 Å | 2 | hcp (A3); _alloy: Ca 1_ | DFT | [10] Zhong 2006 | Table 1, p. 4, row 20; `ORC-Y3GPNMTSSO.e0ad6f` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 4.5 Å |  | Ca | experimental | [13] Zhang 2008; _cites Lide 2002_ | Table 1, p. 2, row 2; `ORC-VY23HMPA22.7cdfae` |  |
-| lattice unspecified axis; _printed: Lattice parameter_ | 4.4 Å | 0 | Ca | DFT | [13] Zhang 2008 | Table 1, p. 2, row 1; `ORC-YNXT2G6ACN.a5f6fd` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 4.5 Å |  | Ca | experimental | [13] Zhang 2008; _cites Lide 2002_ | Table 1, p. 2, row 2; `ORC-VY23HMPA22.de1876` |  |
+| lattice unspecified axis; _printed: Lattice parameter_ | 4.4 Å | 0 | Ca | DFT | [13] Zhang 2008 | Table 1, p. 2, row 1; `ORC-YNXT2G6ACN.395b66` |  |
 
 ## Sources
 
@@ -154,8 +154,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -165,22 +165,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

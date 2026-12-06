@@ -39,7 +39,7 @@ _tdb: _tdb:BN-19Sri.tdb:ALPHA_RHOMBO_B
 
 ### TDB models of ALPHA_RHOMBO_B (1): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): ALPHA_RHOMBO_B, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): ALPHA_RHOMBO_B, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 40: PHASE ALPHA_RHOMBO_B % 1 1 !
@@ -69,14 +69,14 @@ _tdb: _tdb:BN-19Sri.tdb:BETA_RHOMBO_B, tdb:BN-96Kas-LB.tdb:BETA_RHOMBO_B
 
 ### TDB models of BETA_RHOMBO_B (2): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): BETA_RHOMBO_B, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): BETA_RHOMBO_B, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 35: PHASE BETA_RHOMBO_B % 1 1 !
 36: CONST BETA_RHOMBO_B : B : !
 ~~~~
 
-[BN-96Kas-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-96Kas-LB.tdb): BETA_RHOMBO_B, type code %, sha256 `096fb32cd247bf91…`
+[BN-96Kas-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-96Kas-LB.tdb): BETA_RHOMBO_B, type code %, sha256 `096fb32cd247bf91…`
 
 ~~~~text
 39: PHASE BETA_RHOMBO_B % 1 1 !
@@ -107,7 +107,7 @@ _tdb: _tdb:BN-19Sri.tdb:BN_B3
 
 ### TDB models of BN_B3 (1): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): BN_B3, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): BN_B3, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 50: PHASE BN_B3 % 2 1 1 !
@@ -138,7 +138,7 @@ _tdb: _tdb:BN-19Sri.tdb:BN_B4
 
 ### TDB models of BN_B4 (1): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): BN_B4, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): BN_B4, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 55: PHASE BN_B4 % 2 1 1 !
@@ -165,14 +165,14 @@ _tdb: _tdb:BN-19Sri.tdb:BN_BK, tdb:BN-96Kas-LB.tdb:BN_BK
 
 ### TDB models of BN_BK (2): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): BN_BK, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): BN_BK, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 45: PHASE BN_BK % 2 1 1 !
 46: CONST BN_BK : B : N : !
 ~~~~
 
-[BN-96Kas-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-96Kas-LB.tdb): BN_BK, type code %, sha256 `096fb32cd247bf91…`
+[BN-96Kas-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-96Kas-LB.tdb): BN_BK, type code %, sha256 `096fb32cd247bf91…`
 
 ~~~~text
 44: PHASE BN_BK % 2 1 1 !
@@ -198,14 +198,14 @@ _tdb: _tdb:BN-19Sri.tdb:GAS, tdb:BN-96Kas-LB.tdb:GAS
 
 ### TDB models of GAS (2): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): GAS, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): GAS, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 58: PHASE GAS:G % 1 1 !
 59: CONST GAS:G : B B2 BN N N2 N3 : !
 ~~~~
 
-[BN-96Kas-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-96Kas-LB.tdb): GAS, type code %, sha256 `096fb32cd247bf91…`
+[BN-96Kas-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-96Kas-LB.tdb): GAS, type code %, sha256 `096fb32cd247bf91…`
 
 ~~~~text
 47: PHASE GAS:G % 1 1 !
@@ -231,7 +231,7 @@ _tdb: _tdb:BN-19Sri.tdb:ION
 
 ### TDB models of ION (1): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): ION, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): ION, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 30: PHASE ION:Y % 2 1 1 !
@@ -257,7 +257,7 @@ _tdb: _tdb:BN-96Kas-LB.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[BN-96Kas-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-96Kas-LB.tdb): LIQUID, type code %, sha256 `096fb32cd247bf91…`
+[BN-96Kas-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-96Kas-LB.tdb): LIQUID, type code %, sha256 `096fb32cd247bf91…`
 
 ~~~~text
 34: PHASE LIQUID:L % 1 1 !
@@ -278,14 +278,14 @@ _tdb: _tdb:BN-19Sri.tdb:N2GAS, tdb:BN-96Kas-LB.tdb:N2GAS
 
 ### TDB models of N2GAS (2): PHASE and CONSTITUENT statements as written
 
-[BN-19Sri.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-19Sri.tdb): N2GAS, type code %, sha256 `d5a7851e9945cdc0…`
+[BN-19Sri.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-19Sri.tdb): N2GAS, type code %, sha256 `d5a7851e9945cdc0…`
 
 ~~~~text
 61: PHASE N2GAS % 1 1 !
 62: CONST N2GAS : N2 : !
 ~~~~
 
-[BN-96Kas-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/BN-96Kas-LB.tdb): N2GAS, type code %, sha256 `096fb32cd247bf91…`
+[BN-96Kas-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BN-96Kas-LB.tdb): N2GAS, type code %, sha256 `096fb32cd247bf91…`
 
 ~~~~text
 50: PHASE N2GAS % 1 1 !
@@ -299,8 +299,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -310,22 +310,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

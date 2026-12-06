@@ -91,14 +91,14 @@ Table: Enthalpies of formation, Gd–Tl system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Gd2Tl | [Gd2Tl](https://data.orchid-project.org/compounds/Gd2Tl.html) | -54.4 kJ/mol-atom | 298.15 | model | -29.904 (mp-aaabgzlk) | -26.624 (oqmd-1800585) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.0e75bd` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
-| Gd3Tl5 | [Gd3Tl5](https://data.orchid-project.org/compounds/Gd3Tl5.html) | -59.05 kJ/mol-atom | 298.15 | model |  | -31.319 (oqmd-2027112) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.16ce25` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
-| Gd5Tl3 | [Gd5Tl3](https://data.orchid-project.org/compounds/Gd5Tl3.html) | -59.2 kJ/mol-atom | 298.15 | model |  | -30.501 (oqmd-1796173) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.8cc4a8` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
-| GdTl | [GdTl](https://data.orchid-project.org/compounds/GdTl.html) | -65.8 kJ/mol-atom | 298.15 | model | -36.705 (mp-aaaabdny) | -35.168 (oqmd-30426) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.29296c` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
-| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -42.06 kJ/mol-atom | 298.15 | model | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010 | p. 4; `ORC-LEAC2EMD7X.d3d4eb` | “The enthalpy of formation of the compound GdTl3 at 298 K were determined by Palenzona and Cirafici \[11\] and Demykina et al. \[12\]. Because the enthalpy of formation -42.06 kJ/mol of atoms for GdTl3 predicted by the revised Miedema model is more exothermic than the experimental results -36.8 and -36.4 kJ/mol of atoms \[11,12\], in the present work, the experimental data determined by Palenzona and Ci…” |
-| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -42.06 kJ/mol-atom | 298.15 | model | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.8d5e6e` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
-| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -36.8 kJ/mol-atom | 298.15 | experimental | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010; _cites Palenzona 1974_ [doi](https://doi.org/10.1016/0040-6031%2874%2980039-0) | p. 4; `ORC-LEAC2EMD7X.755c02` | “The enthalpy of formation of the compound GdTl3 at 298 K were determined by Palenzona and Cirafici \[11\] and Demykina et al. \[12\]. Because the enthalpy of formation -42.06 kJ/mol of atoms for GdTl3 predicted by the revised Miedema model is more exothermic than the experimental results -36.8 and -36.4 kJ/mol of atoms \[11,12\], in the present work, the experimental data determined by Palenzona and Ci…” |
-| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -36.4 kJ/mol-atom | 298.15 | experimental | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010; _cites Demykina 1980_ | p. 4; `ORC-LEAC2EMD7X.f2ddff` | “The enthalpy of formation of the compound GdTl3 at 298 K were determined by Palenzona and Cirafici \[11\] and Demykina et al. \[12\]. Because the enthalpy of formation -42.06 kJ/mol of atoms for GdTl3 predicted by the revised Miedema model is more exothermic than the experimental results -36.8 and -36.4 kJ/mol of atoms \[11,12\], in the present work, the experimental data determined by Palenzona and Ci…” |
+| Gd2Tl | [Gd2Tl](https://data.orchid-project.org/compounds/Gd2Tl.html) | -54.4 kJ/mol-atom | 298.15 | model | -29.904 (mp-aaabgzlk) | -26.624 (oqmd-1800585) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.56cba6` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
+| Gd3Tl5 | [Gd3Tl5](https://data.orchid-project.org/compounds/Gd3Tl5.html) | -59.05 kJ/mol-atom | 298.15 | model |  | -31.319 (oqmd-2027112) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.a7dc70` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
+| Gd5Tl3 | [Gd5Tl3](https://data.orchid-project.org/compounds/Gd5Tl3.html) | -59.2 kJ/mol-atom | 298.15 | model |  | -30.501 (oqmd-1796173) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.986ff9` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
+| GdTl | [GdTl](https://data.orchid-project.org/compounds/GdTl.html) | -65.8 kJ/mol-atom | 298.15 | model | -36.705 (mp-aaaabdny) | -35.168 (oqmd-30426) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.26cace` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
+| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -42.06 kJ/mol-atom | 298.15 | model | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010 | p. 4; `ORC-LEAC2EMD7X.99fde1` | “The enthalpy of formation of the compound GdTl3 at 298 K were determined by Palenzona and Cirafici \[11\] and Demykina et al. \[12\]. Because the enthalpy of formation -42.06 kJ/mol of atoms for GdTl3 predicted by the revised Miedema model is more exothermic than the experimental results -36.8 and -36.4 kJ/mol of atoms \[11,12\], in the present work, the experimental data determined by Palenzona and Ci…” |
+| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -42.06 kJ/mol-atom | 298.15 | model | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010 | p. 1; `ORC-QSJIPIFECV.295505` | “In the present work, the enthalpies of formation of compounds Gd2 Tl, Gd5 Tl3 , GdTl, Gd3 Tl5 , and GdTl3 at 298 K were predicted using revised Miedema model \[13\], in kJ/mol of atoms: Gd2 Tl -54.4, Gd5 Tl3 -59.2, GdTl -65.8, Gd3 Tl5 -59.05 and GdTl3 -42.06.” |
+| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -36.8 kJ/mol-atom | 298.15 | experimental | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010; _cites Palenzona 1974_ [doi](https://doi.org/10.1016/0040-6031%2874%2980039-0) | p. 4; `ORC-LEAC2EMD7X.73bd25` | “The enthalpy of formation of the compound GdTl3 at 298 K were determined by Palenzona and Cirafici \[11\] and Demykina et al. \[12\]. Because the enthalpy of formation -42.06 kJ/mol of atoms for GdTl3 predicted by the revised Miedema model is more exothermic than the experimental results -36.8 and -36.4 kJ/mol of atoms \[11,12\], in the present work, the experimental data determined by Palenzona and Ci…” |
+| GdTl3 | [GdTl3](https://data.orchid-project.org/compounds/GdTl3.html) | -36.4 kJ/mol-atom | 298.15 | experimental | -24.45 (mp-aaaabeip) | -23.932 (oqmd-30424) | [1] Guo 2010; _cites Demykina 1980_ | p. 4; `ORC-LEAC2EMD7X.e85157` | “The enthalpy of formation of the compound GdTl3 at 298 K were determined by Palenzona and Cirafici \[11\] and Demykina et al. \[12\]. Because the enthalpy of formation -42.06 kJ/mol of atoms for GdTl3 predicted by the revised Miedema model is more exothermic than the experimental results -36.8 and -36.4 kJ/mol of atoms \[11,12\], in the present work, the experimental data determined by Palenzona and Ci…” |
 
 ## Other properties
 
@@ -126,10 +126,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -139,42 +139,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

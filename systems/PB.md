@@ -41,11 +41,11 @@ Table: Crystal structure, Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: Lattice constant a_ | 3.547 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 18; `ORC-4S626ARL34` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.467 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 22; `ORC-E5PUIPB6ZV` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.499 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Bouad 2003_ [doi](https://doi.org/10.1016/s0022-4596%2803%2900017-3) | Table 3, p. 4, row 21; `ORC-UBLX53BLKE` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.571 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 19; `ORC-W5ZC5P6LQL` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.485 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Davey 1925_ [doi](https://doi.org/10.1103/physrev.25.753) | Table 3, p. 4, row 20; `ORC-Z6JJSDME7S` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.547 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021 | Table 3, p. 4, row 18; `ORC-4S626ARL34.5e47ff` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.467 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Wyckoff 1963_ | Table 3, p. 4, row 22; `ORC-E5PUIPB6ZV.01d65a` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.499 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Bouad 2003_ [doi](https://doi.org/10.1016/s0022-4596%2803%2900017-3) | Table 3, p. 4, row 21; `ORC-UBLX53BLKE.f416d4` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.571 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Materials_ | Table 3, p. 4, row 19; `ORC-W5ZC5P6LQL.7fc41d` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.485 unknown | 0 | FCC_A1(Pb); _alloy: Pb 1_ | DFT | [2] Dębski 2021; _cites Davey 1925_ [doi](https://doi.org/10.1103/physrev.25.753) | Table 3, p. 4, row 20; `ORC-Z6JJSDME7S.b86582` |  |
 | Lattice a | 5.049 Å |  | Pb | model | [3] Long 2009; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 2, row 9; `ORC-KXGE23RKKC` |  |
 | Lattice a | 5.0248 Å | 0 | Pb | DFT | [3] Long 2009 | Table 1, p. 2, row 8; `ORC-NEUSKWMTYZ` |  |
 | Lattice a | 4.9506 Å |  | Pb | model | [3] Long 2009; _cites Mao 1990_ [doi](https://doi.org/10.1016/0038-1098%2890%2990479-u) | Table 1, p. 2, row 10; `ORC-Z7WQYAJA34` |  |
@@ -53,8 +53,8 @@ Table: Crystal structure, Pb system
 | Lattice a | 4.9502 Å | 298.15 | Pb; _alloy: Pb 1_ | unspecified | [5] Ansara 1991; _cites ref. 1_ | Table 3, p. 3, row 2; `ORC-OW3RXZFIAL` |  |
 | Lattice a | 4.95 Å | 298.15 | Pb; _alloy: Pb 1_ | experimental | [6] Zhou 2016; _cites Klug 1946_ [doi](https://doi.org/10.1021/ja01212a032) | Table 1, p. 2, row 10; `ORC-QEI7N4SAKZ` |  |
 | Lattice a | 4.9502 Å | 600.65 (\<) | Pb | model | [7] Vasslliev 1993; _cites Massalski 1990_ | Table 1, p. 1, row 8; `ORC-THFBCZ4KPM` |  |
-| Molar volume; _printed: V0_ | 30.32 Å3/atom |  | Pb; _alloy: Pb 1_ | experimental | [6] Zhou 2016; _cites Klug 1946_ [doi](https://doi.org/10.1021/ja01212a032) | Table 4, p. 4, row 19; `ORC-NIJISJQNZ3` |  |
-| Molar volume; _printed: V0_ | 31.98 Å3/atom | 0 | Pb; _alloy: Pb 1_ | DFT | [6] Zhou 2016 | Table 4, p. 4, row 18; `ORC-YITAM4LOL5` |  |
+| Molar volume; _printed: V0_ | 30.32 Å3/atom |  | Pb; _alloy: Pb 1_ | experimental | [6] Zhou 2016; _cites Klug 1946_ [doi](https://doi.org/10.1021/ja01212a032) | Table 4, p. 4, row 19; `ORC-NIJISJQNZ3.93ab64` |  |
+| Molar volume; _printed: V0_ | 31.98 Å3/atom | 0 | Pb; _alloy: Pb 1_ | DFT | [6] Zhou 2016 | Table 4, p. 4, row 18; `ORC-YITAM4LOL5.062717` |  |
 
 ## Sources
 
@@ -70,8 +70,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -81,22 +81,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

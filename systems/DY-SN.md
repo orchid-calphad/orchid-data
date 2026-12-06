@@ -98,20 +98,20 @@ Table: Enthalpies of formation, Dy–Sn system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Dy11Sn10 | [Dy11Sn10](https://data.orchid-project.org/compounds/Dy11Sn10.html) | -73.792 kJ/mol-atom |  | model | -70.873 (mp-aaaabthw) | -75.232 (oqmd-89149) | [1] Wang 2005 | Table 3, p. 5, row 21; `ORC-HXWJ2ZDDOP` |  |
-| Dy4Sn5 |  | -70.127 kJ/mol-atom |  | model |  |  | [1] Wang 2005 | Table 3, p. 5, row 24; `ORC-HYMBSAAUJR` |  |
-| Dy5Sn3 | [Dy5Sn3](https://data.orchid-project.org/compounds/Dy5Sn3.html) | -75.1 kJ/mol-atom | 1473 | experimental | -69.483 (mp-aaaabthv) | -73.059 (oqmd-31219) | [1] Wang 2005; _cites Meschel 1996_ [doi](https://doi.org/10.1016/0925-8388%2895%2902040-3) | Table 3, p. 5, row 2; `ORC-3DKRR4NSAD` |  |
-| Dy5Sn3 | [Dy5Sn3](https://data.orchid-project.org/compounds/Dy5Sn3.html) | -70.09 kJ/mol-atom |  | model | -69.483 (mp-aaaabthv) | -73.059 (oqmd-31219) | [1] Wang 2005 | Table 3, p. 5, row 15; `ORC-EY2WOZRKMB` |  |
-| Dy5Sn3 | [Dy5Sn3](https://data.orchid-project.org/compounds/Dy5Sn3.html) | -61 kJ/mol-atom |  | model | -69.483 (mp-aaaabthv) | -73.059 (oqmd-31219) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 16; `ORC-5PPDF76M4W` |  |
-| Dy5Sn4 | [Dy5Sn4](https://data.orchid-project.org/compounds/Dy5Sn4.html) | -72.578 kJ/mol-atom |  | model | -70.92 (mp-aaacqgij) | -75.664 (oqmd-665542) | [1] Wang 2005 | Table 3, p. 5, row 19; `ORC-O2UUB64FBT` |  |
-| Dy5Sn4 | [Dy5Sn4](https://data.orchid-project.org/compounds/Dy5Sn4.html) | -66 kJ/mol-atom |  | model | -70.92 (mp-aaacqgij) | -75.664 (oqmd-665542) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 20; `ORC-YNLMRWLPGQ` |  |
-| DySn | [DySn](https://data.orchid-project.org/compounds/DySn.html) | -74.009 kJ/mol-atom |  | model |  | -74.639 (oqmd-1364520) | [1] Wang 2005 | Table 3, p. 5, row 22; `ORC-NZKSSBUUTE` |  |
-| DySn | [DySn](https://data.orchid-project.org/compounds/DySn.html) | -68 kJ/mol-atom |  | model |  | -74.639 (oqmd-1364520) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 23; `ORC-4OYNSVN4SP` |  |
-| DySn2 | [DySn2](https://data.orchid-project.org/compounds/DySn2.html) | -65.46 kJ/mol-atom |  | model | -56.821 (mp-aaaabdqb) | -62.851 (oqmd-19578) | [1] Wang 2005 | Table 3, p. 5, row 17; `ORC-G5CM5Z4ZRU` |  |
-| DySn2 | [DySn2](https://data.orchid-project.org/compounds/DySn2.html) | -64.3 kJ/mol-atom | 298.15 | experimental | -56.821 (mp-aaaabdqb) | -62.851 (oqmd-19578) | [1] Wang 2005; _cites Yamshchikov 1990_ | Table 3, p. 5, row 5; `ORC-5CHJNO4HM5` |  |
-| DySn2 | [DySn2](https://data.orchid-project.org/compounds/DySn2.html) | -57 kJ/mol-atom |  | model | -56.821 (mp-aaaabdqb) | -62.851 (oqmd-19578) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 18; `ORC-JGIOIPWPCG` |  |
-| DySn3 | [DySn3](https://data.orchid-project.org/compounds/DySn3.html) | -49.644 kJ/mol-atom |  | model | -40.971 (mp-aaabgmme) | -49.955 (oqmd-686100) | [1] Wang 2005 | Table 3, p. 5, row 25; `ORC-JBZZF6IWTK` |  |
-| DySn3 | [DySn3](https://data.orchid-project.org/compounds/DySn3.html) | -44 kJ/mol-atom |  | model | -40.971 (mp-aaabgmme) | -49.955 (oqmd-686100) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 26; `ORC-JOI7IQWBTB` |  |
+| Dy11Sn10 | [Dy11Sn10](https://data.orchid-project.org/compounds/Dy11Sn10.html) | -73.792 kJ/mol-atom |  | model | -70.873 (mp-aaaabthw) | -75.232 (oqmd-89149) | [1] Wang 2005 | Table 3, p. 5, row 21; `ORC-HXWJ2ZDDOP.7ac0d4` |  |
+| Dy4Sn5 |  | -70.127 kJ/mol-atom |  | model |  |  | [1] Wang 2005 | Table 3, p. 5, row 24; `ORC-HYMBSAAUJR.0c8b91` |  |
+| Dy5Sn3 | [Dy5Sn3](https://data.orchid-project.org/compounds/Dy5Sn3.html) | -75.1 kJ/mol-atom | 1473 | experimental | -69.483 (mp-aaaabthv) | -73.059 (oqmd-31219) | [1] Wang 2005; _cites Meschel 1996_ [doi](https://doi.org/10.1016/0925-8388%2895%2902040-3) | Table 3, p. 5, row 2; `ORC-3DKRR4NSAD.b24392` |  |
+| Dy5Sn3 | [Dy5Sn3](https://data.orchid-project.org/compounds/Dy5Sn3.html) | -70.09 kJ/mol-atom |  | model | -69.483 (mp-aaaabthv) | -73.059 (oqmd-31219) | [1] Wang 2005 | Table 3, p. 5, row 15; `ORC-EY2WOZRKMB.32c512` |  |
+| Dy5Sn3 | [Dy5Sn3](https://data.orchid-project.org/compounds/Dy5Sn3.html) | -61 kJ/mol-atom |  | model | -69.483 (mp-aaaabthv) | -73.059 (oqmd-31219) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 16; `ORC-5PPDF76M4W.00e10b` |  |
+| Dy5Sn4 | [Dy5Sn4](https://data.orchid-project.org/compounds/Dy5Sn4.html) | -72.578 kJ/mol-atom |  | model | -70.92 (mp-aaacqgij) | -75.664 (oqmd-665542) | [1] Wang 2005 | Table 3, p. 5, row 19; `ORC-O2UUB64FBT.da09d7` |  |
+| Dy5Sn4 | [Dy5Sn4](https://data.orchid-project.org/compounds/Dy5Sn4.html) | -66 kJ/mol-atom |  | model | -70.92 (mp-aaacqgij) | -75.664 (oqmd-665542) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 20; `ORC-YNLMRWLPGQ.944014` |  |
+| DySn | [DySn](https://data.orchid-project.org/compounds/DySn.html) | -74.009 kJ/mol-atom |  | model |  | -74.639 (oqmd-1364520) | [1] Wang 2005 | Table 3, p. 5, row 22; `ORC-NZKSSBUUTE.7a2585` |  |
+| DySn | [DySn](https://data.orchid-project.org/compounds/DySn.html) | -68 kJ/mol-atom |  | model |  | -74.639 (oqmd-1364520) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 23; `ORC-4OYNSVN4SP.d9a4ac` |  |
+| DySn2 | [DySn2](https://data.orchid-project.org/compounds/DySn2.html) | -65.46 kJ/mol-atom |  | model | -56.821 (mp-aaaabdqb) | -62.851 (oqmd-19578) | [1] Wang 2005 | Table 3, p. 5, row 17; `ORC-G5CM5Z4ZRU.0a6143` |  |
+| DySn2 | [DySn2](https://data.orchid-project.org/compounds/DySn2.html) | -64.3 kJ/mol-atom | 298.15 | experimental | -56.821 (mp-aaaabdqb) | -62.851 (oqmd-19578) | [1] Wang 2005; _cites Yamshchikov 1990_ | Table 3, p. 5, row 5; `ORC-5CHJNO4HM5.f3f961` |  |
+| DySn2 | [DySn2](https://data.orchid-project.org/compounds/DySn2.html) | -57 kJ/mol-atom |  | model | -56.821 (mp-aaaabdqb) | -62.851 (oqmd-19578) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 18; `ORC-JGIOIPWPCG.682d30` |  |
+| DySn3 | [DySn3](https://data.orchid-project.org/compounds/DySn3.html) | -49.644 kJ/mol-atom |  | model | -40.971 (mp-aaabgmme) | -49.955 (oqmd-686100) | [1] Wang 2005 | Table 3, p. 5, row 25; `ORC-JBZZF6IWTK.f5283e` |  |
+| DySn3 | [DySn3](https://data.orchid-project.org/compounds/DySn3.html) | -44 kJ/mol-atom |  | model | -40.971 (mp-aaabgmme) | -49.955 (oqmd-686100) | [1] Wang 2005; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990313-8) | Table 3, p. 5, row 26; `ORC-JOI7IQWBTB.21ac1e` |  |
 
 ## Other properties
 
@@ -133,10 +133,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -146,42 +146,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

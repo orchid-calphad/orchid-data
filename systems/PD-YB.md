@@ -105,64 +105,64 @@ Table: Enthalpies of formation, Pd–Yb system (58)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd21Yb10 |  | -80.7767 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 49; `ORC-MXV6GFPVEE.c01f41` |  |
-| Pd21Yb10 |  | -75.63 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 51; `ORC-KGKXEVDRNF.1f57a1` |  |
+| Pd21Yb10 |  | -80.7767 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 49; `ORC-MXV6GFPVEE.772ef0` |  |
+| Pd21Yb10 |  | -75.63 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 51; `ORC-KGKXEVDRNF.e46314` |  |
 | Pd21Yb10 |  | -75 kJ/mol-atom ± 4 | 1029.5 | experimental |  |  | [1] Kardellass 2020; _cites Ciccioli 2016_ [doi](https://doi.org/10.1016/j.tca.2016.01.004) | Table 3, p. 5, row 50; `ORC-C367HZAUBT.3b6264` |  |
-| Pd21Yb10 |  | -71.4441 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 46; `ORC-HBNCALWCJY.afa569` |  |
-| Pd21Yb10 |  | -71.2839 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 45; `ORC-K4MPVJVD3J.17592d` |  |
-| Pd21Yb10 |  | -65.0944 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 48; `ORC-CAXCM7XPJF.184ced` |  |
-| Pd21Yb10 |  | -64.0132 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 47; `ORC-ZVL43Z6PT7.6285bc` |  |
-| Pd2Yb | [Pd2Yb](https://data.orchid-project.org/compounds/Pd2Yb.html) | -80.7767 kJ/mol-atom | 298.15 | model |  | -80.519 (oqmd-1592418) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 66; `ORC-HGYJKL26NO.dd3b90` |  |
-| Pd2Yb | [Pd2Yb](https://data.orchid-project.org/compounds/Pd2Yb.html) | -72.0479 kJ/mol-atom | 298.15 | model |  | -80.519 (oqmd-1592418) | [1] Kardellass 2020 | Table 3, p. 5, row 64; `ORC-MJ4ERI7I2F.2bc7ca` |  |
-| Pd2Yb | [Pd2Yb](https://data.orchid-project.org/compounds/Pd2Yb.html) | -65.717 kJ/mol-atom | 298.15 | model |  | -80.519 (oqmd-1592418) | [1] Kardellass 2020 | Table 3, p. 5, row 65; `ORC-2VCW7CFTYZ.a0f0a1` |  |
-| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -60.467 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 17; `ORC-QUXEDAZ6W4.361b19` |  |
-| Pd2Yb5 |  | -60.35 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 20; `ORC-62GDU5K5J3.65fb07` |  |
-| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -56.8189 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 19; `ORC-XXJDVK67FD.34bdbb` |  |
-| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -56.723 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 16; `ORC-JZHJBWWSE4.976c76` |  |
-| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -48.25 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 15; `ORC-REQLU42WYX.39c5db` |  |
-| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -45.3022 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 18; `ORC-7NOYQW4LC7.c5bc2d` |  |
+| Pd21Yb10 |  | -71.4441 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 46; `ORC-HBNCALWCJY.bd4547` |  |
+| Pd21Yb10 |  | -71.2839 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 45; `ORC-K4MPVJVD3J.a63c3c` |  |
+| Pd21Yb10 |  | -65.0944 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 48; `ORC-CAXCM7XPJF.5ab85d` |  |
+| Pd21Yb10 |  | -64.0132 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 47; `ORC-ZVL43Z6PT7.368d62` |  |
+| Pd2Yb | [Pd2Yb](https://data.orchid-project.org/compounds/Pd2Yb.html) | -80.7767 kJ/mol-atom | 298.15 | model |  | -80.519 (oqmd-1592418) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 66; `ORC-HGYJKL26NO.82f119` |  |
+| Pd2Yb | [Pd2Yb](https://data.orchid-project.org/compounds/Pd2Yb.html) | -72.0479 kJ/mol-atom | 298.15 | model |  | -80.519 (oqmd-1592418) | [1] Kardellass 2020 | Table 3, p. 5, row 64; `ORC-MJ4ERI7I2F.21dcb1` |  |
+| Pd2Yb | [Pd2Yb](https://data.orchid-project.org/compounds/Pd2Yb.html) | -65.717 kJ/mol-atom | 298.15 | model |  | -80.519 (oqmd-1592418) | [1] Kardellass 2020 | Table 3, p. 5, row 65; `ORC-2VCW7CFTYZ.b1e4d1` |  |
+| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -60.467 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 17; `ORC-QUXEDAZ6W4.8a8a03` |  |
+| Pd2Yb5 |  | -60.35 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 20; `ORC-62GDU5K5J3.35e84e` |  |
+| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -56.8189 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 19; `ORC-XXJDVK67FD.8812bc` |  |
+| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -56.723 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 16; `ORC-JZHJBWWSE4.3f5e27` |  |
+| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -48.25 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 15; `ORC-REQLU42WYX.cc29b3` |  |
+| Pd2Yb5 | [Pd2Yb5](https://data.orchid-project.org/compounds/Pd2Yb5.html) | -45.3022 kJ/mol-atom | 298.15 | model |  | -60.832 (oqmd-1791175) | [1] Kardellass 2020 | Table 3, p. 5, row 18; `ORC-7NOYQW4LC7.4817ae` |  |
 | Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -68 kJ/mol-atom ± 2 | 1029.5 | experimental |  | -67.303 (oqmd-17988) | [1] Kardellass 2020; _cites Ciccioli 2016_ [doi](https://doi.org/10.1016/j.tca.2016.01.004) | Table 3, p. 5, row 10; `ORC-BARVFEDL42.6186e7` |  |
-| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -64.7552 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 9; `ORC-LFLEEVY5Q6.4d0a4e` |  |
-| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -60.7175 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 7; `ORC-BOY2KQE4QP.0bae3d` |  |
-| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -60.1448 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 8; `ORC-4XXI3SDSA5.24e0af` |  |
-| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -40.1795 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.e01145` |  |
-| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -32.2396 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.0ae8eb` |  |
-| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -32.0719 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 79; `ORC-RUEGK35VMF.08632b` |  |
-| Pd3Yb |  | -21.084 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 11; `ORC-ASAUELS4RF.401120` |  |
-| Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -92.562 kJ/mol-atom | 298.15 | model |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 41; `ORC-NVK4N4RJ56.3ad385` |  |
-| Pd4Yb3 |  | -81.181 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 43; `ORC-Q4PQK4ROGY.655aa7` |  |
-| Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -77.2289 kJ/mol-atom | 298.15 | model |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020 | Table 3, p. 5, row 39; `ORC-SEUD7B3ZHR.59d2d8` |  |
+| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -64.7552 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 9; `ORC-LFLEEVY5Q6.2100c1` |  |
+| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -60.7175 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 7; `ORC-BOY2KQE4QP.d6d293` |  |
+| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -60.1448 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 8; `ORC-4XXI3SDSA5.da8829` |  |
+| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -40.1795 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.ecd4e2` |  |
+| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -32.2396 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.5b7105` |  |
+| Pd3Yb | [Pd3Yb](https://data.orchid-project.org/compounds/Pd3Yb.html) | -32.0719 kJ/mol-atom | 298.15 | model |  | -67.303 (oqmd-17988) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 79; `ORC-RUEGK35VMF.775170` |  |
+| Pd3Yb |  | -21.084 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 11; `ORC-ASAUELS4RF.b19052` |  |
+| Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -92.562 kJ/mol-atom | 298.15 | model |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 41; `ORC-NVK4N4RJ56.2d345a` |  |
+| Pd4Yb3 |  | -81.181 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 43; `ORC-Q4PQK4ROGY.69f193` |  |
+| Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -77.2289 kJ/mol-atom | 298.15 | model |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020 | Table 3, p. 5, row 39; `ORC-SEUD7B3ZHR.a5e924` |  |
 | Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -73 kJ/mol-atom ± 3 | 1029.5 | experimental |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020; _cites Ciccioli 2016_ [doi](https://doi.org/10.1016/j.tca.2016.01.004) | Table 3, p. 5, row 42; `ORC-VB6CVFR7WW.001943` |  |
-| Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -71.5898 kJ/mol-atom | 298.15 | model |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020 | Table 3, p. 5, row 40; `ORC-2BWYVN4H3Z.06488a` |  |
-| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -88.6816 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 56; `ORC-4Q22XUMLQ5.25b931` |  |
-| Pd5Yb3 |  | -81.703 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 58; `ORC-XWRGZMI7CF.7bb2ed` |  |
+| Pd4Yb3 | [Pd4Yb3](https://data.orchid-project.org/compounds/Pd4Yb3.html) | -71.5898 kJ/mol-atom | 298.15 | model |  | -81.152 (oqmd-1799704) | [1] Kardellass 2020 | Table 3, p. 5, row 40; `ORC-2BWYVN4H3Z.c60d9b` |  |
+| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -88.6816 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 56; `ORC-4Q22XUMLQ5.bdca5b` |  |
+| Pd5Yb3 |  | -81.703 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 58; `ORC-XWRGZMI7CF.f77804` |  |
 | Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -75 kJ/mol-atom ± 3 | 1029.5 | experimental |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020; _cites Ciccioli 2016_ [doi](https://doi.org/10.1016/j.tca.2016.01.004) | Table 3, p. 5, row 57; `ORC-NILEZJGIGZ.6f7665` |  |
-| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -74.4199 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 53; `ORC-TGRBO5JJMG.2af5ef` |  |
-| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -72.6797 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 52; `ORC-ZL7KFCD54X.4b234c` |  |
-| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -68.6462 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 55; `ORC-WFJV45BKV3.70cecf` |  |
-| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -68.2429 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 54; `ORC-7FIWWMCI43.aef935` |  |
-| Pd7RE |  | -40.1795 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 11; `ORC-LLDPTN33PJ.a00fbb` |  |
-| Pd7RE |  | -32.2396 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 12; `ORC-YVBQB74GA5.3c82f3` |  |
-| Pd7RE |  | -32.0719 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 6, row 13; `ORC-4UQ2T2UP2I.3434a1` |  |
-| Pd7Yb | [Pd7Yb](https://data.orchid-project.org/compounds/Pd7Yb.html) | -40.1795 kJ/mol-atom | 298.15 | model |  | -37.784 (oqmd-1366674) | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.ae63aa` |  |
-| Pd7Yb | [Pd7Yb](https://data.orchid-project.org/compounds/Pd7Yb.html) | -32.2396 kJ/mol-atom | 298.15 | model |  | -37.784 (oqmd-1366674) | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.d43268` |  |
-| Pd7Yb | [Pd7Yb](https://data.orchid-project.org/compounds/Pd7Yb.html) | -32.0719 kJ/mol-atom | 298.15 | model |  | -37.784 (oqmd-1366674) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 79; `ORC-RUEGK35VMF.e12b70` |  |
-| PdRE3 |  | -52.9927 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 3; `ORC-42MOQC3OUN.e4774d` |  |
-| PdRE3 |  | -52.818 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 5; `ORC-IW6M4LOQOB.13e5ed` |  |
-| PdRE3 |  | -52.7182 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 2; `ORC-KCVGOUHNWB.e100ce` |  |
-| PdRE3 |  | -49.6098 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 6, row 4; `ORC-LQREMNJGVM.583ac2` |  |
-| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -90.954 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 32; `ORC-PNPEAONAZI.56dcd7` |  |
-| PdYb |  | -83.45 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 34; `ORC-PMF6VEB3CB.067f38` |  |
-| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -80.8323 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 27; `ORC-P6R4RUEKFS.57c8a1` |  |
-| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -80.832 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 28; `ORC-UMZS5GHF6I.187bfa` |  |
-| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -75.6454 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 29; `ORC-EAY3QJWRXD.52eb72` |  |
-| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -75.6029 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 30; `ORC-HAIJPYVB3T.381c95` |  |
+| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -74.4199 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 53; `ORC-TGRBO5JJMG.93d657` |  |
+| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -72.6797 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 52; `ORC-ZL7KFCD54X.b4e8f0` |  |
+| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -68.6462 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 55; `ORC-WFJV45BKV3.7e3edb` |  |
+| Pd5Yb3 | [Pd5Yb3](https://data.orchid-project.org/compounds/Pd5Yb3.html) | -68.2429 kJ/mol-atom | 298.15 | model |  | -80.513 (oqmd-2021701) | [1] Kardellass 2020 | Table 3, p. 5, row 54; `ORC-7FIWWMCI43.f75342` |  |
+| Pd7RE |  | -40.1795 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 11; `ORC-LLDPTN33PJ.79941e` |  |
+| Pd7RE |  | -32.2396 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 12; `ORC-YVBQB74GA5.4a7863` |  |
+| Pd7RE |  | -32.0719 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 6, row 13; `ORC-4UQ2T2UP2I.831155` |  |
+| Pd7Yb | [Pd7Yb](https://data.orchid-project.org/compounds/Pd7Yb.html) | -40.1795 kJ/mol-atom | 298.15 | model |  | -37.784 (oqmd-1366674) | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.fdfa2d` |  |
+| Pd7Yb | [Pd7Yb](https://data.orchid-project.org/compounds/Pd7Yb.html) | -32.2396 kJ/mol-atom | 298.15 | model |  | -37.784 (oqmd-1366674) | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.846913` |  |
+| Pd7Yb | [Pd7Yb](https://data.orchid-project.org/compounds/Pd7Yb.html) | -32.0719 kJ/mol-atom | 298.15 | model |  | -37.784 (oqmd-1366674) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 79; `ORC-RUEGK35VMF.c99d6c` |  |
+| PdRE3 |  | -52.9927 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 3; `ORC-42MOQC3OUN.36ddfa` |  |
+| PdRE3 |  | -52.818 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 5; `ORC-IW6M4LOQOB.2dfd4c` |  |
+| PdRE3 |  | -52.7182 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020 | Table 3, p. 6, row 2; `ORC-KCVGOUHNWB.e04248` |  |
+| PdRE3 |  | -49.6098 kJ/mol-atom | 298.15 | model |  |  | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 6, row 4; `ORC-LQREMNJGVM.7bf96b` |  |
+| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -90.954 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 32; `ORC-PNPEAONAZI.c5a4a2` |  |
+| PdYb |  | -83.45 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 34; `ORC-PMF6VEB3CB.5faec1` |  |
+| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -80.8323 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 27; `ORC-P6R4RUEKFS.3d7711` |  |
+| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -80.832 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 28; `ORC-UMZS5GHF6I.390d9e` |  |
+| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -75.6454 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 29; `ORC-EAY3QJWRXD.077818` |  |
+| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -75.6029 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020 | Table 3, p. 5, row 30; `ORC-HAIJPYVB3T.dd0560` |  |
 | PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -66 kJ/mol-atom ± 3 | 1029.5 | experimental |  | -83.728 (oqmd-17987) | [1] Kardellass 2020; _cites Ciccioli 2016_ [doi](https://doi.org/10.1016/j.tca.2016.01.004) | Table 3, p. 5, row 33; `ORC-FOWZ5PHG4I.7d55be` |  |
-| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -54 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020; _cites Ivanov 2011_ [doi](https://doi.org/10.1134/s0036024411120144) | Table 3, p. 5, row 31; `ORC-LK2UOODRTJ.63f5d3` |  |
-| PdYb3 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | -52.9927 kJ/mol-atom | 298.15 | model |  | -53.678 (oqmd-1912924) | [1] Kardellass 2020 | Table 3, p. 5, row 69; `ORC-F6ZDYGGLXT.3e388c` |  |
-| PdYb3 |  | -52.818 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 71; `ORC-U7XSKRM5JL.2c1ac6` |  |
-| PdYb3 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | -52.7182 kJ/mol-atom | 298.15 | model |  | -53.678 (oqmd-1912924) | [1] Kardellass 2020 | Table 3, p. 5, row 68; `ORC-RINC2E2UID.1325c1` |  |
-| PdYb3 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | -49.6098 kJ/mol-atom | 298.15 | model |  | -53.678 (oqmd-1912924) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 70; `ORC-FTKINXEJHS.088716` |  |
+| PdYb | [PdYb](https://data.orchid-project.org/compounds/PdYb.html) | -54 kJ/mol-atom | 298.15 | model |  | -83.728 (oqmd-17987) | [1] Kardellass 2020; _cites Ivanov 2011_ [doi](https://doi.org/10.1134/s0036024411120144) | Table 3, p. 5, row 31; `ORC-LK2UOODRTJ.2623c6` |  |
+| PdYb3 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | -52.9927 kJ/mol-atom | 298.15 | model |  | -53.678 (oqmd-1912924) | [1] Kardellass 2020 | Table 3, p. 5, row 69; `ORC-F6ZDYGGLXT.9c4060` |  |
+| PdYb3 |  | -52.818 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2020 | Table 3, p. 5, row 71; `ORC-U7XSKRM5JL.03731a` |  |
+| PdYb3 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | -52.7182 kJ/mol-atom | 298.15 | model |  | -53.678 (oqmd-1912924) | [1] Kardellass 2020 | Table 3, p. 5, row 68; `ORC-RINC2E2UID.3298d8` |  |
+| PdYb3 | [PdYb3](https://data.orchid-project.org/compounds/PdYb3.html) | -49.6098 kJ/mol-atom | 298.15 | model |  | -53.678 (oqmd-1912924) | [1] Kardellass 2020; _cites De 2014_ | Table 3, p. 5, row 70; `ORC-FTKINXEJHS.d75852` |  |
 
 ## Other properties
 
@@ -188,65 +188,65 @@ Table: Formation, Pd–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | 0.738 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 48; `ORC-CAXCM7XPJF.1b26c9` |  |
-| Entropy of formation | 0.896 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 46; `ORC-HBNCALWCJY.091fcf` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.787 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 45; `ORC-K4MPVJVD3J.9592e6` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.00146 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 47; `ORC-ZVL43Z6PT7.45e6ab` |  |
-| Entropy of formation | 0.679 J/mol-atom/K | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 65; `ORC-2VCW7CFTYZ.2c33f0` |  |
-| Entropy of formation | 0.806 J/mol-atom/K | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 64; `ORC-MJ4ERI7I2F.7545e3` |  |
-| Entropy of formation | -0.179 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 18; `ORC-7NOYQW4LC7.55b652` |  |
-| Entropy of formation | 8.859 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 16; `ORC-JZHJBWWSE4.2b0d08` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.0501 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 15; `ORC-REQLU42WYX.150084` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.574 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 8; `ORC-4XXI3SDSA5.6fa1ab` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.336 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 7; `ORC-BOY2KQE4QP.4f879c` |  |
-| Entropy of formation; _printed: ΔfS_ | 7.518 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.5c8bbc` |  |
-| Entropy of formation; _printed: ΔfS_ | 1.315 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.9ad18e` |  |
-| Entropy of formation | 1.065 J/mol-atom/K | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 40; `ORC-2BWYVN4H3Z.45b1e7` |  |
-| Entropy of formation | 0.65 J/mol-atom/K | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 39; `ORC-SEUD7B3ZHR.c7a192` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.705 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 54; `ORC-7FIWWMCI43.5da4e2` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.65 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 53; `ORC-TGRBO5JJMG.067911` |  |
-| Entropy of formation | 0.972 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 55; `ORC-WFJV45BKV3.ea79e8` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.522 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 52; `ORC-ZL7KFCD54X.61f931` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 7.518 J/mol-atom/K | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 11; `ORC-LLDPTN33PJ.13f5a7` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 1.315 J/mol-atom/K | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 12; `ORC-YVBQB74GA5.ed664c` |  |
-| Entropy of formation | 7.518 J/mol-atom/K | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.060c58` |  |
-| Entropy of formation | 1.315 J/mol-atom/K | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.cd88c5` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 13.275 J/mol-atom/K | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 3; `ORC-42MOQC3OUN.fb2349` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 10.843 J/mol-atom/K | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 2; `ORC-KCVGOUHNWB.87082d` |  |
-| Entropy of formation | 3.076 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 29; `ORC-EAY3QJWRXD.12a618` |  |
-| Entropy of formation; _printed: ΔfS_ | 3.051 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 30; `ORC-HAIJPYVB3T.4d4a83` |  |
-| Entropy of formation; _printed: ΔfS_ | 2.5637 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 27; `ORC-P6R4RUEKFS.41558f` |  |
-| Entropy of formation; _printed: ΔfS_ | 2.5635 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 28; `ORC-UMZS5GHF6I.3dfa8b` |  |
-| Entropy of formation | 13.275 J/mol-atom/K | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 69; `ORC-F6ZDYGGLXT.4b4686` |  |
-| Entropy of formation; _printed: ΔfS_ | 10.843 J/mol-atom/K | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 68; `ORC-RINC2E2UID.41106c` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -65.3144 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 48; `ORC-CAXCM7XPJF.6a2e1a` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -71.7112 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 46; `ORC-HBNCALWCJY.17921c` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -71.5186 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 45; `ORC-K4MPVJVD3J.6f3ee9` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -64.0137 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 47; `ORC-ZVL43Z6PT7.ea5f03` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -65.9194 kJ/mol-atom | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 65; `ORC-2VCW7CFTYZ.67f622` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -72.2882 kJ/mol-atom | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 64; `ORC-MJ4ERI7I2F.24ee8f` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -45.2488 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 18; `ORC-7NOYQW4LC7.3be59f` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -59.3643 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 16; `ORC-JZHJBWWSE4.4d9357` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -65.1488 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 17; `ORC-QUXEDAZ6W4.5ec3c0` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -48.265 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 15; `ORC-REQLU42WYX.0382f3` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -60.316 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 8; `ORC-4XXI3SDSA5.b139c4` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -60.021 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 7; `ORC-BOY2KQE4QP.02d5d3` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -42.421 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.fe7a3b` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -32.6317 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.9be1ef` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -71.9073 kJ/mol-atom | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 40; `ORC-2BWYVN4H3Z.3b5be0` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -77.4227 kJ/mol-atom | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 39; `ORC-SEUD7B3ZHR.76cb61` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -68.4531 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 54; `ORC-7FIWWMCI43.0ef893` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -74.6137 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 53; `ORC-TGRBO5JJMG.2a5560` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -68.936 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 55; `ORC-WFJV45BKV3.6fc6ef` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -72.8353 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 52; `ORC-ZL7KFCD54X.8bc992` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -42.421 kJ/mol-atom | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.511e57` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.6317 kJ/mol-atom | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.4715a4` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -76.5625 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 29; `ORC-EAY3QJWRXD.3a0400` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -76.5126 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 30; `ORC-HAIJPYVB3T.35eddd` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -81.5966 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 27; `ORC-P6R4RUEKFS.03c648` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -81.5963 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 28; `ORC-UMZS5GHF6I.43a43b` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -56.9506 kJ/mol-atom | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 69; `ORC-F6ZDYGGLXT.5003c0` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -55.951 kJ/mol-atom | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 68; `ORC-RINC2E2UID.4dacc3` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.738 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 48; `ORC-CAXCM7XPJF.1dafa8` |  |
+| Entropy of formation | 0.896 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 46; `ORC-HBNCALWCJY.3d8a5e` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.787 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 45; `ORC-K4MPVJVD3J.f65a4b` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.00146 J/mol-atom/K | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 47; `ORC-ZVL43Z6PT7.ce98d1` |  |
+| Entropy of formation | 0.679 J/mol-atom/K | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 65; `ORC-2VCW7CFTYZ.4b33d9` |  |
+| Entropy of formation | 0.806 J/mol-atom/K | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 64; `ORC-MJ4ERI7I2F.5177fa` |  |
+| Entropy of formation | -0.179 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 18; `ORC-7NOYQW4LC7.dbc325` |  |
+| Entropy of formation | 8.859 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 16; `ORC-JZHJBWWSE4.0a9f92` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.0501 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 15; `ORC-REQLU42WYX.e613da` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.574 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 8; `ORC-4XXI3SDSA5.785d79` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.336 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 7; `ORC-BOY2KQE4QP.2602d4` |  |
+| Entropy of formation; _printed: ΔfS_ | 7.518 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.b5ea59` |  |
+| Entropy of formation; _printed: ΔfS_ | 1.315 J/mol-atom/K | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.c298b1` |  |
+| Entropy of formation | 1.065 J/mol-atom/K | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 40; `ORC-2BWYVN4H3Z.b8db8e` |  |
+| Entropy of formation | 0.65 J/mol-atom/K | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 39; `ORC-SEUD7B3ZHR.b320cc` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.705 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 54; `ORC-7FIWWMCI43.16e76c` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.65 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 53; `ORC-TGRBO5JJMG.b6c149` |  |
+| Entropy of formation | 0.972 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 55; `ORC-WFJV45BKV3.0920d9` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.522 J/mol-atom/K | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 52; `ORC-ZL7KFCD54X.2eeeec` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 7.518 J/mol-atom/K | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 11; `ORC-LLDPTN33PJ.429fdc` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 1.315 J/mol-atom/K | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 12; `ORC-YVBQB74GA5.4c1c42` |  |
+| Entropy of formation | 7.518 J/mol-atom/K | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.bd69aa` |  |
+| Entropy of formation | 1.315 J/mol-atom/K | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.898024` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 13.275 J/mol-atom/K | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 3; `ORC-42MOQC3OUN.e4a201` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 10.843 J/mol-atom/K | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 2; `ORC-KCVGOUHNWB.f6388b` |  |
+| Entropy of formation | 3.076 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 29; `ORC-EAY3QJWRXD.402e52` |  |
+| Entropy of formation; _printed: ΔfS_ | 3.051 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 30; `ORC-HAIJPYVB3T.7bec46` |  |
+| Entropy of formation; _printed: ΔfS_ | 2.5637 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 27; `ORC-P6R4RUEKFS.1e24da` |  |
+| Entropy of formation; _printed: ΔfS_ | 2.5635 J/mol-atom/K | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 28; `ORC-UMZS5GHF6I.cc67e2` |  |
+| Entropy of formation | 13.275 J/mol-atom/K | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 69; `ORC-F6ZDYGGLXT.0e7d82` |  |
+| Entropy of formation; _printed: ΔfS_ | 10.843 J/mol-atom/K | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 68; `ORC-RINC2E2UID.d98092` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -65.3144 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 48; `ORC-CAXCM7XPJF.da5c50` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -71.7112 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 46; `ORC-HBNCALWCJY.5f73ca` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -71.5186 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 45; `ORC-K4MPVJVD3J.596b2d` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -64.0137 kJ/mol-atom | 298.15 | Pd21Yb10; _alloy: Pd 0.677419, Yb 0.322581_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 47; `ORC-ZVL43Z6PT7.e1fd28` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -65.9194 kJ/mol-atom | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 65; `ORC-2VCW7CFTYZ.ab7047` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -72.2882 kJ/mol-atom | 298.15 | Pd2Yb; _alloy: Pd 0.666667, Yb 0.333333_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 64; `ORC-MJ4ERI7I2F.fe60be` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -45.2488 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 18; `ORC-7NOYQW4LC7.81bccb` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -59.3643 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 16; `ORC-JZHJBWWSE4.58959b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -65.1488 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 17; `ORC-QUXEDAZ6W4.04bf93` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -48.265 kJ/mol-atom | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 15; `ORC-REQLU42WYX.d23876` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -60.316 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 8; `ORC-4XXI3SDSA5.3ebdb8` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -60.021 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 7; `ORC-BOY2KQE4QP.cc38d2` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -42.421 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.53e20c` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -32.6317 kJ/mol-atom | 298.15 | Pd3Yb; _alloy: Pd 0.75, Yb 0.25_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.169a32` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -71.9073 kJ/mol-atom | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 40; `ORC-2BWYVN4H3Z.d8a523` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -77.4227 kJ/mol-atom | 298.15 | Pd4Yb3; _alloy: Pd 0.571429, Yb 0.428571_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 39; `ORC-SEUD7B3ZHR.6e75e7` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -68.4531 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 54; `ORC-7FIWWMCI43.8536f9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -74.6137 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 53; `ORC-TGRBO5JJMG.4c84cc` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -68.936 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 55; `ORC-WFJV45BKV3.fd71b3` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -72.8353 kJ/mol-atom | 298.15 | Pd5Yb3; _alloy: Pd 0.625, Yb 0.375_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 52; `ORC-ZL7KFCD54X.f803f0` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -42.421 kJ/mol-atom | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 77; `ORC-HXHHIQG2M4.086a9d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.6317 kJ/mol-atom | 298.15 | Pd7Yb; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 78; `ORC-TZO2IWWFDR.77f04e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -76.5625 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 29; `ORC-EAY3QJWRXD.2b2ba2` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -76.5126 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 30; `ORC-HAIJPYVB3T.b058ab` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -81.5966 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 27; `ORC-P6R4RUEKFS.416e7b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -81.5963 kJ/mol-atom | 298.15 | PdYb; _alloy: Pd 0.5, Yb 0.5_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 28; `ORC-UMZS5GHF6I.27de72` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -56.9506 kJ/mol-atom | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 69; `ORC-F6ZDYGGLXT.167244` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -55.951 kJ/mol-atom | 298.15 | PdYb3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 68; `ORC-RINC2E2UID.9e6b94` |  |
 
 ### Mixing / partial (4)
 
@@ -254,10 +254,10 @@ Table: Mixing / partial, Pd–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -42.421 kJ/mol-atom | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 11; `ORC-LLDPTN33PJ.b7a6a0` |  |
-| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -32.6317 kJ/mol-atom | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 12; `ORC-YVBQB74GA5.b6928f` |  |
-| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -56.9506 kJ/mol-atom | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 3; `ORC-42MOQC3OUN.f2bb75` |  |
-| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -55.951 kJ/mol-atom | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 2; `ORC-KCVGOUHNWB.d91366` |  |
+| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -42.421 kJ/mol-atom | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 11; `ORC-LLDPTN33PJ.fe00e3` |  |
+| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -32.6317 kJ/mol-atom | 298.15 | Pd7RE; _alloy: Pd 0.875, Yb 0.125_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 12; `ORC-YVBQB74GA5.3fdd54` |  |
+| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -56.9506 kJ/mol-atom | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 3; `ORC-42MOQC3OUN.77bc6d` |  |
+| Gibbs energy of mixing; _printed: Gibbs free Energies_ | -55.951 kJ/mol-atom | 298.15 | PdRE3; _alloy: Pd 0.25, Yb 0.75_ | model | [1] Kardellass 2020 | Table 3, p. 6, row 2; `ORC-KCVGOUHNWB.83f817` |  |
 
 ### Heat capacity / entropy / enthalpy (1)
 
@@ -265,7 +265,7 @@ Table: Heat capacity / entropy / enthalpy, Pd–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔfS_ | 15.703 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 17; `ORC-QUXEDAZ6W4.08c368` |  |
+| Entropy; _printed: ΔfS_ | 15.703 J/mol-atom/K | 298.15 | Pd2Yb5; _alloy: Pd 0.285714, Yb 0.714286_ | model | [1] Kardellass 2020 | Table 3, p. 5, row 17; `ORC-QUXEDAZ6W4.031954` |  |
 
 ## Sources
 
@@ -275,10 +275,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -288,42 +288,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

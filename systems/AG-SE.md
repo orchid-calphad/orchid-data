@@ -94,46 +94,46 @@ Table: Enthalpies of formation, Ag–Se system (40)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.3633 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 4; `ORC-IAHORPYKKP.ee26d1` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2433 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 1; `ORC-DENBWB3K3C.f053d3` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2433 kJ/mol-atom | 298.15 | model | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018 | Table 1, p. 3, row 9; `ORC-EG4CZFRGL7.4223e1` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2333 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 2; `ORC-NOQDCUENTV.b287ad` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.1367 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 3; `ORC-IYYBFJIDJR.5ed8ac` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.12 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 7; `ORC-S7IJ2WTKZG.8ae02e` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -13.7067 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 8; `ORC-3HNT2KROYM.68a880` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -13.54 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 5; `ORC-N7ZOMZ7UNS.c3fba0` |  |
-| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -13.3667 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Olin 2005_ | Table 1, p. 3, row 6; `ORC-RMJA7ZD7GC.11b1bd` |  |
-| α-Ag2Se |  | -9.936 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 1; `ORC-BC2LZ73AND.5a2061` |  |
-| α-Ag2Se |  | -5.869 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 2; `ORC-UZUVCSCTEU.6ee1ba` |  |
-| α-Ag₂Se |  | -9.936 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 1; `ORC-BC2LZ73AND.e8e3fd` |  |
-| α-Ag₂Se |  | -5.869 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 2; `ORC-UZUVCSCTEU.c30a3c` |  |
-| β-Ag12Se2 |  | 91.738 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 13; `ORC-O3K7RVVLMH.3f510e` |  |
-| β-Ag12Se2 |  | 97.68 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 14; `ORC-SO4KQ2RZF6.a6b555` |  |
-| β-Ag18Se2 |  | 149.37 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 18; `ORC-BMYIGKRGHQ.ab4c43` |  |
-| β-Ag18Se2 |  | 150.532 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 17; `ORC-BR3BJ3WAT2.987c33` |  |
-| β-Ag24Se2 |  | 20.119 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 15; `ORC-C6A7BK3CRU.8be91d` |  |
-| β-Ag24Se2 |  | 20.653 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 16; `ORC-2IEPTMKRTC.7da0d9` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2333 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 15; `ORC-FORFJG353E.50f713` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6867 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 13; `ORC-JFXIVMRCAO.aecbc9` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6833 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 12; `ORC-IR25DWRF5G.7f35b1` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.68 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 11; `ORC-FCNMFTUR4E.f22bb3` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6733 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 10; `ORC-DYLEZCG4HM.87c197` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.67 kJ/mol-atom | 298.15 | model | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018 | Table 1, p. 3, row 16; `ORC-G2E5AOIVAY.1d15e8` |  |
-| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6667 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 14; `ORC-PJHC2KGG2M.da54bd` |  |
-| β-Ag2Se |  | -4.127 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 7; `ORC-QDB2TFAHB5.03d7af` |  |
-| β-Ag2Se |  | -3.196 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 8; `ORC-5Y5PRUZMB2.3ca8e9` |  |
-| β-Ag6Se2 |  | 13.937 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 11; `ORC-FTPU3E5TTQ.038558` |  |
-| β-Ag6Se2 |  | 22.092 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 12; `ORC-F6WUAXESL4.a1a014` |  |
-| β-Ag₁₂Se₂ |  | 91.738 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 13; `ORC-O3K7RVVLMH.208d9a` |  |
-| β-Ag₁₂Se₂ |  | 97.68 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 14; `ORC-SO4KQ2RZF6.e28110` |  |
-| β-Ag₁₈Se₂ |  | 149.37 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 18; `ORC-BMYIGKRGHQ.ae82ec` |  |
-| β-Ag₁₈Se₂ |  | 150.532 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 17; `ORC-BR3BJ3WAT2.012e0d` |  |
-| β-Ag₂Se |  | -4.127 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 7; `ORC-QDB2TFAHB5.10dd99` |  |
-| β-Ag₂Se |  | -3.196 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 8; `ORC-5Y5PRUZMB2.c05b32` |  |
-| β-Ag₂₄Se₂ |  | 20.119 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 15; `ORC-C6A7BK3CRU.d000ab` |  |
-| β-Ag₂₄Se₂ |  | 20.653 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 16; `ORC-2IEPTMKRTC.d17026` |  |
-| β-Ag₆Se₂ |  | 13.937 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 11; `ORC-FTPU3E5TTQ.3cc763` |  |
-| β-Ag₆Se₂ |  | 22.092 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 12; `ORC-F6WUAXESL4.93d4ac` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.3633 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 4; `ORC-IAHORPYKKP.37251b` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2433 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 1; `ORC-DENBWB3K3C.f8e4c9` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2433 kJ/mol-atom | 298.15 | model | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018 | Table 1, p. 3, row 9; `ORC-EG4CZFRGL7.e3b069` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2333 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 2; `ORC-NOQDCUENTV.912235` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.1367 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 3; `ORC-IYYBFJIDJR.1d808f` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.12 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 7; `ORC-S7IJ2WTKZG.65d198` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -13.7067 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 8; `ORC-3HNT2KROYM.5e8065` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -13.54 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 5; `ORC-N7ZOMZ7UNS.ac8e83` |  |
+| α-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -13.3667 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Olin 2005_ | Table 1, p. 3, row 6; `ORC-RMJA7ZD7GC.9a991a` |  |
+| α-Ag2Se |  | -9.936 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 1; `ORC-BC2LZ73AND.e7934c` |  |
+| α-Ag2Se |  | -5.869 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 2; `ORC-UZUVCSCTEU.ae05b7` |  |
+| α-Ag₂Se |  | -9.936 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 1; `ORC-BC2LZ73AND.0b73ba` |  |
+| α-Ag₂Se |  | -5.869 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 2; `ORC-UZUVCSCTEU.7abdfd` |  |
+| β-Ag12Se2 |  | 91.738 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 13; `ORC-O3K7RVVLMH.7632f3` |  |
+| β-Ag12Se2 |  | 97.68 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 14; `ORC-SO4KQ2RZF6.79f629` |  |
+| β-Ag18Se2 |  | 149.37 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 18; `ORC-BMYIGKRGHQ.38aa2b` |  |
+| β-Ag18Se2 |  | 150.532 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 17; `ORC-BR3BJ3WAT2.230edd` |  |
+| β-Ag24Se2 |  | 20.119 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 15; `ORC-C6A7BK3CRU.ee5923` |  |
+| β-Ag24Se2 |  | 20.653 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 16; `ORC-2IEPTMKRTC.70f2e7` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -14.2333 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 15; `ORC-FORFJG353E.ebe674` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6867 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 13; `ORC-JFXIVMRCAO.eeb8e0` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6833 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 12; `ORC-IR25DWRF5G.500177` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.68 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 11; `ORC-FCNMFTUR4E.8f94bc` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6733 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 10; `ORC-DYLEZCG4HM.28b56b` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.67 kJ/mol-atom | 298.15 | model | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018 | Table 1, p. 3, row 16; `ORC-G2E5AOIVAY.21971a` |  |
+| β-Ag2Se | [Ag2Se](https://data.orchid-project.org/compounds/Ag2Se.html) | -11.6667 kJ/mol-atom | 298.15 | experimental | -21.663 (mp-aaabgjqe) | -7.938 (oqmd-1374449) | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 14; `ORC-PJHC2KGG2M.bbb0e0` |  |
+| β-Ag2Se |  | -4.127 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 7; `ORC-QDB2TFAHB5.c6141c` |  |
+| β-Ag2Se |  | -3.196 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 8; `ORC-5Y5PRUZMB2.b99a08` |  |
+| β-Ag6Se2 |  | 13.937 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 11; `ORC-FTPU3E5TTQ.1fd897` |  |
+| β-Ag6Se2 |  | 22.092 kJ/mol-atom |  | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 12; `ORC-F6WUAXESL4.0bfe53` |  |
+| β-Ag₁₂Se₂ |  | 91.738 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 13; `ORC-O3K7RVVLMH.d44764` |  |
+| β-Ag₁₂Se₂ |  | 97.68 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 14; `ORC-SO4KQ2RZF6.2ddf11` |  |
+| β-Ag₁₈Se₂ |  | 149.37 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 18; `ORC-BMYIGKRGHQ.3ec74f` |  |
+| β-Ag₁₈Se₂ |  | 150.532 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 17; `ORC-BR3BJ3WAT2.f0ee6a` |  |
+| β-Ag₂Se |  | -4.127 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 7; `ORC-QDB2TFAHB5.f599ca` |  |
+| β-Ag₂Se |  | -3.196 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 8; `ORC-5Y5PRUZMB2.262ec5` |  |
+| β-Ag₂₄Se₂ |  | 20.119 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 15; `ORC-C6A7BK3CRU.1ab7ec` |  |
+| β-Ag₂₄Se₂ |  | 20.653 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 16; `ORC-2IEPTMKRTC.9a745f` |  |
+| β-Ag₆Se₂ |  | 13.937 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 11; `ORC-FTPU3E5TTQ.113374` |  |
+| β-Ag₆Se₂ |  | 22.092 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 12; `ORC-F6WUAXESL4.d06d34` |  |
 
 ## Other properties
 
@@ -162,22 +162,22 @@ Table: Formation, Ag–Se system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.4133 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 8; `ORC-3HNT2KROYM.a2bfc1` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.49 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 1; `ORC-DENBWB3K3C.795a9d` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.49 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 9; `ORC-EG4CZFRGL7.ed96ac` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.53 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 4; `ORC-IAHORPYKKP.dffef8` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.3967 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 3; `ORC-IYYBFJIDJR.b0c51f` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.34 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 5; `ORC-N7ZOMZ7UNS.69f53d` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.3 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 2; `ORC-NOQDCUENTV.ece9ca` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.6333 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Olin 2005_ | Table 1, p. 3, row 6; `ORC-RMJA7ZD7GC.195be4` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -16.47 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 7; `ORC-S7IJ2WTKZG.c6a6ae` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.81 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 10; `ORC-DYLEZCG4HM.dda937` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.86 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 11; `ORC-FCNMFTUR4E.92fd58` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.9567 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 15; `ORC-FORFJG353E.e63569` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.81 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 16; `ORC-G2E5AOIVAY.76a40b` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.8267 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 12; `ORC-IR25DWRF5G.53bf45` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.88 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 13; `ORC-JFXIVMRCAO.b4f2b4` |  |
-| Gibbs energy of formation; _printed: −ΔfG°_ | -15.84 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 14; `ORC-PJHC2KGG2M.c02e48` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.4133 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 8; `ORC-3HNT2KROYM.cca66e` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.49 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 1; `ORC-DENBWB3K3C.4ab0f3` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.49 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 9; `ORC-EG4CZFRGL7.aa92ba` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.53 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 4; `ORC-IAHORPYKKP.b5e7ef` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.3967 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 3; `ORC-IYYBFJIDJR.e7f2f7` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.34 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 5; `ORC-N7ZOMZ7UNS.427696` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.3 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 2; `ORC-NOQDCUENTV.573531` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.6333 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Olin 2005_ | Table 1, p. 3, row 6; `ORC-RMJA7ZD7GC.9832dc` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -16.47 kJ/mol-atom | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 7; `ORC-S7IJ2WTKZG.d977e4` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.81 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 10; `ORC-DYLEZCG4HM.99eb46` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.86 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 11; `ORC-FCNMFTUR4E.0da5f5` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.9567 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 15; `ORC-FORFJG353E.75a230` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.81 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 16; `ORC-G2E5AOIVAY.0c75c4` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.8267 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 12; `ORC-IR25DWRF5G.f77c80` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.88 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 13; `ORC-JFXIVMRCAO.69b04e` |  |
+| Gibbs energy of formation; _printed: −ΔfG°_ | -15.84 kJ/mol-atom | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 14; `ORC-PJHC2KGG2M.14c00e` |  |
 
 ### Heat capacity / entropy / enthalpy (16)
 
@@ -185,22 +185,22 @@ Table: Heat capacity / entropy / enthalpy, Ag–Se system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°_ | 51.5333 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 8; `ORC-3HNT2KROYM.990832` |  |
-| Entropy; _printed: S°_ | 49.9967 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 1; `ORC-DENBWB3K3C.26b5f5` |  |
-| Entropy; _printed: S°_ | 49.9933 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 9; `ORC-EG4CZFRGL7.099ba1` |  |
-| Entropy; _printed: S°_ | 49.7333 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 4; `ORC-IAHORPYKKP.afc82b` |  |
-| Entropy; _printed: S°_ | 50.0267 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 3; `ORC-IYYBFJIDJR.162e5c` |  |
-| Entropy; _printed: S°_ | 51.8467 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 5; `ORC-N7ZOMZ7UNS.86de55` |  |
-| Entropy; _printed: S°_ | 49.4 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 2; `ORC-NOQDCUENTV.d22ac6` |  |
-| Entropy; _printed: S°_ | 49.9667 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Olin 2005_ | Table 1, p. 3, row 6; `ORC-RMJA7ZD7GC.480378` |  |
-| Entropy; _printed: S°_ | 50.3433 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 7; `ORC-S7IJ2WTKZG.44d77f` |  |
-| Entropy; _printed: S°_ | 56.3367 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 10; `ORC-DYLEZCG4HM.68f3c3` |  |
-| Entropy; _printed: S°_ | 56.48 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 11; `ORC-FCNMFTUR4E.5707ff` |  |
-| Entropy; _printed: S°_ | 49.4 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 15; `ORC-FORFJG353E.ff2936` |  |
-| Entropy; _printed: S°_ | 56.3333 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 16; `ORC-G2E5AOIVAY.3e13c8` |  |
-| Entropy; _printed: S°_ | 56.3633 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 12; `ORC-IR25DWRF5G.fbd859` |  |
-| Entropy; _printed: S°_ | 56.5233 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 13; `ORC-JFXIVMRCAO.e9240b` |  |
-| Entropy; _printed: S°_ | 56.46 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 14; `ORC-PJHC2KGG2M.6ce77e` |  |
+| Entropy; _printed: S°_ | 51.5333 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 8; `ORC-3HNT2KROYM.8de91e` |  |
+| Entropy; _printed: S°_ | 49.9967 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 1; `ORC-DENBWB3K3C.8836a3` |  |
+| Entropy; _printed: S°_ | 49.9933 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 9; `ORC-EG4CZFRGL7.708eda` |  |
+| Entropy; _printed: S°_ | 49.7333 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 4; `ORC-IAHORPYKKP.ae612e` |  |
+| Entropy; _printed: S°_ | 50.0267 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 3; `ORC-IYYBFJIDJR.6c53e9` |  |
+| Entropy; _printed: S°_ | 51.8467 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 5; `ORC-N7ZOMZ7UNS.c7d165` |  |
+| Entropy; _printed: S°_ | 49.4 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 2; `ORC-NOQDCUENTV.15e293` |  |
+| Entropy; _printed: S°_ | 49.9667 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Olin 2005_ | Table 1, p. 3, row 6; `ORC-RMJA7ZD7GC.2a2ff2` |  |
+| Entropy; _printed: S°_ | 50.3433 J/mol-atom/K | 298.15 | α-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 7; `ORC-S7IJ2WTKZG.0d3649` |  |
+| Entropy; _printed: S°_ | 56.3367 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Osadchii 2007_ [doi](https://doi.org/10.2138/am.2007.2209) | Table 1, p. 3, row 10; `ORC-DYLEZCG4HM.5af991` |  |
+| Entropy; _printed: S°_ | 56.48 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Voronin 2011_ [doi](https://doi.org/10.1134/s1023193511040203) | Table 1, p. 3, row 11; `ORC-FCNMFTUR4E.cf784c` |  |
+| Entropy; _printed: S°_ | 49.4 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Nasar 1997_ [doi](https://doi.org/10.1007/s11663-997-0120-5) | Table 1, p. 3, row 15; `ORC-FORFJG353E.bb6b83` |  |
+| Entropy; _printed: S°_ | 56.3333 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | model | [1] Li 2018 | Table 1, p. 3, row 16; `ORC-G2E5AOIVAY.6e9d1e` |  |
+| Entropy; _printed: S°_ | 56.3633 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Grnvold 2003_ [doi](https://doi.org/10.1016/s0040-6031%2802%2900470-7) | Table 1, p. 3, row 12; `ORC-IR25DWRF5G.2de374` |  |
+| Entropy; _printed: S°_ | 56.5233 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Feng 2013_ [doi](https://doi.org/10.1016/j.ssi.2012.10.013) | Table 1, p. 3, row 13; `ORC-JFXIVMRCAO.389d76` |  |
+| Entropy; _printed: S°_ | 56.46 J/mol-atom/K | 298.15 | β-Ag2Se; _alloy: Se 0.333333_ | experimental | [1] Li 2018; _cites Oehsen 1981_ [doi](https://doi.org/10.1002/bbpc.19810850104) | Table 1, p. 3, row 14; `ORC-PJHC2KGG2M.59aa77` |  |
 
 ### Other property (1)
 
@@ -219,10 +219,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -232,42 +232,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -40,21 +40,21 @@ _tdb: _tdb:MnP-01Mie.tdb:BCC_A2, tdb:MnP-07Tok.tdb:BCC_A2, tdb:MnP-14Mie.tdb:BCC
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): BCC_A2, type code %B, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): BCC_A2, type code %B, sha256 `10848464fabd372b…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MN P : VA : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): BCC_A2, type code %B, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): BCC_A2, type code %B, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : MN P : VA : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): BCC_A2, type code %B, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): BCC_A2, type code %B, sha256 `26ad7901d51552be…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
@@ -82,21 +82,21 @@ _tdb: _tdb:MnP-01Mie.tdb:CBCC_A12, tdb:MnP-07Tok.tdb:CBCC_A12, tdb:MnP-14Mie.tdb
 
 ### TDB models of CBCC_A12 (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): CBCC_A12, type code %A, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): CBCC_A12, type code %A, sha256 `10848464fabd372b…`
 
 ~~~~text
 42: PHASE CBCC_A12 %A 2 1 1 !
 43: CONST CBCC_A12 : MN P : VA : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): CBCC_A12, type code %A, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): CBCC_A12, type code %A, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 43: PHASE CBCC_A12 %A 2 1 1 !
 44: CONST CBCC_A12 : MN P : VA : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): CBCC_A12, type code %A, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): CBCC_A12, type code %A, sha256 `26ad7901d51552be…`
 
 ~~~~text
 44: PHASE CBCC_A12 %A 2 1 1 !
@@ -124,21 +124,21 @@ _tdb: _tdb:MnP-01Mie.tdb:CUB_A13, tdb:MnP-07Tok.tdb:CUB_A13, tdb:MnP-14Mie.tdb:C
 
 ### TDB models of CUB_A13 (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): CUB_A13, type code %, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): CUB_A13, type code %, sha256 `10848464fabd372b…`
 
 ~~~~text
 47: PHASE CUB_A13 % 2 1 1 !
 48: CONST CUB_A13 : MN P : VA : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): CUB_A13, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): CUB_A13, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 48: PHASE CUB_A13 % 2 1 1 !
 49: CONST CUB_A13 : MN P : VA : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): CUB_A13, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): CUB_A13, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 49: PHASE CUB_A13 % 2 1 1 !
@@ -166,21 +166,21 @@ _tdb: _tdb:MnP-01Mie.tdb:FCC_A1, tdb:MnP-07Tok.tdb:FCC_A1, tdb:MnP-14Mie.tdb:FCC
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): FCC_A1, type code %A, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): FCC_A1, type code %A, sha256 `10848464fabd372b…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MN P : VA : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): FCC_A1, type code %A, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): FCC_A1, type code %A, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : MN P : VA : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): FCC_A1, type code %A, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): FCC_A1, type code %A, sha256 `26ad7901d51552be…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
@@ -209,21 +209,21 @@ _tdb: _tdb:MnP-01Mie.tdb:HCP_A3, tdb:MnP-07Tok.tdb:HCP_A3, tdb:MnP-14Mie.tdb:HCP
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): HCP_A3, type code %A, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): HCP_A3, type code %A, sha256 `10848464fabd372b…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : MN : VA : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): HCP_A3, type code %A, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): HCP_A3, type code %A, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : MN : VA : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): HCP_A3, type code %A, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): HCP_A3, type code %A, sha256 `26ad7901d51552be…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
@@ -251,21 +251,21 @@ _tdb: _tdb:MnP-01Mie.tdb:LIQUID, tdb:MnP-07Tok.tdb:LIQUID, tdb:MnP-14Mie.tdb:LIQ
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): LIQUID, type code %, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): LIQUID, type code %, sha256 `10848464fabd372b…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MN P : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): LIQUID, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): LIQUID, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : MN P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): LIQUID, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): LIQUID, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
@@ -294,21 +294,21 @@ _tdb: _tdb:MnP-01Mie.tdb:MN2P_C22, tdb:MnP-07Tok.tdb:MN2P_C22, tdb:MnP-14Mie.tdb
 
 ### TDB models of MN2P_C22 (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): MN2P_C22, type code %, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): MN2P_C22, type code %, sha256 `10848464fabd372b…`
 
 ~~~~text
 67: PHASE MN2P_C22 % 2 2 1 !
 68: CONST MN2P_C22 : MN : P : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): MN2P_C22, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): MN2P_C22, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 68: PHASE MN2P_C22 % 2 2 1 !
 69: CONST MN2P_C22 : MN : P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): MN2P_C22, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): MN2P_C22, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 69: PHASE MN2P_C22 % 2 2 1 !
@@ -337,21 +337,21 @@ _tdb: _tdb:MnP-01Mie.tdb:MN3P_D0E, tdb:MnP-07Tok.tdb:MN3P_D0E, tdb:MnP-14Mie.tdb
 
 ### TDB models of MN3P_D0E (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): MN3P_D0E, type code %, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): MN3P_D0E, type code %, sha256 `10848464fabd372b…`
 
 ~~~~text
 62: PHASE MN3P_D0E % 2 3 1 !
 63: CONST MN3P_D0E : MN : P : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): MN3P_D0E, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): MN3P_D0E, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 63: PHASE MN3P_D0E % 2 3 1 !
 64: CONST MN3P_D0E : MN : P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): MN3P_D0E, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): MN3P_D0E, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 64: PHASE MN3P_D0E % 2 3 1 !
@@ -381,14 +381,14 @@ _tdb: _tdb:MnP-07Tok.tdb:MN3P2, tdb:MnP-14Mie.tdb:MN3P2
 
 ### TDB models of MN3P2 (2): PHASE and CONSTITUENT statements as written
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): MN3P2, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): MN3P2, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 73: PHASE MN3P2 % 2 3 2 !
 74: CONST MN3P2 : MN : P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): MN3P2, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): MN3P2, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 74: PHASE MN3P2 % 2 3 2 !
@@ -418,14 +418,14 @@ _tdb: _tdb:MnP-07Tok.tdb:MNP_B31, tdb:MnP-14Mie.tdb:MNP_B31
 
 ### TDB models of MNP_B31 (2): PHASE and CONSTITUENT statements as written
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): MNP_B31, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): MNP_B31, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 78: PHASE MNP_B31 % 2 1 1 !
 79: CONST MNP_B31 : MN : P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): MNP_B31, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): MNP_B31, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 79: PHASE MNP_B31 % 2 1 1 !
@@ -454,7 +454,7 @@ _tdb: _tdb:MnP-07Tok.tdb:MNP4
 
 ### TDB models of MNP4 (1): PHASE and CONSTITUENT statements as written
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): MNP4, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): MNP4, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 83: PHASE MNP4 % 2 1 4 !
@@ -477,21 +477,21 @@ _tdb: _tdb:MnP-01Mie.tdb:RED_P, tdb:MnP-07Tok.tdb:RED_P, tdb:MnP-14Mie.tdb:RED_P
 
 ### TDB models of RED_P (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): RED_P, type code %, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): RED_P, type code %, sha256 `10848464fabd372b…`
 
 ~~~~text
 57: PHASE RED_P % 1 1 !
 58: CONST RED_P : P : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): RED_P, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): RED_P, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 58: PHASE RED_P % 1 1 !
 59: CONST RED_P : P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): RED_P, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): RED_P, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 59: PHASE RED_P % 1 1 !
@@ -521,21 +521,21 @@ _tdb: _tdb:MnP-01Mie.tdb:WHITE_P, tdb:MnP-07Tok.tdb:WHITE_P, tdb:MnP-14Mie.tdb:W
 
 ### TDB models of WHITE_P (3): PHASE and CONSTITUENT statements as written
 
-[MnP-01Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-01Mie.tdb): WHITE_P, type code %, sha256 `10848464fabd372b…`
+[MnP-01Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-01Mie.tdb): WHITE_P, type code %, sha256 `10848464fabd372b…`
 
 ~~~~text
 52: PHASE WHITE_P % 1 1 !
 53: CONST WHITE_P : P : !
 ~~~~
 
-[MnP-07Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-07Tok.tdb): WHITE_P, type code %, sha256 `a557a0b4c71cfda4…`
+[MnP-07Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-07Tok.tdb): WHITE_P, type code %, sha256 `a557a0b4c71cfda4…`
 
 ~~~~text
 53: PHASE WHITE_P % 1 1 !
 54: CONST WHITE_P : P : !
 ~~~~
 
-[MnP-14Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/MnP-14Mie.tdb): WHITE_P, type code %, sha256 `26ad7901d51552be…`
+[MnP-14Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnP-14Mie.tdb): WHITE_P, type code %, sha256 `26ad7901d51552be…`
 
 ~~~~text
 54: PHASE WHITE_P % 1 1 !
@@ -551,8 +551,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -562,22 +562,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

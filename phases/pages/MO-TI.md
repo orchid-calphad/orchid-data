@@ -41,56 +41,56 @@ _tdb: _tdb:MoTi-16Yan.tdb:BCC_A2, tdb:MoTi-18Hu.tdb:BCC_A2, tdb:MoTi-20Jia.tdb:B
 
 ### TDB models of BCC_A2 (8): PHASE and CONSTITUENT statements as written
 
-[MoTi-16Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-16Yan.tdb): BCC_A2, type code %B, sha256 `99cf8bc3e542cda7…`
+[MoTi-16Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-16Yan.tdb): BCC_A2, type code %B, sha256 `99cf8bc3e542cda7…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-18Hu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-18Hu.tdb): BCC_A2, type code %B, sha256 `d5f576e402a6c470…`
+[MoTi-18Hu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-18Hu.tdb): BCC_A2, type code %B, sha256 `d5f576e402a6c470…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): BCC_A2, type code %B, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): BCC_A2, type code %B, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-23Dac.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-23Dac.tdb): BCC_A2, type code %B, sha256 `04ec486753053de8…`
+[MoTi-23Dac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-23Dac.tdb): BCC_A2, type code %B, sha256 `04ec486753053de8…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-93Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-93Jin.tdb): BCC_A2, type code %B, sha256 `8071078bb74b3de2…`
+[MoTi-93Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-93Jin.tdb): BCC_A2, type code %B, sha256 `8071078bb74b3de2…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
 30: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-96Shi.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-96Shi.tdb): BCC_A2, type code %B, sha256 `81beb468857dd70e…`
+[MoTi-96Shi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-96Shi.tdb): BCC_A2, type code %B, sha256 `81beb468857dd70e…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `69c921b92002fbea…`
+[MoTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `69c921b92002fbea…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : MO TI : VA : !
 ~~~~
 
-[MoTi-99Chu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-99Chu.tdb): BCC_A2, type code %B, sha256 `16a2cd8f1115c9e4…`
+[MoTi-99Chu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-99Chu.tdb): BCC_A2, type code %B, sha256 `16a2cd8f1115c9e4…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
@@ -128,14 +128,14 @@ _tdb: _tdb:MoTi-16Yan.tdb:OMEGA_C32, tdb:MoTi-18Hu.tdb:OMEGA_C32
 
 ### TDB models of OMEGA_C32 (2): PHASE and CONSTITUENT statements as written
 
-[MoTi-16Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-16Yan.tdb): OMEGA_C32, type code %, sha256 `99cf8bc3e542cda7…`
+[MoTi-16Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-16Yan.tdb): OMEGA_C32, type code %, sha256 `99cf8bc3e542cda7…`
 
 ~~~~text
 45: PHASE OMEGA_C32 % 1 1 !
 46: CONST OMEGA_C32 : MO TI : !
 ~~~~
 
-[MoTi-18Hu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-18Hu.tdb): OMEGA_C32, type code %, sha256 `d5f576e402a6c470…`
+[MoTi-18Hu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-18Hu.tdb): OMEGA_C32, type code %, sha256 `d5f576e402a6c470…`
 
 ~~~~text
 41: PHASE OMEGA_C32 % 1 1 !
@@ -163,56 +163,56 @@ _tdb: _tdb:MoTi-16Yan.tdb:FCC_A1, tdb:MoTi-18Hu.tdb:FCC_A1, tdb:MoTi-20Jia.tdb:F
 
 ### TDB models of FCC_A1 (8): PHASE and CONSTITUENT statements as written
 
-[MoTi-16Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-16Yan.tdb): FCC_A1, type code %A, sha256 `99cf8bc3e542cda7…`
+[MoTi-16Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-16Yan.tdb): FCC_A1, type code %A, sha256 `99cf8bc3e542cda7…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-18Hu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-18Hu.tdb): FCC_A1, type code %A, sha256 `d5f576e402a6c470…`
+[MoTi-18Hu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-18Hu.tdb): FCC_A1, type code %A, sha256 `d5f576e402a6c470…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): FCC_A1, type code %A, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): FCC_A1, type code %A, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-23Dac.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-23Dac.tdb): FCC_A1, type code %A, sha256 `04ec486753053de8…`
+[MoTi-23Dac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-23Dac.tdb): FCC_A1, type code %A, sha256 `04ec486753053de8…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-93Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-93Jin.tdb): FCC_A1, type code %A, sha256 `8071078bb74b3de2…`
+[MoTi-93Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-93Jin.tdb): FCC_A1, type code %A, sha256 `8071078bb74b3de2…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
 25: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-96Shi.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-96Shi.tdb): FCC_A1, type code %A, sha256 `81beb468857dd70e…`
+[MoTi-96Shi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-96Shi.tdb): FCC_A1, type code %A, sha256 `81beb468857dd70e…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `69c921b92002fbea…`
+[MoTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `69c921b92002fbea…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : MO TI : VA : !
 ~~~~
 
-[MoTi-99Chu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-99Chu.tdb): FCC_A1, type code %A, sha256 `16a2cd8f1115c9e4…`
+[MoTi-99Chu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-99Chu.tdb): FCC_A1, type code %A, sha256 `16a2cd8f1115c9e4…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
@@ -251,56 +251,56 @@ _tdb: _tdb:MoTi-16Yan.tdb:HCP_A3, tdb:MoTi-18Hu.tdb:HCP_A3, tdb:MoTi-20Jia.tdb:H
 
 ### TDB models of HCP_A3 (8): PHASE and CONSTITUENT statements as written
 
-[MoTi-16Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-16Yan.tdb): HCP_A3, type code %A, sha256 `99cf8bc3e542cda7…`
+[MoTi-16Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-16Yan.tdb): HCP_A3, type code %A, sha256 `99cf8bc3e542cda7…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-18Hu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-18Hu.tdb): HCP_A3, type code %A, sha256 `d5f576e402a6c470…`
+[MoTi-18Hu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-18Hu.tdb): HCP_A3, type code %A, sha256 `d5f576e402a6c470…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): HCP_A3, type code %A, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): HCP_A3, type code %A, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-23Dac.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-23Dac.tdb): HCP_A3, type code %A, sha256 `04ec486753053de8…`
+[MoTi-23Dac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-23Dac.tdb): HCP_A3, type code %A, sha256 `04ec486753053de8…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-93Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-93Jin.tdb): HCP_A3, type code %A, sha256 `8071078bb74b3de2…`
+[MoTi-93Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-93Jin.tdb): HCP_A3, type code %A, sha256 `8071078bb74b3de2…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
 35: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-96Shi.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-96Shi.tdb): HCP_A3, type code %A, sha256 `81beb468857dd70e…`
+[MoTi-96Shi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-96Shi.tdb): HCP_A3, type code %A, sha256 `81beb468857dd70e…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
 36: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-98Sau-LB.tdb): HCP_A3, type code %A, sha256 `69c921b92002fbea…`
+[MoTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-98Sau-LB.tdb): HCP_A3, type code %A, sha256 `69c921b92002fbea…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
 36: CONST HCP_A3 : MO TI% : VA : !
 ~~~~
 
-[MoTi-99Chu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-99Chu.tdb): HCP_A3, type code %A, sha256 `16a2cd8f1115c9e4…`
+[MoTi-99Chu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-99Chu.tdb): HCP_A3, type code %A, sha256 `16a2cd8f1115c9e4…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
@@ -338,56 +338,56 @@ _tdb: _tdb:MoTi-16Yan.tdb:LIQUID, tdb:MoTi-18Hu.tdb:LIQUID, tdb:MoTi-20Jia.tdb:L
 
 ### TDB models of LIQUID (8): PHASE and CONSTITUENT statements as written
 
-[MoTi-16Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-16Yan.tdb): LIQUID, type code %, sha256 `99cf8bc3e542cda7…`
+[MoTi-16Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-16Yan.tdb): LIQUID, type code %, sha256 `99cf8bc3e542cda7…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-18Hu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-18Hu.tdb): LIQUID, type code %, sha256 `d5f576e402a6c470…`
+[MoTi-18Hu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-18Hu.tdb): LIQUID, type code %, sha256 `d5f576e402a6c470…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): LIQUID, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): LIQUID, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-23Dac.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-23Dac.tdb): LIQUID, type code %, sha256 `04ec486753053de8…`
+[MoTi-23Dac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-23Dac.tdb): LIQUID, type code %, sha256 `04ec486753053de8…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-93Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-93Jin.tdb): LIQUID, type code %, sha256 `8071078bb74b3de2…`
+[MoTi-93Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-93Jin.tdb): LIQUID, type code %, sha256 `8071078bb74b3de2…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
 20: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-96Shi.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-96Shi.tdb): LIQUID, type code %, sha256 `81beb468857dd70e…`
+[MoTi-96Shi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-96Shi.tdb): LIQUID, type code %, sha256 `81beb468857dd70e…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-98Sau-LB.tdb): LIQUID, type code %, sha256 `69c921b92002fbea…`
+[MoTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-98Sau-LB.tdb): LIQUID, type code %, sha256 `69c921b92002fbea…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : MO TI : !
 ~~~~
 
-[MoTi-99Chu.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-99Chu.tdb): LIQUID, type code %, sha256 `16a2cd8f1115c9e4…`
+[MoTi-99Chu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-99Chu.tdb): LIQUID, type code %, sha256 `16a2cd8f1115c9e4…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
@@ -429,7 +429,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MO2TI
 
 ### TDB models of MO2TI (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MO2TI, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MO2TI, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 61: PHASE MO2TI % 2 2 1 !
@@ -458,7 +458,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MO3TI2
 
 ### TDB models of MO3TI2 (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MO3TI2, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MO3TI2, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 66: PHASE MO3TI2 % 2 3 2 !
@@ -487,7 +487,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MO4TI
 
 ### TDB models of MO4TI (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MO4TI, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MO4TI, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 56: PHASE MO4TI % 2 4 1 !
@@ -516,7 +516,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MO5TI
 
 ### TDB models of MO5TI (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MO5TI, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MO5TI, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 51: PHASE MO5TI % 2 5 1 !
@@ -546,7 +546,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MO7TI
 
 ### TDB models of MO7TI (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MO7TI, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MO7TI, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 46: PHASE MO7TI % 2 7 1 !
@@ -575,7 +575,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MO9TI
 
 ### TDB models of MO9TI (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MO9TI, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MO9TI, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 41: PHASE MO9TI % 2 9 1 !
@@ -604,7 +604,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MOTI
 
 ### TDB models of MOTI (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MOTI, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MOTI, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 71: PHASE MOTI % 2 1 1 !
@@ -633,7 +633,7 @@ _tdb: _tdb:MoTi-20Jia.tdb:MOTI2
 
 ### TDB models of MOTI2 (1): PHASE and CONSTITUENT statements as written
 
-[MoTi-20Jia.tdb](https://orchid-project.org/data/databases/sgte-binary/MoTi-20Jia.tdb): MOTI2, type code %, sha256 `d8cb5a83578640f5…`
+[MoTi-20Jia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MoTi-20Jia.tdb): MOTI2, type code %, sha256 `d8cb5a83578640f5…`
 
 ~~~~text
 76: PHASE MOTI2 % 2 1 2 !
@@ -647,8 +647,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -658,22 +658,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

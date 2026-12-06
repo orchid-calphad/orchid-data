@@ -1,5 +1,7 @@
 # Runbook: publishing the ORCHID Zenodo records (v2026.10)
 
+For v2026.10.1, create new versions of the umbrella and eight data records; retain the published orchid-examples record unchanged. Publication date: 2026-12-07. Reserve the nine new DOIs before writeback and archive finalization. The instructions below document the original v2026.10 release; its existing DOIs remain valid.
+
 For the PI. Ten records: the umbrella, eight datasets and the software record `orchid-examples`. Everything that can be
 prepared is prepared; what remains are actions in your Zenodo account. Nothing in this repository calls Zenodo.
 Commands are run in the website repository (`orchid-project.org`) with the data repository next to it. Run commands
@@ -15,7 +17,7 @@ Use the tested Python environment for the release tool and its Parquet builders,
 required (in the recorded environment: `[internal path redacted]`, which has pandas, pyarrow and ESPEI); record that environment with
 the release.
 
-Revised 2026-10-27 after Codex's X4 review of the ten records and of this runbook
+Revised 2026-10-27 after the release review's X4 review of the ten records and of this runbook
 (`[internal path redacted]`).
 
 Zenodo's web interface changes from time to time: the button and menu names below follow its help pages of October 2026
@@ -102,7 +104,7 @@ see `ZENODO_FUNDING_MANUAL.md` for indexed/custom award selection and the verifi
 For each of the ten records (any order): *New upload*, resource type (Dataset; **Software** for `orchid-examples`), the
 **title** from the table below, then in *Digital Object Identifier* answer "Do you already have a DOI?" with **No** and
 press **Get a DOI now!** (save the draft first if the button is inactive), then **Save draft**. Do **not** publish. Do
-not attach the community yet. Copy the DOI of each draft into the table and send it to Claude.
+not attach the community yet. Copy the DOI of each draft into the table and send it to the release maintainer.
 
 | # | record name | title (paste) | resource type | DOI (`10.5281/zenodo.`) |
 |---|---|---|---|---|
@@ -117,7 +119,7 @@ not attach the community yet. Copy the DOI of each draft into the table and send
 | 9 | `orchid-examples` | ORCHID examples: runnable workflows on the ORCHID data (PhaseForge+, ESPEI, one-shot MLIP phase diagrams, MLIP formation enthalpies, quickstart) | Software | |
 | 10 | `orchid-data` | ORCHID data: umbrella record of the ORCHID datasets | Dataset | |
 
-## Step 3. Write the DOIs into the release (Claude; the DOIs must be in the data before the zips are built)
+## Step 3. Write the DOIs into the release (the release maintainer; the DOIs must be in the data before the zips are built)
 
 Replace all ten placeholder DOIs and verify the reciprocal umbrella/component relations and version-specific archive
 references before publication; add the paper identifier only when it exists, and test the advertised data endpoint
@@ -174,7 +176,7 @@ Then:
    same bytes), `dist/SHA256SUMS` and `dist/MD5SUMS` (Zenodo shows the MD5 of an uploaded file).
 5. `z metadata --export dist/forms` writes one sheet per record (`dist/forms/<name>.form.html`) with every form field
    and the description as rich text to copy.
-6. Paper (Claude): `python3 scripts/make_numbers.py --data [internal path redacted]`, then rebuild (Step 7 lists the
+6. Paper (the release maintainer): `python3 scripts/make_numbers.py --data [internal path redacted]`, then rebuild (Step 7 lists the
    sentences). The `make_numbers.py` patch for the tenth record is `scripts/make_numbers_zenodo.patch` in the paper
    working copy.
 
@@ -184,7 +186,7 @@ Order: as in Step 5 below. For each draft open its form sheet and:
 
 1. **Files**: upload `dist/orchid-<name>-v2026.10.zip` (one file). Compare the MD5 Zenodo shows with `dist/MD5SUMS`.
 2. Resource type, title, **creators** (the sheet lists name, ORCID, affiliation; this order), **description** (select the
-   blue box on the sheet, copy, paste into the editor; if the editor drops headings or the BibTeX block, tell Claude: the
+   blue box on the sheet, copy, paste into the editor; if the editor drops headings or the BibTeX block, tell the release maintainer: the
    text is regenerated), **publication date** (**TODO: set it on the day you publish**), **version** `2026.10`,
    **licence** (Creative Commons Attribution 4.0; MIT for the examples), keywords, language, access *Open*.
 3. **Related works**: one row per line of the sheet (relation type, identifier, resource type). The reserved DOIs of the
@@ -195,7 +197,7 @@ Order: as in Step 5 below. For each draft open its form sheet and:
 5. **Community**: select `orchid-calphad` (only one community can be chosen at first submission).
 6. **Save draft**, then *Preview*: title, creators, DOI (must equal the reserved one), licence, both funding chips,
    related works, description, one file.
-7. Show it to Claude if you want a second pair of eyes (the previous dry run asked for this on every draft: this is the
+7. Show it to the release maintainer if you want a second pair of eyes (the previous dry run asked for this on every draft: this is the
    highest-stakes step).
 
 ## Step 5. Publish, in this order
@@ -226,7 +228,7 @@ toggle **off** for `orchid-data` and `orchid-examples` (deposited here; a releas
 1. Check that `zenodo/dois.json` holds the ten published DOIs (it already does, from Step 3), and rerun
    `z plan`, `z metadata --check`, `z manifest --check` and the builders' `--check` modes.
    Tag the repositories `v2026.10` (data, website, examples), push (needs your approval).
-2. Paper (Claude): rerun `make_numbers.py` (macros `\doiUmbrella` ... `\doiExamples`, `\nZenodoRecords`=10,
+2. Paper (the release maintainer): rerun `make_numbers.py` (macros `\doiUmbrella` ... `\doiExamples`, `\nZenodoRecords`=10,
    `\nZenodoDataRecords`=8, `\nZenodoSoftwareRecords`=1), rebuild `main.tex`, `main_arxiv.tex`, `si.tex`; fill the
    `orchid_data_2026` entry in `references.bib` with the umbrella DOI; replace `\doiPlaceholder{...}` for the code and
    the benchmark after their GitHub releases.

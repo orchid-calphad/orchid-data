@@ -142,29 +142,29 @@ Table: Enthalpies of formation, Ga–Gd system (24)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ga2Gd |  | -261.5 unspecified ± 5.9 | 823.15 | model |  |  | [1] Liu 2019; _cites Kober 1983_ | p. 4; `ORC-OCTMVBOCTI` | “The enthalpy, entropy, and Gibbs energy of formation of ­Ga2Gd from liquid Ga and solid Gd at 550 °C were as: - 261.5 ± 5.9 kJ/mol, - 88.3 ± 7.1 J/mol, and - 189.0 ± 0.4 kJ/mol \[42\], respectively, which was cited from Ref. \[17\].” |
-| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -83.5 kJ/mol-atom | 298.15 | experimental | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020; _cites Bayanov 1975_ | Table 4, p. 4, row 5; `ORC-7Z3D4WRJUL.781bf8` |  |
+| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -83.5 kJ/mol-atom | 298.15 | experimental | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020; _cites Bayanov 1975_ | Table 4, p. 4, row 5; `ORC-7Z3D4WRJUL.21b1c0` |  |
 | Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -72.8 kJ/mol-atom ± 2.8 | 1373 | experimental | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [3] Tamim 2023; _cites Meschel 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900913-6) | Table 2, p. 8, row 20; `ORC-BVCQUXSCDU` |  |
-| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -72.8 kJ/mol-atom |  | model | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020 | Table 4, p. 4, row 6; `ORC-FUJDIV6P2R.024172` |  |
-| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -72.8 kJ/mol-atom | 298.15 | experimental | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020; _cites Meschel 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900913-6) | Table 4, p. 4, row 4; `ORC-PZ3LQ4A5M5.069e35` |  |
+| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -72.8 kJ/mol-atom |  | model | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020 | Table 4, p. 4, row 6; `ORC-FUJDIV6P2R.c32a7d` |  |
+| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -72.8 kJ/mol-atom | 298.15 | experimental | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020; _cites Meschel 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900913-6) | Table 4, p. 4, row 4; `ORC-PZ3LQ4A5M5.e4b87a` |  |
 | Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -65.03 kJ/mol-atom ± 1 | 298.15 | experimental | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [3] Tamim 2023; _cites Bayanov 1975_ | Table 2, p. 8, row 21; `ORC-36NWZATDHS` |  |
-| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -65.03 kJ/mol-atom |  | model | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 3; `ORC-B7RUYCFAHM.206e57` |  |
-| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -63.156 kJ/mol-atom | 298.15 | model | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [3] Tamim 2023 | Table 2, p. 8, row 22; `ORC-7NVFYBPJPK` |  |
-| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -64.68 kJ/mol-atom |  | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 9; `ORC-AVW6N7J6YT.416807` |  |
-| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -64.68 kJ/mol-atom | 298.15 | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 25; `ORC-LYZEF4LCQJ` |  |
-| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -63.06 kJ/mol-atom |  | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [2] Boukideur 2020 | Table 4, p. 4, row 10; `ORC-7L3BM7RY6V.390652` |  |
-| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -61.009 kJ/mol-atom | 298.15 | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [3] Tamim 2023 | Table 2, p. 8, row 26; `ORC-3A34ZB3NHW` |  |
-| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -61.56 kJ/mol-atom |  | model |  | -46.682 (oqmd-18351) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 11; `ORC-623DFLI4A3.5067fe` |  |
-| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -61.56 kJ/mol-atom | 298.15 | model |  | -46.682 (oqmd-18351) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 27; `ORC-T7ARWKQ5MQ` |  |
-| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -60.698 kJ/mol-atom | 298.15 | model |  | -46.682 (oqmd-18351) | [3] Tamim 2023 | Table 2, p. 8, row 28; `ORC-GAJYIMBV2N` |  |
-| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -59.78 kJ/mol-atom |  | model |  | -46.682 (oqmd-18351) | [2] Boukideur 2020 | Table 4, p. 4, row 12; `ORC-VQRZHL77NP.122e07` |  |
-| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -36 kJ/mol-atom |  | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [2] Boukideur 2020 | Table 4, p. 4, row 2; `ORC-VOUELJMR7L.60f035` |  |
-| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -31.514 kJ/mol-atom | 298.15 | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [3] Tamim 2023 | Table 2, p. 8, row 19; `ORC-X27OI747HA` |  |
-| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -30.14 kJ/mol-atom | 298.15 | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 18; `ORC-6TJQPS2RFE` |  |
-| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -30.14 kJ/mol-atom |  | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 1; `ORC-C7N6UJFNQZ.2e0364` |  |
-| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -72.65 kJ/mol-atom | 298.15 | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 23; `ORC-4MXBBMO2LI` |  |
-| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -72.65 kJ/mol-atom |  | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 7; `ORC-LZRUNWBCOC.643358` |  |
-| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -70 kJ/mol-atom |  | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [2] Boukideur 2020 | Table 4, p. 4, row 8; `ORC-BUSFP435S3.5d09a1` |  |
-| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -61.701 kJ/mol-atom | 298.15 | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [3] Tamim 2023 | Table 2, p. 8, row 24; `ORC-IU6YRZCXGB` |  |
+| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -65.03 kJ/mol-atom |  | model | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 3; `ORC-B7RUYCFAHM.020976` |  |
+| Ga2Gd | [Ga2Gd](https://data.orchid-project.org/compounds/Ga2Gd.html) | -63.156 kJ/mol-atom | 298.15 | model | -63.164 (mp-aaaabdgn) | -64.461 (oqmd-91491) | [3] Tamim 2023 | Table 2, p. 8, row 22; `ORC-7NVFYBPJPK.919ba2` |  |
+| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -64.68 kJ/mol-atom |  | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 9; `ORC-AVW6N7J6YT.18dcd3` |  |
+| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -64.68 kJ/mol-atom | 298.15 | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 25; `ORC-LYZEF4LCQJ.d02731` |  |
+| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -63.06 kJ/mol-atom |  | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [2] Boukideur 2020 | Table 4, p. 4, row 10; `ORC-7L3BM7RY6V.f7e4be` |  |
+| Ga2Gd3 | [Ga2Gd3](https://data.orchid-project.org/compounds/Ga2Gd3.html) | -61.009 kJ/mol-atom | 298.15 | model | -49.123 (mp-aaaeiziy) | -50.779 (oqmd-89453) | [3] Tamim 2023 | Table 2, p. 8, row 26; `ORC-3A34ZB3NHW.b6cc20` |  |
+| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -61.56 kJ/mol-atom |  | model |  | -46.682 (oqmd-18351) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 11; `ORC-623DFLI4A3.ee3b32` |  |
+| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -61.56 kJ/mol-atom | 298.15 | model |  | -46.682 (oqmd-18351) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 27; `ORC-T7ARWKQ5MQ.a7b13c` |  |
+| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -60.698 kJ/mol-atom | 298.15 | model |  | -46.682 (oqmd-18351) | [3] Tamim 2023 | Table 2, p. 8, row 28; `ORC-GAJYIMBV2N.3af19f` |  |
+| Ga3Gd5 | [Ga3Gd5](https://data.orchid-project.org/compounds/Ga3Gd5.html) | -59.78 kJ/mol-atom |  | model |  | -46.682 (oqmd-18351) | [2] Boukideur 2020 | Table 4, p. 4, row 12; `ORC-VQRZHL77NP.c2de94` |  |
+| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -36 kJ/mol-atom |  | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [2] Boukideur 2020 | Table 4, p. 4, row 2; `ORC-VOUELJMR7L.a598a4` |  |
+| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -31.514 kJ/mol-atom | 298.15 | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [3] Tamim 2023 | Table 2, p. 8, row 19; `ORC-X27OI747HA.abaac1` |  |
+| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -30.14 kJ/mol-atom | 298.15 | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 18; `ORC-6TJQPS2RFE.322c7b` |  |
+| Ga6Gd | [Ga6Gd](https://data.orchid-project.org/compounds/Ga6Gd.html) | -30.14 kJ/mol-atom |  | model | -31.251 (mp-aaackwju) | -31.82 (oqmd-1484077) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 1; `ORC-C7N6UJFNQZ.13b65d` |  |
+| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -72.65 kJ/mol-atom | 298.15 | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [3] Tamim 2023; _cites De 1988_ | Table 2, p. 8, row 23; `ORC-4MXBBMO2LI.d937ab` |  |
+| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -72.65 kJ/mol-atom |  | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [2] Boukideur 2020; _cites De 2014_ | Table 4, p. 4, row 7; `ORC-LZRUNWBCOC.7cda8d` |  |
+| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -70 kJ/mol-atom |  | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [2] Boukideur 2020 | Table 4, p. 4, row 8; `ORC-BUSFP435S3.1843e3` |  |
+| GaGd | [GaGd](https://data.orchid-project.org/compounds/GaGd.html) | -61.701 kJ/mol-atom | 298.15 | model | -60.894 (mp-aaaabecv) | -60.055 (oqmd-19090) | [3] Tamim 2023 | Table 2, p. 8, row 24; `ORC-IU6YRZCXGB.b24258` |  |
 
 ## Other properties
 
@@ -191,11 +191,11 @@ Table: Formation, Ga–Gd system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: Entropies of formation_ | 1 J/mol-atom/K |  | Ga2Gd; _alloy: Gd 0.333333_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 6; `ORC-FUJDIV6P2R.2cf758` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 9.45 J/mol-atom/K |  | Ga2Gd3; _alloy: Gd 0.6_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 10; `ORC-7L3BM7RY6V.52c63d` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 9 J/mol-atom/K |  | Ga3Gd5; _alloy: Gd 0.625_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 12; `ORC-VQRZHL77NP.ed7c13` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -5.35 J/mol-atom/K |  | Ga6Gd; _alloy: Gd 0.142857_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 2; `ORC-VOUELJMR7L.20000f` |  |
-| Entropy of formation; _printed: Entropies of formation_ | 7.23 J/mol-atom/K |  | GaGd; _alloy: Gd 0.5_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 8; `ORC-BUSFP435S3.131408` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 1 J/mol-atom/K |  | Ga2Gd; _alloy: Gd 0.333333_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 6; `ORC-FUJDIV6P2R.9896f1` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 9.45 J/mol-atom/K |  | Ga2Gd3; _alloy: Gd 0.6_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 10; `ORC-7L3BM7RY6V.60dc03` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 9 J/mol-atom/K |  | Ga3Gd5; _alloy: Gd 0.625_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 12; `ORC-VQRZHL77NP.f312b8` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -5.35 J/mol-atom/K |  | Ga6Gd; _alloy: Gd 0.142857_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 2; `ORC-VOUELJMR7L.a92767` |  |
+| Entropy of formation; _printed: Entropies of formation_ | 7.23 J/mol-atom/K |  | GaGd; _alloy: Gd 0.5_ | model | [2] Boukideur 2020 | Table 4, p. 4, row 8; `ORC-BUSFP435S3.a21fdd` |  |
 
 ## Sources
 
@@ -207,10 +207,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -220,42 +220,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

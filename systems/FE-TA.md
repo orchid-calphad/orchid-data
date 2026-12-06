@@ -1,10 +1,10 @@
 # Fe–Ta system
 
-> Fe–Ta system: 238 accepted literature values (invariant reaction 91, phase transition 71, formation 36, crystal structure 27) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Fe–Ta system: 236 accepted literature values (invariant reaction 91, phase transition 71, formation 36, crystal structure 25) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/FE-TA.html · Markdown: https://data.orchid-project.org/systems/FE-TA.md
 
-238 accepted literature values from 3 paper(s) (experimental 139, model 79, DFT 6, unspecified 14); 3 calculated phase diagram(s). 13 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+236 accepted literature values from 3 paper(s) (experimental 137, model 79, DFT 6, unspecified 14); 3 calculated phase diagram(s). 15 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/FE-TA.json) · [CSV](https://data.orchid-project.org/systems/FE-TA.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#FE-TA) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#FE-TA/FeTa-03Dan.json) · [phases (7)](https://data.orchid-project.org/phases/pages/FE-TA.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/FE-TA.html) · [Markdown](https://data.orchid-project.org/systems/FE-TA.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 139 |
+| experimental | 137 |
 | model | 79 |
 | DFT | 6 |
 | unspecified | 14 |
@@ -25,7 +25,7 @@ Table: Accepted values by property group
 | phase transition | 71 |
 | phase equilibrium | 13 |
 | formation | 36 |
-| crystal structure | 27 |
+| crystal structure | 25 |
 
 ## Calculated phase diagrams
 
@@ -95,10 +95,8 @@ Table: Invariant reactions reported in the literature for the Fe–Ta system (91
 | 2015 | eutectic: L -> μ + (Ta) | L: Ta 0.6503; μ: Ta 0.6153; (Ta): Ta 0.9223 | model | [2] Rajkumar 2015 | Table 2, p. 3, row 10; `ORC-VNMHXFVDRP` |  |
 | 2000 | eutectic: L -> μ + (Ta) |  | experimental | [2] Rajkumar 2015 | Table 2, p. 3, row 9; `ORC-EWX4YQFYCD` |  |
 | 1995.15 | eutectic: ε + μ ↔ Liq. | ε: Ta 0.366; μ: Ta 0.5384; L: Ta 0.42 | model | [1] Danon 2003; _cites Srikanth 1994_ [doi](https://doi.org/10.1016/0925-8388%2894%2990747-1) | Table 1, p. 5, row 13; `ORC-ZDXJ5LO4XL` |  |
-| 1890.15 | eutectic: ε + μ ↔ Liq. |  | experimental | [1] Danon 2003; _cites Ichise 1989_ [doi](https://doi.org/10.2355/isijinternational.29.843) | Table 1, p. 5, row 15; `ORC-VUMRAXBWCT` |  |
 | 1865.15 | eutectic: Liq. ↔ μ + bcc | μ: Ta 0.5384; bcc: Ta 0.95; L: Ta 0.6834 | model | [1] Danon 2003; _cites Srikanth 1994_ [doi](https://doi.org/10.1016/0925-8388%2894%2990747-1) | Table 1, p. 5, row 12; `ORC-KHZXCAL7PN` |  |
 | 1865 | eutectic: L \<-> β + μ | L: Ta 0.683; β: Ta 0.959; μ: Ta 0.538 | model | [3] Witusiewicz 2011; _cites Srikanth 1994_ [doi](https://doi.org/10.1016/0925-8388%2894%2990747-1) | Table 6, p. 14, row 13; `ORC-HI4VTYW6LZ` |  |
-| 1803.15 | eutectic: ε + μ ↔ Liq. |  | experimental | [1] Danon 2003; _cites Wetzig 1968_ [doi](https://doi.org/10.1002/pssb.19680270149) | Table 1, p. 5, row 16; `ORC-AEJO34DPYL` |  |
 | 1726.15 | eutectic: Liq. ↔ ε + bcc(δ) | ε: Ta 0.272; L: Ta 0.0686 | model | [1] Danon 2003 | Table 1, p. 5, row 18; `ORC-GMCKSAVT2U` |  |
 | 1726 | eutectic: L \<-> δ + λ | L: Ta 0.067; δ: Ta 0.042; λ: Ta 0.272 | model | [3] Witusiewicz 2011; _cites Danon 2003_ [doi](https://doi.org/10.1016/s0921-5093%2802%2900632-9) | Table 6, p. 14, row 22; `ORC-ITFAFKOVIF` |  |
 | 1721 | eutectic: L -> (δFe) + ε | L: Ta 0.0629; (δFe): Ta 0.0228; ε: Ta 0.2983 | model | [2] Rajkumar 2015 | Table 2, p. 3, row 14; `ORC-V55HUT2ZEX` |  |
@@ -158,6 +156,8 @@ Table: Invariant reactions reported in the literature for the Fe–Ta system (91
 | 1043 | other: α(pm) \<-> α(fm), λ | α(pm): Ta 4.000e-4; α(fm): Ta 4.000e-4; λ: Ta 0.285 | model | [3] Witusiewicz 2011; _cites Danon 2003_ [doi](https://doi.org/10.1016/s0921-5093%2802%2900632-9) | Table 6, p. 14, row 40; `ORC-SODIHEOALD` |  |
 | 1041 | other: α(pm) \<-> α(fm), λ |  | experimental | [3] Witusiewicz 2011 | Table 6, p. 14, row 41; `ORC-T5NBQPCGID.b66c02` |  |
 | 1041 | other: α(pm) \<-> α(fm), λ | α(pm): Ta 0.004; α(fm): Ta 0.004; λ: Ta 0.328 | model | [3] Witusiewicz 2011 | Table 6, p. 14, row 42; `ORC-T5NBQPCGID.c1e2f9` |  |
+|  | eutectic: ε + μ ↔ Liq. |  | experimental | [1] Danon 2003; _cites Wetzig 1968_ [doi](https://doi.org/10.1002/pssb.19680270149) | Table 1, p. 5, row 16; `ORC-AEJO34DPYL.d0b4e0` |  |
+|  | eutectic: ε + μ ↔ Liq. |  | experimental | [1] Danon 2003; _cites Ichise 1989_ [doi](https://doi.org/10.2355/isijinternational.29.843) | Table 1, p. 5, row 15; `ORC-VUMRAXBWCT.7c3996` |  |
 
 ## Formation enthalpies
 
@@ -172,26 +172,26 @@ Table: Enthalpies of formation, Fe–Ta system (25)
 | Fe0.638Ta0.362 |  | -5.4 kJ/mol (basis unstated) ± 1.5 | 298.15 | experimental |  |  | [3] Witusiewicz 2011 | Table 4, p. 10, row 5; `ORC-ZX3SPCCEO7.728de2` |  |
 | Fe0.678Ta0.322 |  | -5.7 kJ/mol (basis unstated) ± 1.8 | 298.15 | experimental |  |  | [3] Witusiewicz 2011 | Table 4, p. 10, row 4; `ORC-MNHCCD4UUO.f203e2` |  |
 | Fe0.844Ta0.156 |  | -2.6 kJ/mol (basis unstated) ± 1.9 | 298.15 | experimental |  |  | [3] Witusiewicz 2011 | Table 4, p. 10, row 3; `ORC-L7LSQ45SMI.dc48ed` |  |
-| Fe1Ta12 |  | 6.15538 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 7; `ORC-A23QJB2WN2` |  |
-| Fe2Ta11 |  | 28.3285 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 6; `ORC-U24HI3NZA2` |  |
-| Fe3Ta10 |  | 31.9038 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 5; `ORC-HZPR4ESTX6` |  |
-| Fe8Ta5 |  | -8.73 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 4; `ORC-TDPDNRKB6I` |  |
-| Fe9Ta4 |  | -6.68769 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 3; `ORC-ADB5HMRQKR` |  |
-| Laves phase (ε) |  | -20.118 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 8; `ORC-4MPWNMO3I6.ef214c` |  |
-| Laves phase (ε) |  | -19.99 kJ/mol (basis unstated) |  | model |  |  | [2] Rajkumar 2015; _cites De 1988_ | Table 7, p. 6, row 6; `ORC-NUR7WPTFLH.bdd694` |  |
-| Laves phase (ε) |  | -19.767 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 7; `ORC-5LLSIM5UCG.de2630` |  |
-| Laves phase (ε) |  | -19.25 kJ/mol (basis unstated) |  | model |  |  | [2] Rajkumar 2015; _cites Gerassimov 1972_ | Table 7, p. 6, row 5; `ORC-22PSFQMIOF.6bcffd` |  |
-| Laves phase (ε) |  | -18.61 kJ/mol (basis unstated) |  | DFT |  |  | [2] Rajkumar 2015; _cites Pavlu 2012_ [doi](https://doi.org/10.2298/jmmb120704050p) | Table 7, p. 6, row 4; `ORC-H62EXIM4U3.3bbcfd` |  |
-| Laves phase (ε) |  | -6.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Meschel 2006_ [doi](https://doi.org/10.1016/j.jallcom.2005.08.006) | Table 7, p. 6, row 3; `ORC-IPOAKGUJGN.6cbdce` |  |
-| Laves phase (ε) |  | -5.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 1; `ORC-K2NGAHX5LS.b45d5b` |  |
-| Laves phase (ε) |  | -5.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 2; `ORC-477HHICSHE.c1f08a` |  |
-| Mu phase (μ) |  | -22.586 kJ/mol (basis unstated) |  | model |  |  | [2] Rajkumar 2015; _cites De 1988_ | Table 7, p. 6, row 11; `ORC-D7WZOTONHT.6fa33b` |  |
-| Mu phase (μ) |  | -20.529 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 14; `ORC-NKZELQI6OH.f445a5` |  |
-| Mu phase (μ) |  | -19.868 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 12; `ORC-LS5LDTB7GZ.ba7f16` |  |
-| Mu phase (μ) |  | -17.684 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 13; `ORC-NRAWP2EVQL.cdfee1` |  |
-| Mu phase (μ) |  | -17.224 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 15; `ORC-BL47JDRG7E.96fbc6` |  |
-| Mu phase (μ) |  | -7.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 9; `ORC-G6362S44CE.011d0d` |  |
-| Mu phase (μ) |  | -5.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 10; `ORC-27BAMP5NST.2ef24b` |  |
+| Fe1Ta12 |  | 6.15538 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 7; `ORC-A23QJB2WN2.bf1aec` |  |
+| Fe2Ta11 |  | 28.3285 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 6; `ORC-U24HI3NZA2.8461ab` |  |
+| Fe3Ta10 |  | 31.9038 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 5; `ORC-HZPR4ESTX6.ff2c66` |  |
+| Fe8Ta5 |  | -8.73 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 4; `ORC-TDPDNRKB6I.da6390` |  |
+| Fe9Ta4 |  | -6.68769 kJ/mol-atom | 0 | DFT |  |  | [2] Rajkumar 2015 | Table 9, p. 6, row 3; `ORC-ADB5HMRQKR.aa64e1` |  |
+| Laves phase (ε) |  | -20.118 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 8; `ORC-4MPWNMO3I6.65a452` |  |
+| Laves phase (ε) |  | -19.99 kJ/mol (basis unstated) |  | model |  |  | [2] Rajkumar 2015; _cites De 1988_ | Table 7, p. 6, row 6; `ORC-NUR7WPTFLH.45f10e` |  |
+| Laves phase (ε) |  | -19.767 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 7; `ORC-5LLSIM5UCG.b5d69e` |  |
+| Laves phase (ε) |  | -19.25 kJ/mol (basis unstated) |  | model |  |  | [2] Rajkumar 2015; _cites Gerassimov 1972_ | Table 7, p. 6, row 5; `ORC-22PSFQMIOF.b18475` |  |
+| Laves phase (ε) |  | -18.61 kJ/mol (basis unstated) |  | DFT |  |  | [2] Rajkumar 2015; _cites Pavlu 2012_ [doi](https://doi.org/10.2298/jmmb120704050p) | Table 7, p. 6, row 4; `ORC-H62EXIM4U3.59fc1a` |  |
+| Laves phase (ε) |  | -6.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Meschel 2006_ [doi](https://doi.org/10.1016/j.jallcom.2005.08.006) | Table 7, p. 6, row 3; `ORC-IPOAKGUJGN.232422` |  |
+| Laves phase (ε) |  | -5.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 1; `ORC-K2NGAHX5LS.eb9438` |  |
+| Laves phase (ε) |  | -5.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 2; `ORC-477HHICSHE.221d56` |  |
+| Mu phase (μ) |  | -22.586 kJ/mol (basis unstated) |  | model |  |  | [2] Rajkumar 2015; _cites De 1988_ | Table 7, p. 6, row 11; `ORC-D7WZOTONHT.d04b74` |  |
+| Mu phase (μ) |  | -20.529 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 14; `ORC-NKZELQI6OH.513390` |  |
+| Mu phase (μ) |  | -19.868 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 12; `ORC-LS5LDTB7GZ.3450ad` |  |
+| Mu phase (μ) |  | -17.684 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 13; `ORC-NRAWP2EVQL.c105aa` |  |
+| Mu phase (μ) |  | -17.224 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Rajkumar 2015 | Table 7, p. 6, row 15; `ORC-BL47JDRG7E.4b270f` |  |
+| Mu phase (μ) |  | -7.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 9; `ORC-G6362S44CE.59c639` |  |
+| Mu phase (μ) |  | -5.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rajkumar 2015; _cites Witusiewicz 2011_ [doi](https://doi.org/10.1016/j.intermet.2011.03.018) | Table 7, p. 6, row 10; `ORC-27BAMP5NST.08c196` |  |
 
 ## Other properties
 
@@ -299,19 +299,19 @@ Table: Formation, Fe–Ta system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: ΔfG°_ | -19.793 kJ/mol (basis unstated) | 1070 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 2; `ORC-7OKKG73ZOI` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -19.628 kJ/mol (basis unstated) | 1070 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Barbi 1970_ [doi](https://doi.org/10.1016/0022-5088%2870%2990137-2) | Table 11, p. 8, row 1; `ORC-YGRPRGM55Q` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -19.458 kJ/mol (basis unstated) | 1185 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Barbi 1970_ [doi](https://doi.org/10.1016/0022-5088%2870%2990137-2) | Table 11, p. 8, row 3; `ORC-U4ZG2FH5UA` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -19.384 kJ/mol (basis unstated) | 1185 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 4; `ORC-ZFRXTDDMLE` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -19.06 kJ/mol (basis unstated) | 1260 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 8; `ORC-6RZYF43OYY` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -22.381 kJ/mol (basis unstated) | 1260 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Rezukhina 1973_ | Table 11, p. 8, row 7; `ORC-APV5EAWVG4` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -22.299 kJ/mol (basis unstated) | 1300 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Rezukhina 1973_ | Table 11, p. 8, row 9; `ORC-M62KKQ2P77` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -19.287 kJ/mol (basis unstated) | 1300 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Barbi 1970_ [doi](https://doi.org/10.1016/0022-5088%2870%2990137-2) | Table 11, p. 8, row 5; `ORC-OVX4AXEPBO` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -18.891 kJ/mol (basis unstated) | 1300 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 6; `ORC-PZLWLXW26I` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -18.725 kJ/mol (basis unstated) | 1340 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 12; `ORC-AXOGKVHNWI` |  |
-| Gibbs energy of formation; _printed: ΔfG°_ | -22.217 kJ/mol (basis unstated) | 1340 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Rezukhina 1973_ | Table 11, p. 8, row 11; `ORC-MIMWTC5A6Z` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -19.793 kJ/mol (basis unstated) | 1070 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 2; `ORC-7OKKG73ZOI.90831d` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -19.628 kJ/mol (basis unstated) | 1070 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Barbi 1970_ [doi](https://doi.org/10.1016/0022-5088%2870%2990137-2) | Table 11, p. 8, row 1; `ORC-YGRPRGM55Q.53856e` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -19.458 kJ/mol (basis unstated) | 1185 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Barbi 1970_ [doi](https://doi.org/10.1016/0022-5088%2870%2990137-2) | Table 11, p. 8, row 3; `ORC-U4ZG2FH5UA.5304ac` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -19.384 kJ/mol (basis unstated) | 1185 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 4; `ORC-ZFRXTDDMLE.9ef4d2` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -19.06 kJ/mol (basis unstated) | 1260 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 8; `ORC-6RZYF43OYY.dbd105` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -22.381 kJ/mol (basis unstated) | 1260 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Rezukhina 1973_ | Table 11, p. 8, row 7; `ORC-APV5EAWVG4.b4fc6f` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -22.299 kJ/mol (basis unstated) | 1300 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Rezukhina 1973_ | Table 11, p. 8, row 9; `ORC-M62KKQ2P77.9860a9` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -19.287 kJ/mol (basis unstated) | 1300 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Barbi 1970_ [doi](https://doi.org/10.1016/0022-5088%2870%2990137-2) | Table 11, p. 8, row 5; `ORC-OVX4AXEPBO.f6d395` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -18.891 kJ/mol (basis unstated) | 1300 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 6; `ORC-PZLWLXW26I.769daa` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -18.725 kJ/mol (basis unstated) | 1340 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | model | [2] Rajkumar 2015 | Table 11, p. 8, row 12; `ORC-AXOGKVHNWI.e52428` |  |
+| Gibbs energy of formation; _printed: ΔfG°_ | -22.217 kJ/mol (basis unstated) | 1340 | ε; _alloy: Fe 0.6667, Ta 0.3333_ | experimental | [2] Rajkumar 2015; _cites Rezukhina 1973_ | Table 11, p. 8, row 11; `ORC-MIMWTC5A6Z.d37b8c` |  |
 
-### Crystal structure (27)
+### Crystal structure (25)
 
 Table: Crystal structure, Fe–Ta system
 
@@ -329,7 +329,6 @@ Table: Crystal structure, Fe–Ta system
 | Lattice a | 4.911 Å | 298.15 | μ, TaFe, Ta6Fe7; _μ: Fe 0.51, Ta 0.49; μ, TaFe, Ta6Fe7: Fe 0.51, Ta 0.49_ | experimental | [3] Witusiewicz 2011; _cites Raman 1966_ | Table 1, p. 2, row 13; `ORC-2QZQGKG5L7.c947ab` |  |
 | Lattice a | 4.95 Å | 298.15 | μ, TaFe, Ta6Fe7; _μ: Fe 0.46, Ta 0.54; μ, TaFe, Ta6Fe7: Fe 0.46, Ta 0.54_ | experimental | [3] Witusiewicz 2011; _cites Raman 1966_ | Table 1, p. 2, row 14; `ORC-44CLVSHKPS.d15dff` |  |
 | Lattice a | 4.919 Å | 298.15 | μ, TaFe, Ta6Fe7; _μ: Fe 0.5, Ta 0.5; μ, TaFe, Ta6Fe7: Fe 0.5, Ta 0.5_ | experimental | [3] Witusiewicz 2011; _cites Kripyakevich 1968_ | Table 1, p. 2, row 15; `ORC-OQNMASIGUT.0f7549` |  |
-| Lattice a | 8.3 Å | 1073.15 | UNKNOWN; _alloy: Fe 0.35, Ta 0.65_ | experimental | [3] Witusiewicz 2011; _cites Lin 1999_ [doi](https://doi.org/10.1016/s0925-8388%2899%2900138-3) | Table 1, p. 2, row 16; `ORC-RHUJ3PJKBU.0fc640` |  |
 | Lattice a | 3.6467 Å | 1188.15 | γ, (γFe); _alloy: Ta 0_ | model | [3] Witusiewicz 2011; _cites Massalski 1990_ | Table 1, p. 2, row 4; `ORC-RNXZMRVAKO` |  |
 | Lattice a | 2.9315 Å | 1753.15 | δ, (δFe); _alloy: Ta 0_ | model | [3] Witusiewicz 2011; _cites Massalski 1990_ | Table 1, p. 2, row 2; `ORC-QAPWCMUQ37` |  |
 | Lattice c | 7.868 Å | 298.15 | λ, ε, TaFe2; _λ: Fe 0.67, Ta 0.33; λ, ε, TaFe2: Fe 0.67, Ta 0.33_ | experimental | [3] Witusiewicz 2011; _cites Kuo 1953_ [doi](https://doi.org/10.1016/0001-6160%2853%2990031-5) | Table 1, p. 2, row 7; `ORC-A6QRQXK77C.303d79` |  |
@@ -343,7 +342,6 @@ Table: Crystal structure, Fe–Ta system
 | Lattice c | 26.98 Å | 298.15 | μ, TaFe, Ta6Fe7; _μ: Fe 0.51, Ta 0.49; μ, TaFe, Ta6Fe7: Fe 0.51, Ta 0.49_ | experimental | [3] Witusiewicz 2011; _cites Raman 1966_ | Table 1, p. 2, row 13; `ORC-2QZQGKG5L7.6c544a` |  |
 | Lattice c | 27.07 Å | 298.15 | μ, TaFe, Ta6Fe7; _μ: Fe 0.46, Ta 0.54; μ, TaFe, Ta6Fe7: Fe 0.46, Ta 0.54_ | experimental | [3] Witusiewicz 2011; _cites Raman 1966_ | Table 1, p. 2, row 14; `ORC-44CLVSHKPS.69ee86` |  |
 | Lattice c | 27 Å | 298.15 | μ, TaFe, Ta6Fe7; _μ: Fe 0.5, Ta 0.5; μ, TaFe, Ta6Fe7: Fe 0.5, Ta 0.5_ | experimental | [3] Witusiewicz 2011; _cites Kripyakevich 1968_ | Table 1, p. 2, row 15; `ORC-OQNMASIGUT.5e8387` |  |
-| Lattice c | 4.85 Å | 1073.15 | UNKNOWN; _alloy: Fe 0.35, Ta 0.65_ | experimental | [3] Witusiewicz 2011; _cites Lin 1999_ [doi](https://doi.org/10.1016/s0925-8388%2899%2900138-3) | Table 1, p. 2, row 16; `ORC-RHUJ3PJKBU.36ed3a` |  |
 
 ## Sources
 
@@ -355,10 +353,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -368,42 +366,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -131,33 +131,33 @@ Table: Enthalpies of formation, Cu–Nd system (27)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cu2Nd |  | -20.488 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 7; `ORC-EONVDJ7DYV.42cc5a` |  |
-| Cu2Nd | [Cu2Nd](https://data.orchid-project.org/compounds/Cu2Nd.html) | -20.25 kJ/mol-atom | 298.15 | model | -19.536 (mp-aaaaarnw) | -20.057 (oqmd-1435011) | [2] Wang 2011 | Table 2, p. 3, row 8; `ORC-2OPUP5U5JL.a14004` |  |
-| Cu2Nd | [Cu2Nd](https://data.orchid-project.org/compounds/Cu2Nd.html) | -16.9 kJ/mol-atom | 298.15 | experimental | -19.536 (mp-aaaaarnw) | -20.057 (oqmd-1435011) | [2] Wang 2011; _cites Qi 1989_ [doi](https://doi.org/10.2320/matertrans1989.30.273) | Table 2, p. 3, row 6; `ORC-I7NECGTHSI.4b9601` |  |
-| Cu2R |  | -39.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 46; `ORC-MVZ2XW3W5H` |  |
-| Cu2R |  | -31.4 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 47; `ORC-BIPUOBXGLY` |  |
-| Cu2R |  | -20.5 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 45; `ORC-4HT453HGYM` |  |
-| Cu2R |  | -16.9 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 94Fit_ | Table 10, p. 13, row 48; `ORC-WNMG2LME2C` |  |
-| Cu4R |  | -22 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 44; `ORC-5H2BA3RKLO` |  |
-| Cu4R |  | -18.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 43; `ORC-GJPXKCD32A` |  |
-| Cu4R |  | -15.7 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 42; `ORC-DDBAN7AZS2` |  |
-| Cu5Nd |  | -15.846 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 4; `ORC-43MUNMNKQP.1ff6b8` |  |
-| Cu5Nd | [Cu5Nd](https://data.orchid-project.org/compounds/Cu5Nd.html) | -15.704 kJ/mol-atom | 298.15 | model | -15.243 (mp-aaaaabrw) | -15.768 (oqmd-31351) | [2] Wang 2011 | Table 2, p. 3, row 5; `ORC-7VDKUHSROE.1e29b2` |  |
-| Cu5R |  | -20.8 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 40; `ORC-QDO2AXVWSZ` |  |
-| Cu5R |  | -18.6 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 41; `ORC-FNOUP3SQNE` |  |
-| Cu5R |  | -14.4 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 39; `ORC-WZQEXD65VR` |  |
-| Cu6Nd |  | -13.939 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 2; `ORC-T53L7WOGEF.37709c` |  |
-| Cu6Nd | [Cu6Nd](https://data.orchid-project.org/compounds/Cu6Nd.html) | -13.58 kJ/mol-atom | 298.15 | model | -12.896 (mp-aaacpwxr) | -12.969 (oqmd-18279) | [2] Wang 2011 | Table 2, p. 3, row 3; `ORC-WA26FWP463.68f6cf` |  |
-| Cu6Nd | [Cu6Nd](https://data.orchid-project.org/compounds/Cu6Nd.html) | -13.3 kJ/mol-atom | 298.15 | experimental | -12.896 (mp-aaacpwxr) | -12.969 (oqmd-18279) | [2] Wang 2011; _cites Qi 1989_ [doi](https://doi.org/10.2320/matertrans1989.30.273) | Table 2, p. 3, row 1; `ORC-AOI2GCMTQT.d50b9e` |  |
-| Cu6R |  | -25.4 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 36; `ORC-EONO5BXL43` |  |
-| Cu6R |  | -16 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 37; `ORC-LCEOEBLSCY` |  |
-| Cu6R |  | -13.3 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 94Fit_ | Table 10, p. 13, row 38; `ORC-KD6XOILLTI` |  |
-| Cu6R |  | -13.3 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 35; `ORC-MHJOCYB3ZS` |  |
-| CuR |  | -32.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 50; `ORC-CHAKBY6TRO` |  |
-| CuR |  | -31 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 51; `ORC-LBAZK5SJ6Y` |  |
-| CuR |  | -20 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 49; `ORC-NR2O5M2RBZ` |  |
-| αCuNd | [CuNd](https://data.orchid-project.org/compounds/CuNd.html) | -18.28 kJ/mol-atom | 298.15 | model | -17.64 (mp-aaaaatvc) | -18.115 (oqmd-122448) | [2] Wang 2011 | Table 2, p. 3, row 10; `ORC-OS5PYP3GQF.4bfc79` |  |
-| αCuNd |  | -18.127 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 9; `ORC-KJBCKHBFOX.1945c1` |  |
+| Cu2Nd |  | -20.488 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 7; `ORC-EONVDJ7DYV.e6afab` |  |
+| Cu2Nd | [Cu2Nd](https://data.orchid-project.org/compounds/Cu2Nd.html) | -20.25 kJ/mol-atom | 298.15 | model | -19.536 (mp-aaaaarnw) | -20.057 (oqmd-1435011) | [2] Wang 2011 | Table 2, p. 3, row 8; `ORC-2OPUP5U5JL.253992` |  |
+| Cu2Nd | [Cu2Nd](https://data.orchid-project.org/compounds/Cu2Nd.html) | -16.9 kJ/mol-atom | 298.15 | experimental | -19.536 (mp-aaaaarnw) | -20.057 (oqmd-1435011) | [2] Wang 2011; _cites Qi 1989_ [doi](https://doi.org/10.2320/matertrans1989.30.273) | Table 2, p. 3, row 6; `ORC-I7NECGTHSI.3dc167` |  |
+| Cu2R |  | -39.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 46; `ORC-MVZ2XW3W5H.1dd3e6` |  |
+| Cu2R |  | -31.4 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 47; `ORC-BIPUOBXGLY.c0a36c` |  |
+| Cu2R |  | -20.5 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 45; `ORC-4HT453HGYM.f62f0c` |  |
+| Cu2R |  | -16.9 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 94Fit_ | Table 10, p. 13, row 48; `ORC-WNMG2LME2C.7d2019` |  |
+| Cu4R |  | -22 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 44; `ORC-5H2BA3RKLO.485bc6` |  |
+| Cu4R |  | -18.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 43; `ORC-GJPXKCD32A.401024` |  |
+| Cu4R |  | -15.7 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 42; `ORC-DDBAN7AZS2.6040bf` |  |
+| Cu5Nd |  | -15.846 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 4; `ORC-43MUNMNKQP.9aadae` |  |
+| Cu5Nd | [Cu5Nd](https://data.orchid-project.org/compounds/Cu5Nd.html) | -15.704 kJ/mol-atom | 298.15 | model | -15.243 (mp-aaaaabrw) | -15.768 (oqmd-31351) | [2] Wang 2011 | Table 2, p. 3, row 5; `ORC-7VDKUHSROE.b00dd2` |  |
+| Cu5R |  | -20.8 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 40; `ORC-QDO2AXVWSZ.41b45b` |  |
+| Cu5R |  | -18.6 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 41; `ORC-FNOUP3SQNE.3a1dfd` |  |
+| Cu5R |  | -14.4 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 39; `ORC-WZQEXD65VR.4d45c2` |  |
+| Cu6Nd |  | -13.939 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 2; `ORC-T53L7WOGEF.5156a0` |  |
+| Cu6Nd | [Cu6Nd](https://data.orchid-project.org/compounds/Cu6Nd.html) | -13.58 kJ/mol-atom | 298.15 | model | -12.896 (mp-aaacpwxr) | -12.969 (oqmd-18279) | [2] Wang 2011 | Table 2, p. 3, row 3; `ORC-WA26FWP463.feedc8` |  |
+| Cu6Nd | [Cu6Nd](https://data.orchid-project.org/compounds/Cu6Nd.html) | -13.3 kJ/mol-atom | 298.15 | experimental | -12.896 (mp-aaacpwxr) | -12.969 (oqmd-18279) | [2] Wang 2011; _cites Qi 1989_ [doi](https://doi.org/10.2320/matertrans1989.30.273) | Table 2, p. 3, row 1; `ORC-AOI2GCMTQT.309659` |  |
+| Cu6R |  | -25.4 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 36; `ORC-EONO5BXL43.d6f399` |  |
+| Cu6R |  | -16 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 37; `ORC-LCEOEBLSCY.4c2cc8` |  |
+| Cu6R |  | -13.3 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 94Fit_ | Table 10, p. 13, row 38; `ORC-KD6XOILLTI.3e5f2c` |  |
+| Cu6R |  | -13.3 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 35; `ORC-MHJOCYB3ZS.d449b9` |  |
+| CuR |  | -32.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Zhuang 1996; _cites ref. 88Sub5_ | Table 10, p. 13, row 50; `ORC-CHAKBY6TRO.2cbfab` |  |
+| CuR |  | -31 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 51; `ORC-LBAZK5SJ6Y.9f9752` |  |
+| CuR |  | -20 kJ/mol (basis unstated) |  | model |  |  | [1] Zhuang 1996 | Table 10, p. 13, row 49; `ORC-NR2O5M2RBZ.2b1312` |  |
+| αCuNd | [CuNd](https://data.orchid-project.org/compounds/CuNd.html) | -18.28 kJ/mol-atom | 298.15 | model | -17.64 (mp-aaaaatvc) | -18.115 (oqmd-122448) | [2] Wang 2011 | Table 2, p. 3, row 10; `ORC-OS5PYP3GQF.61f8e8` |  |
+| αCuNd |  | -18.127 kJ/mol-atom | 298.15 | DFT |  |  | [2] Wang 2011 | Table 2, p. 3, row 9; `ORC-KJBCKHBFOX.8acab7` |  |
 
 ## Other properties
 
@@ -197,10 +197,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -210,42 +210,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -73,23 +73,23 @@ Table: Enthalpies of formation, Ge–P system (17)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -13.82 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021 | Table II, p. 6, row 6; `ORC-JNA7PDKMQ2.8cc84f` |  |
-| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -13.6 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table II, p. 6, row 5; `ORC-67FUWETMMC.0d66d3` |  |
-| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -12.56 kJ/mol-atom | 298.15 | experimental | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021; _cites Zumbusch 1939_ [doi](https://doi.org/10.1002/zaac.19392420304) | Table II, p. 6, row 1; `ORC-KZ6SOQYB5E` |  |
+| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -13.82 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021 | Table II, p. 6, row 6; `ORC-JNA7PDKMQ2.8befae` |  |
+| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -13.6 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table II, p. 6, row 5; `ORC-67FUWETMMC.40bcc3` |  |
+| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -12.56 kJ/mol-atom | 298.15 | experimental | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021; _cites Zumbusch 1939_ [doi](https://doi.org/10.1002/zaac.19392420304) | Table II, p. 6, row 1; `ORC-KZ6SOQYB5E.2f8566` |  |
 | Ge1P1 |  | -12.19 per mol-atom ± 1.5 | 298.15 | experimental |  |  | [1] Dong 2021; _cites Suess 1982_ | Table II, p. 6, row 3; `ORC-PMOEVUHUWB.196093` |  |
-| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -10.5 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021; _cites Lide 2005_ | Table II, p. 6, row 2; `ORC-THZKCHGMJH.5d4e3b` |  |
-| GeP |  | -11.4818 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-KIZ26JNI5Y.26d3bc` |  |
-| GeP |  | -11.48 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-KIZ26JNI5Y.61dcf9` |  |
-| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -11.442 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022 | Table II, p. 3, row 51; `ORC-GPEQGVYTET.cad93e` |  |
-| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -11.44 kJ/mol-atom | 0 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 48; `ORC-XUKMNJEPBE.b70504` |  |
-| GeP |  | -3.86 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.005) | Table I, p. 5, row 5; `ORC-VUDQAQ6TKN.8f8f0b` |  |
-| GeP |  | -3.85941 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.005) | Table I, p. 5, row 5; `ORC-VUDQAQ6TKN.421dae` |  |
-| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -0.17 kJ/mol-atom | 0 | unspecified | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022 | Table II, p. 3, row 50; `ORC-B4ZPZWNHDX.377259` |  |
-| GeP |  | -0.072364 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-5MU3HAE6OV.03cdec` |  |
-| GeP |  | -0.072 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-5MU3HAE6OV.c3f056` |  |
-| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | 1.44 kJ/mol-atom | 0 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 49; `ORC-6TKVKGZUN7.67693c` |  |
-| GeP |  | 1.44728 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-X4DR5DTOTT.175ce7` |  |
-| GeP |  | 1.45 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-X4DR5DTOTT.11538e` |  |
+| Ge1P1 | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -10.5 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [1] Dong 2021; _cites Lide 2005_ | Table II, p. 6, row 2; `ORC-THZKCHGMJH.7280a1` |  |
+| GeP |  | -11.4818 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-KIZ26JNI5Y.61a949` |  |
+| GeP |  | -11.48 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-KIZ26JNI5Y.86ea9d` |  |
+| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -11.442 kJ/mol-atom | 298.15 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022 | Table II, p. 3, row 51; `ORC-GPEQGVYTET.c17b33` |  |
+| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -11.44 kJ/mol-atom | 0 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 48; `ORC-XUKMNJEPBE.6faf94` |  |
+| GeP |  | -3.86 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.005) | Table I, p. 5, row 5; `ORC-VUDQAQ6TKN.ccf5a4` |  |
+| GeP |  | -3.85941 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.005) | Table I, p. 5, row 5; `ORC-VUDQAQ6TKN.edad5a` |  |
+| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | -0.17 kJ/mol-atom | 0 | unspecified | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022 | Table II, p. 3, row 50; `ORC-B4ZPZWNHDX.98814f` |  |
+| GeP |  | -0.072364 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-5MU3HAE6OV.a38528` |  |
+| GeP |  | -0.072 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-5MU3HAE6OV.e93a96` |  |
+| GeP | [GeP](https://data.orchid-project.org/compounds/GeP.html) | 1.44 kJ/mol-atom | 0 | model | 0.383 (mp-aaackifz) | -11.483 (oqmd-1349377) | [2] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 49; `ORC-6TKVKGZUN7.97aab1` |  |
+| GeP |  | 1.44728 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-X4DR5DTOTT.def57d` |  |
+| GeP |  | 1.45 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-X4DR5DTOTT.17aa0b` |  |
 
 ## Other properties
 
@@ -99,11 +99,11 @@ Table: Heat capacity / entropy / enthalpy, Ge–P system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S298 0_ | 30.54 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | model | [1] Dong 2021; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table II, p. 6, row 5; `ORC-67FUWETMMC.d7d176` |  |
-| Entropy; _printed: S298 0_ | 26.42 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Ugai 1979_ | Table II, p. 6, row 4; `ORC-B7SZWQWZ6C` |  |
-| Entropy; _printed: S298 0_ | 25.57 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | model | [1] Dong 2021 | Table II, p. 6, row 6; `ORC-JNA7PDKMQ2.e50283` |  |
+| Entropy; _printed: S298 0_ | 30.54 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | model | [1] Dong 2021; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table II, p. 6, row 5; `ORC-67FUWETMMC.00fbc3` |  |
+| Entropy; _printed: S298 0_ | 26.42 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Ugai 1979_ | Table II, p. 6, row 4; `ORC-B7SZWQWZ6C.bef8e1` |  |
+| Entropy; _printed: S298 0_ | 25.57 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | model | [1] Dong 2021 | Table II, p. 6, row 6; `ORC-JNA7PDKMQ2.0a8cff` |  |
 | Entropy; _printed: S0_298_ | 27.64 per mol-atom ± 3.32 | 298.15 | Ge1P1; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Suess 1982_ | Table II, p. 6, row 3; `ORC-PMOEVUHUWB.545eb7` |  |
-| Entropy; _printed: S298 0_ | 31.5 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | model | [1] Dong 2021; _cites Lide 2005_ | Table II, p. 6, row 2; `ORC-THZKCHGMJH.4800e6` |  |
+| Entropy; _printed: S298 0_ | 31.5 J/mol-atom/K | 298.15 | Ge1P1; _alloy: P 0.5_ | model | [1] Dong 2021; _cites Lide 2005_ | Table II, p. 6, row 2; `ORC-THZKCHGMJH.ca8c6e` |  |
 
 ### Crystal structure (18)
 
@@ -111,23 +111,23 @@ Table: Crystal structure, Ge–P system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 15.5183 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-7GYKDIQ23X.9d4c9c` |  |
-| Lattice a; _printed: a_ | 15.1948 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-ITJCGBKXB7.1c6041` |  |
-| Lattice a; _printed: a_ | 15.334 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-PJ6A4PN7UK.6f0347` |  |
-| Lattice a; _printed: a_ | 15.1948 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Lee 2015_ [doi](https://doi.org/10.1016/j.jssc.2014.04.021) | Table I, p. 5, row 2; `ORC-UFMWNI7XUK.d5477f` |  |
-| Lattice a; _printed: a_ | 15.14 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 5, row 1; `ORC-VNG5TT3PFA.a80393` |  |
+| Lattice a; _printed: a_ | 15.5183 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-7GYKDIQ23X.16a701` |  |
+| Lattice a; _printed: a_ | 15.1948 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-ITJCGBKXB7.b4393f` |  |
+| Lattice a; _printed: a_ | 15.334 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-PJ6A4PN7UK.32bb51` |  |
+| Lattice a; _printed: a_ | 15.1948 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Lee 2015_ [doi](https://doi.org/10.1016/j.jssc.2014.04.021) | Table I, p. 5, row 2; `ORC-UFMWNI7XUK.63b5c8` |  |
+| Lattice a; _printed: a_ | 15.14 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 5, row 1; `ORC-VNG5TT3PFA.c7ff3d` |  |
 | Lattice a | 15.334 Å | 298.15 | GeP; _alloy: Ge 0.5, P 0.5_ | experimental | [2] Chen 2022; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 2, row 13; `ORC-WXGDPWQSBY.5f4905` |  |
-| Lattice b; _printed: b_ | 3.68332 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-7GYKDIQ23X.d20904` |  |
-| Lattice b; _printed: b_ | 3.6337 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-ITJCGBKXB7.5d9ab2` |  |
-| Lattice b; _printed: b_ | 3.669 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-PJ6A4PN7UK.3e2859` |  |
-| Lattice b; _printed: b_ | 3.6337 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Lee 2015_ [doi](https://doi.org/10.1016/j.jssc.2014.04.021) | Table I, p. 5, row 2; `ORC-UFMWNI7XUK.fde2c1` |  |
-| Lattice b; _printed: b_ | 3.638 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 5, row 1; `ORC-VNG5TT3PFA.c61bef` |  |
+| Lattice b; _printed: b_ | 3.68332 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-7GYKDIQ23X.cd0f4b` |  |
+| Lattice b; _printed: b_ | 3.6337 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-ITJCGBKXB7.8f0212` |  |
+| Lattice b; _printed: b_ | 3.669 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-PJ6A4PN7UK.51f2ce` |  |
+| Lattice b; _printed: b_ | 3.6337 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Lee 2015_ [doi](https://doi.org/10.1016/j.jssc.2014.04.021) | Table I, p. 5, row 2; `ORC-UFMWNI7XUK.6e80d2` |  |
+| Lattice b; _printed: b_ | 3.638 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 5, row 1; `ORC-VNG5TT3PFA.c75827` |  |
 | Lattice b | 3.669 Å | 298.15 | GeP; _alloy: Ge 0.5, P 0.5_ | experimental | [2] Chen 2022; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 2, row 13; `ORC-WXGDPWQSBY.f0510e` |  |
-| Lattice c; _printed: c_ | 9.39563 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-7GYKDIQ23X.5ae84f` |  |
-| Lattice c; _printed: c_ | 9.1941 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-ITJCGBKXB7.b1cdbe` |  |
-| Lattice c; _printed: c_ | 9.095 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-PJ6A4PN7UK.b20720` |  |
-| Lattice c; _printed: c_ | 9.1941 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Lee 2015_ [doi](https://doi.org/10.1016/j.jssc.2014.04.021) | Table I, p. 5, row 2; `ORC-UFMWNI7XUK.a1e453` |  |
-| Lattice c; _printed: c_ | 9.19 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 5, row 1; `ORC-VNG5TT3PFA.695fdf` |  |
+| Lattice c; _printed: c_ | 9.39563 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table I, p. 5, row 4; `ORC-7GYKDIQ23X.f7ee02` |  |
+| Lattice c; _printed: c_ | 9.1941 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021 | Table I, p. 5, row 6; `ORC-ITJCGBKXB7.3b9fab` |  |
+| Lattice c; _printed: c_ | 9.095 Å | 0 | GeP; _alloy: P 0.5_ | DFT | [1] Dong 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table I, p. 5, row 3; `ORC-PJ6A4PN7UK.f3753b` |  |
+| Lattice c; _printed: c_ | 9.1941 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Lee 2015_ [doi](https://doi.org/10.1016/j.jssc.2014.04.021) | Table I, p. 5, row 2; `ORC-UFMWNI7XUK.78f0a2` |  |
+| Lattice c; _printed: c_ | 9.19 Å |  | GeP; _alloy: P 0.5_ | experimental | [1] Dong 2021; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 5, row 1; `ORC-VNG5TT3PFA.31d1b7` |  |
 | Lattice c | 9.274 Å | 298.15 | GeP; _alloy: Ge 0.5, P 0.5_ | experimental | [2] Chen 2022; _cites Wadsten 1967_ [doi](https://doi.org/10.3891/acta.chem.scand.21-0593) | Table I, p. 2, row 13; `ORC-WXGDPWQSBY.c5da36` |  |
 
 ## Sources
@@ -139,10 +139,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -152,42 +152,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

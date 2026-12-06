@@ -68,36 +68,36 @@ Table: Enthalpies of formation, Fe–Nb–Zr system (30)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C15 |  | -32.43 kJ/mol (basis unstated) | 1673 | DFT |  |  | [1] Lu 2017; _cites Fleming 1985_ | Table 2, p. 3, row 4; `ORC-3DLVARDRTQ` |  |
-| C15 |  | -30.6 kJ/mol (basis unstated) | 1673 | DFT |  |  | [1] Lu 2017; _cites Fleming 1985_ | Table 2, p. 3, row 3; `ORC-NYOMMDUL5P` |  |
-| C15 |  | -29.7 kJ/mol (basis unstated) | 1760 | DFT |  |  | [1] Lu 2017; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 2, p. 3, row 2; `ORC-TQK3ZXL2J6` |  |
-| C15 |  | -29.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 1; `ORC-EYF66W6W3K` |  |
-| C15 |  | -27.02 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 5; `ORC-6YWD64FSKM` |  |
-| C15 |  | -16.47 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 12; `ORC-HJ4REPFLNI` |  |
-| C15 |  | 30.07 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 9; `ORC-AMEBS7FB2Z` |  |
-| C15 |  | 72.88 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 13; `ORC-SA3YOFDBLP` |  |
-| C15 |  | 75.52 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 6; `ORC-S3LMAFYINH` |  |
-| C36 |  | -28.55 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 29; `ORC-K6WKTCKBJH` |  |
-| C36 |  | -26.34 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 30; `ORC-W7H3PS4USN` |  |
-| C36 |  | -16.44 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 37; `ORC-LH6GEAY7JO` |  |
-| C36 |  | 14.61 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 34; `ORC-NLJJEVXLIR` |  |
-| C36 |  | 57.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 38; `ORC-ACZG5W4K5U` |  |
-| C36 |  | 93.32 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 31; `ORC-QQWPKDAMZE` |  |
-| τ1 |  | -10.87 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 57; `ORC-I6TRSID36B` |  |
-| τ1 |  | 6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 59; `ORC-EJIQR4G5XU` |  |
-| τ1 |  | 25.8 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 60; `ORC-U63OXKA4OI` |  |
-| τ1 |  | 33.47 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 54; `ORC-KUVBAZUQXQ` |  |
-| τ1 |  | 34.44 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 58; `ORC-EO2QKISNA3` |  |
-| τ2 |  | -27.73 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 14; `ORC-DMUKTIXXW4` |  |
-| τ2 |  | -25.57 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 15; `ORC-K6D3WGYRR5` |  |
-| τ2 |  | -17.69 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 25; `ORC-5DPCZVTMZJ` |  |
-| τ2 |  | -13.24 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 26; `ORC-KKPDGJSLJA` |  |
-| τ2 |  | 14.71 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 20; `ORC-G2RITPZ6TF` |  |
-| τ2 |  | 30.41 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 19; `ORC-TJO4J3GC5W` |  |
-| τ2 |  | 31.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 2, p. 3, row 21; `ORC-ZP76HLKASW` |  |
-| τ2 |  | 60.01 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 28; `ORC-V2BSZJCMVD` |  |
-| τ2 |  | 74.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 27; `ORC-VADH3RFI3W` |  |
-| τ2 |  | 88.94 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 16; `ORC-AHA7DBGSXY` |  |
+| C15 |  | -32.43 kJ/mol (basis unstated) | 1673 | DFT |  |  | [1] Lu 2017; _cites Fleming 1985_ | Table 2, p. 3, row 4; `ORC-3DLVARDRTQ.ed33a8` |  |
+| C15 |  | -30.6 kJ/mol (basis unstated) | 1673 | DFT |  |  | [1] Lu 2017; _cites Fleming 1985_ | Table 2, p. 3, row 3; `ORC-NYOMMDUL5P.19a5b3` |  |
+| C15 |  | -29.7 kJ/mol (basis unstated) | 1760 | DFT |  |  | [1] Lu 2017; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 2, p. 3, row 2; `ORC-TQK3ZXL2J6.6a25f4` |  |
+| C15 |  | -29.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 1; `ORC-EYF66W6W3K.b705ab` |  |
+| C15 |  | -27.02 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 5; `ORC-6YWD64FSKM.91ee7b` |  |
+| C15 |  | -16.47 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 12; `ORC-HJ4REPFLNI.56cb11` |  |
+| C15 |  | 30.07 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 9; `ORC-AMEBS7FB2Z.e5acfc` |  |
+| C15 |  | 72.88 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 13; `ORC-SA3YOFDBLP.f4107f` |  |
+| C15 |  | 75.52 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 6; `ORC-S3LMAFYINH.09604e` |  |
+| C36 |  | -28.55 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 29; `ORC-K6WKTCKBJH.3e7efe` |  |
+| C36 |  | -26.34 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 30; `ORC-W7H3PS4USN.74dddb` |  |
+| C36 |  | -16.44 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 37; `ORC-LH6GEAY7JO.b77e2e` |  |
+| C36 |  | 14.61 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 34; `ORC-NLJJEVXLIR.eed109` |  |
+| C36 |  | 57.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 38; `ORC-ACZG5W4K5U.089196` |  |
+| C36 |  | 93.32 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 31; `ORC-QQWPKDAMZE.c74949` |  |
+| τ1 |  | -10.87 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 57; `ORC-I6TRSID36B.3d859e` |  |
+| τ1 |  | 6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 59; `ORC-EJIQR4G5XU.1953e7` |  |
+| τ1 |  | 25.8 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 60; `ORC-U63OXKA4OI.027ac6` |  |
+| τ1 |  | 33.47 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 54; `ORC-KUVBAZUQXQ.7f8a58` |  |
+| τ1 |  | 34.44 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 58; `ORC-EO2QKISNA3.a4ff1f` |  |
+| τ2 |  | -27.73 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 14; `ORC-DMUKTIXXW4.0e4982` |  |
+| τ2 |  | -25.57 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 15; `ORC-K6D3WGYRR5.91933a` |  |
+| τ2 |  | -17.69 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 25; `ORC-5DPCZVTMZJ.9d4fe3` |  |
+| τ2 |  | -13.24 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 26; `ORC-KKPDGJSLJA.d12eb3` |  |
+| τ2 |  | 14.71 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 20; `ORC-G2RITPZ6TF.c35327` |  |
+| τ2 |  | 30.41 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 19; `ORC-TJO4J3GC5W.46ce13` |  |
+| τ2 |  | 31.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 2, p. 3, row 21; `ORC-ZP76HLKASW.43f374` |  |
+| τ2 |  | 60.01 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 28; `ORC-V2BSZJCMVD.85db67` |  |
+| τ2 |  | 74.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 27; `ORC-VADH3RFI3W.b010a7` |  |
+| τ2 |  | 88.94 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Lu 2017 | Table 2, p. 3, row 16; `ORC-AHA7DBGSXY.84d8df` |  |
 
 ## Other properties
 
@@ -107,47 +107,47 @@ Table: Crystal structure, Fe–Nb–Zr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 6.76 Å | 0 | C15; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 12; `ORC-3JOOBHHB5D` |  |
-| Lattice a; _printed: a_ | 7.02 Å | 0 | C15; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 1; `ORC-7PVQ7FKPOI` |  |
-| Lattice a; _printed: a_ | 7.91 Å | 0 | C15; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 6; `ORC-7UTZWLOOVF` |  |
-| Lattice a; _printed: a_ | 6.43 Å | 0 | C15; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 9; `ORC-BUBXY3LKN7` |  |
-| Lattice a; _printed: a_ | 7.38 Å | 0 | C15; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 13; `ORC-FTV2IV5LFQ` |  |
-| Lattice a; _printed: a_ | 7.05 Å | 0 | C15; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 5; `ORC-JKKQBFW6PY` |  |
-| Lattice a; _printed: a_ | 4.96 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 29; `ORC-6JV6SVCEFA.08b4bb` |  |
-| Lattice a; _printed: a_ | 4.77 Å | 0 | C36; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 37; `ORC-7JTQQA23HD.23c940` |  |
-| Lattice a; _printed: a_ | 4.99 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 30; `ORC-F4QACI2XVY.0af7a9` |  |
-| Lattice a; _printed: a_ | 4.66 Å | 0 | C36; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 34; `ORC-QJNEKRXF7P.293831` |  |
-| Lattice a; _printed: a_ | 5.75 Å | 0 | C36; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 31; `ORC-U2K2SP3AS4.084b30` |  |
-| Lattice a; _printed: a_ | 5.31 Å | 0 | C36; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 38; `ORC-XIWDAYK7VP.c400d9` |  |
-| Lattice a; _printed: a_ | 12.12 Å | 0 | τ1; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 57; `ORC-24Z6UOWMI6` |  |
-| Lattice a; _printed: a_ | 11.19 Å | 0 | τ1; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 60; `ORC-GGPWHUP3YF` |  |
-| Lattice a; _printed: a_ | 11.5 Å | 0 | τ1; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 59; `ORC-IJVB2TKB4T` |  |
-| Lattice a; _printed: a_ | 10.13 Å | 0 | τ1; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 54; `ORC-WAIP4NKNEQ` |  |
-| Lattice a; _printed: a_ | 11.62 Å | 0 | τ1; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 58; `ORC-ZS2A5FY24M` |  |
-| Lattice a; _printed: a_ | 5.34 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 27; `ORC-57IQNAQSEG.01d313` |  |
-| Lattice a; _printed: a_ | 4.8 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 26; `ORC-B7PRVRXM5Q.a5984d` |  |
-| Lattice a; _printed: a_ | 4.76 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 25; `ORC-D7Y7YFBNG5.2c3840` |  |
-| Lattice a; _printed: a_ | 5 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 15; `ORC-EOUP4KN6BX.f84bbe` |  |
-| Lattice a; _printed: a_ | 5.42 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 28; `ORC-GT6TC7KMA3.af0da8` |  |
-| Lattice a; _printed: a_ | 4.55 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 19; `ORC-OUT6CEN2PW.749a0d` |  |
-| Lattice a; _printed: a_ | 5.57 Å | 0 | τ2; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 16; `ORC-PQLLKITIYO.7b8a63` |  |
-| Lattice a; _printed: a_ | 4.68 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 20; `ORC-YLUDOVQFR6.a14c87` |  |
-| Lattice a; _printed: a_ | 4.97 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 14; `ORC-ZDLMM7NLN7.d3f1e7` |  |
-| Lattice c; _printed: c_ | 16.17 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 29; `ORC-6JV6SVCEFA.d80ab7` |  |
-| Lattice c; _printed: c_ | 15.57 Å | 0 | C36; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 37; `ORC-7JTQQA23HD.d74aca` |  |
-| Lattice c; _printed: c_ | 16.23 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 30; `ORC-F4QACI2XVY.6baa21` |  |
-| Lattice c; _printed: c_ | 15.17 Å | 0 | C36; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 34; `ORC-QJNEKRXF7P.13c4c1` |  |
-| Lattice c; _printed: c_ | 17.02 Å | 0 | C36; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 31; `ORC-U2K2SP3AS4.ce1c79` |  |
-| Lattice c; _printed: c_ | 17.15 Å | 0 | C36; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 38; `ORC-XIWDAYK7VP.200f5c` |  |
-| Lattice c; _printed: c_ | 8.21 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 27; `ORC-57IQNAQSEG.4c11dd` |  |
-| Lattice c; _printed: c_ | 7.89 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 26; `ORC-B7PRVRXM5Q.40250c` |  |
-| Lattice c; _printed: c_ | 7.83 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 25; `ORC-D7Y7YFBNG5.0daa6a` |  |
-| Lattice c; _printed: c_ | 8.12 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 15; `ORC-EOUP4KN6BX.b1deda` |  |
-| Lattice c; _printed: c_ | 8.59 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 28; `ORC-GT6TC7KMA3.63e29e` |  |
-| Lattice c; _printed: c_ | 7.34 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 19; `ORC-OUT6CEN2PW.b8012a` |  |
-| Lattice c; _printed: c_ | 8.72 Å | 0 | τ2; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 16; `ORC-PQLLKITIYO.988704` |  |
-| Lattice c; _printed: c_ | 7.62 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 20; `ORC-YLUDOVQFR6.c4b871` |  |
-| Lattice c; _printed: c_ | 8.1 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 14; `ORC-ZDLMM7NLN7.924b42` |  |
+| Lattice a; _printed: a_ | 6.76 Å | 0 | C15; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 12; `ORC-3JOOBHHB5D.1b95bb` |  |
+| Lattice a; _printed: a_ | 7.02 Å | 0 | C15; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 1; `ORC-7PVQ7FKPOI.1860e2` |  |
+| Lattice a; _printed: a_ | 7.91 Å | 0 | C15; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 6; `ORC-7UTZWLOOVF.192396` |  |
+| Lattice a; _printed: a_ | 6.43 Å | 0 | C15; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 9; `ORC-BUBXY3LKN7.f930f5` |  |
+| Lattice a; _printed: a_ | 7.38 Å | 0 | C15; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 13; `ORC-FTV2IV5LFQ.81ddaf` |  |
+| Lattice a; _printed: a_ | 7.05 Å | 0 | C15; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 5; `ORC-JKKQBFW6PY.10dadc` |  |
+| Lattice a; _printed: a_ | 4.96 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 29; `ORC-6JV6SVCEFA.0e8797` |  |
+| Lattice a; _printed: a_ | 4.77 Å | 0 | C36; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 37; `ORC-7JTQQA23HD.5cd154` |  |
+| Lattice a; _printed: a_ | 4.99 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 30; `ORC-F4QACI2XVY.6dfd38` |  |
+| Lattice a; _printed: a_ | 4.66 Å | 0 | C36; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 34; `ORC-QJNEKRXF7P.6bff15` |  |
+| Lattice a; _printed: a_ | 5.75 Å | 0 | C36; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 31; `ORC-U2K2SP3AS4.96ee5c` |  |
+| Lattice a; _printed: a_ | 5.31 Å | 0 | C36; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 38; `ORC-XIWDAYK7VP.8464a6` |  |
+| Lattice a; _printed: a_ | 12.12 Å | 0 | τ1; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 57; `ORC-24Z6UOWMI6.1c2da4` |  |
+| Lattice a; _printed: a_ | 11.19 Å | 0 | τ1; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 60; `ORC-GGPWHUP3YF.c97af4` |  |
+| Lattice a; _printed: a_ | 11.5 Å | 0 | τ1; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 59; `ORC-IJVB2TKB4T.3889cf` |  |
+| Lattice a; _printed: a_ | 10.13 Å | 0 | τ1; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 54; `ORC-WAIP4NKNEQ.114553` |  |
+| Lattice a; _printed: a_ | 11.62 Å | 0 | τ1; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 58; `ORC-ZS2A5FY24M.d3480c` |  |
+| Lattice a; _printed: a_ | 5.34 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 27; `ORC-57IQNAQSEG.e6c7e8` |  |
+| Lattice a; _printed: a_ | 4.8 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 26; `ORC-B7PRVRXM5Q.9a5b14` |  |
+| Lattice a; _printed: a_ | 4.76 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 25; `ORC-D7Y7YFBNG5.e92fcf` |  |
+| Lattice a; _printed: a_ | 5 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 15; `ORC-EOUP4KN6BX.4fd9d5` |  |
+| Lattice a; _printed: a_ | 5.42 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 28; `ORC-GT6TC7KMA3.e0f56a` |  |
+| Lattice a; _printed: a_ | 4.55 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 19; `ORC-OUT6CEN2PW.77cbb6` |  |
+| Lattice a; _printed: a_ | 5.57 Å | 0 | τ2; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 16; `ORC-PQLLKITIYO.b1b16a` |  |
+| Lattice a; _printed: a_ | 4.68 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 20; `ORC-YLUDOVQFR6.8bbe85` |  |
+| Lattice a; _printed: a_ | 4.97 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 14; `ORC-ZDLMM7NLN7.5fa1d0` |  |
+| Lattice c; _printed: c_ | 16.17 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 29; `ORC-6JV6SVCEFA.7d091f` |  |
+| Lattice c; _printed: c_ | 15.57 Å | 0 | C36; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 37; `ORC-7JTQQA23HD.2c4585` |  |
+| Lattice c; _printed: c_ | 16.23 Å | 0 | C36; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 30; `ORC-F4QACI2XVY.212a35` |  |
+| Lattice c; _printed: c_ | 15.17 Å | 0 | C36; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 34; `ORC-QJNEKRXF7P.0ffbd1` |  |
+| Lattice c; _printed: c_ | 17.02 Å | 0 | C36; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 31; `ORC-U2K2SP3AS4.493f92` |  |
+| Lattice c; _printed: c_ | 17.15 Å | 0 | C36; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 38; `ORC-XIWDAYK7VP.d2695f` |  |
+| Lattice c; _printed: c_ | 8.21 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 27; `ORC-57IQNAQSEG.a615de` |  |
+| Lattice c; _printed: c_ | 7.89 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 26; `ORC-B7PRVRXM5Q.35aa45` |  |
+| Lattice c; _printed: c_ | 7.83 Å | 0 | τ2; _alloy: Nb 0.333333, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 25; `ORC-D7Y7YFBNG5.ab0232` |  |
+| Lattice c; _printed: c_ | 8.12 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | model | [1] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 15; `ORC-EOUP4KN6BX.e67346` |  |
+| Lattice c; _printed: c_ | 8.59 Å | 0 | τ2; _alloy: Nb 0.666667, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 28; `ORC-GT6TC7KMA3.93ff84` |  |
+| Lattice c; _printed: c_ | 7.34 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 19; `ORC-OUT6CEN2PW.cc88dd` |  |
+| Lattice c; _printed: c_ | 8.72 Å | 0 | τ2; _alloy: Nb 0, Zr 0.666667_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 16; `ORC-PQLLKITIYO.ff32fb` |  |
+| Lattice c; _printed: c_ | 7.62 Å | 0 | τ2; _alloy: Nb 0, Zr 0_ | model | [1] Lu 2017; _cites Liu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.004) | Table 2, p. 3, row 20; `ORC-YLUDOVQFR6.735e0c` |  |
+| Lattice c; _printed: c_ | 8.1 Å | 0 | τ2; _alloy: Nb 0, Zr 0.333333_ | DFT | [1] Lu 2017 | Table 2, p. 3, row 14; `ORC-ZDLMM7NLN7.c21928` |  |
 
 ## Sources
 
@@ -157,8 +157,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -168,22 +168,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

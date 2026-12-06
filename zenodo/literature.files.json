@@ -1,8 +1,8 @@
 {
  "record": "literature",
  "title": "ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature",
- "version": "2026.10",
- "bundle": "orchid-literature-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-literature-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -25,12 +25,12 @@
   "literature/kim2017_crosscheck.*"
  ],
  "n_files": 1518,
- "total_bytes": 331129813,
+ "total_bytes": 331132170,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -49,8 +49,8 @@
   },
   {
    "path": "DATASET_CARD.md",
-   "bytes": 61994,
-   "sha256": "854e0fdb5c03d120b4faa4212a6e3ac9ac992f9c43215f869b73443d0029017b"
+   "bytes": 62541,
+   "sha256": "f2496895dcac8e19343628323624d76de31bc3113f4647a5109872f9a884140b"
   },
   {
    "path": "LICENSE",
@@ -69,8 +69,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "literature/BORIDE_EVIDENCE_REVIEW.json",
@@ -7614,8 +7614,8 @@
   },
   {
    "path": "zenodo/literature.metadata.json",
-   "bytes": 14939,
-   "sha256": "61e4c6304d00455da23a961c0afeb5516f85edbbd21a2a5555daaf50913f99f9"
+   "bytes": 15794,
+   "sha256": "c56051351dda8d145ff032d380bb7f226e64f4c5ce6d31cdd690189567919c4a"
   }
  ]
 }

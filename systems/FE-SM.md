@@ -99,19 +99,19 @@ Table: Heat capacity / entropy / enthalpy, Fe–Sm system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy | 35.18 J/mol (basis unstated)/K | 298.15 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 2; `ORC-FXHWIDG7TI` |  |
-| Heat capacity | 29.1 J/mol (basis unstated)/K | 272 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 3; `ORC-ALPGZWBJPJ` |  |
-| Heat capacity | 25.95 J/mol (basis unstated)/K | 272 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 4; `ORC-CGT62BX4ZY` |  |
-| Heat capacity | 29.4 J/mol (basis unstated)/K | 277 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 5; `ORC-CLWO7ZAO7S` |  |
-| Heat capacity | 26.42 J/mol (basis unstated)/K | 277 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 6; `ORC-WZRQBKTDPE` |  |
-| Heat capacity | 29.7 J/mol (basis unstated)/K | 282 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 7; `ORC-KUU2QEBTNX` |  |
-| Heat capacity | 26.92 J/mol (basis unstated)/K | 282 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 8; `ORC-PBEQCJZAXI` |  |
-| Heat capacity | 27.45 J/mol (basis unstated)/K | 287 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 10; `ORC-2U2T5NHXRR` |  |
-| Heat capacity | 29.9 J/mol (basis unstated)/K | 287 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 9; `ORC-EGGEEUNTET` |  |
-| Heat capacity | 30.2 J/mol (basis unstated)/K | 293 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 11; `ORC-GOHVDTA7MM` |  |
-| Heat capacity | 28 J/mol (basis unstated)/K | 293 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 12; `ORC-RYRZ47WABJ` |  |
-| Heat capacity | 28.57 J/mol (basis unstated)/K | 298.15 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 14; `ORC-K7AIQPIDYC` |  |
-| Heat capacity | 30.3 J/mol (basis unstated)/K | 298.15 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 13; `ORC-PNXCW2GM5S` |  |
+| Entropy | 35.18 J/mol (basis unstated)/K | 298.15 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 2; `ORC-FXHWIDG7TI.1fb847` |  |
+| Heat capacity | 29.1 J/mol (basis unstated)/K | 272 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 3; `ORC-ALPGZWBJPJ.f93085` |  |
+| Heat capacity | 25.95 J/mol (basis unstated)/K | 272 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 4; `ORC-CGT62BX4ZY.13e8c7` |  |
+| Heat capacity | 29.4 J/mol (basis unstated)/K | 277 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 5; `ORC-CLWO7ZAO7S.0509d0` |  |
+| Heat capacity | 26.42 J/mol (basis unstated)/K | 277 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 6; `ORC-WZRQBKTDPE.2fab1f` |  |
+| Heat capacity | 29.7 J/mol (basis unstated)/K | 282 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 7; `ORC-KUU2QEBTNX.0e7d55` |  |
+| Heat capacity | 26.92 J/mol (basis unstated)/K | 282 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 8; `ORC-PBEQCJZAXI.0d5a3a` |  |
+| Heat capacity | 27.45 J/mol (basis unstated)/K | 287 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 10; `ORC-2U2T5NHXRR.20462e` |  |
+| Heat capacity | 29.9 J/mol (basis unstated)/K | 287 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 9; `ORC-EGGEEUNTET.5149f3` |  |
+| Heat capacity | 30.2 J/mol (basis unstated)/K | 293 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 11; `ORC-GOHVDTA7MM.f3500a` |  |
+| Heat capacity | 28 J/mol (basis unstated)/K | 293 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 12; `ORC-RYRZ47WABJ.7c1f98` |  |
+| Heat capacity | 28.57 J/mol (basis unstated)/K | 298.15 | Fe17Sm2; _alloy: Sm 0.105263_ | model | [1] Zinkevich 2002 | Table 7, p. 13, row 14; `ORC-K7AIQPIDYC.edb4a5` |  |
+| Heat capacity | 30.3 J/mol (basis unstated)/K | 298.15 | Fe17Sm2; _alloy: Sm 0.105263_ | experimental | [1] Zinkevich 2002 | Table 7, p. 13, row 13; `ORC-PNXCW2GM5S.c52114` |  |
 
 ## Sources
 
@@ -121,10 +121,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -134,42 +134,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

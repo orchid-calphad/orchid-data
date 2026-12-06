@@ -71,25 +71,25 @@ Table: Enthalpies of formation, Te–Tl system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.99 kJ/mol-atom | 298.15 | model | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 2; `ORC-6WGO7OFOGJ` |  |
-| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.99 kJ/mol-atom | 298.15 | experimental | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [1] Oh 1993; _cites ref. 26_ | Table 3, p. 6, row 1; `ORC-HPF2C7PFZM.5f003e` |  |
-| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.982 kJ/mol-atom | 298.15 | model | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [2] Gierlotka 2010 | Table IV, p. 5, row 1; `ORC-K3H3UH2KK5` |  |
-| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.91 kJ/mol-atom | 298.15 | model | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [1] Oh 1993 | Table 3, p. 6, row 3; `ORC-FSP75VD3H4.6cc764` |  |
-| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.57 kJ/mol-atom | 298.15 | experimental | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [1] Oh 1993; _cites ref. 27_ | Table 3, p. 6, row 2; `ORC-KOZWZVEI53.c6e908` |  |
-| Te3Tl5 | [Tl5Te3](https://data.orchid-project.org/compounds/Tl5Te3.html) | -27.157 kJ/mol-atom | 298.15 | model | -42.288 (mp-aaaaaags) | -26.55 (oqmd-2028809) | [2] Gierlotka 2010 | Table IV, p. 5, row 5; `ORC-UGTBOQK7QE` |  |
-| Te3Tl5 | [Tl5Te3](https://data.orchid-project.org/compounds/Tl5Te3.html) | -27.06 kJ/mol-atom | 298.15 | model | -42.288 (mp-aaaaaags) | -26.55 (oqmd-2028809) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 7; `ORC-CLB66PCJZU` |  |
-| Te3Tl5 | [Tl5Te3](https://data.orchid-project.org/compounds/Tl5Te3.html) | -19.53 kJ/mol-atom | 298.15 | model | -42.288 (mp-aaaaaags) | -26.55 (oqmd-2028809) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 6; `ORC-75GA32FHKP` |  |
-| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -22.53 kJ/mol-atom | 298.15 | model | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [1] Oh 1993 | Table 3, p. 6, row 6; `ORC-LYBAGZYJQA.face3e` |  |
-| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.92 kJ/mol-atom | 298.15 | experimental | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [1] Oh 1993; _cites ref. 26_ | Table 3, p. 6, row 4; `ORC-MEYGLBV6G2.c933aa` |  |
-| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.76 kJ/mol-atom | 298.15 | experimental | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [1] Oh 1993; _cites ref. 27_ | Table 3, p. 6, row 5; `ORC-CYNYBUMDH2.8b7ddf` |  |
-| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.76 kJ/mol-atom | 298.15 | model | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 4; `ORC-SPMZG2RBA5` |  |
-| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.44 kJ/mol-atom | 298.15 | model | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [2] Gierlotka 2010 | Table IV, p. 5, row 3; `ORC-5NSO5EFXVL` |  |
-| γ |  | -27.06 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 27_ | Table 3, p. 6, row 10; `ORC-5O7UUJZGGP.b33b77` |  |
-| γ |  | -26.78 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 26_ | Table 3, p. 6, row 9; `ORC-YRADTFIID6.479ebc` |  |
-| γ |  | -26.17 kJ/mol-atom | 298.15 | model |  |  | [1] Oh 1993 | Table 3, p. 6, row 12; `ORC-E7XW5WJGMD.892a10` |  |
-| γ |  | -24.13 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 20_ | Table 3, p. 6, row 11; `ORC-VSFWM2HWE6.2d488d` |  |
-| γ |  | -21.62 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 17_ | Table 3, p. 6, row 8; `ORC-XX3OQZSEY7.bdc5ae` |  |
-| γ |  | -19.53 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 25_ | Table 3, p. 6, row 7; `ORC-3IPLPWTUAW.d41d56` |  |
+| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.99 kJ/mol-atom | 298.15 | model | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 2; `ORC-6WGO7OFOGJ.1ea396` |  |
+| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.99 kJ/mol-atom | 298.15 | experimental | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [1] Oh 1993; _cites ref. 26_ | Table 3, p. 6, row 1; `ORC-HPF2C7PFZM.956d3d` |  |
+| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.982 kJ/mol-atom | 298.15 | model | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [2] Gierlotka 2010 | Table IV, p. 5, row 1; `ORC-K3H3UH2KK5.25d926` |  |
+| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.91 kJ/mol-atom | 298.15 | model | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [1] Oh 1993 | Table 3, p. 6, row 3; `ORC-FSP75VD3H4.4b195d` |  |
+| Te3Tl2 | [Tl2Te3](https://data.orchid-project.org/compounds/Tl2Te3.html) | -17.57 kJ/mol-atom | 298.15 | experimental | -43.202 (mp-aaaabryt) | -18.351 (oqmd-25268) | [1] Oh 1993; _cites ref. 27_ | Table 3, p. 6, row 2; `ORC-KOZWZVEI53.ccfab8` |  |
+| Te3Tl5 | [Tl5Te3](https://data.orchid-project.org/compounds/Tl5Te3.html) | -27.157 kJ/mol-atom | 298.15 | model | -42.288 (mp-aaaaaags) | -26.55 (oqmd-2028809) | [2] Gierlotka 2010 | Table IV, p. 5, row 5; `ORC-UGTBOQK7QE.0746c2` |  |
+| Te3Tl5 | [Tl5Te3](https://data.orchid-project.org/compounds/Tl5Te3.html) | -27.06 kJ/mol-atom | 298.15 | model | -42.288 (mp-aaaaaags) | -26.55 (oqmd-2028809) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 7; `ORC-CLB66PCJZU.b44d29` |  |
+| Te3Tl5 | [Tl5Te3](https://data.orchid-project.org/compounds/Tl5Te3.html) | -19.53 kJ/mol-atom | 298.15 | model | -42.288 (mp-aaaaaags) | -26.55 (oqmd-2028809) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 6; `ORC-75GA32FHKP.a2efa4` |  |
+| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -22.53 kJ/mol-atom | 298.15 | model | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [1] Oh 1993 | Table 3, p. 6, row 6; `ORC-LYBAGZYJQA.113fb0` |  |
+| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.92 kJ/mol-atom | 298.15 | experimental | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [1] Oh 1993; _cites ref. 26_ | Table 3, p. 6, row 4; `ORC-MEYGLBV6G2.6df6d0` |  |
+| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.76 kJ/mol-atom | 298.15 | experimental | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [1] Oh 1993; _cites ref. 27_ | Table 3, p. 6, row 5; `ORC-CYNYBUMDH2.c006ac` |  |
+| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.76 kJ/mol-atom | 298.15 | model | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [2] Gierlotka 2010; _cites Landolt-Bornstein 2009_ | Table IV, p. 5, row 4; `ORC-SPMZG2RBA5.5d4cf5` |  |
+| TeTl | [TlTe](https://data.orchid-project.org/compounds/TlTe.html) | -21.44 kJ/mol-atom | 298.15 | model | -45.734 (mp-aaaaadau) | -22.93 (oqmd-647722) | [2] Gierlotka 2010 | Table IV, p. 5, row 3; `ORC-5NSO5EFXVL.d50d5b` |  |
+| γ |  | -27.06 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 27_ | Table 3, p. 6, row 10; `ORC-5O7UUJZGGP.1dcb1a` |  |
+| γ |  | -26.78 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 26_ | Table 3, p. 6, row 9; `ORC-YRADTFIID6.8b870f` |  |
+| γ |  | -26.17 kJ/mol-atom | 298.15 | model |  |  | [1] Oh 1993 | Table 3, p. 6, row 12; `ORC-E7XW5WJGMD.9cdc04` |  |
+| γ |  | -24.13 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 20_ | Table 3, p. 6, row 11; `ORC-VSFWM2HWE6.6fc58c` |  |
+| γ |  | -21.62 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 17_ | Table 3, p. 6, row 8; `ORC-XX3OQZSEY7.564533` |  |
+| γ |  | -19.53 kJ/mol-atom | 298.15 | experimental |  |  | [1] Oh 1993; _cites ref. 25_ | Table 3, p. 6, row 7; `ORC-3IPLPWTUAW.047f0d` |  |
 
 ## Other properties
 
@@ -109,9 +109,9 @@ Table: Formation, Te–Tl system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfusS_ | 12.3 J/mol-atom/K |  | γ | unspecified | [1] Oh 1993; _cites ref. 28_ | Table 3, p. 6, row 14; `ORC-XWZHDUVAST.ddd747` |  |
-| Entropy of formation; _printed: ΔfusS_ | 10.8 J/mol-atom/K |  | γ | unspecified | [1] Oh 1993; _cites ref. 24_ | Table 3, p. 6, row 13; `ORC-Z7LKGP6XVO.d9fb13` |  |
-| Entropy of formation; _printed: ΔfusS_ | 12.8 J/mol-atom/K | 298.15 | γ | model | [1] Oh 1993 | Table 3, p. 6, row 12; `ORC-E7XW5WJGMD.4c8ddb` |  |
+| Entropy of formation; _printed: ΔfusS_ | 12.3 J/mol-atom/K |  | γ | unspecified | [1] Oh 1993; _cites ref. 28_ | Table 3, p. 6, row 14; `ORC-XWZHDUVAST.a1b6ed` |  |
+| Entropy of formation; _printed: ΔfusS_ | 10.8 J/mol-atom/K |  | γ | unspecified | [1] Oh 1993; _cites ref. 24_ | Table 3, p. 6, row 13; `ORC-Z7LKGP6XVO.78035e` |  |
+| Entropy of formation; _printed: ΔfusS_ | 12.8 J/mol-atom/K | 298.15 | γ | model | [1] Oh 1993 | Table 3, p. 6, row 12; `ORC-E7XW5WJGMD.33c457` |  |
 
 ### Other property (3)
 
@@ -119,9 +119,9 @@ Table: Other property, Te–Tl system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Transition enthalpy; _printed: ΔfusH_ | 8670 J/g-atom |  | γ | unspecified | [1] Oh 1993; _cites ref. 28_ | Table 3, p. 6, row 14; `ORC-XWZHDUVAST.732fc8` |  |
-| Transition enthalpy; _printed: ΔfusH_ | 7810 J/g-atom |  | γ | unspecified | [1] Oh 1993; _cites ref. 24_ | Table 3, p. 6, row 13; `ORC-Z7LKGP6XVO.06945d` |  |
-| Transition enthalpy; _printed: ΔfusH_ | 9241 J/g-atom | 298.15 | γ | model | [1] Oh 1993 | Table 3, p. 6, row 12; `ORC-E7XW5WJGMD.9b7792` |  |
+| Transition enthalpy; _printed: ΔfusH_ | 8670 J/g-atom |  | γ | unspecified | [1] Oh 1993; _cites ref. 28_ | Table 3, p. 6, row 14; `ORC-XWZHDUVAST.a30f6c` |  |
+| Transition enthalpy; _printed: ΔfusH_ | 7810 J/g-atom |  | γ | unspecified | [1] Oh 1993; _cites ref. 24_ | Table 3, p. 6, row 13; `ORC-Z7LKGP6XVO.57d8cb` |  |
+| Transition enthalpy; _printed: ΔfusH_ | 9241 J/g-atom | 298.15 | γ | model | [1] Oh 1993 | Table 3, p. 6, row 12; `ORC-E7XW5WJGMD.9d639c` |  |
 
 ## Sources
 
@@ -132,9 +132,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -144,32 +144,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

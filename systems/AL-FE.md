@@ -88,13 +88,17 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlFe-09Sun-no-option-F.tdb | 1245.18 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49251) + B2_BCC (x(Fe) 0.49435) |
 | AlFe-09Sun-no-option-F.tdb | 927.06 | FCC_A1 (x(Fe) 2.200e-4) + LIQUID (x(Fe) 0.00889) + AL13FE4 (x(Fe) 0.23763) |
 | AlFe-09Sun-no-option-F.tdb | 927.06 | FCC_4SL (x(Fe) 2.200e-4) + LIQUID (x(Fe) 0.00889) + AL13FE4 (x(Fe) 0.23763) |
-| AlFe-09Sun.tdb | 1490.77 | LIQUID (x(Fe) 0.39166) + AL8FE5_D82 (x(Fe) 0.41608) + B2_BCC (x(Fe) 0.48525) |
+| AlFe-09Sun.tdb | 1490.79 | LIQUID (x(Fe) 0.39172) + AL8FE5_D82 (x(Fe) 0.41611) + B2_BCC (x(Fe) 0.48523) |
+| AlFe-09Sun.tdb | 1490.79 | LIQUID (x(Fe) 0.39172) + AL8FE5_D82 (x(Fe) 0.41611) + B2_BCC (x(Fe) 0.48523) |
 | AlFe-09Sun.tdb | 1427.03 | AL5FE2 (x(Fe) 0.28571) + LIQUID (x(Fe) 0.31524) + AL8FE5_D82 (x(Fe) 0.375) |
+| AlFe-09Sun.tdb | 1427.03 | AL5FE2 (x(Fe) 0.28571) + LIQUID (x(Fe) 0.31521) + AL8FE5_D82 (x(Fe) 0.37498) |
 | AlFe-09Sun.tdb | 1426.29 | AL5FE2 (x(Fe) 0.28571) + AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.37524) |
 | AlFe-09Sun.tdb | 1423.96 | LIQUID (x(Fe) 0.24752) + AL13FE4 (x(Fe) 0.24779) + AL5FE2 (x(Fe) 0.28571) |
 | AlFe-09Sun.tdb | 1423.96 | LIQUID (x(Fe) 0.24755) + AL13FE4 (x(Fe) 0.24779) + AL5FE2 (x(Fe) 0.28571) |
-| AlFe-09Sun.tdb | 1381.46 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39765) + B2_BCC (x(Fe) 0.4709) |
-| AlFe-09Sun.tdb | 1245.11 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49252) + B2_BCC (x(Fe) 0.49435) |
+| AlFe-09Sun.tdb | 1381.42 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39766) + B2_BCC (x(Fe) 0.47086) |
+| AlFe-09Sun.tdb | 1381.42 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39764) + B2_BCC (x(Fe) 0.47084) |
+| AlFe-09Sun.tdb | 1248.54 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49211) + B2_BCC (x(Fe) 0.49382) |
+| AlFe-09Sun.tdb | 1245.24 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49242) + B2_BCC (x(Fe) 0.49424) |
 | AlFe-09Sun.tdb | 927.06 | FCC_4SL (x(Fe) 2.200e-4) + LIQUID (x(Fe) 0.00889) + AL13FE4 (x(Fe) 0.23763) |
 | AlFe-15Mie.tdb | 1501.79 | LIQUID (x(Fe) 0.39918) + AL5FE4 (x(Fe) 0.43179) + BCC_A2 (x(Fe) 0.47907) |
 | AlFe-15Mie.tdb | 1430.68 | LIQUID (x(Fe) 0.31145) + AL2FE (x(Fe) 0.33333) + AL5FE4 (x(Fe) 0.3723) |
@@ -104,8 +108,10 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlFe-15Mie.tdb | 1363.99 | AL2FE (x(Fe) 0.33333) + AL5FE4 (x(Fe) 0.4102) + BCC_A2 (x(Fe) 0.44948) |
 | AlFe-15Mie.tdb | 929.36 | FCC_A1 (x(Fe) 2.500e-4) + LIQUID (x(Fe) 0.0061) + AL13FE4 (x(Fe) 0.248) |
 | AlFe-15Mie.tdb | 929.36 | FCC_A1 (x(Fe) 2.500e-4) + LIQUID (x(Fe) 0.00601) + AL13FE4 (x(Fe) 0.248) |
-| AlFe-17Zhe.tdb | 1667.47 | FCC_4SL (x(Fe) 1) + B2_BCC (x(Fe) 1) + BCC_A2 (x(Fe) 1) |
-| AlFe-17Zhe.tdb | 1540.46 | LIQUID (x(Fe) 0.43423) + BCC_4SL (x(Fe) 0.51065) + B2_BCC (x(Fe) 0.51155) |
+| AlFe-17Zhe.tdb | 1667.47 | BCC_4SL (x(Fe) 1) + B2_BCC (x(Fe) 1) + FCC_4SL (x(Fe) 1) |
+| AlFe-17Zhe.tdb | 1542.64 | LIQUID (x(Fe) 0.43631) + BCC_4SL (x(Fe) 0.51208) + B2_BCC (x(Fe) 0.51293) |
+| AlFe-17Zhe.tdb | 1540.3 | LIQUID (x(Fe) 0.43415) + BCC_4SL (x(Fe) 0.51052) + B2_BCC (x(Fe) 0.51142) |
+| AlFe-17Zhe.tdb | 1506.12 | LIQUID (x(Fe) 0.40375) + AL8FE5_D82 (x(Fe) 0.42271) + BCC_4SL (x(Fe) 0.49066) |
 | AlFe-17Zhe.tdb | 1506.1 | LIQUID (x(Fe) 0.40369) + AL8FE5_D82 (x(Fe) 0.42267) + BCC_4SL (x(Fe) 0.49069) |
 | AlFe-17Zhe.tdb | 1428.81 | AL5FE2 (x(Fe) 0.28571) + LIQUID (x(Fe) 0.30203) + AL8FE5_D82 (x(Fe) 0.36266) |
 | AlFe-17Zhe.tdb | 1428.81 | AL5FE2 (x(Fe) 0.28571) + LIQUID (x(Fe) 0.30183) + AL8FE5_D82 (x(Fe) 0.36256) |
@@ -115,7 +121,7 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlFe-17Zhe.tdb | 1416.9 | AL5FE2 (x(Fe) 0.28571) + AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.36721) |
 | AlFe-17Zhe.tdb | 1416.9 | AL5FE2 (x(Fe) 0.28571) + AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.36753) |
 | AlFe-17Zhe.tdb | 1370.24 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39569) + BCC_4SL (x(Fe) 0.47196) |
-| AlFe-17Zhe.tdb | 1184.81 | FCC_4SL (x(Fe) 1) + B2_BCC (x(Fe) 1) + BCC_4SL (x(Fe) 1) |
+| AlFe-17Zhe.tdb | 1370.2 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39571) + BCC_4SL (x(Fe) 0.47192) |
 | AlFe-17Zhe.tdb | 926.44 | FCC_4SL (x(Fe) 2.800e-4) + LIQUID (x(Fe) 0.00968) + AL13FE4 (x(Fe) 0.23763) |
 | AlFe-18Zie.tdb | 1667.47 | FCC_A1 (x(Fe) 1) + B2_BCC (x(Fe) 1) + BCC_A2 (x(Fe) 1) |
 | AlFe-18Zie.tdb | 1503.8 | LIQUID (x(Fe) 0.4177) + AL8FE5_D82 (x(Fe) 0.44414) + B2_BCC (x(Fe) 0.48874) |
@@ -123,39 +129,42 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlFe-18Zie.tdb | 1429.18 | AL5FE2 (x(Fe) 0.29435) + LIQUID (x(Fe) 0.31763) + AL8FE5_D82 (x(Fe) 0.34907) |
 | AlFe-18Zie.tdb | 1422.56 | AL13FE4 (x(Fe) 0.24837) + LIQUID (x(Fe) 0.24961) + AL5FE2 (x(Fe) 0.28831) |
 | AlFe-18Zie.tdb | 1418.59 | AL5FE2 (x(Fe) 0.29496) + AL2FE (x(Fe) 0.32943) + AL8FE5_D82 (x(Fe) 0.35532) |
-| AlFe-18Zie.tdb | 1372.95 | AL2FE (x(Fe) 0.34361) + AL8FE5_D82 (x(Fe) 0.39171) + B2_BCC (x(Fe) 0.45451) |
-| AlFe-18Zie.tdb | 1372.95 | AL2FE (x(Fe) 0.34361) + AL8FE5_D82 (x(Fe) 0.39171) + B2_BCC (x(Fe) 0.45451) |
+| AlFe-18Zie.tdb | 1372.98 | AL2FE (x(Fe) 0.3436) + AL8FE5_D82 (x(Fe) 0.39169) + B2_BCC (x(Fe) 0.45441) |
+| AlFe-18Zie.tdb | 1372.98 | AL2FE (x(Fe) 0.3436) + AL8FE5_D82 (x(Fe) 0.39169) + B2_BCC (x(Fe) 0.45441) |
 | AlFe-18Zie.tdb | 1184.81 | FCC_A1 (x(Fe) 1) + B2_BCC (x(Fe) 1) + BCC_A2 (x(Fe) 1) |
+| AlFe-18Zie.tdb | 963.96 | AL2FE (x(Fe) 0.35812) + B2_BCC#2 (x(Fe) 0.49584) + B2_BCC (x(Fe) 0.49604) |
 | AlFe-18Zie.tdb | 922.63 | FCC_A1 (x(Fe) 6.000e-4) + LIQUID (x(Fe) 0.01492) + AL13FE4 (x(Fe) 0.23649) |
 | AlFe-18Zie.tdb | 342.45 | AL5FE2 (x(Fe) 0.29978) + AL2FE (x(Fe) 0.34275) + B2_BCC (x(Fe) 0.49951) |
-| AlFe-18Zie.tdb | 342.45 | AL5FE2 (x(Fe) 0.29978) + AL2FE (x(Fe) 0.34275) + B2_BCC (x(Fe) 0.49951) |
+| AlFe-18Zie.tdb | 306.36 | AL5FE2 (x(Fe) 0.30062) + AL2FE (x(Fe) 0.34471) + B2_BCC (x(Fe) 0.46122) |
 | AlFe-19Ran.tdb | 1504.76 | LIQUID (x(Fe) 0.41138) + AL8FE5_D82 (x(Fe) 0.42858) + B2_BCC (x(Fe) 0.49968) |
 | AlFe-19Ran.tdb | 1429.3 | AL5FE2 (x(Fe) 0.30399) + LIQUID (x(Fe) 0.3069) + AL8FE5_D82 (x(Fe) 0.36227) |
 | AlFe-19Ran.tdb | 1423.72 | LIQUID (x(Fe) 0.25704) + AL13FE4 (x(Fe) 0.26518) + AL5FE2 (x(Fe) 0.28216) |
 | AlFe-19Ran.tdb | 1420 | AL5FE2 (x(Fe) 0.3076) + AL2FE (x(Fe) 0.34065) + AL8FE5_D82 (x(Fe) 0.36784) |
 | AlFe-19Ran.tdb | 1367.89 | AL2FE (x(Fe) 0.35292) + AL8FE5_D82 (x(Fe) 0.40728) + B2_BCC (x(Fe) 0.48118) |
 | AlFe-19Ran.tdb | 925.98 | FCC_A1 (x(Fe) 2.300e-4) + LIQUID (x(Fe) 0.01004) + AL13FE4 (x(Fe) 0.23435) |
-| AlFe-21Mur.tdb | 1490.77 | LIQUID (x(Fe) 0.39167) + AL8FE5_D82 (x(Fe) 0.41608) + B2_BCC (x(Fe) 0.48525) |
+| AlFe-21Mur.tdb | 1589.11 | LIQUID (x(Fe) 0.49) + BCC_4SL (x(Fe) 0.55425) + B2_BCC (x(Fe) 0.55435) |
+| AlFe-21Mur.tdb | 1490.8 | LIQUID (x(Fe) 0.39172) + AL8FE5_D82 (x(Fe) 0.41611) + B2_BCC (x(Fe) 0.48523) |
+| AlFe-21Mur.tdb | 1490.8 | LIQUID (x(Fe) 0.39172) + AL8FE5_D82 (x(Fe) 0.41611) + B2_BCC (x(Fe) 0.48523) |
 | AlFe-21Mur.tdb | 1427.03 | AL5FE2 (x(Fe) 0.28571) + LIQUID (x(Fe) 0.31524) + AL8FE5_D82 (x(Fe) 0.375) |
+| AlFe-21Mur.tdb | 1427.03 | AL5FE2 (x(Fe) 0.28571) + LIQUID (x(Fe) 0.31521) + AL8FE5_D82 (x(Fe) 0.37498) |
 | AlFe-21Mur.tdb | 1426.29 | AL5FE2 (x(Fe) 0.28571) + AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.37524) |
 | AlFe-21Mur.tdb | 1423.96 | LIQUID (x(Fe) 0.24752) + AL13FE4 (x(Fe) 0.24779) + AL5FE2 (x(Fe) 0.28571) |
 | AlFe-21Mur.tdb | 1423.96 | LIQUID (x(Fe) 0.24755) + AL13FE4 (x(Fe) 0.24779) + AL5FE2 (x(Fe) 0.28571) |
-| AlFe-21Mur.tdb | 1381.45 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39765) + B2_BCC (x(Fe) 0.47089) |
-| AlFe-21Mur.tdb | 1245.12 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49251) + B2_BCC (x(Fe) 0.49435) |
-| AlFe-21Mur.tdb | 927.06 | FCC_A1 (x(Fe) 2.200e-4) + LIQUID (x(Fe) 0.00889) + AL13FE4 (x(Fe) 0.23763) |
+| AlFe-21Mur.tdb | 1381.42 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39766) + B2_BCC (x(Fe) 0.47086) |
+| AlFe-21Mur.tdb | 1381.42 | AL2FE (x(Fe) 0.33333) + AL8FE5_D82 (x(Fe) 0.39764) + B2_BCC (x(Fe) 0.47084) |
+| AlFe-21Mur.tdb | 1248.26 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49214) + B2_BCC (x(Fe) 0.49385) |
+| AlFe-21Mur.tdb | 1245.26 | AL2FE (x(Fe) 0.33333) + BCC_4SL (x(Fe) 0.49241) + B2_BCC (x(Fe) 0.49424) |
 | AlFe-21Mur.tdb | 927.06 | FCC_4SL (x(Fe) 2.200e-4) + LIQUID (x(Fe) 0.00889) + AL13FE4 (x(Fe) 0.23763) |
 | AlFe-23Ila.tdb | 1667.47 | FCC_A1 (x(Fe) 1) + B2_BCC (x(Fe) 1) + BCC_A2 (x(Fe) 1) |
-| AlFe-23Ila.tdb | 1504.46 | LIQUID (x(Fe) 0.4188) + AL8FE5_D82 (x(Fe) 0.43409) + B2_BCC (x(Fe) 0.48972) |
 | AlFe-23Ila.tdb | 1504.46 | LIQUID (x(Fe) 0.4188) + AL8FE5_D82 (x(Fe) 0.43409) + B2_BCC (x(Fe) 0.48972) |
 | AlFe-23Ila.tdb | 1429.24 | AL5FE2 (x(Fe) 0.30864) + LIQUID (x(Fe) 0.32965) + AL8FE5_D82 (x(Fe) 0.36579) |
 | AlFe-23Ila.tdb | 1426.68 | LIQUID (x(Fe) 0.25299) + AL13FE4 (x(Fe) 0.25531) + AL5FE2 (x(Fe) 0.28266) |
 | AlFe-23Ila.tdb | 1418.55 | AL5FE2 (x(Fe) 0.31223) + AL2FE (x(Fe) 0.33383) + AL8FE5_D82 (x(Fe) 0.3768) |
-| AlFe-23Ila.tdb | 1372.73 | AL2FE (x(Fe) 0.34416) + AL8FE5_D82 (x(Fe) 0.41076) + B2_BCC (x(Fe) 0.45615) |
-| AlFe-23Ila.tdb | 1372.73 | AL2FE (x(Fe) 0.34416) + AL8FE5_D82 (x(Fe) 0.41076) + B2_BCC (x(Fe) 0.45615) |
+| AlFe-23Ila.tdb | 1372.77 | AL2FE (x(Fe) 0.34415) + AL8FE5_D82 (x(Fe) 0.41074) + B2_BCC (x(Fe) 0.45605) |
 | AlFe-23Ila.tdb | 1184.81 | FCC_A1 (x(Fe) 1) + B2_BCC (x(Fe) 1) + BCC_A2 (x(Fe) 1) |
+| AlFe-23Ila.tdb | 1000.84 | AL2FE (x(Fe) 0.35835) + B2_BCC#2 (x(Fe) 0.49756) + B2_BCC (x(Fe) 0.4977) |
 | AlFe-23Ila.tdb | 922.85 | FCC_A1 (x(Fe) 5.200e-4) + LIQUID (x(Fe) 0.0146) + AL13FE4 (x(Fe) 0.23714) |
 | AlFe-23Ila.tdb | 358.1 | AL13FE4 (x(Fe) 0.24372) + AL5FE2 (x(Fe) 0.27318) + AL2FE (x(Fe) 0.34008) |
-| AlFe-23Ila.tdb | 318.72 | AL13FE4 (x(Fe) 0.24481) + AL2FE (x(Fe) 0.34563) + B2_BCC (x(Fe) 0.49988) |
 | AlFe-23Ila.tdb | 318.72 | AL13FE4 (x(Fe) 0.24481) + AL2FE (x(Fe) 0.34563) + B2_BCC (x(Fe) 0.49988) |
 | AlFe-93Sei-LB.tdb | 1495.51 | LIQUID (x(Fe) 0.40602) + AL5FE4 (x(Fe) 0.42566) + B2_BCC (x(Fe) 0.4839) |
 | AlFe-93Sei-LB.tdb | 1495.51 | LIQUID (x(Fe) 0.40602) + AL5FE4 (x(Fe) 0.42566) + B2_BCC (x(Fe) 0.4839) |
@@ -344,37 +353,37 @@ Table: Enthalpies of formation, Al–Fe system (31)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe3Al |  | -19.4 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites OQMD_ | Table 3, p. 3, row 5; `ORC-7QQKA7EOC5` |  |
-| Fe3Al |  | -19.21 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 7; `ORC-SYS3MN5SZC` |  |
-| Fe3Al |  | -19.11 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 6; `ORC-J4TDABFUUL` |  |
-| Fe3Al |  | -18.73 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 4; `ORC-NQRQLJPSFJ` |  |
-| Fe3Al A15 |  | -14.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 3; `ORC-IO4D7RD3W3.75b2df` |  |
-| Fe3Al A2 |  | -14.69 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 2; `ORC-CJODILRPFH.e4aed4` |  |
-| Fe3Al D03 |  | -18.87 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 1; `ORC-NR7JYKBFG3.baa788` |  |
-| Fe3Al D03 |  | 4.09 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 4; `ORC-7SRB73HNCM.2d3f1c` |  |
-| FeAl2 |  | -124.42 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 3; `ORC-QZDY6TWINT` |  |
-| Laves C14 |  | -23.0606 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 16; `ORC-FHIOIJ3232` |  |
-| Laves C14 |  | -23.0606 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 15; `ORC-FB7B5G4J5A` |  |
-| Laves C14 |  | -16.6924 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 10; `ORC-Q5LAQGX4OH` |  |
-| Laves C14 |  | -16.6924 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 9; `ORC-XZVNYMHOKC` |  |
-| Laves C14 |  | -5.30683 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 6; `ORC-6PISKBDMBD` |  |
-| Laves C14 |  | -5.30683 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 5; `ORC-YPK2524EVJ` |  |
-| Laves C14 |  | -0.7719 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 14; `ORC-HHYL4NAACP` |  |
-| Laves C14 |  | -0.7719 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 13; `ORC-M5DNPGNXUW` |  |
-| Laves C14 |  | 0.28946 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 8; `ORC-ED4R2QUA6U` |  |
-| Laves C14 |  | 0.28946 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 7; `ORC-RKB7TTGR5X` |  |
-| Laves C14 |  | 12.4469 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 2; `ORC-H5KL6YJWHC` |  |
-| Laves C14 |  | 12.4469 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 1; `ORC-IXNHOEVTEG` |  |
-| Laves C14 |  | 22.5782 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 11; `ORC-E5RJQQ2GQZ` |  |
-| Laves C14 |  | 22.5782 kJ/mol (basis unstated) |  | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 12; `ORC-QUJ7N2JEIY` |  |
+| Fe3Al |  | -19.4 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites OQMD_ | Table 3, p. 3, row 5; `ORC-7QQKA7EOC5.24e85d` |  |
+| Fe3Al |  | -19.21 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 7; `ORC-SYS3MN5SZC.9a692e` |  |
+| Fe3Al |  | -19.11 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 6; `ORC-J4TDABFUUL.e61a27` |  |
+| Fe3Al |  | -18.73 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 4; `ORC-NQRQLJPSFJ.e2e47c` |  |
+| Fe3Al A15 |  | -14.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 3; `ORC-IO4D7RD3W3.80d21f` |  |
+| Fe3Al A2 |  | -14.69 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 2; `ORC-CJODILRPFH.d50846` |  |
+| Fe3Al D03 |  | -18.87 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 1; `ORC-NR7JYKBFG3.4d0b5d` |  |
+| Fe3Al D03 |  | 4.09 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Berche 2018 | Table 1, p. 4, row 4; `ORC-7SRB73HNCM.03ec84` |  |
+| FeAl2 |  | -124.42 kJ/mol (basis unstated) |  | DFT |  |  | [5] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 3; `ORC-QZDY6TWINT.0a0ad3` |  |
+| Laves C14 |  | -23.0606 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 16; `ORC-FHIOIJ3232.1f2f0e` |  |
+| Laves C14 |  | -23.0606 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 15; `ORC-FB7B5G4J5A.69ace4` |  |
+| Laves C14 |  | -16.6924 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 10; `ORC-Q5LAQGX4OH.2f62dc` |  |
+| Laves C14 |  | -16.6924 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 9; `ORC-XZVNYMHOKC.969204` |  |
+| Laves C14 |  | -5.30683 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 6; `ORC-6PISKBDMBD.e0f359` |  |
+| Laves C14 |  | -5.30683 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 5; `ORC-YPK2524EVJ.066b61` |  |
+| Laves C14 |  | -0.7719 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 14; `ORC-HHYL4NAACP.85f2dd` |  |
+| Laves C14 |  | -0.7719 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 13; `ORC-M5DNPGNXUW.c84a9c` |  |
+| Laves C14 |  | 0.28946 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 8; `ORC-ED4R2QUA6U.e0be60` |  |
+| Laves C14 |  | 0.28946 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 7; `ORC-RKB7TTGR5X.59e9d7` |  |
+| Laves C14 |  | 12.4469 kJ/mol (basis unstated) |  | unspecified |  |  | [7] Liang 2024 | Table 6, p. 10, row 2; `ORC-H5KL6YJWHC.f70f45` |  |
+| Laves C14 |  | 12.4469 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 1; `ORC-IXNHOEVTEG.fd0a9b` |  |
+| Laves C14 |  | 22.5782 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 11; `ORC-E5RJQQ2GQZ.581f8c` |  |
+| Laves C14 |  | 22.5782 kJ/mol (basis unstated) |  | DFT |  |  | [7] Liang 2024 | Table 6, p. 10, row 12; `ORC-QUJ7N2JEIY.20a9a4` |  |
 | ζ-Al2Fe | [Al2Fe](https://data.orchid-project.org/compounds/Al2Fe.html) | -27.8 kJ/mol-atom ± 1.9 | 298.15 | experimental |  | -34.734 (oqmd-1376945) | [2] Ilatovskaia 2023; _cites Lukas 2007_ | Table 3, p. 6, row 5; `ORC-PPHKB7RLW5.2ce243` |  |
-| ζ-Al2Fe | [Al2Fe](https://data.orchid-project.org/compounds/Al2Fe.html) | -23.8 kJ/mol-atom | 298.15 | model |  | -34.734 (oqmd-1376945) | [2] Ilatovskaia 2023 | Table 3, p. 6, row 8; `ORC-NFOJ5NSTXH.4aba14` |  |
-| ζ-Al2Fe | [Al2Fe](https://data.orchid-project.org/compounds/Al2Fe.html) | -23.72 kJ/mol-atom | 298.15 | model |  | -34.734 (oqmd-1376945) | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 7; `ORC-OQUBXYMF3T.a8d56e` |  |
+| ζ-Al2Fe | [Al2Fe](https://data.orchid-project.org/compounds/Al2Fe.html) | -23.8 kJ/mol-atom | 298.15 | model |  | -34.734 (oqmd-1376945) | [2] Ilatovskaia 2023 | Table 3, p. 6, row 8; `ORC-NFOJ5NSTXH.095b84` |  |
+| ζ-Al2Fe | [Al2Fe](https://data.orchid-project.org/compounds/Al2Fe.html) | -23.72 kJ/mol-atom | 298.15 | model |  | -34.734 (oqmd-1376945) | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 7; `ORC-OQUBXYMF3T.2dd450` |  |
 | η-Al5Fe2 |  | -30.5 kJ/mol-atom ± 1.7 | 298.15 | experimental |  |  | [2] Ilatovskaia 2023; _cites Lukas 2007_ | Table 3, p. 6, row 1; `ORC-JS5IF7RCC7.1c3822` |  |
-| η-Al5Fe2 |  | -23.5 kJ/mol-atom | 298.15 | model |  |  | [2] Ilatovskaia 2023 | Table 3, p. 6, row 4; `ORC-7PZ4D5IAFZ.6ab1ca` |  |
-| η-Al5Fe2 |  | -23.09 kJ/mol-atom | 298.15 | model |  |  | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 3; `ORC-OB2DGUQYZ2.616026` |  |
-| θ-Al13Fe4 | [Al13Fe4](https://data.orchid-project.org/compounds/Al13Fe4.html) | -22.8 kJ/mol-atom | 298.15 | model | -31.526 (mp-aaacqllk) | -31.902 (oqmd-2050075) | [2] Ilatovskaia 2023 | Table 3, p. 6, row 11; `ORC-O4GMR2GDCT.3d0ee5` |  |
-| θ-Al13Fe4 | [Al13Fe4](https://data.orchid-project.org/compounds/Al13Fe4.html) | -21.77 kJ/mol-atom | 298.15 | model | -31.526 (mp-aaacqllk) | -31.902 (oqmd-2050075) | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 10; `ORC-VVADXIIBVX.2fa275` |  |
+| η-Al5Fe2 |  | -23.5 kJ/mol-atom | 298.15 | model |  |  | [2] Ilatovskaia 2023 | Table 3, p. 6, row 4; `ORC-7PZ4D5IAFZ.07ae8f` |  |
+| η-Al5Fe2 |  | -23.09 kJ/mol-atom | 298.15 | model |  |  | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 3; `ORC-OB2DGUQYZ2.fd0f82` |  |
+| θ-Al13Fe4 | [Al13Fe4](https://data.orchid-project.org/compounds/Al13Fe4.html) | -22.8 kJ/mol-atom | 298.15 | model | -31.526 (mp-aaacqllk) | -31.902 (oqmd-2050075) | [2] Ilatovskaia 2023 | Table 3, p. 6, row 11; `ORC-O4GMR2GDCT.45b2f8` |  |
+| θ-Al13Fe4 | [Al13Fe4](https://data.orchid-project.org/compounds/Al13Fe4.html) | -21.77 kJ/mol-atom | 298.15 | model | -31.526 (mp-aaacqllk) | -31.902 (oqmd-2050075) | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 10; `ORC-VVADXIIBVX.c49c82` |  |
 
 ## Other properties
 
@@ -410,21 +419,21 @@ Table: Phase equilibrium, Al–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Phase composition |  | 1073 | ζ + η + UNKNOWN; _ζ: Al 0.669, Fe 0.331; η: Al 0.705, Fe 0.295; UNKNOWN: Al 0.705, Fe 0.295_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 10; `ORC-ZCWUXFO4SX` |  |
-| Phase composition |  | 1073 | η + θ + UNKNOWN; _η: Al 0.729, Fe 0.271; θ: Al 0.758, Fe 0.242; UNKNOWN: Al 0.758, Fe 0.242_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 15; `ORC-UR5366EHK6` |  |
-| Phase composition |  | 1173 | \[B2 + ζ\] + ζ + UNKNOWN; _ζ: Al 0.654, Fe 0.346; UNKNOWN: Al 0.654, Fe 0.346_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 5; `ORC-H2VK3G6IAG` |  |
-| Phase composition |  | 1173 | ζ + η + UNKNOWN; _ζ: Al 0.664, Fe 0.336; η: Al 0.697, Fe 0.303; UNKNOWN: Al 0.697, Fe 0.303_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 9; `ORC-5WGUZFBJOF` |  |
-| Phase composition |  | 1173 | η + θ + UNKNOWN; _η: Al 0.722, Fe 0.278; θ: Al 0.755, Fe 0.245; UNKNOWN: Al 0.755, Fe 0.245_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 14; `ORC-7BYEIPJ44B` |  |
-| Phase composition |  | 1273 | \[B2 + ζ\] + ζ + UNKNOWN; _ζ: Al 0.653, Fe 0.347; UNKNOWN: Al 0.653, Fe 0.347_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 4; `ORC-LR4X3NEPXQ` |  |
-| Phase composition |  | 1273 | ζ + η + UNKNOWN; _ζ: Al 0.665, Fe 0.335; UNKNOWN: Al 0.695, Fe 0.305; η: Al 0.695, Fe 0.305_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 8; `ORC-ZYNQODLEL4` |  |
-| Phase composition |  | 1273 | η + θ + UNKNOWN; _η: Al 0.726, Fe 0.274; θ: Al 0.749, Fe 0.251; UNKNOWN: Al 0.749, Fe 0.251_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 13; `ORC-XVQBM2AQDI` |  |
-| Phase composition |  | 1393 | \[B2 + ζ\] + ζ + UNKNOWN; _\[B2 + ζ\]: Al 0.601, Fe 0.399; ζ: Al 0.648, Fe 0.352; UNKNOWN: Al 0.648, Fe 0.352_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 3; `ORC-DVFNGHVS6O` |  |
-| Phase composition |  | 1393 | ζ + η + UNKNOWN; _ζ: Al 0.663, Fe 0.337; η: Al 0.69, Fe 0.31; UNKNOWN: Al 0.69, Fe 0.31_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 7; `ORC-LJMC3OGUKE` |  |
-| Phase composition |  | 1393 | η + θ + UNKNOWN; _η: Al 0.717, Fe 0.283; θ: Al 0.742, Fe 0.258; UNKNOWN: Al 0.742, Fe 0.258_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 12; `ORC-RBQRTADPPA` |  |
-| Phase composition |  | 1418 | ζ + η + UNKNOWN; _ζ: Al 0.66, Fe 0.34; UNKNOWN: Al 0.685, Fe 0.315; η: Al 0.685, Fe 0.315_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 6; `ORC-SWNLMUDSRZ` |  |
-| Phase composition |  | 1418 | η + θ + UNKNOWN; _η: Al 0.719, Fe 0.281; θ: Al 0.739, Fe 0.261; UNKNOWN: Al 0.739, Fe 0.261_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 11; `ORC-GDM5HM3OIC` |  |
-| Phase composition |  | 1426 | B2 + \[B2 + ζ\] + UNKNOWN; _B2: Al 0.518, Fe 0.482; \[B2 + ζ\]: Al 0.582, Fe 0.418; UNKNOWN: Al 0.582, Fe 0.418_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 1; `ORC-ONVGQ726FP` |  |
-| Phase composition |  | 1435 | \[B2 + ζ\] + ζ + UNKNOWN; _\[B2 + ζ\]: Al 0.586, Fe 0.414; ζ: Al 0.634, Fe 0.366; UNKNOWN: Al 0.634, Fe 0.366_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 2; `ORC-6WJ5W7FMQE` |  |
+| Phase composition |  | 1073 | ζ + η; _ζ: Al 0.669, Fe 0.331; η: Al 0.705, Fe 0.295_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 10; `ORC-ZCWUXFO4SX.38e1e4` |  |
+| Phase composition |  | 1073 | η + θ; _η: Al 0.729, Fe 0.271; θ: Al 0.758, Fe 0.242_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 15; `ORC-UR5366EHK6.3886da` |  |
+| Phase composition |  | 1173 | \[B2 + ζ\] + ζ; _ζ: Al 0.654, Fe 0.346_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 5; `ORC-H2VK3G6IAG.911be6` |  |
+| Phase composition |  | 1173 | ζ + η; _ζ: Al 0.664, Fe 0.336; η: Al 0.697, Fe 0.303_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 9; `ORC-5WGUZFBJOF.480266` |  |
+| Phase composition |  | 1173 | η + θ; _η: Al 0.722, Fe 0.278; θ: Al 0.755, Fe 0.245_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 14; `ORC-7BYEIPJ44B.dcfef9` |  |
+| Phase composition |  | 1273 | \[B2 + ζ\] + ζ; _ζ: Al 0.653, Fe 0.347_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 4; `ORC-LR4X3NEPXQ.7297e0` |  |
+| Phase composition |  | 1273 | ζ + η; _ζ: Al 0.665, Fe 0.335; η: Al 0.695, Fe 0.305_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 8; `ORC-ZYNQODLEL4.23082e` |  |
+| Phase composition |  | 1273 | η + θ; _η: Al 0.726, Fe 0.274; θ: Al 0.749, Fe 0.251_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 13; `ORC-XVQBM2AQDI.efce77` |  |
+| Phase composition |  | 1393 | \[B2 + ζ\] + ζ; _\[B2 + ζ\]: Al 0.601, Fe 0.399; ζ: Al 0.648, Fe 0.352_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 3; `ORC-DVFNGHVS6O.21c875` |  |
+| Phase composition |  | 1393 | ζ + η; _ζ: Al 0.663, Fe 0.337; η: Al 0.69, Fe 0.31_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 7; `ORC-LJMC3OGUKE.c05dac` |  |
+| Phase composition |  | 1393 | η + θ; _η: Al 0.717, Fe 0.283; θ: Al 0.742, Fe 0.258_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 12; `ORC-RBQRTADPPA.889985` |  |
+| Phase composition |  | 1418 | ζ + η; _ζ: Al 0.66, Fe 0.34; η: Al 0.685, Fe 0.315_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 6; `ORC-SWNLMUDSRZ.eda765` |  |
+| Phase composition |  | 1418 | η + θ; _η: Al 0.719, Fe 0.281; θ: Al 0.739, Fe 0.261_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 11; `ORC-GDM5HM3OIC.08bcd5` |  |
+| Phase composition |  | 1426 | B2 + \[B2 + ζ\]; _B2: Al 0.518, Fe 0.482; \[B2 + ζ\]: Al 0.582, Fe 0.418_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 1; `ORC-ONVGQ726FP.6b42f8` |  |
+| Phase composition |  | 1435 | \[B2 + ζ\] + ζ; _\[B2 + ζ\]: Al 0.586, Fe 0.414; ζ: Al 0.634, Fe 0.366_ | experimental | [1] Zienert 2018 | Table 2, p. 10, row 2; `ORC-6WJ5W7FMQE.d19e77` |  |
 
 ### Mixing / partial (6)
 
@@ -432,12 +441,12 @@ Table: Mixing / partial, Al–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: ΔGm_ | -32.73 kJ/mol-atom | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 8; `ORC-NFOJ5NSTXH.a65427` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -32.73 kJ/mol-atom | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 7; `ORC-OQUBXYMF3T.85d912` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -32.01 kJ/mol-atom | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 4; `ORC-7PZ4D5IAFZ.915ff0` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -32.08 kJ/mol-atom | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 3; `ORC-OB2DGUQYZ2.91a64a` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -31.14 kJ/mol-atom | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 11; `ORC-O4GMR2GDCT.c2a97a` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -30.42 kJ/mol-atom | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 10; `ORC-VVADXIIBVX.6cb4ad` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -32.73 kJ/mol-atom | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 8; `ORC-NFOJ5NSTXH.2218f0` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -32.73 kJ/mol-atom | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 7; `ORC-OQUBXYMF3T.6994d4` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -32.01 kJ/mol-atom | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 4; `ORC-7PZ4D5IAFZ.ce8f73` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -32.08 kJ/mol-atom | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 3; `ORC-OB2DGUQYZ2.52432e` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -31.14 kJ/mol-atom | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 11; `ORC-O4GMR2GDCT.0d036a` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -30.42 kJ/mol-atom | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 10; `ORC-VVADXIIBVX.b490ac` |  |
 
 ### Heat capacity / entropy / enthalpy (22)
 
@@ -445,28 +454,28 @@ Table: Heat capacity / entropy / enthalpy, Al–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Sm298.15_ | 29.96 J/mol-atom/K | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 8; `ORC-NFOJ5NSTXH.bafe35` |  |
-| Entropy; _printed: Sm298.15_ | 24.45 J/mol-atom/K | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023; _cites Zienert 2017_ [doi](https://doi.org/10.1016/j.jallcom.2017.07.199) | Table 3, p. 6, row 6; `ORC-OHI2Z25P4M.8e3ca1` |  |
-| Entropy; _printed: Sm298.15_ | 30.21 J/mol-atom/K | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 7; `ORC-OQUBXYMF3T.b5ebd9` |  |
-| Entropy; _printed: S298.15_ | 28.94 J/mol-atom/K | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 4; `ORC-7PZ4D5IAFZ.260c23` |  |
-| Entropy; _printed: S298.15_ | 23 J/mol-atom/K | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023; _cites Zienert 2017_ [doi](https://doi.org/10.1016/j.jallcom.2017.07.199) | Table 3, p. 6, row 2; `ORC-FXGYFMWQBM.18bbe0` |  |
-| Entropy; _printed: Sm298.15_ | 29.97 J/mol-atom/K | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 3; `ORC-OB2DGUQYZ2.08389a` |  |
-| Entropy; _printed: S298.15_ | 23.65 J/mol-atom/K | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023; _cites Zienert 2017_ [doi](https://doi.org/10.1016/j.jallcom.2017.07.199) | Table 3, p. 6, row 9; `ORC-CRFK6IFN3U.0134f7` |  |
-| Entropy; _printed: S298.15_ | 27.96 J/mol-atom/K | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 11; `ORC-O4GMR2GDCT.86cdc1` |  |
-| Entropy; _printed: Sm298.15_ | 29.04 J/mol-atom/K | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 10; `ORC-VVADXIIBVX.72ca14` |  |
-| Heat capacity; _printed: cp_ | 40.9 J/mol (basis unstated)/K | 1395 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 1; `ORC-SPVEMYPFHH` |  |
-| Heat capacity; _printed: cp_ | 41.2 J/mol (basis unstated)/K | 1400 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 2; `ORC-PHSPK3J5L5` |  |
-| Heat capacity; _printed: cp_ | 41.3 J/mol (basis unstated)/K | 1405 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 3; `ORC-D5KQJQELKF` |  |
-| Heat capacity; _printed: cp_ | 41.6 J/mol (basis unstated)/K | 1410 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 4; `ORC-MJD7XBVFTA` |  |
-| Heat capacity; _printed: cp_ | 41.8 J/mol (basis unstated)/K | 1415 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 5; `ORC-54YDYKMATH` |  |
-| Heat capacity; _printed: cp_ | 41.9 J/mol (basis unstated)/K | 1420 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 6; `ORC-V4IGIN4OMQ` |  |
-| Heat capacity; _printed: cp_ | 42.1 J/mol (basis unstated)/K | 1425 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 7; `ORC-SKKA6YFMAR` |  |
-| Heat capacity; _printed: cp_ | 42.3 J/mol (basis unstated)/K | 1430 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 8; `ORC-5TNYKHKWRK` |  |
-| Heat capacity; _printed: cp_ | 42.6 J/mol (basis unstated)/K | 1435 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 9; `ORC-URKGI5XYRG` |  |
-| Heat capacity; _printed: cp_ | 42.7 J/mol (basis unstated)/K | 1440 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 10; `ORC-4NPK7P5GRQ` |  |
-| Heat capacity; _printed: cp_ | 43 J/mol (basis unstated)/K | 1445 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 11; `ORC-PISPO7TC7M` |  |
-| Heat capacity; _printed: cp_ | 43.1 J/mol (basis unstated)/K | 1450 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 12; `ORC-XV3NXQANGS` |  |
-| Heat capacity; _printed: cp_ | 43.4 J/mol (basis unstated)/K | 1455 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 13; `ORC-LCHH7KCE3J` |  |
+| Entropy; _printed: Sm298.15_ | 29.96 J/mol-atom/K | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 8; `ORC-NFOJ5NSTXH.32b622` |  |
+| Entropy; _printed: Sm298.15_ | 24.45 J/mol-atom/K | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023; _cites Zienert 2017_ [doi](https://doi.org/10.1016/j.jallcom.2017.07.199) | Table 3, p. 6, row 6; `ORC-OHI2Z25P4M.4e8e86` |  |
+| Entropy; _printed: Sm298.15_ | 30.21 J/mol-atom/K | 298.15 | ζ-Al2Fe; _alloy: Fe 0.333333_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 7; `ORC-OQUBXYMF3T.a80652` |  |
+| Entropy; _printed: S298.15_ | 28.94 J/mol-atom/K | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 4; `ORC-7PZ4D5IAFZ.409805` |  |
+| Entropy; _printed: S298.15_ | 23 J/mol-atom/K | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023; _cites Zienert 2017_ [doi](https://doi.org/10.1016/j.jallcom.2017.07.199) | Table 3, p. 6, row 2; `ORC-FXGYFMWQBM.5cb18a` |  |
+| Entropy; _printed: Sm298.15_ | 29.97 J/mol-atom/K | 298.15 | η-Al5Fe2; _alloy: Fe 0.285714_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 3; `ORC-OB2DGUQYZ2.c1d14c` |  |
+| Entropy; _printed: S298.15_ | 23.65 J/mol-atom/K | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023; _cites Zienert 2017_ [doi](https://doi.org/10.1016/j.jallcom.2017.07.199) | Table 3, p. 6, row 9; `ORC-CRFK6IFN3U.980c19` |  |
+| Entropy; _printed: S298.15_ | 27.96 J/mol-atom/K | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023 | Table 3, p. 6, row 11; `ORC-O4GMR2GDCT.7c6d75` |  |
+| Entropy; _printed: Sm298.15_ | 29.04 J/mol-atom/K | 298.15 | θ-Al13Fe4; _alloy: Fe 0.235294_ | model | [2] Ilatovskaia 2023; _cites Zienert 2018_ [doi](https://doi.org/10.1016/j.jallcom.2018.01.316) | Table 3, p. 6, row 10; `ORC-VVADXIIBVX.3a65b3` |  |
+| Heat capacity; _printed: cp_ | 40.9 J/mol (basis unstated)/K | 1395 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 1; `ORC-SPVEMYPFHH.af096f` |  |
+| Heat capacity; _printed: cp_ | 41.2 J/mol (basis unstated)/K | 1400 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 2; `ORC-PHSPK3J5L5.4a0810` |  |
+| Heat capacity; _printed: cp_ | 41.3 J/mol (basis unstated)/K | 1405 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 3; `ORC-D5KQJQELKF.a33cb4` |  |
+| Heat capacity; _printed: cp_ | 41.6 J/mol (basis unstated)/K | 1410 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 4; `ORC-MJD7XBVFTA.685259` |  |
+| Heat capacity; _printed: cp_ | 41.8 J/mol (basis unstated)/K | 1415 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 5; `ORC-54YDYKMATH.d3fc55` |  |
+| Heat capacity; _printed: cp_ | 41.9 J/mol (basis unstated)/K | 1420 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 6; `ORC-V4IGIN4OMQ.0451c1` |  |
+| Heat capacity; _printed: cp_ | 42.1 J/mol (basis unstated)/K | 1425 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 7; `ORC-SKKA6YFMAR.794753` |  |
+| Heat capacity; _printed: cp_ | 42.3 J/mol (basis unstated)/K | 1430 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 8; `ORC-5TNYKHKWRK.c43c1d` |  |
+| Heat capacity; _printed: cp_ | 42.6 J/mol (basis unstated)/K | 1435 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 9; `ORC-URKGI5XYRG.07ab14` |  |
+| Heat capacity; _printed: cp_ | 42.7 J/mol (basis unstated)/K | 1440 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 10; `ORC-4NPK7P5GRQ.9461ed` |  |
+| Heat capacity; _printed: cp_ | 43 J/mol (basis unstated)/K | 1445 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 11; `ORC-PISPO7TC7M.70bf0c` |  |
+| Heat capacity; _printed: cp_ | 43.1 J/mol (basis unstated)/K | 1450 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 12; `ORC-XV3NXQANGS.cfab16` |  |
+| Heat capacity; _printed: cp_ | 43.4 J/mol (basis unstated)/K | 1455 | ε; _alloy: Al 0.609, Fe 0.391_ | experimental | [1] Zienert 2018 | Table 3, p. 11, row 13; `ORC-LCHH7KCE3J.1c640d` |  |
 
 ### Activity / EMF / Gibbs energy (1)
 
@@ -482,10 +491,10 @@ Table: Crystal structure, Al–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 4.5944 Å | 0 | Fe3Al A15; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 3; `ORC-WUQBJZPAZQ.fad348` |  |
-| Lattice a; _printed: a_ | 2.8836 Å | 0 | Fe3Al A2; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 2; `ORC-AJ66R2MHO7.8f4903` |  |
-| Lattice a; _printed: a_ | 5.6151 Å | 0 | Fe3Al D03; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 4; `ORC-3HEG63ENLL.6d71b9` |  |
-| Lattice a; _printed: a_ | 5.7375 Å | 0 | Fe3Al D03; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 1; `ORC-SDSDY32MY7.d387e0` |  |
+| Lattice a; _printed: a_ | 4.5944 Å | 0 | Fe3Al A15; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 3; `ORC-WUQBJZPAZQ.f63018` |  |
+| Lattice a; _printed: a_ | 2.8836 Å | 0 | Fe3Al A2; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 2; `ORC-AJ66R2MHO7.e9029c` |  |
+| Lattice a; _printed: a_ | 5.6151 Å | 0 | Fe3Al D03; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 4; `ORC-3HEG63ENLL.af6002` |  |
+| Lattice a; _printed: a_ | 5.7375 Å | 0 | Fe3Al D03; _alloy: Fe 0.75_ | DFT | [6] Berche 2018 | Table 1, p. 4, row 1; `ORC-SDSDY32MY7.b1cb1a` |  |
 
 ## Sources
 
@@ -503,10 +512,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -516,42 +525,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

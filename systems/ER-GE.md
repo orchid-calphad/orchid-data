@@ -114,39 +114,39 @@ Table: Enthalpies of formation, Er–Ge system (35)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Er11Ge10 | [Er11Ge10](https://data.orchid-project.org/compounds/Er11Ge10.html) | -94.3 kJ/mol-atom ± 2 | 950 | experimental | -81.13 (mp-aaacqmlg) | -80.917 (oqmd-665638) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 10; `ORC-3Z7R6C4RJD.cdd980` |  |
-| Er11Ge10 | [Er11Ge10](https://data.orchid-project.org/compounds/Er11Ge10.html) | -93.5 kJ/mol-atom | 950 | model | -81.13 (mp-aaacqmlg) | -80.917 (oqmd-665638) | [1] Achgar 2017 | Table 5, p. 7, row 12; `ORC-DMK2A4HOCV.e6f4e0` |  |
-| Er11Ge10 | [Er11Ge10](https://data.orchid-project.org/compounds/Er11Ge10.html) | -93.37 kJ/mol-atom | 950 | model | -81.13 (mp-aaacqmlg) | -80.917 (oqmd-665638) | [1] Achgar 2017 | Table 5, p. 7, row 11; `ORC-PVPPX62X4W.8d1255` |  |
-| Er2Ge5 | [Er2Ge5](https://data.orchid-project.org/compounds/Er2Ge5.html) | -65.51 kJ/mol-atom | 950 | model | -49.089 (mp-aaaabsbh) | -49.307 (oqmd-15631) | [1] Achgar 2017 | Table 5, p. 7, row 36; `ORC-I5EQ4TGMRH.6f2ba9` |  |
-| Er2Ge5 | [Er2Ge5](https://data.orchid-project.org/compounds/Er2Ge5.html) | -65.4 kJ/mol-atom | 950 | model | -49.089 (mp-aaaabsbh) | -49.307 (oqmd-15631) | [1] Achgar 2017 | Table 5, p. 7, row 35; `ORC-5R7H6TC6SX.089502` |  |
+| Er11Ge10 | [Er11Ge10](https://data.orchid-project.org/compounds/Er11Ge10.html) | -93.5 kJ/mol-atom | 950 | model | -81.13 (mp-aaacqmlg) | -80.917 (oqmd-665638) | [1] Achgar 2017 | Table 5, p. 7, row 12; `ORC-DMK2A4HOCV.f091ab` |  |
+| Er11Ge10 | [Er11Ge10](https://data.orchid-project.org/compounds/Er11Ge10.html) | -93.37 kJ/mol-atom | 950 | model | -81.13 (mp-aaacqmlg) | -80.917 (oqmd-665638) | [1] Achgar 2017 | Table 5, p. 7, row 11; `ORC-PVPPX62X4W.97afc1` |  |
+| Er2Ge5 | [Er2Ge5](https://data.orchid-project.org/compounds/Er2Ge5.html) | -65.51 kJ/mol-atom | 950 | model | -49.089 (mp-aaaabsbh) | -49.307 (oqmd-15631) | [1] Achgar 2017 | Table 5, p. 7, row 36; `ORC-I5EQ4TGMRH.33542f` |  |
+| Er2Ge5 | [Er2Ge5](https://data.orchid-project.org/compounds/Er2Ge5.html) | -65.4 kJ/mol-atom | 950 | model | -49.089 (mp-aaaabsbh) | -49.307 (oqmd-15631) | [1] Achgar 2017 | Table 5, p. 7, row 35; `ORC-5R7H6TC6SX.a352d0` |  |
 | Er2Ge5 | [Er2Ge5](https://data.orchid-project.org/compounds/Er2Ge5.html) | -59.6 kJ/mol-atom ± 0.9 | 950 | experimental | -49.089 (mp-aaaabsbh) | -49.307 (oqmd-15631) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 34; `ORC-O4EBHRWJPH.a77244` |  |
-| Er3Ge4 | [Er3Ge4](https://data.orchid-project.org/compounds/Er3Ge4.html) | -88.28 kJ/mol-atom | 950 | model | -74.125 (mp-aaaaacnv) | -74.277 (oqmd-14536) | [1] Achgar 2017 | Table 5, p. 7, row 18; `ORC-LEEKSM6VFT.3bbdb0` |  |
-| Er3Ge4 | [Er3Ge4](https://data.orchid-project.org/compounds/Er3Ge4.html) | -88.09 kJ/mol-atom | 950 | model | -74.125 (mp-aaaaacnv) | -74.277 (oqmd-14536) | [1] Achgar 2017 | Table 5, p. 7, row 17; `ORC-TSASEHRNZ3.808a48` |  |
+| Er3Ge4 | [Er3Ge4](https://data.orchid-project.org/compounds/Er3Ge4.html) | -88.28 kJ/mol-atom | 950 | model | -74.125 (mp-aaaaacnv) | -74.277 (oqmd-14536) | [1] Achgar 2017 | Table 5, p. 7, row 18; `ORC-LEEKSM6VFT.1eab76` |  |
+| Er3Ge4 | [Er3Ge4](https://data.orchid-project.org/compounds/Er3Ge4.html) | -88.09 kJ/mol-atom | 950 | model | -74.125 (mp-aaaaacnv) | -74.277 (oqmd-14536) | [1] Achgar 2017 | Table 5, p. 7, row 17; `ORC-TSASEHRNZ3.380473` |  |
 | Er3Ge4 | [Er3Ge4](https://data.orchid-project.org/compounds/Er3Ge4.html) | -85.9 kJ/mol-atom ± 1.4 | 950 | experimental | -74.125 (mp-aaaaacnv) | -74.277 (oqmd-14536) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 16; `ORC-CAIUJ7QU3I.fb6c37` |  |
 | Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -95.6 kJ/mol-atom ± 2 | 298.15 | experimental | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017; _cites Meschel 1997_ [doi](https://doi.org/10.1051/jcp/1997940928) | Table 5, p. 7, row 2; `ORC-74LJYQRGXZ` |  |
 | Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -95.2 kJ/mol-atom ± 2.7 | 950 | experimental | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 1; `ORC-ZCGU4EWHFR.5b8f3e` |  |
-| Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -91.88 kJ/mol-atom | 950 | model | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017 | Table 5, p. 7, row 6; `ORC-XNQMZE7OZB.298245` |  |
-| Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -91.45 kJ/mol-atom | 950 | model | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017 | Table 5, p. 7, row 5; `ORC-YABCFDBPNR.8938d1` |  |
-| Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -75 kJ/mol-atom |  | model | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017; _cites A 1983_ | Table 5, p. 7, row 3; `ORC-ARUIXUMUZK` |  |
+| Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -91.88 kJ/mol-atom | 950 | model | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017 | Table 5, p. 7, row 6; `ORC-XNQMZE7OZB.c80524` |  |
+| Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -91.45 kJ/mol-atom | 950 | model | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017 | Table 5, p. 7, row 5; `ORC-YABCFDBPNR.9bc5ce` |  |
+| Er5Ge3 | [Er5Ge3](https://data.orchid-project.org/compounds/Er5Ge3.html) | -75 kJ/mol-atom |  | model | -77.425 (mp-aaaaarny) | -77.604 (oqmd-18316) | [1] Achgar 2017; _cites A 1983_ | Table 5, p. 7, row 3; `ORC-ARUIXUMUZK.6569bc` |  |
 | Er5Ge4 | [Er5Ge4](https://data.orchid-project.org/compounds/Er5Ge4.html) | -94.8 kJ/mol-atom ± 2.2 | 950 | experimental | -81.76 (mp-aaacqbaq) | -82.178 (oqmd-665639) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 7; `ORC-SJMNJSI46L.1f8d81` |  |
-| Er5Ge4 | [Er5Ge4](https://data.orchid-project.org/compounds/Er5Ge4.html) | -92.97 kJ/mol-atom | 950 | model | -81.76 (mp-aaacqbaq) | -82.178 (oqmd-665639) | [1] Achgar 2017 | Table 5, p. 7, row 9; `ORC-7WSVPZ2VU5.c79248` |  |
-| Er5Ge4 | [Er5Ge4](https://data.orchid-project.org/compounds/Er5Ge4.html) | -92.81 kJ/mol-atom | 950 | model | -81.76 (mp-aaacqbaq) | -82.178 (oqmd-665639) | [1] Achgar 2017 | Table 5, p. 7, row 8; `ORC-K7ANMDCCXJ.b73b7e` |  |
-| ErGe | [ErGe](https://data.orchid-project.org/compounds/ErGe.html) | -94.15 kJ/mol-atom | 950 | model | -82.273 (mp-aaaaadjc) | -82.483 (oqmd-7744) | [1] Achgar 2017 | Table 5, p. 7, row 15; `ORC-6YOAJNR3E4.4ada7b` |  |
-| ErGe | [ErGe](https://data.orchid-project.org/compounds/ErGe.html) | -93.66 kJ/mol-atom | 950 | model | -82.273 (mp-aaaaadjc) | -82.483 (oqmd-7744) | [1] Achgar 2017 | Table 5, p. 7, row 14; `ORC-O2QYX4WSUG.514fe0` |  |
+| Er5Ge4 | [Er5Ge4](https://data.orchid-project.org/compounds/Er5Ge4.html) | -92.97 kJ/mol-atom | 950 | model | -81.76 (mp-aaacqbaq) | -82.178 (oqmd-665639) | [1] Achgar 2017 | Table 5, p. 7, row 9; `ORC-7WSVPZ2VU5.f75fe4` |  |
+| Er5Ge4 | [Er5Ge4](https://data.orchid-project.org/compounds/Er5Ge4.html) | -92.81 kJ/mol-atom | 950 | model | -81.76 (mp-aaacqbaq) | -82.178 (oqmd-665639) | [1] Achgar 2017 | Table 5, p. 7, row 8; `ORC-K7ANMDCCXJ.7ad864` |  |
+| ErGe | [ErGe](https://data.orchid-project.org/compounds/ErGe.html) | -94.15 kJ/mol-atom | 950 | model | -82.273 (mp-aaaaadjc) | -82.483 (oqmd-7744) | [1] Achgar 2017 | Table 5, p. 7, row 15; `ORC-6YOAJNR3E4.995e53` |  |
+| ErGe | [ErGe](https://data.orchid-project.org/compounds/ErGe.html) | -93.66 kJ/mol-atom | 950 | model | -82.273 (mp-aaaaadjc) | -82.483 (oqmd-7744) | [1] Achgar 2017 | Table 5, p. 7, row 14; `ORC-O2QYX4WSUG.ff129f` |  |
 | ErGe | [ErGe](https://data.orchid-project.org/compounds/ErGe.html) | -92.2 kJ/mol-atom ± 1.8 | 950 | experimental | -82.273 (mp-aaaaadjc) | -82.483 (oqmd-7744) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 13; `ORC-EH46YZZVT7.d0e788` |  |
-| HT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -84.13 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 24; `ORC-ACXKXPR5PP.10bd05` |  |
-| HT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -83.93 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 23; `ORC-PZS4R537IA.22fde7` |  |
+| HT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -84.13 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 24; `ORC-ACXKXPR5PP.f6551d` |  |
+| HT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -83.93 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 23; `ORC-PZS4R537IA.ad5a18` |  |
 | HT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -83.4 kJ/mol-atom ± 1.3 | 950 | experimental | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 22; `ORC-LPVBNOE2IG.b2bd30` |  |
-| HT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.63 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 33; `ORC-DIWZHZFXLD.c0cc36` |  |
-| HT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.51 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 32; `ORC-TUA5HIYR7G.de8cfc` |  |
+| HT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.63 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 33; `ORC-DIWZHZFXLD.b54208` |  |
+| HT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.51 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 32; `ORC-TUA5HIYR7G.39d7f5` |  |
 | HT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -69.5 kJ/mol-atom ± 1 | 950 | experimental |  | -27.011 (oqmd-1591438) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 31; `ORC-VL7CG4ITOP.efa0f8` |  |
-| LT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -84.23 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 21; `ORC-RHY3T5V3A4.68823a` |  |
-| LT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -84.05 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 20; `ORC-Q7FLMQBHKU.b4289b` |  |
+| LT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -84.23 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 21; `ORC-RHY3T5V3A4.5b0bc2` |  |
+| LT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -84.05 kJ/mol-atom | 950 | model | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017 | Table 5, p. 7, row 20; `ORC-Q7FLMQBHKU.443ddc` |  |
 | LT_Er2Ge3 | [Er2Ge3](https://data.orchid-project.org/compounds/Er2Ge3.html) | -83.4 kJ/mol-atom ± 1.3 | 950 | experimental | -44.391 (mp-aaacrtbd) |  | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 19; `ORC-DQF45FYYVS.83d1a6` |  |
-| LT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.95 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 27; `ORC-NEELESJRBU.4d105e` |  |
-| LT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.87 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 26; `ORC-5HJJYFZRTZ.59e85c` |  |
+| LT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.95 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 27; `ORC-NEELESJRBU.1873d9` |  |
+| LT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.87 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 26; `ORC-5HJJYFZRTZ.72912c` |  |
 | LT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -69.5 kJ/mol-atom ± 1 | 950 | experimental |  | -27.011 (oqmd-1591438) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 25; `ORC-2T3W5BF2L4.fa9982` |  |
-| MT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.88 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 30; `ORC-MNXVKCIQTN.ea5a04` |  |
-| MT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.87 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 29; `ORC-5NCTUBP7YY.90dfe7` |  |
+| MT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.88 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 30; `ORC-MNXVKCIQTN.7aba83` |  |
+| MT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -73.87 kJ/mol-atom | 950 | model |  | -27.011 (oqmd-1591438) | [1] Achgar 2017 | Table 5, p. 7, row 29; `ORC-5NCTUBP7YY.0f42b4` |  |
 | MT_ErGe2 | [ErGe2](https://data.orchid-project.org/compounds/ErGe2.html) | -69.5 kJ/mol-atom ± 1 | 950 | experimental |  | -27.011 (oqmd-1591438) | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 28; `ORC-AIUQQK7SCB.dddc5f` |  |
 
 ## Other properties
@@ -179,69 +179,69 @@ Table: Formation, Er–Ge system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation | -3.08 J/mol-atom/K |  | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017; _cites Safonov 1985_ | Table 5, p. 7, row 4; `ORC-K7P4ZM4VQ7` |  |
+| Entropy of formation | -3.08 J/mol-atom/K |  | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017; _cites Safonov 1985_ | Table 5, p. 7, row 4; `ORC-K7P4ZM4VQ7.1b92ee` |  |
 | Entropy of formation | -17.9 J/mol-atom/K ± 1.7 | 950 | Er11Ge10; _alloy: Ge 0.47619_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 10; `ORC-3Z7R6C4RJD.935b17` |  |
-| Entropy of formation | -1.47 J/mol-atom/K | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 12; `ORC-DMK2A4HOCV.493875` |  |
-| Entropy of formation | -1.5 J/mol-atom/K | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 11; `ORC-PVPPX62X4W.dc5506` |  |
-| Entropy of formation | -3.71 J/mol-atom/K | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 35; `ORC-5R7H6TC6SX.a51585` |  |
-| Entropy of formation | -3.7 J/mol-atom/K | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 36; `ORC-I5EQ4TGMRH.9bc6b3` |  |
+| Entropy of formation | -1.47 J/mol-atom/K | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 12; `ORC-DMK2A4HOCV.a19de9` |  |
+| Entropy of formation | -1.5 J/mol-atom/K | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 11; `ORC-PVPPX62X4W.e4383a` |  |
+| Entropy of formation | -3.71 J/mol-atom/K | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 35; `ORC-5R7H6TC6SX.177a7f` |  |
+| Entropy of formation | -3.7 J/mol-atom/K | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 36; `ORC-I5EQ4TGMRH.3aaec0` |  |
 | Entropy of formation | -11.7 J/mol-atom/K ± 0.9 | 950 | Er2Ge5; _alloy: Ge 0.714286_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 34; `ORC-O4EBHRWJPH.fc5329` |  |
 | Entropy of formation | -16.7 J/mol-atom/K ± 1.4 | 950 | Er3Ge4; _alloy: Ge 0.571429_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 16; `ORC-CAIUJ7QU3I.96b3f8` |  |
-| Entropy of formation | -2.38 J/mol-atom/K | 950 | Er3Ge4; _alloy: Ge 0.571429_ | model | [1] Achgar 2017 | Table 5, p. 7, row 18; `ORC-LEEKSM6VFT.683f42` |  |
-| Entropy of formation | -2.97 J/mol-atom/K | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 6; `ORC-XNQMZE7OZB.a532a0` |  |
-| Entropy of formation | -2.96 J/mol-atom/K | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 5; `ORC-YABCFDBPNR.74458c` |  |
+| Entropy of formation | -2.38 J/mol-atom/K | 950 | Er3Ge4; _alloy: Ge 0.571429_ | model | [1] Achgar 2017 | Table 5, p. 7, row 18; `ORC-LEEKSM6VFT.a1734e` |  |
+| Entropy of formation | -2.97 J/mol-atom/K | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 6; `ORC-XNQMZE7OZB.783bc6` |  |
+| Entropy of formation | -2.96 J/mol-atom/K | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 5; `ORC-YABCFDBPNR.c5b218` |  |
 | Entropy of formation | -17.6 J/mol-atom/K ± 1.6 | 950 | Er5Ge3; _alloy: Ge 0.375_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 1; `ORC-ZCGU4EWHFR.b15613` |  |
-| Entropy of formation | -1.14 J/mol-atom/K | 950 | Er5Ge4; _alloy: Ge 0.444444_ | model | [1] Achgar 2017 | Table 5, p. 7, row 9; `ORC-7WSVPZ2VU5.4c5963` |  |
+| Entropy of formation | -1.14 J/mol-atom/K | 950 | Er5Ge4; _alloy: Ge 0.444444_ | model | [1] Achgar 2017 | Table 5, p. 7, row 9; `ORC-7WSVPZ2VU5.9fab08` |  |
 | Entropy of formation | -17.8 J/mol-atom/K ± 1.8 | 950 | Er5Ge4; _alloy: Ge 0.444444_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 7; `ORC-SJMNJSI46L.f288fc` |  |
-| Entropy of formation | -2.68 J/mol-atom/K | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 15; `ORC-6YOAJNR3E4.ba8d28` |  |
+| Entropy of formation | -2.68 J/mol-atom/K | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 15; `ORC-6YOAJNR3E4.c462b2` |  |
 | Entropy of formation | -17.6 J/mol-atom/K ± 1.6 | 950 | ErGe; _alloy: Ge 0.5_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 13; `ORC-EH46YZZVT7.5a6b1b` |  |
-| Entropy of formation | -2.49 J/mol-atom/K | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 14; `ORC-O2QYX4WSUG.16e7ef` |  |
-| Entropy of formation | -1.08 J/mol-atom/K | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 24; `ORC-ACXKXPR5PP.0a53f9` |  |
+| Entropy of formation | -2.49 J/mol-atom/K | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 14; `ORC-O2QYX4WSUG.8ed123` |  |
+| Entropy of formation | -1.08 J/mol-atom/K | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 24; `ORC-ACXKXPR5PP.720ade` |  |
 | Entropy of formation | -16.3 J/mol-atom/K ± 1.3 | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 22; `ORC-LPVBNOE2IG.28028b` |  |
-| Entropy of formation | -2.05 J/mol-atom/K | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 33; `ORC-DIWZHZFXLD.13bc22` |  |
-| Entropy of formation | -2.07 J/mol-atom/K | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 32; `ORC-TUA5HIYR7G.6ca990` |  |
+| Entropy of formation | -2.05 J/mol-atom/K | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 33; `ORC-DIWZHZFXLD.f4ee9a` |  |
+| Entropy of formation | -2.07 J/mol-atom/K | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 32; `ORC-TUA5HIYR7G.1d98c3` |  |
 | Entropy of formation | -13.6 J/mol-atom/K ± 1.1 | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 31; `ORC-VL7CG4ITOP.c5771e` |  |
 | Entropy of formation | -16.3 J/mol-atom/K ± 1.3 | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 19; `ORC-DQF45FYYVS.9e8b35` |  |
-| Entropy of formation | -1.18 J/mol-atom/K | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 20; `ORC-Q7FLMQBHKU.19db17` |  |
-| Entropy of formation | -1.16 J/mol-atom/K | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 21; `ORC-RHY3T5V3A4.de31c7` |  |
+| Entropy of formation | -1.18 J/mol-atom/K | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 20; `ORC-Q7FLMQBHKU.27e338` |  |
+| Entropy of formation | -1.16 J/mol-atom/K | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 21; `ORC-RHY3T5V3A4.f784b6` |  |
 | Entropy of formation | -13.6 J/mol-atom/K ± 1.1 | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 25; `ORC-2T3W5BF2L4.0b52b8` |  |
-| Entropy of formation | -2.37 J/mol-atom/K | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 26; `ORC-5HJJYFZRTZ.983636` |  |
-| Entropy of formation | -2.36 J/mol-atom/K | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 29; `ORC-5NCTUBP7YY.8e8864` |  |
+| Entropy of formation | -2.37 J/mol-atom/K | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 26; `ORC-5HJJYFZRTZ.c295c3` |  |
+| Entropy of formation | -2.36 J/mol-atom/K | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 29; `ORC-5NCTUBP7YY.b3e766` |  |
 | Entropy of formation | -13.6 J/mol-atom/K ± 1.1 | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 28; `ORC-AIUQQK7SCB.e81c14` |  |
-| Entropy of formation | -2.26 J/mol-atom/K | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 30; `ORC-MNXVKCIQTN.b5f734` |  |
+| Entropy of formation | -2.26 J/mol-atom/K | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 30; `ORC-MNXVKCIQTN.debc8d` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -77.32 kJ/mol-atom ± 0.16 | 950 | Er11Ge10; _alloy: Ge 0.47619_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 10; `ORC-3Z7R6C4RJD.fc409f` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -92.1 kJ/mol-atom | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 12; `ORC-DMK2A4HOCV.ae4af2` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.95 kJ/mol-atom | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 11; `ORC-PVPPX62X4W.88d7f1` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -61.87 kJ/mol-atom | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 35; `ORC-5R7H6TC6SX.72db64` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -61.99 kJ/mol-atom | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 36; `ORC-I5EQ4TGMRH.f8a1d1` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -92.1 kJ/mol-atom | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 12; `ORC-DMK2A4HOCV.d72d89` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.95 kJ/mol-atom | 950 | Er11Ge10; _alloy: Ge 0.47619_ | model | [1] Achgar 2017 | Table 5, p. 7, row 11; `ORC-PVPPX62X4W.1a1920` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -61.87 kJ/mol-atom | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 35; `ORC-5R7H6TC6SX.492fe1` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -61.99 kJ/mol-atom | 950 | Er2Ge5; _alloy: Ge 0.714286_ | model | [1] Achgar 2017 | Table 5, p. 7, row 36; `ORC-I5EQ4TGMRH.67e4ea` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -48.47 kJ/mol-atom ± 0.08 | 950 | Er2Ge5; _alloy: Ge 0.714286_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 34; `ORC-O4EBHRWJPH.2ba01d` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -70.04 kJ/mol-atom ± 0.13 | 950 | Er3Ge4; _alloy: Ge 0.571429_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 16; `ORC-CAIUJ7QU3I.af9293` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -86.01 kJ/mol-atom | 950 | Er3Ge4; _alloy: Ge 0.571429_ | model | [1] Achgar 2017 | Table 5, p. 7, row 18; `ORC-LEEKSM6VFT.8d51e3` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -85.83 kJ/mol-atom | 950 | Er3Ge4; _alloy: Ge 0.571429_ | model | [1] Achgar 2017 | Table 5, p. 7, row 17; `ORC-TSASEHRNZ3.6c848a` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -89.05 kJ/mol-atom | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 6; `ORC-XNQMZE7OZB.c0d2fa` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -88.63 kJ/mol-atom | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 5; `ORC-YABCFDBPNR.e4f3b7` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -86.01 kJ/mol-atom | 950 | Er3Ge4; _alloy: Ge 0.571429_ | model | [1] Achgar 2017 | Table 5, p. 7, row 18; `ORC-LEEKSM6VFT.021176` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -85.83 kJ/mol-atom | 950 | Er3Ge4; _alloy: Ge 0.571429_ | model | [1] Achgar 2017 | Table 5, p. 7, row 17; `ORC-TSASEHRNZ3.aa656b` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -89.05 kJ/mol-atom | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 6; `ORC-XNQMZE7OZB.a2b013` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -88.63 kJ/mol-atom | 950 | Er5Ge3; _alloy: Ge 0.375_ | model | [1] Achgar 2017 | Table 5, p. 7, row 5; `ORC-YABCFDBPNR.cf1d80` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -78.4 kJ/mol-atom ± 0.22 | 950 | Er5Ge3; _alloy: Ge 0.375_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 1; `ORC-ZCGU4EWHFR.835c64` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.88 kJ/mol-atom | 950 | Er5Ge4; _alloy: Ge 0.444444_ | model | [1] Achgar 2017 | Table 5, p. 7, row 9; `ORC-7WSVPZ2VU5.325137` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.72 kJ/mol-atom | 950 | Er5Ge4; _alloy: Ge 0.444444_ | model | [1] Achgar 2017 | Table 5, p. 7, row 8; `ORC-K7ANMDCCXJ.1b4a45` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.88 kJ/mol-atom | 950 | Er5Ge4; _alloy: Ge 0.444444_ | model | [1] Achgar 2017 | Table 5, p. 7, row 9; `ORC-7WSVPZ2VU5.3a6096` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.72 kJ/mol-atom | 950 | Er5Ge4; _alloy: Ge 0.444444_ | model | [1] Achgar 2017 | Table 5, p. 7, row 8; `ORC-K7ANMDCCXJ.952a9b` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -77.91 kJ/mol-atom ± 0.18 | 950 | Er5Ge4; _alloy: Ge 0.444444_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 7; `ORC-SJMNJSI46L.3a1910` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.6 kJ/mol-atom | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 15; `ORC-6YOAJNR3E4.769a1e` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.6 kJ/mol-atom | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 15; `ORC-6YOAJNR3E4.92ae8d` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -75.5 kJ/mol-atom ± 0.16 | 950 | ErGe; _alloy: Ge 0.5_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 13; `ORC-EH46YZZVT7.7340ac` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.29 kJ/mol-atom | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 14; `ORC-O2QYX4WSUG.69810d` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -83.1 kJ/mol-atom | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 24; `ORC-ACXKXPR5PP.35646e` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -91.29 kJ/mol-atom | 950 | ErGe; _alloy: Ge 0.5_ | model | [1] Achgar 2017 | Table 5, p. 7, row 14; `ORC-O2QYX4WSUG.ddf8f4` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -83.1 kJ/mol-atom | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 24; `ORC-ACXKXPR5PP.e48423` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -67.86 kJ/mol-atom ± 0.12 | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 22; `ORC-LPVBNOE2IG.61f1dc` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -82.9 kJ/mol-atom | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 23; `ORC-PZS4R537IA.13e33b` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.68 kJ/mol-atom | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 33; `ORC-DIWZHZFXLD.e04f7c` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.54 kJ/mol-atom | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 32; `ORC-TUA5HIYR7G.d1555d` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -82.9 kJ/mol-atom | 950 | HT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 23; `ORC-PZS4R537IA.26fd40` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.68 kJ/mol-atom | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 33; `ORC-DIWZHZFXLD.30281a` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.54 kJ/mol-atom | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 32; `ORC-TUA5HIYR7G.4fbbf8` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -56.55 kJ/mol-atom ± 0.1 | 950 | HT_ErGe2; _alloy: Ge 0.666667_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 31; `ORC-VL7CG4ITOP.fc705a` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -67.86 kJ/mol-atom ± 0.12 | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 19; `ORC-DQF45FYYVS.ab0d4a` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -82.92 kJ/mol-atom | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 20; `ORC-Q7FLMQBHKU.b15b76` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -83.12 kJ/mol-atom | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 21; `ORC-RHY3T5V3A4.a62a73` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -82.92 kJ/mol-atom | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 20; `ORC-Q7FLMQBHKU.9c846c` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -83.12 kJ/mol-atom | 950 | LT_Er2Ge3; _alloy: Ge 0.6_ | model | [1] Achgar 2017 | Table 5, p. 7, row 21; `ORC-RHY3T5V3A4.af3784` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -56.55 kJ/mol-atom ± 0.1 | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 25; `ORC-2T3W5BF2L4.4e597c` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.61 kJ/mol-atom | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 26; `ORC-5HJJYFZRTZ.c7f3e6` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.69 kJ/mol-atom | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 27; `ORC-NEELESJRBU.d2b1c8` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.62 kJ/mol-atom | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 29; `ORC-5NCTUBP7YY.acd33b` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.61 kJ/mol-atom | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 26; `ORC-5HJJYFZRTZ.db3c12` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.69 kJ/mol-atom | 950 | LT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 27; `ORC-NEELESJRBU.da5d1e` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.62 kJ/mol-atom | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 29; `ORC-5NCTUBP7YY.fa5b48` |  |
 | Gibbs energy of formation; _printed: Gibbs free Energy_ | -56.55 kJ/mol-atom ± 0.1 | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | experimental | [1] Achgar 2017; _cites Sidorko 2008_ | Table 5, p. 7, row 28; `ORC-AIUQQK7SCB.65be9e` |  |
-| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.73 kJ/mol-atom | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 30; `ORC-MNXVKCIQTN.c27dd9` |  |
+| Gibbs energy of formation; _printed: Gibbs free Energy_ | -71.73 kJ/mol-atom | 950 | MT_ErGe2; _alloy: Ge 0.666667_ | model | [1] Achgar 2017 | Table 5, p. 7, row 30; `ORC-MNXVKCIQTN.6de1da` |  |
 
 ## Sources
 
@@ -251,10 +251,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -264,42 +264,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

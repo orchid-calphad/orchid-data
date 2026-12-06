@@ -56,24 +56,24 @@ Table: Enthalpies of formation, Na–O–U system (18)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Na4UO5 |  | -245.7 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.4d732a` |  |
+| Na4UO5 |  | -245.7 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.87cb61` |  |
 | Na4UO5 |  | -245.7 kJ/mol-atom ± 0.22 | 298.15 | experimental |  |  | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 6; `ORC-UAK72SN4IB.351931` |  |
-| Na4UO5 |  | -238.83 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.547eeb` |  |
-| NaUO3 |  | -298.98 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.d91c42` |  |
+| Na4UO5 |  | -238.83 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.a6a46a` |  |
+| NaUO3 |  | -298.98 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.ebc5f0` |  |
 | NaUO3 |  | -298.98 kJ/mol-atom ± 2 | 298.15 | experimental |  |  | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 13; `ORC-KJVQY5PHBZ.233753` |  |
-| NaUO3 |  | -298.92 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.c555c0` |  |
-| α-Na2U2O7 |  | -291.255 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.7fd3e1` |  |
+| NaUO3 |  | -298.92 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.15cf04` |  |
+| α-Na2U2O7 |  | -291.255 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.e8057f` |  |
 | α-Na2U2O7 |  | -291.255 kJ/mol-atom ± 0.363636 | 298.15 | experimental |  |  | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 9; `ORC-QRFJ7MF5HX.c32090` |  |
-| α-Na2U2O7 |  | -284.591 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.1d88ea` |  |
-| α-Na2UO4 |  | -271.6 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.afa2cf` |  |
+| α-Na2U2O7 |  | -284.591 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.f27298` |  |
+| α-Na2UO4 |  | -271.6 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.232f67` |  |
 | α-Na2UO4 |  | -271.1 kJ/mol-atom ± 0.5 | 298.15 | experimental |  |  | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 1; `ORC-NBACGHOUKT.34730b` |  |
-| α-Na2UO4 |  | -265.443 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.8dc057` |  |
+| α-Na2UO4 |  | -265.443 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.925799` |  |
 | α-Na3UO4 |  | -253 kJ/mol-atom ± 1 | 298.15 | experimental |  |  | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 16; `ORC-MAEM6HMSSE.89d71d` |  |
-| α-Na3UO4 |  | -253 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.139f5b` |  |
-| α-Na3UO4 |  | -251.838 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.2fc393` |  |
-| β-Na2U2O7 |  | -284.618 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.313e41` |  |
+| α-Na3UO4 |  | -253 kJ/mol-atom | 298.15 | model |  |  | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.092bde` |  |
+| α-Na3UO4 |  | -251.838 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.1dd939` |  |
+| β-Na2U2O7 |  | -284.618 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.dfb707` |  |
 | β-Na2UO4 |  | -269.229 kJ/mol-atom ± 0.514286 | 298.15 | experimental |  |  | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 4; `ORC-L5WKOUAPR7` |  |
-| β-Na2UO4 |  | -264.6 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.9edd93` |  |
+| β-Na2UO4 |  | -264.6 kJ/mol-atom | 298.15 | DFT |  |  | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.ee36cc` |  |
 
 ## Other properties
 
@@ -83,23 +83,23 @@ Table: Formation, Na–O–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -223.47 kJ/mol-atom | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.48c01a` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -230.17 kJ/mol-atom | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | model | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.a595a4` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -223.47 kJ/mol-atom | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.758127` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -230.17 kJ/mol-atom | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | model | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.8510b2` |  |
 | Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -230.17 kJ/mol-atom ± 0.29 | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 6; `ORC-UAK72SN4IB.882fec` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -282.54 kJ/mol-atom | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.be8b2e` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -282.16 kJ/mol-atom | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | model | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.f02a31` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -282.54 kJ/mol-atom | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.2fe8f2` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -282.16 kJ/mol-atom | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | model | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.858e33` |  |
 | Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -282.5 kJ/mol-atom ± 2 | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 13; `ORC-KJVQY5PHBZ.1f4f9d` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -273.773 kJ/mol-atom | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | model | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.d02661` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -273.773 kJ/mol-atom | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | model | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.ae3dbb` |  |
 | Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -273.773 kJ/mol-atom ± 0.363636 | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 9; `ORC-QRFJ7MF5HX.d51bb5` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -284.591 kJ/mol-atom | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.9780f3` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -254.857 kJ/mol-atom | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | model | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.fdec55` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -284.591 kJ/mol-atom | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.3116e1` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -254.857 kJ/mol-atom | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | model | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.bc9fd7` |  |
 | Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -254.186 kJ/mol-atom ± 0.5 | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 1; `ORC-NBACGHOUKT.0694fd` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -249.643 kJ/mol-atom | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.86a7c2` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -249.643 kJ/mol-atom | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.2a20ec` |  |
 | Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -237.488 kJ/mol-atom ± 1 | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 16; `ORC-MAEM6HMSSE.6cd241` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -237.488 kJ/mol-atom | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | model | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.4036a6` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -236.65 kJ/mol-atom | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.53564a` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -268.1 kJ/mol-atom | 298.15 | β-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.30d912` |  |
-| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -248.414 kJ/mol-atom | 298.15 | β-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.752450` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -237.488 kJ/mol-atom | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | model | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.d3250d` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -236.65 kJ/mol-atom | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.da1dba` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -268.1 kJ/mol-atom | 298.15 | β-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.fa0e74` |  |
+| Gibbs energy of formation; _printed: ΔfG°m(298.15 K)_ | -248.414 kJ/mol-atom | 298.15 | β-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.1b758a` |  |
 
 ### Heat capacity / entropy / enthalpy (34)
 
@@ -107,40 +107,40 @@ Table: Heat capacity / entropy / enthalpy, Na–O–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°m(298.15 K)_ | 25.24 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.804ad4` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 24.75 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | model | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.9d01ca` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 25.24 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.0868ed` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 24.75 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | model | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.b03201` |  |
 | Entropy; _printed: S°m(298.15 K)_ | 24.75 J/mol-atom/K ± 0.62 | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 6; `ORC-UAK72SN4IB.02a81e` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 26.86 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.315c76` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 25.4 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | model | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.1e421c` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 26.86 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.7b12b1` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 25.4 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | model | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.f56850` |  |
 | Entropy; _printed: S°m(298.15 K)_ | 26.56 J/mol-atom/K ± 0.08 | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 13; `ORC-KJVQY5PHBZ.37210f` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 25.0818 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | model | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.4ec9f3` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 25.0818 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | model | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.0dfb59` |  |
 | Entropy; _printed: S°m(298.15 K)_ | 25.0818 J/mol-atom/K ± 0.0909091 | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 9; `ORC-QRFJ7MF5HX.96ec3f` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 30.1182 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.90b033` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 24.2857 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | model | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.94e7d9` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 30.1182 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.d994ce` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 24.2857 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | model | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.febf32` |  |
 | Entropy; _printed: S°m(298.15 K)_ | 23.7143 J/mol-atom/K ± 0.0714286 | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 1; `ORC-NBACGHOUKT.493dd6` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 27.3571 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.5e1c2a` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 27.3571 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.f20dcf` |  |
 | Entropy; _printed: S°m(298.15 K)_ | 24.775 J/mol-atom/K ± 0.05 | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 16; `ORC-MAEM6HMSSE.95cd53` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 24.775 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | model | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.94a7fa` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 25.7875 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.7e5399` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 28.2818 J/mol-atom/K | 298.15 | β-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.85759c` |  |
-| Entropy; _printed: S°m(298.15 K)_ | 25.9714 J/mol-atom/K | 298.15 | β-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.a2a4b7` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.69 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.0b6ffd` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 22.04 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | model | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.b180fb` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 24.775 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | model | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.5f1e56` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 25.7875 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.bb703c` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 28.2818 J/mol-atom/K | 298.15 | β-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.e1517b` |  |
+| Entropy; _printed: S°m(298.15 K)_ | 25.9714 J/mol-atom/K | 298.15 | β-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.94ff31` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.69 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 7; `ORC-IQUKA2ZQMW.f421ed` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 22.04 J/mol-atom/K | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | model | [1] Smith 2017 | Table 8, p. 12, row 8; `ORC-U35EJ3COUG.d2f9eb` |  |
 | Heat capacity; _printed: C°p,m(298.15 K)_ | 22.06 J/mol-atom/K ± 0.67 | 298.15 | Na4UO5; _alloy: O 0.5, U 0.1_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 6; `ORC-UAK72SN4IB.c84ed4` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.96 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.183f2c` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.82 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | model | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.7310d9` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.96 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 14; `ORC-E7RN5GEMPQ.57c735` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.82 J/mol-atom/K | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | model | [1] Smith 2017 | Table 8, p. 12, row 15; `ORC-GHEOX6AVL7.3b47c9` |  |
 | Heat capacity; _printed: C°p,m(298.15 K)_ | 21.774 J/mol-atom/K ± 0.08 | 298.15 | NaUO3; _alloy: O 0.6, U 0.2_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 13; `ORC-KJVQY5PHBZ.39b1dd` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 20.7364 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | model | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.a72e3a` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 20.7364 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | model | [1] Smith 2017 | Table 8, p. 12, row 11; `ORC-IPSIRQQY3F.cfba20` |  |
 | Heat capacity; _printed: C°p,m(298.15 K)_ | 20.6636 J/mol-atom/K ± 0.0909091 | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 9; `ORC-QRFJ7MF5HX.aea61c` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 20.8636 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.cb9e89` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.0143 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | model | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.6a33d8` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 20.8636 J/mol-atom/K | 298.15 | α-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 10; `ORC-WIXFGZYLZ5.d8a9b6` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.0143 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | model | [1] Smith 2017 | Table 8, p. 12, row 3; `ORC-KT2I7KQ4ZC.b5ec6c` |  |
 | Heat capacity; _printed: C°p,m(298.15 K)_ | 20.9571 J/mol-atom/K ± 0.0714286 | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 1; `ORC-NBACGHOUKT.56be8c` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.4571 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.3b072f` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.4571 J/mol-atom/K | 298.15 | α-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 2; `ORC-Z5TNUF2QYD.e1d761` |  |
 | Heat capacity; _printed: C°p,m(298.15 K)_ | 21.625 J/mol-atom/K ± 0.05 | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | experimental | [1] Smith 2017; _cites Guillaumont 2003_ | Table 8, p. 12, row 16; `ORC-MAEM6HMSSE.ef77a9` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.6 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | model | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.1edfff` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.9625 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.ea79c5` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 20.9636 J/mol-atom/K | 298.15 | β-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.327693` |  |
-| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.4429 J/mol-atom/K | 298.15 | β-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.19086d` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.6 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | model | [1] Smith 2017 | Table 8, p. 12, row 18; `ORC-U6FN5KA3UD.142549` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.9625 J/mol-atom/K | 298.15 | α-Na3UO4; _alloy: O 0.5, U 0.125_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 17; `ORC-XS6Z6HN5SC.a17159` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 20.9636 J/mol-atom/K | 298.15 | β-Na2U2O7; _alloy: O 0.636364, U 0.181818_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 12; `ORC-B2U7BMSEFS.10c2d2` |  |
+| Heat capacity; _printed: C°p,m(298.15 K)_ | 21.4429 J/mol-atom/K | 298.15 | β-Na2UO4; _alloy: O 0.571429, U 0.142857_ | DFT | [1] Smith 2017 | Table 8, p. 12, row 5; `ORC-36VRI4S3TK.e92c8d` |  |
 
 ### Crystal structure (95)
 
@@ -260,8 +260,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -271,22 +271,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

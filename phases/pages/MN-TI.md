@@ -47,7 +47,7 @@ _tdb: _tdb:MnTi-23Wal-3g.tdb:DIS_A12
 
 ### TDB models of DIS_A12 (1): PHASE and CONSTITUENT statements as written
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): DIS_A12, type code %A, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): DIS_A12, type code %A, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 53: PHASE DIS_A12 %A 1 1 !
@@ -75,7 +75,7 @@ _tdb: _tdb:MnTi-23Wal-3g.tdb:DIS_A13
 
 ### TDB models of DIS_A13 (1): PHASE and CONSTITUENT statements as written
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): DIS_A13, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): DIS_A13, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 63: PHASE DIS_A13 % 2 1 1 !
@@ -102,35 +102,35 @@ _tdb: _tdb:MnTi-09Che.tdb:BCC_A2, tdb:MnTi-16Kha.tdb:BCC_A2, tdb:MnTi-22Zhe.tdb:
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): BCC_A2, type code %B, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): BCC_A2, type code %B, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MN% TI% : VA : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): BCC_A2, type code %B, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): BCC_A2, type code %B, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : MN% TI% : VA : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): BCC_A2, type code %B, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): BCC_A2, type code %B, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : MN% TI% : VA : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): BCC_A2, type code %B, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): BCC_A2, type code %B, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 43: PHASE BCC_A2 %B 2 1 3 !
 44: CONST BCC_A2 : MN% TI% : VA : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 47: PHASE BCC_A2 %B 2 1 3 !
@@ -170,35 +170,35 @@ _tdb: _tdb:MnTi-09Che.tdb:C14_LAVES, tdb:MnTi-16Kha.tdb:C14_LAVES, tdb:MnTi-22Zh
 
 ### TDB models of C14_LAVES (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): C14_LAVES, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): C14_LAVES, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 62: PHASE C14_LAVES % 2 2 1 !
 63: CONST C14_LAVES : MN% TI : MN TI% : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): C14_LAVES, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): C14_LAVES, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 60: PHASE C14_LAVES % 2 2 1 !
 61: CONST C14_LAVES : MN% TI : MN TI% : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): C14_LAVES, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): C14_LAVES, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 69: PHASE C14_LAVES % 2 2 1 !
 70: CONST C14_LAVES : MN% TI : MN TI% : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): C14_LAVES, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): C14_LAVES, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 83: PHASE C14_LAVES % 3 0.16667 0.33333 0.5 !
 84: CONST C14_LAVES : MN% TI : MN TI% : MN% TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): C14_LAVES, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): C14_LAVES, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 82: PHASE C14_LAVES % 2 2 1 !
@@ -234,35 +234,35 @@ _tdb: _tdb:MnTi-09Che.tdb:CBCC_A12, tdb:MnTi-16Kha.tdb:CBCC_A12, tdb:MnTi-22Zhe.
 
 ### TDB models of CBCC_A12 (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): CBCC_A12, type code %A, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): CBCC_A12, type code %A, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 42: PHASE CBCC_A12 %A 2 1 1 !
 43: CONST CBCC_A12 : MN% TI : VA : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): CBCC_A12, type code %A, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): CBCC_A12, type code %A, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 40: PHASE CBCC_A12 %A 2 1 1 !
 41: CONST CBCC_A12 : MN% TI : VA : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): CBCC_A12, type code %A, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): CBCC_A12, type code %A, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 49: PHASE CBCC_A12 %A 2 1 1 !
 50: CONST CBCC_A12 : MN% TI : VA : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): CBCC_A12, type code %VM, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): CBCC_A12, type code %VM, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 58: PHASE CBCC_A12 %VM 3 0.1724 0.4138 0.4138 !
 59: CONST CBCC_A12 : MN TI : MN TI : MN TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): CBCC_A12, type code %A, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): CBCC_A12, type code %A, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 57: PHASE CBCC_A12 %A 2 1 1 !
@@ -298,35 +298,35 @@ _tdb: _tdb:MnTi-09Che.tdb:CUB_A13, tdb:MnTi-16Kha.tdb:CUB_A13, tdb:MnTi-22Zhe.td
 
 ### TDB models of CUB_A13 (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): CUB_A13, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): CUB_A13, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 47: PHASE CUB_A13 % 2 1 1 !
 48: CONST CUB_A13 : MN% TI : VA : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): CUB_A13, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): CUB_A13, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 45: PHASE CUB_A13 % 2 1 1 !
 46: CONST CUB_A13 : MN% TI : VA : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): CUB_A13, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): CUB_A13, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 54: PHASE CUB_A13 % 2 1 1 !
 55: CONST CUB_A13 : MN% TI : VA : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): CUB_A13, type code %K, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): CUB_A13, type code %K, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 68: PHASE CUB_A13 %K 3 0.4 0.6 1 !
 69: CONST CUB_A13 : MN TI : MN TI : VA : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): CUB_A13, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): CUB_A13, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 62: PHASE CUB_A13 % 2 1 1 !
@@ -359,35 +359,35 @@ _tdb: _tdb:MnTi-09Che.tdb:FCC_A1, tdb:MnTi-16Kha.tdb:FCC_A1, tdb:MnTi-22Zhe.tdb:
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): FCC_A1, type code %A, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): FCC_A1, type code %A, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MN% TI : VA : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): FCC_A1, type code %A, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): FCC_A1, type code %A, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : MN% TI : VA : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): FCC_A1, type code %A, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): FCC_A1, type code %A, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : MN% TI : VA : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): FCC_A1, type code %A, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): FCC_A1, type code %A, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
 39: CONST FCC_A1 : MN% TI : VA : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 42: PHASE FCC_A1 %A 2 1 1 !
@@ -420,35 +420,35 @@ _tdb: _tdb:MnTi-09Che.tdb:HCP_A3, tdb:MnTi-16Kha.tdb:HCP_A3, tdb:MnTi-22Zhe.tdb:
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): HCP_A3, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): HCP_A3, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 37: PHASE HCP_A3 % 2 1 0.5 !
 38: CONST HCP_A3 : MN TI% : VA : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): HCP_A3, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): HCP_A3, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 35: PHASE HCP_A3 % 2 1 0.5 !
 36: CONST HCP_A3 : MN TI% : VA : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): HCP_A3, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): HCP_A3, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 44: PHASE HCP_A3 % 2 1 0.5 !
 45: CONST HCP_A3 : MN TI% : VA : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): HCP_A3, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): HCP_A3, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 48: PHASE HCP_A3 % 2 1 0.5 !
 49: CONST HCP_A3 : MN TI% : VA : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): HCP_A3, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): HCP_A3, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 52: PHASE HCP_A3 % 2 1 0.5 !
@@ -483,35 +483,35 @@ _tdb: _tdb:MnTi-09Che.tdb:LIQUID, tdb:MnTi-16Kha.tdb:LIQUID, tdb:MnTi-22Zhe.tdb:
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): LIQUID, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): LIQUID, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MN TI : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): LIQUID, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): LIQUID, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : MN TI : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): LIQUID, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): LIQUID, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : MN TI : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): LIQUID, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): LIQUID, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 33: PHASE LIQUID:L % 1 1 !
 34: CONST LIQUID:L : MN TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): LIQUID, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): LIQUID, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 37: PHASE LIQUID:L % 1 1 !
@@ -549,21 +549,21 @@ _tdb: _tdb:MnTi-16Kha.tdb:MN11TI9, tdb:MnTi-22Zhe.tdb:MN11TI9, tdb:MnTi-23Wal-3g
 
 ### TDB models of MN11TI9 (3): PHASE and CONSTITUENT statements as written
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): MN11TI9, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): MN11TI9, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 65: PHASE MN11TI9 % 2 0.55 0.45 !
 66: CONST MN11TI9 : MN : TI : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): MN11TI9, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): MN11TI9, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 74: PHASE MN11TI9 % 2 0.55 0.45 !
 75: CONST MN11TI9 : MN : TI : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN11TI9, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN11TI9, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 88: PHASE MN11TI9 % 2 0.55 0.45 !
@@ -596,7 +596,7 @@ _tdb: _tdb:MnTi-98Sau-LB.tdb:MN2TI_C14
 
 ### TDB models of MN2TI_C14 (1): PHASE and CONSTITUENT statements as written
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): MN2TI_C14, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): MN2TI_C14, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 77: PHASE MN2TI_C14 % 2 2 1 !
@@ -621,35 +621,35 @@ _tdb: _tdb:MnTi-09Che.tdb:MN3TI, tdb:MnTi-16Kha.tdb:MN3TI, tdb:MnTi-22Zhe.tdb:MN
 
 ### TDB models of MN3TI (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): MN3TI, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): MN3TI, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 57: PHASE MN3TI % 2 3 1 !
 58: CONST MN3TI : MN : TI : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): MN3TI, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): MN3TI, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 55: PHASE MN3TI % 2 3 1 !
 56: CONST MN3TI : MN : TI : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): MN3TI, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): MN3TI, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 64: PHASE MN3TI % 2 3 1 !
 65: CONST MN3TI : MN : TI : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN3TI, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN3TI, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 78: PHASE MN3TI % 2 0.75 0.25 !
 79: CONST MN3TI : MN : TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): MN3TI, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): MN3TI, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 72: PHASE MN3TI % 2 3 1 !
@@ -692,35 +692,35 @@ _tdb: _tdb:MnTi-09Che.tdb:MN4TI, tdb:MnTi-16Kha.tdb:MN4TI, tdb:MnTi-22Zhe.tdb:MN
 
 ### TDB models of MN4TI (5): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): MN4TI, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): MN4TI, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 52: PHASE MN4TI % 2 0.815 0.185 !
 53: CONST MN4TI : MN : TI : !
 ~~~~
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): MN4TI, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): MN4TI, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 50: PHASE MN4TI % 2 0.815 0.185 !
 51: CONST MN4TI : MN : TI : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): MN4TI, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): MN4TI, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 59: PHASE MN4TI % 2 0.815 0.185 !
 60: CONST MN4TI : MN : TI : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN4TI, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN4TI, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 73: PHASE MN4TI % 2 0.815 0.185 !
 74: CONST MN4TI : MN : TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): MN4TI, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): MN4TI, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 67: PHASE MN4TI % 2 0.815 0.185 !
@@ -760,21 +760,21 @@ _tdb: _tdb:MnTi-16Kha.tdb:MN9TI11, tdb:MnTi-22Zhe.tdb:MN9TI11, tdb:MnTi-23Wal-3g
 
 ### TDB models of MN9TI11 (3): PHASE and CONSTITUENT statements as written
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): MN9TI11, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): MN9TI11, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 75: PHASE MN9TI11 % 2 0.45 0.55 !
 76: CONST MN9TI11 : MN : TI : !
 ~~~~
 
-[MnTi-22Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-22Zhe.tdb): MN9TI11, type code %, sha256 `99449a8d5fb4479a…`
+[MnTi-22Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-22Zhe.tdb): MN9TI11, type code %, sha256 `99449a8d5fb4479a…`
 
 ~~~~text
 79: PHASE MN9TI11 % 2 0.45 0.55 !
 80: CONST MN9TI11 : MN : TI : !
 ~~~~
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN9TI11, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): MN9TI11, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 98: PHASE MN9TI11 % 2 0.45 0.55 !
@@ -810,7 +810,7 @@ _tdb: _tdb:MnTi-16Kha.tdb:MNTI
 
 ### TDB models of MNTI (1): PHASE and CONSTITUENT statements as written
 
-[MnTi-16Kha.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-16Kha.tdb): MNTI, type code %, sha256 `dc339ab958115ef9…`
+[MnTi-16Kha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-16Kha.tdb): MNTI, type code %, sha256 `dc339ab958115ef9…`
 
 ~~~~text
 70: PHASE MNTI % 2 1 1 !
@@ -841,14 +841,14 @@ _tdb: _tdb:MnTi-09Che.tdb:MNTI_ALPHA, tdb:MnTi-98Sau-LB.tdb:MNTI_ALPHA
 
 ### TDB models of MNTI_ALPHA (2): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): MNTI_ALPHA, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): MNTI_ALPHA, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 67: PHASE MNTI_ALPHA % 2 1 1 !
 68: CONST MNTI_ALPHA : MN : TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): MNTI_ALPHA, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): MNTI_ALPHA, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 87: PHASE MNTI_ALPHA % 2 1 1 !
@@ -879,14 +879,14 @@ _tdb: _tdb:MnTi-09Che.tdb:MNTI_BETA, tdb:MnTi-98Sau-LB.tdb:MNTI_BETA
 
 ### TDB models of MNTI_BETA (2): PHASE and CONSTITUENT statements as written
 
-[MnTi-09Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-09Che.tdb): MNTI_BETA, type code %, sha256 `90819a39b26e29cd…`
+[MnTi-09Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-09Che.tdb): MNTI_BETA, type code %, sha256 `90819a39b26e29cd…`
 
 ~~~~text
 72: PHASE MNTI_BETA % 2 0.515 0.485 !
 73: CONST MNTI_BETA : MN : TI : !
 ~~~~
 
-[MnTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-98Sau-LB.tdb): MNTI_BETA, type code %, sha256 `69981aa4700ea97a…`
+[MnTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-98Sau-LB.tdb): MNTI_BETA, type code %, sha256 `69981aa4700ea97a…`
 
 ~~~~text
 92: PHASE MNTI_BETA % 2 0.515 0.485 !
@@ -913,7 +913,7 @@ _tdb: _tdb:MnTi-23Wal-3g.tdb:MNTI_D8B
 
 ### TDB models of MNTI_D8B (1): PHASE and CONSTITUENT statements as written
 
-[MnTi-23Wal-3g.tdb](https://orchid-project.org/data/databases/sgte-binary/MnTi-23Wal-3g.tdb): MNTI_D8B, type code %, sha256 `d277a6ab26486e94…`
+[MnTi-23Wal-3g.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnTi-23Wal-3g.tdb): MNTI_D8B, type code %, sha256 `d277a6ab26486e94…`
 
 ~~~~text
 93: PHASE MNTI_D8B % 2 0.5 0.5 !
@@ -927,8 +927,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -938,22 +938,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

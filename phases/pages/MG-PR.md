@@ -29,7 +29,7 @@ Table: Phases of the Mg–Pr system (11)
 - Id: `phase:mg-pr:bcc-a2`; status `assigned`
 - Structure: W · A2 · cI2 · Im-3m (229); type `st:a2-w-ci2`; tier A: standard phase name; confidence high
 - Stability: stable in 2 of 3 calculated diagram(s): 782.6–2499 K, x(Pr) 0.63957–1
-- Literature: 18 values (18 accepted) from 3 papers
+- Literature: 18 values (16 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:bcc-a2)
 
 Names (7): _corpus: _corpus:phase:mg-pr:bcc-a2  
@@ -39,21 +39,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:BCC_A2, tdb:MgPr-08Guo.tdb:BCC_A2, tdb:MgPr-15Wan.tdb:
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): BCC_A2, type code %B, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): BCC_A2, type code %B, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : MG PR% : VA% : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): BCC_A2, type code %B, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): BCC_A2, type code %B, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : MG PR% : VA% : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): BCC_A2, type code %B, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): BCC_A2, type code %B, sha256 `43684dde82c30e77…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
@@ -92,7 +92,7 @@ _tdb: _tdb:MgPr-08Guo.tdb:B2_BCC
 
 ### TDB models of B2_BCC (1): PHASE and CONSTITUENT statements as written
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): B2_BCC, type code %BO, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): B2_BCC, type code %BO, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 41: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -113,7 +113,7 @@ _cited as the source of values for this phase_
 - Id: `phase:mg-pr:dhcp-a3`; status `assigned`
 - Structure: alpha-La · A3' · hP4 · P6_3/mmc (194); type `st:a3-alpha-la-hp4`; tier A: standard phase name; confidence high
 - Stability: stable in 3 of 3 calculated diagram(s): 300–2500 K, x(Pr) 0.21896–1
-- Literature: 9 values (9 accepted) from 3 papers
+- Literature: 9 values (8 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:dhcp-a3)
 
 Names (8): _corpus: _corpus:phase:mg-pr:dhcp-a3, corpus:phase:mg-pr:dhcp  
@@ -123,21 +123,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:DHCP, tdb:MgPr-08Guo.tdb:DHCP, tdb:MgPr-15Wan.tdb:DHCP
 
 ### TDB models of DHCP (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): DHCP, type code %A, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): DHCP, type code %A, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 44: PHASE DHCP %A 1 1 !
 45: CONST DHCP : MG PR% : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): DHCP, type code %A, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): DHCP, type code %A, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 51: PHASE DHCP %A 1 1 !
 52: CONST DHCP : MG PR% : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): DHCP, type code %A, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): DHCP, type code %A, sha256 `43684dde82c30e77…`
 
 ~~~~text
 40: PHASE DHCP %A 1 1 !
@@ -173,21 +173,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:FCC_A1, tdb:MgPr-08Guo.tdb:FCC_A1, tdb:MgPr-15Wan.tdb:
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): FCC_A1, type code %A, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): FCC_A1, type code %A, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : MG PR : VA% : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): FCC_A1, type code %A, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): FCC_A1, type code %A, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : MG PR : VA% : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): FCC_A1, type code %A, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): FCC_A1, type code %A, sha256 `43684dde82c30e77…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
@@ -208,7 +208,7 @@ _assessment that models this phase_
 - Id: `phase:mg-pr:hcp-a3`; status `assigned`
 - Structure: Mg · A3 · hP2 · P6_3/mmc (194); type `st:a3-mg-hp2`; tier A: standard phase name; confidence high
 - Stability: stable in 3 of 3 calculated diagram(s): 300–932.95 K, x(Pr) 0–0.00237
-- Literature: 9 values (9 accepted) from 3 papers
+- Literature: 9 values (8 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:hcp-a3)
 
 Names (7): _corpus: _corpus:phase:mg-pr:hcp-a3  
@@ -218,21 +218,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:HCP_A3, tdb:MgPr-08Guo.tdb:HCP_A3, tdb:MgPr-15Wan.tdb:
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): HCP_A3, type code %A, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): HCP_A3, type code %A, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : MG% PR : VA% : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): HCP_A3, type code %A, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): HCP_A3, type code %A, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : MG% PR : VA% : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): HCP_A3, type code %A, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): HCP_A3, type code %A, sha256 `43684dde82c30e77…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
@@ -259,7 +259,7 @@ _cited as the source of values for this phase_
 - Id: `phase:mg-pr:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
 - Stability: stable in 3 of 3 calculated diagram(s): 837.03–2500 K, x(Pr) 0–1
-- Literature: 69 values (69 accepted) from 3 papers
+- Literature: 69 values (61 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:liquid)
 
 Names (8): _corpus: _corpus:phase:mg-pr:liquid  
@@ -269,21 +269,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:LIQUID, tdb:MgPr-08Guo.tdb:LIQUID, tdb:MgPr-15Wan.tdb:
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): LIQUID, type code %, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): LIQUID, type code %, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : MG PR : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): LIQUID, type code %, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): LIQUID, type code %, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : MG PR : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): LIQUID, type code %, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): LIQUID, type code %, sha256 `43684dde82c30e77…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
@@ -311,7 +311,7 @@ _cited as the source of values for this phase_
 - Structure: Mn12Th · D2_b · tI26 · I4/mmm (139); type `st:d2-b-mn12th-ti26`; tier A: standard phase name; confidence high
 - Stoichiometry: Mg 0.9231, Pr 0.0769
 - Stability: stable in 3 of 3 calculated diagram(s): 300–852.72 K, x(Pr) 0.07692–0.07692
-- Literature: 17 values (17 accepted) from 3 papers
+- Literature: 17 values (15 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:mg12pr-d2b)
 
 Names (7): _corpus: _corpus:phase:mg-pr:mg12pr-d2b  
@@ -321,21 +321,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:MG12PR_D2B, tdb:MgPr-08Guo.tdb:MG12PR_D2B, tdb:MgPr-15
 
 ### TDB models of MG12PR_D2B (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): MG12PR_D2B, type code %, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): MG12PR_D2B, type code %, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 49: PHASE MG12PR_D2B % 2 12 1 !
 50: CONST MG12PR_D2B : MG : PR : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): MG12PR_D2B, type code %, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): MG12PR_D2B, type code %, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 56: PHASE MG12PR_D2B % 2 12 1 !
 57: CONST MG12PR_D2B : MG : PR : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): MG12PR_D2B, type code %, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): MG12PR_D2B, type code %, sha256 `43684dde82c30e77…`
 
 ~~~~text
 45: PHASE MG12PR_D2B % 2 12 1 !
@@ -363,7 +363,7 @@ _cited as the source of values for this phase_
 - Structure: Cu2Mg · C15 · cF24 · Fd-3m (227); type `st:c15-cu2mg-cf24`; tier A: standard phase name; confidence high
 - Stoichiometry: Mg 0.6667, Pr 0.3333
 - Stability: stable in 3 of 3 calculated diagram(s): 932.78–1012.8 K, x(Pr) 0.33333–0.33333
-- Literature: 26 values (26 accepted) from 3 papers
+- Literature: 26 values (23 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:mg2pr-c15)
 
 Names (8): _corpus: _corpus:phase:mg-pr:mg2pr-c15  
@@ -373,21 +373,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:MG2PR_C15, tdb:MgPr-08Guo.tdb:MG2PR_C15, tdb:MgPr-15Wa
 
 ### TDB models of MG2PR_C15 (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): MG2PR_C15, type code %, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): MG2PR_C15, type code %, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 64: PHASE MG2PR_C15 % 2 2 1 !
 65: CONST MG2PR_C15 : MG : PR : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): MG2PR_C15, type code %, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): MG2PR_C15, type code %, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 71: PHASE MG2PR_C15 % 2 2 1 !
 72: CONST MG2PR_C15 : MG : PR : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): MG2PR_C15, type code %, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): MG2PR_C15, type code %, sha256 `43684dde82c30e77…`
 
 ~~~~text
 60: PHASE MG2PR_C15 % 2 2 1 !
@@ -414,7 +414,7 @@ _cited as the source of values for this phase_
 - Id: `phase:mg-pr:mg3pr-d03`; status `assigned`
 - Structure: BiF3 · D0_3 · cF16 · Fm-3m (225); type `st:d0-3-bif3-cf16`; tier A: standard phase name; confidence high
 - Stability: stable in 3 of 3 calculated diagram(s): 300–1063.03 K, x(Pr) 0.17988–0.25
-- Literature: 35 values (35 accepted) from 3 papers
+- Literature: 35 values (31 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:mg3pr-d03)
 
 Names (7): _corpus: _corpus:phase:mg-pr:mg3pr-d03  
@@ -424,21 +424,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:MG3PR_D03, tdb:MgPr-08Guo.tdb:MG3PR_D03, tdb:MgPr-15Wa
 
 ### TDB models of MG3PR_D03 (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): MG3PR_D03, type code %, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): MG3PR_D03, type code %, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 59: PHASE MG3PR_D03 % 2 3 1 !
 60: CONST MG3PR_D03 : MG : MG PR% : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): MG3PR_D03, type code %, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): MG3PR_D03, type code %, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 66: PHASE MG3PR_D03 % 2 3 1 !
 67: CONST MG3PR_D03 : MG : MG PR% : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): MG3PR_D03, type code %, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): MG3PR_D03, type code %, sha256 `43684dde82c30e77…`
 
 ~~~~text
 55: PHASE MG3PR_D03 % 2 3 1 !
@@ -467,7 +467,7 @@ _cited as the source of values for this phase_
 - Structure source: B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, supplementary crystallographic table (mmc2) [doi:10.1016/j.calphad.2025.102833](https://doi.org/10.1016/j.calphad.2025.102833)
 - Caveat: not certain from the name or DFT alone (no_structure_token, off_stoichiometric_model); structure as stated in the SGTE crystallographic table for this phase name and system
 - Stability: stable in 3 of 3 calculated diagram(s): 300–862.94 K, x(Pr) 0.10722–0.1087
-- Literature: 17 values (17 accepted) from 3 papers
+- Literature: 17 values (15 accepted) from 3 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:mg41pr5)
 
 Names (7): _corpus: _corpus:phase:mg-pr:mg41pr5  
@@ -477,21 +477,21 @@ _tdb: _tdb:MgPr-05Guo.tdb:MG41PR5, tdb:MgPr-08Guo.tdb:MG41PR5, tdb:MgPr-15Wan.td
 
 ### TDB models of MG41PR5 (3): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): MG41PR5, type code %, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): MG41PR5, type code %, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 54: PHASE MG41PR5 % 2 41 5 !
 55: CONST MG41PR5 : MG% PR : MG PR% : !
 ~~~~
 
-[MgPr-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-08Guo.tdb): MG41PR5, type code %, sha256 `33b8964cbc88b29c…`
+[MgPr-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-08Guo.tdb): MG41PR5, type code %, sha256 `33b8964cbc88b29c…`
 
 ~~~~text
 61: PHASE MG41PR5 % 2 41 5 !
 62: CONST MG41PR5 : MG : PR : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): MG41PR5, type code %, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): MG41PR5, type code %, sha256 `43684dde82c30e77…`
 
 ~~~~text
 50: PHASE MG41PR5 % 2 41 5 !
@@ -519,7 +519,7 @@ _cited as the source of values for this phase_
 - Structure: CsCl · B2 · cP2 · Pm-3m (221); type `st:b2-cscl-cp2`; tier A: standard phase name; confidence high
 - Caveat: partitioned order/disorder model in MgPr-05Guo.tdb also describes the disordered state
 - Stability: stable in 2 of 2 calculated diagram(s): 300–1071 K, x(Pr) 0.4809–1
-- Literature: 33 values (33 accepted) from 2 papers
+- Literature: 33 values (28 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:mg-pr:mgpr-b2)
 
 Names (5): _corpus: _corpus:phase:mg-pr:mgpr-b2  
@@ -529,14 +529,14 @@ _tdb: _tdb:MgPr-05Guo.tdb:MGPR_B2, tdb:MgPr-15Wan.tdb:MGPR_B2
 
 ### TDB models of MGPR_B2 (2): PHASE and CONSTITUENT statements as written
 
-[MgPr-05Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-05Guo.tdb): MGPR_B2, type code %, sha256 `663c0d9edf4eb106…`
+[MgPr-05Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-05Guo.tdb): MGPR_B2, type code %, sha256 `663c0d9edf4eb106…`
 
 ~~~~text
 69: PHASE MGPR_B2 % 2 1 1 !
 70: CONST MGPR_B2 : MG% PR : MG PR% : !
 ~~~~
 
-[MgPr-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgPr-15Wan.tdb): MGPR_B2, type code %, sha256 `43684dde82c30e77…`
+[MgPr-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgPr-15Wan.tdb): MGPR_B2, type code %, sha256 `43684dde82c30e77…`
 
 ~~~~text
 65: PHASE MGPR_B2 % 2 1 1 !
@@ -560,8 +560,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -571,22 +571,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

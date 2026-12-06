@@ -162,32 +162,32 @@ Table: Enthalpies of formation, Y–Zn system (27)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Y13Zn58 |  | -37 kJ/mol-atom ± 2 | 298.15 | experimental |  |  | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 17; `ORC-BKM4AVQ7QH` |  |
-| Y13Zn58 |  | -36 kJ/mol-atom |  | model |  |  | [2] Shao 2006 | Table 2, p. 4, row 16; `ORC-OKA4LRSMKZ` |  |
-| Y13Zn58 |  | -32 kJ/mol-atom |  | model |  |  | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 18; `ORC-IF2RYTTBFV` |  |
+| Y13Zn58 |  | -36 kJ/mol-atom |  | model |  |  | [2] Shao 2006 | Table 2, p. 4, row 16; `ORC-OKA4LRSMKZ.8d5624` |  |
+| Y13Zn58 |  | -32 kJ/mol-atom |  | model |  |  | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 18; `ORC-IF2RYTTBFV.548cf7` |  |
 | Y2Zn17 | [Y2Zn17](https://data.orchid-project.org/compounds/Y2Zn17.html) | -30 kJ/mol-atom ± 2 | 298.15 | experimental | -24.053 (mp-aaaabacl) | -23.192 (oqmd-17368) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 23; `ORC-QYLELMVMJR` |  |
-| Y2Zn17 | [Y2Zn17](https://data.orchid-project.org/compounds/Y2Zn17.html) | -28 kJ/mol-atom |  | model | -24.053 (mp-aaaabacl) | -23.192 (oqmd-17368) | [2] Shao 2006 | Table 2, p. 4, row 22; `ORC-WPGMJD33FW` |  |
-| Y2Zn17 | [Y2Zn17](https://data.orchid-project.org/compounds/Y2Zn17.html) | -18 kJ/mol-atom |  | model | -24.053 (mp-aaaabacl) | -23.192 (oqmd-17368) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 24; `ORC-ASJX6RDYQN` |  |
+| Y2Zn17 | [Y2Zn17](https://data.orchid-project.org/compounds/Y2Zn17.html) | -28 kJ/mol-atom |  | model | -24.053 (mp-aaaabacl) | -23.192 (oqmd-17368) | [2] Shao 2006 | Table 2, p. 4, row 22; `ORC-WPGMJD33FW.853d8f` |  |
+| Y2Zn17 | [Y2Zn17](https://data.orchid-project.org/compounds/Y2Zn17.html) | -18 kJ/mol-atom |  | model | -24.053 (mp-aaaabacl) | -23.192 (oqmd-17368) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 24; `ORC-ASJX6RDYQN.fed90c` |  |
 | Y3Zn11 | [Y3Zn11](https://data.orchid-project.org/compounds/Y3Zn11.html) | -40 kJ/mol-atom ± 2 | 298.15 | experimental | -33.683 (mp-aaackuls) | -33.029 (oqmd-1454495) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 14; `ORC-S5WKD7Y6NS` |  |
-| Y3Zn11 | [Y3Zn11](https://data.orchid-project.org/compounds/Y3Zn11.html) | -38.743 kJ/mol-atom |  | model | -33.683 (mp-aaackuls) | -33.029 (oqmd-1454495) | [2] Shao 2006 | Table 2, p. 4, row 13; `ORC-NHF2ANAU6L` |  |
-| Y3Zn11 | [Y3Zn11](https://data.orchid-project.org/compounds/Y3Zn11.html) | -36 kJ/mol-atom |  | model | -33.683 (mp-aaackuls) | -33.029 (oqmd-1454495) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 15; `ORC-3TVNGUWM7F` |  |
-| YZn | [YZn](https://data.orchid-project.org/compounds/YZn.html) | -54 kJ/mol-atom |  | model | -35.389 (mp-aaaaadsu) | -35.032 (oqmd-31121) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 3; `ORC-4C6ZOE4WD7` |  |
+| Y3Zn11 | [Y3Zn11](https://data.orchid-project.org/compounds/Y3Zn11.html) | -38.743 kJ/mol-atom |  | model | -33.683 (mp-aaackuls) | -33.029 (oqmd-1454495) | [2] Shao 2006 | Table 2, p. 4, row 13; `ORC-NHF2ANAU6L.d79286` |  |
+| Y3Zn11 | [Y3Zn11](https://data.orchid-project.org/compounds/Y3Zn11.html) | -36 kJ/mol-atom |  | model | -33.683 (mp-aaackuls) | -33.029 (oqmd-1454495) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 15; `ORC-3TVNGUWM7F.311efb` |  |
+| YZn | [YZn](https://data.orchid-project.org/compounds/YZn.html) | -54 kJ/mol-atom |  | model | -35.389 (mp-aaaaadsu) | -35.032 (oqmd-31121) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 3; `ORC-4C6ZOE4WD7.18ddf5` |  |
 | YZn | [YZn](https://data.orchid-project.org/compounds/YZn.html) | -48 kJ/mol-atom ± 2 | 298.15 | experimental | -35.389 (mp-aaaaadsu) | -35.032 (oqmd-31121) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 2; `ORC-4WDHF5TLRR` |  |
-| YZn | [YZn](https://data.orchid-project.org/compounds/YZn.html) | -47 kJ/mol-atom |  | model | -35.389 (mp-aaaaadsu) | -35.032 (oqmd-31121) | [2] Shao 2006 | Table 2, p. 4, row 1; `ORC-LGGHU7ECVB` |  |
-| YZn12 | [YZn12](https://data.orchid-project.org/compounds/YZn12.html) | -23.07 kJ/mol-atom |  | model | -17.93 (mp-aaaabtry) | -17.693 (oqmd-18184) | [2] Shao 2006 | Table 2, p. 4, row 25; `ORC-QPOA3ADAGR` |  |
+| YZn | [YZn](https://data.orchid-project.org/compounds/YZn.html) | -47 kJ/mol-atom |  | model | -35.389 (mp-aaaaadsu) | -35.032 (oqmd-31121) | [2] Shao 2006 | Table 2, p. 4, row 1; `ORC-LGGHU7ECVB.48b313` |  |
+| YZn12 | [YZn12](https://data.orchid-project.org/compounds/YZn12.html) | -23.07 kJ/mol-atom |  | model | -17.93 (mp-aaaabtry) | -17.693 (oqmd-18184) | [2] Shao 2006 | Table 2, p. 4, row 25; `ORC-QPOA3ADAGR.99b192` |  |
 | YZn12 | [YZn12](https://data.orchid-project.org/compounds/YZn12.html) | -23 kJ/mol-atom ± 2 | 298.15 | experimental | -17.93 (mp-aaaabtry) | -17.693 (oqmd-18184) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 26; `ORC-JK4GOT6CE3` |  |
-| YZn12 | [YZn12](https://data.orchid-project.org/compounds/YZn12.html) | -13 kJ/mol-atom |  | model | -17.93 (mp-aaaabtry) | -17.693 (oqmd-18184) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 27; `ORC-4SXBO5VT6G` |  |
+| YZn12 | [YZn12](https://data.orchid-project.org/compounds/YZn12.html) | -13 kJ/mol-atom |  | model | -17.93 (mp-aaaabtry) | -17.693 (oqmd-18184) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 27; `ORC-4SXBO5VT6G.f2ce1e` |  |
 | YZn3 | [YZn3](https://data.orchid-project.org/compounds/YZn3.html) | -43 kJ/mol-atom ± 2 | 298.15 | experimental | -36.331 (mp-aaaabtrw) | -35.662 (oqmd-18182) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 11; `ORC-ZI4RGRY3NW` |  |
-| YZn3 | [YZn3](https://data.orchid-project.org/compounds/YZn3.html) | -42 kJ/mol-atom |  | model | -36.331 (mp-aaaabtrw) | -35.662 (oqmd-18182) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 12; `ORC-HEF3ABFPPT` |  |
-| YZn3 | [YZn3](https://data.orchid-project.org/compounds/YZn3.html) | -41.5 kJ/mol-atom |  | model | -36.331 (mp-aaaabtrw) | -35.662 (oqmd-18182) | [2] Shao 2006 | Table 2, p. 4, row 10; `ORC-HLIRXXKB65` |  |
-| YZn5 | [YZn5](https://data.orchid-project.org/compounds/YZn5.html) | -34.333 kJ/mol-atom |  | model | -28.528 (mp-aaaabtrx) | -28.183 (oqmd-18183) | [2] Shao 2006 | Table 2, p. 4, row 19; `ORC-NYHZV35V7G` |  |
+| YZn3 | [YZn3](https://data.orchid-project.org/compounds/YZn3.html) | -42 kJ/mol-atom |  | model | -36.331 (mp-aaaabtrw) | -35.662 (oqmd-18182) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 12; `ORC-HEF3ABFPPT.319032` |  |
+| YZn3 | [YZn3](https://data.orchid-project.org/compounds/YZn3.html) | -41.5 kJ/mol-atom |  | model | -36.331 (mp-aaaabtrw) | -35.662 (oqmd-18182) | [2] Shao 2006 | Table 2, p. 4, row 10; `ORC-HLIRXXKB65.7255cb` |  |
+| YZn5 | [YZn5](https://data.orchid-project.org/compounds/YZn5.html) | -34.333 kJ/mol-atom |  | model | -28.528 (mp-aaaabtrx) | -28.183 (oqmd-18183) | [2] Shao 2006 | Table 2, p. 4, row 19; `ORC-NYHZV35V7G.6b695d` |  |
 | YZn5 | [YZn5](https://data.orchid-project.org/compounds/YZn5.html) | -33 kJ/mol-atom ± 2 | 298.15 | experimental | -28.528 (mp-aaaabtrx) | -28.183 (oqmd-18183) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 20; `ORC-TLCAGNUBYU` |  |
-| YZn5 | [YZn5](https://data.orchid-project.org/compounds/YZn5.html) | -25 kJ/mol-atom |  | model | -28.528 (mp-aaaabtrx) | -28.183 (oqmd-18183) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 21; `ORC-6K6WPHOAAR` |  |
+| YZn5 | [YZn5](https://data.orchid-project.org/compounds/YZn5.html) | -25 kJ/mol-atom |  | model | -28.528 (mp-aaaabtrx) | -28.183 (oqmd-18183) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 21; `ORC-6K6WPHOAAR.45600f` |  |
 | αYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -52 kJ/mol-atom ± 2 | 298.15 | experimental | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 5; `ORC-GV3DOSR2KO` |  |
-| αYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -51 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 6; `ORC-DHWCCNM2FA` |  |
-| αYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -48 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006 | Table 2, p. 4, row 4; `ORC-YAJ75SEQTO` |  |
-| βYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -51 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 9; `ORC-EPK7GU6TMX` |  |
+| αYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -51 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 6; `ORC-DHWCCNM2FA.1d1cd7` |  |
+| αYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -48 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006 | Table 2, p. 4, row 4; `ORC-YAJ75SEQTO.8e7830` |  |
+| βYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -51 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006; _cites F 1988_ | Table 2, p. 4, row 9; `ORC-EPK7GU6TMX.607ad7` |  |
 | βYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -49 kJ/mol-atom ± 2 | 298.15 | experimental | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 2, p. 4, row 8; `ORC-EC3ASAA6YL` |  |
-| βYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -46 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006 | Table 2, p. 4, row 7; `ORC-DBPD3UL3HT` |  |
+| βYZn2 | [YZn2](https://data.orchid-project.org/compounds/YZn2.html) | -46 kJ/mol-atom |  | model | -33.869 (mp-aaacjajm) | -39.541 (oqmd-1370325) | [2] Shao 2006 | Table 2, p. 4, row 7; `ORC-DBPD3UL3HT.87b7e1` |  |
 
 ## Other properties
 
@@ -198,58 +198,58 @@ Table: Formation, Y–Zn system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28 kJ/mol-atom ± 1 | 773.15 | Y13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 30; `ORC-QNRWY44J53` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.4 kJ/mol-atom | 773.15 | Y13Zn58; _alloy: Zn 0.816901_ | model | [1] Liu 2008 | Table 4, p. 5, row 29; `ORC-VTMZ5TRI2H` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.4 kJ/mol-atom | 773.15 | Y13Zn58; _alloy: Zn 0.816901_ | model | [1] Liu 2008 | Table 4, p. 5, row 29; `ORC-VTMZ5TRI2H.03b6fe` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21 kJ/mol-atom ± 1 | 773.15 | Y2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 42; `ORC-7NL4OM42MO` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.2 kJ/mol-atom | 773.15 | Y2Zn17; _alloy: Zn 0.894737_ | model | [1] Liu 2008 | Table 4, p. 5, row 40; `ORC-ACCLKVXZFK` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.2 kJ/mol-atom | 773.15 | Y2Zn17; _alloy: Zn 0.894737_ | model | [1] Liu 2008 | Table 4, p. 5, row 40; `ORC-ACCLKVXZFK.e18e97` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23 kJ/mol-atom ± 1 | 773.15 | Y2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 41; `ORC-T3VGUK7VNP` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30 kJ/mol-atom ± 1 | 773.15 | Y3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 24; `ORC-EAPMZ57DO4` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31.2 kJ/mol-atom | 773.15 | Y3Zn11; _alloy: Zn 0.785714_ | model | [1] Liu 2008 | Table 4, p. 5, row 22; `ORC-IUOJQTBLHR` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31.2 kJ/mol-atom | 773.15 | Y3Zn11; _alloy: Zn 0.785714_ | model | [1] Liu 2008 | Table 4, p. 5, row 22; `ORC-IUOJQTBLHR.e4af24` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31 kJ/mol-atom ± 1 | 773.15 | Y3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 23; `ORC-OWLHFM4GOR` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -38.27 kJ/mol-atom | 773.15 | YZn; _alloy: Zn 0.5_ | model | [1] Liu 2008 | Table 4, p. 5, row 1; `ORC-JGFOM3SNEB` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -38.27 kJ/mol-atom | 773.15 | YZn; _alloy: Zn 0.5_ | model | [1] Liu 2008 | Table 4, p. 5, row 1; `ORC-JGFOM3SNEB.03a3a0` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -36 kJ/mol-atom ± 1 | 773.15 | YZn; _alloy: Zn 0.5_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 3; `ORC-OUFOZJAI4A` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -38 kJ/mol-atom ± 1 | 773.15 | YZn; _alloy: Zn 0.5_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 2; `ORC-WEDALIDZMD` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.4 kJ/mol-atom | 773.15 | YZn12; _alloy: Zn 0.923077_ | model | [1] Liu 2008 | Table 4, p. 5, row 47; `ORC-ENHFOJELLI` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.4 kJ/mol-atom | 773.15 | YZn12; _alloy: Zn 0.923077_ | model | [1] Liu 2008 | Table 4, p. 5, row 47; `ORC-ENHFOJELLI.468e6f` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19 kJ/mol-atom ± 1 | 773.15 | YZn12; _alloy: Zn 0.923077_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 48; `ORC-ISAX62FUFR` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16 kJ/mol-atom ± 1 | 773.15 | YZn12; _alloy: Zn 0.923077_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 49; `ORC-RKWBI757VK` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -35 kJ/mol-atom ± 1 | 773.15 | YZn3; _alloy: Zn 0.75_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 16; `ORC-AQQW4WZFCL` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32 kJ/mol-atom ± 1 | 773.15 | YZn3; _alloy: Zn 0.75_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 17; `ORC-JP3WERVVDX` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -34.1 kJ/mol-atom | 773.15 | YZn3; _alloy: Zn 0.75_ | model | [1] Liu 2008 | Table 4, p. 5, row 15; `ORC-NUGFKR6GEF` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -34.1 kJ/mol-atom | 773.15 | YZn3; _alloy: Zn 0.75_ | model | [1] Liu 2008 | Table 4, p. 5, row 15; `ORC-NUGFKR6GEF.c50ba9` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24 kJ/mol-atom ± 1 | 773.15 | YZn5; _alloy: Zn 0.833333_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 35; `ORC-4CV4EVXVXH` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.9 kJ/mol-atom | 773.15 | YZn5; _alloy: Zn 0.833333_ | model | [1] Liu 2008 | Table 4, p. 5, row 33; `ORC-KPH66G3JJ2` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.9 kJ/mol-atom | 773.15 | YZn5; _alloy: Zn 0.833333_ | model | [1] Liu 2008 | Table 4, p. 5, row 33; `ORC-KPH66G3JJ2.097c73` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29 kJ/mol-atom ± 1 | 773.15 | YZn5; _alloy: Zn 0.833333_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 34; `ORC-UAWE4UXNVE` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -38 kJ/mol-atom ± 1 | 773.15 | αYZn2; _alloy: Zn 0.666667_ | experimental | [1] Liu 2008; _cites Mason 1976_ [doi](https://doi.org/10.1007/bf02644469) | Table 4, p. 5, row 10; `ORC-HNF47QMGED` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -40 kJ/mol-atom ± 1 | 773.15 | αYZn2; _alloy: Zn 0.666667_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 9; `ORC-KURJIRUXMN` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -40.1 kJ/mol-atom | 773.15 | αYZn2; _alloy: Zn 0.666667_ | model | [1] Liu 2008 | Table 4, p. 5, row 8; `ORC-XIMX7YD7UA` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.8 kJ/mol-atom | 973.15 | Y13Zn58; _alloy: Zn 0.816901_ | model | [1] Liu 2008 | Table 4, p. 5, row 31; `ORC-FMLXDFZYN6` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -17.6 kJ/mol-atom | 973.15 | Y2Zn17; _alloy: Zn 0.894737_ | model | [1] Liu 2008 | Table 4, p. 5, row 43; `ORC-TTWM2TA2XU` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -40.1 kJ/mol-atom | 773.15 | αYZn2; _alloy: Zn 0.666667_ | model | [1] Liu 2008 | Table 4, p. 5, row 8; `ORC-XIMX7YD7UA.e4bb7f` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.8 kJ/mol-atom | 973.15 | Y13Zn58; _alloy: Zn 0.816901_ | model | [1] Liu 2008 | Table 4, p. 5, row 31; `ORC-FMLXDFZYN6.2700ec` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -17.6 kJ/mol-atom | 973.15 | Y2Zn17; _alloy: Zn 0.894737_ | model | [1] Liu 2008 | Table 4, p. 5, row 43; `ORC-TTWM2TA2XU.c25d72` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19 kJ/mol-atom ± 1 | 973.15 | Y2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 44; `ORC-XRQ7EIS5PR` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.4 kJ/mol-atom | 973.15 | Y3Zn11; _alloy: Zn 0.785714_ | model | [1] Liu 2008 | Table 4, p. 5, row 25; `ORC-DDM2AOAQRQ` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.4 kJ/mol-atom | 973.15 | Y3Zn11; _alloy: Zn 0.785714_ | model | [1] Liu 2008 | Table 4, p. 5, row 25; `ORC-DDM2AOAQRQ.4ceb55` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28 kJ/mol-atom ± 1 | 973.15 | Y3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 26; `ORC-WN3VMHD2O3` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -35.5 kJ/mol-atom | 973.15 | YZn; _alloy: Zn 0.5_ | model | [1] Liu 2008 | Table 4, p. 5, row 4; `ORC-4BWEBS56T3` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -35.5 kJ/mol-atom | 973.15 | YZn; _alloy: Zn 0.5_ | model | [1] Liu 2008 | Table 4, p. 5, row 4; `ORC-4BWEBS56T3.70948c` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -35 kJ/mol-atom ± 1 | 973.15 | YZn; _alloy: Zn 0.5_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 5; `ORC-5UEZHRIZMB` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15 kJ/mol-atom ± 1 | 973.15 | YZn12; _alloy: Zn 0.923077_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 51; `ORC-WIJNHVWWPC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.8 kJ/mol-atom | 973.15 | YZn12; _alloy: Zn 0.923077_ | model | [1] Liu 2008 | Table 4, p. 5, row 50; `ORC-WN54M62UYI` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.2 kJ/mol-atom | 973.15 | YZn3; _alloy: Zn 0.75_ | model | [1] Liu 2008 | Table 4, p. 5, row 18; `ORC-WMI73YCAIE` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.8 kJ/mol-atom | 973.15 | YZn12; _alloy: Zn 0.923077_ | model | [1] Liu 2008 | Table 4, p. 5, row 50; `ORC-WN54M62UYI.d47457` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.2 kJ/mol-atom | 973.15 | YZn3; _alloy: Zn 0.75_ | model | [1] Liu 2008 | Table 4, p. 5, row 18; `ORC-WMI73YCAIE.82125c` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31 kJ/mol-atom ± 1 | 973.15 | YZn3; _alloy: Zn 0.75_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 19; `ORC-YGB6DF2VIF` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.4 kJ/mol-atom | 973.15 | YZn5; _alloy: Zn 0.833333_ | model | [1] Liu 2008 | Table 4, p. 5, row 36; `ORC-KSHMZ3D3BD` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.4 kJ/mol-atom | 973.15 | YZn5; _alloy: Zn 0.833333_ | model | [1] Liu 2008 | Table 4, p. 5, row 36; `ORC-KSHMZ3D3BD.47d772` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25 kJ/mol-atom ± 1 | 973.15 | YZn5; _alloy: Zn 0.833333_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 37; `ORC-ZAGX362XDV` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -35.9 kJ/mol-atom | 973.15 | αYZn2; _alloy: Zn 0.666667_ | model | [1] Liu 2008 | Table 4, p. 5, row 11; `ORC-MKZLGOVMHX` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -35.9 kJ/mol-atom | 973.15 | αYZn2; _alloy: Zn 0.666667_ | model | [1] Liu 2008 | Table 4, p. 5, row 11; `ORC-MKZLGOVMHX.7a1cc2` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -36 kJ/mol-atom ± 1 | 973.15 | αYZn2; _alloy: Zn 0.666667_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 12; `ORC-QQSGPEZY6Y` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.1 kJ/mol-atom | 1173.15 | Y13Zn58; _alloy: Zn 0.816901_ | model | [1] Liu 2008 | Table 4, p. 5, row 32; `ORC-64D3MXFVAL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -14.1 kJ/mol-atom | 1173.15 | Y2Zn17; _alloy: Zn 0.894737_ | model | [1] Liu 2008 | Table 4, p. 5, row 45; `ORC-25I3MYJOWC` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.1 kJ/mol-atom | 1173.15 | Y13Zn58; _alloy: Zn 0.816901_ | model | [1] Liu 2008 | Table 4, p. 5, row 32; `ORC-64D3MXFVAL.b3a604` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -14.1 kJ/mol-atom | 1173.15 | Y2Zn17; _alloy: Zn 0.894737_ | model | [1] Liu 2008 | Table 4, p. 5, row 45; `ORC-25I3MYJOWC.4741a4` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -14 kJ/mol-atom ± 1 | 1173.15 | Y2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 46; `ORC-G5Y45RZ6TD` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.6 kJ/mol-atom | 1173.15 | Y3Zn11; _alloy: Zn 0.785714_ | model | [1] Liu 2008 | Table 4, p. 5, row 27; `ORC-GDND62J4EJ` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.6 kJ/mol-atom | 1173.15 | Y3Zn11; _alloy: Zn 0.785714_ | model | [1] Liu 2008 | Table 4, p. 5, row 27; `ORC-GDND62J4EJ.04a581` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24 kJ/mol-atom ± 1 | 1173.15 | Y3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 28; `ORC-ZDY5VS3FGO` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.7 kJ/mol-atom | 1173.15 | YZn; _alloy: Zn 0.5_ | model | [1] Liu 2008 | Table 4, p. 5, row 6; `ORC-G63HNJYYYQ` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.7 kJ/mol-atom | 1173.15 | YZn; _alloy: Zn 0.5_ | model | [1] Liu 2008 | Table 4, p. 5, row 6; `ORC-G63HNJYYYQ.2185e1` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31 kJ/mol-atom ± 1 | 1173.15 | YZn; _alloy: Zn 0.5_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 7; `ORC-XLMFSOK3OC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -9.4 kJ/mol-atom | 1173.15 | YZn12; _alloy: Zn 0.923077_ | model | [1] Liu 2008 | Table 4, p. 5, row 52; `ORC-H54BDNR4CF` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -9.4 kJ/mol-atom | 1173.15 | YZn12; _alloy: Zn 0.923077_ | model | [1] Liu 2008 | Table 4, p. 5, row 52; `ORC-H54BDNR4CF.ede6b7` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -11 kJ/mol-atom ± 1 | 1173.15 | YZn12; _alloy: Zn 0.923077_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 53; `ORC-H5FYP57CKH` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.3 kJ/mol-atom | 1173.15 | YZn3; _alloy: Zn 0.75_ | model | [1] Liu 2008 | Table 4, p. 5, row 20; `ORC-R5WWCQVQDE` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.3 kJ/mol-atom | 1173.15 | YZn3; _alloy: Zn 0.75_ | model | [1] Liu 2008 | Table 4, p. 5, row 20; `ORC-R5WWCQVQDE.47ddbc` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27 kJ/mol-atom ± 1 | 1173.15 | YZn3; _alloy: Zn 0.75_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 21; `ORC-UMASVPDMZM` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.6 kJ/mol-atom | 1173.15 | YZn5; _alloy: Zn 0.833333_ | model | [1] Liu 2008 | Table 4, p. 5, row 38; `ORC-CVELMWH67M` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.6 kJ/mol-atom | 1173.15 | YZn5; _alloy: Zn 0.833333_ | model | [1] Liu 2008 | Table 4, p. 5, row 38; `ORC-CVELMWH67M.7c07e7` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21 kJ/mol-atom ± 1 | 1173.15 | YZn5; _alloy: Zn 0.833333_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 39; `ORC-GB2SIFVF6C` |  |
 | Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32 kJ/mol-atom ± 1 | 1173.15 | βYZn2; _alloy: Zn 0.666667_ | experimental | [1] Liu 2008; _cites Chiotti 1963_ | Table 4, p. 5, row 14; `ORC-37FWLR52XC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.2 kJ/mol-atom | 1173.15 | βYZn2; _alloy: Zn 0.666667_ | model | [1] Liu 2008 | Table 4, p. 5, row 13; `ORC-MWYC7JGIBV` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.2 kJ/mol-atom | 1173.15 | βYZn2; _alloy: Zn 0.666667_ | model | [1] Liu 2008 | Table 4, p. 5, row 13; `ORC-MWYC7JGIBV.3e8af4` |  |
 
 ### Crystal structure (21)
 
@@ -288,10 +288,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -301,42 +301,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

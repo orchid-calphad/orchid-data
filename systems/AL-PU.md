@@ -120,11 +120,11 @@ Table: Enthalpies of formation, Al–Pu system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| PuAl2 |  | -159.2 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.487c6e` |  |
-| PuAl3-3H |  | -169.1 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.3d97c6` |  |
-| PuAl3-6H |  | -172.4 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.2f7e5c` |  |
-| PuAl3-9H |  | -174.3 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.160896` |  |
-| PuAl4 |  | -154.7 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.5a8190` |  |
+| PuAl2 |  | -159.2 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.751128` |  |
+| PuAl3-3H |  | -169.1 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.285ebe` |  |
+| PuAl3-6H |  | -172.4 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.601662` |  |
+| PuAl3-9H |  | -174.3 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.74428c` |  |
+| PuAl4 |  | -154.7 kJ/mol (basis unstated) |  | DFT |  |  | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.e52804` |  |
 
 ## Other properties
 
@@ -134,8 +134,8 @@ Table: Formation, Al–Pu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS°298_ | -1.4 J/mol (basis unstated)/K | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.eccc4c` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -10.4 J/mol (basis unstated)/K | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.a5c83b` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -1.4 J/mol (basis unstated)/K | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.9e2fbc` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -10.4 J/mol (basis unstated)/K | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.dff606` |  |
 
 ### Heat capacity / entropy / enthalpy (19)
 
@@ -143,25 +143,25 @@ Table: Heat capacity / entropy / enthalpy, Al–Pu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 24.1 kJ mol^-1 | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.18d3a0` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.64 kJ mol^-1 | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.527674` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.97 kJ mol−1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.1db402` |  |
-| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 32 kJ mol^-1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.2b1c76` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.97 kJ mol^-1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.53692c` |  |
-| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 32 kJ mol−1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.f74027` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.71 kJ mol−1 | 298.15 | PuAl3-6H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.a43290` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.71 kJ mol^-1 | 298.15 | PuAl3-6H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.f10c93` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.75 kJ mol^-1 | 298.15 | PuAl3-9H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.79ba08` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.75 kJ mol−1 | 298.15 | PuAl3-9H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.b4d9dd` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.98 kJ mol^-1 | 298.15 | PuAl4; _alloy: Pu 0.2_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.1d82fb` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.98 kJ mol−1 | 298.15 | PuAl4; _alloy: Pu 0.2_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.6cc2f4` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 105.3 J/mol (basis unstated)/K | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.970dff` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.3 J/mol (basis unstated)/K | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.f347fc` |  |
-| sm contribution; _printed: S°298 (el.)_ | 6.5 J/mol (basis unstated)/K | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.64073e` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 122.4 J/mol (basis unstated)/K | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.849505` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.8 J/mol (basis unstated)/K | 298.15 | PuAl3-6H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.15d19a` |  |
-| sm contribution; _printed: S°298 (el.)_ | 5 J/mol (basis unstated)/K | 298.15 | PuAl3-9H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.0ee38f` |  |
-| sm contribution; _printed: S°298 (el.)_ | 6.5 J/mol (basis unstated)/K | 298.15 | PuAl4; _alloy: Pu 0.2_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.02c620` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.64 kJ mol^-1 | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.9bdb14` |  |
+| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 24.1 kJ mol^-1 | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.b5b83b` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.97 kJ mol^-1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.1bbed7` |  |
+| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 32 kJ mol^-1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.321cc1` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.97 kJ mol−1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.5f30a9` |  |
+| heat content contribution; _printed: H°298 − H°0 (ph.)_ | 32 kJ mol−1 | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.c8a24b` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.71 kJ mol^-1 | 298.15 | PuAl3-6H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.69de5b` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.71 kJ mol−1 | 298.15 | PuAl3-6H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.e8c691` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.75 kJ mol^-1 | 298.15 | PuAl3-9H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.650b82` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.75 kJ mol−1 | 298.15 | PuAl3-9H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.cfea58` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 0.98 kJ mol−1 | 298.15 | PuAl4; _alloy: Pu 0.2_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.27d683` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.98 kJ mol^-1 | 298.15 | PuAl4; _alloy: Pu 0.2_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.4a898a` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 105.3 J/mol (basis unstated)/K | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.c09059` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.3 J/mol (basis unstated)/K | 298.15 | PuAl2; _alloy: Pu 0.333333_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 3; `ORC-EXMKTYQAEE.eaee50` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 122.4 J/mol (basis unstated)/K | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.3a7e67` |  |
+| sm contribution; _printed: S°298 (el.)_ | 6.5 J/mol (basis unstated)/K | 298.15 | PuAl3-3H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 6; `ORC-TUZYUF2AN2.9a27e1` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.8 J/mol (basis unstated)/K | 298.15 | PuAl3-6H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 7; `ORC-B5J3INFT6T.a5c4fa` |  |
+| sm contribution; _printed: S°298 (el.)_ | 5 J/mol (basis unstated)/K | 298.15 | PuAl3-9H; _alloy: Pu 0.25_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 8; `ORC-UWUMCL7YBH.fb8aea` |  |
+| sm contribution; _printed: S°298 (el.)_ | 6.5 J/mol (basis unstated)/K | 298.15 | PuAl4; _alloy: Pu 0.2_ | DFT | [1] Sedmidubský 2010 | Table 2, p. 3, row 11; `ORC-Y4LLUDKLZK.b9b9e0` |  |
 
 ### Crystal structure (12)
 
@@ -190,10 +190,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -203,42 +203,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

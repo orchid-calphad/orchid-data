@@ -117,12 +117,12 @@ Table: Enthalpies of formation, Fe–Mn system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C14 Laves FeMn2 |  | 18.636 kJ/mol-atom | 0 | DFT |  |  | [3] Zheng 2022 | Table 4, p. 6, row 11; `ORC-EXKNNWDIND.99b2b8` |  |
-| C14 Laves FeMn2 | [FeMn2](https://data.orchid-project.org/compounds/FeMn2.html) | 18.653 kJ/mol-atom | 298.15 | model |  | 14.765 (oqmd-1449617) | [3] Zheng 2022 | Table 4, p. 6, row 12; `ORC-DN4BLS2SBJ.de1cc2` |  |
-| C14 Laves MnFe2 |  | 21.311 kJ/mol-atom | 0 | DFT |  |  | [3] Zheng 2022 | Table 4, p. 6, row 13; `ORC-D4DOUX2AZK.e862ae` |  |
-| C14 Laves MnFe2 | [Fe2Mn](https://data.orchid-project.org/compounds/Fe2Mn.html) | 25.409 kJ/mol-atom | 298.15 | model |  | 16.64 (oqmd-1449732) | [3] Zheng 2022 | Table 4, p. 6, row 14; `ORC-K2V4FKD4V3.934b2d` |  |
-| fee |  | -2 kJ/mol (basis unstated) | 1443 | experimental |  |  | [4] Huang 1991; _cites ref. 1_ | p. 4; `ORC-R3OI6XYIOO.2b2d08` | “For a SO-50 alloy and with the same structure of pure elements as reference give the following enthalpy of formation of the Fe-Mn states, the experiments alloy (1): -1 kJ/mol for liquid at 1873 K, -2 kJ/mol for fee at 1443 K; of the Fe-V alloy (2): -8.6 kJ/mol for liquid at 1873 K, -5.3 kJ/mol for bee at 1623 K.” |
-| liquid |  | -1 kJ/mol (basis unstated) | 1873 | experimental |  |  | [4] Huang 1991; _cites ref. 1_ | p. 4; `ORC-R3OI6XYIOO.0b1488` | “For a SO-50 alloy and with the same structure of pure elements as reference give the following enthalpy of formation of the Fe-Mn states, the experiments alloy (1): -1 kJ/mol for liquid at 1873 K, -2 kJ/mol for fee at 1443 K; of the Fe-V alloy (2): -8.6 kJ/mol for liquid at 1873 K, -5.3 kJ/mol for bee at 1623 K.” |
+| C14 Laves FeMn2 |  | 18.636 kJ/mol-atom | 0 | DFT |  |  | [3] Zheng 2022 | Table 4, p. 6, row 11; `ORC-EXKNNWDIND.f9b3b9` |  |
+| C14 Laves FeMn2 | [FeMn2](https://data.orchid-project.org/compounds/FeMn2.html) | 18.653 kJ/mol-atom | 298.15 | model |  | 14.765 (oqmd-1449617) | [3] Zheng 2022 | Table 4, p. 6, row 12; `ORC-DN4BLS2SBJ.975528` |  |
+| C14 Laves MnFe2 |  | 21.311 kJ/mol-atom | 0 | DFT |  |  | [3] Zheng 2022 | Table 4, p. 6, row 13; `ORC-D4DOUX2AZK.f88120` |  |
+| C14 Laves MnFe2 | [Fe2Mn](https://data.orchid-project.org/compounds/Fe2Mn.html) | 25.409 kJ/mol-atom | 298.15 | model |  | 16.64 (oqmd-1449732) | [3] Zheng 2022 | Table 4, p. 6, row 14; `ORC-K2V4FKD4V3.d2f8ae` |  |
+| fee |  | -2 kJ/mol (basis unstated) | 1443 | experimental |  |  | [4] Huang 1991; _cites ref. 1_ | p. 4; `ORC-R3OI6XYIOO.6ee811` | “For a SO-50 alloy and with the same structure of pure elements as reference give the following enthalpy of formation of the Fe-Mn states, the experiments alloy (1): -1 kJ/mol for liquid at 1873 K, -2 kJ/mol for fee at 1443 K; of the Fe-V alloy (2): -8.6 kJ/mol for liquid at 1873 K, -5.3 kJ/mol for bee at 1623 K.” |
+| liquid |  | -1 kJ/mol (basis unstated) | 1873 | experimental |  |  | [4] Huang 1991; _cites ref. 1_ | p. 4; `ORC-R3OI6XYIOO.b1be4c` | “For a SO-50 alloy and with the same structure of pure elements as reference give the following enthalpy of formation of the Fe-Mn states, the experiments alloy (1): -1 kJ/mol for liquid at 1873 K, -2 kJ/mol for fee at 1443 K; of the Fe-V alloy (2): -8.6 kJ/mol for liquid at 1873 K, -5.3 kJ/mol for bee at 1623 K.” |
 
 ## Other properties
 
@@ -132,7 +132,7 @@ Table: Mixing / partial, Fe–Mn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -3.952 kJ/mol-atom |  | fcc; _alloy: Fe 0.5, Mn 0.5_ | DFT | [5] Bracq 2021 | Table 1, p. 4, row 8; `ORC-4WQALBOGIS.65ae6d` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -3.952 kJ/mol-atom |  | fcc; _alloy: Fe 0.5, Mn 0.5_ | DFT | [5] Bracq 2021 | Table 1, p. 4, row 8; `ORC-4WQALBOGIS.20bead` |  |
 | Enthalpy of mixing; _printed: heat of mixing_ | -4900 J/m01 | 1400 |  | experimental | [6] Huang 1989; _cites ref. 24_ | p. 2; `ORC-IPGZTZRFJK` | “In the 7 phase, a negative heat of mixing at 1400 K with a minimum of -4900 J/m01 was reported by Kendall et al. (24).” |
 | Enthalpy of mixing; _printed: heat of mixing_ | -3 kJ/mol-atom | 1443 |  | experimental | [6] Huang 1989; _cites ref. 4_ | p. 2; `ORC-WQGTHGAW2Z` | “Recently, Kubitx et al. (4) determined the heat of mixing at 1443. 1073 and 873 K with a minimum of -3000 J/m01 at 1443 K.” |
 
@@ -149,10 +149,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -162,42 +162,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

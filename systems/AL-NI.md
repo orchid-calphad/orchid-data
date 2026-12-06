@@ -326,51 +326,51 @@ Table: Enthalpies of formation, Al–Ni system (46)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al0.35Ni0.75 |  | -40.5672 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988 | Table 1, p. 5, row 15; `ORC-WDHQKR74W4.610fa8` |  |
-| Al0.35Ni0.75 |  | -37.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 16; `ORC-TXLIVAQRK5` |  |
-| Al0.50Ni0.50 |  | -66.8444 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988 | Table 1, p. 5, row 13; `ORC-2XDET2VQZH.247e0f` |  |
-| Al0.75Ni0.25 |  | -69.8016 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988 | Table 1, p. 5, row 9; `ORC-GTMRAZEGO6` |  |
-| Al0.75Ni0.25 |  | -37.656 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 10; `ORC-7FIH4WZZ6H` |  |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -48 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Dupin 2001_ [doi](https://doi.org/10.1016/s0364-5916%2801%2900049-9) | Table 1, p. 4, row 6; `ORC-EC4PV4FDCS` |  |
+| Al0.35Ni0.75 |  | -40.5672 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988 | Table 1, p. 5, row 15; `ORC-WDHQKR74W4.3b66eb` |  |
+| Al0.35Ni0.75 |  | -37.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 16; `ORC-TXLIVAQRK5.a13061` |  |
+| Al0.50Ni0.50 |  | -66.8444 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988 | Table 1, p. 5, row 13; `ORC-2XDET2VQZH.ec888b` |  |
+| Al0.75Ni0.25 |  | -69.8016 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988 | Table 1, p. 5, row 9; `ORC-GTMRAZEGO6.ddf4c9` |  |
+| Al0.75Ni0.25 |  | -37.656 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 10; `ORC-7FIH4WZZ6H.6b04ec` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -48 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Dupin 2001_ [doi](https://doi.org/10.1016/s0364-5916%2801%2900049-9) | Table 1, p. 4, row 6; `ORC-EC4PV4FDCS.468634` |  |
 | Al3Ni |  | -43.2 unspecified ± 1.1 | 1073 | experimental |  |  | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | p. 4; `ORC-G5IDBHNJUQ` | “The enthalpy of formation of the Al3 Ni phase has recently been determined by Chrifi-Alaoui et al. using direct reaction calorimetry \[16\]. It was reported to be -43.2 ± 1.1 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, by adopting the heat content of pure elements from Barin and Platzki \[17\].” |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -42.1 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Shi 2009_ [doi](https://doi.org/10.1016/j.jssc.2009.07.026) | Table 1, p. 4, row 5; `ORC-D7SBFXQJ57` |  |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -41 kJ/mol-atom | 298.15 | experimental | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | Table 1, p. 4, row 1; `ORC-43MKXK7KYX` |  |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -40.7 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011 | Table 1, p. 4, row 7; `ORC-GDSJAJPYXA` |  |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -39.6 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Wang 2009_ | Table 1, p. 4, row 4; `ORC-S4DM37PJNY` |  |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -38.5 kJ/mol-atom | 298.15 | experimental | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Oelsen 1937_ | Table 1, p. 4, row 2; `ORC-SAPSRXAR5G` |  |
-| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -37.7 kJ/mol-atom | 298.15 | experimental | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 1, p. 4, row 3; `ORC-XC6DYN3A4N` |  |
-| Al3Ni2 | [Al3Ni2](https://data.orchid-project.org/compounds/Al3Ni2.html) | -75.4 kJ/mol-atom | 1073 | experimental | -59.167 (mp-aaaaabor) | -59.715 (oqmd-18699) | [1] Chen 2011; _cites Bouche 1997_ | p. 5; `ORC-HDTOOGS4ME` | “Bauche et al. \[37\] measured the enthalpy of dissolution of Ni and Al3 Ni2 in Al bath, and the enthalpy of formation of Al3 Ni2 was derived to be -75.4 kJ/mol-atoms relative to solid Ni and liquid Al at 1073 K.” |
-| Al3Ni2 | [Al3Ni2](https://data.orchid-project.org/compounds/Al3Ni2.html) | -57.9 kJ/mol-atom | 1073 | experimental | -59.167 (mp-aaaaabor) | -59.715 (oqmd-18699) | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | p. 5; `ORC-3XXCIWIRG5.2d619e` | “Chrifi-Alaoui et al. \[16\] determined the enthalpy of formation of Al3 Ni2 to be -57.9 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, or -54.5 kJ/mol-atoms relative to fcc Al and fcc Ni at 298 K, which is not much higher than that of Kubaschewski \[19\], -57.7 kJ/mol at 548 K.” |
-| Al3Ni2 |  | -57.7 kJ/mol (basis unstated) | 548 | experimental |  |  | [1] Chen 2011; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | p. 5; `ORC-3XXCIWIRG5.5b27b9` | “Chrifi-Alaoui et al. \[16\] determined the enthalpy of formation of Al3 Ni2 to be -57.9 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, or -54.5 kJ/mol-atoms relative to fcc Al and fcc Ni at 298 K, which is not much higher than that of Kubaschewski \[19\], -57.7 kJ/mol at 548 K.” |
-| Al3Ni2 | [Al3Ni2](https://data.orchid-project.org/compounds/Al3Ni2.html) | -54.5 kJ/mol-atom | 298.15 | experimental | -59.167 (mp-aaaaabor) | -59.715 (oqmd-18699) | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | p. 5; `ORC-3XXCIWIRG5.a961b2` | “Chrifi-Alaoui et al. \[16\] determined the enthalpy of formation of Al3 Ni2 to be -57.9 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, or -54.5 kJ/mol-atoms relative to fcc Al and fcc Ni at 298 K, which is not much higher than that of Kubaschewski \[19\], -57.7 kJ/mol at 548 K.” |
-| B2-β |  | -73.8 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 6, p. 40, row 8; `ORC-TJ27BEONTE.3fade8` |  |
-| L10-Al2Ni2 |  | -62.999 kJ/mol (basis unstated) |  | model |  |  | [4] Yang 2022 | Table 3, p. 5, row 3; `ORC-KUWZ36QSUL` |  |
-| L10-Al2Ni2 |  | -62.264 kJ/mol (basis unstated) |  | DFT |  |  | [4] Yang 2022 | Table 3, p. 5, row 4; `ORC-COKFNM56D4` |  |
-| L12-Al3Ni |  | -21.919 kJ/mol (basis unstated) |  | DFT |  |  | [4] Yang 2022 | Table 3, p. 5, row 2; `ORC-NDLWOFTDFI` |  |
-| L12-Al3Ni |  | -21.6 kJ/mol (basis unstated) |  | model |  |  | [4] Yang 2022 | Table 3, p. 5, row 1; `ORC-TBJ5X5DFVS` |  |
-| L12-AlNi3 |  | -43.45 kJ/mol (basis unstated) |  | DFT |  |  | [4] Yang 2022 | Table 3, p. 5, row 6; `ORC-UHQVXXCWJ4` |  |
-| L12-AlNi3 |  | -43.338 kJ/mol (basis unstated) |  | model |  |  | [4] Yang 2022 | Table 3, p. 5, row 5; `ORC-6NIF4TY2DU` |  |
-| L12-γ’ |  | -42.22 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 9; `ORC-4NPP2JSIVO.14743d` |  |
-| L12-γ’ |  | -21.15 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 7; `ORC-5SQ6ZVI24R.983bd0` |  |
-| Ni3Al |  | -43.2 per mol-atom | 756 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 6; `ORC-2MP4MCUG7V.ec9611` |  |
-| Ni3Al |  | -43.2 per mol-atom | 947 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 8; `ORC-KPRJ3LE7OJ.5cc4eb` |  |
-| Ni3Al |  | -42.9 per mol-atom | 1123 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 10; `ORC-4LEVKOVO63.0e7b4d` |  |
-| Ni3Al |  | -42.3 per mol-atom | 521 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 4; `ORC-QGU6KXRRJ5.9ed92b` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -42.1 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Shi 2009_ [doi](https://doi.org/10.1016/j.jssc.2009.07.026) | Table 1, p. 4, row 5; `ORC-D7SBFXQJ57.3a64e8` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -41 kJ/mol-atom | 298.15 | experimental | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | Table 1, p. 4, row 1; `ORC-43MKXK7KYX.0ab21a` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -40.7 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011 | Table 1, p. 4, row 7; `ORC-GDSJAJPYXA.e14f8d` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -39.6 kJ/mol-atom | 298.15 | model | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Wang 2009_ | Table 1, p. 4, row 4; `ORC-S4DM37PJNY.e24c3b` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -38.5 kJ/mol-atom | 298.15 | experimental | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Oelsen 1937_ | Table 1, p. 4, row 2; `ORC-SAPSRXAR5G.c6c312` |  |
+| Al3Ni | [Al3Ni](https://data.orchid-project.org/compounds/Al3Ni.html) | -37.7 kJ/mol-atom | 298.15 | experimental | -39.068 (mp-aaabjkld) | -39.608 (oqmd-10517) | [1] Chen 2011; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 1, p. 4, row 3; `ORC-XC6DYN3A4N.a84318` |  |
+| Al3Ni2 | [Al3Ni2](https://data.orchid-project.org/compounds/Al3Ni2.html) | -75.4 kJ/mol-atom | 1073 | experimental | -59.167 (mp-aaaaabor) | -59.715 (oqmd-18699) | [1] Chen 2011; _cites Bouche 1997_ | p. 5; `ORC-HDTOOGS4ME.730823` | “Bauche et al. \[37\] measured the enthalpy of dissolution of Ni and Al3 Ni2 in Al bath, and the enthalpy of formation of Al3 Ni2 was derived to be -75.4 kJ/mol-atoms relative to solid Ni and liquid Al at 1073 K.” |
+| Al3Ni2 | [Al3Ni2](https://data.orchid-project.org/compounds/Al3Ni2.html) | -57.9 kJ/mol-atom | 1073 | experimental | -59.167 (mp-aaaaabor) | -59.715 (oqmd-18699) | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | p. 5; `ORC-3XXCIWIRG5.23fe56` | “Chrifi-Alaoui et al. \[16\] determined the enthalpy of formation of Al3 Ni2 to be -57.9 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, or -54.5 kJ/mol-atoms relative to fcc Al and fcc Ni at 298 K, which is not much higher than that of Kubaschewski \[19\], -57.7 kJ/mol at 548 K.” |
+| Al3Ni2 |  | -57.7 kJ/mol (basis unstated) | 548 | experimental |  |  | [1] Chen 2011; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | p. 5; `ORC-3XXCIWIRG5.368452` | “Chrifi-Alaoui et al. \[16\] determined the enthalpy of formation of Al3 Ni2 to be -57.9 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, or -54.5 kJ/mol-atoms relative to fcc Al and fcc Ni at 298 K, which is not much higher than that of Kubaschewski \[19\], -57.7 kJ/mol at 548 K.” |
+| Al3Ni2 | [Al3Ni2](https://data.orchid-project.org/compounds/Al3Ni2.html) | -54.5 kJ/mol-atom | 298.15 | experimental | -59.167 (mp-aaaaabor) | -59.715 (oqmd-18699) | [1] Chen 2011; _cites Chrifi-Alaoui 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900493-6) | p. 5; `ORC-3XXCIWIRG5.3f7fa8` | “Chrifi-Alaoui et al. \[16\] determined the enthalpy of formation of Al3 Ni2 to be -57.9 kJ/mol-atoms relative to fcc Al and fcc Ni at 1073 K, or -54.5 kJ/mol-atoms relative to fcc Al and fcc Ni at 298 K, which is not much higher than that of Kubaschewski \[19\], -57.7 kJ/mol at 548 K.” |
+| B2-β |  | -73.8 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 6, p. 40, row 8; `ORC-TJ27BEONTE.fbc157` |  |
+| L10-Al2Ni2 |  | -62.999 kJ/mol (basis unstated) |  | model |  |  | [4] Yang 2022 | Table 3, p. 5, row 3; `ORC-KUWZ36QSUL.411bd3` |  |
+| L10-Al2Ni2 |  | -62.264 kJ/mol (basis unstated) |  | DFT |  |  | [4] Yang 2022 | Table 3, p. 5, row 4; `ORC-COKFNM56D4.10f762` |  |
+| L12-Al3Ni |  | -21.919 kJ/mol (basis unstated) |  | DFT |  |  | [4] Yang 2022 | Table 3, p. 5, row 2; `ORC-NDLWOFTDFI.186b34` |  |
+| L12-Al3Ni |  | -21.6 kJ/mol (basis unstated) |  | model |  |  | [4] Yang 2022 | Table 3, p. 5, row 1; `ORC-TBJ5X5DFVS.765bed` |  |
+| L12-AlNi3 |  | -43.45 kJ/mol (basis unstated) |  | DFT |  |  | [4] Yang 2022 | Table 3, p. 5, row 6; `ORC-UHQVXXCWJ4.3bed10` |  |
+| L12-AlNi3 |  | -43.338 kJ/mol (basis unstated) |  | model |  |  | [4] Yang 2022 | Table 3, p. 5, row 5; `ORC-6NIF4TY2DU.3e62bf` |  |
+| L12-γ’ |  | -42.22 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 9; `ORC-4NPP2JSIVO.887224` |  |
+| L12-γ’ |  | -21.15 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 7; `ORC-5SQ6ZVI24R.b9ef79` |  |
+| Ni3Al |  | -43.2 per mol-atom | 756 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 6; `ORC-2MP4MCUG7V.489d1b` |  |
+| Ni3Al |  | -43.2 per mol-atom | 947 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 8; `ORC-KPRJ3LE7OJ.7032c6` |  |
+| Ni3Al |  | -42.9 per mol-atom | 1123 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 10; `ORC-4LEVKOVO63.12c4c9` |  |
+| Ni3Al |  | -42.3 per mol-atom | 521 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 4; `ORC-QGU6KXRRJ5.fb2146` |  |
 | Ni3Al |  | -42.3 per mol-atom ± 1.6 | 1123 | experimental |  |  | [2] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 9; `ORC-SVR4ZVLLBD.bfffec` |  |
 | Ni3Al |  | -42.2 per mol-atom ± 1.2 | 947 | experimental |  |  | [2] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 7; `ORC-NLAZMM7VLP.76e32f` |  |
 | Ni3Al |  | -42 per mol-atom ± 1.1 | 521 | experimental |  |  | [2] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 3; `ORC-DJXN72IJV2.74a5e7` |  |
-| Ni3Al |  | -42 per mol-atom | 300 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 2; `ORC-KUPM7HOVHD.72785e` |  |
+| Ni3Al |  | -42 per mol-atom | 300 | model |  |  | [2] Huang 1998 | Table 3, p. 9, row 2; `ORC-KUPM7HOVHD.c7e2f3` |  |
 | Ni3Al |  | -41.6 per mol-atom ± 1.2 | 756 | experimental |  |  | [2] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 5; `ORC-RZEAXVILRF.27dd6b` |  |
 | Ni3Al |  | -41.3 per mol-atom ± 1.3 | 300 | experimental |  |  | [2] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 1; `ORC-SCDP4SROQJ.ceee19` |  |
-| γ' |  | -42.22 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 9; `ORC-4NPP2JSIVO.f9d281` |  |
-| γ' |  | -21.15 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 7; `ORC-5SQ6ZVI24R.c2f5af` |  |
+| γ' |  | -42.22 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 9; `ORC-4NPP2JSIVO.015b1d` |  |
+| γ' |  | -21.15 kJ/mol-atom | 0 | DFT |  |  | [7] Liu 2016 | Table 7, p. 41, row 7; `ORC-5SQ6ZVI24R.e24cf5` |  |
 | γ′ (Ni3Al) |  | -49.6 kJ/mol (basis unstated) ± 1.3 | 980 | experimental |  |  | [8] Ansara 1997; _cites Es'kov 1974_ | Table 5, p. 9, row 4; `ORC-25MIGDXTKP.53b742` |  |
-| γ′ (Ni3Al) |  | -44.8 kJ/mol (basis unstated) | 980 | model |  |  | [8] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.556491` |  |
-| γ′ (Ni3Al) |  | -41.7 kJ/mol (basis unstated) | 1600 | model |  |  | [8] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.d46bfa` |  |
+| γ′ (Ni3Al) |  | -44.8 kJ/mol (basis unstated) | 980 | model |  |  | [8] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.1f4915` |  |
+| γ′ (Ni3Al) |  | -41.7 kJ/mol (basis unstated) | 1600 | model |  |  | [8] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.e6c46b` |  |
 | γ′ (Ni3Al) |  | -41.4 kJ/mol (basis unstated) ± 4.9 | 1600 | experimental |  |  | [8] Ansara 1997; _cites Hilpert 1997_ | Table 5, p. 9, row 2; `ORC-J7R3QI2ZVQ.fd3407` |  |
-| γ′ (Ni3Al) |  | -40.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [8] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.01ec29` |  |
+| γ′ (Ni3Al) |  | -40.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [8] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.408324` |  |
 | γ′ (Ni3Al) |  | -40.6 kJ/mol (basis unstated) ± 1 | 298.15 | experimental |  |  | [8] Ansara 1997; _cites Kek 1990_ | Table 5, p. 9, row 6; `ORC-OENQKUFWLN` |  |
-| γ′ (Ni3Al) |  | -40.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [8] Ansara 1997; _cites \\V 1937_ | Table 5, p. 9, row 8; `ORC-5NEBCHHGXU` |  |
+| γ′ (Ni3Al) |  | -40.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [8] Ansara 1997; _cites \\V 1937_ | Table 5, p. 9, row 8; `ORC-5NEBCHHGXU.cde853` |  |
 | γ′ (Ni3Al) |  | -29.2 kJ/mol (basis unstated) ± 7 | 298.15 | experimental |  |  | [8] Ansara 1997; _cites Santandrea 1987_ | Table 5, p. 9, row 7; `ORC-JT5LSOZER2` |  |
 
 ## Other properties
@@ -399,25 +399,25 @@ Table: Mixing / partial, Al–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | -25.52 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Ni 0.25_ | DFT | [7] Liu 2016 | Table 6, p. 40, row 7; `ORC-G4BGOQUI73` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -31.83 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Ni 0.75_ | DFT | [7] Liu 2016 | Table 6, p. 40, row 9; `ORC-T4USAJZHMV` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -39.83 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Ni 0.5_ | DFT | [7] Liu 2016 | Table 6, p. 40, row 8; `ORC-TJ27BEONTE.492673` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -73.8 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Ni 0.5_ | DFT | [7] Liu 2016 | Table 8, p. 42, row 10; `ORC-GJY57XUCBP` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -27.86 kJ/mol-atom | 0 | γ; _alloy: Al 0.25, Ni 0.75_ | DFT | [7] Liu 2016 | Table 7, p. 41, row 9; `ORC-4NPP2JSIVO.147cf7` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -17.05 kJ/mol-atom | 0 | γ; _alloy: Al 0.75, Ni 0.25_ | DFT | [7] Liu 2016 | Table 7, p. 41, row 7; `ORC-5SQ6ZVI24R.5bc4e5` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -30.54 kJ/mol-atom | 0 | γ; _alloy: Al 0.5, Ni 0.5_ | DFT | [7] Liu 2016 | Table 7, p. 41, row 8; `ORC-M7BUHEGWBV` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -21.15 kJ/mol-atom | 0 | γ’; _alloy: Al 0.75, Ni 0.25_ | DFT | [7] Liu 2016 | Table 9, p. 43, row 16; `ORC-ZE6LY3IVHZ` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -42.22 kJ/mol-atom | 0 | γ’; _alloy: Al 0.25, Ni 0.75_ | DFT | [7] Liu 2016 | Table 9, p. 43, row 12; `ORC-ZMIZRHWGHR` |  |
-| Entropy of mixing; _printed: ΔSm_ | -2.54 J/mol (basis unstated)/K | 298.15 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.c65ec4` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -25.52 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Ni 0.25_ | DFT | [7] Liu 2016 | Table 6, p. 40, row 7; `ORC-G4BGOQUI73.316122` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -31.83 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Ni 0.75_ | DFT | [7] Liu 2016 | Table 6, p. 40, row 9; `ORC-T4USAJZHMV.43e987` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -39.83 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Ni 0.5_ | DFT | [7] Liu 2016 | Table 6, p. 40, row 8; `ORC-TJ27BEONTE.2ece39` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -73.8 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Ni 0.5_ | DFT | [7] Liu 2016 | Table 8, p. 42, row 10; `ORC-GJY57XUCBP.22dd81` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -27.86 kJ/mol-atom | 0 | γ; _alloy: Al 0.25, Ni 0.75_ | DFT | [7] Liu 2016 | Table 7, p. 41, row 9; `ORC-4NPP2JSIVO.d250f3` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -17.05 kJ/mol-atom | 0 | γ; _alloy: Al 0.75, Ni 0.25_ | DFT | [7] Liu 2016 | Table 7, p. 41, row 7; `ORC-5SQ6ZVI24R.9ac940` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -30.54 kJ/mol-atom | 0 | γ; _alloy: Al 0.5, Ni 0.5_ | DFT | [7] Liu 2016 | Table 7, p. 41, row 8; `ORC-M7BUHEGWBV.b4452e` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -21.15 kJ/mol-atom | 0 | γ’; _alloy: Al 0.75, Ni 0.25_ | DFT | [7] Liu 2016 | Table 9, p. 43, row 16; `ORC-ZE6LY3IVHZ.15db35` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -42.22 kJ/mol-atom | 0 | γ’; _alloy: Al 0.25, Ni 0.75_ | DFT | [7] Liu 2016 | Table 9, p. 43, row 12; `ORC-ZMIZRHWGHR.56d12c` |  |
+| Entropy of mixing; _printed: ΔSm_ | -2.54 J/mol (basis unstated)/K | 298.15 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.030ded` |  |
 | Entropy of mixing; _printed: ΔSm_ | -2.38 J/mol (basis unstated)/K ± 1.3 | 980 | γ′ (Ni3Al); _alloy: Ni 0.75_ | experimental | [8] Ansara 1997; _cites Es'kov 1974_ | Table 5, p. 9, row 4; `ORC-25MIGDXTKP.534b26` |  |
-| Entropy of mixing; _printed: ΔSm_ | -8.37 J/mol (basis unstated)/K | 980 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.1bbac9` |  |
+| Entropy of mixing; _printed: ΔSm_ | -8.37 J/mol (basis unstated)/K | 980 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.c19de9` |  |
 | Entropy of mixing; _printed: ΔSm_ | -3.98 J/mol (basis unstated)/K ± 3.12 | 1600 | γ′ (Ni3Al); _alloy: Ni 0.75_ | experimental | [8] Ansara 1997; _cites Hilpert 1997_ | Table 5, p. 9, row 2; `ORC-J7R3QI2ZVQ.fe4791` |  |
-| Entropy of mixing; _printed: ΔSm_ | -6.07 J/mol (basis unstated)/K | 1600 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.75d6e1` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -39.8 kJ/mol (basis unstated) | 298.15 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.711810` |  |
+| Entropy of mixing; _printed: ΔSm_ | -6.07 J/mol (basis unstated)/K | 1600 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.1e8c18` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -39.8 kJ/mol (basis unstated) | 298.15 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.b2d10a` |  |
 | Gibbs energy of mixing; _printed: ΔGm_ | -47.3 kJ/mol (basis unstated) ± 0.3 | 980 | γ′ (Ni3Al); _alloy: Ni 0.75_ | experimental | [8] Ansara 1997; _cites Es'kov 1974_ | Table 5, p. 9, row 4; `ORC-25MIGDXTKP.371ca5` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -36.7 kJ/mol (basis unstated) | 980 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.3be38e` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -36.7 kJ/mol (basis unstated) | 980 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.972d19` |  |
 | Gibbs energy of mixing; _printed: ΔGm_ | -35.1 kJ/mol (basis unstated) ± 1.1 | 1600 | γ′ (Ni3Al); _alloy: Ni 0.75_ | experimental | [8] Ansara 1997; _cites Hilpert 1997_ | Table 5, p. 9, row 2; `ORC-J7R3QI2ZVQ.d4aa91` |  |
-| Gibbs energy of mixing; _printed: ΔGm_ | -32 kJ/mol (basis unstated) | 1600 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.4ca1f2` |  |
+| Gibbs energy of mixing; _printed: ΔGm_ | -32 kJ/mol (basis unstated) | 1600 | γ′ (Ni3Al); _alloy: Ni 0.75_ | model | [8] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.0e0591` |  |
 
 ### Heat capacity / entropy / enthalpy (3)
 
@@ -425,9 +425,9 @@ Table: Heat capacity / entropy / enthalpy, Al–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°298(Al3Ni)_ | 17.2 J/mol-atom/K | 298.15 | Al3Ni; _alloy: Ni 0.25_ | model | [1] Chen 2011; _cites Dupin 2001_ [doi](https://doi.org/10.1016/s0364-5916%2801%2900049-9) | Table 1, p. 4, row 9; `ORC-33KVWMKZXQ` |  |
-| Entropy; _printed: S°298(Al3Ni)_ | 25.4 J/mol-atom/K | 298.15 | Al3Ni; _alloy: Ni 0.25_ | experimental | [1] Chen 2011 | Table 1, p. 4, row 8; `ORC-V7YJ5MPN3I` |  |
-| Entropy; _printed: S°298(Al3Ni)_ | 24.7 J/mol-atom/K | 298.15 | Al3Ni; _alloy: Ni 0.25_ | model | [1] Chen 2011 | Table 1, p. 4, row 10; `ORC-WQPLJU6CYD` |  |
+| Entropy; _printed: S°298(Al3Ni)_ | 17.2 J/mol-atom/K | 298.15 | Al3Ni; _alloy: Ni 0.25_ | model | [1] Chen 2011; _cites Dupin 2001_ [doi](https://doi.org/10.1016/s0364-5916%2801%2900049-9) | Table 1, p. 4, row 9; `ORC-33KVWMKZXQ.9a1b5e` |  |
+| Entropy; _printed: S°298(Al3Ni)_ | 25.4 J/mol-atom/K | 298.15 | Al3Ni; _alloy: Ni 0.25_ | experimental | [1] Chen 2011 | Table 1, p. 4, row 8; `ORC-V7YJ5MPN3I.f1ecab` |  |
+| Entropy; _printed: S°298(Al3Ni)_ | 24.7 J/mol-atom/K | 298.15 | Al3Ni; _alloy: Ni 0.25_ | model | [1] Chen 2011 | Table 1, p. 4, row 10; `ORC-WQPLJU6CYD.4f1841` |  |
 
 ### Activity / EMF / Gibbs energy (5)
 
@@ -435,11 +435,11 @@ Table: Activity / EMF / Gibbs energy, Al–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG (1273 K)_ | -32170 J/mol | 1273 | Al0.35Ni0.75; _alloy: Ni 0.681818_ | model | [6] Ansara 1988 | Table 1, p. 5, row 15; `ORC-WDHQKR74W4.30d3c6` |  |
-| Gibbs energy; _printed: ΔG (1273 K)_ | -55234 J/mol | 1273 | Al0.50Ni0.50; _alloy: Ni 0.5_ | model | [6] Ansara 1988 | Table 1, p. 5, row 13; `ORC-2XDET2VQZH.7d8fc6` |  |
-| Gibbs energy; _printed: ΔG (1273 K)_ | -54216 J/mol | 1273 | Al0.50Ni0.50; _alloy: Ni 0.5_ | model | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 14; `ORC-KCD4QKIYX6` |  |
-| Gibbs energy; _printed: ΔG_ | -52461 J/mol | 1273 | Al0.60Ni0.40; _alloy: Ni 0.4_ | model | [6] Ansara 1988 | Table 1, p. 5, row 17; `ORC-HUDK72VDC2` |  |
-| Gibbs energy; _printed: ΔG (1273 K)_ | -49510 J/mol | 1273 | Al0.60Ni0.40; _alloy: Ni 0.4_ | model | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 12; `ORC-NKSSBPRTKD` |  |
+| Gibbs energy; _printed: ΔG (1273 K)_ | -32170 J/mol | 1273 | Al0.35Ni0.75; _alloy: Ni 0.681818_ | model | [6] Ansara 1988 | Table 1, p. 5, row 15; `ORC-WDHQKR74W4.ef6ac7` |  |
+| Gibbs energy; _printed: ΔG (1273 K)_ | -55234 J/mol | 1273 | Al0.50Ni0.50; _alloy: Ni 0.5_ | model | [6] Ansara 1988 | Table 1, p. 5, row 13; `ORC-2XDET2VQZH.607def` |  |
+| Gibbs energy; _printed: ΔG (1273 K)_ | -54216 J/mol | 1273 | Al0.50Ni0.50; _alloy: Ni 0.5_ | model | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 14; `ORC-KCD4QKIYX6.357ff7` |  |
+| Gibbs energy; _printed: ΔG_ | -52461 J/mol | 1273 | Al0.60Ni0.40; _alloy: Ni 0.4_ | model | [6] Ansara 1988 | Table 1, p. 5, row 17; `ORC-HUDK72VDC2.4c9710` |  |
+| Gibbs energy; _printed: ΔG (1273 K)_ | -49510 J/mol | 1273 | Al0.60Ni0.40; _alloy: Ni 0.4_ | model | [6] Ansara 1988; _cites Hultgren 1973_ | Table 1, p. 5, row 12; `ORC-NKSSBPRTKD.0abacb` |  |
 
 ### Crystal structure (5)
 
@@ -447,11 +447,11 @@ Table: Crystal structure, Al–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Molar volume; _printed: V0_ | 12.069 Å3/atom |  | B2 NiAl; _alloy: Ni 0.5_ | model | [7] Liu 2016; _cites ref. 76_ | Table 2, p. 36, row 12; `ORC-KMVWIHWZHB` |  |
-| Molar volume; _printed: V0_ | 11.365 Å3/atom |  | γ'-L12 Ni3Al; _alloy: Ni 0.75_ | model | [7] Liu 2016; _cites ref. 80_ | Table 2, p. 36, row 27; `ORC-CZCHTBMC52` |  |
-| Molar volume; _printed: V0_ | 12.129 Å3/atom | 298.15 | B2 NiAl; _alloy: Ni 0.5_ | DFT | [7] Liu 2016 | Table 2, p. 36, row 5; `ORC-LEXX72QNBZ` |  |
-| Molar volume; _printed: V0_ | 14.222 Å3/atom | 298.15 | γ'-L12 Al3Ni; _alloy: Ni 0.25_ | DFT | [7] Liu 2016 | Table 2, p. 36, row 22; `ORC-4GWP7LI3PB` |  |
-| Molar volume; _printed: V0_ | 11.385 Å3/atom | 298.15 | γ'-L12 Ni3Al; _alloy: Ni 0.75_ | DFT | [7] Liu 2016 | Table 2, p. 36, row 23; `ORC-A7NNTEYXIL` |  |
+| Molar volume; _printed: V0_ | 12.069 Å3/atom |  | B2 NiAl; _alloy: Ni 0.5_ | model | [7] Liu 2016; _cites ref. 76_ | Table 2, p. 36, row 12; `ORC-KMVWIHWZHB.5fee56` |  |
+| Molar volume; _printed: V0_ | 11.365 Å3/atom |  | γ'-L12 Ni3Al; _alloy: Ni 0.75_ | model | [7] Liu 2016; _cites ref. 80_ | Table 2, p. 36, row 27; `ORC-CZCHTBMC52.62eaf7` |  |
+| Molar volume; _printed: V0_ | 12.129 Å3/atom | 298.15 | B2 NiAl; _alloy: Ni 0.5_ | DFT | [7] Liu 2016 | Table 2, p. 36, row 5; `ORC-LEXX72QNBZ.a515e9` |  |
+| Molar volume; _printed: V0_ | 14.222 Å3/atom | 298.15 | γ'-L12 Al3Ni; _alloy: Ni 0.25_ | DFT | [7] Liu 2016 | Table 2, p. 36, row 22; `ORC-4GWP7LI3PB.61b41a` |  |
+| Molar volume; _printed: V0_ | 11.385 Å3/atom | 298.15 | γ'-L12 Ni3Al; _alloy: Ni 0.75_ | DFT | [7] Liu 2016 | Table 2, p. 36, row 23; `ORC-A7NNTEYXIL.7f8d77` |  |
 
 ## Sources
 
@@ -468,10 +468,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -481,42 +481,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

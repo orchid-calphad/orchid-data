@@ -34,17 +34,17 @@ Table: Enthalpies of formation, O–Sr system (11)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| SrO |  | -643 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites ref. 93Ono_ | Table 3, p. 4, row 3; `ORC-VSDUSBJZQX` |  |
-| SrO |  | -604.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites Mah 1963_ | Table 3, p. 4, row 2; `ORC-DJGRCWP2VD` |  |
-| SrO |  | -595 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites ref. 93Ono_ | Table 3, p. 4, row 4; `ORC-BDJN7MCYVE` |  |
-| SrO |  | -592.15 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996 | Table 3, p. 4, row 7; `ORC-53GBR4CZAV` |  |
-| SrO |  | -592.15 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites ref. 90Cor_ | Table 3, p. 4, row 1; `ORC-LZQRI7PQAG` |  |
-| SrO |  | -592.04 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996; _cites Chase 1985_ | Table 3, p. 4, row 5; `ORC-KPLXIURRCH` |  |
-| SrO |  | -591.01 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996; _cites ref. 94_ | Table 3, p. 4, row 6; `ORC-UFAUFXD4T5` |  |
-| SrO2 |  | -636 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996 | Table 4, p. 4, row 4; `ORC-C7M6RPVFGD` |  |
-| SrO2 |  | -635 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites M_ | Table 4, p. 4, row 1; `ORC-P6SW3WEVOB` |  |
-| SrO2 |  | -633 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996; _cites ref. 94_ | Table 4, p. 4, row 3; `ORC-MKRSVUMGWL` |  |
-| SrO2 |  | -631 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites Vedeneev_ | Table 4, p. 4, row 2; `ORC-3TI3ZFL7LI` |  |
+| SrO |  | -643 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites ref. 93Ono_ | Table 3, p. 4, row 3; `ORC-VSDUSBJZQX.3e0740` |  |
+| SrO |  | -604.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites Mah 1963_ | Table 3, p. 4, row 2; `ORC-DJGRCWP2VD.37cd9c` |  |
+| SrO |  | -595 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites ref. 93Ono_ | Table 3, p. 4, row 4; `ORC-BDJN7MCYVE.63956f` |  |
+| SrO |  | -592.15 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996 | Table 3, p. 4, row 7; `ORC-53GBR4CZAV.e4384f` |  |
+| SrO |  | -592.15 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites ref. 90Cor_ | Table 3, p. 4, row 1; `ORC-LZQRI7PQAG.105029` |  |
+| SrO |  | -592.04 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996; _cites Chase 1985_ | Table 3, p. 4, row 5; `ORC-KPLXIURRCH.ba0b49` |  |
+| SrO |  | -591.01 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996; _cites ref. 94_ | Table 3, p. 4, row 6; `ORC-UFAUFXD4T5.60d88b` |  |
+| SrO2 |  | -636 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996 | Table 4, p. 4, row 4; `ORC-C7M6RPVFGD.ca3660` |  |
+| SrO2 |  | -635 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites M_ | Table 4, p. 4, row 1; `ORC-P6SW3WEVOB.94e39f` |  |
+| SrO2 |  | -633 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Risold 1996; _cites ref. 94_ | Table 4, p. 4, row 3; `ORC-MKRSVUMGWL.d5f360` |  |
+| SrO2 |  | -631 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Risold 1996; _cites Vedeneev_ | Table 4, p. 4, row 2; `ORC-3TI3ZFL7LI.e40435` |  |
 
 ## Other properties
 
@@ -68,12 +68,12 @@ Table: Heat capacity / entropy / enthalpy, O–Sr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S^298_ | 55.56 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | unspecified | [1] Risold 1996; _cites ref. 94_ | Table 2, p. 4, row 5; `ORC-3PA7P2PCHY` |  |
-| Entropy; _printed: S^298_ | 53.63 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | experimental | [1] Risold 1996; _cites Cordfunke_ [doi](https://doi.org/10.1016/0021-9614%2890%2990188-v) | Table 2, p. 4, row 3; `ORC-7AIBLLA4ZF` |  |
-| Entropy; _printed: S^298_ | 54.4 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | experimental | [1] Risold 1996; _cites Anderson 1935_ [doi](https://doi.org/10.1021/ja01306a012) | Table 2, p. 4, row 1; `ORC-JVB3SV62QQ` |  |
-| Entropy; _printed: S^298_ | 53.58 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | unspecified | [1] Risold 1996 | Table 2, p. 4, row 6; `ORC-OI7HQ2WKOQ` |  |
-| Entropy; _printed: S^298_ | 55.52 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | unspecified | [1] Risold 1996; _cites Chase 1985_ | Table 2, p. 4, row 4; `ORC-R4OTIX3PR5` |  |
-| Entropy; _printed: S^298_ | 55.52 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | experimental | [1] Risold 1996; _cites Gmelin 1969_ [doi](https://doi.org/10.1515/zna-1969-1120) | Table 2, p. 4, row 2; `ORC-V4IXN2I672` |  |
+| Entropy; _printed: S^298_ | 55.56 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | unspecified | [1] Risold 1996; _cites ref. 94_ | Table 2, p. 4, row 5; `ORC-3PA7P2PCHY.e88db0` |  |
+| Entropy; _printed: S^298_ | 53.63 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | experimental | [1] Risold 1996; _cites Cordfunke_ [doi](https://doi.org/10.1016/0021-9614%2890%2990188-v) | Table 2, p. 4, row 3; `ORC-7AIBLLA4ZF.89762b` |  |
+| Entropy; _printed: S^298_ | 54.4 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | experimental | [1] Risold 1996; _cites Anderson 1935_ [doi](https://doi.org/10.1021/ja01306a012) | Table 2, p. 4, row 1; `ORC-JVB3SV62QQ.f76348` |  |
+| Entropy; _printed: S^298_ | 53.58 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | unspecified | [1] Risold 1996 | Table 2, p. 4, row 6; `ORC-OI7HQ2WKOQ.3fef10` |  |
+| Entropy; _printed: S^298_ | 55.52 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | unspecified | [1] Risold 1996; _cites Chase 1985_ | Table 2, p. 4, row 4; `ORC-R4OTIX3PR5.89d684` |  |
+| Entropy; _printed: S^298_ | 55.52 J/mol (basis unstated)/K | 298.15 | SrO; _alloy: Sr 0.5_ | experimental | [1] Risold 1996; _cites Gmelin 1969_ [doi](https://doi.org/10.1515/zna-1969-1120) | Table 2, p. 4, row 2; `ORC-V4IXN2I672.e78fbc` |  |
 
 ## Sources
 
@@ -83,9 +83,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -95,32 +95,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

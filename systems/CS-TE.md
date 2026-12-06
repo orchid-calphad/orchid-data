@@ -121,10 +121,10 @@ Table: Heat capacity / entropy / enthalpy, Cs–Te system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0_ | 61.7 J/mol-atom/K | 298.15 | Cs2Te; _alloy: Te 0.333333_ | experimental | [1] Thi 2015; _cites Cordfunke 1987_ [doi](https://doi.org/10.1016/0021-9614%2887%2990121-2) | Table 3, p. 4, row 2; `ORC-LEVZKAYSFQ.3928ec` |  |
+| Entropy; _printed: S0_ | 61.7 J/mol-atom/K | 298.15 | Cs2Te; _alloy: Te 0.333333_ | experimental | [1] Thi 2015; _cites Cordfunke 1987_ [doi](https://doi.org/10.1016/0021-9614%2887%2990121-2) | Table 3, p. 4, row 2; `ORC-LEVZKAYSFQ.31032c` |  |
 | Entropy; _printed: S0_ | 60 J/mol-atom/K ± 0.625 | 298.15 | Cs5Te3; _alloy: Te 0.375_ | model | [1] Thi 2015; _cites R 1997_ | Table 3, p. 4, row 9; `ORC-QZ3LEPVT3V.0c0c74` |  |
 | Entropy; _printed: S0_ | 480 unknown ± 5 | 298.15 | Cs5Te3; _alloy: Te 0.375_ | model | [1] Thi 2015; _cites R 1997_ | Table 3, p. 4, row 9; `ORC-QZ3LEPVT3V.4d8895` |  |
-| Entropy; _printed: S0_ | 185.1 J/mol (basis unstated)/K | 298.15 | Cs₂Te; _alloy: Te 0.333333_ | experimental | [1] Thi 2015; _cites Cordfunke 1987_ [doi](https://doi.org/10.1016/0021-9614%2887%2990121-2) | Table 3, p. 4, row 2; `ORC-LEVZKAYSFQ.98da47` |  |
+| Entropy; _printed: S0_ | 185.1 J/mol (basis unstated)/K | 298.15 | Cs₂Te; _alloy: Te 0.333333_ | experimental | [1] Thi 2015; _cites Cordfunke 1987_ [doi](https://doi.org/10.1016/0021-9614%2887%2990121-2) | Table 3, p. 4, row 2; `ORC-LEVZKAYSFQ.9e65c8` |  |
 | Entropy; _printed: S0_ | 480 J/mol (basis unstated)/K ± 5 | 298.15 | Cs₅Te₃; _alloy: Te 0.375_ | model | [1] Thi 2015; _cites R 1997_ | Table 3, p. 4, row 9; `ORC-QZ3LEPVT3V.9b58c1` |  |
 
 ### Activity / EMF / Gibbs energy (2)
@@ -133,8 +133,8 @@ Table: Activity / EMF / Gibbs energy, Cs–Te system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Vapour pressure; _printed: P(Cs)/P(Cs2Te2)_ | 1 unspecified | 1105 | Cs2Te | experimental | [1] Thi 2015; _cites Ball 1992_ | p. 5; `ORC-H4H37GHIIT.f51fd2` | “at 1146 K with the results of Drowart and Smoes at 1105 K, the maximum temperature reached in their experiments, some discrepancies are denoted: - The three major species in \[44\] are Cs, Cs2Te2 and Te with a ratio P(Cs)/P(Cs2Te2)E 2.5, the other minor species being CsTe2, CsTe, Te3, Cs2Te and Te2 by order of decreasing abundance, - The three major species in \[30\] are Cs, Cs2Te2 and CsTe with a ra…” |
-| Vapour pressure; _printed: P(Cs)/P(Cs2Te2)_ | 2.5 unspecified | 1146 | Cs2Te | experimental | [1] Thi 2015; _cites Portman 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2985081-6) | p. 5; `ORC-H4H37GHIIT.c652e2` | “Comparing the results obtained by Portman et al. at 1146 K with the results of Drowart and Smoes at 1105 K, the maximum temperature reached in their experiments, some discrepancies are denoted: - The three major species in \[44\] are Cs, Cs2Te2 and Te with a ratio P(Cs)/P(Cs2Te2)E 2.5, the other minor species being CsTe2, CsTe, Te3, Cs2Te and Te2 by order of decreasing abundance,” |
+| Vapour pressure; _printed: P(Cs)/P(Cs2Te2)_ | 1 unspecified | 1105 | Cs2Te | experimental | [1] Thi 2015; _cites Ball 1992_ | p. 5; `ORC-H4H37GHIIT.385d03` | “at 1146 K with the results of Drowart and Smoes at 1105 K, the maximum temperature reached in their experiments, some discrepancies are denoted: - The three major species in \[44\] are Cs, Cs2Te2 and Te with a ratio P(Cs)/P(Cs2Te2)E 2.5, the other minor species being CsTe2, CsTe, Te3, Cs2Te and Te2 by order of decreasing abundance, - The three major species in \[30\] are Cs, Cs2Te2 and CsTe with a ra…” |
+| Vapour pressure; _printed: P(Cs)/P(Cs2Te2)_ | 2.5 unspecified | 1146 | Cs2Te | experimental | [1] Thi 2015; _cites Portman 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2985081-6) | p. 5; `ORC-H4H37GHIIT.35d701` | “Comparing the results obtained by Portman et al. at 1146 K with the results of Drowart and Smoes at 1105 K, the maximum temperature reached in their experiments, some discrepancies are denoted: - The three major species in \[44\] are Cs, Cs2Te2 and Te with a ratio P(Cs)/P(Cs2Te2)E 2.5, the other minor species being CsTe2, CsTe, Te3, Cs2Te and Te2 by order of decreasing abundance,” |
 
 ### Crystal structure (22)
 
@@ -182,10 +182,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -195,42 +195,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

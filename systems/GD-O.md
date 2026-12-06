@@ -1,10 +1,10 @@
 # Gd–O system
 
-> Gd–O system: 43 accepted literature values (phase transition 18, heat capacity / entropy / enthalpy 11, crystal structure 7, other property 5) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Gd–O system: 41 accepted literature values (phase transition 18, heat capacity / entropy / enthalpy 9, crystal structure 7, other property 5) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/GD-O.html · Markdown: https://data.orchid-project.org/systems/GD-O.md
 
-43 accepted literature values from 2 paper(s) (experimental 19, model 21, DFT 3); 2 calculated phase diagram(s). 1 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+41 accepted literature values from 2 paper(s) (experimental 17, model 21, DFT 3); 2 calculated phase diagram(s). 3 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/GD-O.json) · [CSV](https://data.orchid-project.org/systems/GD-O.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#GD-O) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#GD-O/GdO-14McM.json) · [phases (11)](https://data.orchid-project.org/phases/pages/GD-O.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/GD-O.html) · [Markdown](https://data.orchid-project.org/systems/GD-O.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 19 |
+| experimental | 17 |
 | model | 21 |
 | DFT | 3 |
 
@@ -22,7 +22,7 @@ Table: Accepted values by property group
 |---|---:|
 | phase transition | 18 |
 | formation | 2 |
-| heat capacity / entropy / enthalpy | 11 |
+| heat capacity / entropy / enthalpy | 9 |
 | crystal structure | 7 |
 | other property | 5 |
 
@@ -47,8 +47,8 @@ Table: Enthalpies of formation, Gd–O system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B-Gd2O3 | [Gd2O3](https://data.orchid-project.org/compounds/Gd2O3.html) | -363.94 kJ/mol-atom | 298.15 | model | -375.849 (mp-aaabcsws) | -365.932 (oqmd-7281) | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 11; `ORC-QWISQHX7ZE.33e6b9` |  |
-| C-Gd₂O₃ | [Gd2O3](https://data.orchid-project.org/compounds/Gd2O3.html) | -365.506 kJ/mol-atom | 298.15 | model | -375.849 (mp-aaabcsws) | -365.932 (oqmd-7281) | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 10; `ORC-PLDFUOTIDK.a0b8a4` |  |
+| B-Gd2O3 | [Gd2O3](https://data.orchid-project.org/compounds/Gd2O3.html) | -363.94 kJ/mol-atom | 298.15 | model | -375.849 (mp-aaabcsws) | -365.932 (oqmd-7281) | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 11; `ORC-QWISQHX7ZE.14c057` |  |
+| C-Gd₂O₃ | [Gd2O3](https://data.orchid-project.org/compounds/Gd2O3.html) | -365.506 kJ/mol-atom | 298.15 | model | -375.849 (mp-aaabcsws) | -365.932 (oqmd-7281) | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 10; `ORC-PLDFUOTIDK.db4dc5` |  |
 
 ## Other properties
 
@@ -77,23 +77,21 @@ Table: Phase transition, Gd–O system
 | Phase transition | 2633 K | 2633 | polymorphic: H ⟺ X; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Foex 1966_ | Table 2.1, p. 6, row 64; `ORC-S3EZNSIOIN` |  |
 | Phase transition | 2643 K | 2643 | polymorphic: H ⟺ X; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Shevtchenko 1985_ | Table 2.1, p. 6, row 72; `ORC-54OPTBHIVD` |  |
 
-### Heat capacity / entropy / enthalpy (11)
+### Heat capacity / entropy / enthalpy (9)
 
 Table: Heat capacity / entropy / enthalpy, Gd–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: °S_ | 157.37 unknown | 298.15 | B-Gd₂O₃; _alloy: Gd 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 11; `ORC-QWISQHX7ZE.49cf86` |  |
-| Entropy; _printed: °S_ | 150.61 unknown | 298.15 | C-Gd2O3; _alloy: Gd 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 10; `ORC-PLDFUOTIDK.37d90c` |  |
-| Entropy; _printed: Δtrs°S_ | 3.737 unknown | 1425 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 12; `ORC-OIK6F7D2GJ.478aac` |  |
-| Entropy; _printed: Δtrs°S_ | 2.579 unknown | 2443 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 13; `ORC-4RM6S45YKT.b017a9` |  |
-| Entropy; _printed: ΔS_ | 2.579 J mol−1 K−1 | 2443 | Gd2O3; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Barkhatov 1981_ | Table 5.1, p. 18, row 13; `ORC-LBOOQ7BCCV.97a4b5` |  |
-| Entropy; _printed: ΔS_ | 2.579 J mol^-1 K^-1 | 2443 | UNKNOWN; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Barkhatov 1981_ | Table 5.1, p. 18, row 13; `ORC-LBOOQ7BCCV.3557bb` |  |
-| Entropy; _printed: Δtrs°S_ | 13.986 unknown | 2481 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 14; `ORC-I2Z5RIPQ3C.061c2a` |  |
-| Entropy; _printed: ΔS_ | 13.986 J mol−1 K−1 | 2481 | Gd2O3; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Barkhatov 1981_ | Table 5.1, p. 18, row 14; `ORC-KZCGXZE3BD.5d164c` |  |
-| Entropy; _printed: ΔS_ | 13.986 J mol^-1 K^-1 | 2481 | UNKNOWN; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Barkhatov 1981_ | Table 5.1, p. 18, row 14; `ORC-KZCGXZE3BD.c322d2` |  |
-| Entropy; _printed: Δtrs°S_ | 4.569 unknown | 2633 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 15; `ORC-VLJGYD7PZU.e4c32a` |  |
-| Entropy; _printed: Δtrs°S_ | 26.625 unknown | 2693 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 16; `ORC-N7EM6ZP5G4.01efd2` |  |
+| Entropy; _printed: °S_ | 157.37 unknown | 298.15 | B-Gd₂O₃; _alloy: Gd 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 11; `ORC-QWISQHX7ZE.285c6d` |  |
+| Entropy; _printed: °S_ | 150.61 unknown | 298.15 | C-Gd2O3; _alloy: Gd 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 10; `ORC-PLDFUOTIDK.0ba0f2` |  |
+| Entropy; _printed: Δtrs°S_ | 3.737 unknown | 1425 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 12; `ORC-OIK6F7D2GJ.74f5f9` |  |
+| Entropy; _printed: Δtrs°S_ | 2.579 unknown | 2443 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 13; `ORC-4RM6S45YKT.905ccb` |  |
+| Entropy; _printed: ΔS_ | 2.579 J mol−1 K−1 | 2443 | Gd2O3; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Barkhatov 1981_ | Table 5.1, p. 18, row 13; `ORC-LBOOQ7BCCV.e00b6a` |  |
+| Entropy; _printed: Δtrs°S_ | 13.986 unknown | 2481 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 14; `ORC-I2Z5RIPQ3C.b9de0d` |  |
+| Entropy; _printed: ΔS_ | 13.986 J mol−1 K−1 | 2481 | Gd2O3; _alloy: Gd 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Barkhatov 1981_ | Table 5.1, p. 18, row 14; `ORC-KZCGXZE3BD.476af1` |  |
+| Entropy; _printed: Δtrs°S_ | 4.569 unknown | 2633 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 15; `ORC-VLJGYD7PZU.be94a7` |  |
+| Entropy; _printed: Δtrs°S_ | 26.625 unknown | 2693 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 16; `ORC-N7EM6ZP5G4.453987` |  |
 
 ### Crystal structure (7)
 
@@ -115,11 +113,11 @@ Table: Other property, Gd–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Transition enthalpy; _printed: Δtrs°H_ | 5325 unknown | 1425 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 12; `ORC-OIK6F7D2GJ.0551da` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 6300 unknown | 2443 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 13; `ORC-4RM6S45YKT.04199a` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 34700 unknown | 2481 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 14; `ORC-I2Z5RIPQ3C.1c9294` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 12031 unknown | 2633 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 15; `ORC-VLJGYD7PZU.01b40f` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 71702 unknown | 2693 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 16; `ORC-N7EM6ZP5G4.dcbbe1` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 5325 unknown | 1425 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 12; `ORC-OIK6F7D2GJ.5290d9` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 6300 unknown | 2443 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 13; `ORC-4RM6S45YKT.a298a5` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 34700 unknown | 2481 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 14; `ORC-I2Z5RIPQ3C.9504f2` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 12031 unknown | 2633 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 15; `ORC-VLJGYD7PZU.0814c0` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 71702 unknown | 2693 | B-Gd₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 16; `ORC-N7EM6ZP5G4.30267d` |  |
 
 ## Sources
 
@@ -130,10 +128,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -143,42 +141,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

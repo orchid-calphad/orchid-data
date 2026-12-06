@@ -95,12 +95,12 @@ Table: Enthalpies of formation, Er–Sb system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Er5Sb3 | [Er5Sb3](https://data.orchid-project.org/compounds/Er5Sb3.html) | -83.05 kJ/mol-atom |  | model | -92.052 (mp-aaaaatem) | -85.758 (oqmd-99705) | [1] Wang 2011 | Table 3, p. 3, row 1; `ORC-IRWEXAI545` |  |
-| ErSb2 | [ErSb2](https://data.orchid-project.org/compounds/ErSb2.html) | -75.6 kJ/mol-atom | 298.15 | experimental | -30.891 (mp-aaacfydz) | -67.126 (oqmd-1436071) | [1] Wang 2011; _cites Goryacheva 1981_ | Table 3, p. 3, row 5; `ORC-Q7C5BLWXKK` |  |
-| ErSb2 | [ErSb2](https://data.orchid-project.org/compounds/ErSb2.html) | -75.142 kJ/mol-atom |  | model | -30.891 (mp-aaacfydz) | -67.126 (oqmd-1436071) | [1] Wang 2011 | Table 3, p. 3, row 6; `ORC-FX42G73YLD` |  |
-| αErSb | [ErSb](https://data.orchid-project.org/compounds/ErSb.html) | -113.4 kJ/mol-atom | 298.15 | experimental | -114.05 (mp-aaaaadgh) | -105.779 (oqmd-8168) | [1] Wang 2011; _cites Goryacheva 1981_ | Table 3, p. 3, row 2; `ORC-4I5O2VKX3R` |  |
-| αErSb | [ErSb](https://data.orchid-project.org/compounds/ErSb.html) | -111.583 kJ/mol-atom |  | model | -114.05 (mp-aaaaadgh) | -105.779 (oqmd-8168) | [1] Wang 2011 | Table 3, p. 3, row 4; `ORC-NQDLQWNQXF` |  |
-| αErSb | [ErSb](https://data.orchid-project.org/compounds/ErSb.html) | -109 kJ/mol-atom | 298.15 | experimental | -114.05 (mp-aaaaadgh) | -105.779 (oqmd-8168) | [1] Wang 2011; _cites Pratt 1970_ | Table 3, p. 3, row 3; `ORC-7UHU6X4NLH` |  |
+| Er5Sb3 | [Er5Sb3](https://data.orchid-project.org/compounds/Er5Sb3.html) | -83.05 kJ/mol-atom |  | model | -92.052 (mp-aaaaatem) | -85.758 (oqmd-99705) | [1] Wang 2011 | Table 3, p. 3, row 1; `ORC-IRWEXAI545.15c350` |  |
+| ErSb2 | [ErSb2](https://data.orchid-project.org/compounds/ErSb2.html) | -75.6 kJ/mol-atom | 298.15 | experimental | -30.891 (mp-aaacfydz) | -67.126 (oqmd-1436071) | [1] Wang 2011; _cites Goryacheva 1981_ | Table 3, p. 3, row 5; `ORC-Q7C5BLWXKK.f7dcaf` |  |
+| ErSb2 | [ErSb2](https://data.orchid-project.org/compounds/ErSb2.html) | -75.142 kJ/mol-atom |  | model | -30.891 (mp-aaacfydz) | -67.126 (oqmd-1436071) | [1] Wang 2011 | Table 3, p. 3, row 6; `ORC-FX42G73YLD.93d1b9` |  |
+| αErSb | [ErSb](https://data.orchid-project.org/compounds/ErSb.html) | -113.4 kJ/mol-atom | 298.15 | experimental | -114.05 (mp-aaaaadgh) | -105.779 (oqmd-8168) | [1] Wang 2011; _cites Goryacheva 1981_ | Table 3, p. 3, row 2; `ORC-4I5O2VKX3R.0f1288` |  |
+| αErSb | [ErSb](https://data.orchid-project.org/compounds/ErSb.html) | -111.583 kJ/mol-atom |  | model | -114.05 (mp-aaaaadgh) | -105.779 (oqmd-8168) | [1] Wang 2011 | Table 3, p. 3, row 4; `ORC-NQDLQWNQXF.bc0b02` |  |
+| αErSb | [ErSb](https://data.orchid-project.org/compounds/ErSb.html) | -109 kJ/mol-atom | 298.15 | experimental | -114.05 (mp-aaaaadgh) | -105.779 (oqmd-8168) | [1] Wang 2011; _cites Pratt 1970_ | Table 3, p. 3, row 3; `ORC-7UHU6X4NLH.7e0e4c` |  |
 
 ## Other properties
 
@@ -119,11 +119,11 @@ Table: Formation, Er–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: standard entropies of formation_ | -1.23 J/mol-atom/K |  | Er5Sb3; _alloy: Sb 0.375_ | model | [1] Wang 2011 | Table 4, p. 3, row 1; `ORC-C3VRV5QQ7B` |  |
-| Entropy of formation; _printed: standard entropies of formation_ | -5.507 J/mol-atom/K |  | ErSb2; _alloy: Sb 0.666667_ | model | [1] Wang 2011 | Table 4, p. 3, row 5; `ORC-GOWQRYVJRI` |  |
-| Entropy of formation; _printed: standard entropies of formation_ | -7.314 J/mol-atom/K |  | αErSb; _alloy: Sb 0.5_ | model | [1] Wang 2011 | Table 4, p. 3, row 3; `ORC-O22WIKYCQV` |  |
-| Entropy of formation; _printed: standard entropies of formation_ | -5 J/mol-atom/K | 298.15 | ErSb2; _alloy: Sb 0.666667_ | experimental | [1] Wang 2011; _cites Goryacheva 1981_ | Table 4, p. 3, row 4; `ORC-Q4JVICUL3R` |  |
-| Entropy of formation; _printed: standard entropies of formation_ | -7.6 J/mol-atom/K | 298.15 | αErSb; _alloy: Sb 0.5_ | experimental | [1] Wang 2011; _cites Goryacheva 1981_ | Table 4, p. 3, row 2; `ORC-GCVPTSJRV4` |  |
+| Entropy of formation; _printed: standard entropies of formation_ | -1.23 J/mol-atom/K |  | Er5Sb3; _alloy: Sb 0.375_ | model | [1] Wang 2011 | Table 4, p. 3, row 1; `ORC-C3VRV5QQ7B.58b774` |  |
+| Entropy of formation; _printed: standard entropies of formation_ | -5.507 J/mol-atom/K |  | ErSb2; _alloy: Sb 0.666667_ | model | [1] Wang 2011 | Table 4, p. 3, row 5; `ORC-GOWQRYVJRI.535475` |  |
+| Entropy of formation; _printed: standard entropies of formation_ | -7.314 J/mol-atom/K |  | αErSb; _alloy: Sb 0.5_ | model | [1] Wang 2011 | Table 4, p. 3, row 3; `ORC-O22WIKYCQV.8719f9` |  |
+| Entropy of formation; _printed: standard entropies of formation_ | -5 J/mol-atom/K | 298.15 | ErSb2; _alloy: Sb 0.666667_ | experimental | [1] Wang 2011; _cites Goryacheva 1981_ | Table 4, p. 3, row 4; `ORC-Q4JVICUL3R.85646a` |  |
+| Entropy of formation; _printed: standard entropies of formation_ | -7.6 J/mol-atom/K | 298.15 | αErSb; _alloy: Sb 0.5_ | experimental | [1] Wang 2011; _cites Goryacheva 1981_ | Table 4, p. 3, row 2; `ORC-GCVPTSJRV4.cd4a3c` |  |
 
 ### Mixing / partial (1)
 
@@ -142,10 +142,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -155,42 +155,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

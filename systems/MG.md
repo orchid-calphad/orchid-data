@@ -34,11 +34,11 @@ Table: Enthalpies of formation, Mg system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Hcp-Mg |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [1] Zhong 2006 | Table 2, p. 4, row 1; `ORC-VBFIXTPEYC.61efe6` |  |
-| Mg-hcp |  | 0 kJ/mol-atom | 0 | DFT |  |  | [2] Zhou 2007 | Table 1, p. 4, row 2; `ORC-DMDB43JHW6` |  |
-| Mg2Mg-C14 |  | 7.7909 kJ/mol-atom | 0 | unspecified |  |  | [1] Zhong 2006 | Table 2, p. 4, row 5; `ORC-3EYXMGLPKA.0727c6` |  |
-| hcp-Mg |  | 0 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-FJ27JVPBJZ.0796f2` |  |
-| γ-Mg5Mg12Mg12 |  | 4.806 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-YKAUVRLVC3.a77c6d` |  |
+| Hcp-Mg |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [1] Zhong 2006 | Table 2, p. 4, row 1; `ORC-VBFIXTPEYC.262646` |  |
+| Mg-hcp |  | 0 kJ/mol-atom | 0 | DFT |  |  | [2] Zhou 2007 | Table 1, p. 4, row 2; `ORC-DMDB43JHW6.3a26e1` |  |
+| Mg2Mg-C14 |  | 7.7909 kJ/mol-atom | 0 | unspecified |  |  | [1] Zhong 2006 | Table 2, p. 4, row 5; `ORC-3EYXMGLPKA.e2bcf4` |  |
+| hcp-Mg |  | 0 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-FJ27JVPBJZ.0d069f` |  |
+| γ-Mg5Mg12Mg12 |  | 4.806 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-YKAUVRLVC3.f43b53` |  |
 
 ## Other properties
 
@@ -59,15 +59,15 @@ Table: Crystal structure, Mg system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 4.154 Å | 0 | FCC_A1(Mg); _alloy: Mg 1_ | DFT | [5] Dębski 2022 | Table 3, p. 6, row 1; `ORC-U36SS5M4YE` |  |
-| Lattice a; _printed: a_ | 3.177 Å | 0 | Hcp-Mg; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 1; `ORC-7NF25COR3E.721eaa` |  |
+| Lattice a; _printed: a_ | 3.177 Å | 0 | Hcp-Mg; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 1; `ORC-7NF25COR3E.392dd4` |  |
 | Lattice a | 3.189 Å |  | Mg; _alloy: Mg 1_ | DFT | [6] Tao 2008; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 2, row 2; `ORC-7ZMSUS6JOB.9eae0b` |  |
 | Lattice a | 3.1946 Å | 0 | Mg; _alloy: Mg 1_ | DFT | [6] Tao 2008 | Table 1, p. 2, row 1; `ORC-C35OS6X64A.8a041b` |  |
 | Lattice a | 3.2092 Å |  | Mg; _alloy: Mg 1_ | DFT | [6] Tao 2008; _cites Okamoto 1988_ | Table 1, p. 2, row 3; `ORC-YXFFBA5OD4.773654` |  |
-| Lattice a; _printed: a_ | 5.829 Å | 0 | Mg2Mg-C14; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 5; `ORC-UXZEGUVTFX.528b7f` |  |
-| Lattice a; _printed: a_ | 4.513 Å | 0 | fcc; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 8; `ORC-VZD463E2WH` |  |
-| Lattice a; _printed: a_ | 3.177 Å | 0 | hcp; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 16; `ORC-3NLGRAWBFT.53a1a3` |  |
-| Lattice a; _printed: a_ | 3.177 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.7c9964` |  |
-| Lattice a; _printed: a_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.ecdb83` |  |
+| Lattice a; _printed: a_ | 5.829 Å | 0 | Mg2Mg-C14; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 5; `ORC-UXZEGUVTFX.fab41c` |  |
+| Lattice a; _printed: a_ | 4.513 Å | 0 | fcc; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 8; `ORC-VZD463E2WH.162e3d` |  |
+| Lattice a; _printed: a_ | 3.177 Å | 0 | hcp; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 16; `ORC-3NLGRAWBFT.b810f1` |  |
+| Lattice a; _printed: a_ | 3.177 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.aa1ee0` |  |
+| Lattice a; _printed: a_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.7261f9` |  |
 | Lattice a | 3.502 Å | 2 | bcc (A2); _alloy: Mg 1_ | DFT | [7] Zhong 2006 | Table 1, p. 4, row 34; `ORC-3MNKEXUJEH` |  |
 | Lattice a | 3.5 Å | 2 | bcc (A2); _alloy: Mg 1_ | DFT | [7] Zhong 2006 | Table 1, p. 4, row 42; `ORC-I67FMO3NWU` |  |
 | Lattice a | 3.502 Å | 2 | bcc (A2); _alloy: Mg 1_ | DFT | [7] Zhong 2006 | Table 1, p. 4, row 9; `ORC-M2ZRY3THLT` |  |
@@ -94,16 +94,16 @@ Table: Crystal structure, Mg system
 | Lattice a | 3.219 Å | 298.15 | hcp-Mg; _alloy: Mg 1_ | DFT | [8] Zhou 2014 | Table 2, p. 4, row 3; `ORC-TG4T3OZI3U.330ad8` |  |
 | Lattice a | 3.2094 Å | 650 (\<) | (Mg); _alloy: Mg 1_ | unspecified | [9] Kozlov 2008 | Table 1, p. 4, row 3; `ORC-ILIK7N5OIQ.bba01d` |  |
 | Lattice a | 3.2089 Å | 923.15 (\<) | (Mg); _alloy: Mg 1_ | model | [10] Wang 2011; _cites Ghosh 2005_ | Table 1, p. 3, row 3; `ORC-UQVYEZ2LZQ.28a8f0` |  |
-| Lattice b; _printed: b_ | 3.177 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.b876db` |  |
-| Lattice b; _printed: b_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.6b20dc` |  |
-| Lattice c; _printed: c_ | 5.172 Å | 0 | Hcp-Mg; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 1; `ORC-7NF25COR3E.2ef8a6` |  |
+| Lattice b; _printed: b_ | 3.177 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.329cf7` |  |
+| Lattice b; _printed: b_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.8c4de4` |  |
+| Lattice c; _printed: c_ | 5.172 Å | 0 | Hcp-Mg; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 1; `ORC-7NF25COR3E.eeb41e` |  |
 | Lattice c | 5.169 Å |  | Mg; _alloy: Mg 1_ | DFT | [6] Tao 2008; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 2, row 2; `ORC-7ZMSUS6JOB.b0e824` |  |
 | Lattice c | 5.1804 Å | 0 | Mg; _alloy: Mg 1_ | DFT | [6] Tao 2008 | Table 1, p. 2, row 1; `ORC-C35OS6X64A.9e08ba` |  |
 | Lattice c | 5.2105 Å |  | Mg; _alloy: Mg 1_ | DFT | [6] Tao 2008; _cites Okamoto 1988_ | Table 1, p. 2, row 3; `ORC-YXFFBA5OD4.850bc1` |  |
-| Lattice c; _printed: c_ | 9.628 Å | 0 | Mg2Mg-C14; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 5; `ORC-UXZEGUVTFX.af18fa` |  |
-| Lattice c; _printed: c_ | 5.172 Å | 0 | hcp; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 16; `ORC-3NLGRAWBFT.5d90ec` |  |
-| Lattice c; _printed: c_ | 5.172 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.65d849` |  |
-| Lattice c; _printed: c_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.5c7bbc` |  |
+| Lattice c; _printed: c_ | 9.628 Å | 0 | Mg2Mg-C14; _alloy: Mg 1_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 5; `ORC-UXZEGUVTFX.e1cedb` |  |
+| Lattice c; _printed: c_ | 5.172 Å | 0 | hcp; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 16; `ORC-3NLGRAWBFT.219bab` |  |
+| Lattice c; _printed: c_ | 5.172 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.b99834` |  |
+| Lattice c; _printed: c_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.e14626` |  |
 | Lattice c | 5.075 Å | 2 | hcp (A3); _alloy: Mg 1_ | DFT | [7] Zhong 2006 | Table 1, p. 4, row 26; `ORC-34XFNCYO33.cfa06e` |  |
 | Lattice c | 5.184 Å | 2 | hcp (A3); _alloy: Mg 1_ | DFT | [7] Zhong 2006 | Table 1, p. 4, row 12; `ORC-DBZQYEIORQ.ab5846` |  |
 | Lattice c | 5.211 Å | 2 | hcp (A3); _alloy: Mg 1_ | experimental | [7] Zhong 2006; _cites King 1981_ [doi](https://doi.org/10.1007/bf02868307) | Table 1, p. 4, row 13; `ORC-I3IBFFCAD2.63f0c1` |  |
@@ -114,10 +114,10 @@ Table: Crystal structure, Mg system
 | Lattice c | 5.099 Å | 298.15 | hcp-Mg; _alloy: Mg 1_ | DFT | [8] Zhou 2014 | Table 2, p. 4, row 3; `ORC-TG4T3OZI3U.3956be` |  |
 | Lattice c | 5.2107 Å | 650 (\<) | (Mg); _alloy: Mg 1_ | unspecified | [9] Kozlov 2008 | Table 1, p. 4, row 3; `ORC-ILIK7N5OIQ.dc0e52` |  |
 | Lattice c | 5.2101 Å | 923.15 (\<) | (Mg); _alloy: Mg 1_ | model | [10] Wang 2011; _cites Ghosh 2005_ | Table 1, p. 3, row 3; `ORC-UQVYEZ2LZQ.e38257` |  |
-| lattice unspecified axis; _printed: a = b_ | 3.177 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.bb7f4b` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.5f0a0e` |  |
-| volume; _printed: V_ | 22.5 Å3/atom |  | hcp-Mg | experimental | [8] Zhou 2014; _cites Errandonea 2003_ [doi](https://doi.org/10.1088/0953-8984/15/8/312) | Table 3, p. 4, row 2; `ORC-KLZUJVIM63.e8e2b6` |  |
-| volume; _printed: V_ | 22.885 Å3/atom | 0 | hcp-Mg | model | [8] Zhou 2014 | Table 3, p. 4, row 1; `ORC-TOYC7CJ7IU.e729bb` |  |
+| lattice unspecified axis; _printed: a = b_ | 3.177 Å | 0 | hcp-Mg; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 15; `ORC-J3KC4GSYKV.e0ca3d` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 11.032 Å | 0 | γ-Mg5Mg12Mg12; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 9; `ORC-NEQ6QFO37E.cb3105` |  |
+| volume; _printed: V_ | 22.5 Å3/atom |  | hcp-Mg | experimental | [8] Zhou 2014; _cites Errandonea 2003_ [doi](https://doi.org/10.1088/0953-8984/15/8/312) | Table 3, p. 4, row 2; `ORC-KLZUJVIM63.f1babd` |  |
+| volume; _printed: V_ | 22.885 Å3/atom | 0 | hcp-Mg | model | [8] Zhou 2014 | Table 3, p. 4, row 1; `ORC-TOYC7CJ7IU.30778f` |  |
 
 ### Other property (2)
 
@@ -125,8 +125,8 @@ Table: Other property, Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B_ | 36.8 GPa |  | hcp-Mg | experimental | [8] Zhou 2014; _cites Errandonea 2003_ [doi](https://doi.org/10.1088/0953-8984/15/8/312) | Table 3, p. 4, row 2; `ORC-KLZUJVIM63.f93122` |  |
-| bulk modulus; _printed: B_ | 36.18 GPa | 0 | hcp-Mg | model | [8] Zhou 2014 | Table 3, p. 4, row 1; `ORC-TOYC7CJ7IU.2ecbc0` |  |
+| bulk modulus; _printed: B_ | 36.8 GPa |  | hcp-Mg | experimental | [8] Zhou 2014; _cites Errandonea 2003_ [doi](https://doi.org/10.1088/0953-8984/15/8/312) | Table 3, p. 4, row 2; `ORC-KLZUJVIM63.6ceaef` |  |
+| bulk modulus; _printed: B_ | 36.18 GPa | 0 | hcp-Mg | model | [8] Zhou 2014 | Table 3, p. 4, row 1; `ORC-TOYC7CJ7IU.f621db` |  |
 
 ## Sources
 
@@ -145,8 +145,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -156,22 +156,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

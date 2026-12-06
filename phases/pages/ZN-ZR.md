@@ -40,14 +40,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:BCC_A2, tdb:ZnZr-06Arr-second.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): BCC_A2, type code %B, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): BCC_A2, type code %B, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : ZN ZR% : VA : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): BCC_A2, type code %B, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): BCC_A2, type code %B, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 43: PHASE BCC_A2 %B 2 1 3 !
@@ -73,14 +73,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:FCC_A1, tdb:ZnZr-06Arr-second.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): FCC_A1, type code %A, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): FCC_A1, type code %A, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : ZN ZR : VA : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): FCC_A1, type code %A, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): FCC_A1, type code %A, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
@@ -107,14 +107,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:HCP_A3, tdb:ZnZr-06Arr-second.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): HCP_A3, type code %A, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): HCP_A3, type code %A, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : ZN ZR% : VA : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): HCP_A3, type code %A, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): HCP_A3, type code %A, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 48: PHASE HCP_A3 %A 2 1 0.5 !
@@ -141,14 +141,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:LIQUID, tdb:ZnZr-06Arr-second.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): LIQUID, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): LIQUID, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : ZN ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): LIQUID, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): LIQUID, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 33: PHASE LIQUID:L % 1 1 !
@@ -178,14 +178,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZN22ZR, tdb:ZnZr-06Arr-second.tdb:ZN22ZR
 
 ### TDB models of ZN22ZR (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN22ZR, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN22ZR, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 48: PHASE ZN22ZR % 2 22 1 !
 49: CONST ZN22ZR : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN22ZR, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN22ZR, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 53: PHASE ZN22ZR % 2 22 1 !
@@ -216,14 +216,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZN2ZR_C15, tdb:ZnZr-06Arr-second.tdb:ZN2ZR_C15
 
 ### TDB models of ZN2ZR_C15 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN2ZR_C15, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN2ZR_C15, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 68: PHASE ZN2ZR_C15 % 2 2 1 !
 69: CONST ZN2ZR_C15 : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN2ZR_C15, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN2ZR_C15, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 73: PHASE ZN2ZR_C15 % 2 2 1 !
@@ -252,14 +252,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZN2ZR3, tdb:ZnZr-06Arr-second.tdb:ZN2ZR3
 
 ### TDB models of ZN2ZR3 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN2ZR3, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN2ZR3, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 78: PHASE ZN2ZR3 % 2 2 3 !
 79: CONST ZN2ZR3 : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN2ZR3, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN2ZR3, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 83: PHASE ZN2ZR3 % 2 2 3 !
@@ -289,14 +289,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZN39ZR5, tdb:ZnZr-06Arr-second.tdb:ZN39ZR5
 
 ### TDB models of ZN39ZR5 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN39ZR5, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN39ZR5, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 53: PHASE ZN39ZR5 % 2 39 5 !
 54: CONST ZN39ZR5 : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN39ZR5, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN39ZR5, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 58: PHASE ZN39ZR5 % 2 39 5 !
@@ -330,14 +330,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZN3ZR_HT, tdb:ZnZr-06Arr-second.tdb:ZN3ZR_HT
 
 ### TDB models of ZN3ZR_HT (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN3ZR_HT, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN3ZR_HT, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 63: PHASE ZN3ZR_HT % 2 3 1 !
 64: CONST ZN3ZR_HT : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN3ZR_HT, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN3ZR_HT, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 68: PHASE ZN3ZR_HT % 2 3 1 !
@@ -365,14 +365,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZN3ZR_D023, tdb:ZnZr-06Arr-second.tdb:ZN3ZR_D023
 
 ### TDB models of ZN3ZR_D023 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN3ZR_D023, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZN3ZR_D023, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 58: PHASE ZN3ZR_D023 % 2 3 1 !
 59: CONST ZN3ZR_D023 : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN3ZR_D023, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZN3ZR_D023, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 63: PHASE ZN3ZR_D023 % 2 3 1 !
@@ -403,14 +403,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZNZR_B2, tdb:ZnZr-06Arr-second.tdb:ZNZR_B2
 
 ### TDB models of ZNZR_B2 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZNZR_B2, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZNZR_B2, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 73: PHASE ZNZR_B2 % 2 1 1 !
 74: CONST ZNZR_B2 : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZNZR_B2, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZNZR_B2, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 78: PHASE ZNZR_B2 % 2 1 1 !
@@ -440,14 +440,14 @@ _tdb: _tdb:ZnZr-06Arr-first.tdb:ZNZR2, tdb:ZnZr-06Arr-second.tdb:ZNZR2
 
 ### TDB models of ZNZR2 (2): PHASE and CONSTITUENT statements as written
 
-[ZnZr-06Arr-first.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZNZR2, type code %, sha256 `d8bfc9b911d493b6…`
+[ZnZr-06Arr-first.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-first.tdb): ZNZR2, type code %, sha256 `d8bfc9b911d493b6…`
 
 ~~~~text
 83: PHASE ZNZR2 % 2 1 2 !
 84: CONST ZNZR2 : ZN : ZR : !
 ~~~~
 
-[ZnZr-06Arr-second.tdb](https://orchid-project.org/data/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZNZR2, type code %, sha256 `223fd6e8657920e1…`
+[ZnZr-06Arr-second.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ZnZr-06Arr-second.tdb): ZNZR2, type code %, sha256 `223fd6e8657920e1…`
 
 ~~~~text
 88: PHASE ZNZR2 % 2 1 2 !
@@ -461,8 +461,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -472,22 +472,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

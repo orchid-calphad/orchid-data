@@ -79,11 +79,11 @@ Table: Enthalpies of formation, Ta–V system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -11.7 kJ/mol-atom |  | model | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013; _cites Charifi 2009_ | Table 2, p. 6, row 2; `ORC-P7UOZYKX5T.77c7a7` |  |
-| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -11.4 kJ/mol-atom | 0 | unspecified | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013 | Table 2, p. 6, row 1; `ORC-43Q245UIWR.2de6a7` |  |
-| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -11.4 kJ/mol-atom | 0 | model | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013; _cites Pavlu 2011_ [doi](https://doi.org/10.1016/j.calphad.2010.12.002) | Table 2, p. 6, row 3; `ORC-QGYXQE3PYW.872e43` |  |
-| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -10.2 kJ/mol-atom | 0 | model | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013; _cites Pavlu 2011_ [doi](https://doi.org/10.1016/j.calphad.2010.12.002) | Table 2, p. 6, row 5; `ORC-C7ISSWAY6Y.4500ac` |  |
-| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -10.2 kJ/mol-atom | 0 | unspecified | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013 | Table 2, p. 6, row 4; `ORC-CAW5LG4ZO4.fceaaa` |  |
+| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -11.7 kJ/mol-atom |  | model | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013; _cites Charifi 2009_ | Table 2, p. 6, row 2; `ORC-P7UOZYKX5T.4e5bcf` |  |
+| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -11.4 kJ/mol-atom | 0 | unspecified | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013 | Table 2, p. 6, row 1; `ORC-43Q245UIWR.d473ff` |  |
+| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -11.4 kJ/mol-atom | 0 | model | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013; _cites Pavlu 2011_ [doi](https://doi.org/10.1016/j.calphad.2010.12.002) | Table 2, p. 6, row 3; `ORC-QGYXQE3PYW.fec868` |  |
+| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -10.2 kJ/mol-atom | 0 | model | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013; _cites Pavlu 2011_ [doi](https://doi.org/10.1016/j.calphad.2010.12.002) | Table 2, p. 6, row 5; `ORC-C7ISSWAY6Y.a77dc3` |  |
+| TaV2 | [TaV2](https://data.orchid-project.org/compounds/TaV2.html) | -10.2 kJ/mol-atom | 0 | unspecified | -10.061 (mp-aaabghei) | -12.128 (oqmd-1365869) | [2] Broz 2013 | Table 2, p. 6, row 4; `ORC-CAW5LG4ZO4.cb3180` |  |
 
 ## Other properties
 
@@ -113,7 +113,7 @@ Table: Mixing / partial, Ta–V system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: enthalpy of mixing_ | -1 kJ/mol-atom | 3373 | liquid | model | [1] Danon 2004 | p. 4; `ORC-VQETMHFONO` | “In addition, an enthalpy of mixing of the liquid of -1000 J/mol of atoms at 3373 K was fixed as input for the equiatomic alloy, using liquid Ta and V at the same temperature as reference states.” |
+| Enthalpy of mixing; _printed: enthalpy of mixing_ | -1 kJ/mol-atom | 3373 | liquid | model | [1] Danon 2004 | p. 4; `ORC-VQETMHFONO.b9a237` | “In addition, an enthalpy of mixing of the liquid of -1000 J/mol of atoms at 3373 K was fixed as input for the equiatomic alloy, using liquid Ta and V at the same temperature as reference states.” |
 
 ### Crystal structure (105)
 
@@ -237,10 +237,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -250,42 +250,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

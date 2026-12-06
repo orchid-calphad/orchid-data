@@ -1,8 +1,8 @@
 {
  "record": "phase-registry",
  "title": "ORCHID-Registry: phase registry of binary systems",
- "version": "2026.10",
- "bundle": "orchid-phase-registry-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-phase-registry-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -19,12 +19,12 @@
   "phases/pages/**"
  ],
  "n_files": 1267,
- "total_bytes": 125462182,
+ "total_bytes": 125464008,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "phases/CITATION.cff",
@@ -6353,8 +6353,8 @@
   },
   {
    "path": "zenodo/phase-registry.metadata.json",
-   "bytes": 14310,
-   "sha256": "3d2be5b6c694ed2c521872c4808e78abbe4a82a4b9ef879daa25caa7964f83b4"
+   "bytes": 15181,
+   "sha256": "12e95878286c9b6139d3de98cf24fd92a2cc6fdf0fd0cb806e03b6131899fde2"
   }
  ]
 }

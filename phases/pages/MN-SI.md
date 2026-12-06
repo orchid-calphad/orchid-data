@@ -42,35 +42,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:DIAMOND_A4, tdb:MnSi-15Zhe.tdb:DIAMOND_A4, tdb:MnSi-18
 
 ### TDB models of DIAMOND_A4 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): DIAMOND_A4, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): DIAMOND_A4, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 51: PHASE DIAMOND_A4 % 1 1 !
 52: CONST DIAMOND_A4 : MN SI% : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): DIAMOND_A4, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): DIAMOND_A4, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 52: PHASE DIAMOND_A4 % 1 1 !
 53: CONST DIAMOND_A4 : MN SI% : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): DIAMOND_A4, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): DIAMOND_A4, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 52: PHASE DIAMOND_A4 % 1 1 !
 53: CONST DIAMOND_A4 : MN SI% : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): DIAMOND_A4, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): DIAMOND_A4, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 57: PHASE DIAMOND_A4 % 1 1 !
 58: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): DIAMOND_A4, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): DIAMOND_A4, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 55: PHASE DIAMOND_A4 % 1 1 !
@@ -109,35 +109,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:MSI_B20, tdb:MnSi-15Zhe.tdb:MSI_B20, tdb:MnSi-18Lon.td
 
 ### TDB models of MSI_B20 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): MSI_B20, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): MSI_B20, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 78: PHASE MSI_B20 % 2 1 1 !
 79: CONST MSI_B20 : MN : SI : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): MSI_B20, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): MSI_B20, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 79: PHASE MSI_B20 % 2 1 1 !
 80: CONST MSI_B20 : MN : SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): MSI_B20, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): MSI_B20, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 79: PHASE MSI_B20 % 2 1 1 !
 80: CONST MSI_B20 : MN : SI : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): MSI_B20, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): MSI_B20, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 62: PHASE MSI_B20 % 2 1 1 !
 63: CONST MSI_B20 : MN : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): MSI_B20, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): MSI_B20, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 60: PHASE MSI_B20 % 2 1 1 !
@@ -170,35 +170,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:BCC_A2, tdb:MnSi-15Zhe.tdb:BCC_A2, tdb:MnSi-18Lon.tdb:
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): BCC_A2, type code %B, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): BCC_A2, type code %B, sha256 `818a38de8ed21901…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : MN% SI : VA : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): BCC_A2, type code %B, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): BCC_A2, type code %B, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MN% SI : VA : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): BCC_A2, type code %B, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): BCC_A2, type code %B, sha256 `af43e353fc789e48…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MN% SI : VA : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): BCC_A2, type code %B, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): BCC_A2, type code %B, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : MN% SI : VA : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): BCC_A2, type code %B, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): BCC_A2, type code %B, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -231,35 +231,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:CBCC_A12, tdb:MnSi-15Zhe.tdb:CBCC_A12, tdb:MnSi-18Lon.
 
 ### TDB models of CBCC_A12 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): CBCC_A12, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): CBCC_A12, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 41: PHASE CBCC_A12 % 2 1 1 !
 42: CONST CBCC_A12 : MN% SI : VA : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): CBCC_A12, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): CBCC_A12, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 42: PHASE CBCC_A12 % 2 1 1 !
 43: CONST CBCC_A12 : MN% SI : VA : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): CBCC_A12, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): CBCC_A12, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 42: PHASE CBCC_A12 % 2 1 1 !
 43: CONST CBCC_A12 : MN% SI : VA : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): CBCC_A12, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): CBCC_A12, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 47: PHASE CBCC_A12 % 2 1 1 !
 48: CONST CBCC_A12 : MN% SI : VA : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): CBCC_A12, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): CBCC_A12, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 45: PHASE CBCC_A12 % 2 1 1 !
@@ -292,35 +292,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:CUB_A13, tdb:MnSi-15Zhe.tdb:CUB_A13, tdb:MnSi-18Lon.td
 
 ### TDB models of CUB_A13 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): CUB_A13, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): CUB_A13, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 46: PHASE CUB_A13 % 2 1 1 !
 47: CONST CUB_A13 : MN% SI : VA : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): CUB_A13, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): CUB_A13, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 47: PHASE CUB_A13 % 2 1 1 !
 48: CONST CUB_A13 : MN% SI : VA : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): CUB_A13, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): CUB_A13, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 47: PHASE CUB_A13 % 2 1 1 !
 48: CONST CUB_A13 : MN% SI : VA : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): CUB_A13, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): CUB_A13, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 52: PHASE CUB_A13 % 2 1 1 !
 53: CONST CUB_A13 : MN% SI : VA : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): CUB_A13, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): CUB_A13, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 50: PHASE CUB_A13 % 2 1 1 !
@@ -359,35 +359,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:M3SI_D03, tdb:MnSi-15Zhe.tdb:M3SI_D03, tdb:MnSi-18Lon.
 
 ### TDB models of M3SI_D03 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): M3SI_D03, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): M3SI_D03, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 68: PHASE M3SI_D03 % 2 3 1 !
 69: CONST M3SI_D03 : MN : SI : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): M3SI_D03, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): M3SI_D03, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 69: PHASE M3SI_D03 % 2 3 1 !
 70: CONST M3SI_D03 : MN : SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): M3SI_D03, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): M3SI_D03, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 69: PHASE M3SI_D03 % 2 3 1 !
 70: CONST M3SI_D03 : MN : SI : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): M3SI_D03, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): M3SI_D03, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 79: PHASE M3SI_D03 % 2 3 1 !
 80: CONST M3SI_D03 : MN : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): M3SI_D03, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): M3SI_D03, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 77: PHASE M3SI_D03 % 2 3 1 !
@@ -423,35 +423,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:M5SI3_D88, tdb:MnSi-15Zhe.tdb:M5SI3_D88, tdb:MnSi-18Lo
 
 ### TDB models of M5SI3_D88 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): M5SI3_D88, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): M5SI3_D88, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 73: PHASE M5SI3_D88 % 2 5 3 !
 74: CONST M5SI3_D88 : MN : SI : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): M5SI3_D88, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): M5SI3_D88, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 74: PHASE M5SI3_D88 % 2 5 3 !
 75: CONST M5SI3_D88 : MN : SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): M5SI3_D88, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): M5SI3_D88, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 74: PHASE M5SI3_D88 % 2 5 3 !
 75: CONST M5SI3_D88 : MN : SI : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): M5SI3_D88, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): M5SI3_D88, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 84: PHASE M5SI3_D88 % 2 5 3 !
 85: CONST M5SI3_D88 : MN : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): M5SI3_D88, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): M5SI3_D88, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 87: PHASE M5SI3_D88 % 2 5 3 !
@@ -484,35 +484,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:FCC_A1, tdb:MnSi-15Zhe.tdb:FCC_A1, tdb:MnSi-18Lon.tdb:
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): FCC_A1, type code %A, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): FCC_A1, type code %A, sha256 `818a38de8ed21901…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : MN% SI : VA : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): FCC_A1, type code %A, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): FCC_A1, type code %A, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MN% SI : VA : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): FCC_A1, type code %A, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): FCC_A1, type code %A, sha256 `af43e353fc789e48…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MN% SI : VA : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): FCC_A1, type code %A, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): FCC_A1, type code %A, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : MN% SI : VA : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): FCC_A1, type code %A, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): FCC_A1, type code %A, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -546,35 +546,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:HCP_A3, tdb:MnSi-15Zhe.tdb:HCP_A3, tdb:MnSi-18Lon.tdb:
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): HCP_A3, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): HCP_A3, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 36: PHASE HCP_A3 % 2 1 0.5 !
 37: CONST HCP_A3 : MN% SI : VA : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): HCP_A3, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): HCP_A3, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 37: PHASE HCP_A3 % 2 1 0.5 !
 38: CONST HCP_A3 : MN% SI : VA : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): HCP_A3, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): HCP_A3, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 37: PHASE HCP_A3 % 2 1 0.5 !
 38: CONST HCP_A3 : MN% SI : VA : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): HCP_A3, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): HCP_A3, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
 43: CONST HCP_A3 : MN% SI : VA : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): HCP_A3, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): HCP_A3, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 40: PHASE HCP_A3 % 2 1 0.5 !
@@ -607,35 +607,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:LIQUID, tdb:MnSi-15Zhe.tdb:LIQUID, tdb:MnSi-18Lon.tdb:
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): LIQUID, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): LIQUID, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : MN SI : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): LIQUID, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): LIQUID, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MN SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): LIQUID, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): LIQUID, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MN SI : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): LIQUID, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): LIQUID, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : MN SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): LIQUID, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): LIQUID, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -674,35 +674,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:MN11SI19, tdb:MnSi-15Zhe.tdb:MN11SI19, tdb:MnSi-18Lon.
 
 ### TDB models of MN11SI19 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): MN11SI19, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): MN11SI19, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 83: PHASE MN11SI19 % 4 0.146 0.22 0.244 0.39 !
 84: CONST MN11SI19 : MN : MN VA : MN SI : SI : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): MN11SI19, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): MN11SI19, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 84: PHASE MN11SI19 % 2 11 19 !
 85: CONST MN11SI19 : MN : SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): MN11SI19, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): MN11SI19, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 84: PHASE MN11SI19 % 2 11 19 !
 85: CONST MN11SI19 : MN : SI : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): MN11SI19, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): MN11SI19, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 89: PHASE MN11SI19 % 2 11 19 !
 90: CONST MN11SI19 : MN : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): MN11SI19, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): MN11SI19, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 92: PHASE MN11SI19 % 2 11 19 !
@@ -740,7 +740,7 @@ _tdb: _tdb:MnSi-95Che.tdb:MN5SI2
 
 ### TDB models of MN5SI2 (1): PHASE and CONSTITUENT statements as written
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): MN5SI2, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): MN5SI2, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 82: PHASE MN5SI2 % 2 5 2 !
@@ -775,35 +775,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:MN6SI, tdb:MnSi-15Zhe.tdb:MN6SI, tdb:MnSi-18Lon.tdb:MN
 
 ### TDB models of MN6SI (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): MN6SI, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): MN6SI, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 56: PHASE MN6SI % 3 0.49 0.36 0.15 !
 57: CONST MN6SI : MN : MN SI : MN SI VA : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): MN6SI, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): MN6SI, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 57: PHASE MN6SI % 2 6 1 !
 58: CONST MN6SI : MN : SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): MN6SI, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): MN6SI, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 57: PHASE MN6SI % 3 0.49 0.36 0.15 !
 58: CONST MN6SI : MN : MN SI : MN SI VA : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): MN6SI, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): MN6SI, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 67: PHASE MN6SI % 2 17 3 !
 68: CONST MN6SI : MN : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): MN6SI, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): MN6SI, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 65: PHASE MN6SI % 2 6 1 !
@@ -845,35 +845,35 @@ _tdb: _tdb:MnSi-14Ber.tdb:MN9SI2, tdb:MnSi-15Zhe.tdb:MN9SI2, tdb:MnSi-18Lon.tdb:
 
 ### TDB models of MN9SI2 (5): PHASE and CONSTITUENT statements as written
 
-[MnSi-14Ber.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-14Ber.tdb): MN9SI2, type code %, sha256 `818a38de8ed21901…`
+[MnSi-14Ber.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-14Ber.tdb): MN9SI2, type code %, sha256 `818a38de8ed21901…`
 
 ~~~~text
 61: PHASE MN9SI2 % 4 0.613 0.215 0.108 0.064 !
 62: CONST MN9SI2 : MN : MN SI : MN SI : SI : !
 ~~~~
 
-[MnSi-15Zhe.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-15Zhe.tdb): MN9SI2, type code %, sha256 `8a1bc52c30808759…`
+[MnSi-15Zhe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-15Zhe.tdb): MN9SI2, type code %, sha256 `8a1bc52c30808759…`
 
 ~~~~text
 62: PHASE MN9SI2 % 2 9 2 !
 63: CONST MN9SI2 : MN : SI : !
 ~~~~
 
-[MnSi-18Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-18Lon.tdb): MN9SI2, type code %, sha256 `af43e353fc789e48…`
+[MnSi-18Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-18Lon.tdb): MN9SI2, type code %, sha256 `af43e353fc789e48…`
 
 ~~~~text
 62: PHASE MN9SI2 % 4 0.613 0.215 0.108 0.064 !
 63: CONST MN9SI2 : MN : MN SI : MN SI : SI : !
 ~~~~
 
-[MnSi-91Tib-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-91Tib-LB.tdb): MN9SI2, type code %, sha256 `96ffc32b1928cce3…`
+[MnSi-91Tib-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-91Tib-LB.tdb): MN9SI2, type code %, sha256 `96ffc32b1928cce3…`
 
 ~~~~text
 72: PHASE MN9SI2 % 2 33 7 !
 73: CONST MN9SI2 : MN : SI : !
 ~~~~
 
-[MnSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/MnSi-95Che.tdb): MN9SI2, type code %, sha256 `77fa334a7463bc20…`
+[MnSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnSi-95Che.tdb): MN9SI2, type code %, sha256 `77fa334a7463bc20…`
 
 ~~~~text
 70: PHASE MN9SI2 % 2 9 2 !
@@ -895,8 +895,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -906,22 +906,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

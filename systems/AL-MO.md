@@ -4,7 +4,7 @@
 
 HTML: https://data.orchid-project.org/systems/AL-MO.html · Markdown: https://data.orchid-project.org/systems/AL-MO.md
 
-203 accepted literature values from 5 paper(s) (experimental 76, model 62, unspecified 65); 6 calculated phase diagram(s). 35 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+203 accepted literature values from 5 paper(s) (experimental 77, model 62, unspecified 64); 6 calculated phase diagram(s). 35 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AL-MO.json) · [CSV](https://data.orchid-project.org/systems/AL-MO.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-MO) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AL-MO/AlMo-09Du.json) · [phases (15)](https://data.orchid-project.org/phases/pages/AL-MO.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-MO.html) · [Markdown](https://data.orchid-project.org/systems/AL-MO.md)
 
@@ -12,9 +12,9 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 76 |
+| experimental | 77 |
 | model | 62 |
-| unspecified | 65 |
+| unspecified | 64 |
 
 Table: Accepted values by property group
 
@@ -258,7 +258,7 @@ Table: Invariant reactions reported in the literature for the Al–Mo system (94
 | 1273 | Liquid + Al4Mo -> Al17Mo4 | Al4Mo: Al 0.8, Mo 0.2; Al17Mo4: Al 0.809524, Mo 0.190476 | unspecified | [3] Cupid 2010; _cites Eumann 2006_ [doi](https://doi.org/10.3139/146.101412) | Table 2, p. 6, row 28; `ORC-L2DLPX73DB` |  |
 | 1270 | Liquid + Al4Mo -> Al17Mo4 | Liquid: Al 0.995; Al4Mo: Al 0.8, Mo 0.2; Al17Mo4: Al 0.809524, Mo 0.190476 | model | [3] Cupid 2010 | Table 2, p. 6, row 29; `ORC-TU3VEUFVCG` |  |
 | 1267 | liq. + Al4Mo -> Al17Mo4 | L: Mo 0.0227; Al4Mo: Al 0.8, Mo 0.2; Al17Mo4: Al 0.809524, Mo 0.190476 | model | [2] Du 2009 | Table 2, p. 7, row 19; `ORC-G4ZSJXD6Y4` |  |
-| 1223 | Liquid + Al17Mo4 -> Al22Mo5 | Al17Mo4: Al 0.809524, Mo 0.190476; Al22Mo5: Al 0.814815, Mo 0.185185 | unspecified | [3] Cupid 2010; _cites Eumann 2006_ [doi](https://doi.org/10.3139/146.101412) | Table 2, p. 6, row 32; `ORC-JV4QYU4UGB` |  |
+| 1223 (\<) | Liquid + Al17Mo4 -> Al22Mo5 | Al17Mo4: Al 0.809524, Mo 0.190476; Al22Mo5: Al 0.814815, Mo 0.185185 | experimental | [3] Cupid 2010; _cites Eumann 2006_ [doi](https://doi.org/10.3139/146.101412) | Table 2, p. 6, row 32; `ORC-JV4QYU4UGB.63e60e` |  |
 | 1223 | liq. + Al17Mo4 -> Al22Mo5 | L: Mo 0.02; Al17Mo4: Al 0.809524, Mo 0.190476; Al22Mo5: Al 0.814815, Mo 0.185185 | experimental | [2] Du 2009; _cites Eumann 2006_ [doi](https://doi.org/10.3139/146.101412) | Table 2, p. 7, row 22; `ORC-YODDT2ZUD7` |  |
 | 1218 | liq. + Al17Mo4 -> Al22Mo5 | L: Mo 0.0168; Al17Mo4: Al 0.809524, Mo 0.190476; Al22Mo5: Al 0.814815, Mo 0.185185 | model | [2] Du 2009 | Table 2, p. 7, row 21; `ORC-QU66SM53G4` |  |
 | 1215 | Al4Mo -> Al3Mo + Al17Mo4 | Al4Mo: Al 0.8, Mo 0.2; Al3Mo: Al 0.75, Mo 0.25; Al17Mo4: Al 0.809524, Mo 0.190476 | experimental | [2] Du 2009; _cites Eumann 2006_ [doi](https://doi.org/10.3139/146.101412) | Table 2, p. 7, row 24; `ORC-5TX3NSHV24` |  |
@@ -301,35 +301,35 @@ Table: Enthalpies of formation, Al–Mo system (29)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al8Mo3 | [Al8Mo3](https://data.orchid-project.org/compounds/Al8Mo3.html) | -39.29 kJ/mol-atom | 298.15 | experimental | -32.395 (mp-aaaaaebd) | -32.317 (oqmd-10509) | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 1; `ORC-F4B3OTAYUF` |  |
-| Al8Mo3 | [Al8Mo3](https://data.orchid-project.org/compounds/Al8Mo3.html) | -35.47 kJ/mol-atom |  | model | -32.395 (mp-aaaaaebd) | -32.317 (oqmd-10509) | [1] Ltd. 1997 | Table 6, p. 5, row 2; `ORC-OIUHYH55NC` |  |
-| AlMo | [AlMo](https://data.orchid-project.org/compounds/AlMo.html) | -31.32 kJ/mol-atom | 298.15 | experimental |  | -18.854 (oqmd-2037612) | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 3; `ORC-2JLSMBWDJ7` |  |
-| AlMo | [AlMo](https://data.orchid-project.org/compounds/AlMo.html) | -16.21 kJ/mol-atom |  | model |  | -18.854 (oqmd-2037612) | [1] Ltd. 1997 | Table 6, p. 5, row 4; `ORC-R3BGTDGYPC` |  |
-| AlMo3 | [AlMo3](https://data.orchid-project.org/compounds/AlMo3.html) | -25.25 kJ/mol-atom |  | model | -23.552 (mp-aaaaaajz) | -22.704 (oqmd-10507) | [1] Ltd. 1997 | Table 6, p. 5, row 6; `ORC-MW24J4WF6Z` |  |
-| AlMo3 | [AlMo3](https://data.orchid-project.org/compounds/AlMo3.html) | -21.44 kJ/mol-atom | 298.15 | experimental | -23.552 (mp-aaaaaajz) | -22.704 (oqmd-10507) | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 5; `ORC-MI42HTWPQQ` |  |
-| Mo |  | -9.23 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 7; `ORC-WB6A2TW7J5` |  |
-| Mo |  | -8.39 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 8; `ORC-3F6GX5GQPZ` |  |
-| Mo |  | -7.16 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 9; `ORC-DOPZG3LPKM` |  |
-| Mo |  | -6.51 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 10; `ORC-2ACGPUYHNT` |  |
-| Mo |  | -4.06 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 11; `ORC-LUXPZJSFOU` |  |
-| Mo |  | -3.55 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 12; `ORC-3CEYSDAZ3F` |  |
-| Mo |  | -2.26 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 13; `ORC-R6GYDE2BV5` |  |
-| Mo |  | -1.86 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 14; `ORC-QXS2DT76ZM` |  |
-| Mo5Al3-D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -22 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [4] Liu 2000; _cites Boer 1989_ | Table 5, p. 8, row 5; `ORC-CBFYDBTBRQ.96a41e` |  |
-| Mo5Al3-D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -7.3 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [4] Liu 2000 | Table 5, p. 8, row 6; `ORC-MLGRW4L3ME.abc837` |  |
-| Mo5Al3–D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -23 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [5] Guo 2012 | Table 3, p. 8, row 7; `ORC-KRFTD44W63.334d50` |  |
-| Mo5Al3–D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -22 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [5] Guo 2012; _cites Boer 1988_ | Table 3, p. 8, row 8; `ORC-YE3UC7GJLU.3052ae` |  |
-| Mo5Al3–D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -7.3 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [5] Guo 2012; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 3, p. 8, row 9; `ORC-4KJDVHSCSI.653012` |  |
-| MoAl2-C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [4] Liu 2000; _cites Boer 1989_ | Table 5, p. 8, row 1; `ORC-JLZAOGJJBT.328ae1` |  |
-| MoAl2-C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -19 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [4] Liu 2000 | Table 5, p. 8, row 2; `ORC-WVLQ4WISQA.6f33a6` |  |
-| MoAl2-C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -21 kJ/mol-atom |  | model |  | -1.389 (oqmd-1797232) | [4] Liu 2000 | Table 5, p. 8, row 4; `ORC-UESQZ4UUIP.b53865` |  |
-| MoAl2-C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -1.389 (oqmd-1797232) | [4] Liu 2000; _cites Boer 1989_ | Table 5, p. 8, row 3; `ORC-HHJ4CHRPJJ.298207` |  |
-| MoAl2–C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Boer 1988_ | Table 3, p. 8, row 2; `ORC-7JSBSYKZ6K.8949c0` |  |
-| MoAl2–C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012 | Table 3, p. 8, row 1; `ORC-ZCVIFQH6NU.a5f740` |  |
-| MoAl2–C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -19 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 3, p. 8, row 3; `ORC-SY7ODGRE2F.89fb87` |  |
-| MoAl2–C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -22.2 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012 | Table 3, p. 8, row 4; `ORC-GP75YYNOIG.471b9e` |  |
-| MoAl2–C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -21 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 3, p. 8, row 6; `ORC-PXZB4QXQFZ.024f01` |  |
-| MoAl2–C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Boer 1988_ | Table 3, p. 8, row 5; `ORC-6NRRY7GPV3.3db754` |  |
+| Al8Mo3 | [Al8Mo3](https://data.orchid-project.org/compounds/Al8Mo3.html) | -39.29 kJ/mol-atom | 298.15 | experimental | -32.395 (mp-aaaaaebd) | -32.317 (oqmd-10509) | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 1; `ORC-F4B3OTAYUF.946974` |  |
+| Al8Mo3 | [Al8Mo3](https://data.orchid-project.org/compounds/Al8Mo3.html) | -35.47 kJ/mol-atom |  | model | -32.395 (mp-aaaaaebd) | -32.317 (oqmd-10509) | [1] Ltd. 1997 | Table 6, p. 5, row 2; `ORC-OIUHYH55NC.2f9893` |  |
+| AlMo | [AlMo](https://data.orchid-project.org/compounds/AlMo.html) | -31.32 kJ/mol-atom | 298.15 | experimental |  | -18.854 (oqmd-2037612) | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 3; `ORC-2JLSMBWDJ7.1a01b1` |  |
+| AlMo | [AlMo](https://data.orchid-project.org/compounds/AlMo.html) | -16.21 kJ/mol-atom |  | model |  | -18.854 (oqmd-2037612) | [1] Ltd. 1997 | Table 6, p. 5, row 4; `ORC-R3BGTDGYPC.2fe6f0` |  |
+| AlMo3 | [AlMo3](https://data.orchid-project.org/compounds/AlMo3.html) | -25.25 kJ/mol-atom |  | model | -23.552 (mp-aaaaaajz) | -22.704 (oqmd-10507) | [1] Ltd. 1997 | Table 6, p. 5, row 6; `ORC-MW24J4WF6Z.b457a1` |  |
+| AlMo3 | [AlMo3](https://data.orchid-project.org/compounds/AlMo3.html) | -21.44 kJ/mol-atom | 298.15 | experimental | -23.552 (mp-aaaaaajz) | -22.704 (oqmd-10507) | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 5; `ORC-MI42HTWPQQ.b2c9f2` |  |
+| Mo |  | -9.23 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 7; `ORC-WB6A2TW7J5.c0fe09` |  |
+| Mo |  | -8.39 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 8; `ORC-3F6GX5GQPZ.8a899b` |  |
+| Mo |  | -7.16 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 9; `ORC-DOPZG3LPKM.45f9a4` |  |
+| Mo |  | -6.51 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 10; `ORC-2ACGPUYHNT.b286c0` |  |
+| Mo |  | -4.06 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 11; `ORC-LUXPZJSFOU.7e9b6a` |  |
+| Mo |  | -3.55 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 12; `ORC-3CEYSDAZ3F.ab6c35` |  |
+| Mo |  | -2.26 kJ/mol-atom | 298.15 | experimental |  |  | [1] Ltd. 1997; _cites ref. 82Shi_ | Table 6, p. 5, row 13; `ORC-R6GYDE2BV5.17d203` |  |
+| Mo |  | -1.86 kJ/mol-atom |  | model |  |  | [1] Ltd. 1997 | Table 6, p. 5, row 14; `ORC-QXS2DT76ZM.bda433` |  |
+| Mo5Al3-D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -22 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [4] Liu 2000; _cites Boer 1989_ | Table 5, p. 8, row 5; `ORC-CBFYDBTBRQ.e96c96` |  |
+| Mo5Al3-D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -7.3 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [4] Liu 2000 | Table 5, p. 8, row 6; `ORC-MLGRW4L3ME.a32383` |  |
+| Mo5Al3–D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -23 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [5] Guo 2012 | Table 3, p. 8, row 7; `ORC-KRFTD44W63.1af2ca` |  |
+| Mo5Al3–D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -22 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [5] Guo 2012; _cites Boer 1988_ | Table 3, p. 8, row 8; `ORC-YE3UC7GJLU.ea19cc` |  |
+| Mo5Al3–D8m | [Al3Mo5](https://data.orchid-project.org/compounds/Al3Mo5.html) | -7.3 kJ/mol-atom |  | model |  | 0.223 (oqmd-1277798) | [5] Guo 2012; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 3, p. 8, row 9; `ORC-4KJDVHSCSI.9ddd9f` |  |
+| MoAl2-C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [4] Liu 2000; _cites Boer 1989_ | Table 5, p. 8, row 1; `ORC-JLZAOGJJBT.f19bc3` |  |
+| MoAl2-C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -19 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [4] Liu 2000 | Table 5, p. 8, row 2; `ORC-WVLQ4WISQA.50f3c7` |  |
+| MoAl2-C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -21 kJ/mol-atom |  | model |  | -1.389 (oqmd-1797232) | [4] Liu 2000 | Table 5, p. 8, row 4; `ORC-UESQZ4UUIP.972e9a` |  |
+| MoAl2-C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -1.389 (oqmd-1797232) | [4] Liu 2000; _cites Boer 1989_ | Table 5, p. 8, row 3; `ORC-HHJ4CHRPJJ.686923` |  |
+| MoAl2–C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Boer 1988_ | Table 3, p. 8, row 2; `ORC-7JSBSYKZ6K.148c6c` |  |
+| MoAl2–C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012 | Table 3, p. 8, row 1; `ORC-ZCVIFQH6NU.7147c7` |  |
+| MoAl2–C11b | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -19 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 3, p. 8, row 3; `ORC-SY7ODGRE2F.b670ed` |  |
+| MoAl2–C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -22.2 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012 | Table 3, p. 8, row 4; `ORC-GP75YYNOIG.9a18f3` |  |
+| MoAl2–C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -21 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 3, p. 8, row 6; `ORC-PXZB4QXQFZ.a2b4bf` |  |
+| MoAl2–C40 | [Al2Mo](https://data.orchid-project.org/compounds/Al2Mo.html) | -20 kJ/mol-atom |  | model |  | -2.255 (oqmd-1609942) | [5] Guo 2012; _cites Boer 1988_ | Table 3, p. 8, row 5; `ORC-6NRRY7GPV3.6f89cf` |  |
 
 ## Other properties
 
@@ -389,14 +389,14 @@ Table: Mixing / partial, Al–Mo system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHexp_ | -18.05 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.82, Mo 0.18_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 7; `ORC-DGGNOBWTGG` |  |
-| Enthalpy of mixing; _printed: ΔHcalc_ | -5.46 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.95, Mo 0.05_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 2; `ORC-G7MXQJQTC3` |  |
-| Enthalpy of mixing; _printed: ΔHexp_ | -15.02 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.85, Mo 0.15_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 5; `ORC-GBEWWNVM6Y` |  |
-| Enthalpy of mixing; _printed: ΔHcalc_ | -10.33 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.9, Mo 0.1_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 4; `ORC-I6D563T5SA` |  |
-| Enthalpy of mixing; _printed: ΔHexp_ | -5.05 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.95, Mo 0.05_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 1; `ORC-QENWJMGEMD` |  |
-| Enthalpy of mixing; _printed: ΔHexp_ | -10.04 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.9, Mo 0.1_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 3; `ORC-Y2YO7PC4CT` |  |
-| Enthalpy of mixing; _printed: ΔHcalc_ | -16.88 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.82, Mo 0.18_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 8; `ORC-YBA5AXUPR4` |  |
-| Enthalpy of mixing; _printed: ΔHcalc_ | -14.61 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.85, Mo 0.15_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 6; `ORC-ZIIARAO7LH` |  |
+| Enthalpy of mixing; _printed: ΔHexp_ | -18.05 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.82, Mo 0.18_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 7; `ORC-DGGNOBWTGG.1e32ea` |  |
+| Enthalpy of mixing; _printed: ΔHcalc_ | -5.46 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.95, Mo 0.05_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 2; `ORC-G7MXQJQTC3.887899` |  |
+| Enthalpy of mixing; _printed: ΔHexp_ | -15.02 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.85, Mo 0.15_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 5; `ORC-GBEWWNVM6Y.0b08b3` |  |
+| Enthalpy of mixing; _printed: ΔHcalc_ | -10.33 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.9, Mo 0.1_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 4; `ORC-I6D563T5SA.9c6737` |  |
+| Enthalpy of mixing; _printed: ΔHexp_ | -5.05 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.95, Mo 0.05_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 1; `ORC-QENWJMGEMD.6a41ac` |  |
+| Enthalpy of mixing; _printed: ΔHexp_ | -10.04 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.9, Mo 0.1_ | experimental | [1] Ltd. 1997; _cites Sudsatsova 1985_ | Table 7, p. 6, row 3; `ORC-Y2YO7PC4CT.efd730` |  |
+| Enthalpy of mixing; _printed: ΔHcalc_ | -16.88 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.82, Mo 0.18_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 8; `ORC-YBA5AXUPR4.d5fc8f` |  |
+| Enthalpy of mixing; _printed: ΔHcalc_ | -14.61 kJ/mol (basis unstated) |  | Liquid; _alloy: Al 0.85, Mo 0.15_ | model | [1] Ltd. 1997 | Table 7, p. 6, row 6; `ORC-ZIIARAO7LH.f0fc6c` |  |
 
 ### Crystal structure (36)
 
@@ -453,10 +453,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -466,42 +466,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

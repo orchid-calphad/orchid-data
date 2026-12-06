@@ -63,28 +63,28 @@ Table: Activity / EMF / Gibbs energy, Mo–Th system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Mo; _printed: Activity of Mo_ | 0.2812 1 | 1661.15 | liquid; _alloy: Mo 0.14, Th 0.86_ | model | [1] Wang 2008 | Table 6, p. 5, row 2; `ORC-5ZXY7ZRN2P` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.2968 1 | 1661.15 | liquid; _alloy: Mo 0.14, Th 0.86_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 1; `ORC-XY3VQ62AWV` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.3198 1 | 1708.15 | liquid; _alloy: Mo 0.153, Th 0.847_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 3; `ORC-KYNHPSM7JZ` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.3056 1 | 1708.15 | liquid; _alloy: Mo 0.153, Th 0.847_ | model | [1] Wang 2008 | Table 6, p. 5, row 4; `ORC-M2TW74OV5M` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.346 1 | 1754.15 | liquid; _alloy: Mo 0.164, Th 0.836_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 5; `ORC-4EXJG4NPDX` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.3296 1 | 1754.15 | liquid; _alloy: Mo 0.164, Th 0.836_ | model | [1] Wang 2008 | Table 6, p. 5, row 6; `ORC-BYUV5B34L5` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.3856 1 | 1820.15 | liquid; _alloy: Mo 0.177, Th 0.823_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 7; `ORC-OCZR63HCVU` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.352 1 | 1820.15 | liquid; _alloy: Mo 0.177, Th 0.823_ | model | [1] Wang 2008 | Table 6, p. 5, row 8; `ORC-UQHGIO5TTI` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.4183 1 | 1879.15 | liquid; _alloy: Mo 0.178, Th 0.822_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 9; `ORC-QQNV7TCB6A` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.344 1 | 1879.15 | liquid; _alloy: Mo 0.178, Th 0.822_ | model | [1] Wang 2008 | Table 6, p. 5, row 10; `ORC-YU45S42FTR` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.4347 1 | 1908.15 | liquid; _alloy: Mo 0.208, Th 0.792_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 11; `ORC-LLGDKNMLZ4` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.41 1 | 1908.15 | liquid; _alloy: Mo 0.208, Th 0.792_ | model | [1] Wang 2008 | Table 6, p. 5, row 12; `ORC-UO2FDTUZOK` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.411 1 | 1980.15 | liquid; _alloy: Mo 0.214, Th 0.786_ | model | [1] Wang 2008 | Table 6, p. 5, row 14; `ORC-J6FBTN66UK` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.4836 1 | 1980.15 | liquid; _alloy: Mo 0.214, Th 0.786_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 13; `ORC-RXQLMUQ3NI` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.5408 1 | 2063.15 | liquid; _alloy: Mo 0.26, Th 0.74_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 15; `ORC-7LNJNRRSIL` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.4999 1 | 2063.15 | liquid; _alloy: Mo 0.26, Th 0.74_ | model | [1] Wang 2008 | Table 6, p. 5, row 16; `ORC-BZCSNDNKSO` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.542 1 | 2171.15 | liquid; _alloy: Mo 0.3, Th 0.7_ | model | [1] Wang 2008 | Table 6, p. 5, row 18; `ORC-QSALRN4GEJ` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.591 1 | 2171.15 | liquid; _alloy: Mo 0.3, Th 0.7_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 17; `ORC-ZU2QUUVZTX` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.665 1 | 2286.15 | liquid; _alloy: Mo 0.38, Th 0.62_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 19; `ORC-CJTAWTBSYB` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.6379 1 | 2286.15 | liquid; _alloy: Mo 0.38, Th 0.62_ | model | [1] Wang 2008 | Table 6, p. 5, row 20; `ORC-ZOXTYTZ2XV` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.7018 1 | 2392.15 | liquid; _alloy: Mo 0.453, Th 0.547_ | model | [1] Wang 2008 | Table 6, p. 5, row 22; `ORC-C7QQ76A5FO` |  |
-| Activity Mo; _printed: Activity of Mo_ | 0.7428 1 | 2392.15 | liquid; _alloy: Mo 0.453, Th 0.547_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 21; `ORC-RT5HMJAMFK` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.2812 1 | 1661.15 | liquid; _alloy: Mo 0.14, Th 0.86_ | model | [1] Wang 2008 | Table 6, p. 5, row 2; `ORC-5ZXY7ZRN2P.45f360` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.2968 1 | 1661.15 | liquid; _alloy: Mo 0.14, Th 0.86_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 1; `ORC-XY3VQ62AWV.62841f` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.3198 1 | 1708.15 | liquid; _alloy: Mo 0.153, Th 0.847_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 3; `ORC-KYNHPSM7JZ.f12034` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.3056 1 | 1708.15 | liquid; _alloy: Mo 0.153, Th 0.847_ | model | [1] Wang 2008 | Table 6, p. 5, row 4; `ORC-M2TW74OV5M.d13f91` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.346 1 | 1754.15 | liquid; _alloy: Mo 0.164, Th 0.836_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 5; `ORC-4EXJG4NPDX.176602` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.3296 1 | 1754.15 | liquid; _alloy: Mo 0.164, Th 0.836_ | model | [1] Wang 2008 | Table 6, p. 5, row 6; `ORC-BYUV5B34L5.1da08f` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.3856 1 | 1820.15 | liquid; _alloy: Mo 0.177, Th 0.823_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 7; `ORC-OCZR63HCVU.e00bbd` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.352 1 | 1820.15 | liquid; _alloy: Mo 0.177, Th 0.823_ | model | [1] Wang 2008 | Table 6, p. 5, row 8; `ORC-UQHGIO5TTI.ce1fe5` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.4183 1 | 1879.15 | liquid; _alloy: Mo 0.178, Th 0.822_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 9; `ORC-QQNV7TCB6A.13f8ce` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.344 1 | 1879.15 | liquid; _alloy: Mo 0.178, Th 0.822_ | model | [1] Wang 2008 | Table 6, p. 5, row 10; `ORC-YU45S42FTR.41a67d` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.4347 1 | 1908.15 | liquid; _alloy: Mo 0.208, Th 0.792_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 11; `ORC-LLGDKNMLZ4.2d2250` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.41 1 | 1908.15 | liquid; _alloy: Mo 0.208, Th 0.792_ | model | [1] Wang 2008 | Table 6, p. 5, row 12; `ORC-UO2FDTUZOK.556d68` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.411 1 | 1980.15 | liquid; _alloy: Mo 0.214, Th 0.786_ | model | [1] Wang 2008 | Table 6, p. 5, row 14; `ORC-J6FBTN66UK.bc3177` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.4836 1 | 1980.15 | liquid; _alloy: Mo 0.214, Th 0.786_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 13; `ORC-RXQLMUQ3NI.a8626f` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.5408 1 | 2063.15 | liquid; _alloy: Mo 0.26, Th 0.74_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 15; `ORC-7LNJNRRSIL.42236c` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.4999 1 | 2063.15 | liquid; _alloy: Mo 0.26, Th 0.74_ | model | [1] Wang 2008 | Table 6, p. 5, row 16; `ORC-BZCSNDNKSO.4843e8` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.542 1 | 2171.15 | liquid; _alloy: Mo 0.3, Th 0.7_ | model | [1] Wang 2008 | Table 6, p. 5, row 18; `ORC-QSALRN4GEJ.081ccf` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.591 1 | 2171.15 | liquid; _alloy: Mo 0.3, Th 0.7_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 17; `ORC-ZU2QUUVZTX.e98656` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.665 1 | 2286.15 | liquid; _alloy: Mo 0.38, Th 0.62_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 19; `ORC-CJTAWTBSYB.d05fe4` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.6379 1 | 2286.15 | liquid; _alloy: Mo 0.38, Th 0.62_ | model | [1] Wang 2008 | Table 6, p. 5, row 20; `ORC-ZOXTYTZ2XV.61ad80` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.7018 1 | 2392.15 | liquid; _alloy: Mo 0.453, Th 0.547_ | model | [1] Wang 2008 | Table 6, p. 5, row 22; `ORC-C7QQ76A5FO.dd798b` |  |
+| Activity Mo; _printed: Activity of Mo_ | 0.7428 1 | 2392.15 | liquid; _alloy: Mo 0.453, Th 0.547_ | experimental | [1] Wang 2008; _cites Garg 1977_ [doi](https://doi.org/10.1016/0022-3115%2877%2990078-2) | Table 6, p. 5, row 21; `ORC-RT5HMJAMFK.2f0c8f` |  |
 
 ## Sources
 
@@ -94,10 +94,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -107,42 +107,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

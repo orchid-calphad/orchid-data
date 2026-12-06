@@ -185,47 +185,47 @@ Table: Enthalpies of formation, Si–Sr system (41)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Si3Sr5 |  | -44.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 6; `ORC-4NZW6V5CB7.2c7067` |  |
+| Si3Sr5 |  | -44.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 6; `ORC-4NZW6V5CB7.2c5ad2` |  |
 | Si3Sr5 | [Si3Sr5](https://data.orchid-project.org/compounds/Si3Sr5.html) | -43.8 kJ/mol-atom ± 3.6 | 298.15 | experimental | -35.254 (mp-aaaaabcs) | -38.219 (oqmd-24997) | [1] Li 2011; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 2, row 4; `ORC-UHRCVRDEJE.6499cc` |  |
-| Si3Sr5 |  | -40.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 5; `ORC-4IQIRR4G6L.18917c` |  |
-| SiSr |  | -53.1 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 9; `ORC-VDSFOJ7ZWT.428991` |  |
+| Si3Sr5 |  | -40.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 5; `ORC-4IQIRR4G6L.78187d` |  |
+| SiSr |  | -53.1 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 9; `ORC-VDSFOJ7ZWT.c26b9d` |  |
 | SiSr | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -51.7 kJ/mol-atom ± 4.1 | 298.15 | experimental | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [1] Li 2011; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 2, row 7; `ORC-EEVBEWVICW.3cdbfe` |  |
-| SiSr |  | -46.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 8; `ORC-ZFGCMVYTPX.bdc602` |  |
-| SiSr2 |  | -41.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 3; `ORC-R7MCVZ3TXI.30dace` |  |
+| SiSr |  | -46.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 8; `ORC-ZFGCMVYTPX.ded440` |  |
+| SiSr2 |  | -41.3 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 3; `ORC-R7MCVZ3TXI.df77b5` |  |
 | SiSr2 | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -39.7 kJ/mol-atom ± 3.2 | 298.15 | experimental | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [1] Li 2011; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 2, row 1; `ORC-2FNA3V3ITS.180d8b` |  |
-| SiSr2 |  | -37.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 2; `ORC-XJH7MKZWNI.5dc3eb` |  |
-| Sr2Si | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -66.3 kJ/mol-atom | 298.15 | model | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [2] Garay 2009; _cites Gordienko 1997_ [doi](https://doi.org/10.1007/bf02680502) | Table 2, p. 4, row 1; `ORC-LEQ3XPRIOJ.05ffff` |  |
-| Sr2Si |  | -41.3 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 3; `ORC-C4KDRUOFUL.8881a7` |  |
-| Sr2Si | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 6; `ORC-MF7LDLWXCM.9acaf2` |  |
-| Sr2Si |  | -37.9 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 4; `ORC-5BVWOE3YM2.88c8cb` |  |
-| Sr2Si |  | -37.6 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 5; `ORC-FUSAJZBPJH.5aba72` |  |
-| Sr2Si | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -35.3 kJ/mol-atom | 298.15 | unspecified | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [2] Garay 2009; _cites Imai 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900003-1) | Table 2, p. 4, row 2; `ORC-UPLM4BDGB7.af8c1e` |  |
-| Sr5Si3 |  | -44.3 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 7; `ORC-YNLI4WOAVZ.3803d2` |  |
-| Sr5Si3 | [Si3Sr5](https://data.orchid-project.org/compounds/Si3Sr5.html) | -43.8 kJ/mol-atom | 298.15 | experimental | -35.254 (mp-aaaaabcs) | -38.219 (oqmd-24997) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 10; `ORC-HCFOJHG4OH.4f5391` |  |
-| Sr5Si3 |  | -40.3 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 8; `ORC-VELCVCLWDK.7808b8` |  |
-| Sr5Si3 |  | -40.2 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 9; `ORC-RHEF3YZQOH.578624` |  |
-| SrSi | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -67 kJ/mol-atom | 298.15 | model | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [2] Garay 2009; _cites Gordienko 1997_ [doi](https://doi.org/10.1007/bf02680502) | Table 2, p. 4, row 11; `ORC-SD5WFVS3IA.d6c52f` |  |
-| SrSi |  | -53.1 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 13; `ORC-R5R6OJDLAW.254b80` |  |
-| SrSi | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -51.7 kJ/mol-atom | 298.15 | experimental | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 16; `ORC-O4XZBZ3GQN.cc5da3` |  |
-| SrSi |  | -46.9 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 14; `ORC-5VW6EUBSRK.174c2f` |  |
-| SrSi |  | -46.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 15; `ORC-NKXN5K3V73.1dcd40` |  |
-| SrSi | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -43.5 kJ/mol-atom | 298.15 | unspecified | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [2] Garay 2009; _cites Imai 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900003-1) | Table 2, p. 4, row 12; `ORC-GOP7ZK75B7.bdcec9` |  |
+| SiSr2 |  | -37.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 2; `ORC-XJH7MKZWNI.b6d727` |  |
+| Sr2Si | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -66.3 kJ/mol-atom | 298.15 | model | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [2] Garay 2009; _cites Gordienko 1997_ [doi](https://doi.org/10.1007/bf02680502) | Table 2, p. 4, row 1; `ORC-LEQ3XPRIOJ.d43693` |  |
+| Sr2Si |  | -41.3 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 3; `ORC-C4KDRUOFUL.6c4a02` |  |
+| Sr2Si | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 6; `ORC-MF7LDLWXCM.63f7f6` |  |
+| Sr2Si |  | -37.9 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 4; `ORC-5BVWOE3YM2.3a20fe` |  |
+| Sr2Si |  | -37.6 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 5; `ORC-FUSAJZBPJH.a3b71d` |  |
+| Sr2Si | [SiSr2](https://data.orchid-project.org/compounds/SiSr2.html) | -35.3 kJ/mol-atom | 298.15 | unspecified | -32.784 (mp-aaaaabqo) | -35.542 (oqmd-1713) | [2] Garay 2009; _cites Imai 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900003-1) | Table 2, p. 4, row 2; `ORC-UPLM4BDGB7.306c7a` |  |
+| Sr5Si3 |  | -44.3 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 7; `ORC-YNLI4WOAVZ.36470d` |  |
+| Sr5Si3 | [Si3Sr5](https://data.orchid-project.org/compounds/Si3Sr5.html) | -43.8 kJ/mol-atom | 298.15 | experimental | -35.254 (mp-aaaaabcs) | -38.219 (oqmd-24997) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 10; `ORC-HCFOJHG4OH.ab8302` |  |
+| Sr5Si3 |  | -40.3 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 8; `ORC-VELCVCLWDK.4e9fef` |  |
+| Sr5Si3 |  | -40.2 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 9; `ORC-RHEF3YZQOH.8f0ff3` |  |
+| SrSi | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -67 kJ/mol-atom | 298.15 | model | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [2] Garay 2009; _cites Gordienko 1997_ [doi](https://doi.org/10.1007/bf02680502) | Table 2, p. 4, row 11; `ORC-SD5WFVS3IA.17e053` |  |
+| SrSi |  | -53.1 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 13; `ORC-R5R6OJDLAW.01dee2` |  |
+| SrSi | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -51.7 kJ/mol-atom | 298.15 | experimental | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 16; `ORC-O4XZBZ3GQN.ee19fe` |  |
+| SrSi |  | -46.9 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 14; `ORC-5VW6EUBSRK.859025` |  |
+| SrSi |  | -46.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 15; `ORC-NKXN5K3V73.69ffb4` |  |
+| SrSi | [SiSr](https://data.orchid-project.org/compounds/SiSr.html) | -43.5 kJ/mol-atom | 298.15 | unspecified | -41.601 (mp-aaaaadyj) | -45.381 (oqmd-14241) | [2] Garay 2009; _cites Imai 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900003-1) | Table 2, p. 4, row 12; `ORC-GOP7ZK75B7.bf33ad` |  |
 | α-Si2Sr | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -42.7 kJ/mol-atom ± 4.3 | 298.15 | experimental | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [1] Li 2011; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 2, row 13; `ORC-MNLYH6ZXTW.6fcbcb` |  |
-| α-Si2Sr |  | -42 kJ/mol-atom |  | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 15; `ORC-GM7U7E26UE.427288` |  |
-| α-Si2Sr |  | -35.7 kJ/mol-atom |  | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 14; `ORC-PPFJUUN6ZW.607caf` |  |
-| α-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -67.3 kJ/mol-atom | 298.15 | model | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Gordienko 1997_ [doi](https://doi.org/10.1007/bf02680502) | Table 2, p. 4, row 17; `ORC-E7O5G4FDT6.3154b4` |  |
-| α-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -42.7 kJ/mol-atom | 298.15 | experimental | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 22; `ORC-GBX5IRSDAR.72bc1a` |  |
-| α-SrSi2 |  | -42 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 19; `ORC-NIY3C4KGUT.f632d2` |  |
-| α-SrSi2 |  | -35.8 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 21; `ORC-4IMCOBFY5W.915b71` |  |
-| α-SrSi2 |  | -35.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 20; `ORC-VFQ3MRKMJK.bca241` |  |
-| α-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -34.6 kJ/mol-atom | 298.15 | unspecified | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Imai 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900003-1) | Table 2, p. 4, row 18; `ORC-AQJY7ADXBD.b51260` |  |
-| β-Si2Sr |  | -44.7 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 12; `ORC-D5KD6WENLG.84dafb` |  |
+| α-Si2Sr |  | -42 kJ/mol-atom |  | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 15; `ORC-GM7U7E26UE.680faa` |  |
+| α-Si2Sr |  | -35.7 kJ/mol-atom |  | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 14; `ORC-PPFJUUN6ZW.8bf8e6` |  |
+| α-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -67.3 kJ/mol-atom | 298.15 | model | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Gordienko 1997_ [doi](https://doi.org/10.1007/bf02680502) | Table 2, p. 4, row 17; `ORC-E7O5G4FDT6.e079c6` |  |
+| α-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -42.7 kJ/mol-atom | 298.15 | experimental | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 22; `ORC-GBX5IRSDAR.622c3a` |  |
+| α-SrSi2 |  | -42 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 19; `ORC-NIY3C4KGUT.dccba9` |  |
+| α-SrSi2 |  | -35.8 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 21; `ORC-4IMCOBFY5W.c67b94` |  |
+| α-SrSi2 |  | -35.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 20; `ORC-VFQ3MRKMJK.8850e2` |  |
+| α-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -34.6 kJ/mol-atom | 298.15 | unspecified | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Imai 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900003-1) | Table 2, p. 4, row 18; `ORC-AQJY7ADXBD.f416a9` |  |
+| β-Si2Sr |  | -44.7 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 12; `ORC-D5KD6WENLG.0c11df` |  |
 | β-Si2Sr | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -40.3 kJ/mol-atom ± 3.7 | 298.15 | experimental | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [1] Li 2011; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 2, row 10; `ORC-43L5PTAVQT.7b5c82` |  |
-| β-Si2Sr |  | -35.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 11; `ORC-UDVK5MDZST.136b26` |  |
-| β-SrSi2 |  | -44.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 23; `ORC-CDZ7HLXDBU.ca7693` |  |
-| β-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -40.3 kJ/mol-atom | 298.15 | experimental | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 26; `ORC-GNQ4UPZMQ2.923e00` |  |
-| β-SrSi2 |  | -35.9 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 24; `ORC-GOJ3G4HACO.c6ed69` |  |
-| β-SrSi2 |  | -35.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 25; `ORC-6XYQALNSWK.8936eb` |  |
+| β-Si2Sr |  | -35.9 kJ/mol-atom | 298.15 | DFT |  |  | [1] Li 2011; _cites Garay 2009_ [doi](https://doi.org/10.1016/j.jallcom.2009.05.083) | Table 2, p. 2, row 11; `ORC-UDVK5MDZST.926150` |  |
+| β-SrSi2 |  | -44.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 23; `ORC-CDZ7HLXDBU.f874a0` |  |
+| β-SrSi2 | [Si2Sr](https://data.orchid-project.org/compounds/Si2Sr.html) | -40.3 kJ/mol-atom | 298.15 | experimental | -30.715 (mp-aaaaacol) | -35.357 (oqmd-6867) | [2] Garay 2009; _cites Balducci 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.10.008) | Table 2, p. 4, row 26; `ORC-GNQ4UPZMQ2.682cf7` |  |
+| β-SrSi2 |  | -35.9 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009 | Table 2, p. 4, row 24; `ORC-GOJ3G4HACO.9a19c0` |  |
+| β-SrSi2 |  | -35.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Garay 2009; _cites Brutti 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.03.023) | Table 2, p. 4, row 25; `ORC-6XYQALNSWK.01a2e2` |  |
 
 ## Other properties
 
@@ -310,10 +310,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -323,42 +323,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

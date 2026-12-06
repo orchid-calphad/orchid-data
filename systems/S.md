@@ -421,11 +421,11 @@ Table: Crystal structure, S system
 | lattice beta | 125 ° | 298.15 | S.mP32 | experimental | [1] Hu 2010; _cites Watanabe 1974_ [doi](https://doi.org/10.1107/s0567740874004961) | Table A.2, p. 6, row 111; `ORC-Y3GCF5BRAX.a4cb98` |  |
 | lattice beta | 133.9 ° | 298.15 | S.mP56 | experimental | [1] Hu 2010; _cites Steudel 1980_ [doi](https://doi.org/10.1515/znb-1980-1111) | Table A.2, p. 6, row 112; `ORC-XRXXY5D2V5.4ab519` |  |
 | lattice beta | 96.7 ° | 298.15 | S.mP64 | experimental | [1] Hu 2010; _cites Sands 1965_ [doi](https://doi.org/10.1021/ja01084a052) | Table A.2, p. 6, row 113; `ORC-EJOJ72THKP.ae0c71` |  |
-| volume; _printed: Volume_ | 25.76 Å3/atom |  | α-S | experimental | [4] Guan 2017; _cites Rettig 1987_ [doi](https://doi.org/10.1107/s0108270187088152) | Table 1, p. 5, row 1; `ORC-3B6MHFIE2Q.7f24b5` |  |
-| volume; _printed: Volume_ | 23.51 Å3/atom | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 3; `ORC-NAKCCBREZE.5b0b54` |  |
-| volume; _printed: Volume_ | 27.29 Å3/atom | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 2; `ORC-OYFHJKS6LN.c42d77` |  |
-| volume; _printed: Volume_ | 26.86 Å3/atom | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 8; `ORC-DTDFZ2HPTU.e41dcd` |  |
-| volume; _printed: Volume_ | 22.2 Å3/atom | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 9; `ORC-SU723RRSI2.d816b3` |  |
+| volume; _printed: Volume_ | 25.76 Å3/atom |  | α-S | experimental | [4] Guan 2017; _cites Rettig 1987_ [doi](https://doi.org/10.1107/s0108270187088152) | Table 1, p. 5, row 1; `ORC-3B6MHFIE2Q.027031` |  |
+| volume; _printed: Volume_ | 23.51 Å3/atom | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 3; `ORC-NAKCCBREZE.d05760` |  |
+| volume; _printed: Volume_ | 27.29 Å3/atom | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 2; `ORC-OYFHJKS6LN.109272` |  |
+| volume; _printed: Volume_ | 26.86 Å3/atom | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 8; `ORC-DTDFZ2HPTU.28a8dd` |  |
+| volume; _printed: Volume_ | 22.2 Å3/atom | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 9; `ORC-SU723RRSI2.82c534` |  |
 
 ### Other property (5)
 
@@ -434,10 +434,10 @@ Table: Other property, S system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | bulk modulus; _printed: B0_ | 11.096 GPa (range 7.692 to 14.5) |  | α-S | experimental | [4] Guan 2017; _cites Rettig 1987_ [doi](https://doi.org/10.1107/s0108270187088152) | Table 1, p. 5, row 1; `ORC-3B6MHFIE2Q.c81365` |  |
-| bulk modulus; _printed: B0_ | 12.242 GPa | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 3; `ORC-NAKCCBREZE.187cd0` |  |
-| bulk modulus; _printed: B0_ | 5.804 GPa | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 2; `ORC-OYFHJKS6LN.517ed7` |  |
-| bulk modulus; _printed: B0_ | 7.252 GPa | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 8; `ORC-DTDFZ2HPTU.1944e1` |  |
-| bulk modulus; _printed: B0_ | 9.349 GPa | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 9; `ORC-SU723RRSI2.ca9956` |  |
+| bulk modulus; _printed: B0_ | 12.242 GPa | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 3; `ORC-NAKCCBREZE.e4028e` |  |
+| bulk modulus; _printed: B0_ | 5.804 GPa | 0 | α-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 2; `ORC-OYFHJKS6LN.24372c` |  |
+| bulk modulus; _printed: B0_ | 7.252 GPa | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 8; `ORC-DTDFZ2HPTU.1f3efc` |  |
+| bulk modulus; _printed: B0_ | 9.349 GPa | 0 | δ-S | DFT | [4] Guan 2017 | Table 1, p. 5, row 9; `ORC-SU723RRSI2.03f8c9` |  |
 
 ## Sources
 
@@ -450,8 +450,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -461,22 +461,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

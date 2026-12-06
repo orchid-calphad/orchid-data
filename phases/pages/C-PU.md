@@ -42,14 +42,14 @@ _tdb: _tdb:PuC-08Fis.tdb:DIAMOND_A4, tdb:PuC-11Gue.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): DIAMOND_A4, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): DIAMOND_A4, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 63: PHASE DIAMOND_A4 % 1 1 !
 64: CONST DIAMOND_A4 : C : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): DIAMOND_A4, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): DIAMOND_A4, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 60: PHASE DIAMOND_A4 % 1 1 !
@@ -78,14 +78,14 @@ _tdb: _tdb:PuC-08Fis.tdb:TETRAGONAL_A6, tdb:PuC-11Gue.tdb:TETRAGONAL_A6
 
 ### TDB models of TETRAGONAL_A6 (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): TETRAGONAL_A6, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): TETRAGONAL_A6, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 43: PHASE TETRAGONAL_A6 % 1 1 !
 44: CONST TETRAGONAL_A6 : PU : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): TETRAGONAL_A6, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): TETRAGONAL_A6, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 40: PHASE TETRAGONAL_A6 % 1 1 !
@@ -114,14 +114,14 @@ _tdb: _tdb:PuC-08Fis.tdb:GRAPHITE_A9, tdb:PuC-11Gue.tdb:GRAPHITE_A9
 
 ### TDB models of GRAPHITE_A9 (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): GRAPHITE_A9, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): GRAPHITE_A9, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 68: PHASE GRAPHITE_A9 % 1 1 !
 69: CONST GRAPHITE_A9 : C : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): GRAPHITE_A9, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): GRAPHITE_A9, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 65: PHASE GRAPHITE_A9 % 1 1 !
@@ -150,14 +150,14 @@ _tdb: _tdb:PuC-08Fis.tdb:BCC_A2, tdb:PuC-11Gue.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): BCC_A2, type code %B, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): BCC_A2, type code %B, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : PU : VA : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): BCC_A2, type code %B, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): BCC_A2, type code %B, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -188,14 +188,14 @@ _tdb: _tdb:PuC-08Fis.tdb:FCC_A1, tdb:PuC-11Gue.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): FCC_A1, type code %A, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): FCC_A1, type code %A, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : PU : VA : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): FCC_A1, type code %A, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): FCC_A1, type code %A, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -224,7 +224,7 @@ _tdb: _tdb:PuC-08Fis.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): HCP_A3, type code %A, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): HCP_A3, type code %A, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -250,14 +250,14 @@ _tdb: _tdb:PuC-08Fis.tdb:LIQUID, tdb:PuC-11Gue.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): LIQUID, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): LIQUID, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : C PU : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): LIQUID, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): LIQUID, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -289,14 +289,14 @@ _tdb: _tdb:PuC-08Fis.tdb:ALPHA_PU, tdb:PuC-11Gue.tdb:ALPHA_PU
 
 ### TDB models of ALPHA_PU (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): ALPHA_PU, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): ALPHA_PU, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 48: PHASE ALPHA_PU % 1 1 !
 49: CONST ALPHA_PU : PU : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): ALPHA_PU, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): ALPHA_PU, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 45: PHASE ALPHA_PU % 1 1 !
@@ -328,14 +328,14 @@ _tdb: _tdb:PuC-08Fis.tdb:BETA_PU, tdb:PuC-11Gue.tdb:BETA_PU
 
 ### TDB models of BETA_PU (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): BETA_PU, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): BETA_PU, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 53: PHASE BETA_PU % 1 1 !
 54: CONST BETA_PU : PU : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): BETA_PU, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): BETA_PU, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 50: PHASE BETA_PU % 1 1 !
@@ -367,14 +367,14 @@ _tdb: _tdb:PuC-08Fis.tdb:GAMMA_PU, tdb:PuC-11Gue.tdb:GAMMA_PU
 
 ### TDB models of GAMMA_PU (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): GAMMA_PU, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): GAMMA_PU, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 58: PHASE GAMMA_PU % 1 1 !
 59: CONST GAMMA_PU : PU : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): GAMMA_PU, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): GAMMA_PU, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 55: PHASE GAMMA_PU % 1 1 !
@@ -406,14 +406,14 @@ _tdb: _tdb:PuC-08Fis.tdb:PU2C3_D5C, tdb:PuC-11Gue.tdb:PU2C3_D5C
 
 ### TDB models of PU2C3_D5C (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): PU2C3_D5C, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): PU2C3_D5C, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 83: PHASE PU2C3_D5C % 2 0.4 0.6 !
 84: CONST PU2C3_D5C : PU : C : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): PU2C3_D5C, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): PU2C3_D5C, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 75: PHASE PU2C3_D5C % 2 2 3 !
@@ -443,14 +443,14 @@ _tdb: _tdb:PuC-08Fis.tdb:PU3C2, tdb:PuC-11Gue.tdb:PU3C2
 
 ### TDB models of PU3C2 (2): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): PU3C2, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): PU3C2, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 78: PHASE PU3C2 % 2 0.6 0.4 !
 79: CONST PU3C2 : PU : C : !
 ~~~~
 
-[PuC-11Gue.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-11Gue.tdb): PU3C2, type code %, sha256 `2604e0ec4ac9b41e…`
+[PuC-11Gue.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-11Gue.tdb): PU3C2, type code %, sha256 `2604e0ec4ac9b41e…`
 
 ~~~~text
 70: PHASE PU3C2 % 2 3 2 !
@@ -478,7 +478,7 @@ _tdb: _tdb:PuC-08Fis.tdb:PUC_B1
 
 ### TDB models of PUC_B1 (1): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): PUC_B1, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): PUC_B1, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 73: PHASE PUC_B1 % 2 1 1 !
@@ -505,7 +505,7 @@ _tdb: _tdb:PuC-08Fis.tdb:PUC2_C11A
 
 ### TDB models of PUC2_C11A (1): PHASE and CONSTITUENT statements as written
 
-[PuC-08Fis.tdb](https://orchid-project.org/data/databases/sgte-binary/PuC-08Fis.tdb): PUC2_C11A, type code %, sha256 `06c1c7c1016da999…`
+[PuC-08Fis.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PuC-08Fis.tdb): PUC2_C11A, type code %, sha256 `06c1c7c1016da999…`
 
 ~~~~text
 88: PHASE PUC2_C11A % 2 1 2 !
@@ -519,8 +519,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -530,22 +530,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

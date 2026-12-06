@@ -66,19 +66,19 @@ Table: Enthalpies of formation, Ca–Sb system (15)
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ca11Sb10 | [Ca11Sb10](https://data.orchid-project.org/compounds/Ca11Sb10.html) | -112 kJ/mol-atom ± 5 | 1100 | experimental | -100.068 (mp-aaaaascv) | -92.512 (oqmd-32356) | [1] Qin 2015; _cites Bouhajib 1990_ | Table 3, p. 3, row 14; `ORC-FERJ3BDA57` |  |
 | Ca11Sb10 | [Ca11Sb10](https://data.orchid-project.org/compounds/Ca11Sb10.html) | -107 kJ/mol-atom ± 3 | 1078 | experimental | -100.068 (mp-aaaaascv) | -92.512 (oqmd-32356) | [1] Qin 2015; _cites Bouhajib 1999_ [doi](https://doi.org/10.1515/htmp.1999.18.3.151) | Table 3, p. 3, row 13; `ORC-ISLPGVJOOC` |  |
-| Ca11Sb10 | [Ca11Sb10](https://data.orchid-project.org/compounds/Ca11Sb10.html) | -96.8 kJ/mol-atom | 298.15 | model | -100.068 (mp-aaaaascv) | -92.512 (oqmd-32356) | [1] Qin 2015 | Table 3, p. 3, row 16; `ORC-ZRRTH4ZQJP` |  |
+| Ca11Sb10 | [Ca11Sb10](https://data.orchid-project.org/compounds/Ca11Sb10.html) | -96.8 kJ/mol-atom | 298.15 | model | -100.068 (mp-aaaaascv) | -92.512 (oqmd-32356) | [1] Qin 2015 | Table 3, p. 3, row 16; `ORC-ZRRTH4ZQJP.0f31f0` |  |
 | Ca11Sb10 |  | -96 unspecified ± 5 | 1100.15 | experimental |  |  | [1] Qin 2015; _cites Bouhajib 1990_ | p. 3; `ORC-ZGAQKA2TAI.395841` | “Bouhajib \[23,24\] reported the enthalpies of formation of Ca5Sb3 and Ca11Sb10 at 827 °C to be -112 75 and -96 75 kJ/ mole-atoms, respectively.” |
-| Ca11Sb10 |  | -92.36 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 15; `ORC-4O67TU547X` |  |
-| Ca2Sb |  | -86.47 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 7; `ORC-PQUJF6BZJW` |  |
-| Ca2Sb | [Ca2Sb](https://data.orchid-project.org/compounds/Ca2Sb.html) | -76.94 kJ/mol-atom | 298.15 | model | -91.218 (mp-aaaaaort) | -86.636 (oqmd-1641) | [1] Qin 2015 | Table 3, p. 3, row 8; `ORC-L4B2ORMFTQ` |  |
+| Ca11Sb10 |  | -92.36 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 15; `ORC-4O67TU547X.c28eab` |  |
+| Ca2Sb |  | -86.47 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 7; `ORC-PQUJF6BZJW.dc1026` |  |
+| Ca2Sb | [Ca2Sb](https://data.orchid-project.org/compounds/Ca2Sb.html) | -76.94 kJ/mol-atom | 298.15 | model | -91.218 (mp-aaaaaort) | -86.636 (oqmd-1641) | [1] Qin 2015 | Table 3, p. 3, row 8; `ORC-L4B2ORMFTQ.a71876` |  |
 | Ca5Sb3 |  | -112 unspecified ± 5 | 1100.15 | experimental |  |  | [1] Qin 2015; _cites Bouhajib 1990_ | p. 3; `ORC-ZGAQKA2TAI.4a8e93` | “Bouhajib \[23,24\] reported the enthalpies of formation of Ca5Sb3 and Ca11Sb10 at 827 °C to be -112 75 and -96 75 kJ/ mole-atoms, respectively.” |
-| Ca5Sb3 |  | -96.14 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 11; `ORC-D5OBI4CF5M` |  |
+| Ca5Sb3 |  | -96.14 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 11; `ORC-D5OBI4CF5M.b54a4a` |  |
 | Ca5Sb3 |  | -96 per mol-atom ± 5 | 1100 | experimental |  |  | [1] Qin 2015; _cites Bouhajib 1990_ | Table 3, p. 3, row 10; `ORC-JQ3IPKN4RW` |  |
 | Ca5Sb3 | [Ca5Sb3](https://data.orchid-project.org/compounds/Ca5Sb3.html) | -86 kJ/mol-atom ± 6 | 1078 | experimental | -102.076 (mp-aaaaazzo) | -96.307 (oqmd-113707) | [1] Qin 2015; _cites Bouhajib 1999_ [doi](https://doi.org/10.1515/htmp.1999.18.3.151) | Table 3, p. 3, row 9; `ORC-JMPRIJBETK.134036` |  |
 | Ca5Sb3 |  | -86 per mol-atom ± 6 | 1078 | experimental |  |  | [1] Qin 2015; _cites Bouhajib 1999_ [doi](https://doi.org/10.1515/htmp.1999.18.3.151) | Table 3, p. 3, row 9; `ORC-JMPRIJBETK.faf9b2` |  |
-| Ca5Sb3 | [Ca5Sb3](https://data.orchid-project.org/compounds/Ca5Sb3.html) | -84.44 kJ/mol-atom | 298.15 | model | -102.076 (mp-aaaaazzo) | -96.307 (oqmd-113707) | [1] Qin 2015 | Table 3, p. 3, row 12; `ORC-3WIAQZRI4Z` |  |
-| CaSb2 | [CaSb2](https://data.orchid-project.org/compounds/CaSb2.html) | -75 kJ/mol-atom | 298.15 | model | -71.466 (mp-aaaaalcf) | -60.097 (oqmd-1772) | [1] Qin 2015 | Table 3, p. 3, row 18; `ORC-5B64GTFQ26` |  |
-| CaSb2 |  | -60.18 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 17; `ORC-TLXXDM6ZUO` |  |
+| Ca5Sb3 | [Ca5Sb3](https://data.orchid-project.org/compounds/Ca5Sb3.html) | -84.44 kJ/mol-atom | 298.15 | model | -102.076 (mp-aaaaazzo) | -96.307 (oqmd-113707) | [1] Qin 2015 | Table 3, p. 3, row 12; `ORC-3WIAQZRI4Z.b54e15` |  |
+| CaSb2 | [CaSb2](https://data.orchid-project.org/compounds/CaSb2.html) | -75 kJ/mol-atom | 298.15 | model | -71.466 (mp-aaaaalcf) | -60.097 (oqmd-1772) | [1] Qin 2015 | Table 3, p. 3, row 18; `ORC-5B64GTFQ26.b654b3` |  |
+| CaSb2 |  | -60.18 kJ/mol-atom | 0 | DFT |  |  | [1] Qin 2015 | Table 3, p. 3, row 17; `ORC-TLXXDM6ZUO.b2454d` |  |
 
 ## Other properties
 
@@ -126,10 +126,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -139,42 +139,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

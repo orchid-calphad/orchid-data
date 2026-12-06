@@ -45,7 +45,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AU2PR
 
 ### TDB models of AU2PR (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AU2PR, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AU2PR, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 68: PHASE AU2PR % 2 2 1 !
@@ -77,7 +77,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AU36PR17
 
 ### TDB models of AU36PR17 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AU36PR17, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AU36PR17, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 63: PHASE AU36PR17 % 2 36 17 !
@@ -109,7 +109,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AU4PR3
 
 ### TDB models of AU4PR3 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AU4PR3, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AU4PR3, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 73: PHASE AU4PR3 % 2 4 3 !
@@ -141,7 +141,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AU51PR14
 
 ### TDB models of AU51PR14 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AU51PR14, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AU51PR14, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 58: PHASE AU51PR14 % 2 51 14 !
@@ -173,7 +173,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AU6PR
 
 ### TDB models of AU6PR (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AU6PR, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AU6PR, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 53: PHASE AU6PR % 2 6 1 !
@@ -203,7 +203,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AUPR_B2
 
 ### TDB models of AUPR_B2 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AUPR_B2, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AUPR_B2, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 88: PHASE AUPR_B2 % 2 1 1 !
@@ -233,7 +233,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AUPR_B27
 
 ### TDB models of AUPR_B27 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AUPR_B27, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AUPR_B27, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 78: PHASE AUPR_B27 % 2 1 1 !
@@ -263,7 +263,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AUPR_B33
 
 ### TDB models of AUPR_B33 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AUPR_B33, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AUPR_B33, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 83: PHASE AUPR_B33 % 2 1 1 !
@@ -296,7 +296,7 @@ _tdb: _tdb:AuPr-04Du.tdb:AUPR2_C37
 
 ### TDB models of AUPR2_C37 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): AUPR2_C37, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): AUPR2_C37, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 93: PHASE AUPR2_C37 % 2 1 2 !
@@ -325,7 +325,7 @@ _tdb: _tdb:AuPr-04Du.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): BCC_A2, type code %B, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): BCC_A2, type code %B, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
@@ -354,7 +354,7 @@ _tdb: _tdb:AuPr-04Du.tdb:DHCP
 
 ### TDB models of DHCP (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): DHCP, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): DHCP, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 48: PHASE DHCP % 1 1 !
@@ -383,7 +383,7 @@ _tdb: _tdb:AuPr-04Du.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): FCC_A1, type code %A, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): FCC_A1, type code %A, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
@@ -412,7 +412,7 @@ _tdb: _tdb:AuPr-04Du.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): HCP_A3, type code %A, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): HCP_A3, type code %A, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
@@ -439,7 +439,7 @@ _tdb: _tdb:AuPr-04Du.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[AuPr-04Du.tdb](https://orchid-project.org/data/databases/sgte-binary/AuPr-04Du.tdb): LIQUID, type code %, sha256 `0faf40a50a1ef45c…`
+[AuPr-04Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuPr-04Du.tdb): LIQUID, type code %, sha256 `0faf40a50a1ef45c…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
@@ -455,8 +455,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -466,22 +466,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

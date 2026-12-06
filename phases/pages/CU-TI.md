@@ -39,42 +39,42 @@ _tdb: _tdb:CuTi-02Can.tdb:BCC_A2, tdb:CuTi-08Tur.tdb:BCC_A2, tdb:CuTi-11Wan.tdb:
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): BCC_A2, type code %B, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): BCC_A2, type code %B, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : CU TI% : VA : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): BCC_A2, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): BCC_A2, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 39: PHASE BCC_A2 % 2 1 3 !
 40: CONST BCC_A2 : CU TI% : VA : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): BCC_A2, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): BCC_A2, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 34: PHASE BCC_A2 % 2 1 3 !
 35: CONST BCC_A2 : CU TI% : VA : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): BCC_A2, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): BCC_A2, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 31: PHASE BCC_A2 % 2 1 3 !
 32: CONST BCC_A2 : CU TI% : VA : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): BCC_A2, type code %B, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): BCC_A2, type code %B, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CU TI% : VA : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): BCC_A2, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): BCC_A2, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 35: PHASE BCC_A2 % 2 1 3 !
@@ -120,35 +120,35 @@ _tdb: _tdb:CuTi-02Can.tdb:CU2TI, tdb:CuTi-08Tur.tdb:CU2TI, tdb:CuTi-11Wan.tdb:CU
 
 ### TDB models of CU2TI (5): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CU2TI, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CU2TI, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 53: PHASE CU2TI % 2 2 1 !
 54: CONST CU2TI : CU : TI : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): CU2TI, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): CU2TI, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 56: PHASE CU2TI % 2 2 1 !
 57: CONST CU2TI : CU : TI : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): CU2TI, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): CU2TI, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 51: PHASE CU2TI % 2 2 1 !
 52: CONST CU2TI : CU : TI : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): CU2TI, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): CU2TI, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 48: PHASE CU2TI % 2 2 1 !
 49: CONST CU2TI : CU : TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): CU2TI, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): CU2TI, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 52: PHASE CU2TI % 2 2 1 !
@@ -192,35 +192,35 @@ _tdb: _tdb:CuTi-02Can.tdb:CU3TI2, tdb:CuTi-08Tur.tdb:CU3TI2, tdb:CuTi-11Wan.tdb:
 
 ### TDB models of CU3TI2 (5): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CU3TI2, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CU3TI2, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 58: PHASE CU3TI2 % 2 3 2 !
 59: CONST CU3TI2 : CU : TI : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): CU3TI2, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): CU3TI2, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 61: PHASE CU3TI2 % 2 3 2 !
 62: CONST CU3TI2 : CU : TI : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): CU3TI2, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): CU3TI2, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 56: PHASE CU3TI2 % 2 3 2 !
 57: CONST CU3TI2 : CU : TI : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): CU3TI2, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): CU3TI2, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 53: PHASE CU3TI2 % 2 3 2 !
 54: CONST CU3TI2 : CU : TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): CU3TI2, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): CU3TI2, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 57: PHASE CU3TI2 % 2 3 2 !
@@ -265,42 +265,42 @@ _tdb: _tdb:CuTi-02Can.tdb:CU4TI, tdb:CuTi-08Tur.tdb:CU4TI, tdb:CuTi-11Wan.tdb:CU
 
 ### TDB models of CU4TI (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CU4TI, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CU4TI, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 48: PHASE CU4TI %  2 4 1 !
 49: CONST CU4TI : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): CU4TI, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): CU4TI, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 51: PHASE CU4TI %  2 4 1 !
 52: CONST CU4TI : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): CU4TI, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): CU4TI, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 46: PHASE CU4TI %  2 4 1 !
 47: CONST CU4TI : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): CU4TI, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): CU4TI, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 43: PHASE CU4TI %  2 4 1 !
 44: CONST CU4TI : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): CU4TI, type code %, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): CU4TI, type code %, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 46: PHASE CU4TI %  2 4 1 !
 47: CONST CU4TI : CU : TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): CU4TI, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): CU4TI, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 47: PHASE CU4TI %  2 4 1 !
@@ -348,42 +348,42 @@ _tdb: _tdb:CuTi-02Can.tdb:CU4TI3, tdb:CuTi-08Tur.tdb:CU4TI3, tdb:CuTi-11Wan.tdb:
 
 ### TDB models of CU4TI3 (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CU4TI3, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CU4TI3, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 63: PHASE CU4TI3 %  2 4 3 !
 64: CONST CU4TI3 : CU : TI : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): CU4TI3, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): CU4TI3, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 66: PHASE CU4TI3 %  2 4 3 !
 67: CONST CU4TI3 : CU : TI : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): CU4TI3, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): CU4TI3, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 61: PHASE CU4TI3 %  2 4 3 !
 62: CONST CU4TI3 : CU : TI : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): CU4TI3, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): CU4TI3, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 58: PHASE CU4TI3 %  2 4 3 !
 59: CONST CU4TI3 : CU : TI : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): CU4TI3, type code %, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): CU4TI3, type code %, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 51: PHASE CU4TI3 %  2 4 3 !
 52: CONST CU4TI3 : CU : TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): CU4TI3, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): CU4TI3, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 62: PHASE CU4TI3 %  2 4 3 !
@@ -428,42 +428,42 @@ _tdb: _tdb:CuTi-02Can.tdb:CUTI_B11, tdb:CuTi-08Tur.tdb:CUTI_B11, tdb:CuTi-11Wan.
 
 ### TDB models of CUTI_B11 (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CUTI_B11, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CUTI_B11, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 68: PHASE CUTI_B11 %  2 1 1 !
 69: CONST CUTI_B11 : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): CUTI_B11, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): CUTI_B11, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 71: PHASE CUTI_B11 %  2 1 1 !
 72: CONST CUTI_B11 : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): CUTI_B11, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): CUTI_B11, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 66: PHASE CUTI_B11 %  2 1 1 !
 67: CONST CUTI_B11 : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): CUTI_B11, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): CUTI_B11, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 63: PHASE CUTI_B11 %  2 1 1 !
 64: CONST CUTI_B11 : CU% TI : CU TI% : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): CUTI_B11, type code %, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): CUTI_B11, type code %, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 56: PHASE CUTI_B11 %  2 1 1 !
 57: CONST CUTI_B11 : CU : TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): CUTI_B11, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): CUTI_B11, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 67: PHASE CUTI_B11 %  2 1 1 !
@@ -507,42 +507,42 @@ _tdb: _tdb:CuTi-02Can.tdb:CUTI2, tdb:CuTi-08Tur.tdb:CUTI2, tdb:CuTi-11Wan.tdb:CU
 
 ### TDB models of CUTI2 (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CUTI2, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CUTI2, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 73: PHASE CUTI2 %  2 1 2 !
 74: CONST CUTI2 : CU : TI : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): CUTI2, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): CUTI2, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 76: PHASE CUTI2 %  2 1 2 !
 77: CONST CUTI2 : CU : TI : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): CUTI2, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): CUTI2, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 71: PHASE CUTI2 %  2 1 2 !
 72: CONST CUTI2 : CU : TI : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): CUTI2, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): CUTI2, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 68: PHASE CUTI2 %  2 1 2 !
 69: CONST CUTI2 : CU : TI : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): CUTI2, type code %, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): CUTI2, type code %, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 61: PHASE CUTI2 %  2 1 2 !
 62: CONST CUTI2 : CU : TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): CUTI2, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): CUTI2, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 72: PHASE CUTI2 %  2 1 2 !
@@ -586,7 +586,7 @@ _tdb: _tdb:CuTi-02Can.tdb:CUTI3_L60
 
 ### TDB models of CUTI3_L60 (1): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): CUTI3_L60, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): CUTI3_L60, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 78: PHASE CUTI3_L60 %  2 1 3 !
@@ -613,42 +613,42 @@ _tdb: _tdb:CuTi-02Can.tdb:FCC_A1, tdb:CuTi-08Tur.tdb:FCC_A1, tdb:CuTi-11Wan.tdb:
 
 ### TDB models of FCC_A1 (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): FCC_A1, type code %A, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): FCC_A1, type code %A, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : CU% TI : VA : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): FCC_A1, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): FCC_A1, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 34: PHASE FCC_A1 % 2 1 1 !
 35: CONST FCC_A1 : CU% TI : VA : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): FCC_A1, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): FCC_A1, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 29: PHASE FCC_A1 % 2 1 1 !
 30: CONST FCC_A1 : CU% TI : VA : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): FCC_A1, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): FCC_A1, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 26: PHASE FCC_A1 % 2 1 1 !
 27: CONST FCC_A1 : CU% TI : VA : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): FCC_A1, type code %A, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): FCC_A1, type code %A, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CU% TI : VA : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): FCC_A1, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): FCC_A1, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 30: PHASE FCC_A1 % 2 1 1 !
@@ -689,42 +689,42 @@ _tdb: _tdb:CuTi-02Can.tdb:HCP_A3, tdb:CuTi-08Tur.tdb:HCP_A3, tdb:CuTi-11Wan.tdb:
 
 ### TDB models of HCP_A3 (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): HCP_A3, type code %A, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): HCP_A3, type code %A, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : CU TI% : VA: !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): HCP_A3, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): HCP_A3, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 44: PHASE HCP_A3 % 2 1 0.5 !
 45: CONST HCP_A3 : CU TI% : VA: !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): HCP_A3, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): HCP_A3, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 39: PHASE HCP_A3 % 2 1 0.5 !
 40: CONST HCP_A3 : CU TI% : VA: !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): HCP_A3, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): HCP_A3, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 36: PHASE HCP_A3 % 2 1 0.5 !
 37: CONST HCP_A3 : CU TI% : VA: !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): HCP_A3, type code %A, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): HCP_A3, type code %A, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CU TI% : VA: !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): HCP_A3, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): HCP_A3, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 40: PHASE HCP_A3 % 2 1 0.5 !
@@ -767,42 +767,42 @@ _tdb: _tdb:CuTi-02Can.tdb:LIQUID, tdb:CuTi-08Tur.tdb:LIQUID, tdb:CuTi-11Wan.tdb:
 
 ### TDB models of LIQUID (6): PHASE and CONSTITUENT statements as written
 
-[CuTi-02Can.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-02Can.tdb): LIQUID, type code %, sha256 `7a0d7d4eccef16ec…`
+[CuTi-02Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-02Can.tdb): LIQUID, type code %, sha256 `7a0d7d4eccef16ec…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : CU TI : !
 ~~~~
 
-[CuTi-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-08Tur.tdb): LIQUID, type code %, sha256 `1a8c1bd85f7576fd…`
+[CuTi-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-08Tur.tdb): LIQUID, type code %, sha256 `1a8c1bd85f7576fd…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : CU CUTI CUTI2 TI : !
 ~~~~
 
-[CuTi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-11Wan.tdb): LIQUID, type code %, sha256 `45e2d0adcc79305c…`
+[CuTi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-11Wan.tdb): LIQUID, type code %, sha256 `45e2d0adcc79305c…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CU TI : !
 ~~~~
 
-[CuTi-23Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-23Yan.tdb): LIQUID, type code %, sha256 `02e937d6842105d3…`
+[CuTi-23Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-23Yan.tdb): LIQUID, type code %, sha256 `02e937d6842105d3…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CU TI : !
 ~~~~
 
-[CuTi-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-85Sau.tdb): LIQUID, type code %, sha256 `6adc4ae0f5e60266…`
+[CuTi-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-85Sau.tdb): LIQUID, type code %, sha256 `6adc4ae0f5e60266…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CU TI : !
 ~~~~
 
-[CuTi-96Har-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuTi-96Har-LB.tdb): LIQUID, type code %, sha256 `d723e9e282278e3e…`
+[CuTi-96Har-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuTi-96Har-LB.tdb): LIQUID, type code %, sha256 `d723e9e282278e3e…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -834,8 +834,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -845,22 +845,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

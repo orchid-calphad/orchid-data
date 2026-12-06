@@ -1,10 +1,10 @@
 # Ho–O system
 
-> Ho–O system: 28 accepted literature values (phase transition 11, heat capacity / entropy / enthalpy 8, other property 5, crystal structure 3) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ho–O system: 27 accepted literature values (phase transition 11, heat capacity / entropy / enthalpy 7, other property 5, crystal structure 3) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/HO-O.html · Markdown: https://data.orchid-project.org/systems/HO-O.md
 
-28 accepted literature values from 1 paper(s) (experimental 11, model 17); 1 calculated phase diagram(s).
+27 accepted literature values from 1 paper(s) (experimental 10, model 17); 1 calculated phase diagram(s). 1 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/HO-O.json) · [CSV](https://data.orchid-project.org/systems/HO-O.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#HO-O) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#HO-O/HoO-23Nak.json) · [phases (7)](https://data.orchid-project.org/phases/pages/HO-O.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/HO-O.html) · [Markdown](https://data.orchid-project.org/systems/HO-O.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 11 |
+| experimental | 10 |
 | model | 17 |
 
 Table: Accepted values by property group
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 |---|---:|
 | phase transition | 11 |
 | formation | 1 |
-| heat capacity / entropy / enthalpy | 8 |
+| heat capacity / entropy / enthalpy | 7 |
 | crystal structure | 3 |
 | other property | 5 |
 
@@ -45,7 +45,7 @@ Table: Enthalpies of formation, Ho–O system (1)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C-Ho2O3 | [Ho2O3](https://data.orchid-project.org/compounds/Ho2O3.html) | -376.66 kJ/mol-atom | 298.15 | model | -389.188 (mp-aaaaabfg) | -373.796 (oqmd-5389) | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 29; `ORC-XFLJXWXJBF.7b795d` |  |
+| C-Ho2O3 | [Ho2O3](https://data.orchid-project.org/compounds/Ho2O3.html) | -376.66 kJ/mol-atom | 298.15 | model | -389.188 (mp-aaaaabfg) | -373.796 (oqmd-5389) | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 29; `ORC-XFLJXWXJBF.c05174` |  |
 
 ## Other properties
 
@@ -67,20 +67,19 @@ Table: Phase transition, Ho–O system
 | Phase transition | 2493 K | 2493 | polymorphic: B ⇔ H; _alloy: Ho 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Tresvyatkii 1971_ | Table 2.1, p. 7, row 24; `ORC-OTJX2PSDDI` |  |
 | Phase transition | 2513 K | 2513 | polymorphic: B ⇔ H; _alloy: Ho 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Foex 1966_ | Table 2.1, p. 7, row 20; `ORC-QYV7WIPIAI` |  |
 
-### Heat capacity / entropy / enthalpy (8)
+### Heat capacity / entropy / enthalpy (7)
 
 Table: Heat capacity / entropy / enthalpy, Ho–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Δtrs°S_ | 22.537 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 34; `ORC-D2EBRNJ2SQ.41aec0` |  |
-| Entropy; _printed: Δtrs°S_ | 5.451 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 33; `ORC-DEOQEPC37R.a28723` |  |
-| Entropy; _printed: ΔS_ | 4.522 J mol−1 K−1 |  | Ho2O3; _alloy: Ho 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 18; `ORC-WVM7RSXBVR.bc1f82` |  |
-| Entropy; _printed: ΔS_ | 4.522 J mol^-1 K^-1 |  | UNKNOWN; _alloy: Ho 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 18; `ORC-WVM7RSXBVR.0e9aa6` |  |
-| Entropy; _printed: °S_ | 158.15 unknown | 298.15 | C-Ho₂O₃; _alloy: Ho 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 29; `ORC-XFLJXWXJBF.273d00` |  |
-| Entropy; _printed: Δtrs°S_ | 3.982 unknown | 2458 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 30; `ORC-VS5RRQYGLU.dbedff` |  |
-| Entropy; _printed: Δtrs°S_ | 13.986 unknown | 2483 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 31; `ORC-WTLZR4LQLV.63d226` |  |
-| Entropy; _printed: Δtrs°S_ | 30.916 unknown | 2688 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 32; `ORC-J4FV55E4DT.b9f41c` |  |
+| Entropy; _printed: Δtrs°S_ | 22.537 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 34; `ORC-D2EBRNJ2SQ.6815b1` |  |
+| Entropy; _printed: Δtrs°S_ | 5.451 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 33; `ORC-DEOQEPC37R.8de2dd` |  |
+| Entropy; _printed: ΔS_ | 4.522 J mol−1 K−1 |  | Ho2O3; _alloy: Ho 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 18; `ORC-WVM7RSXBVR.f1576b` |  |
+| Entropy; _printed: °S_ | 158.15 unknown | 298.15 | C-Ho₂O₃; _alloy: Ho 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 29; `ORC-XFLJXWXJBF.2dcca2` |  |
+| Entropy; _printed: Δtrs°S_ | 3.982 unknown | 2458 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 30; `ORC-VS5RRQYGLU.8702e8` |  |
+| Entropy; _printed: Δtrs°S_ | 13.986 unknown | 2483 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 31; `ORC-WTLZR4LQLV.f317af` |  |
+| Entropy; _printed: Δtrs°S_ | 30.916 unknown | 2688 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 32; `ORC-J4FV55E4DT.817e01` |  |
 
 ### Crystal structure (3)
 
@@ -98,11 +97,11 @@ Table: Other property, Ho–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Transition enthalpy; _printed: Δtrs°H_ | 56969 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 34; `ORC-D2EBRNJ2SQ.e55bbe` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 17131 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 33; `ORC-DEOQEPC37R.d1f913` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 9787 unknown | 2458 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 30; `ORC-VS5RRQYGLU.194f26` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 34727 unknown | 2483 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 31; `ORC-WTLZR4LQLV.eedadf` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 83102 unknown | 2688 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 32; `ORC-J4FV55E4DT.89072e` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 56969 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 34; `ORC-D2EBRNJ2SQ.beaacd` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 17131 unknown |  | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 33; `ORC-DEOQEPC37R.ad7415` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 9787 unknown | 2458 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 30; `ORC-VS5RRQYGLU.c3f356` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 34727 unknown | 2483 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 31; `ORC-WTLZR4LQLV.10de41` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 83102 unknown | 2688 | C-Ho₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 25, row 32; `ORC-J4FV55E4DT.d4b75e` |  |
 
 ## Sources
 
@@ -112,10 +111,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -125,42 +124,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

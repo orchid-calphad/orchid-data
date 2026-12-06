@@ -150,48 +150,48 @@ Table: Enthalpies of formation, Ge–Yb system (42)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Yb11Ge10 |  | -77.85 kJ/mol-atom | 298.15 | model |  |  | [1] Dai-man 2018 | Table 2, p. 4, row 13; `ORC-I6MA3INU2I` |  |
-| Yb11Ge10 |  | -70.319 kJ/mol-atom |  | model |  |  | [2] Achgar 2018 | Table 2, p. 5, row 12; `ORC-2UJZTYBXZ7.ae2ed7` |  |
+| Yb11Ge10 |  | -77.85 kJ/mol-atom | 298.15 | model |  |  | [1] Dai-man 2018 | Table 2, p. 4, row 13; `ORC-I6MA3INU2I.54dd8d` |  |
+| Yb11Ge10 |  | -70.319 kJ/mol-atom |  | model |  |  | [2] Achgar 2018 | Table 2, p. 5, row 12; `ORC-2UJZTYBXZ7.31410a` |  |
 | Yb11Ge10 |  | -69.9 kJ/mol-atom ± 8.2 | 298.15 | experimental |  |  | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 11; `ORC-AOQLXHO2JQ.fa4a3c` |  |
 | Yb11Ge10 |  | -69.9 kJ/mol-atom ± 8.2 | 298.15 | experimental |  |  | [1] Dai-man 2018; _cites Balducci 2007_ | Table 2, p. 4, row 11; `ORC-K4I4THRPCM` |  |
-| Yb11Ge10 |  | -69.8555 kJ/mol-atom |  | model |  |  | [2] Achgar 2018 | Table 2, p. 5, row 13; `ORC-BVI2OW5RQF.4eaa45` |  |
-| Yb11Ge10 |  | -63.4 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 12; `ORC-YVQ53LDU5G` |  |
-| Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -66.7 kJ/mol-atom | 298.15 | model |  | -65.114 (oqmd-16528) | [1] Dai-man 2018 | Table 2, p. 4, row 3; `ORC-XAFNCCMFSP` |  |
-| Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -66.303 kJ/mol-atom |  | model |  | -65.114 (oqmd-16528) | [2] Achgar 2018 | Table 2, p. 5, row 3; `ORC-6ESSSYCKCJ.5a3eb8` |  |
+| Yb11Ge10 |  | -69.8555 kJ/mol-atom |  | model |  |  | [2] Achgar 2018 | Table 2, p. 5, row 13; `ORC-BVI2OW5RQF.736244` |  |
+| Yb11Ge10 |  | -63.4 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 12; `ORC-YVQ53LDU5G.61c6bd` |  |
+| Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -66.7 kJ/mol-atom | 298.15 | model |  | -65.114 (oqmd-16528) | [1] Dai-man 2018 | Table 2, p. 4, row 3; `ORC-XAFNCCMFSP.4f3edd` |  |
+| Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -66.303 kJ/mol-atom |  | model |  | -65.114 (oqmd-16528) | [2] Achgar 2018 | Table 2, p. 5, row 3; `ORC-6ESSSYCKCJ.cff985` |  |
 | Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -66.2 kJ/mol-atom ± 8.3 | 298.15 | experimental |  | -65.114 (oqmd-16528) | [1] Dai-man 2018; _cites Balducci 2007_ | Table 2, p. 4, row 1; `ORC-GV3KZ4CV2G` |  |
 | Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -66.2 kJ/mol-atom ± 8.3 | 298.15 | experimental |  | -65.114 (oqmd-16528) | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 1; `ORC-SGAPKOXRUO` |  |
-| Yb2Ge |  | -65.1 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 2; `ORC-QF55XZKEHS` |  |
-| Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -63.856 kJ/mol-atom |  | model |  | -65.114 (oqmd-16528) | [2] Achgar 2018 | Table 2, p. 5, row 2; `ORC-FABFMWAB75.6bfb4a` |  |
-| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -63 kJ/mol-atom |  | model |  | -58.344 (oqmd-1823083) | [2] Achgar 2018; _cites De 1988_ | Table 2, p. 5, row 15; `ORC-3ZHRHMJZVW` |  |
-| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -63 kJ/mol-atom | 298.15 | model |  | -58.344 (oqmd-1823083) | [1] Dai-man 2018; _cites Grytsiv 2002_ | Table 2, p. 4, row 16; `ORC-U5LO4Z2I6O` |  |
-| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -60.952 kJ/mol-atom |  | model |  | -58.344 (oqmd-1823083) | [2] Achgar 2018 | Table 2, p. 5, row 17; `ORC-SZGKVYB6RI.267e11` |  |
-| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -59.3 kJ/mol-atom | 298.15 | model |  | -58.344 (oqmd-1823083) | [1] Dai-man 2018 | Table 2, p. 4, row 18; `ORC-VISY2BQ3ZD` |  |
-| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -56.426 kJ/mol-atom |  | model |  | -58.344 (oqmd-1823083) | [2] Achgar 2018 | Table 2, p. 5, row 18; `ORC-YWOCE4R4D2.7426f6` |  |
-| Yb3Ge5 |  | -56.1 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 17; `ORC-O7ITMLU2VE` |  |
+| Yb2Ge |  | -65.1 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 2; `ORC-QF55XZKEHS.ee7deb` |  |
+| Yb2Ge | [GeYb2](https://data.orchid-project.org/compounds/GeYb2.html) | -63.856 kJ/mol-atom |  | model |  | -65.114 (oqmd-16528) | [2] Achgar 2018 | Table 2, p. 5, row 2; `ORC-FABFMWAB75.6802b7` |  |
+| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -63 kJ/mol-atom |  | model |  | -58.344 (oqmd-1823083) | [2] Achgar 2018; _cites De 1988_ | Table 2, p. 5, row 15; `ORC-3ZHRHMJZVW.f42ac5` |  |
+| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -63 kJ/mol-atom | 298.15 | model |  | -58.344 (oqmd-1823083) | [1] Dai-man 2018; _cites Grytsiv 2002_ | Table 2, p. 4, row 16; `ORC-U5LO4Z2I6O.c82d50` |  |
+| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -60.952 kJ/mol-atom |  | model |  | -58.344 (oqmd-1823083) | [2] Achgar 2018 | Table 2, p. 5, row 17; `ORC-SZGKVYB6RI.ca91d4` |  |
+| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -59.3 kJ/mol-atom | 298.15 | model |  | -58.344 (oqmd-1823083) | [1] Dai-man 2018 | Table 2, p. 4, row 18; `ORC-VISY2BQ3ZD.1f4f56` |  |
+| Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -56.426 kJ/mol-atom |  | model |  | -58.344 (oqmd-1823083) | [2] Achgar 2018 | Table 2, p. 5, row 18; `ORC-YWOCE4R4D2.8a51e3` |  |
+| Yb3Ge5 |  | -56.1 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 17; `ORC-O7ITMLU2VE.c6ea27` |  |
 | Yb3Ge5 |  | -55.9 kJ/mol-atom ± 6.2 |  | DFT |  |  | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 16; `ORC-7PMCCOIOEW` |  |
 | Yb3Ge5 |  | -55.9 kJ/mol-atom ± 6.2 | 298.15 | DFT |  |  | [1] Dai-man 2018; _cites Balducci 2007_ | Table 2, p. 4, row 15; `ORC-GUHQFWSXLY` |  |
 | Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -49.8 kJ/mol-atom ± 13.2 | 298.15 | experimental |  | -58.344 (oqmd-1823083) | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 14; `ORC-I75IMBF5X7` |  |
 | Yb3Ge5 | [Ge5Yb3](https://data.orchid-project.org/compounds/Ge5Yb3.html) | -49.8 kJ/mol-atom ± 13.2 | 298.15 | experimental |  | -58.344 (oqmd-1823083) | [1] Dai-man 2018; _cites Balducci 2007_ | Table 2, p. 4, row 14; `ORC-VFRZDEMAC3` |  |
-| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -48.5 kJ/mol-atom | 298.15 | model |  | -41.374 (oqmd-16641) | [1] Dai-man 2018; _cites Pani 2003_ | Table 2, p. 4, row 19; `ORC-ALWW335SN6` |  |
-| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -48.5 kJ/mol-atom |  | model |  | -41.374 (oqmd-16641) | [2] Achgar 2018; _cites De 1988_ | Table 2, p. 5, row 19; `ORC-VJMJGM7DLP` |  |
-| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -47.941 kJ/mol-atom |  | model |  | -41.374 (oqmd-16641) | [2] Achgar 2018 | Table 2, p. 5, row 20; `ORC-VVJUPUOTVW.2870f9` |  |
-| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -45.05 kJ/mol-atom | 298.15 | model |  | -41.374 (oqmd-16641) | [1] Dai-man 2018 | Table 2, p. 4, row 21; `ORC-EAIXYJGORE` |  |
-| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -44.343 kJ/mol-atom |  | model |  | -41.374 (oqmd-16641) | [2] Achgar 2018 | Table 2, p. 5, row 21; `ORC-EZDYQ453SJ.ee2a13` |  |
-| Yb3Ge8 |  | -40.8 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 20; `ORC-A43PZ3R4WW` |  |
-| Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -72.5 kJ/mol-atom | 298.15 | model |  | -65.764 (oqmd-1437177) | [1] Dai-man 2018 | Table 2, p. 4, row 6; `ORC-DIB3DVEGSW` |  |
+| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -48.5 kJ/mol-atom | 298.15 | model |  | -41.374 (oqmd-16641) | [1] Dai-man 2018; _cites Pani 2003_ | Table 2, p. 4, row 19; `ORC-ALWW335SN6.7785b8` |  |
+| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -48.5 kJ/mol-atom |  | model |  | -41.374 (oqmd-16641) | [2] Achgar 2018; _cites De 1988_ | Table 2, p. 5, row 19; `ORC-VJMJGM7DLP.f2aae1` |  |
+| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -47.941 kJ/mol-atom |  | model |  | -41.374 (oqmd-16641) | [2] Achgar 2018 | Table 2, p. 5, row 20; `ORC-VVJUPUOTVW.b8f2d5` |  |
+| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -45.05 kJ/mol-atom | 298.15 | model |  | -41.374 (oqmd-16641) | [1] Dai-man 2018 | Table 2, p. 4, row 21; `ORC-EAIXYJGORE.43a4cb` |  |
+| Yb3Ge8 | [Ge8Yb3](https://data.orchid-project.org/compounds/Ge8Yb3.html) | -44.343 kJ/mol-atom |  | model |  | -41.374 (oqmd-16641) | [2] Achgar 2018 | Table 2, p. 5, row 21; `ORC-EZDYQ453SJ.26c4b1` |  |
+| Yb3Ge8 |  | -40.8 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 20; `ORC-A43PZ3R4WW.9d000d` |  |
+| Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -72.5 kJ/mol-atom | 298.15 | model |  | -65.764 (oqmd-1437177) | [1] Dai-man 2018 | Table 2, p. 4, row 6; `ORC-DIB3DVEGSW.8096c3` |  |
 | Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -69.7 kJ/mol-atom ± 8.2 | 298.15 | experimental |  | -65.764 (oqmd-1437177) | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 4; `ORC-ZOZY6TBSOM` |  |
 | Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -69.2 kJ/mol-atom ± 8.2 | 298.15 | experimental |  | -65.764 (oqmd-1437177) | [1] Dai-man 2018; _cites Balducci 2007_ | Table 2, p. 4, row 4; `ORC-YRMCPUWPVB` |  |
-| Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -69.1 kJ/mol-atom |  | model |  | -65.764 (oqmd-1437177) | [2] Achgar 2018 | Table 2, p. 5, row 5; `ORC-SBQNRQQTKH.e7611b` |  |
-| Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -68.649 kJ/mol-atom |  | model |  | -65.764 (oqmd-1437177) | [2] Achgar 2018 | Table 2, p. 5, row 6; `ORC-JTDZZMMD7H.36bf55` |  |
-| Yb5Ge3 |  | -65 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 5; `ORC-JJJK3765H4` |  |
-| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -81.82 kJ/mol-atom | 298.15 | model |  | -65.153 (oqmd-19745) | [1] Dai-man 2018 | Table 2, p. 4, row 10; `ORC-SK7IN7PMBZ` |  |
+| Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -69.1 kJ/mol-atom |  | model |  | -65.764 (oqmd-1437177) | [2] Achgar 2018 | Table 2, p. 5, row 5; `ORC-SBQNRQQTKH.0dfe0a` |  |
+| Yb5Ge3 | [Ge3Yb5](https://data.orchid-project.org/compounds/Ge3Yb5.html) | -68.649 kJ/mol-atom |  | model |  | -65.764 (oqmd-1437177) | [2] Achgar 2018 | Table 2, p. 5, row 6; `ORC-JTDZZMMD7H.9d86cd` |  |
+| Yb5Ge3 |  | -65 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 5; `ORC-JJJK3765H4.ba0afe` |  |
+| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -81.82 kJ/mol-atom | 298.15 | model |  | -65.153 (oqmd-19745) | [1] Dai-man 2018 | Table 2, p. 4, row 10; `ORC-SK7IN7PMBZ.480b89` |  |
 | Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -73.8 kJ/mol-atom ± 8.2 | 298.15 | experimental |  | -65.153 (oqmd-19745) | [1] Dai-man 2018; _cites Balducci 2007_ | Table 2, p. 4, row 7; `ORC-M77IKRCWQJ` |  |
 | Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -73.8 kJ/mol-atom ± 8.2 | 298.15 | experimental |  | -65.153 (oqmd-19745) | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 7; `ORC-T4TQPD47SX.471b0d` |  |
-| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -72.846 kJ/mol-atom |  | model |  | -65.153 (oqmd-19745) | [2] Achgar 2018 | Table 2, p. 5, row 10; `ORC-4VU4ZFVYJM.6953ee` |  |
-| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -71.836 kJ/mol-atom |  | model |  | -65.153 (oqmd-19745) | [2] Achgar 2018 | Table 2, p. 5, row 9; `ORC-2WDZAOXITV.73aa75` |  |
-| Yb5Ge4 |  | -64.9 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 9; `ORC-LCAQMV4JMA` |  |
-| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -58.6 kJ/mol-atom |  | model |  | -65.153 (oqmd-19745) | [2] Achgar 2018; _cites De 1988_ | Table 2, p. 5, row 8; `ORC-FYT7UYFY7E` |  |
-| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -58.6 kJ/mol-atom | 298.15 | model |  | -65.153 (oqmd-19745) | [1] Dai-man 2018; _cites Ahn 2005_ | Table 2, p. 4, row 8; `ORC-IRDXU5Q4X4` |  |
+| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -72.846 kJ/mol-atom |  | model |  | -65.153 (oqmd-19745) | [2] Achgar 2018 | Table 2, p. 5, row 10; `ORC-4VU4ZFVYJM.fd62ad` |  |
+| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -71.836 kJ/mol-atom |  | model |  | -65.153 (oqmd-19745) | [2] Achgar 2018 | Table 2, p. 5, row 9; `ORC-2WDZAOXITV.15a9c6` |  |
+| Yb5Ge4 |  | -64.9 kJ/mol-atom | 0 | DFT |  |  | [1] Dai-man 2018; _cites Saal 2013_ | Table 2, p. 4, row 9; `ORC-LCAQMV4JMA.5df827` |  |
+| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -58.6 kJ/mol-atom |  | model |  | -65.153 (oqmd-19745) | [2] Achgar 2018; _cites De 1988_ | Table 2, p. 5, row 8; `ORC-FYT7UYFY7E.5e700d` |  |
+| Yb5Ge4 | [Ge4Yb5](https://data.orchid-project.org/compounds/Ge4Yb5.html) | -58.6 kJ/mol-atom | 298.15 | model |  | -65.153 (oqmd-19745) | [1] Dai-man 2018; _cites Ahn 2005_ | Table 2, p. 4, row 8; `ORC-IRDXU5Q4X4.84a245` |  |
 
 ## Other properties
 
@@ -218,18 +218,18 @@ Table: Formation, Ge–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation | -1.99 J/mol-atom/K |  | Yb11Ge10; _alloy: Ge 0.476, Yb 0.524_ | model | [2] Achgar 2018 | Table 2, p. 5, row 12; `ORC-2UJZTYBXZ7.7c79c1` |  |
-| Entropy of formation | -3 J/mol-atom/K |  | Yb11Ge10; _alloy: Ge 0.476, Yb 0.524_ | model | [2] Achgar 2018 | Table 2, p. 5, row 13; `ORC-BVI2OW5RQF.79b036` |  |
-| Entropy of formation | -8 J/mol-atom/K |  | Yb2Ge; _alloy: Ge 0.333, Yb 0.667_ | model | [2] Achgar 2018 | Table 2, p. 5, row 3; `ORC-6ESSSYCKCJ.849114` |  |
-| Entropy of formation | -5.4 J/mol-atom/K |  | Yb2Ge; _alloy: Ge 0.333, Yb 0.667_ | model | [2] Achgar 2018 | Table 2, p. 5, row 2; `ORC-FABFMWAB75.e794be` |  |
-| Entropy of formation | -1.3 J/mol-atom/K |  | Yb3Ge5; _alloy: Ge 0.625, Yb 0.375_ | model | [2] Achgar 2018 | Table 2, p. 5, row 17; `ORC-SZGKVYB6RI.2cb74f` |  |
-| Entropy of formation | -0.13 J/mol-atom/K |  | Yb3Ge5; _alloy: Ge 0.625, Yb 0.375_ | model | [2] Achgar 2018 | Table 2, p. 5, row 18; `ORC-YWOCE4R4D2.0792b2` |  |
-| Entropy of formation | -0.005 J/mol-atom/K |  | Yb3Ge8; _alloy: Ge 0.727, Yb 0.273_ | model | [2] Achgar 2018 | Table 2, p. 5, row 21; `ORC-EZDYQ453SJ.d3f8a8` |  |
-| Entropy of formation | -0.84 J/mol-atom/K |  | Yb3Ge8; _alloy: Ge 0.727, Yb 0.273_ | model | [2] Achgar 2018 | Table 2, p. 5, row 20; `ORC-VVJUPUOTVW.072e4e` |  |
-| Entropy of formation | -5.8 J/mol-atom/K |  | Yb5Ge3; _alloy: Ge 0.375, Yb 0.625_ | model | [2] Achgar 2018 | Table 2, p. 5, row 6; `ORC-JTDZZMMD7H.ce4aaf` |  |
-| Entropy of formation | -4.8 J/mol-atom/K |  | Yb5Ge3; _alloy: Ge 0.375, Yb 0.625_ | model | [2] Achgar 2018 | Table 2, p. 5, row 5; `ORC-SBQNRQQTKH.1787e2` |  |
-| Entropy of formation | -3 J/mol-atom/K |  | Yb5Ge4; _alloy: Ge 0.444, Yb 0.556_ | model | [2] Achgar 2018 | Table 2, p. 5, row 9; `ORC-2WDZAOXITV.256419` |  |
-| Entropy of formation | -4.7 J/mol-atom/K |  | Yb5Ge4; _alloy: Ge 0.444, Yb 0.556_ | model | [2] Achgar 2018 | Table 2, p. 5, row 10; `ORC-4VU4ZFVYJM.a3ed50` |  |
+| Entropy of formation | -1.99 J/mol-atom/K |  | Yb11Ge10; _alloy: Ge 0.476, Yb 0.524_ | model | [2] Achgar 2018 | Table 2, p. 5, row 12; `ORC-2UJZTYBXZ7.212916` |  |
+| Entropy of formation | -3 J/mol-atom/K |  | Yb11Ge10; _alloy: Ge 0.476, Yb 0.524_ | model | [2] Achgar 2018 | Table 2, p. 5, row 13; `ORC-BVI2OW5RQF.beec33` |  |
+| Entropy of formation | -8 J/mol-atom/K |  | Yb2Ge; _alloy: Ge 0.333, Yb 0.667_ | model | [2] Achgar 2018 | Table 2, p. 5, row 3; `ORC-6ESSSYCKCJ.a05f58` |  |
+| Entropy of formation | -5.4 J/mol-atom/K |  | Yb2Ge; _alloy: Ge 0.333, Yb 0.667_ | model | [2] Achgar 2018 | Table 2, p. 5, row 2; `ORC-FABFMWAB75.c19801` |  |
+| Entropy of formation | -1.3 J/mol-atom/K |  | Yb3Ge5; _alloy: Ge 0.625, Yb 0.375_ | model | [2] Achgar 2018 | Table 2, p. 5, row 17; `ORC-SZGKVYB6RI.4579c1` |  |
+| Entropy of formation | -0.13 J/mol-atom/K |  | Yb3Ge5; _alloy: Ge 0.625, Yb 0.375_ | model | [2] Achgar 2018 | Table 2, p. 5, row 18; `ORC-YWOCE4R4D2.6fc967` |  |
+| Entropy of formation | -0.005 J/mol-atom/K |  | Yb3Ge8; _alloy: Ge 0.727, Yb 0.273_ | model | [2] Achgar 2018 | Table 2, p. 5, row 21; `ORC-EZDYQ453SJ.cdfbca` |  |
+| Entropy of formation | -0.84 J/mol-atom/K |  | Yb3Ge8; _alloy: Ge 0.727, Yb 0.273_ | model | [2] Achgar 2018 | Table 2, p. 5, row 20; `ORC-VVJUPUOTVW.1f9448` |  |
+| Entropy of formation | -5.8 J/mol-atom/K |  | Yb5Ge3; _alloy: Ge 0.375, Yb 0.625_ | model | [2] Achgar 2018 | Table 2, p. 5, row 6; `ORC-JTDZZMMD7H.6c019c` |  |
+| Entropy of formation | -4.8 J/mol-atom/K |  | Yb5Ge3; _alloy: Ge 0.375, Yb 0.625_ | model | [2] Achgar 2018 | Table 2, p. 5, row 5; `ORC-SBQNRQQTKH.71b30a` |  |
+| Entropy of formation | -3 J/mol-atom/K |  | Yb5Ge4; _alloy: Ge 0.444, Yb 0.556_ | model | [2] Achgar 2018 | Table 2, p. 5, row 9; `ORC-2WDZAOXITV.8efcb1` |  |
+| Entropy of formation | -4.7 J/mol-atom/K |  | Yb5Ge4; _alloy: Ge 0.444, Yb 0.556_ | model | [2] Achgar 2018 | Table 2, p. 5, row 10; `ORC-4VU4ZFVYJM.0d21ce` |  |
 | Entropy of formation | -1 J/mol-atom/K ± 0.8 | 298.15 | Yb11Ge10; _alloy: Ge 0.476, Yb 0.524_ | experimental | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 11; `ORC-AOQLXHO2JQ.992707` |  |
 | Entropy of formation | -3.26 J/mol-atom/K ± 0.2 | 298.15 | Yb5Ge4; _alloy: Ge 0.444, Yb 0.556_ | experimental | [2] Achgar 2018; _cites Balducci 2007_ [doi](https://doi.org/10.1021/jp067889b) | Table 2, p. 5, row 7; `ORC-T4TQPD47SX.920938` |  |
 
@@ -251,10 +251,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -264,42 +264,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

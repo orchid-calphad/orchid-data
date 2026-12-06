@@ -75,35 +75,35 @@ Table: Enthalpies of formation, Al–Ni–Pr system (29)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni2Al3Pr |  | -61.34 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 11; `ORC-EML7MXJBZG.53809d` |  |
-| Ni2Al3Pr |  | -58.17 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 12; `ORC-IIFS7E73AH.2c3284` |  |
-| Ni2Al3Pr |  | -57.21 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 13; `ORC-V4FGAD4FTA.13e3ef` |  |
-| Ni2Al5Pr |  | -57.02 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 4; `ORC-3ZE4GWV3ZV.2977cb` |  |
-| Ni2Al5Pr |  | -52.5 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 6; `ORC-BV43LPFLC5.8aae42` |  |
-| Ni2Al5Pr |  | -49.56 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 3; `ORC-DVYF2XWRDN.04eb9c` |  |
-| Ni2Al7Pr |  | -40.61 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 1; `ORC-O6ORJJTW46.507807` |  |
-| Ni2AlPr2 |  | -56.01 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 29; `ORC-FIVLT3ATCL.757a28` |  |
-| Ni2AlPr2 |  | -54.19 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 26; `ORC-REJY3TRGYM.07d430` |  |
-| Ni2AlPr2 |  | -40.48 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 27; `ORC-SSF3O7Z5E5.081357` |  |
-| Ni8AlPr3 |  | -30.96 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 19; `ORC-RNIZE2T3B5.91e015` |  |
-| NiAl2Pr |  | -55.02 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 16; `ORC-DRINF3WXUW.9dd593` |  |
-| NiAl4Pr |  | -51.83 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 9; `ORC-KWB4IDIMAR.161f4d` |  |
-| NiAl4Pr |  | -49.91 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 10; `ORC-TCQASYORN5.5fc827` |  |
-| NiAl4Pr |  | -49.71 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 7; `ORC-GY6HFTN5B5.c054a4` |  |
-| NiAlPr |  | -66.97 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 22; `ORC-LX55FPX3UB` |  |
-| NiAlPr |  | -62.07 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 25; `ORC-TJIGRAE3UR` |  |
+| Ni2Al3Pr |  | -61.34 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 11; `ORC-EML7MXJBZG.8a21a6` |  |
+| Ni2Al3Pr |  | -58.17 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 12; `ORC-IIFS7E73AH.ecf100` |  |
+| Ni2Al3Pr |  | -57.21 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 13; `ORC-V4FGAD4FTA.a08db4` |  |
+| Ni2Al5Pr |  | -57.02 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 4; `ORC-3ZE4GWV3ZV.c36624` |  |
+| Ni2Al5Pr |  | -52.5 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 6; `ORC-BV43LPFLC5.f6799b` |  |
+| Ni2Al5Pr |  | -49.56 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 3; `ORC-DVYF2XWRDN.6e7191` |  |
+| Ni2Al7Pr |  | -40.61 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 1; `ORC-O6ORJJTW46.8eb21b` |  |
+| Ni2AlPr2 |  | -56.01 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 29; `ORC-FIVLT3ATCL.f4367e` |  |
+| Ni2AlPr2 |  | -54.19 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 26; `ORC-REJY3TRGYM.2606c1` |  |
+| Ni2AlPr2 |  | -40.48 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 27; `ORC-SSF3O7Z5E5.a32c99` |  |
+| Ni8AlPr3 |  | -30.96 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 19; `ORC-RNIZE2T3B5.2cb2d7` |  |
+| NiAl2Pr |  | -55.02 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 16; `ORC-DRINF3WXUW.50f10c` |  |
+| NiAl4Pr |  | -51.83 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 9; `ORC-KWB4IDIMAR.e37ac3` |  |
+| NiAl4Pr |  | -49.91 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 10; `ORC-TCQASYORN5.6ca62d` |  |
+| NiAl4Pr |  | -49.71 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 7; `ORC-GY6HFTN5B5.e00b39` |  |
+| NiAlPr |  | -66.97 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 22; `ORC-LX55FPX3UB.d9ac55` |  |
+| NiAlPr |  | -62.07 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 25; `ORC-TJIGRAE3UR.d3d878` |  |
 | NiAlPr |  | -56 kJ/mol-atom ± 3 | 300 | experimental |  |  | [1] Liao 2019; _cites Borzone 2003_ | Table 4, p. 6, row 21; `ORC-6FDZV64ILN.5080eb` |  |
-| NiAlPr |  | -47.6 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 23; `ORC-O26DKNIH2Y` |  |
-| NiAlPr |  | -46.54 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 24; `ORC-ZKV4HLBZE6` |  |
-| NiAl₂Pr |  | -66.32 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 15; `ORC-IMD4244FIX.48561a` |  |
-| NiAl₂Pr |  | -66.21 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 17; `ORC-QWEDHM3DYN.90522e` |  |
-| NiAl₄Pr |  | -52.02 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 8; `ORC-UMU3U3GRSX.5ce736` |  |
-| Ni₂AlPr₂ |  | -38.37 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 28; `ORC-NCAQTNBNAI.19136e` |  |
-| Ni₂Al₃Pr |  | -62.41 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 14; `ORC-47CJFTHNYF.1c3818` |  |
-| Ni₂Al₅Pr |  | -56.44 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 5; `ORC-2MBUDOK3LY.a5c8d0` |  |
-| Ni₂Al₇Pr |  | -40.91 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 2; `ORC-UULYRIUEJS.02f3de` |  |
-| Ni₈AlPr₃ |  | -38.59 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 20; `ORC-ZN2SD64CUS.21f1de` |  |
-| Ni₈AlPr₃ |  | -37.18 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 18; `ORC-GW4TTRFD5N.dcfdf8` |  |
+| NiAlPr |  | -47.6 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 23; `ORC-O26DKNIH2Y.b2508c` |  |
+| NiAlPr |  | -46.54 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 24; `ORC-ZKV4HLBZE6.41e688` |  |
+| NiAl₂Pr |  | -66.32 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 15; `ORC-IMD4244FIX.ee0995` |  |
+| NiAl₂Pr |  | -66.21 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 17; `ORC-QWEDHM3DYN.a77bf7` |  |
+| NiAl₄Pr |  | -52.02 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Kirklin 2015_ | Table 4, p. 6, row 8; `ORC-UMU3U3GRSX.64ad6c` |  |
+| Ni₂AlPr₂ |  | -38.37 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 28; `ORC-NCAQTNBNAI.efb8ef` |  |
+| Ni₂Al₃Pr |  | -62.41 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 14; `ORC-47CJFTHNYF.6a5541` |  |
+| Ni₂Al₅Pr |  | -56.44 kJ/mol-atom |  | DFT |  |  | [1] Liao 2019; _cites Jain 2013_ | Table 4, p. 6, row 5; `ORC-2MBUDOK3LY.e36b4c` |  |
+| Ni₂Al₇Pr |  | -40.91 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 2; `ORC-UULYRIUEJS.d8ea2e` |  |
+| Ni₈AlPr₃ |  | -38.59 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 20; `ORC-ZN2SD64CUS.7e7e5b` |  |
+| Ni₈AlPr₃ |  | -37.18 kJ/mol-atom |  | model |  |  | [1] Liao 2019 | Table 4, p. 6, row 18; `ORC-GW4TTRFD5N.94bc18` |  |
 
 ## Sources
 
@@ -113,8 +113,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -124,22 +124,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

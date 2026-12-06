@@ -89,21 +89,21 @@ Table: Enthalpies of formation, Al–Ru system (15)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ru2Al3 | [Al3Ru2](https://data.orchid-project.org/compounds/Al3Ru2.html) | -44.04 kJ/mol-atom |  | model | -68.423 (mp-aaacixse) | -67.533 (oqmd-2168645) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 7; `ORC-2SM3CE2JXD.24074d` |  |
-| Ru2Al3 | [Al3Ru2](https://data.orchid-project.org/compounds/Al3Ru2.html) | -43.946 kJ/mol-atom |  | model | -68.423 (mp-aaacixse) | -67.533 (oqmd-2168645) | [1] Prins 2003 | Table 2, p. 3, row 8; `ORC-7LA3K6YVMH.e71646` |  |
-| Ru4Al13 | [Al13Ru4](https://data.orchid-project.org/compounds/Al13Ru4.html) | -38.535 kJ/mol-atom |  | model | -51.776 (mp-aaaabals) | -51.227 (oqmd-54943) | [1] Prins 2003 | Table 2, p. 3, row 4; `ORC-YHHFD6CYUH.1ecf18` |  |
-| Ru4Al13 | [Al13Ru4](https://data.orchid-project.org/compounds/Al13Ru4.html) | -30.03 kJ/mol-atom |  | model | -51.776 (mp-aaaabals) | -51.227 (oqmd-54943) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 3; `ORC-DGTDRDUALI.4cdd64` |  |
-| RuAl |  | -95.51 kJ/mol-atom |  | DFT |  |  | [1] Prins 2003; _cites ref. 2002Gar_ | Table 2, p. 3, row 13; `ORC-3QIEAET3JG.2dc7e2` |  |
-| RuAl |  | -70.74 kJ/mol-atom |  | DFT |  |  | [1] Prins 2003; _cites ref. 1992Lin_ | Table 2, p. 3, row 11; `ORC-HFEQFZKXYD.438948` |  |
+| Ru2Al3 | [Al3Ru2](https://data.orchid-project.org/compounds/Al3Ru2.html) | -44.04 kJ/mol-atom |  | model | -68.423 (mp-aaacixse) | -67.533 (oqmd-2168645) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 7; `ORC-2SM3CE2JXD.b2a3c9` |  |
+| Ru2Al3 | [Al3Ru2](https://data.orchid-project.org/compounds/Al3Ru2.html) | -43.946 kJ/mol-atom |  | model | -68.423 (mp-aaacixse) | -67.533 (oqmd-2168645) | [1] Prins 2003 | Table 2, p. 3, row 8; `ORC-7LA3K6YVMH.46d7cf` |  |
+| Ru4Al13 | [Al13Ru4](https://data.orchid-project.org/compounds/Al13Ru4.html) | -38.535 kJ/mol-atom |  | model | -51.776 (mp-aaaabals) | -51.227 (oqmd-54943) | [1] Prins 2003 | Table 2, p. 3, row 4; `ORC-YHHFD6CYUH.67dde9` |  |
+| Ru4Al13 | [Al13Ru4](https://data.orchid-project.org/compounds/Al13Ru4.html) | -30.03 kJ/mol-atom |  | model | -51.776 (mp-aaaabals) | -51.227 (oqmd-54943) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 3; `ORC-DGTDRDUALI.61adc6` |  |
+| RuAl |  | -95.51 kJ/mol-atom |  | DFT |  |  | [1] Prins 2003; _cites ref. 2002Gar_ | Table 2, p. 3, row 13; `ORC-3QIEAET3JG.2a0ca8` |  |
+| RuAl |  | -70.74 kJ/mol-atom |  | DFT |  |  | [1] Prins 2003; _cites ref. 1992Lin_ | Table 2, p. 3, row 11; `ORC-HFEQFZKXYD.70db71` |  |
 | RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -62.05 kJ/mol-atom ± 3 | 298.15 | experimental | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003; _cites ref. 1992Jun_ | Table 2, p. 3, row 10; `ORC-3HPITLRFFC.237487` |  |
-| RuAl |  | -58.15 kJ/mol-atom |  | DFT |  |  | [1] Prins 2003; _cites ref. 1999Man_ | Table 2, p. 3, row 12; `ORC-FXJXUG7SQV.72a980` |  |
-| RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -51.126 kJ/mol-atom |  | model | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003 | Table 2, p. 3, row 14; `ORC-2WPP7HJIQN.765b26` |  |
-| RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -51.057 kJ/mol-atom |  | model | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003 | Table 2, p. 3, row 15; `ORC-R4UPGK4EFD.22a0ac` |  |
-| RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -47.32 kJ/mol-atom |  | model | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 9; `ORC-M34T6UCBNW.bd5e8b` |  |
-| RuAl2 | [Al2Ru](https://data.orchid-project.org/compounds/Al2Ru.html) | -45.125 kJ/mol-atom |  | model | -69.357 (mp-aaaaaqdq) | -68.722 (oqmd-10579) | [1] Prins 2003 | Table 2, p. 3, row 6; `ORC-SBAWWO6MCS.6214aa` |  |
-| RuAl2 | [Al2Ru](https://data.orchid-project.org/compounds/Al2Ru.html) | -38.26 kJ/mol-atom |  | model | -69.357 (mp-aaaaaqdq) | -68.722 (oqmd-10579) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 5; `ORC-OIY2WMDUKA.37dfea` |  |
-| RuAl6 | [Al6Ru](https://data.orchid-project.org/compounds/Al6Ru.html) | -22.286 kJ/mol-atom |  | model | -31.78 (mp-aaaaaylt) | -31.352 (oqmd-10580) | [1] Prins 2003 | Table 2, p. 3, row 2; `ORC-UYU3LRPDNM.af6585` |  |
-| RuAl6 | [Al6Ru](https://data.orchid-project.org/compounds/Al6Ru.html) | -17.93 kJ/mol-atom |  | model | -31.78 (mp-aaaaaylt) | -31.352 (oqmd-10580) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 1; `ORC-GX6L6KB47V.24d8d1` |  |
+| RuAl |  | -58.15 kJ/mol-atom |  | DFT |  |  | [1] Prins 2003; _cites ref. 1999Man_ | Table 2, p. 3, row 12; `ORC-FXJXUG7SQV.7a1834` |  |
+| RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -51.126 kJ/mol-atom |  | model | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003 | Table 2, p. 3, row 14; `ORC-2WPP7HJIQN.7ba2ff` |  |
+| RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -51.057 kJ/mol-atom |  | model | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003 | Table 2, p. 3, row 15; `ORC-R4UPGK4EFD.f6ef09` |  |
+| RuAl | [AlRu](https://data.orchid-project.org/compounds/AlRu.html) | -47.32 kJ/mol-atom |  | model | -64.98 (mp-aaabewqb) | -63.946 (oqmd-18193) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 9; `ORC-M34T6UCBNW.9611b8` |  |
+| RuAl2 | [Al2Ru](https://data.orchid-project.org/compounds/Al2Ru.html) | -45.125 kJ/mol-atom |  | model | -69.357 (mp-aaaaaqdq) | -68.722 (oqmd-10579) | [1] Prins 2003 | Table 2, p. 3, row 6; `ORC-SBAWWO6MCS.bdf221` |  |
+| RuAl2 | [Al2Ru](https://data.orchid-project.org/compounds/Al2Ru.html) | -38.26 kJ/mol-atom |  | model | -69.357 (mp-aaaaaqdq) | -68.722 (oqmd-10579) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 5; `ORC-OIY2WMDUKA.488842` |  |
+| RuAl6 | [Al6Ru](https://data.orchid-project.org/compounds/Al6Ru.html) | -22.286 kJ/mol-atom |  | model | -31.78 (mp-aaaaaylt) | -31.352 (oqmd-10580) | [1] Prins 2003 | Table 2, p. 3, row 2; `ORC-UYU3LRPDNM.12ae18` |  |
+| RuAl6 | [Al6Ru](https://data.orchid-project.org/compounds/Al6Ru.html) | -17.93 kJ/mol-atom |  | model | -31.78 (mp-aaaaaylt) | -31.352 (oqmd-10580) | [1] Prins 2003; _cites ref. 1998Wol_ | Table 2, p. 3, row 1; `ORC-GX6L6KB47V.396822` |  |
 
 ## Sources
 
@@ -113,10 +113,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -126,42 +126,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

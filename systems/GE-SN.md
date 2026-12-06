@@ -52,16 +52,16 @@ Table: Mixing / partial, Ge–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Partial enthalpy; _printed: ΔH_Ge^∞_ | 40.1004 kJ/mol (basis unstated) |  | liquid | model | [1] Feutelais 1996 | Table 4, p. 7, row 5; `ORC-7DADQ36DNV` |  |
-| Partial enthalpy; _printed: ΔH_Ge^∞_ | 41.7145 kJ/mol (basis unstated) | 623 | liquid | experimental | [1] Feutelais 1996; _cites ref. 66_ | Table 4, p. 7, row 2; `ORC-PR2XJO4YUO` |  |
-| Partial enthalpy; _printed: ΔH_Ge^∞_ | 41.7145 kJ/mol (basis unstated) | 623 | liquid | experimental | [1] Feutelais 1996; _cites ref. 62_ | Table 4, p. 7, row 1; `ORC-SR2B7XUW4G` |  |
+| Partial enthalpy; _printed: ΔH_Ge^∞_ | 40.1004 kJ/mol (basis unstated) |  | liquid | model | [1] Feutelais 1996 | Table 4, p. 7, row 5; `ORC-7DADQ36DNV.7de1d1` |  |
+| Partial enthalpy; _printed: ΔH_Ge^∞_ | 41.7145 kJ/mol (basis unstated) | 623 | liquid | experimental | [1] Feutelais 1996; _cites ref. 66_ | Table 4, p. 7, row 2; `ORC-PR2XJO4YUO.9c9fbc` |  |
+| Partial enthalpy; _printed: ΔH_Ge^∞_ | 41.7145 kJ/mol (basis unstated) | 623 | liquid | experimental | [1] Feutelais 1996; _cites ref. 62_ | Table 4, p. 7, row 1; `ORC-SR2B7XUW4G.05fc0b` |  |
 | Partial enthalpy; _printed: ΔsolH∞Ge(l)_ | 3.35 kJ/mol-atom ± 0.47 | 927 | liquid Sn; _alloy: Sn 1_ | experimental | [2] Gierlotka 2022 | Table 3, p. 2, row 3; `ORC-CDRKPRLCTJ.af1deb` |  |
 | Partial enthalpy; _printed: ΔsolH∞Ge(l)_ | 3.65 kJ/mol-atom ± 0.47 | 927 | liquid Sn; _alloy: Sn 1_ | experimental | [2] Gierlotka 2022 | Table 3, p. 2, row 1; `ORC-DCI5CZ3B74.14e4db` |  |
 | Partial enthalpy; _printed: ΔsolH∞Ge(l)_ | 3.1 kJ/mol-atom ± 0.47 | 927 | liquid Sn; _alloy: Sn 1_ | experimental | [2] Gierlotka 2022 | Table 3, p. 2, row 4; `ORC-PBFHC2AQZZ.5326bb` |  |
 | Partial enthalpy; _printed: ΔsolH∞Ge(l)_ | 2.86 kJ/mol-atom ± 0.47 | 927 | liquid Sn; _alloy: Sn 1_ | experimental | [2] Gierlotka 2022 | Table 3, p. 2, row 2; `ORC-U3M7BV3TFW.44cbf7` |  |
-| Partial enthalpy; _printed: ΔH_Ge^∞_ | 40.1538 kJ/mol (basis unstated) | 963.5 | liquid | experimental | [1] Feutelais 1996; _cites ref. 66_ | Table 4, p. 7, row 3; `ORC-RTUHPVTOBT` |  |
+| Partial enthalpy; _printed: ΔH_Ge^∞_ | 40.1538 kJ/mol (basis unstated) | 963.5 | liquid | experimental | [1] Feutelais 1996; _cites ref. 66_ | Table 4, p. 7, row 3; `ORC-RTUHPVTOBT.139761` |  |
 | Partial enthalpy; _printed: heat of solution_ | 3.21 kJ/mol (basis unstated) | 973 |  | experimental | [3] Ansara 1979; _cites SCHMIEDL 1973_ | p. 4; `ORC-FTW76RPS7P` | “MATHIEU (25) has measured the heat of solution of Ge in liquid tin at infinite dilution at973K and obtaineda value of 3210 J.mol'1 if the liquid elmentsare taken as reference state.” |
-| Partial enthalpy; _printed: ΔH_Ge^∞_ | 40.3338 kJ/mol (basis unstated) | 1083 | liquid | experimental | [1] Feutelais 1996; _cites ref. 79_ | Table 4, p. 7, row 4; `ORC-3GYEMUWXL6` |  |
+| Partial enthalpy; _printed: ΔH_Ge^∞_ | 40.3338 kJ/mol (basis unstated) | 1083 | liquid | experimental | [1] Feutelais 1996; _cites ref. 79_ | Table 4, p. 7, row 4; `ORC-3GYEMUWXL6.5758ac` |  |
 
 ## Sources
 
@@ -73,10 +73,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -86,42 +86,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

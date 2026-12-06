@@ -50,9 +50,11 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | MoS-18Cui.tdb | 882.97 | BCC_A2 (x(S) 0.00842) + MO2S3_LT (x(S) 0.6) + MOS2_C7 (x(S) 0.65541) |
 | MoS-18Cui.tdb | 735.29 | MOS2_C7 (x(S) 0.7152) + LIQUID (x(S) 0.99998) + GAS (x(S) 1) |
 | MoS-18Cui.tdb | 735.29 | MOS2_C7 (x(S) 0.7152) + LIQUID (x(S) 0.99998) + GAS (x(S) 1) |
-| MoS-18Cui.tdb | 384.34 | MOS2_C7 (x(S) 0.69616) + LIQUID (x(S) 1) + ORTHORHOMBIC_A16 (x(S) 1) |
-| MoS-18Cui.tdb | 384.34 | MOS2_C7 (x(S) 0.69618) + ORTHORHOMBIC_A16 (x(S) 1) + LIQUID (x(S) 1) |
-| MoS-18Cui.tdb | 384.34 | MOS2_C7 (x(S) 0.69617) + LIQUID (x(S) 1) + ORTHORHOMBIC_A16 (x(S) 1) |
+| MoS-18Cui.tdb | 388.36 | MOS2_C7 (x(S) 0.69654) + LIQUID (x(S) 1) + MONOCLINIC_S (x(S) 1) |
+| MoS-18Cui.tdb | 388.36 | MOS2_C7 (x(S) 0.69655) + LIQUID (x(S) 1) + MONOCLINIC_S (x(S) 1) |
+| MoS-18Cui.tdb | 388.36 | MOS2_C7 (x(S) 0.6966) + MONOCLINIC_S (x(S) 1) + LIQUID (x(S) 1) |
+| MoS-18Cui.tdb | 368.3 | MOS2_C7 (x(S) 0.69387) + ORTHORHOMBIC_A16 (x(S) 1) + MONOCLINIC_S (x(S) 1) |
+| MoS-18Cui.tdb | 368.3 | MOS2_C7 (x(S) 0.69382) + MONOCLINIC_S (x(S) 1) + ORTHORHOMBIC_A16 (x(S) 1) |
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/MO/MO-S.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/MO/MO-S.json)
 
@@ -127,7 +129,7 @@ Table: Other property, Mo–S system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Other; _printed: ΔfusH_ | 37479.8 J/mol | 2896 | Mo | model | [1] Cui 2018; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | p. 6; `ORC-6Q42ZTCRMT` | “However, the melting point (Tm) of Mo is 2896.00 K, and the enthalpy of fusion (ΔfusH) of Mo is 37479.78 J/mol \[113\].” |
+| Other; _printed: ΔfusH_ | 37479.8 J/mol | 2896 | Mo | model | [1] Cui 2018; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | p. 6; `ORC-6Q42ZTCRMT.729987` | “However, the melting point (Tm) of Mo is 2896.00 K, and the enthalpy of fusion (ΔfusH) of Mo is 37479.78 J/mol \[113\].” |
 
 ## Sources
 
@@ -137,10 +139,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -150,42 +152,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

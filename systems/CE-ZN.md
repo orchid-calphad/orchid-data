@@ -104,63 +104,63 @@ Table: Formation, Ce–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.74 kJ/mol-atom | 773.15 | Ce13Zn58; _alloy: Zn 0.816901_ | model | [1] Wang 2008 | Table 6, p. 4, row 25; `ORC-65HQMDO2VF` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.7 kJ/mol-atom | 773.15 | Ce13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 26; `ORC-BSC7LKZPK4` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.55 kJ/mol-atom | 773.15 | Ce2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 44; `ORC-IKJIUSYEHO` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.16 kJ/mol-atom | 773.15 | Ce2Zn17; _alloy: Zn 0.894737_ | model | [1] Wang 2008 | Table 6, p. 4, row 43; `ORC-PR5NXTLMY5` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.91 kJ/mol-atom | 773.15 | Ce3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 20; `ORC-G54IYE5ICU` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.03 kJ/mol-atom | 773.15 | Ce3Zn11; _alloy: Zn 0.785714_ | model | [1] Wang 2008 | Table 6, p. 4, row 19; `ORC-UOAOJA4RKW` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.72 kJ/mol-atom | 773.15 | Ce3Zn22; _alloy: Zn 0.88_ | model | [1] Wang 2008 | Table 6, p. 4, row 37; `ORC-CM6J4TFB77` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.33 kJ/mol-atom | 773.15 | Ce3Zn22; _alloy: Zn 0.88_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 38; `ORC-YC57UPTDSC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.75 kJ/mol-atom | 773.15 | CeZn; _alloy: Zn 0.5_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 2; `ORC-G3TRTAFB47` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.67 kJ/mol-atom | 773.15 | CeZn; _alloy: Zn 0.5_ | model | [1] Wang 2008 | Table 6, p. 4, row 1; `ORC-U3IPCQ6NGM` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.6 kJ/mol-atom | 773.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 50; `ORC-4T5HFCFJIC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.53 kJ/mol-atom | 773.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 6, p. 4, row 51; `ORC-7NGCG5VXFB` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.69 kJ/mol-atom | 773.15 | CeZn11; _alloy: Zn 0.916667_ | model | [1] Wang 2008 | Table 6, p. 4, row 49; `ORC-PEUF6SBALY` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -33.13 kJ/mol-atom | 773.15 | CeZn2; _alloy: Zn 0.666667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 8; `ORC-H7ZRAAMMEB` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.36 kJ/mol-atom | 773.15 | CeZn2; _alloy: Zn 0.666667_ | model | [1] Wang 2008 | Table 6, p. 4, row 7; `ORC-VMDILR5UY6` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.23 kJ/mol-atom | 773.15 | CeZn3; _alloy: Zn 0.75_ | model | [1] Wang 2008 | Table 6, p. 4, row 13; `ORC-6WWGMNVVZX` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31.05 kJ/mol-atom | 773.15 | CeZn3; _alloy: Zn 0.75_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 14; `ORC-IWY6AENSQZ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.61 kJ/mol-atom | 773.15 | CeZn5; _alloy: Zn 0.833333_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 32; `ORC-7IY7WMYAU7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.91 kJ/mol-atom | 773.15 | CeZn5; _alloy: Zn 0.833333_ | model | [1] Wang 2008 | Table 6, p. 4, row 31; `ORC-JEBSJGERLG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.2 kJ/mol-atom | 973.15 | Ce13Zn58; _alloy: Zn 0.816901_ | model | [1] Wang 2008 | Table 6, p. 4, row 27; `ORC-6GH6WIL24R` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.02 kJ/mol-atom | 973.15 | Ce13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 28; `ORC-EKSC43ZMMO` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.94 kJ/mol-atom | 973.15 | Ce2Zn17; _alloy: Zn 0.894737_ | model | [1] Wang 2008 | Table 6, p. 4, row 45; `ORC-EIDFQZR5AE` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.88 kJ/mol-atom | 973.15 | Ce2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 46; `ORC-QALMUYRVLZ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.49 kJ/mol-atom | 973.15 | Ce3Zn11; _alloy: Zn 0.785714_ | model | [1] Wang 2008 | Table 6, p. 4, row 21; `ORC-6DWHGSC7NL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.27 kJ/mol-atom | 973.15 | Ce3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 22; `ORC-NOZQYF5A46` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.36 kJ/mol-atom | 973.15 | Ce3Zn22; _alloy: Zn 0.88_ | model | [1] Wang 2008 | Table 6, p. 4, row 39; `ORC-F4SU7MEIG2` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.61 kJ/mol-atom | 973.15 | Ce3Zn22; _alloy: Zn 0.88_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 40; `ORC-KN7WUE6X2I` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.31 kJ/mol-atom | 973.15 | CeZn; _alloy: Zn 0.5_ | model | [1] Wang 2008 | Table 6, p. 4, row 3; `ORC-MERNVD4ADR` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.81 kJ/mol-atom | 973.15 | CeZn; _alloy: Zn 0.5_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 4; `ORC-S763I5XRQE` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.02 kJ/mol-atom | 973.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 53; `ORC-QJSEAQ5IRX` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.42 kJ/mol-atom | 973.15 | CeZn11; _alloy: Zn 0.916667_ | model | [1] Wang 2008 | Table 6, p. 4, row 52; `ORC-RVFQ4J6R44` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.39 kJ/mol-atom | 973.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 6, p. 4, row 54; `ORC-SI3RIE5BNR` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.09 kJ/mol-atom | 973.15 | CeZn2; _alloy: Zn 0.666667_ | model | [1] Wang 2008 | Table 6, p. 4, row 9; `ORC-DABM2CDRKW` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.57 kJ/mol-atom | 973.15 | CeZn2; _alloy: Zn 0.666667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 10; `ORC-MCEDTP4U2B` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.66 kJ/mol-atom | 973.15 | CeZn3; _alloy: Zn 0.75_ | model | [1] Wang 2008 | Table 6, p. 4, row 15; `ORC-3E5ILIRLMR` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.46 kJ/mol-atom | 973.15 | CeZn3; _alloy: Zn 0.75_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 16; `ORC-USKX4LDIIG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.35 kJ/mol-atom | 973.15 | CeZn5; _alloy: Zn 0.833333_ | model | [1] Wang 2008 | Table 6, p. 4, row 33; `ORC-Q6LDZTAWIE` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.88 kJ/mol-atom | 973.15 | CeZn5; _alloy: Zn 0.833333_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 34; `ORC-WBPEYMXB56` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.05 kJ/mol-atom | 1173.15 | Ce13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 30; `ORC-MFTVHE3OCF` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.66 kJ/mol-atom | 1173.15 | Ce13Zn58; _alloy: Zn 0.816901_ | model | [1] Wang 2008 | Table 6, p. 4, row 29; `ORC-RN2JW2UDLT` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.72 kJ/mol-atom | 1173.15 | Ce2Zn17; _alloy: Zn 0.894737_ | model | [1] Wang 2008 | Table 6, p. 4, row 47; `ORC-4DTI3ONC3M` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.87 kJ/mol-atom | 1173.15 | Ce2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 48; `ORC-DEWQ4KPVM3` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.95 kJ/mol-atom | 1173.15 | Ce3Zn11; _alloy: Zn 0.785714_ | model | [1] Wang 2008 | Table 6, p. 4, row 23; `ORC-PTQUD3U7V3` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.38 kJ/mol-atom | 1173.15 | Ce3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 24; `ORC-UYVVGXTHP7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -17.56 kJ/mol-atom | 1173.15 | Ce3Zn22; _alloy: Zn 0.88_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 42; `ORC-CU7XVBQ4U7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.99 kJ/mol-atom | 1173.15 | Ce3Zn22; _alloy: Zn 0.88_ | model | [1] Wang 2008 | Table 6, p. 4, row 41; `ORC-R7UKH6TDIG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.96 kJ/mol-atom | 1173.15 | CeZn; _alloy: Zn 0.5_ | model | [1] Wang 2008 | Table 6, p. 4, row 5; `ORC-7MJ7ZWDQWS` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.88 kJ/mol-atom | 1173.15 | CeZn; _alloy: Zn 0.5_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 6; `ORC-MMXDAHEPYE` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.06 kJ/mol-atom | 1173.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 56; `ORC-LJJ4JGFPMB` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.16 kJ/mol-atom | 1173.15 | CeZn11; _alloy: Zn 0.916667_ | model | [1] Wang 2008 | Table 6, p. 4, row 55; `ORC-VMXYW4AQM7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.25 kJ/mol-atom | 1173.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 6, p. 4, row 57; `ORC-VSDOYLEF2H` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.87 kJ/mol-atom | 1173.15 | CeZn2; _alloy: Zn 0.666667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 12; `ORC-NMQOH7S6Z4` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.82 kJ/mol-atom | 1173.15 | CeZn2; _alloy: Zn 0.666667_ | model | [1] Wang 2008 | Table 6, p. 4, row 11; `ORC-XUHJQA4P3C` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.08 kJ/mol-atom | 1173.15 | CeZn3; _alloy: Zn 0.75_ | model | [1] Wang 2008 | Table 6, p. 4, row 17; `ORC-5KF3IBMNAF` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.67 kJ/mol-atom | 1173.15 | CeZn3; _alloy: Zn 0.75_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 18; `ORC-GM74XWMPQ7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.85 kJ/mol-atom | 1173.15 | CeZn5; _alloy: Zn 0.833333_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 36; `ORC-MEI23J6GDL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.79 kJ/mol-atom | 1173.15 | CeZn5; _alloy: Zn 0.833333_ | model | [1] Wang 2008 | Table 6, p. 4, row 35; `ORC-VOWUK5FLMX` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.74 kJ/mol-atom | 773.15 | Ce13Zn58; _alloy: Zn 0.816901_ | model | [1] Wang 2008 | Table 6, p. 4, row 25; `ORC-65HQMDO2VF.8edad3` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.7 kJ/mol-atom | 773.15 | Ce13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 26; `ORC-BSC7LKZPK4.bd401d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.55 kJ/mol-atom | 773.15 | Ce2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 44; `ORC-IKJIUSYEHO.8f4877` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.16 kJ/mol-atom | 773.15 | Ce2Zn17; _alloy: Zn 0.894737_ | model | [1] Wang 2008 | Table 6, p. 4, row 43; `ORC-PR5NXTLMY5.394924` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.91 kJ/mol-atom | 773.15 | Ce3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 20; `ORC-G54IYE5ICU.657cd8` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.03 kJ/mol-atom | 773.15 | Ce3Zn11; _alloy: Zn 0.785714_ | model | [1] Wang 2008 | Table 6, p. 4, row 19; `ORC-UOAOJA4RKW.90eb48` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.72 kJ/mol-atom | 773.15 | Ce3Zn22; _alloy: Zn 0.88_ | model | [1] Wang 2008 | Table 6, p. 4, row 37; `ORC-CM6J4TFB77.7a5a29` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.33 kJ/mol-atom | 773.15 | Ce3Zn22; _alloy: Zn 0.88_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 38; `ORC-YC57UPTDSC.78cf77` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.75 kJ/mol-atom | 773.15 | CeZn; _alloy: Zn 0.5_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 2; `ORC-G3TRTAFB47.cf24bd` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.67 kJ/mol-atom | 773.15 | CeZn; _alloy: Zn 0.5_ | model | [1] Wang 2008 | Table 6, p. 4, row 1; `ORC-U3IPCQ6NGM.ffd95e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.6 kJ/mol-atom | 773.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 50; `ORC-4T5HFCFJIC.bdacc5` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.53 kJ/mol-atom | 773.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 6, p. 4, row 51; `ORC-7NGCG5VXFB.aa0eeb` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.69 kJ/mol-atom | 773.15 | CeZn11; _alloy: Zn 0.916667_ | model | [1] Wang 2008 | Table 6, p. 4, row 49; `ORC-PEUF6SBALY.f2a373` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -33.13 kJ/mol-atom | 773.15 | CeZn2; _alloy: Zn 0.666667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 8; `ORC-H7ZRAAMMEB.52090e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.36 kJ/mol-atom | 773.15 | CeZn2; _alloy: Zn 0.666667_ | model | [1] Wang 2008 | Table 6, p. 4, row 7; `ORC-VMDILR5UY6.3aca9d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.23 kJ/mol-atom | 773.15 | CeZn3; _alloy: Zn 0.75_ | model | [1] Wang 2008 | Table 6, p. 4, row 13; `ORC-6WWGMNVVZX.59c2a2` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31.05 kJ/mol-atom | 773.15 | CeZn3; _alloy: Zn 0.75_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 14; `ORC-IWY6AENSQZ.d02ac7` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.61 kJ/mol-atom | 773.15 | CeZn5; _alloy: Zn 0.833333_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 32; `ORC-7IY7WMYAU7.6ae8fa` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.91 kJ/mol-atom | 773.15 | CeZn5; _alloy: Zn 0.833333_ | model | [1] Wang 2008 | Table 6, p. 4, row 31; `ORC-JEBSJGERLG.56b146` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.2 kJ/mol-atom | 973.15 | Ce13Zn58; _alloy: Zn 0.816901_ | model | [1] Wang 2008 | Table 6, p. 4, row 27; `ORC-6GH6WIL24R.442b39` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.02 kJ/mol-atom | 973.15 | Ce13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 28; `ORC-EKSC43ZMMO.059413` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.94 kJ/mol-atom | 973.15 | Ce2Zn17; _alloy: Zn 0.894737_ | model | [1] Wang 2008 | Table 6, p. 4, row 45; `ORC-EIDFQZR5AE.cb0918` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.88 kJ/mol-atom | 973.15 | Ce2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 46; `ORC-QALMUYRVLZ.42dfce` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.49 kJ/mol-atom | 973.15 | Ce3Zn11; _alloy: Zn 0.785714_ | model | [1] Wang 2008 | Table 6, p. 4, row 21; `ORC-6DWHGSC7NL.12ca13` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.27 kJ/mol-atom | 973.15 | Ce3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 22; `ORC-NOZQYF5A46.1af1e8` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.36 kJ/mol-atom | 973.15 | Ce3Zn22; _alloy: Zn 0.88_ | model | [1] Wang 2008 | Table 6, p. 4, row 39; `ORC-F4SU7MEIG2.042fc3` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.61 kJ/mol-atom | 973.15 | Ce3Zn22; _alloy: Zn 0.88_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 40; `ORC-KN7WUE6X2I.b4fc07` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.31 kJ/mol-atom | 973.15 | CeZn; _alloy: Zn 0.5_ | model | [1] Wang 2008 | Table 6, p. 4, row 3; `ORC-MERNVD4ADR.ae8ec1` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.81 kJ/mol-atom | 973.15 | CeZn; _alloy: Zn 0.5_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 4; `ORC-S763I5XRQE.eb7e6b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.02 kJ/mol-atom | 973.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 53; `ORC-QJSEAQ5IRX.069bf9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.42 kJ/mol-atom | 973.15 | CeZn11; _alloy: Zn 0.916667_ | model | [1] Wang 2008 | Table 6, p. 4, row 52; `ORC-RVFQ4J6R44.a6186f` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.39 kJ/mol-atom | 973.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 6, p. 4, row 54; `ORC-SI3RIE5BNR.2351ed` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.09 kJ/mol-atom | 973.15 | CeZn2; _alloy: Zn 0.666667_ | model | [1] Wang 2008 | Table 6, p. 4, row 9; `ORC-DABM2CDRKW.8fdffd` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.57 kJ/mol-atom | 973.15 | CeZn2; _alloy: Zn 0.666667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 10; `ORC-MCEDTP4U2B.4bcf61` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.66 kJ/mol-atom | 973.15 | CeZn3; _alloy: Zn 0.75_ | model | [1] Wang 2008 | Table 6, p. 4, row 15; `ORC-3E5ILIRLMR.3df077` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.46 kJ/mol-atom | 973.15 | CeZn3; _alloy: Zn 0.75_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 16; `ORC-USKX4LDIIG.8f03ad` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.35 kJ/mol-atom | 973.15 | CeZn5; _alloy: Zn 0.833333_ | model | [1] Wang 2008 | Table 6, p. 4, row 33; `ORC-Q6LDZTAWIE.dadda9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.88 kJ/mol-atom | 973.15 | CeZn5; _alloy: Zn 0.833333_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 34; `ORC-WBPEYMXB56.888f66` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.05 kJ/mol-atom | 1173.15 | Ce13Zn58; _alloy: Zn 0.816901_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 30; `ORC-MFTVHE3OCF.90b2a6` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.66 kJ/mol-atom | 1173.15 | Ce13Zn58; _alloy: Zn 0.816901_ | model | [1] Wang 2008 | Table 6, p. 4, row 29; `ORC-RN2JW2UDLT.32b401` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.72 kJ/mol-atom | 1173.15 | Ce2Zn17; _alloy: Zn 0.894737_ | model | [1] Wang 2008 | Table 6, p. 4, row 47; `ORC-4DTI3ONC3M.3345b4` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.87 kJ/mol-atom | 1173.15 | Ce2Zn17; _alloy: Zn 0.894737_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 48; `ORC-DEWQ4KPVM3.837fb9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.95 kJ/mol-atom | 1173.15 | Ce3Zn11; _alloy: Zn 0.785714_ | model | [1] Wang 2008 | Table 6, p. 4, row 23; `ORC-PTQUD3U7V3.8c9c43` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.38 kJ/mol-atom | 1173.15 | Ce3Zn11; _alloy: Zn 0.785714_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 24; `ORC-UYVVGXTHP7.acaf3d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -17.56 kJ/mol-atom | 1173.15 | Ce3Zn22; _alloy: Zn 0.88_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 42; `ORC-CU7XVBQ4U7.c84906` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.99 kJ/mol-atom | 1173.15 | Ce3Zn22; _alloy: Zn 0.88_ | model | [1] Wang 2008 | Table 6, p. 4, row 41; `ORC-R7UKH6TDIG.55e7a3` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.96 kJ/mol-atom | 1173.15 | CeZn; _alloy: Zn 0.5_ | model | [1] Wang 2008 | Table 6, p. 4, row 5; `ORC-7MJ7ZWDQWS.1fda40` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.88 kJ/mol-atom | 1173.15 | CeZn; _alloy: Zn 0.5_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 6; `ORC-MMXDAHEPYE.5fb168` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.06 kJ/mol-atom | 1173.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 56; `ORC-LJJ4JGFPMB.61c8d0` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.16 kJ/mol-atom | 1173.15 | CeZn11; _alloy: Zn 0.916667_ | model | [1] Wang 2008 | Table 6, p. 4, row 55; `ORC-VMXYW4AQM7.d575ba` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.25 kJ/mol-atom | 1173.15 | CeZn11; _alloy: Zn 0.916667_ | experimental | [1] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 6, p. 4, row 57; `ORC-VSDOYLEF2H.27ca3d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.87 kJ/mol-atom | 1173.15 | CeZn2; _alloy: Zn 0.666667_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 12; `ORC-NMQOH7S6Z4.bc0689` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -25.82 kJ/mol-atom | 1173.15 | CeZn2; _alloy: Zn 0.666667_ | model | [1] Wang 2008 | Table 6, p. 4, row 11; `ORC-XUHJQA4P3C.21e61f` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.08 kJ/mol-atom | 1173.15 | CeZn3; _alloy: Zn 0.75_ | model | [1] Wang 2008 | Table 6, p. 4, row 17; `ORC-5KF3IBMNAF.a5197d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.67 kJ/mol-atom | 1173.15 | CeZn3; _alloy: Zn 0.75_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 18; `ORC-GM74XWMPQ7.e145c7` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.85 kJ/mol-atom | 1173.15 | CeZn5; _alloy: Zn 0.833333_ | experimental | [1] Wang 2008; _cites Chiotti 1965_ | Table 6, p. 4, row 36; `ORC-MEI23J6GDL.c24e5e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.79 kJ/mol-atom | 1173.15 | CeZn5; _alloy: Zn 0.833333_ | model | [1] Wang 2008 | Table 6, p. 4, row 35; `ORC-VOWUK5FLMX.bef8d2` |  |
 
 ## Sources
 
@@ -170,10 +170,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -183,42 +183,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

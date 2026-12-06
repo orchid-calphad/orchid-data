@@ -73,17 +73,17 @@ Table: Enthalpies of formation, Au–Ce–Sn system (11)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| τ1 |  | -50.89 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 46; `ORC-65Y3BRSPHN.08b98c` |  |
-| τ1 |  | -41.85 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 46; `ORC-65Y3BRSPHN.0de925` |  |
-| τ2 |  | -85.61 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 48; `ORC-VK4FEDAIY3.936bf9` |  |
-| τ2 |  | -70.38 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 48; `ORC-VK4FEDAIY3.95fe74` |  |
-| τ3 |  | -79 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 47; `ORC-RHQ3Y34TSQ.d47bca` |  |
-| τ4 |  | -86.46 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 50; `ORC-O7IXBNTHAO.2556f0` |  |
-| τ4 |  | -80.99 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 49; `ORC-OZP5QPRBGW.e42399` |  |
-| τ5 |  | -74.77 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 52; `ORC-MEWWPD676K.a30c94` |  |
-| τ5 |  | -71.26 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 51; `ORC-KEQI65JX7E.ff222d` |  |
-| τ6 |  | -70 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 53; `ORC-ONJDZXZBBZ.fd20d2` |  |
-| τ7 |  | -71.89 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 54; `ORC-VTH3HJRRQG.54d7b6` |  |
+| τ1 |  | -50.89 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 46; `ORC-65Y3BRSPHN.af2c7e` |  |
+| τ1 |  | -41.85 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 46; `ORC-65Y3BRSPHN.57d772` |  |
+| τ2 |  | -85.61 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 48; `ORC-VK4FEDAIY3.bdefea` |  |
+| τ2 |  | -70.38 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 48; `ORC-VK4FEDAIY3.bb41d1` |  |
+| τ3 |  | -79 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 47; `ORC-RHQ3Y34TSQ.e8abef` |  |
+| τ4 |  | -86.46 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 50; `ORC-O7IXBNTHAO.bfc796` |  |
+| τ4 |  | -80.99 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 49; `ORC-OZP5QPRBGW.776e39` |  |
+| τ5 |  | -74.77 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 52; `ORC-MEWWPD676K.d87ada` |  |
+| τ5 |  | -71.26 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 51; `ORC-KEQI65JX7E.0be33e` |  |
+| τ6 |  | -70 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 53; `ORC-ONJDZXZBBZ.a10e69` |  |
+| τ7 |  | -71.89 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 54; `ORC-VTH3HJRRQG.3d9d44` |  |
 
 ## Other properties
 
@@ -117,8 +117,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -128,22 +128,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

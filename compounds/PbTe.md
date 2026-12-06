@@ -14,16 +14,16 @@ Table: Enthalpy of formation of PbTe reported in the literature (10)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -47.2 kJ/mol (basis unstated) | PbTe | 737 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Castanet 1972_ | Table 4, p. 5, row 5; `ORC-EH56QZYTLP` |  |
-| -36.05 kJ/mol-atom | PbTe | 298.15 | experimental | Tin solution calorimetry | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009; _cites Castanet 1972_ | Table IV, p. 9, row 3; `ORC-MWOCPT64QD` |  |
-| -35.15 kJ/mol-atom | PbTe | 298.15 | experimental | EMF | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009; _cites McAteer 1936_ [doi](https://doi.org/10.1021/ja01302a002) | Table IV, p. 9, row 1; `ORC-O72NGXRE2T` |  |
-| -35.146 kJ/mol (basis unstated) | PbTe | 298.15 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Hirayama 1964_ [doi](https://doi.org/10.1021/je60020a019) | Table 4, p. 5, row 2; `ORC-SKBLF2RDFS` |  |
-| -34.3 kJ/mol-atom | PbTe | 298.15 | experimental | Bismuth solution calorimetry | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009; _cites Robinson 1966_ | Table IV, p. 9, row 2; `ORC-AIHG5W6NQB` |  |
-| -34.267 kJ/mol (basis unstated) | PbTe | 273 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Robinson 1966_ | Table 4, p. 5, row 4; `ORC-LE4BQX6TZO` |  |
-| -23.809 kJ/mol (basis unstated) | PbTe | 295 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Fabre 1887_ | Table 4, p. 5, row 3; `ORC-QXUBI36URW` |  |
-| -34.4 kJ/mol-atom | PbTe | 298.15 | model | CALPHAD | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009 | Table IV, p. 9, row 4; `ORC-KVLT4TSY4A` |  |
-| -32.532 kJ/mol (basis unstated) | PbTe | 298.15 | model |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009 | Table 4, p. 5, row 1; `ORC-GX24ALHEMN` |  |
-| -32.532 kJ/mol (basis unstated) | PbTe | 298.15 | model |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009 | p. 5; `ORC-UNEVKCBZOW` | “Calculated enthalpy of formation of PbTe intermetallic compound at 298 K is equal -32532 J/mol which shows very good agreement with the values reported in the literature.” |
+| -47.2 kJ/mol (basis unstated) | PbTe | 737 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Castanet 1972_ | Table 4, p. 5, row 5; `ORC-EH56QZYTLP.3b5c60` |  |
+| -36.05 kJ/mol-atom | PbTe | 298.15 | experimental | Tin solution calorimetry | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009; _cites Castanet 1972_ | Table IV, p. 9, row 3; `ORC-MWOCPT64QD.f37816` |  |
+| -35.15 kJ/mol-atom | PbTe | 298.15 | experimental | EMF | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009; _cites McAteer 1936_ [doi](https://doi.org/10.1021/ja01302a002) | Table IV, p. 9, row 1; `ORC-O72NGXRE2T.377873` |  |
+| -35.146 kJ/mol (basis unstated) | PbTe | 298.15 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Hirayama 1964_ [doi](https://doi.org/10.1021/je60020a019) | Table 4, p. 5, row 2; `ORC-SKBLF2RDFS.94c668` |  |
+| -34.3 kJ/mol-atom | PbTe | 298.15 | experimental | Bismuth solution calorimetry | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009; _cites Robinson 1966_ | Table IV, p. 9, row 2; `ORC-AIHG5W6NQB.0c6d3e` |  |
+| -34.267 kJ/mol (basis unstated) | PbTe | 273 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Robinson 1966_ | Table 4, p. 5, row 4; `ORC-LE4BQX6TZO.6303c3` |  |
+| -23.809 kJ/mol (basis unstated) | PbTe | 295 | experimental |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009; _cites Fabre 1887_ | Table 4, p. 5, row 3; `ORC-QXUBI36URW.8d44ab` |  |
+| -34.4 kJ/mol-atom | PbTe | 298.15 | model | CALPHAD | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [2] Liu 2009 | Table IV, p. 9, row 4; `ORC-KVLT4TSY4A.959d62` |  |
+| -32.532 kJ/mol (basis unstated) | PbTe | 298.15 | model |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009 | Table 4, p. 5, row 1; `ORC-GX24ALHEMN.1a6ac9` |  |
+| -32.532 kJ/mol (basis unstated) | PbTe | 298.15 | model |  | [Pb–Te](https://data.orchid-project.org/systems/PB-TE.html) | [1] Gierlotka 2009 | p. 5; `ORC-UNEVKCBZOW.3a99e6` | “Calculated enthalpy of formation of PbTe intermetallic compound at 298 K is equal -32532 J/mol which shows very good agreement with the values reported in the literature.” |
 
 ### Uncertainty budget
 
@@ -64,9 +64,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -76,33 +76,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

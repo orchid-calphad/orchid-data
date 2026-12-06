@@ -159,54 +159,54 @@ Table: Enthalpies of formation, Cu–Hf system (49)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cu10Hf7 |  | -19.2 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 18; `ORC-O37ALFLERL.9b94c3` |  |
-| Cu10Hf7 |  | -18.73 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 19; `ORC-ZJA3T3IAMD.1f21b1` |  |
-| Cu10Hf7 |  | -16.42 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 20; `ORC-CSJHRFNNEC.2c74cd` |  |
-| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -16 kJ/mol-atom |  | model | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 17; `ORC-6H4GCYSRVL.53d0fd` |  |
-| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -15.5 kJ/mol-atom |  | model | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 16; `ORC-DICKHYYEVP.69896d` |  |
-| Cu10Hf7 |  | -15.499 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 11; `ORC-CHVOUIL3BY.d36735` |  |
+| Cu10Hf7 |  | -19.2 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 18; `ORC-O37ALFLERL.0d6e25` |  |
+| Cu10Hf7 |  | -18.73 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 19; `ORC-ZJA3T3IAMD.cba398` |  |
+| Cu10Hf7 |  | -16.42 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 20; `ORC-CSJHRFNNEC.d93afd` |  |
+| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -16 kJ/mol-atom |  | model | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 17; `ORC-6H4GCYSRVL.d360c3` |  |
+| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -15.5 kJ/mol-atom |  | model | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 16; `ORC-DICKHYYEVP.8100b7` |  |
+| Cu10Hf7 |  | -15.499 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 11; `ORC-CHVOUIL3BY.5d1700` |  |
 | Cu10Hf7 |  | -12.64 kJ/mol (basis unstated) ± 0.49 | 298.15 | experimental |  |  | [2] Turchanin 2008; _cites ref. 20_ | Table 2, p. 6, row 9; `ORC-FEUZZU5CX3` |  |
-| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -12.64 kJ/mol-atom | 298.15 | experimental | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 14; `ORC-HU6TGEN7ZU.a8618c` |  |
-| Cu10Hf7 |  | -4.15 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 10; `ORC-6LCYHKLJMC` |  |
-| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -4.15 kJ/mol-atom |  | model | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 15; `ORC-NBO4YVSDLI.253d5d` |  |
-| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -45.54 kJ/mol-atom | 298.15 | unspecified | -15.029 (mp-aaacrrua) |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 5; `ORC-B3OHX5SB4Z` |  |
-| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -45.54 kJ/mol-atom |  | model | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 22; `ORC-HREA4KXIA5.7a851a` |  |
+| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -12.64 kJ/mol-atom | 298.15 | experimental | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 14; `ORC-HU6TGEN7ZU.b0e545` |  |
+| Cu10Hf7 |  | -4.15 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 10; `ORC-6LCYHKLJMC.00d8ee` |  |
+| Cu10Hf7 | [Cu10Hf7](https://data.orchid-project.org/compounds/Cu10Hf7.html) | -4.15 kJ/mol-atom |  | model | -17.211 (mp-aaacqipw) | -16.705 (oqmd-2052356) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 15; `ORC-NBO4YVSDLI.12858a` |  |
+| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -45.54 kJ/mol-atom | 298.15 | unspecified | -15.029 (mp-aaacrrua) |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 5; `ORC-B3OHX5SB4Z.bb87bc` |  |
+| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -45.54 kJ/mol-atom |  | model | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 22; `ORC-HREA4KXIA5.079a09` |  |
 | Cu51Hf14 |  | -22.9 kJ/mol (basis unstated) ± 2300 | 298.15 | experimental |  |  | [2] Turchanin 2008; _cites ref. 25_ | Table 2, p. 6, row 4; `ORC-VSAFTWBZSP` |  |
-| Cu51Hf14 |  | -16.02 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 26; `ORC-Y4OPMYTL73.3b3c80` |  |
-| Cu51Hf14 |  | -14.83 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 27; `ORC-35VGTOXXIK.2f0d62` |  |
-| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -13.65 kJ/mol-atom | 298.15 | experimental | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 21; `ORC-BRWKD672OZ.90c952` |  |
+| Cu51Hf14 |  | -16.02 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 26; `ORC-Y4OPMYTL73.a01102` |  |
+| Cu51Hf14 |  | -14.83 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 27; `ORC-35VGTOXXIK.8ad90a` |  |
+| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -13.65 kJ/mol-atom | 298.15 | experimental | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 21; `ORC-BRWKD672OZ.ee64b0` |  |
 | Cu51Hf14 |  | -13.65 kJ/mol (basis unstated) ± 240 | 298.15 | experimental |  |  | [2] Turchanin 2008; _cites ref. 20_ | Table 2, p. 6, row 3; `ORC-QLGFU74OUC` |  |
-| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -12.871 kJ/mol-atom | 298.15 | model | -15.029 (mp-aaacrrua) |  | [2] Turchanin 2008 | Table 2, p. 6, row 6; `ORC-RC5VYALIVL.f46af1` |  |
-| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -12.87 kJ/mol-atom |  | model | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 23; `ORC-BANPRJ3Q3M.7d31fe` |  |
-| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -12.46 kJ/mol-atom |  | model | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 24; `ORC-XBUJP7GXLN.7f8f6a` |  |
-| Cu51Hf14 |  | -7.91 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 25; `ORC-AEZCNSGQLU.aa445d` |  |
-| Cu54Hf14 |  | -7.37 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 28; `ORC-CSUTXAAKBW.5d83f6` |  |
-| Cu54Hf14 |  | -6.07 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 29; `ORC-43XXWNSX7A.90f41f` |  |
-| Cu5Hf | [Cu5Hf](https://data.orchid-project.org/compounds/Cu5Hf.html) | -17.75 kJ/mol-atom |  | model |  | -11.585 (oqmd-1373519) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 30; `ORC-G7C7WZM7FM.196545` |  |
-| Cu5Hf |  | -17.75 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 1; `ORC-JDCEQ4WV7C` |  |
-| Cu5Hf |  | -12.31 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 33; `ORC-MG5BNPQIGK.32bee1` |  |
-| Cu5Hf |  | -11.99 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 34; `ORC-MLF2T4WWK4.73c56d` |  |
-| Cu5Hf |  | -11.69 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 35; `ORC-FRA3IWZIDU.3acf38` |  |
-| Cu5Hf | [Cu5Hf](https://data.orchid-project.org/compounds/Cu5Hf.html) | -9.91 kJ/mol-atom |  | model |  | -11.585 (oqmd-1373519) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 31; `ORC-BL3VUR3FCA.531d80` |  |
-| Cu5Hf |  | -9.909 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 2; `ORC-WFG7YQVC6A.b1f104` |  |
-| Cu5Hf | [Cu5Hf](https://data.orchid-project.org/compounds/Cu5Hf.html) | -9.62 kJ/mol-atom |  | model |  | -11.585 (oqmd-1373519) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 32; `ORC-FZKBN7XXHG.89c6ae` |  |
-| Cu8Hf3 |  | -192.72 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 7; `ORC-3CSEBKHBQH` |  |
-| Cu8Hf3 | [Cu8Hf3](https://data.orchid-project.org/compounds/Cu8Hf3.html) | -192.72 kJ/mol-atom |  | model | -16.068 (mp-aaaaakwv) | -15.567 (oqmd-32345) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 8; `ORC-HRJTWRGIKE.c68ad1` |  |
-| Cu8Hf3 |  | -17.27 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 11; `ORC-IHKCRADOGP.644147` |  |
-| Cu8Hf3 |  | -16.74 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 12; `ORC-HYLK6422AN.054b67` |  |
-| Cu8Hf3 |  | -15.22 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 13; `ORC-2L4O3RZVBW.513fa5` |  |
-| Cu8Hf3 |  | -13.629 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 8; `ORC-3TT6CRWE4Y.1927ef` |  |
-| Cu8Hf3 | [Cu8Hf3](https://data.orchid-project.org/compounds/Cu8Hf3.html) | -13.6 kJ/mol-atom |  | model | -16.068 (mp-aaaaakwv) | -15.567 (oqmd-32345) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 9; `ORC-O6LHIWXOYM.6829ec` |  |
-| Cu8Hf3 | [Cu8Hf3](https://data.orchid-project.org/compounds/Cu8Hf3.html) | -13.55 kJ/mol-atom |  | model | -16.068 (mp-aaaaakwv) | -15.567 (oqmd-32345) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 10; `ORC-F5YMZB3DG4.082379` |  |
-| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -56.12 kJ/mol-atom |  | model | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 2; `ORC-LFFAURRWJR.279709` |  |
-| CuHf2 |  | -56.12 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 13; `ORC-WRO7MSQFXC` |  |
-| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -20.75 kJ/mol-atom |  | model | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 4; `ORC-QJULZWCIEL.278e8d` |  |
-| CuHf2 |  | -19.174 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 14; `ORC-3WTY5H37JD.2c7cce` |  |
-| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -19.17 kJ/mol-atom |  | model | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 3; `ORC-W5WGTMDOHB.756772` |  |
-| CuHf2 |  | -16.36 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 5; `ORC-LZMH32MA65.59d25b` |  |
-| CuHf2 |  | -16.22 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 6; `ORC-I6SVGJPAHK.b240cd` |  |
-| CuHf2 |  | -15.5 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 7; `ORC-7OJKQR5NMN.64a4de` |  |
-| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -15.23 kJ/mol-atom | 298.15 | experimental | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 1; `ORC-5MXBBIBV47.8b3ef0` |  |
+| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -12.871 kJ/mol-atom | 298.15 | model | -15.029 (mp-aaacrrua) |  | [2] Turchanin 2008 | Table 2, p. 6, row 6; `ORC-RC5VYALIVL.76a588` |  |
+| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -12.87 kJ/mol-atom |  | model | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 23; `ORC-BANPRJ3Q3M.e33dee` |  |
+| Cu51Hf14 | [Cu51Hf14](https://data.orchid-project.org/compounds/Cu51Hf14.html) | -12.46 kJ/mol-atom |  | model | -15.029 (mp-aaacrrua) |  | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 24; `ORC-XBUJP7GXLN.43fe7d` |  |
+| Cu51Hf14 |  | -7.91 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 25; `ORC-AEZCNSGQLU.242ebc` |  |
+| Cu54Hf14 |  | -7.37 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 28; `ORC-CSUTXAAKBW.3cd189` |  |
+| Cu54Hf14 |  | -6.07 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 29; `ORC-43XXWNSX7A.2e8136` |  |
+| Cu5Hf | [Cu5Hf](https://data.orchid-project.org/compounds/Cu5Hf.html) | -17.75 kJ/mol-atom |  | model |  | -11.585 (oqmd-1373519) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 30; `ORC-G7C7WZM7FM.9b690a` |  |
+| Cu5Hf |  | -17.75 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 1; `ORC-JDCEQ4WV7C.a37da4` |  |
+| Cu5Hf |  | -12.31 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 33; `ORC-MG5BNPQIGK.93fc95` |  |
+| Cu5Hf |  | -11.99 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 34; `ORC-MLF2T4WWK4.9e052e` |  |
+| Cu5Hf |  | -11.69 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 35; `ORC-FRA3IWZIDU.4219bf` |  |
+| Cu5Hf | [Cu5Hf](https://data.orchid-project.org/compounds/Cu5Hf.html) | -9.91 kJ/mol-atom |  | model |  | -11.585 (oqmd-1373519) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 31; `ORC-BL3VUR3FCA.70739f` |  |
+| Cu5Hf |  | -9.909 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 2; `ORC-WFG7YQVC6A.42ae4e` |  |
+| Cu5Hf | [Cu5Hf](https://data.orchid-project.org/compounds/Cu5Hf.html) | -9.62 kJ/mol-atom |  | model |  | -11.585 (oqmd-1373519) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 32; `ORC-FZKBN7XXHG.12b489` |  |
+| Cu8Hf3 |  | -192.72 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 7; `ORC-3CSEBKHBQH.efff68` |  |
+| Cu8Hf3 | [Cu8Hf3](https://data.orchid-project.org/compounds/Cu8Hf3.html) | -192.72 kJ/mol-atom |  | model | -16.068 (mp-aaaaakwv) | -15.567 (oqmd-32345) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 8; `ORC-HRJTWRGIKE.58af47` |  |
+| Cu8Hf3 |  | -17.27 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 11; `ORC-IHKCRADOGP.256ce8` |  |
+| Cu8Hf3 |  | -16.74 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 12; `ORC-HYLK6422AN.96893f` |  |
+| Cu8Hf3 |  | -15.22 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 13; `ORC-2L4O3RZVBW.60d0c2` |  |
+| Cu8Hf3 |  | -13.629 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 8; `ORC-3TT6CRWE4Y.bc7beb` |  |
+| Cu8Hf3 | [Cu8Hf3](https://data.orchid-project.org/compounds/Cu8Hf3.html) | -13.6 kJ/mol-atom |  | model | -16.068 (mp-aaaaakwv) | -15.567 (oqmd-32345) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 9; `ORC-O6LHIWXOYM.70e831` |  |
+| Cu8Hf3 | [Cu8Hf3](https://data.orchid-project.org/compounds/Cu8Hf3.html) | -13.55 kJ/mol-atom |  | model | -16.068 (mp-aaaaakwv) | -15.567 (oqmd-32345) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 10; `ORC-F5YMZB3DG4.3ac1f9` |  |
+| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -56.12 kJ/mol-atom |  | model | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Subramanian 1988_ | Table 2, p. 7, row 2; `ORC-LFFAURRWJR.3e203e` |  |
+| CuHf2 |  | -56.12 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Turchanin 2008; _cites ref. 13_ | Table 2, p. 6, row 13; `ORC-WRO7MSQFXC.70ef06` |  |
+| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -20.75 kJ/mol-atom |  | model | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Turchanin 2008_ [doi](https://doi.org/10.1007/s11106-008-9008-4) | Table 2, p. 7, row 4; `ORC-QJULZWCIEL.d1ba90` |  |
+| CuHf2 |  | -19.174 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Turchanin 2008 | Table 2, p. 6, row 14; `ORC-3WTY5H37JD.62a3a3` |  |
+| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -19.17 kJ/mol-atom |  | model | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Liang 2006_ [doi](https://doi.org/10.1016/j.jallcom.2006.02.013) | Table 2, p. 7, row 3; `ORC-W5WGTMDOHB.2aa763` |  |
+| CuHf2 |  | -16.36 kJ/mol-atom |  | DFT |  |  | [1] Zhong 2013; _cites Ghosh 2007_ [doi](https://doi.org/10.1016/j.actamat.2007.01.037) | Table 2, p. 7, row 5; `ORC-LZMH32MA65.4e834a` |  |
+| CuHf2 |  | -16.22 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 6; `ORC-I6SVGJPAHK.287f85` |  |
+| CuHf2 |  | -15.5 kJ/mol-atom | 0 | DFT |  |  | [1] Zhong 2013 | Table 2, p. 7, row 7; `ORC-7OJKQR5NMN.b8cfd0` |  |
+| CuHf2 | [CuHf2](https://data.orchid-project.org/compounds/CuHf2.html) | -15.23 kJ/mol-atom | 298.15 | experimental | -15.432 (mp-aaaabtgf) | -15.582 (oqmd-1895392) | [1] Zhong 2013; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 2, p. 7, row 1; `ORC-5MXBBIBV47.b57278` |  |
 | CuHf2 |  | -15.23 kJ/mol (basis unstated) ± 0.5 | 298.15 | experimental |  |  | [2] Turchanin 2008; _cites ref. 20_ | Table 2, p. 6, row 12; `ORC-FNWXM3BG5X` |  |
 
 ## Other properties
@@ -235,11 +235,11 @@ Table: Formation, Cu–Hf system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | -2.213 J/mol (basis unstated)/K | 298.15 | Cu10Hf7; _alloy: Hf 0.411765_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 11; `ORC-CHVOUIL3BY.a34310` |  |
-| Entropy of formation; _printed: ΔfS_ | -2 J/mol-atom/K | 298.15 | Cu51Hf14; _alloy: Hf 0.215385_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 6; `ORC-RC5VYALIVL.836431` |  |
-| Entropy of formation; _printed: ΔfS_ | -1.37 J/mol (basis unstated)/K | 298.15 | Cu5Hf; _alloy: Hf 0.166667_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 2; `ORC-WFG7YQVC6A.0d5221` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.028 J/mol (basis unstated)/K | 298.15 | Cu8Hf3; _alloy: Hf 0.272727_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 8; `ORC-3TT6CRWE4Y.d190b6` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.383 J/mol (basis unstated)/K | 298.15 | CuHf2; _alloy: Hf 0.666667_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 14; `ORC-3WTY5H37JD.74a744` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.213 J/mol (basis unstated)/K | 298.15 | Cu10Hf7; _alloy: Hf 0.411765_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 11; `ORC-CHVOUIL3BY.23c707` |  |
+| Entropy of formation; _printed: ΔfS_ | -2 J/mol-atom/K | 298.15 | Cu51Hf14; _alloy: Hf 0.215385_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 6; `ORC-RC5VYALIVL.2b1565` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.37 J/mol (basis unstated)/K | 298.15 | Cu5Hf; _alloy: Hf 0.166667_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 2; `ORC-WFG7YQVC6A.67e7c3` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.028 J/mol (basis unstated)/K | 298.15 | Cu8Hf3; _alloy: Hf 0.272727_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 8; `ORC-3TT6CRWE4Y.5070da` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.383 J/mol (basis unstated)/K | 298.15 | CuHf2; _alloy: Hf 0.666667_ | model | [2] Turchanin 2008 | Table 2, p. 6, row 14; `ORC-3WTY5H37JD.0cdec1` |  |
 
 ### Crystal structure (29)
 
@@ -287,10 +287,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -300,42 +300,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

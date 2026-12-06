@@ -41,28 +41,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:BCC_A2, tdb:CeNi-04Pal.tdb:BCC_A2, tdb:CeNi-07Xio.td
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): BCC_A2, type code %B, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): BCC_A2, type code %B, sha256 `10912f25bfe16013…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : CE% NI : VA : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): BCC_A2, type code %B, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): BCC_A2, type code %B, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : CE% NI : VA : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): BCC_A2, type code %B, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): BCC_A2, type code %B, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CE% NI : VA : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): BCC_A2, type code %B, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): BCC_A2, type code %B, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
@@ -98,21 +98,21 @@ _tdb: _tdb:CeNi-04Pal.tdb:C15_LAVES, tdb:CeNi-07Xio.tdb:C15_LAVES, tdb:CeNi-23Ye
 
 ### TDB models of C15_LAVES (3): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): C15_LAVES, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): C15_LAVES, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 62: PHASE C15_LAVES % 2 1 2 !
 63: CONST C15_LAVES : CE% NI : CE NI% : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): C15_LAVES, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): C15_LAVES, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 59: PHASE C15_LAVES % 2 1 2 !
 60: CONST C15_LAVES : CE% NI : CE NI% : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): C15_LAVES, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): C15_LAVES, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 59: PHASE C15_LAVES % 2 2 1 !
@@ -148,28 +148,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:CE2NI7, tdb:CeNi-04Pal.tdb:CE2NI7, tdb:CeNi-07Xio.td
 
 ### TDB models of CE2NI7 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): CE2NI7, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): CE2NI7, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 66: PHASE CE2NI7 % 2 2 7 !
 67: CONST CE2NI7 : CE : NI : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): CE2NI7, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): CE2NI7, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 72: PHASE CE2NI7 % 2 2 7 !
 73: CONST CE2NI7 : CE : NI : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): CE2NI7, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): CE2NI7, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 69: PHASE CE2NI7 % 2 2 7 !
 70: CONST CE2NI7 : CE : NI : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): CE2NI7, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): CE2NI7, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 69: PHASE CE2NI7 % 2 2 7 !
@@ -208,7 +208,7 @@ _tdb: _tdb:CeNi-23Ye.tdb:CE5NI19
 
 ### TDB models of CE5NI19 (1): PHASE and CONSTITUENT statements as written
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): CE5NI19, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): CE5NI19, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 74: PHASE CE5NI19 % 2 5 19 !
@@ -236,28 +236,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:CE7NI3_D102, tdb:CeNi-04Pal.tdb:CE7NI3_D102, tdb:CeN
 
 ### TDB models of CE7NI3_D102 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): CE7NI3_D102, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): CE7NI3_D102, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 46: PHASE CE7NI3_D102 % 2 7 3 !
 47: CONST CE7NI3_D102 : CE : NI : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): CE7NI3_D102, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): CE7NI3_D102, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 52: PHASE CE7NI3_D102 % 2 7 3 !
 53: CONST CE7NI3_D102 : CE : NI : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): CE7NI3_D102, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): CE7NI3_D102, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 49: PHASE CE7NI3_D102 % 2 7 3 !
 50: CONST CE7NI3_D102 : CE : NI : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): CE7NI3_D102, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): CE7NI3_D102, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 49: PHASE CE7NI3_D102 % 2 7 3 !
@@ -296,28 +296,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:CENI_B33, tdb:CeNi-04Pal.tdb:CENI_B33, tdb:CeNi-07Xi
 
 ### TDB models of CENI_B33 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI_B33, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI_B33, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 51: PHASE CENI_B33 % 2 1 1 !
 52: CONST CENI_B33 : CE : NI : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): CENI_B33, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): CENI_B33, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 57: PHASE CENI_B33 % 2 1 1 !
 58: CONST CENI_B33 : CE : NI : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): CENI_B33, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): CENI_B33, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 54: PHASE CENI_B33 % 2 1 1 !
 55: CONST CENI_B33 : CE : NI : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): CENI_B33, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): CENI_B33, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 54: PHASE CENI_B33 % 2 1 1 !
@@ -353,7 +353,7 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:CENI2_C15
 
 ### TDB models of CENI2_C15 (1): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI2_C15, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI2_C15, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 56: PHASE CENI2_C15 % 2 1 2 !
@@ -383,28 +383,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:CENI3, tdb:CeNi-04Pal.tdb:CENI3, tdb:CeNi-07Xio.tdb:
 
 ### TDB models of CENI3 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI3, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI3, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 61: PHASE CENI3 % 2 1 3 !
 62: CONST CENI3 : CE : NI : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): CENI3, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): CENI3, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 67: PHASE CENI3 % 2 1 3 !
 68: CONST CENI3 : CE : NI : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): CENI3, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): CENI3, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 64: PHASE CENI3 % 2 1 3 !
 65: CONST CENI3 : CE : NI : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): CENI3, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): CENI3, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 64: PHASE CENI3 % 2 1 3 !
@@ -441,28 +441,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:CENI5_D2D, tdb:CeNi-04Pal.tdb:CENI5_D2D, tdb:CeNi-07
 
 ### TDB models of CENI5_D2D (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI5_D2D, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): CENI5_D2D, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 71: PHASE CENI5_D2D % 2 1 5 !
 72: CONST CENI5_D2D : CE : NI : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): CENI5_D2D, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): CENI5_D2D, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 77: PHASE CENI5_D2D % 2 1 5 !
 78: CONST CENI5_D2D : CE : NI : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): CENI5_D2D, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): CENI5_D2D, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 74: PHASE CENI5_D2D % 2 1 5 !
 75: CONST CENI5_D2D : CE% NI : CE NI% : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): CENI5_D2D, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): CENI5_D2D, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 79: PHASE CENI5_D2D % 2 1 5 !
@@ -499,28 +499,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:DHCP, tdb:CeNi-04Pal.tdb:DHCP, tdb:CeNi-07Xio.tdb:DH
 
 ### TDB models of DHCP (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): DHCP, type code %A, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): DHCP, type code %A, sha256 `10912f25bfe16013…`
 
 ~~~~text
 41: PHASE DHCP %A 2 1 0.5 !
 42: CONST DHCP : CE : VA : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): DHCP, type code %A, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): DHCP, type code %A, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 47: PHASE DHCP %A 2 1 0.5 !
 48: CONST DHCP : CE : VA : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): DHCP, type code %A, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): DHCP, type code %A, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 44: PHASE DHCP %A 2 1 0.5 !
 45: CONST DHCP : CE : VA : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): DHCP, type code %A, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): DHCP, type code %A, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 44: PHASE DHCP %A 2 1 0.5 !
@@ -553,28 +553,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:FCC_A1, tdb:CeNi-04Pal.tdb:FCC_A1, tdb:CeNi-07Xio.td
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): FCC_A1, type code %A, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): FCC_A1, type code %A, sha256 `10912f25bfe16013…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CE% NI% : VA : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): FCC_A1, type code %A, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): FCC_A1, type code %A, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : CE% NI% : VA : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): FCC_A1, type code %A, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): FCC_A1, type code %A, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CE% NI% : VA : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): FCC_A1, type code %A, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): FCC_A1, type code %A, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
@@ -610,28 +610,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:HCP_A3, tdb:CeNi-04Pal.tdb:HCP_A3, tdb:CeNi-07Xio.td
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): HCP_A3, type code %A, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): HCP_A3, type code %A, sha256 `10912f25bfe16013…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : CE NI : VA : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): HCP_A3, type code %A, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): HCP_A3, type code %A, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : CE NI : VA : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): HCP_A3, type code %A, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): HCP_A3, type code %A, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CE NI : VA : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): HCP_A3, type code %A, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): HCP_A3, type code %A, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
@@ -664,28 +664,28 @@ _tdb: _tdb:CeNi-04Du-LB.tdb:LIQUID, tdb:CeNi-04Pal.tdb:LIQUID, tdb:CeNi-07Xio.td
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[CeNi-04Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Du-LB.tdb): LIQUID, type code %, sha256 `10912f25bfe16013…`
+[CeNi-04Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Du-LB.tdb): LIQUID, type code %, sha256 `10912f25bfe16013…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CE NI : !
 ~~~~
 
-[CeNi-04Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-04Pal.tdb): LIQUID, type code %, sha256 `956d2ab7ccf14a95…`
+[CeNi-04Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-04Pal.tdb): LIQUID, type code %, sha256 `956d2ab7ccf14a95…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : CE NI : !
 ~~~~
 
-[CeNi-07Xio.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-07Xio.tdb): LIQUID, type code %, sha256 `f7e0b20d4833faab…`
+[CeNi-07Xio.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-07Xio.tdb): LIQUID, type code %, sha256 `f7e0b20d4833faab…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CE NI : !
 ~~~~
 
-[CeNi-23Ye.tdb](https://orchid-project.org/data/databases/sgte-binary/CeNi-23Ye.tdb): LIQUID, type code %, sha256 `32b5505deb04e6b8…`
+[CeNi-23Ye.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeNi-23Ye.tdb): LIQUID, type code %, sha256 `32b5505deb04e6b8…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
@@ -709,8 +709,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -720,22 +720,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

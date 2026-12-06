@@ -86,38 +86,38 @@ Table: Heat capacity / entropy / enthalpy, Fe–Gd–Mo system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: °S_ | 36.51 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 3; `ORC-ACLSNVOFZU.c8f8f4` |  |
-| Entropy; _printed: °S_ | 37.79 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 5; `ORC-CUS4G4NGZP.febb6c` |  |
-| Entropy; _printed: °S_ | 35 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 2; `ORC-IDDITI6LVF.82ccc0` |  |
-| Entropy; _printed: °S_ | 38.34 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 4; `ORC-MPEHHAMLNR.b5c58b` |  |
-| Entropy; _printed: °S_ | 35.86 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 6; `ORC-PGJ65AQOLK.be5cfa` |  |
-| Entropy; _printed: °S_ | 34.83 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 1; `ORC-XRAWHJNI6U.347904` |  |
-| Heat capacity; _printed: Cp_ | 27.79 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 3; `ORC-ACLSNVOFZU.732415` |  |
-| Heat capacity; _printed: Cp_ | 25.63 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 5; `ORC-CUS4G4NGZP.1b5e66` |  |
-| Heat capacity; _printed: Cp_ | 29.16 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 2; `ORC-IDDITI6LVF.6e00f0` |  |
-| Heat capacity; _printed: Cp_ | 39.18 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 4; `ORC-MPEHHAMLNR.9072ad` |  |
-| Heat capacity; _printed: Cp_ | 26.56 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 6; `ORC-PGJ65AQOLK.d41af0` |  |
-| Heat capacity; _printed: Cp_ | 28.04 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 1; `ORC-XRAWHJNI6U.25a31d` |  |
-| Heat capacity; _printed: Cp_ | 28.63 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 7; `ORC-E3THGDZTBA` |  |
-| Heat capacity; _printed: Cp_ | 26.98 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 20; `ORC-FJLRGIALAZ` |  |
-| Heat capacity; _printed: Cp_ | 25.96 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 19; `ORC-KC4NHL73AT` |  |
-| Heat capacity; _printed: Cp_ | 30.6 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 8; `ORC-L7ACQQIE5N` |  |
-| Heat capacity; _printed: Cp_ | 29.42 J/mol (basis unstated)/K | 400 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 14; `ORC-F3LMR7C6IR` |  |
-| Heat capacity; _printed: Cp_ | 28.84 J/mol (basis unstated)/K | 400 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 13; `ORC-U6RTLBTLYD` |  |
-| Heat capacity; _printed: Cp_ | 28.2 J/mol (basis unstated)/K | 450 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 22; `ORC-2QKXLHGQBF` |  |
-| Heat capacity; _printed: Cp_ | 27.52 J/mol (basis unstated)/K | 450 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 21; `ORC-RJWES7765T` |  |
-| Heat capacity; _printed: Cp_ | 30.57 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 9; `ORC-4CLXQ5B2EG` |  |
-| Heat capacity; _printed: Cp_ | 29.96 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 15; `ORC-I7WVCOCJ2T` |  |
-| Heat capacity; _printed: Cp_ | 30.09 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 16; `ORC-WWNO6R2V2L` |  |
-| Heat capacity; _printed: Cp_ | 30.46 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 10; `ORC-YVI2HT7DYI` |  |
-| Heat capacity; _printed: Cp_ | 29.27 J/mol (basis unstated)/K | 600 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 24; `ORC-4AQVX33PV2` |  |
-| Heat capacity; _printed: Cp_ | 28.61 J/mol (basis unstated)/K | 600 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 23; `ORC-56RLKIC2I6` |  |
-| Heat capacity; _printed: Cp_ | 29.81 J/mol (basis unstated)/K | 681 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 26; `ORC-AHZAQMSQKA` |  |
-| Heat capacity; _printed: Cp_ | 29.22 J/mol (basis unstated)/K | 681 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 25; `ORC-ENGBWAYWFT` |  |
-| Heat capacity; _printed: Cp_ | 31.47 J/mol (basis unstated)/K | 756 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 11; `ORC-BGV4VA6EXX` |  |
-| Heat capacity; _printed: Cp_ | 30.96 J/mol (basis unstated)/K | 756 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 12; `ORC-LIUXLMOIZV` |  |
-| Heat capacity; _printed: Cp_ | 31.06 J/mol (basis unstated)/K | 769 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 17; `ORC-BN73W42IMJ` |  |
-| Heat capacity; _printed: Cp_ | 30.76 J/mol (basis unstated)/K | 769 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 18; `ORC-NQZWZSPMOL` |  |
+| Entropy; _printed: °S_ | 36.51 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 3; `ORC-ACLSNVOFZU.3612a6` |  |
+| Entropy; _printed: °S_ | 37.79 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 5; `ORC-CUS4G4NGZP.560d1f` |  |
+| Entropy; _printed: °S_ | 35 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 2; `ORC-IDDITI6LVF.9b8847` |  |
+| Entropy; _printed: °S_ | 38.34 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 4; `ORC-MPEHHAMLNR.b55fcb` |  |
+| Entropy; _printed: °S_ | 35.86 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 6; `ORC-PGJ65AQOLK.ab4e0e` |  |
+| Entropy; _printed: °S_ | 34.83 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 1; `ORC-XRAWHJNI6U.820ee3` |  |
+| Heat capacity; _printed: Cp_ | 27.79 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 3; `ORC-ACLSNVOFZU.f3296d` |  |
+| Heat capacity; _printed: Cp_ | 25.63 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 5; `ORC-CUS4G4NGZP.e1afab` |  |
+| Heat capacity; _printed: Cp_ | 29.16 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 2; `ORC-IDDITI6LVF.740228` |  |
+| Heat capacity; _printed: Cp_ | 39.18 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 4; `ORC-MPEHHAMLNR.d71068` |  |
+| Heat capacity; _printed: Cp_ | 26.56 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 6; `ORC-PGJ65AQOLK.b170b3` |  |
+| Heat capacity; _printed: Cp_ | 28.04 J/mol (basis unstated)/K | 298.15 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 1; `ORC-XRAWHJNI6U.23185c` |  |
+| Heat capacity; _printed: Cp_ | 28.63 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 7; `ORC-E3THGDZTBA.fc1245` |  |
+| Heat capacity; _printed: Cp_ | 26.98 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 20; `ORC-FJLRGIALAZ.8a4350` |  |
+| Heat capacity; _printed: Cp_ | 25.96 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 19; `ORC-KC4NHL73AT.5676ae` |  |
+| Heat capacity; _printed: Cp_ | 30.6 J/mol (basis unstated)/K | 320 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 8; `ORC-L7ACQQIE5N.338deb` |  |
+| Heat capacity; _printed: Cp_ | 29.42 J/mol (basis unstated)/K | 400 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 14; `ORC-F3LMR7C6IR.e8bfe5` |  |
+| Heat capacity; _printed: Cp_ | 28.84 J/mol (basis unstated)/K | 400 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 13; `ORC-U6RTLBTLYD.026b38` |  |
+| Heat capacity; _printed: Cp_ | 28.2 J/mol (basis unstated)/K | 450 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 22; `ORC-2QKXLHGQBF.32357c` |  |
+| Heat capacity; _printed: Cp_ | 27.52 J/mol (basis unstated)/K | 450 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 21; `ORC-RJWES7765T.52f664` |  |
+| Heat capacity; _printed: Cp_ | 30.57 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 9; `ORC-4CLXQ5B2EG.3e2872` |  |
+| Heat capacity; _printed: Cp_ | 29.96 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 15; `ORC-I7WVCOCJ2T.e0b5de` |  |
+| Heat capacity; _printed: Cp_ | 30.09 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 16; `ORC-WWNO6R2V2L.a55180` |  |
+| Heat capacity; _printed: Cp_ | 30.46 J/mol (basis unstated)/K | 591 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 10; `ORC-YVI2HT7DYI.0b30ab` |  |
+| Heat capacity; _printed: Cp_ | 29.27 J/mol (basis unstated)/K | 600 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 24; `ORC-4AQVX33PV2.b59b24` |  |
+| Heat capacity; _printed: Cp_ | 28.61 J/mol (basis unstated)/K | 600 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 23; `ORC-56RLKIC2I6.5ca5ed` |  |
+| Heat capacity; _printed: Cp_ | 29.81 J/mol (basis unstated)/K | 681 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 26; `ORC-AHZAQMSQKA.c42ff8` |  |
+| Heat capacity; _printed: Cp_ | 29.22 J/mol (basis unstated)/K | 681 | τ; _alloy: Fe 0.61, Gd 0.093, Mo 0.297_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 25; `ORC-ENGBWAYWFT.503671` |  |
+| Heat capacity; _printed: Cp_ | 31.47 J/mol (basis unstated)/K | 756 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 11; `ORC-BGV4VA6EXX.d9413c` |  |
+| Heat capacity; _printed: Cp_ | 30.96 J/mol (basis unstated)/K | 756 | τ; _alloy: Fe 0.765, Gd 0.088, Mo 0.147_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 12; `ORC-LIUXLMOIZV.d628b1` |  |
+| Heat capacity; _printed: Cp_ | 31.06 J/mol (basis unstated)/K | 769 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | unspecified | [1] Zinkevich 2002 | Table 8, p. 10, row 17; `ORC-BN73W42IMJ.375dd3` |  |
+| Heat capacity; _printed: Cp_ | 30.76 J/mol (basis unstated)/K | 769 | τ; _alloy: Fe 0.699, Gd 0.107, Mo 0.194_ | experimental | [1] Zinkevich 2002 | Table 8, p. 10, row 18; `ORC-NQZWZSPMOL.bcbae1` |  |
 
 ## Sources
 
@@ -127,8 +127,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -138,22 +138,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,10 +1,10 @@
 # Ni–Tb system
 
-> Ni–Tb system: 234 accepted literature values (invariant reaction 95, crystal structure 38, formation 35, model expression 35) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ni–Tb system: 265 accepted literature values (invariant reaction 95, phase transition 81, crystal structure 38, formation 35) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/NI-TB.html · Markdown: https://data.orchid-project.org/systems/NI-TB.md
 
-234 accepted literature values from 3 paper(s) (experimental 118, model 80, DFT 27, unspecified 9); 3 calculated phase diagram(s). 76 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+265 accepted literature values from 3 paper(s) (experimental 149, model 80, DFT 27, unspecified 9); 3 calculated phase diagram(s). 45 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/NI-TB.json) · [CSV](https://data.orchid-project.org/systems/NI-TB.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#NI-TB) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#NI-TB/NiTb-04Ron.json) · [phases (12)](https://data.orchid-project.org/phases/pages/NI-TB.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/NI-TB.html) · [Markdown](https://data.orchid-project.org/systems/NI-TB.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 118 |
+| experimental | 149 |
 | model | 80 |
 | DFT | 27 |
 | unspecified | 9 |
@@ -22,12 +22,11 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 95 |
-| phase transition | 15 |
+| phase transition | 81 |
 | formation | 35 |
 | mixing / partial | 8 |
 | activity / EMF / Gibbs energy | 8 |
 | crystal structure | 38 |
-| model expression | 35 |
 
 ## Calculated phase diagrams
 
@@ -232,65 +231,131 @@ Table: Enthalpies of formation, Ni–Tb system (35)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Tb2Ni17 | [Ni17Tb2](https://data.orchid-project.org/compounds/Ni17Tb2.html) | -23.8 kJ/mol-atom |  | model | -19.21 (mp-aaabglcz) | -12.915 (oqmd-19419) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 35; `ORC-PHAWTYCQYO` |  |
-| Tb2Ni17 | [Ni17Tb2](https://data.orchid-project.org/compounds/Ni17Tb2.html) | -19.7 kJ/mol-atom |  | model | -19.21 (mp-aaabglcz) | -12.915 (oqmd-19419) | [3] Rahou 2024 | Table 4, p. 7, row 33; `ORC-2OXAT36PAO` |  |
-| Tb2Ni17 |  | -19.2 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 32; `ORC-XI4WC34HIF` |  |
-| Tb2Ni17 | [Ni17Tb2](https://data.orchid-project.org/compounds/Ni17Tb2.html) | -16.9 kJ/mol-atom |  | model | -19.21 (mp-aaabglcz) | -12.915 (oqmd-19419) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 34; `ORC-G3GL577JO7` |  |
-| Tb2Ni7 | [Ni7Tb2](https://data.orchid-project.org/compounds/Ni7Tb2.html) | -45.3 kJ/mol-atom |  | model | -37.383 (mp-aaacprlj) | -23.361 (oqmd-2028135) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 26; `ORC-YAQ6GHNQQ4` |  |
-| Tb2Ni7 | [Ni7Tb2](https://data.orchid-project.org/compounds/Ni7Tb2.html) | -38.3 kJ/mol-atom |  | model | -37.383 (mp-aaacprlj) | -23.361 (oqmd-2028135) | [3] Rahou 2024 | Table 4, p. 7, row 24; `ORC-APZOH337YY` |  |
-| Tb2Ni7 |  | -37.3 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 23; `ORC-QFPTXTEZSK` |  |
-| Tb2Ni7 | [Ni7Tb2](https://data.orchid-project.org/compounds/Ni7Tb2.html) | -35.1 kJ/mol-atom |  | model | -37.383 (mp-aaacprlj) | -23.361 (oqmd-2028135) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 25; `ORC-FGSOU5JAHN` |  |
-| Tb3Ni | [NiTb3](https://data.orchid-project.org/compounds/NiTb3.html) | -29.3 kJ/mol-atom |  | model | -22.882 (mp-aaabjmsl) | 24.353 (oqmd-17833) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 4; `ORC-XGJTJCDVFW` |  |
-| Tb3Ni | [NiTb3](https://data.orchid-project.org/compounds/NiTb3.html) | -24.5 kJ/mol-atom |  | model | -22.882 (mp-aaabjmsl) | 24.353 (oqmd-17833) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 3; `ORC-X6JDSME53M` |  |
-| Tb3Ni |  | -22.8 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 1; `ORC-HDOTDNFIMT` |  |
-| Tb3Ni | [NiTb3](https://data.orchid-project.org/compounds/NiTb3.html) | -20.2 kJ/mol-atom |  | model | -22.882 (mp-aaabjmsl) | 24.353 (oqmd-17833) | [3] Rahou 2024 | Table 4, p. 7, row 2; `ORC-T5FGP4HAKO` |  |
-| Tb3Ni2 | [Ni2Tb3](https://data.orchid-project.org/compounds/Ni2Tb3.html) | -45.3 kJ/mol-atom |  | model | -33.392 (mp-aaacjkwm) | 3.407 (oqmd-30866) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 8; `ORC-IXS6VH7K56` |  |
-| Tb3Ni2 | [Ni2Tb3](https://data.orchid-project.org/compounds/Ni2Tb3.html) | -39.1 kJ/mol-atom |  | model | -33.392 (mp-aaacjkwm) | 3.407 (oqmd-30866) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 7; `ORC-YJUTP2PTKK` |  |
-| Tb3Ni2 |  | -33.4 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 5; `ORC-FW5TPSH3IP` |  |
-| Tb3Ni2 | [Ni2Tb3](https://data.orchid-project.org/compounds/Ni2Tb3.html) | -32.5 kJ/mol-atom |  | model | -33.392 (mp-aaacjkwm) | 3.407 (oqmd-30866) | [3] Rahou 2024 | Table 4, p. 7, row 6; `ORC-BXDGYNA4FE` |  |
-| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -55.2 kJ/mol-atom |  | model | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 13; `ORC-SIYYQI4DPY` |  |
-| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -46.4 kJ/mol-atom |  | model | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 11; `ORC-KEPCCRICT2` |  |
-| TbNi |  | -42.1 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 9; `ORC-SHPRIBLEZT` |  |
-| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -37.9 kJ/mol-atom |  | model | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024 | Table 4, p. 7, row 10; `ORC-HXQRBFOQHP` |  |
-| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -36.8 kJ/mol-atom | 298.15 | experimental | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 4, p. 7, row 12; `ORC-VEPMEE3CQW` |  |
-| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -51 kJ/mol-atom |  | model | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 18; `ORC-CQGBDKVEMU` |  |
-| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -46.4 kJ/mol-atom |  | model | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 17; `ORC-7SZFBP6SQH` |  |
-| TbNi2 |  | -41.7 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 14; `ORC-FHLQB4VHLA` |  |
-| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -40 kJ/mol-atom | 298.15 | experimental | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024; _cites Delsante 2013_ [doi](https://doi.org/10.1016/j.jct.2013.05.044) | Table 4, p. 7, row 16; `ORC-K7VBDGQU3T` |  |
-| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -39.7 kJ/mol-atom |  | model | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024 | Table 4, p. 7, row 15; `ORC-NDIU66SNR3` |  |
-| TbNi3 | [Ni3Tb](https://data.orchid-project.org/compounds/Ni3Tb.html) | -48.6 kJ/mol-atom |  | model | -38.902 (mp-aaacksgs) | -23.453 (oqmd-30867) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 22; `ORC-7CXPUWX6NU` |  |
-| TbNi3 |  | -38.9 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 19; `ORC-YTQMMBZBL6` |  |
-| TbNi3 | [Ni3Tb](https://data.orchid-project.org/compounds/Ni3Tb.html) | -38.7 kJ/mol-atom |  | model | -38.902 (mp-aaacksgs) | -23.453 (oqmd-30867) | [3] Rahou 2024 | Table 4, p. 7, row 20; `ORC-3DKEYRDCSJ` |  |
-| TbNi3 | [Ni3Tb](https://data.orchid-project.org/compounds/Ni3Tb.html) | -38.7 kJ/mol-atom |  | model | -38.902 (mp-aaacksgs) | -23.453 (oqmd-30867) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 21; `ORC-HU7JTLYGJP` |  |
-| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -37.9 kJ/mol-atom |  | model | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 31; `ORC-OQXDFZSLAP` |  |
-| TbNi5 |  | -31.3 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 27; `ORC-EI4NYFJCCJ` |  |
-| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -29.4 kJ/mol-atom |  | model | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024 | Table 4, p. 7, row 28; `ORC-TVIRJEZXCN` |  |
-| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -27.4 kJ/mol-atom | 298.15 | experimental | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024; _cites Guo 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2901462-0) | Table 4, p. 7, row 30; `ORC-LCSPDVC645` |  |
-| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -26.9 kJ/mol-atom |  | model | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 29; `ORC-BKABWCDFWP` |  |
+| Tb2Ni17 | [Ni17Tb2](https://data.orchid-project.org/compounds/Ni17Tb2.html) | -23.8 kJ/mol-atom |  | model | -19.21 (mp-aaabglcz) | -12.915 (oqmd-19419) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 35; `ORC-PHAWTYCQYO.6623ff` |  |
+| Tb2Ni17 | [Ni17Tb2](https://data.orchid-project.org/compounds/Ni17Tb2.html) | -19.7 kJ/mol-atom |  | model | -19.21 (mp-aaabglcz) | -12.915 (oqmd-19419) | [3] Rahou 2024 | Table 4, p. 7, row 33; `ORC-2OXAT36PAO.be6c2a` |  |
+| Tb2Ni17 |  | -19.2 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 32; `ORC-XI4WC34HIF.d1617a` |  |
+| Tb2Ni17 | [Ni17Tb2](https://data.orchid-project.org/compounds/Ni17Tb2.html) | -16.9 kJ/mol-atom |  | model | -19.21 (mp-aaabglcz) | -12.915 (oqmd-19419) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 34; `ORC-G3GL577JO7.a8c6a8` |  |
+| Tb2Ni7 | [Ni7Tb2](https://data.orchid-project.org/compounds/Ni7Tb2.html) | -45.3 kJ/mol-atom |  | model | -37.383 (mp-aaacprlj) | -23.361 (oqmd-2028135) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 26; `ORC-YAQ6GHNQQ4.ccf6b4` |  |
+| Tb2Ni7 | [Ni7Tb2](https://data.orchid-project.org/compounds/Ni7Tb2.html) | -38.3 kJ/mol-atom |  | model | -37.383 (mp-aaacprlj) | -23.361 (oqmd-2028135) | [3] Rahou 2024 | Table 4, p. 7, row 24; `ORC-APZOH337YY.b9e0fd` |  |
+| Tb2Ni7 |  | -37.3 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 23; `ORC-QFPTXTEZSK.e81be5` |  |
+| Tb2Ni7 | [Ni7Tb2](https://data.orchid-project.org/compounds/Ni7Tb2.html) | -35.1 kJ/mol-atom |  | model | -37.383 (mp-aaacprlj) | -23.361 (oqmd-2028135) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 25; `ORC-FGSOU5JAHN.659ba3` |  |
+| Tb3Ni | [NiTb3](https://data.orchid-project.org/compounds/NiTb3.html) | -29.3 kJ/mol-atom |  | model | -22.882 (mp-aaabjmsl) | 24.353 (oqmd-17833) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 4; `ORC-XGJTJCDVFW.b433ad` |  |
+| Tb3Ni | [NiTb3](https://data.orchid-project.org/compounds/NiTb3.html) | -24.5 kJ/mol-atom |  | model | -22.882 (mp-aaabjmsl) | 24.353 (oqmd-17833) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 3; `ORC-X6JDSME53M.56eddc` |  |
+| Tb3Ni |  | -22.8 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 1; `ORC-HDOTDNFIMT.266dbb` |  |
+| Tb3Ni | [NiTb3](https://data.orchid-project.org/compounds/NiTb3.html) | -20.2 kJ/mol-atom |  | model | -22.882 (mp-aaabjmsl) | 24.353 (oqmd-17833) | [3] Rahou 2024 | Table 4, p. 7, row 2; `ORC-T5FGP4HAKO.04763b` |  |
+| Tb3Ni2 | [Ni2Tb3](https://data.orchid-project.org/compounds/Ni2Tb3.html) | -45.3 kJ/mol-atom |  | model | -33.392 (mp-aaacjkwm) | 3.407 (oqmd-30866) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 8; `ORC-IXS6VH7K56.12c3fd` |  |
+| Tb3Ni2 | [Ni2Tb3](https://data.orchid-project.org/compounds/Ni2Tb3.html) | -39.1 kJ/mol-atom |  | model | -33.392 (mp-aaacjkwm) | 3.407 (oqmd-30866) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 7; `ORC-YJUTP2PTKK.e1e569` |  |
+| Tb3Ni2 |  | -33.4 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 5; `ORC-FW5TPSH3IP.3c03bb` |  |
+| Tb3Ni2 | [Ni2Tb3](https://data.orchid-project.org/compounds/Ni2Tb3.html) | -32.5 kJ/mol-atom |  | model | -33.392 (mp-aaacjkwm) | 3.407 (oqmd-30866) | [3] Rahou 2024 | Table 4, p. 7, row 6; `ORC-BXDGYNA4FE.8d5afb` |  |
+| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -55.2 kJ/mol-atom |  | model | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 13; `ORC-SIYYQI4DPY.d21d7e` |  |
+| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -46.4 kJ/mol-atom |  | model | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 11; `ORC-KEPCCRICT2.d936b0` |  |
+| TbNi |  | -42.1 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 9; `ORC-SHPRIBLEZT.c34602` |  |
+| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -37.9 kJ/mol-atom |  | model | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024 | Table 4, p. 7, row 10; `ORC-HXQRBFOQHP.baecf9` |  |
+| TbNi | [NiTb](https://data.orchid-project.org/compounds/NiTb.html) | -36.8 kJ/mol-atom | 298.15 | experimental | -42.212 (mp-aaacewac) | -11.216 (oqmd-17832) | [3] Rahou 2024; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 4, p. 7, row 12; `ORC-VEPMEE3CQW.e5a303` |  |
+| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -51 kJ/mol-atom |  | model | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 18; `ORC-CQGBDKVEMU.118b08` |  |
+| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -46.4 kJ/mol-atom |  | model | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 17; `ORC-7SZFBP6SQH.76c70f` |  |
+| TbNi2 |  | -41.7 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 14; `ORC-FHLQB4VHLA.97b691` |  |
+| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -40 kJ/mol-atom | 298.15 | experimental | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024; _cites Delsante 2013_ [doi](https://doi.org/10.1016/j.jct.2013.05.044) | Table 4, p. 7, row 16; `ORC-K7VBDGQU3T.2e53b5` |  |
+| TbNi2 | [Ni2Tb](https://data.orchid-project.org/compounds/Ni2Tb.html) | -39.7 kJ/mol-atom |  | model | -41.721 (mp-aaaaaakq) | -20.948 (oqmd-17694) | [3] Rahou 2024 | Table 4, p. 7, row 15; `ORC-NDIU66SNR3.78101c` |  |
+| TbNi3 | [Ni3Tb](https://data.orchid-project.org/compounds/Ni3Tb.html) | -48.6 kJ/mol-atom |  | model | -38.902 (mp-aaacksgs) | -23.453 (oqmd-30867) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 22; `ORC-7CXPUWX6NU.a6f0fe` |  |
+| TbNi3 |  | -38.9 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 19; `ORC-YTQMMBZBL6.528d57` |  |
+| TbNi3 | [Ni3Tb](https://data.orchid-project.org/compounds/Ni3Tb.html) | -38.7 kJ/mol-atom |  | model | -38.902 (mp-aaacksgs) | -23.453 (oqmd-30867) | [3] Rahou 2024 | Table 4, p. 7, row 20; `ORC-3DKEYRDCSJ.af62ad` |  |
+| TbNi3 | [Ni3Tb](https://data.orchid-project.org/compounds/Ni3Tb.html) | -38.7 kJ/mol-atom |  | model | -38.902 (mp-aaacksgs) | -23.453 (oqmd-30867) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 21; `ORC-HU7JTLYGJP.8a57d7` |  |
+| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -37.9 kJ/mol-atom |  | model | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 4, p. 7, row 31; `ORC-OQXDFZSLAP.9224f5` |  |
+| TbNi5 |  | -31.3 kJ/mol-atom | 0 | DFT |  |  | [3] Rahou 2024 | Table 4, p. 7, row 27; `ORC-EI4NYFJCCJ.665b18` |  |
+| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -29.4 kJ/mol-atom |  | model | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024 | Table 4, p. 7, row 28; `ORC-TVIRJEZXCN.d10797` |  |
+| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -27.4 kJ/mol-atom | 298.15 | experimental | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024; _cites Guo 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2901462-0) | Table 4, p. 7, row 30; `ORC-LCSPDVC645.af2f10` |  |
+| TbNi5 | [Ni5Tb](https://data.orchid-project.org/compounds/Ni5Tb.html) | -26.9 kJ/mol-atom |  | model | -31.336 (mp-aaaabtoy) | -21.466 (oqmd-17834) | [3] Rahou 2024; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 4, p. 7, row 29; `ORC-BKABWCDFWP.aa57b8` |  |
 
 ## Other properties
 
-### Phase transition (15)
+### Phase transition (81)
 
 Table: Phase transition, Ni–Tb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
+| Phase transition | 990.15 K | 990.15 | eutectic: Liq ⇔ Ni2Tb3 + NiTb3; _alloy: Ni 0.2705, Tb 0.7295_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 77; `ORC-YOLFD4NCJ6.9dde22` |  |
+| Phase transition | 991.15 K | 991.15 | eutectic: Liq ⇔ Ni2Tb3 + NiTb3; _alloy: Ni 0.3215, Tb 0.6785_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 73; `ORC-6Z5GMNBJAR.c9f30d` |  |
+| Phase transition | 991.15 K | 991.15 | eutectic: Liq ⇔ Ni2Tb3 + NiTb3; _alloy: Ni 0.3021, Tb 0.6979_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 75; `ORC-V4RBVUHTDK.a806ff` |  |
+| Phase transition | 992.15 K | 992.15 | peritectic: Liq + NiTb ⇔ Ni2Tb3; _alloy: Ni 0.4347, Tb 0.5653_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 64; `ORC-QWQKS7JQZO.d1bf68` |  |
+| Phase transition | 1002.15 K | 1002.15 | peritectic: Liq + NiTb ⇔ Ni2Tb3; _alloy: Ni 0.4601, Tb 0.5399_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 62; `ORC-T7XHO3R6X5.223d90` |  |
+| Phase transition | 1005.15 K | 1005.15 | peritectic: Liq + NiTb ⇔ Ni2Tb3; _alloy: Ni 0.4142, Tb 0.5858_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 66; `ORC-IH6FZSDQDV.072d16` |  |
+| Phase transition | 1007.15 K | 1007.15 | Liq + NiTb3; _alloy: Ni 0.3215, Tb 0.6785_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 72; `ORC-ZGDRQNVPM2.a48fc1` |  |
+| Phase transition | 1010.15 K | 1010.15 | peritectic: Liq + NiTb ⇔ Ni2Tb3; _alloy: Ni 0.4001, Tb 0.5999_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 67; `ORC-P4ESCKKJCP.047d54` |  |
+| Phase transition | 1012.15 K | 1012.15 | peritectic: Liq + NiTb ⇔ Ni2Tb3; _alloy: Ni 0.4793, Tb 0.5207_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 60; `ORC-VZPOTOJI22.6b7491` |  |
+| Phase transition | 1033.15 K | 1033.15 | Liq + NiTb3; _alloy: Ni 0.3021, Tb 0.6979_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 74; `ORC-6A6MQL77K2.fbbfec` |  |
+| Phase transition | 1052.15 K | 1052.15 | peritectic: Liq + (α-Tb) ⇔ NiTb3; _alloy: Ni 0.2503, Tb 0.7497_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 78; `ORC-DJBXLRZ4PG.ec8089` |  |
+| Phase transition | 1055.15 K | 1055.15 | Liq + NiTb3; _alloy: Ni 0.2705, Tb 0.7295_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 76; `ORC-RBCMUFB6QI.69905a` |  |
+| Phase transition | 1060.15 K | 1060.15 | peritectic: Liq + (α-Tb) ⇔ NiTb3; _alloy: Ni 0.048, Tb 0.952_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 84; `ORC-3HXROS2TAT.cd3283` |  |
+| Phase transition | 1060.15 K | 1060.15 | peritectic: Liq + (α-Tb) ⇔ NiTb3; _alloy: Ni 0.2121, Tb 0.7879_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 80; `ORC-3HXY2FSUYW.6640b8` |  |
+| Phase transition | 1068.15 K | 1068.15 | Liq + NiTb; _alloy: Ni 0.3491, Tb 0.6509_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 70; `ORC-ED5Y63CZZV.2b3c65` |  |
+| Phase transition | 1116.15 K | 1116.15 | Liq + NiTb; _alloy: Ni 0.3776, Tb 0.6224_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 68; `ORC-WJYHFJS6UH.a8147e` |  |
+| Phase transition | 1175.15 K | 1175.15 | Liq + NiTb; _alloy: Ni 0.4142, Tb 0.5858_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 65; `ORC-HYUHUISBO7.16d76a` |  |
+| Phase transition | 1190.15 K | 1190.15 | eutectic: Liq ⇔ Ni2Tb + NiTb; _alloy: Ni 0.5124, Tb 0.4876_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 57; `ORC-66NGAO4JW6.261ad0` |  |
+| Phase transition | 1191.15 K | 1191.15 | eutectic: Liq ⇔ Ni2Tb + NiTb; _alloy: Ni 0.5996, Tb 0.4004_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 51; `ORC-6NNHHDWRCU.e2ddf0` |  |
+| Phase transition | 1191.15 K | 1191.15 | eutectic: Liq ⇔ Ni2Tb + NiTb; _alloy: Ni 0.6242, Tb 0.3758_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 49; `ORC-H2C35FGWAK.a4ce08` |  |
+| Phase transition | 1191.15 K | 1191.15 | eutectic: Liq ⇔ Ni2Tb + NiTb; _alloy: Ni 0.5307, Tb 0.4693_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 55; `ORC-NBLJYIQOWU.4b1920` |  |
+| Phase transition | 1194.15 K | 1194.15 | eutectic: Liq ⇔ Ni2Tb + NiTb; _alloy: Ni 0.5459, Tb 0.4541_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 53; `ORC-VTGPSIX5MJ.754d76` |  |
+| Phase transition | 1211.15 K | 1211.15 | Liq + NiTb; _alloy: Ni 0.4347, Tb 0.5653_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 63; `ORC-BPTG4PQFQ6.21ddfc` |  |
+| Phase transition | 1223.15 K | 1223.15 | Liq + NiTb; _alloy: Ni 0.5307, Tb 0.4693_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 54; `ORC-QFJP7IYVLN.8f28d4` |  |
+| Phase transition | 1235.15 K | 1235.15 | Liq + (α-Tb); _alloy: Ni 0.2121, Tb 0.7879_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 79; `ORC-5MXM65ATNB.30b3bd` |  |
+| Phase transition | 1241.15 K | 1241.15 | Liq + NiTb; _alloy: Ni 0.5124, Tb 0.4876_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 56; `ORC-7X535V72TQ.4a6b8e` |  |
+| Phase transition | 1243.15 K | 1243.15 | Liq + NiTb; _alloy: Ni 0.4601, Tb 0.5399_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 61; `ORC-LHVR3HKAEO.cdcb62` |  |
 | Phase transition | 1248 K | 1248 | congruent melting: L -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | model | [2] Ye 2023; _cites ref. 86_ | Table 9, p. 20, row 15; `ORC-ZSRCWSZQR2` |  |
 | Phase transition | 1249 K | 1249 | congruent melting: Liq -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | model | [3] Rahou 2024 | Table 3, p. 6, row 13; `ORC-MXDSCSSISS` |  |
 | Phase transition | 1250 K | 1250 | congruent melting: L -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | experimental | [2] Ye 2023; _cites ref. 39_ | Table 9, p. 20, row 17; `ORC-762LAGS3WQ` |  |
 | Phase transition | 1250 K | 1250 | congruent melting: Liq -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | experimental | [3] Rahou 2024; _cites Yao 2004_ | Table 3, p. 6, row 15; `ORC-D2TZFRMTUI` |  |
+| Phase transition | 1257.15 K | 1257.15 | Liq + NiTb; _alloy: Ni 0.4793, Tb 0.5207_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 59; `ORC-FZRZR7V73D.c36b06` |  |
 | Phase transition | 1266 K | 1266 | congruent melting: L -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | experimental | [2] Ye 2023; _cites ref. 86_ | Table 9, p. 20, row 16; `ORC-DKM6F4RWZL` |  |
 | Phase transition | 1266 K | 1266 | congruent melting: L -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | model | [2] Ye 2023 | Table 9, p. 20, row 18; `ORC-SQDPXT3KYV` |  |
 | Phase transition | 1266 K | 1266 | congruent melting: Liq -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | experimental | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 3, p. 6, row 14; `ORC-ZZLWJHVVCG` |  |
+| Phase transition | 1266.15 K | 1266.15 | congruent: Liq ⇔ NiTb; _alloy: Ni 0.5, Tb 0.5_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 58; `ORC-LJDXKFI3QT.c95d6d` |  |
 | Phase transition | 1267 K | 1267 | congruent melting: Liq -> TbNi; _L: Tb 0.5; TbNi: Tb 0.5_ | model | [3] Rahou 2024; _cites Ye 2024_ | Table 3, p. 6, row 16; `ORC-O65RHC5TU2` |  |
+| Phase transition | 1298.15 K | 1298.15 | Liq + Ni2Tb; _alloy: Ni 0.5996, Tb 0.4004_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 50; `ORC-TRYHHKFNTN.7bf59f` |  |
+| Phase transition | 1363.15 K | 1363.15 | Liq + Ni2Tb; _alloy: Ni 0.6242, Tb 0.3758_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 48; `ORC-WRUWTTXKFQ.de0a3e` |  |
+| Phase transition | 1397.15 K | 1397.15 | peritectic: Liq + Ni3Tb ⇔ Ni2Tb; _alloy: Ni 0.7365, Tb 0.2635_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 37; `ORC-7N3S7C7IMR.d5ebad` |  |
+| Phase transition | 1404.15 K | 1404.15 | peritectic: Liq + Ni3Tb ⇔ Ni2Tb; _alloy: Ni 0.7267, Tb 0.2733_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 40; `ORC-HHICSZ2LZK.3fbd22` |  |
+| Phase transition | 1407.15 K | 1407.15 | Liq + Ni2Tb; _alloy: Ni 0.6484, Tb 0.3516_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 46; `ORC-4QXPO36JDT.438610` |  |
+| Phase transition | 1409.15 K | 1409.15 | peritectic: Liq + Ni3Tb ⇔ Ni2Tb; _alloy: Ni 0.6667, Tb 0.3333_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 45; `ORC-BAPN5COWSR.144221` |  |
+| Phase transition | 1462.15 K | 1462.15 | Liq + (α-Tb); _alloy: Ni 0.1242, Tb 0.8758_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 81; `ORC-VFVJZ45DPA.9390aa` |  |
+| Phase transition | 1467.15 K | 1467.15 | Liq + Ni3Tb; _alloy: Ni 0.6806, Tb 0.3194_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 43; `ORC-QM6U6O5ATB.574b29` |  |
+| Phase transition | 1492.15 K | 1492.15 | Liq + Ni3Tb; _alloy: Ni 0.7058, Tb 0.2942_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 41; `ORC-E6DIQOSREC.28245d` |  |
+| Phase transition | 1495.15 K | 1495.15 | peritectic: Liq + Ni7Tb2 ⇔ Ni3Tb; _alloy: Ni 0.7683, Tb 0.2317_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 28; `ORC-RP7ZFQTEZF.bcbdad` |  |
+| Phase transition | 1501.15 K | 1501.15 | peritectic: Liq + Ni7Tb2 ⇔ Ni3Tb; _alloy: Ni 0.7603, Tb 0.2397_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 33; `ORC-7CAR2KUX2R.aa60db` |  |
+| Phase transition | 1502.15 K | 1502.15 | peritectic: Liq + Ni7Tb2 ⇔ Ni3Tb; _alloy: Ni 0.7365, Tb 0.2635_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 36; `ORC-A2RCV5KHPJ.7a25c4` |  |
+| Phase transition | 1502.15 K | 1502.15 | peritectic: Liq + Ni7Tb2 ⇔ Ni3Tb; _alloy: Ni 0.75, Tb 0.25_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 34; `ORC-DLZ52U7PXN.6ef11d` |  |
+| Phase transition | 1527.15 K | 1527.15 | Liq + Ni7Tb2; _alloy: Ni 0.7267, Tb 0.2733_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 38; `ORC-L73Z3JKROW.eafa4d` |  |
+| Phase transition | 1547.15 K | 1547.15 | eutectic: Liq ⇔ (Ni) + Ni17Tb2; _alloy: Ni 0.9486, Tb 0.0514_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 5; `ORC-JAGPZ5VYJS.2a2aaf` |  |
+| Phase transition | 1547.15 K | 1547.15 | peritectic: Liq + Ni5Tb ⇔ Ni17Tb2; _alloy: Ni 0.8864, Tb 0.1136_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 9; `ORC-56QROCKMCN.13ad13` |  |
+| Phase transition | 1547.15 K | 1547.15 | peritectic: Liq + Ni5Tb ⇔ Ni17Tb2; _alloy: Ni 0.8427, Tb 0.1573_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 15; `ORC-FFPWGVNEH6.0b62d9` |  |
+| Phase transition | 1552.15 K | 1552.15 | Liq + Ni7Tb2; _alloy: Ni 0.7365, Tb 0.2635_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 35; `ORC-YZCFCCCDUC.92af7f` |  |
+| Phase transition | 1558.15 K | 1558.15 | peritectic: Liq + Ni5Tb ⇔ Ni17Tb2; _alloy: Ni 0.8947, Tb 0.1053_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 8; `ORC-RL2YQD3T3E.4171a0` |  |
+| Phase transition | 1558.15 K | 1558.15 | peritectic: Liq + Ni5Tb ⇔ Ni7Tb2; _alloy: Ni 0.7683, Tb 0.2317_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 27; `ORC-3GJHONBN5I.4a7109` |  |
+| Phase transition | 1558.15 K | 1558.15 | peritectic: Liq + Ni5Tb ⇔ Ni7Tb2; _alloy: Ni 0.7603, Tb 0.2397_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 32; `ORC-RWSL74EVEA.3717a7` |  |
+| Phase transition | 1559.15 K | 1559.15 | peritectic: Liq + Ni5Tb ⇔ Ni7Tb2; _alloy: Ni 0.7635, Tb 0.2365_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 29; `ORC-YU4XRYTF2X.e4e2cc` |  |
+| Phase transition | 1562.15 K | 1562.15 | peritectic: Liq + Ni5Tb ⇔ Ni7Tb2; _alloy: Ni 0.7778, Tb 0.2222_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 25; `ORC-K5IYWYNT3O.d8009d` |  |
+| Phase transition | 1601.15 K | 1601.15 | Liq + Ni5Tb; _alloy: Ni 0.7603, Tb 0.2397_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 31; `ORC-I5KFUWN5CM.fc3b8d` |  |
+| Phase transition | 1619.15 K | 1619.15 | Liq + (Ni); _alloy: Ni 0.9486, Tb 0.0514_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 4; `ORC-F2GE37QCZW.292492` |  |
+| Phase transition | 1619.15 K | 1619.15 | Liq + Ni5Tb; _alloy: Ni 0.8732, Tb 0.1268_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 10; `ORC-VRPTMA7G5E.7e72d5` |  |
+| Phase transition | 1620.15 K | 1620.15 | Liq + Ni5Tb; _alloy: Ni 0.7683, Tb 0.2317_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 26; `ORC-VT4UKUFUAS.8134ca` |  |
+| Phase transition | 1631.15 K | 1631.15 | Liq + (β-Tb); _alloy: Ni 0, Tb 1_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 85; `ORC-CN3WS2HZZM.4cae49` |  |
+| Phase transition | 1639.15 K | 1639.15 | Liq + Ni5Tb; _alloy: Ni 0.789, Tb 0.211_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 23; `ORC-3CIRW7EO6Z.7df52e` |  |
+| Phase transition | 1643.15 K | 1643.15 | Liq + Ni5Tb; _alloy: Ni 0.8547, Tb 0.1453_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 12; `ORC-FDAJABZUBF.9dc7a7` |  |
+| Phase transition | 1648.15 K | 1648.15 | Liq + Ni5Tb; _alloy: Ni 0.8002, Tb 0.1998_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 21; `ORC-REU26465KO.9948ed` |  |
+| Phase transition | 1655.15 K | 1655.15 | Liq + Ni5Tb; _alloy: Ni 0.8427, Tb 0.1573_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 14; `ORC-FQDGBJWHWM.023339` |  |
+| Phase transition | 1659.15 K | 1659.15 | Liq + Ni5Tb; _alloy: Ni 0.8156, Tb 0.1844_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 19; `ORC-IC6X22L4JI.bc9154` |  |
 | Phase transition | 1660 K | 1660 | congruent melting: L -> TbNi5; _L: Tb 0.167; TbNi5: Tb 0.166667_ | experimental | [2] Ye 2023; _cites ref. 39_ | Table 9, p. 20, row 36; `ORC-N2HWDEMQIM` |  |
 | Phase transition | 1660 K | 1660 | congruent melting: Liq -> TbNi5; _L: Tb 0.166667; TbNi5: Tb 0.166667_ | unspecified | [3] Rahou 2024; _cites Yao 2004_ | Table 3, p. 6, row 35; `ORC-WLIUP73TYT` |  |
 | Phase transition | 1660.3 K | 1660.3 | congruent melting: L -> TbNi5; _L: Tb 0.167; TbNi5: Tb 0.166667_ | model | [2] Ye 2023 | Table 9, p. 20, row 37; `ORC-HXBFLYGZUZ` |  |
+| Phase transition | 1662.15 K | 1662.15 | Liq + Ni5Tb; _alloy: Ni 0.8227, Tb 0.1773_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 17; `ORC-3AZMIL27NR.d361f8` |  |
 | Phase transition | 1663 K | 1663 | congruent melting: L -> TbNi5; _L: Tb 0.167; TbNi5: Tb 0.166667_ | experimental | [2] Ye 2023; _cites ref. 86_ | Table 9, p. 20, row 35; `ORC-FFBCUO4DQC` |  |
 | Phase transition | 1663 K | 1663 | congruent melting: Liq -> TbNi5; _L: Tb 0.166667; TbNi5: Tb 0.166667_ | model | [3] Rahou 2024 | Table 3, p. 6, row 33; `ORC-3KK7V32MYG` |  |
 | Phase transition | 1663 K | 1663 | congruent melting: Liq -> TbNi5; _L: Tb 0.166667; TbNi5: Tb 0.166667_ | experimental | [3] Rahou 2024; _cites Rong 2004_ [doi](https://doi.org/10.1016/s0925-8388%2803%2900667-4) | Table 3, p. 6, row 34; `ORC-YWJQN4C5DK` |  |
+| Phase transition | 1663.15 K | 1663.15 | congruent: Liq ⇔ Ni5Tb; _alloy: Ni 0.8333, Tb 0.1667_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 16; `ORC-2KC4WAE7UR.4af3c4` |  |
+| Phase transition | 1665.15 K | 1665.15 | Liq + (Ni); _alloy: Ni 0.9663, Tb 0.0337_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 2; `ORC-SE3UIOTBPD.5b99ac` |  |
 | Phase transition | 1672 K | 1672 | congruent melting: L -> TbNi5; _L: Tb 0.167; TbNi5: Tb 0.166667_ | model | [2] Ye 2023; _cites ref. 86_ | Table 9, p. 20, row 34; `ORC-7T32J2HAZY` |  |
+| Phase transition | 1723.15 K | 1723.15 | Liq + (Ni); _alloy: Ni 1, Tb 0_ | experimental | [1] Rong 2004 | Table 2, p. 5, row 1; `ORC-4QJJFFZO7T.9aca88` |  |
 
 ### Mixing / partial (8)
 
@@ -298,14 +363,14 @@ Table: Mixing / partial, Ni–Tb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: ΔGexp_ | -18.233 kJ/mol (basis unstated) | 973 | Ni17Tb2; _alloy: Tb 0.105263_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 1; `ORC-DSD7QNIZIG` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -38.963 kJ/mol (basis unstated) | 973 | Ni2Tb; _alloy: Tb 0.333333_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 9; `ORC-W4A7NWT6A5` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -31.646 kJ/mol (basis unstated) | 973 | Ni2Tb3; _alloy: Tb 0.6_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 13; `ORC-BWOGOKUQZY` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -36.024 kJ/mol (basis unstated) | 973 | Ni3Tb; _alloy: Tb 0.25_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 7; `ORC-SD3QY42UTR` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -28.635 kJ/mol (basis unstated) | 973 | Ni5Tb; _alloy: Tb 0.166667_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 3; `ORC-GZWW5SIL4H` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -33.992 kJ/mol (basis unstated) | 973 | Ni7Tb2; _alloy: Tb 0.222222_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 5; `ORC-4QMNUSGSLE` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -38.463 kJ/mol (basis unstated) | 973 | NiTb; _alloy: Tb 0.5_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 11; `ORC-4KQXSO7XDM` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -21.246 kJ/mol (basis unstated) | 973 | NiTb3; _alloy: Tb 0.75_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 15; `ORC-U7FLQIG7GL` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -18.233 kJ/mol (basis unstated) | 973 | Ni17Tb2; _alloy: Tb 0.105263_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 1; `ORC-DSD7QNIZIG.39a058` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -38.963 kJ/mol (basis unstated) | 973 | Ni2Tb; _alloy: Tb 0.333333_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 9; `ORC-W4A7NWT6A5.c1e7c0` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -31.646 kJ/mol (basis unstated) | 973 | Ni2Tb3; _alloy: Tb 0.6_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 13; `ORC-BWOGOKUQZY.6662fe` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -36.024 kJ/mol (basis unstated) | 973 | Ni3Tb; _alloy: Tb 0.25_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 7; `ORC-SD3QY42UTR.27f5b8` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -28.635 kJ/mol (basis unstated) | 973 | Ni5Tb; _alloy: Tb 0.166667_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 3; `ORC-GZWW5SIL4H.91e585` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -33.992 kJ/mol (basis unstated) | 973 | Ni7Tb2; _alloy: Tb 0.222222_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 5; `ORC-4QMNUSGSLE.7bd018` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -38.463 kJ/mol (basis unstated) | 973 | NiTb; _alloy: Tb 0.5_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 11; `ORC-4KQXSO7XDM.6a3af2` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -21.246 kJ/mol (basis unstated) | 973 | NiTb3; _alloy: Tb 0.75_ | experimental | [1] Rong 2004 | Table 4, p. 6, row 15; `ORC-U7FLQIG7GL.f622eb` |  |
 
 ### Activity / EMF / Gibbs energy (8)
 
@@ -313,14 +378,14 @@ Table: Activity / EMF / Gibbs energy, Ni–Tb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔGcalc_ | -18.607 kJ/mol | 973 | Ni17Tb2; _alloy: Tb 0.105263_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 2; `ORC-4ZFBFAGUM6` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -38.4 kJ/mol | 973 | Ni2Tb; _alloy: Tb 0.333333_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 10; `ORC-MHXC5RTI4S` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -31.923 kJ/mol | 973 | Ni2Tb3; _alloy: Tb 0.6_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 14; `ORC-SBEHBSQ53I` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -36.193 kJ/mol | 973 | Ni3Tb; _alloy: Tb 0.25_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 8; `ORC-NQDLNHAIVV` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -29.07 kJ/mol | 973 | Ni5Tb; _alloy: Tb 0.166667_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 4; `ORC-5YYEFSBMLF` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -34.19 kJ/mol | 973 | Ni7Tb2; _alloy: Tb 0.222222_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 6; `ORC-Z5QS5LTKP2` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -38.943 kJ/mol | 973 | NiTb; _alloy: Tb 0.5_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 12; `ORC-GZNMEIWMAT` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -21.29 kJ/mol | 973 | NiTb3; _alloy: Tb 0.75_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 16; `ORC-HRWI4OC6BM` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -18.607 kJ/mol | 973 | Ni17Tb2; _alloy: Tb 0.105263_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 2; `ORC-4ZFBFAGUM6.433101` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -38.4 kJ/mol | 973 | Ni2Tb; _alloy: Tb 0.333333_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 10; `ORC-MHXC5RTI4S.923929` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -31.923 kJ/mol | 973 | Ni2Tb3; _alloy: Tb 0.6_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 14; `ORC-SBEHBSQ53I.6e6424` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -36.193 kJ/mol | 973 | Ni3Tb; _alloy: Tb 0.25_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 8; `ORC-NQDLNHAIVV.ab25a2` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -29.07 kJ/mol | 973 | Ni5Tb; _alloy: Tb 0.166667_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 4; `ORC-5YYEFSBMLF.7fa970` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -34.19 kJ/mol | 973 | Ni7Tb2; _alloy: Tb 0.222222_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 6; `ORC-Z5QS5LTKP2.bd945f` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -38.943 kJ/mol | 973 | NiTb; _alloy: Tb 0.5_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 12; `ORC-GZNMEIWMAT.bf2184` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -21.29 kJ/mol | 973 | NiTb3; _alloy: Tb 0.75_ | unspecified | [1] Rong 2004 | Table 4, p. 6, row 16; `ORC-HRWI4OC6BM.ed67f8` |  |
 
 ### Crystal structure (38)
 
@@ -367,48 +432,6 @@ Table: Crystal structure, Ni–Tb system
 | Lattice c | 24.46 Å | 298.15 | TbNi3; _alloy: Tb 0.25_ | experimental | [3] Rahou 2024; _cites Paccard 1967_ | Table 1, p. 4, row 14; `ORC-BLSJEXFVAG.7af0ef` |  |
 | Lattice c | 3.96 Å | 298.15 | TbNi5; _alloy: Tb 0.166667_ | experimental | [3] Rahou 2024; _cites Buschow 1977_ [doi](https://doi.org/10.1088/0034-4885/40/10/002) | Table 1, p. 4, row 18; `ORC-SJONCFARFQ.972393` |  |
 
-### Model expression (35)
-
-Table: Model expression, Ni–Tb system
-
-| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
-|---|---:|---:|---|---|---|---|---|
-| emf expression term; _printed: E°_ | 0.034 V |  | UNKNOWN; _alloy: Ni 0.3491, Tb 0.6509_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 29; `ORC-2F7TATKPWD` |  |
-| emf expression term; _printed: E°_ | 0.137 V |  | UNKNOWN; _alloy: Ni 0.5996, Tb 0.4004_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 20; `ORC-2N3YQOFXEO` |  |
-| emf expression term; _printed: E°_ | 0.684 V |  | UNKNOWN; _alloy: Ni 0.9298, Tb 0.0702_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 3; `ORC-4CSHM4RUJJ` |  |
-| emf expression term; _printed: E°_ | 0.015 V |  | UNKNOWN; _alloy: Ni 0.048, Tb 0.952_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 35; `ORC-5XT7QY7Q7Y` |  |
-| emf expression term; _printed: E°_ | 0.561 V |  | UNKNOWN; _alloy: Ni 0.8156, Tb 0.1844_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 10; `ORC-A7H5Y7TF2W` |  |
-| emf expression term; _printed: E°_ | 0.615 V |  | UNKNOWN; _alloy: Ni 0.8002, Tb 0.1998_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 11; `ORC-BPWINXSJYX` |  |
-| emf expression term; _printed: E°_ | 0.757 V |  | UNKNOWN; _alloy: Ni 0.8732, Tb 0.1268_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 6; `ORC-BWSXZVMOD3` |  |
-| emf expression term; _printed: E°_ | 0.14 V |  | UNKNOWN; _alloy: Ni 0.5124, Tb 0.4876_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 23; `ORC-DH3IMIDPHT` |  |
-| emf expression term; _printed: E°_ | 0.157 V |  | UNKNOWN; _alloy: Ni 0.4347, Tb 0.5653_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 26; `ORC-FEHHR3KPHI` |  |
-| emf expression term; _printed: E°_ | 0.641 V |  | UNKNOWN; _alloy: Ni 0.9663, Tb 0.0337_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 1; `ORC-FXAEG4HEFH` |  |
-| emf expression term; _printed: E°_ | 0.022 V |  | UNKNOWN; _alloy: Ni 0.2705, Tb 0.7295_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 32; `ORC-GRBLSKHQZZ` |  |
-| emf expression term; _printed: E°_ | 0.045 V |  | UNKNOWN; _alloy: Ni 0.2121, Tb 0.7879_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 33; `ORC-HQ23JBUWND` |  |
-| emf expression term; _printed: E°_ | 0.575 V |  | UNKNOWN; _alloy: Ni 0.8227, Tb 0.1773_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 9; `ORC-J2WG355J4X` |  |
-| emf expression term; _printed: E°_ | 0.749 V |  | UNKNOWN; _alloy: Ni 0.8427, Tb 0.1573_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 8; `ORC-L3CVBUVAMR` |  |
-| emf expression term; _printed: E°_ | 0.144 V |  | UNKNOWN; _alloy: Ni 0.5599, Tb 0.4401_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 21; `ORC-MFSCOXOYL7` |  |
-| emf expression term; _printed: E°_ | 0.519 V |  | UNKNOWN; _alloy: Ni 0.7635, Tb 0.2365_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 14; `ORC-NSYINGUGJM` |  |
-| emf expression term; _printed: E°_ | 0.678 V |  | UNKNOWN; _alloy: Ni 0.9486, Tb 0.0514_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 2; `ORC-NWQKAOQ4TC` |  |
-| emf expression term; _printed: E°_ | 0.858 V |  | UNKNOWN; _alloy: Ni 0.8547, Tb 0.1453_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 7; `ORC-O4NZUWZYQQ` |  |
-| emf expression term; _printed: E°_ | 0.74 V |  | UNKNOWN; _alloy: Ni 0.9096, Tb 0.0904_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 4; `ORC-O63TOISDKH` |  |
-| emf expression term; _printed: E°_ | 0.047 V |  | UNKNOWN; _alloy: Ni 0.3021, Tb 0.6979_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 31; `ORC-PORDL3FUTW` |  |
-| emf expression term; _printed: E°_ | 0.031 V |  | UNKNOWN; _alloy: Ni 0.3215, Tb 0.6785_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 30; `ORC-R5HSIZNFNO` |  |
-| emf expression term; _printed: E°_ | 0.49 V |  | UNKNOWN; _alloy: Ni 0.789, Tb 0.211_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 12; `ORC-S3VO3UXWK6` |  |
-| emf expression term; _printed: E°_ | 0.222 V |  | UNKNOWN; _alloy: Ni 0.7267, Tb 0.2733_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 16; `ORC-SWI2YFW4VT` |  |
-| emf expression term; _printed: E°_ | 0.14 V |  | UNKNOWN; _alloy: Ni 0.5307, Tb 0.4693_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 22; `ORC-TTL5PTMULW` |  |
-| emf expression term; _printed: E°_ | 0.239 V |  | UNKNOWN; _alloy: Ni 0.6806, Tb 0.3194_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 18; `ORC-U42TSBA4JJ` |  |
-| emf expression term; _printed: E°_ | 0.476 V |  | UNKNOWN; _alloy: Ni 0.7683, Tb 0.2317_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 13; `ORC-U5M32WNXVT` |  |
-| emf expression term; _printed: E°_ | 0.443 V |  | UNKNOWN; _alloy: Ni 0.7603, Tb 0.2397_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 15; `ORC-WCHENU4YWM` |  |
-| emf expression term; _printed: E°_ | 0.149 V |  | UNKNOWN; _alloy: Ni 0.6484, Tb 0.3516_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 19; `ORC-WKMMBT2AYV` |  |
-| emf expression term; _printed: E°_ | 0.755 V |  | UNKNOWN; _alloy: Ni 0.8864, Tb 0.1136_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 5; `ORC-WMZRLB3KMZ` |  |
-| emf expression term; _printed: E°_ | 0.232 V |  | UNKNOWN; _alloy: Ni 0.7058, Tb 0.2942_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 17; `ORC-WOMWHAPIWP` |  |
-| emf expression term; _printed: E°_ | 0.048 V |  | UNKNOWN; _alloy: Ni 0.1242, Tb 0.8758_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 34; `ORC-YDK7HSAHTX` |  |
-| emf expression term; _printed: E°_ | 0.069 V |  | UNKNOWN; _alloy: Ni 0.3776, Tb 0.6224_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 28; `ORC-YHCO7JNGNR` |  |
-| emf expression term; _printed: E°_ | 0.146 V |  | UNKNOWN; _alloy: Ni 0.4142, Tb 0.5858_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 27; `ORC-YK56LRJKOY` |  |
-| emf expression term; _printed: E°_ | 0.183 V |  | UNKNOWN; _alloy: Ni 0.4601, Tb 0.5399_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 25; `ORC-ZI54IVCOQD` |  |
-| emf expression term; _printed: E°_ | 0.091 V |  | UNKNOWN; _alloy: Ni 0.4793, Tb 0.5207_ | experimental | [1] Rong 2004 | Table 1, p. 2, row 24; `ORC-ZLWSCJNIRX` |  |
-
 ## Sources
 
 Reporting papers the values were read from (a value cited from another work names that work in its row).
@@ -419,10 +442,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -432,42 +455,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

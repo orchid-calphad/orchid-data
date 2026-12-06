@@ -1,10 +1,10 @@
 # Ca–Ce–Mg system
 
-> Ca–Ce–Mg system: 56 accepted literature values (phase transition 24, invariant reaction 24, phase equilibrium 8) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ca–Ce–Mg system: 61 accepted literature values (phase transition 29, invariant reaction 24, phase equilibrium 8) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CA-CE-MG.html · Markdown: https://data.orchid-project.org/systems/CA-CE-MG.md
 
-56 accepted literature values from 2 paper(s) (experimental 34, model 22); 0 calculated phase diagram(s). 17 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+61 accepted literature values from 2 paper(s) (experimental 39, model 22); 0 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CA-CE-MG.json) · [CSV](https://data.orchid-project.org/systems/CA-CE-MG.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CA-CE-MG) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CA-CE-MG.html) · [Markdown](https://data.orchid-project.org/systems/CA-CE-MG.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 34 |
+| experimental | 39 |
 | model | 22 |
 
 Table: Accepted values by property group
@@ -20,7 +20,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 24 |
-| phase transition | 24 |
+| phase transition | 29 |
 | phase equilibrium | 8 |
 
 ## Invariant reactions (literature)
@@ -56,16 +56,19 @@ Table: Invariant reactions reported in the literature for the Ca–Ce–Mg syste
 
 ## Other properties
 
-### Phase transition (24)
+### Phase transition (29)
 
 Table: Phase transition, Ca–Ce–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
+| Phase transition | 727.15 K | 727.15 | binary eutectoid invariant (degenerate on the Ca side): βCa = αCa ((+αCe)) | experimental | [1] Hampl 2007 | Table 2, p. 4, row 40; `ORC-JQ262HY5QO.a395e9` |  |
 | Phase transition | 732.15 K | 732.15 | polymorphic: βCa = αCa ((+αCe)) | experimental | [1] Hampl 2007 | Table 2, p. 4, row 24; `ORC-JSUW7MZOPN` |  |
 | Phase transition | 785.15 K | 785.15 | eutectic: E2 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 5; `ORC-Q46LKJU67E` |  |
 | Phase transition | 786.15 K | 786.15 | eutectic: E2 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 11; `ORC-TQ7B7JCU2Y` |  |
 | Phase transition | 787.15 K | 787.15 | eutectic: E2 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 8; `ORC-A2HAF6OCYL` |  |
+| Phase transition | 812.15 K | 812.15 | transition (U-type) invariant: U6: L + Ce5Mg41 = CaMg2 + CeMg12 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 12; `ORC-EHKCRVKL3E.ffda82` |  |
+| Phase transition | 814.15 K | 814.15 | transition (U-type) invariant: U6: L + Ce5Mg41 = CaMg2 + CeMg12 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 32; `ORC-VI75XPURTZ.c4176e` |  |
 | Phase transition | 815.15 K | 815.15 | other: L + Ce5Mg41 = CaMg2 + CeMg12 | model | [1] Hampl 2007 | p. 7; `ORC-QTGLNYT2ZB` | “not differ until the tertiary step, where the reaction U6 at 542 °C is encountered. Under equilibrium conditions the entire amount of Ce5Mg41 (60%) should be completely consumed for this alloy in the transition-type reaction U6, L + Ce5Mg41 = CaMg2 + CeMg12.” |
 | Phase transition | 823.15 K | 823.15 | L + CeMg12/L + CeMg12 + (Mg) | experimental | [1] Hampl 2007 | Table 2, p. 4, row 6; `ORC-XU6J4IQIK6` |  |
 | Phase transition | 825.15 K | 825.15 | L + (Mg)/L + (Mg) + CeMg12 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 28; `ORC-QKS2LVCJ4Z` |  |
@@ -73,6 +76,7 @@ Table: Phase transition, Ca–Ce–Mg system
 | Phase transition | 834.15 K | 834.15 | other: L/L + CeMg12 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 7; `ORC-FUFC3FHSNK` |  |
 | Phase transition | 839.15 K | 839.15 | L + CeMg12/L + CeMg12 + (Mg) | experimental | [1] Hampl 2007 | Table 2, p. 4, row 30; `ORC-CK3JU5GM6M` |  |
 | Phase transition | 842.15 K | 842.15 | L + CeMg12/L + CeMg12 + (Mg) | experimental | [1] Hampl 2007 | Table 2, p. 4, row 9; `ORC-ZTUU4ZKQUY` |  |
+| Phase transition | 848.15 K | 848.15 | transition (U-type) invariant: U5: L + CeMg3 = CaMg2 + Ce5Mg41 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 15; `ORC-JHI7CS37QT.eab381` |  |
 | Phase transition | 859.15 K | 859.15 | L/L + CeMg12 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 31; `ORC-IIUGZSO6C7` |  |
 | Phase transition | 860.15 K | 860.15 | other: L/L + CeMg12 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 10; `ORC-X6UFEMQBMO` |  |
 | Phase transition | 865.15 K | 865.15 | L/L + Ce5Mg41 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 33; `ORC-T2Z2W2GDRC` |  |
@@ -82,6 +86,7 @@ Table: Phase transition, Ca–Ce–Mg system
 | Phase transition | 988.15 K | 988.15 | polymorphic: βCe = αCe + βCa | experimental | [1] Hampl 2007 | Table 2, p. 4, row 25; `ORC-X7D6QB7QMQ` |  |
 | Phase transition | 1010.15 K | 1010.15 | other: L/L + CaMg2 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 21; `ORC-F4O5M23R6W` |  |
 | Phase transition | 1013.15 K | 1013.15 | L/L + CaMg2 | experimental | [1] Hampl 2007 | Table 2, p. 4, row 37; `ORC-HW3IDQDLQQ` |  |
+| Phase transition | 1041.15 K | 1041.15 | L/L + CeMg3? | experimental | [1] Hampl 2007 | Table 2, p. 4, row 39; `ORC-QPUPJCESRX.06cbc2` |  |
 | Phase transition | 1042.15 K | 1042.15 | other: L/L + CeMg3? | experimental | [1] Hampl 2007 | Table 2, p. 4, row 23; `ORC-6QNK463FQO` |  |
 | Phase transition | 1078.15 K | 1078.15 | L″ + βCa = βCe | experimental | [1] Hampl 2007 | Table 2, p. 4, row 26; `ORC-J4P66AHAWB` |  |
 | Phase transition | 1121.15 K | 1121.15 | L′ + L″ = βCa | experimental | [1] Hampl 2007 | Table 2, p. 4, row 27; `ORC-7SMXH77XTM` |  |
@@ -111,8 +116,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -122,22 +127,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

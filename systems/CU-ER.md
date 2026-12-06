@@ -87,14 +87,14 @@ Table: Enthalpies of formation, Cu–Er system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cu2Er |  | -29.1 kJ/mol-atom | 0 | DFT |  |  | [2] Palumbo 2009 | Table 2, p. 4, row 15; `ORC-5LAX3ZTXZB` |  |
-| Cu2Er | [Cu2Er](https://data.orchid-project.org/compounds/Cu2Er.html) | -27 kJ/mol-atom | 298.15 | experimental | -27.328 (mp-aaacgigt) | -27.311 (oqmd-2026377) | [2] Palumbo 2009; _cites Meschel 2005_ [doi](https://doi.org/10.1016/j.jallcom.2004.08.062) | Table 2, p. 4, row 17; `ORC-JDPPS3VHSM` |  |
-| Cu2Er | [Cu2Er](https://data.orchid-project.org/compounds/Cu2Er.html) | -17.2 kJ/mol-atom | 298.15 | experimental | -27.328 (mp-aaacgigt) | -27.311 (oqmd-2026377) | [2] Palumbo 2009; _cites Sommer 2009_ | Table 2, p. 4, row 16; `ORC-3XZVN2TQTX` |  |
-| Cu5Er |  | -20.1 kJ/mol-atom | 0 | DFT |  |  | [2] Palumbo 2009 | Table 2, p. 4, row 12; `ORC-RIO2EWTLCH` |  |
-| Cu5Er | [Cu5Er](https://data.orchid-project.org/compounds/Cu5Er.html) | -18.4 kJ/mol-atom | 298.15 | experimental | -18.819 (mp-aaaabtgd) | -18.957 (oqmd-1366368) | [2] Palumbo 2009; _cites Meschel 2005_ [doi](https://doi.org/10.1016/j.jallcom.2004.08.062) | Table 2, p. 4, row 14; `ORC-7JB625NW2J` |  |
-| Cu5Er | [Cu5Er](https://data.orchid-project.org/compounds/Cu5Er.html) | -10.7 kJ/mol-atom | 298.15 | experimental | -18.819 (mp-aaaabtgd) | -18.957 (oqmd-1366368) | [2] Palumbo 2009; _cites Sommer 2009_ | Table 2, p. 4, row 13; `ORC-JIGKVSK6NM` |  |
-| CuEr |  | -28.5 kJ/mol-atom | 0 | DFT |  |  | [2] Palumbo 2009 | Table 2, p. 4, row 18; `ORC-45N2SNUSJG` |  |
-| CuEr | [CuEr](https://data.orchid-project.org/compounds/CuEr.html) | -14.6 kJ/mol-atom | 298.15 | experimental | -26.362 (mp-aaaaacxf) | -26.996 (oqmd-1376938) | [2] Palumbo 2009; _cites Sommer 2009_ | Table 2, p. 4, row 19; `ORC-NW65YMBWWQ` |  |
+| Cu2Er |  | -29.1 kJ/mol-atom | 0 | DFT |  |  | [2] Palumbo 2009 | Table 2, p. 4, row 15; `ORC-5LAX3ZTXZB.93237a` |  |
+| Cu2Er | [Cu2Er](https://data.orchid-project.org/compounds/Cu2Er.html) | -27 kJ/mol-atom | 298.15 | experimental | -27.328 (mp-aaacgigt) | -27.311 (oqmd-2026377) | [2] Palumbo 2009; _cites Meschel 2005_ [doi](https://doi.org/10.1016/j.jallcom.2004.08.062) | Table 2, p. 4, row 17; `ORC-JDPPS3VHSM.6858ab` |  |
+| Cu2Er | [Cu2Er](https://data.orchid-project.org/compounds/Cu2Er.html) | -17.2 kJ/mol-atom | 298.15 | experimental | -27.328 (mp-aaacgigt) | -27.311 (oqmd-2026377) | [2] Palumbo 2009; _cites Sommer 2009_ | Table 2, p. 4, row 16; `ORC-3XZVN2TQTX.95a178` |  |
+| Cu5Er |  | -20.1 kJ/mol-atom | 0 | DFT |  |  | [2] Palumbo 2009 | Table 2, p. 4, row 12; `ORC-RIO2EWTLCH.b09a90` |  |
+| Cu5Er | [Cu5Er](https://data.orchid-project.org/compounds/Cu5Er.html) | -18.4 kJ/mol-atom | 298.15 | experimental | -18.819 (mp-aaaabtgd) | -18.957 (oqmd-1366368) | [2] Palumbo 2009; _cites Meschel 2005_ [doi](https://doi.org/10.1016/j.jallcom.2004.08.062) | Table 2, p. 4, row 14; `ORC-7JB625NW2J.9ebc65` |  |
+| Cu5Er | [Cu5Er](https://data.orchid-project.org/compounds/Cu5Er.html) | -10.7 kJ/mol-atom | 298.15 | experimental | -18.819 (mp-aaaabtgd) | -18.957 (oqmd-1366368) | [2] Palumbo 2009; _cites Sommer 2009_ | Table 2, p. 4, row 13; `ORC-JIGKVSK6NM.1b9a29` |  |
+| CuEr |  | -28.5 kJ/mol-atom | 0 | DFT |  |  | [2] Palumbo 2009 | Table 2, p. 4, row 18; `ORC-45N2SNUSJG.bf88ba` |  |
+| CuEr | [CuEr](https://data.orchid-project.org/compounds/CuEr.html) | -14.6 kJ/mol-atom | 298.15 | experimental | -26.362 (mp-aaaaacxf) | -26.996 (oqmd-1376938) | [2] Palumbo 2009; _cites Sommer 2009_ | Table 2, p. 4, row 19; `ORC-NW65YMBWWQ.34b70c` |  |
 
 ## Other properties
 
@@ -130,10 +130,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -143,42 +143,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

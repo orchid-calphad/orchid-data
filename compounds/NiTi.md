@@ -15,48 +15,48 @@ Table: Enthalpy of formation of NiTi reported in the literature (43)
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
 | -34.2 per mol-atom ± 2000 | NiTi | 999.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Gomozov 1986_ | Table 9, p. 6, row 17; `ORC-A2VKLEYF66` |  |
-| -34.15 kJ/mol-atom | NiTi(B2) | 999 | experimental | Calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Gomozov 1986_ | Table 1, p. 5, row 5; `ORC-BEB5Y4LZT2` |  |
-| -34 kJ/mol-atom | NiTi(B2) | 1460 | experimental | Calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 1, p. 5, row 3; `ORC-2YDOIF7YWA` |  |
+| -34.15 kJ/mol-atom | NiTi(B2) | 999 | experimental | Calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Gomozov 1986_ | Table 1, p. 5, row 5; `ORC-BEB5Y4LZT2.f0c54a` |  |
+| -34 kJ/mol-atom | NiTi(B2) | 1460 | experimental | Calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 1, p. 5, row 3; `ORC-2YDOIF7YWA.bffebb` |  |
 | -34 per mol-atom ± 2000 | NiTi | 1460.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 9, p. 6, row 15; `ORC-42EA2HRQQS` |  |
 | -33.911 per mol-atom ± 2000 | NiTi | 298.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 9, p. 6, row 13; `ORC-2S5WH36XGG` |  |
-| -33.9 kJ/mol-atom | NiTi(B2) | 298.15 | experimental | Calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 1, p. 5, row 4; `ORC-HYPU3NBXDV` |  |
-| -33.9 kJ/mol-atom | TiNi-B2 | 298.15 | experimental | direct synthesis calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 24; `ORC-YEW6RRQCYU.9b4e30` |  |
+| -33.9 kJ/mol-atom | NiTi(B2) | 298.15 | experimental | Calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 1, p. 5, row 4; `ORC-HYPU3NBXDV.fd04c0` |  |
+| -33.9 kJ/mol-atom | TiNi-B2 | 298.15 | experimental | direct synthesis calorimetry | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 24; `ORC-YEW6RRQCYU.0f96c1` |  |
 | -33.1 per mol-atom ± 1100 | NiTi | 1477.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites ref. 1998Guo_ | Table 9, p. 6, row 21; `ORC-OK2TYX3B7R` |  |
 | -33.1 kJ/mol-atom ± 1.1 | NiTi(B2) | 298.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [4] Tokunaga 2004; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 2, p. 3, row 3; `ORC-W2AEPF25IN` |  |
-| -32.51 per mol-atom | NiTi | 1173.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Yi 1989_ [doi](https://doi.org/10.1007/bf02385723) | Table 9, p. 6, row 19; `ORC-6MAYECTT2N` |  |
-| -46 kJ/mol-atom | NiTi(B2) |  | model | TBB | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 1; `ORC-GJLJE4AMAL` |  |
-| -45.8 per mol-atom | NiTi | 298.15 | model | Miedema | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 28; `ORC-DOG4QYG2QE` |  |
-| -38.347 per mol-atom | NiTi | 1477.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 22; `ORC-TR4ISUM33S` |  |
-| -38.286 per mol-atom | NiTi | 1460.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 16; `ORC-5PKCCWZZCU` |  |
-| -38.1 per mol-atom | NiTi |  | model | FP | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 25; `ORC-5K2VMN54GI` |  |
-| -37.721 kJ/mol-atom | TiNi B19' | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.26cd87` |  |
-| -37.212 per mol-atom | NiTi | 1173.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 20; `ORC-3CUO6Q7KIJ` |  |
-| -36.5 kJ/mol-atom | NiTi(B32) |  | model | TBB | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 8; `ORC-M76EK3XHFY` |  |
-| -36.1 per mol-atom | NiTi |  | model | FP | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 27; `ORC-YUYMZPONBL` |  |
-| -36 per mol-atom | NiTi |  | model | FP | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 26; `ORC-VRXRBLVP3F` |  |
-| -34.721 kJ/mol-atom | TiNi-B2 | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.762d6d` |  |
-| -34.16 per mol-atom | NiTi | 999.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 18; `ORC-KMD5SSYUTK` |  |
-| -34.052 kJ/mol-atom | TiNi-B2 | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.a9c57f` |  |
-| -33.85 kJ/mol-atom | NiTi(B2) | 298.15 | model | CALPHAD | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 7; `ORC-AMXW2U6OBS` |  |
-| -33.339 kJ/mol-atom | TiNi-B2 | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.426365` |  |
-| -31.159 per mol-atom | NiTi | 298.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 14; `ORC-5THPFCF46R` |  |
-| -9.8 kJ/mol-atom | NiTi(B32) | 298.15 | model | CALPHAD | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 11; `ORC-TZDUPCUZ3I` |  |
-| -40.9 kJ/mol-atom | NiTi(B2) |  | DFT | LMTO | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 2; `ORC-ZBVIXAGZK4` |  |
-| -39.8 kJ/mol-atom | TiNi B19' | 0 | DFT | 1st-princ. (LMTO-ASA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 35; `ORC-VJDAY63XJC.ebd44e` |  |
-| -39.5 kJ/mol-atom | TiNi B19' | 0 | DFT | 1st-princ. (FLAPW) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 37; `ORC-XXBR7PY5JP.8baacf` |  |
-| -38.5 kJ/mol-atom | NiTi(B32) |  | DFT | LMTO | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 9; `ORC-VFTSMFU73D` |  |
-| -38.1 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (LMTO-ASA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 26; `ORC-AEZ3NUS2GY.3029aa` |  |
-| -38 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (FP-LMTO) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Sanati 1998_ [doi](https://doi.org/10.1103/physrevb.58.13590) | Table 6, p. 8, row 28; `ORC-PY7OAANHXS.129e17` |  |
-| -37.8 kJ/mol-atom | TiNi B19' | 0 | DFT | 1st-princ. (FP-LMTO) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 36; `ORC-A3RVHCV7SZ.b800ef` |  |
-| -36.665 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (EMTO/GGA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Lu 2007_ [doi](https://doi.org/10.1103/physrevb.75.094108) | Table 6, p. 8, row 31; `ORC-THKKQEXNTY.7b9738` |  |
-| -36 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (FP-LMTO) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 27; `ORC-4FGZPPJ2XA.ccd139` |  |
-| -34.59 kJ/mol-atom | NiTi(B2) | 0 | DFT | Ab initio | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [4] Tokunaga 2004 | Table 2, p. 3, row 2; `ORC-CEJYONOTZK.28f7a6` |  |
-| -34.1 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (FLAPW) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 29; `ORC-AKMVKBOLWE.4e78c3` |  |
-| -33.77 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (PW/LDA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Huang 2002_ | Table 6, p. 8, row 32; `ORC-ALLTHFCF2Z.310a6d` |  |
-| -33.24 kJ/mol-atom | NiTi(B2) | 0 | DFT | First-principles | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 6; `ORC-GUI4FRBXZC` |  |
-| -32.784 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ., GGA | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013 | Table 6, p. 8, row 25; `ORC-4R2G2JJ6I6.0053d5` |  |
-| -31.84 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (PW/PBE) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Stott 2010_ [doi](https://doi.org/10.1021/jp103552s) | Table 6, p. 8, row 30; `ORC-FNCW2HM35O.ca4734` |  |
-| -29.29 kJ/mol-atom | NiTi(B32) | 0 | DFT | First-principles | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 10; `ORC-QV67TMJDFO` |  |
+| -32.51 per mol-atom | NiTi | 1173.15 | experimental |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Yi 1989_ [doi](https://doi.org/10.1007/bf02385723) | Table 9, p. 6, row 19; `ORC-6MAYECTT2N.1dc068` |  |
+| -46 kJ/mol-atom | NiTi(B2) |  | model | TBB | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 1; `ORC-GJLJE4AMAL.8ad638` |  |
+| -45.8 per mol-atom | NiTi | 298.15 | model | Miedema | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 28; `ORC-DOG4QYG2QE.65e0f5` |  |
+| -38.347 per mol-atom | NiTi | 1477.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 22; `ORC-TR4ISUM33S.e695dd` |  |
+| -38.286 per mol-atom | NiTi | 1460.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 16; `ORC-5PKCCWZZCU.4dfcab` |  |
+| -38.1 per mol-atom | NiTi |  | model | FP | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 25; `ORC-5K2VMN54GI.c72ea3` |  |
+| -37.721 kJ/mol-atom | TiNi B19' | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.5864d3` |  |
+| -37.212 per mol-atom | NiTi | 1173.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 20; `ORC-3CUO6Q7KIJ.f8c14c` |  |
+| -36.5 kJ/mol-atom | NiTi(B32) |  | model | TBB | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 8; `ORC-M76EK3XHFY.1ab7ca` |  |
+| -36.1 per mol-atom | NiTi |  | model | FP | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 27; `ORC-YUYMZPONBL.f5302c` |  |
+| -36 per mol-atom | NiTi |  | model | FP | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 26; `ORC-VRXRBLVP3F.9a4267` |  |
+| -34.721 kJ/mol-atom | TiNi-B2 | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.cb924f` |  |
+| -34.16 per mol-atom | NiTi | 999.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 18; `ORC-KMD5SSYUTK.a82350` |  |
+| -34.052 kJ/mol-atom | TiNi-B2 | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.f54a32` |  |
+| -33.85 kJ/mol-atom | NiTi(B2) | 298.15 | model | CALPHAD | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 7; `ORC-AMXW2U6OBS.2f9e3b` |  |
+| -33.339 kJ/mol-atom | TiNi-B2 | 298.15 | model | Calphad assessment | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.9b4d2f` |  |
+| -31.159 per mol-atom | NiTi | 298.15 | model |  | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [1] Santhy 2015 | Table 9, p. 6, row 14; `ORC-5THPFCF46R.fa9d59` |  |
+| -9.8 kJ/mol-atom | NiTi(B32) | 298.15 | model | CALPHAD | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 11; `ORC-TZDUPCUZ3I.0f33c4` |  |
+| -40.9 kJ/mol-atom | NiTi(B2) |  | DFT | LMTO | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 2; `ORC-ZBVIXAGZK4.97a402` |  |
+| -39.8 kJ/mol-atom | TiNi B19' | 0 | DFT | 1st-princ. (LMTO-ASA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 35; `ORC-VJDAY63XJC.5203ae` |  |
+| -39.5 kJ/mol-atom | TiNi B19' | 0 | DFT | 1st-princ. (FLAPW) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 37; `ORC-XXBR7PY5JP.7834c8` |  |
+| -38.5 kJ/mol-atom | NiTi(B32) |  | DFT | LMTO | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 9; `ORC-VFTSMFU73D.31a854` |  |
+| -38.1 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (LMTO-ASA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 26; `ORC-AEZ3NUS2GY.44ce68` |  |
+| -38 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (FP-LMTO) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Sanati 1998_ [doi](https://doi.org/10.1103/physrevb.58.13590) | Table 6, p. 8, row 28; `ORC-PY7OAANHXS.2875b8` |  |
+| -37.8 kJ/mol-atom | TiNi B19' | 0 | DFT | 1st-princ. (FP-LMTO) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 36; `ORC-A3RVHCV7SZ.1b349d` |  |
+| -36.665 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (EMTO/GGA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Lu 2007_ [doi](https://doi.org/10.1103/physrevb.75.094108) | Table 6, p. 8, row 31; `ORC-THKKQEXNTY.07ee95` |  |
+| -36 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (FP-LMTO) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 27; `ORC-4FGZPPJ2XA.22e7e7` |  |
+| -34.59 kJ/mol-atom | NiTi(B2) | 0 | DFT | Ab initio | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [4] Tokunaga 2004 | Table 2, p. 3, row 2; `ORC-CEJYONOTZK.deaeff` |  |
+| -34.1 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (FLAPW) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 29; `ORC-AKMVKBOLWE.8ba01c` |  |
+| -33.77 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (PW/LDA) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Huang 2002_ | Table 6, p. 8, row 32; `ORC-ALLTHFCF2Z.f10656` |  |
+| -33.24 kJ/mol-atom | NiTi(B2) | 0 | DFT | First-principles | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 6; `ORC-GUI4FRBXZC.d04d3d` |  |
+| -32.784 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ., GGA | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013 | Table 6, p. 8, row 25; `ORC-4R2G2JJ6I6.ed5264` |  |
+| -31.84 kJ/mol-atom | TiNi-B2 | 0 | DFT | 1st-princ. (PW/PBE) | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [3] Povoden-Karadeniz 2013; _cites Stott 2010_ [doi](https://doi.org/10.1021/jp103552s) | Table 6, p. 8, row 30; `ORC-FNCW2HM35O.e43786` |  |
+| -29.29 kJ/mol-atom | NiTi(B32) | 0 | DFT | First-principles | [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.html) | [2] Hu 2014 | Table 1, p. 5, row 10; `ORC-QV67TMJDFO.028a9c` |  |
 
 ### Uncertainty budget
 
@@ -135,9 +135,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -147,33 +147,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

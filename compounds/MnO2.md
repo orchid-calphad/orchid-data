@@ -14,30 +14,30 @@ Table: Enthalpy of formation of MnO2 reported in the literature (24)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -175.007 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Ulich 1940_ [doi](https://doi.org/10.1002/srin.194001311) | Table 11, p. 16, row 82; `ORC-6G3UCCQEJ7` |  |
-| -175.007 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Siemonsen 1939_ | Table 11, p. 16, row 36; `ORC-6MEP3VUEHP` |  |
-| -175.007 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Siemonsen 1939_ | Table 11, p. 16, row 81; `ORC-S4PUE2YZBX` |  |
-| -175.007 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Ulich 1940_ [doi](https://doi.org/10.1002/srin.194001311) | Table 11, p. 16, row 37; `ORC-VK3JCM3HZI` |  |
-| -174.73 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Le 1896_ | Table 11, p. 16, row 34; `ORC-LV2XM5E2UV` |  |
-| -174.73 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Le 1896_ | Table 11, p. 16, row 79; `ORC-UT4IICGN6R` |  |
-| -173.947 kJ/mol-atom | MnO2 | 298.15 | experimental | solution | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Shomate 1943_ [doi](https://doi.org/10.1021/ja01245a016) | Table 11, p. 16, row 83; `ORC-77MUO2SSTH` |  |
-| -173.947 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | solution | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Shomate 1943_ [doi](https://doi.org/10.1021/ja01245a016) | Table 11, p. 16, row 38; `ORC-X6UOHCZYKT` |  |
-| -166.913 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mixter 1910_ [doi](https://doi.org/10.2475/ajs.s4-30.177.193) | Table 11, p. 16, row 35; `ORC-2IE4CVLKVW` |  |
-| -166.913 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mixter 1910_ [doi](https://doi.org/10.2475/ajs.s4-30.177.193) | Table 11, p. 16, row 80; `ORC-JNWIJCB6DJ` |  |
-| -174 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Knacke 1991_ | Table 11, p. 16, row 43; `ORC-6X7VMCRTJJ` |  |
-| -174 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Knacke 1991_ | Table 11, p. 16, row 88; `ORC-YKGBS4VI2S` |  |
-| -173.753 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Rossini 1952_ | Table 11, p. 16, row 39; `ORC-E3OVE2BMWZ` |  |
-| -173.753 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Rossini 1952_ | Table 11, p. 16, row 84; `ORC-RPJZ575UDS` |  |
-| -173.633 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Kubaschewski 1993_ | Table 11, p. 16, row 44; `ORC-OMTU4J5NWQ` |  |
-| -173.633 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Kubaschewski 1993_ | Table 11, p. 16, row 89; `ORC-RYSDFCFCR2` |  |
-| -173.613 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mah 1960_ | Table 11, p. 16, row 86; `ORC-6WRQHNF6DI` |  |
-| -173.613 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mah 1960_ | Table 11, p. 16, row 41; `ORC-7KXME5J3A6` |  |
-| -173.493 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003 | Table 11, p. 16, row 90; `ORC-3WAEFRWWHR` |  |
-| -173.493 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003 | Table 11, p. 16, row 45; `ORC-7XK3NJVYAK` |  |
-| -173.46 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Pankratz 1982_ | Table 11, p. 16, row 42; `ORC-CQWVFKMNOT` |  |
-| -173.46 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Pankratz 1982_ | Table 11, p. 16, row 87; `ORC-JNC22JLYEC` |  |
-| -173.333 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Brewer 1953_ [doi](https://doi.org/10.1021/cr60161a001) | Table 11, p. 16, row 40; `ORC-QIQPGIMLAL` |  |
-| -173.333 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Brewer 1953_ [doi](https://doi.org/10.1021/cr60161a001) | Table 11, p. 16, row 85; `ORC-SAKGZUE6OT` |  |
+| -175.007 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Ulich 1940_ [doi](https://doi.org/10.1002/srin.194001311) | Table 11, p. 16, row 82; `ORC-6G3UCCQEJ7.7b8694` |  |
+| -175.007 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Siemonsen 1939_ | Table 11, p. 16, row 36; `ORC-6MEP3VUEHP.58cb31` |  |
+| -175.007 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Siemonsen 1939_ | Table 11, p. 16, row 81; `ORC-S4PUE2YZBX.47a56b` |  |
+| -175.007 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Ulich 1940_ [doi](https://doi.org/10.1002/srin.194001311) | Table 11, p. 16, row 37; `ORC-VK3JCM3HZI.f8dfc6` |  |
+| -174.73 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Le 1896_ | Table 11, p. 16, row 34; `ORC-LV2XM5E2UV.c06b28` |  |
+| -174.73 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Le 1896_ | Table 11, p. 16, row 79; `ORC-UT4IICGN6R.614624` |  |
+| -173.947 kJ/mol-atom | MnO2 | 298.15 | experimental | solution | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Shomate 1943_ [doi](https://doi.org/10.1021/ja01245a016) | Table 11, p. 16, row 83; `ORC-77MUO2SSTH.c4d08c` |  |
+| -173.947 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | solution | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Shomate 1943_ [doi](https://doi.org/10.1021/ja01245a016) | Table 11, p. 16, row 38; `ORC-X6UOHCZYKT.9b932a` |  |
+| -166.913 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | experimental | combusion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mixter 1910_ [doi](https://doi.org/10.2475/ajs.s4-30.177.193) | Table 11, p. 16, row 35; `ORC-2IE4CVLKVW.adf0ec` |  |
+| -166.913 kJ/mol-atom | MnO2 | 298.15 | experimental | combustion | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mixter 1910_ [doi](https://doi.org/10.2475/ajs.s4-30.177.193) | Table 11, p. 16, row 80; `ORC-JNWIJCB6DJ.606b66` |  |
+| -174 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Knacke 1991_ | Table 11, p. 16, row 43; `ORC-6X7VMCRTJJ.1043bb` |  |
+| -174 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Knacke 1991_ | Table 11, p. 16, row 88; `ORC-YKGBS4VI2S.57d9a6` |  |
+| -173.753 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Rossini 1952_ | Table 11, p. 16, row 39; `ORC-E3OVE2BMWZ.9da334` |  |
+| -173.753 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Rossini 1952_ | Table 11, p. 16, row 84; `ORC-RPJZ575UDS.cf1ae4` |  |
+| -173.633 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Kubaschewski 1993_ | Table 11, p. 16, row 44; `ORC-OMTU4J5NWQ.ce85eb` |  |
+| -173.633 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Kubaschewski 1993_ | Table 11, p. 16, row 89; `ORC-RYSDFCFCR2.9ff20a` |  |
+| -173.613 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mah 1960_ | Table 11, p. 16, row 86; `ORC-6WRQHNF6DI.0754f8` |  |
+| -173.613 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Mah 1960_ | Table 11, p. 16, row 41; `ORC-7KXME5J3A6.9d1ae2` |  |
+| -173.493 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003 | Table 11, p. 16, row 90; `ORC-3WAEFRWWHR.291a40` |  |
+| -173.493 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003 | Table 11, p. 16, row 45; `ORC-7XK3NJVYAK.2e0ef9` |  |
+| -173.46 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Pankratz 1982_ | Table 11, p. 16, row 42; `ORC-CQWVFKMNOT.097896` |  |
+| -173.46 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Pankratz 1982_ | Table 11, p. 16, row 87; `ORC-JNC22JLYEC.42e192` |  |
+| -173.333 kJ/mol-atom | Pyrolusite (MnO2) | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Brewer 1953_ [doi](https://doi.org/10.1021/cr60161a001) | Table 11, p. 16, row 40; `ORC-QIQPGIMLAL.a883c5` |  |
+| -173.333 kJ/mol-atom | MnO2 | 298.15 | model | assessed | [Mn–O](https://data.orchid-project.org/systems/MN-O.html) | [1] Grundy 2003; _cites Brewer 1953_ [doi](https://doi.org/10.1021/cr60161a001) | Table 11, p. 16, row 85; `ORC-SAKGZUE6OT.b817c2` |  |
 
 ### Uncertainty budget
 
@@ -91,9 +91,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -103,33 +103,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

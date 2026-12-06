@@ -55,7 +55,9 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
 | AlCo-13Ste.tdb | 1674.4 | B2_BCC (x(Co) 0.74617) + LIQUID (x(Co) 0.78982) + FCC_A1 (x(Co) 0.83096) |
-| AlCo-13Ste.tdb | 1674.4 | B2_BCC (x(Co) 0.74617) + LIQUID (x(Co) 0.78982) + FCC_A1 (x(Co) 0.83096) |
+| AlCo-13Ste.tdb | 1672.6 | B2_BCC (x(Co) 0.74127) + LIQUID (x(Co) 0.78725) + FCC_A1 (x(Co) 0.82862) |
+| AlCo-13Ste.tdb | 1672.6 | B2_BCC (x(Co) 0.74127) + LIQUID (x(Co) 0.78725) + FCC_A1 (x(Co) 0.82862) |
+| AlCo-13Ste.tdb | 1452.93 | LIQUID (x(Co) 0.2426) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46898) |
 | AlCo-13Ste.tdb | 1452.84 | LIQUID (x(Co) 0.24247) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46907) |
 | AlCo-13Ste.tdb | 1425.74 | LIQUID (x(Co) 0.21226) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-13Ste.tdb | 1425.74 | LIQUID (x(Co) 0.21204) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
@@ -67,16 +69,18 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-13Ste.tdb | 1243.27 | LIQUID (x(Co) 0.08478) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
 | AlCo-13Ste.tdb | 1243.27 | LIQUID (x(Co) 0.08469) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
 | AlCo-13Ste.tdb | 1141.66 | B2_BCC (x(Co) 0.61257) + FCC_A1#2 (x(Co) 0.91983) + FCC_A1 (x(Co) 0.93961) |
-| AlCo-13Ste.tdb | 1141.66 | B2_BCC (x(Co) 0.61257) + FCC_A1#2 (x(Co) 0.91983) + FCC_A1 (x(Co) 0.93961) |
+| AlCo-13Ste.tdb | 1137.93 | B2_BCC (x(Co) 0.59328) + FCC_A1 (x(Co) 0.9184) + FCC_A1#2 (x(Co) 0.93904) |
+| AlCo-13Ste.tdb | 1137.93 | B2_BCC (x(Co) 0.59328) + FCC_A1 (x(Co) 0.9184) + FCC_A1#2 (x(Co) 0.93904) |
 | AlCo-13Ste.tdb | 931.17 | FCC_A1 (x(Co) 4.100e-4) + LIQUID (x(Co) 0.00386) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-13Ste.tdb | 931.17 | FCC_A1 (x(Co) 4.000e-4) + LIQUID (x(Co) 0.00383) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-13Ste.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98892) + HCP_A3 (x(Co) 1) |
-| AlCo-13Ste.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98892) + HCP_A3 (x(Co) 1) |
 | AlCo-13Ste.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98893) + HCP_A3 (x(Co) 1) |
-| AlCo-13Ste.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98893) + HCP_A3 (x(Co) 1) |
+| AlCo-13Ste.tdb | 573.16 | B2_BCC (x(Co) 0.50008) + FCC_A1 (x(Co) 0.98739) + HCP_A3 (x(Co) 1) |
+| AlCo-13Ste.tdb | 573.16 | B2_BCC (x(Co) 0.50008) + FCC_A1 (x(Co) 0.98739) + HCP_A3 (x(Co) 1) |
 | AlCo-15Liu.tdb | 1669.27 | B2_BCC (x(Co) 0.76133) + LIQUID (x(Co) 0.80578) + FCC_A1 (x(Co) 0.84301) |
-| AlCo-15Liu.tdb | 1669.27 | B2_BCC (x(Co) 0.76133) + LIQUID (x(Co) 0.80578) + FCC_A1 (x(Co) 0.84301) |
-| AlCo-15Liu.tdb | 1450.8 | LIQUID (x(Co) 0.24964) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46661) |
+| AlCo-15Liu.tdb | 1666.68 | B2_BCC (x(Co) 0.75659) + LIQUID (x(Co) 0.80223) + FCC_A1 (x(Co) 0.84006) |
+| AlCo-15Liu.tdb | 1666.68 | B2_BCC (x(Co) 0.75659) + LIQUID (x(Co) 0.80223) + FCC_A1 (x(Co) 0.84006) |
+| AlCo-15Liu.tdb | 1454.11 | LIQUID (x(Co) 0.25548) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.45926) |
 | AlCo-15Liu.tdb | 1450.8 | LIQUID (x(Co) 0.24964) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46661) |
 | AlCo-15Liu.tdb | 1405.05 | LIQUID (x(Co) 0.20403) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-15Liu.tdb | 1405.05 | LIQUID (x(Co) 0.20433) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
@@ -86,10 +90,11 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-15Liu.tdb | 1245.65 | LIQUID (x(Co) 0.09894) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
 | AlCo-15Liu.tdb | 1245.65 | LIQUID (x(Co) 0.09896) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
 | AlCo-15Liu.tdb | 1245.65 | LIQUID (x(Co) 0.09889) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
+| AlCo-15Liu.tdb | 1092.12 | B2_BCC (x(Co) 0.55757) + FCC_A1 (x(Co) 0.91505) + FCC_A1#2 (x(Co) 0.94279) |
 | AlCo-15Liu.tdb | 931.27 | FCC_A1 (x(Co) 1.900e-4) + LIQUID (x(Co) 0.00349) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-15Liu.tdb | 931.27 | FCC_A1 (x(Co) 1.900e-4) + LIQUID (x(Co) 0.00345) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-15Liu.tdb | 658.27 | B2_BCC (x(Co) 0.50003) + FCC_A1 (x(Co) 0.9962) + HCP_A3 (x(Co) 1) |
-| AlCo-15Liu.tdb | 658.27 | B2_BCC (x(Co) 0.50003) + FCC_A1 (x(Co) 0.9962) + HCP_A3 (x(Co) 1) |
+| AlCo-15Liu.tdb | 569.05 | B2_BCC (x(Co) 0.50002) + FCC_A1 (x(Co) 0.98771) + HCP_A3 (x(Co) 1) |
 | AlCo-16Liu-old.tdb | 1656.27 | B2_BCC (x(Co) 0.73496) + LIQUID (x(Co) 0.78862) + FCC_A1 (x(Co) 0.82878) |
 | AlCo-16Liu-old.tdb | 1656.27 | B2_BCC (x(Co) 0.73496) + LIQUID (x(Co) 0.78862) + L12_FCC (x(Co) 0.82878) |
 | AlCo-16Liu-old.tdb | 1454.13 | LIQUID (x(Co) 0.25551) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.45954) |
@@ -136,8 +141,11 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-16Liu.tdb | 583.68 | B2_BCC (x(Co) 0.50008) + FCC_4SL (x(Co) 0.98905) + HCP_A3 (x(Co) 1) |
 | AlCo-16Liu.tdb | 583.68 | B2_BCC (x(Co) 0.50008) + FCC_4SL (x(Co) 0.98905) + HCP_A3 (x(Co) 1) |
 | AlCo-17Wan.tdb | 1671.43 | B2_BCC (x(Co) 0.7474) + LIQUID (x(Co) 0.79418) + FCC_A1 (x(Co) 0.83914) |
+| AlCo-17Wan.tdb | 1669.33 | B2_BCC (x(Co) 0.74248) + LIQUID (x(Co) 0.79178) + FCC_A1 (x(Co) 0.83691) |
+| AlCo-17Wan.tdb | 1449.98 | LIQUID (x(Co) 0.233) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46869) |
 | AlCo-17Wan.tdb | 1449.87 | LIQUID (x(Co) 0.23286) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46878) |
 | AlCo-17Wan.tdb | 1426.27 | LIQUID (x(Co) 0.20798) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28571) |
+| AlCo-17Wan.tdb | 1426.27 | LIQUID (x(Co) 0.20794) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-17Wan.tdb | 1426.27 | LIQUID (x(Co) 0.20799) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-17Wan.tdb | 1401.51 | LIQUID (x(Co) 0.18022) + Y_AL13CO4 (x(Co) 0.245) + AL3CO (x(Co) 0.255) |
 | AlCo-17Wan.tdb | 1401.5 | LIQUID (x(Co) 0.18005) + Y_AL13CO4 (x(Co) 0.245) + AL3CO (x(Co) 0.255) |
@@ -149,16 +157,19 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-17Wan.tdb | 1242.65 | LIQUID (x(Co) 0.08262) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
 | AlCo-17Wan.tdb | 1242.65 | LIQUID (x(Co) 0.08259) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
 | AlCo-17Wan.tdb | 1147.2 | B2_BCC (x(Co) 0.61424) + FCC_A1 (x(Co) 0.92194) + FCC_A1#2 (x(Co) 0.94044) |
+| AlCo-17Wan.tdb | 1143.44 | B2_BCC (x(Co) 0.5949) + FCC_A1 (x(Co) 0.9205) + FCC_A1#2 (x(Co) 0.93988) |
 | AlCo-17Wan.tdb | 1117.22 | O_AL13CO4 (x(Co) 0.24) + M_AL13CO4 (x(Co) 0.245) + AL3CO (x(Co) 0.255) |
 | AlCo-17Wan.tdb | 981.38 | AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) + AL3CO (x(Co) 0.255) |
 | AlCo-17Wan.tdb | 930.61 | FCC_A1 (x(Co) 3.500e-4) + LIQUID (x(Co) 0.00452) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-17Wan.tdb | 930.61 | FCC_A1 (x(Co) 3.500e-4) + LIQUID (x(Co) 0.00451) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-17Wan.tdb | 581.08 | B2_BCC (x(Co) 0.50048) + FCC_A1 (x(Co) 0.98818) + HCP_A3 (x(Co) 1) |
-| AlCo-17Wan.tdb | 581.08 | B2_BCC (x(Co) 0.50048) + FCC_A1 (x(Co) 0.98818) + HCP_A3 (x(Co) 1) |
 | AlCo-17Wan.tdb | 581.08 | B2_BCC (x(Co) 0.50047) + FCC_A1 (x(Co) 0.98818) + HCP_A3 (x(Co) 1) |
+| AlCo-17Wan.tdb | 563.49 | B2_BCC (x(Co) 0.50009) + FCC_A1 (x(Co) 0.98642) + HCP_A3 (x(Co) 1) |
+| AlCo-17Wan.tdb | 563.49 | B2_BCC (x(Co) 0.50009) + FCC_A1 (x(Co) 0.98643) + HCP_A3 (x(Co) 1) |
 | AlCo-18Wan.tdb | 1674.41 | B2_BCC (x(Co) 0.74617) + LIQUID (x(Co) 0.78982) + FCC_A1 (x(Co) 0.83096) |
-| AlCo-18Wan.tdb | 1674.41 | B2_BCC (x(Co) 0.74617) + LIQUID (x(Co) 0.78982) + FCC_A1 (x(Co) 0.83096) |
-| AlCo-18Wan.tdb | 1453.11 | LIQUID (x(Co) 0.24287) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46795) |
+| AlCo-18Wan.tdb | 1672.61 | B2_BCC (x(Co) 0.74127) + LIQUID (x(Co) 0.78725) + FCC_A1 (x(Co) 0.82862) |
+| AlCo-18Wan.tdb | 1672.61 | B2_BCC (x(Co) 0.74127) + LIQUID (x(Co) 0.78725) + FCC_A1 (x(Co) 0.82862) |
+| AlCo-18Wan.tdb | 1453.2 | LIQUID (x(Co) 0.243) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46783) |
 | AlCo-18Wan.tdb | 1453.11 | LIQUID (x(Co) 0.24287) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46795) |
 | AlCo-18Wan.tdb | 1425.74 | LIQUID (x(Co) 0.21226) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-18Wan.tdb | 1425.74 | LIQUID (x(Co) 0.21205) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
@@ -172,13 +183,14 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-18Wan.tdb | 1243.07 | LIQUID (x(Co) 0.08411) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.23529) |
 | AlCo-18Wan.tdb | 1243.07 | LIQUID (x(Co) 0.08401) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.23529) |
 | AlCo-18Wan.tdb | 1141.66 | B2_BCC (x(Co) 0.61257) + FCC_A1#2 (x(Co) 0.91983) + FCC_A1 (x(Co) 0.93961) |
-| AlCo-18Wan.tdb | 1141.66 | B2_BCC (x(Co) 0.61257) + FCC_A1#2 (x(Co) 0.91983) + FCC_A1 (x(Co) 0.93961) |
+| AlCo-18Wan.tdb | 1137.93 | B2_BCC (x(Co) 0.59328) + FCC_A1 (x(Co) 0.9184) + FCC_A1#2 (x(Co) 0.93904) |
+| AlCo-18Wan.tdb | 1137.93 | B2_BCC (x(Co) 0.59328) + FCC_A1 (x(Co) 0.9184) + FCC_A1#2 (x(Co) 0.93904) |
 | AlCo-18Wan.tdb | 931.19 | FCC_A1 (x(Co) 4.000e-4) + LIQUID (x(Co) 0.00383) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-18Wan.tdb | 931.19 | FCC_A1 (x(Co) 4.000e-4) + LIQUID (x(Co) 0.0038) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-18Wan.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98892) + HCP_A3 (x(Co) 1) |
-| AlCo-18Wan.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98892) + HCP_A3 (x(Co) 1) |
 | AlCo-18Wan.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98893) + HCP_A3 (x(Co) 1) |
-| AlCo-18Wan.tdb | 588.52 | B2_BCC (x(Co) 0.50043) + FCC_A1 (x(Co) 0.98893) + HCP_A3 (x(Co) 1) |
+| AlCo-18Wan.tdb | 573.16 | B2_BCC (x(Co) 0.50008) + FCC_A1 (x(Co) 0.98739) + HCP_A3 (x(Co) 1) |
+| AlCo-18Wan.tdb | 573.16 | B2_BCC (x(Co) 0.50008) + FCC_A1 (x(Co) 0.98739) + HCP_A3 (x(Co) 1) |
 | AlCo-18Wan2.tdb | 1667.06 | B2_BCC (x(Co) 0.74692) + LIQUID (x(Co) 0.78831) + FCC_A1 (x(Co) 0.82927) |
 | AlCo-18Wan2.tdb | 1667.06 | B2_BCC (x(Co) 0.74692) + LIQUID (x(Co) 0.78831) + FCC_A1 (x(Co) 0.82927) |
 | AlCo-18Wan2.tdb | 1464.6 | LIQUID (x(Co) 0.25127) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.47613) |
@@ -202,8 +214,9 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-18Wan2.tdb | 623.06 | B2_BCC (x(Co) 0.50052) + FCC_A1 (x(Co) 0.99204) + HCP_A3 (x(Co) 1) |
 | AlCo-18Wan2.tdb | 623.06 | B2_BCC (x(Co) 0.50052) + FCC_A1 (x(Co) 0.99204) + HCP_A3 (x(Co) 1) |
 | AlCo-19Ost.tdb | 1671.42 | B2_BCC (x(Co) 0.74741) + LIQUID (x(Co) 0.79418) + FCC_A1 (x(Co) 0.83913) |
-| AlCo-19Ost.tdb | 1671.42 | B2_BCC (x(Co) 0.74741) + LIQUID (x(Co) 0.79418) + FCC_A1 (x(Co) 0.83913) |
-| AlCo-19Ost.tdb | 1455.58 | LIQUID (x(Co) 0.24076) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.47431) |
+| AlCo-19Ost.tdb | 1669.33 | B2_BCC (x(Co) 0.74249) + LIQUID (x(Co) 0.79177) + FCC_A1 (x(Co) 0.83691) |
+| AlCo-19Ost.tdb | 1669.33 | B2_BCC (x(Co) 0.74249) + LIQUID (x(Co) 0.79177) + FCC_A1 (x(Co) 0.83691) |
+| AlCo-19Ost.tdb | 1455.69 | LIQUID (x(Co) 0.24092) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.47418) |
 | AlCo-19Ost.tdb | 1455.58 | LIQUID (x(Co) 0.24076) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.47431) |
 | AlCo-19Ost.tdb | 1426.27 | LIQUID (x(Co) 0.20798) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-19Ost.tdb | 1426.27 | LIQUID (x(Co) 0.20782) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28571) |
@@ -220,18 +233,22 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-19Ost.tdb | 1239.46 | LIQUID (x(Co) 0.08002) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
 | AlCo-19Ost.tdb | 1239.46 | LIQUID (x(Co) 0.07989) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
 | AlCo-19Ost.tdb | 1147.21 | B2_BCC (x(Co) 0.61423) + FCC_A1 (x(Co) 0.92194) + FCC_A1#2 (x(Co) 0.94044) |
-| AlCo-19Ost.tdb | 1147.21 | B2_BCC (x(Co) 0.61423) + FCC_A1 (x(Co) 0.92194) + FCC_A1#2 (x(Co) 0.94044) |
-| AlCo-19Ost.tdb | 1084.83 | AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.49882) + B2_BCC#2 (x(Co) 0.49882) |
+| AlCo-19Ost.tdb | 1143.44 | B2_BCC (x(Co) 0.59489) + FCC_A1 (x(Co) 0.9205) + FCC_A1#2 (x(Co) 0.93988) |
+| AlCo-19Ost.tdb | 1143.44 | B2_BCC (x(Co) 0.59489) + FCC_A1 (x(Co) 0.9205) + FCC_A1#2 (x(Co) 0.93988) |
 | AlCo-19Ost.tdb | 1017.77 | AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) + M_AL13CO4 (x(Co) 0.24033) |
 | AlCo-19Ost.tdb | 930.85 | FCC_A1 (x(Co) 3.200e-4) + LIQUID (x(Co) 0.00415) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-19Ost.tdb | 930.85 | FCC_A1 (x(Co) 3.200e-4) + LIQUID (x(Co) 0.00413) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-19Ost.tdb | 581.08 | B2_BCC (x(Co) 0.50048) + FCC_A1 (x(Co) 0.98818) + HCP_A3 (x(Co) 1) |
 | AlCo-19Ost.tdb | 581.08 | B2_BCC (x(Co) 0.50047) + FCC_A1 (x(Co) 0.98818) + HCP_A3 (x(Co) 1) |
-| AlCo-19Ost.tdb | 581.08 | B2_BCC (x(Co) 0.50047) + FCC_A1 (x(Co) 0.98818) + HCP_A3 (x(Co) 1) |
+| AlCo-19Ost.tdb | 563.49 | B2_BCC (x(Co) 0.50009) + FCC_A1 (x(Co) 0.98642) + HCP_A3 (x(Co) 1) |
+| AlCo-19Ost.tdb | 563.49 | B2_BCC (x(Co) 0.50009) + FCC_A1 (x(Co) 0.98643) + HCP_A3 (x(Co) 1) |
+| AlCo-19Ost.tdb | 563.49 | B2_BCC (x(Co) 0.50009) + FCC_A1 (x(Co) 0.98643) + HCP_A3 (x(Co) 1) |
 | AlCo-20Noo.tdb | 1671.02 | B2_BCC (x(Co) 0.74784) + LIQUID (x(Co) 0.79372) + FCC_A1 (x(Co) 0.83871) |
-| AlCo-20Noo.tdb | 1671.02 | B2_BCC (x(Co) 0.74784) + LIQUID (x(Co) 0.79372) + FCC_A1 (x(Co) 0.83871) |
+| AlCo-20Noo.tdb | 1668.59 | B2_BCC (x(Co) 0.74329) + LIQUID (x(Co) 0.79093) + FCC_A1 (x(Co) 0.83613) |
+| AlCo-20Noo.tdb | 1668.59 | B2_BCC (x(Co) 0.74329) + LIQUID (x(Co) 0.79093) + FCC_A1 (x(Co) 0.83613) |
+| AlCo-20Noo.tdb | 1453.84 | LIQUID (x(Co) 0.23698) + AL5CO2_D811 (x(Co) 0.28436) + B2_BCC (x(Co) 0.46026) |
+| AlCo-20Noo.tdb | 1453.84 | LIQUID (x(Co) 0.23698) + AL5CO2_D811 (x(Co) 0.28436) + B2_BCC (x(Co) 0.46026) |
 | AlCo-20Noo.tdb | 1449.37 | LIQUID (x(Co) 0.23099) + AL5CO2_D811 (x(Co) 0.2842) + B2_BCC (x(Co) 0.46447) |
-| AlCo-20Noo.tdb | 1423.66 | LIQUID (x(Co) 0.2041) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28332) |
 | AlCo-20Noo.tdb | 1423.65 | LIQUID (x(Co) 0.20435) + AL3CO (x(Co) 0.255) + AL5CO2_D811 (x(Co) 0.28333) |
 | AlCo-20Noo.tdb | 1410.1 | LIQUID (x(Co) 0.18845) + Y_AL13CO4 (x(Co) 0.245) + AL3CO (x(Co) 0.255) |
 | AlCo-20Noo.tdb | 1410.1 | LIQUID (x(Co) 0.1885) + Y_AL13CO4 (x(Co) 0.245) + AL3CO (x(Co) 0.255) |
@@ -244,11 +261,15 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-20Noo.tdb | 1239.46 | LIQUID (x(Co) 0.08015) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
 | AlCo-20Noo.tdb | 1239.46 | LIQUID (x(Co) 0.08002) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
 | AlCo-20Noo.tdb | 1239.46 | LIQUID (x(Co) 0.07989) + AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) |
+| AlCo-20Noo.tdb | 1129.8 | B2_BCC (x(Co) 0.59248) + FCC_A1 (x(Co) 0.91529) + FCC_A1#2 (x(Co) 0.93774) |
+| AlCo-20Noo.tdb | 1129.8 | B2_BCC (x(Co) 0.59248) + FCC_A1 (x(Co) 0.91529) + FCC_A1#2 (x(Co) 0.93774) |
 | AlCo-20Noo.tdb | 1017.77 | AL9CO2 (x(Co) 0.18182) + O_AL13CO4 (x(Co) 0.24) + M_AL13CO4 (x(Co) 0.24033) |
 | AlCo-20Noo.tdb | 930.85 | FCC_A1 (x(Co) 3.200e-4) + LIQUID (x(Co) 0.00415) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-20Noo.tdb | 930.85 | FCC_A1 (x(Co) 3.200e-4) + LIQUID (x(Co) 0.00413) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-20Noo.tdb | 655.66 | B2_BCC (x(Co) 0.50005) + FCC_A1 (x(Co) 0.99522) + HCP_A3 (x(Co) 0.99929) |
 | AlCo-20Noo.tdb | 655.66 | B2_BCC (x(Co) 0.50005) + FCC_A1 (x(Co) 0.99522) + HCP_A3 (x(Co) 0.99929) |
+| AlCo-20Noo.tdb | 544.43 | B2_BCC (x(Co) 0.50003) + FCC_A1 (x(Co) 0.98384) + HCP_A3 (x(Co) 0.99882) |
+| AlCo-20Noo.tdb | 544.43 | B2_BCC (x(Co) 0.50003) + FCC_A1 (x(Co) 0.98384) + HCP_A3 (x(Co) 0.99882) |
 | AlCo-22Wan.tdb | 1668.26 | B2_BCC (x(Co) 0.74468) + LIQUID (x(Co) 0.78965) + FCC_A1 (x(Co) 0.83051) |
 | AlCo-22Wan.tdb | 1668.26 | B2_BCC (x(Co) 0.74468) + LIQUID (x(Co) 0.78965) + FCC_A1 (x(Co) 0.83051) |
 | AlCo-22Wan.tdb | 1462.65 | LIQUID (x(Co) 0.24769) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.47665) |
@@ -285,8 +306,10 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-95Dup.tdb | 564.63 | B2_BCC (x(Co) 0.50003) + FCC_A1 (x(Co) 0.98732) + HCP_A3 (x(Co) 1) |
 | AlCo-95Dup.tdb | 564.63 | B2_BCC (x(Co) 0.50003) + FCC_A1 (x(Co) 0.98732) + HCP_A3 (x(Co) 1) |
 | AlCo-98Dup-LB.tdb | 1675.14 | B2_BCC (x(Co) 0.7748) + LIQUID (x(Co) 0.81406) + FCC_A1 (x(Co) 0.84988) |
-| AlCo-98Dup-LB.tdb | 1675.14 | B2_BCC (x(Co) 0.7748) + LIQUID (x(Co) 0.81406) + FCC_A1 (x(Co) 0.84988) |
-| AlCo-98Dup-LB.tdb | 1456.26 | LIQUID (x(Co) 0.25996) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46827) |
+| AlCo-98Dup-LB.tdb | 1674.09 | B2_BCC (x(Co) 0.77309) + LIQUID (x(Co) 0.81255) + FCC_A1 (x(Co) 0.84863) |
+| AlCo-98Dup-LB.tdb | 1674.09 | B2_BCC (x(Co) 0.77309) + LIQUID (x(Co) 0.81255) + FCC_A1 (x(Co) 0.84863) |
+| AlCo-98Dup-LB.tdb | 1456.31 | LIQUID (x(Co) 0.26007) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46817) |
+| AlCo-98Dup-LB.tdb | 1456.31 | LIQUID (x(Co) 0.26007) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46817) |
 | AlCo-98Dup-LB.tdb | 1456.26 | LIQUID (x(Co) 0.25996) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46827) |
 | AlCo-98Dup-LB.tdb | 1405.05 | LIQUID (x(Co) 0.20403) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
 | AlCo-98Dup-LB.tdb | 1405.05 | LIQUID (x(Co) 0.20394) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
@@ -298,13 +321,15 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlCo-98Dup-LB.tdb | 1245.65 | LIQUID (x(Co) 0.09896) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
 | AlCo-98Dup-LB.tdb | 1245.65 | LIQUID (x(Co) 0.09889) + AL9CO2 (x(Co) 0.18182) + AL13CO4 (x(Co) 0.23529) |
 | AlCo-98Dup-LB.tdb | 1104.9 | B2_BCC (x(Co) 0.6243) + FCC_A1 (x(Co) 0.91961) + FCC_A1#2 (x(Co) 0.94442) |
-| AlCo-98Dup-LB.tdb | 1104.9 | B2_BCC (x(Co) 0.6243) + FCC_A1 (x(Co) 0.91961) + FCC_A1#2 (x(Co) 0.94442) |
+| AlCo-98Dup-LB.tdb | 1101.64 | B2_BCC (x(Co) 0.60893) + FCC_A1 (x(Co) 0.91845) + FCC_A1#2 (x(Co) 0.94401) |
+| AlCo-98Dup-LB.tdb | 1101.64 | B2_BCC (x(Co) 0.60893) + FCC_A1 (x(Co) 0.91845) + FCC_A1#2 (x(Co) 0.94401) |
 | AlCo-98Dup-LB.tdb | 931.27 | FCC_A1 (x(Co) 1.900e-4) + LIQUID (x(Co) 0.00349) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-98Dup-LB.tdb | 931.27 | FCC_A1 (x(Co) 1.900e-4) + LIQUID (x(Co) 0.00345) + AL9CO2 (x(Co) 0.18182) |
 | AlCo-98Dup-LB.tdb | 583.72 | B2_BCC (x(Co) 0.50042) + FCC_A1 (x(Co) 0.98905) + HCP_A3 (x(Co) 1) |
 | AlCo-98Dup-LB.tdb | 583.72 | B2_BCC (x(Co) 0.50042) + FCC_A1 (x(Co) 0.98905) + HCP_A3 (x(Co) 1) |
-| AlCo-98Dup-LB.tdb | 583.72 | B2_BCC (x(Co) 0.50042) + FCC_A1 (x(Co) 0.98905) + HCP_A3 (x(Co) 1) |
-| AlCo-98Dup-LB.tdb | 583.72 | B2_BCC (x(Co) 0.50042) + FCC_A1 (x(Co) 0.98905) + HCP_A3 (x(Co) 1) |
+| AlCo-98Dup-LB.tdb | 570.15 | B2_BCC (x(Co) 0.50011) + FCC_A1 (x(Co) 0.98781) + HCP_A3 (x(Co) 1) |
+| AlCo-98Dup-LB.tdb | 570.15 | B2_BCC (x(Co) 0.50011) + FCC_A1 (x(Co) 0.98782) + HCP_A3 (x(Co) 1) |
+| AlCo-98Dup-LB.tdb | 570.15 | B2_BCC (x(Co) 0.50011) + FCC_A1 (x(Co) 0.98782) + HCP_A3 (x(Co) 1) |
 | AlCo-98Dup-orig.tdb | 1670.61 | B2_BCC (x(Co) 0.7561) + LIQUID (x(Co) 0.80763) + FCC_A1 (x(Co) 0.84455) |
 | AlCo-98Dup-orig.tdb | 1454.58 | LIQUID (x(Co) 0.2564) + AL5CO2_D811 (x(Co) 0.28571) + B2_BCC (x(Co) 0.46047) |
 | AlCo-98Dup-orig.tdb | 1405.05 | LIQUID (x(Co) 0.20403) + AL3CO (x(Co) 0.25) + AL5CO2_D811 (x(Co) 0.28571) |
@@ -386,33 +411,33 @@ Table: Enthalpies of formation, Al–Co system (27)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al5Co2 |  | -44.57 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 7; `ORC-KBZS4CVLYM` |  |
-| Al5Co2 |  | -44.38 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 5; `ORC-BFN3HD2JG3` |  |
-| Al5Co2 |  | -44.28 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 6; `ORC-GTSUOAVHF2` |  |
-| Al9Co2 |  | -31.64 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 9; `ORC-QOPOVFJV2W` |  |
-| Al9Co2 |  | -31.45 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 10; `ORC-BQ2ZYQNL4W` |  |
-| B2 |  | -59.65 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites NIST_ | Table 2, p. 2, row 15; `ORC-YJ6TZFXC5L` |  |
-| B2 |  | -59.26 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites OQMD_ | Table 2, p. 2, row 14; `ORC-R7DNOHOSCE` |  |
-| B2 |  | -58.49 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites AFLOW_ | Table 2, p. 2, row 17; `ORC-BDGWGGWCTI` |  |
-| B2 |  | -58.11 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 13; `ORC-5P3GSTYLQA` |  |
-| B2 |  | -54.44 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 16; `ORC-W4EF7XSID2` |  |
-| B2-β |  | -67.75 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 2; `ORC-TSCJCSZJ5R.c8a2e6` |  |
-| BCC_B2, AlCo |  | -58.46 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 4; `ORC-C22LGJ54LS` |  |
-| BCC_B2, AlCo |  | -58.37 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 1; `ORC-7DKG7DJ5DH` |  |
-| BCC_B2, AlCo |  | -58.18 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 3; `ORC-LGTALYPKD6` |  |
-| Co2Al5 |  | -48.65 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 11; `ORC-BHPIDLUKUO` |  |
-| Co2Al5 |  | -44.98 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites OQMD_ | Table 2, p. 2, row 9; `ORC-MSREM4JYEW` |  |
-| Co2Al5 |  | -44.59 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites AFLOW_ | Table 2, p. 2, row 12; `ORC-EGIIFUTDZK` |  |
-| Co2Al5 |  | -44.21 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 8; `ORC-HNVDMOJ7WV` |  |
-| Co2Al9 |  | -33.98 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites NIST_ | Table 2, p. 2, row 3; `ORC-3S4KBXMVUB` |  |
-| Co2Al9 |  | -32.04 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites OQMD_ | Table 2, p. 2, row 2; `ORC-KYMD7FX7G3` |  |
-| Co2Al9 |  | -31.47 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 1; `ORC-M6JJGFYDJP` |  |
-| Co2Al9 |  | -31.18 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 4; `ORC-ESTECYUS7G` |  |
-| L12-γ’ |  | -20.8 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 1; `ORC-KO4O6TOD2C.48eff7` |  |
-| L12-γ’ |  | -18.62 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 3; `ORC-VKJQHODF5T.6af9f4` |  |
-| o’-Al13Co4 |  | -39.46 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 8; `ORC-S3NLLRZNRV` |  |
-| γ' |  | -20.8 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 1; `ORC-KO4O6TOD2C.73cada` |  |
-| γ' |  | -18.62 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 3; `ORC-VKJQHODF5T.d051e4` |  |
+| Al5Co2 |  | -44.57 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 7; `ORC-KBZS4CVLYM.8c2ffa` |  |
+| Al5Co2 |  | -44.38 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 5; `ORC-BFN3HD2JG3.567310` |  |
+| Al5Co2 |  | -44.28 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 6; `ORC-GTSUOAVHF2.aecf05` |  |
+| Al9Co2 |  | -31.64 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 9; `ORC-QOPOVFJV2W.f5b9fb` |  |
+| Al9Co2 |  | -31.45 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 10; `ORC-BQ2ZYQNL4W.dee7a5` |  |
+| B2 |  | -59.65 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites NIST_ | Table 2, p. 2, row 15; `ORC-YJ6TZFXC5L.67aea4` |  |
+| B2 |  | -59.26 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites OQMD_ | Table 2, p. 2, row 14; `ORC-R7DNOHOSCE.0cfbe7` |  |
+| B2 |  | -58.49 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites AFLOW_ | Table 2, p. 2, row 17; `ORC-BDGWGGWCTI.1c1fe8` |  |
+| B2 |  | -58.11 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 13; `ORC-5P3GSTYLQA.b21ef5` |  |
+| B2 |  | -54.44 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 16; `ORC-W4EF7XSID2.6b8787` |  |
+| B2-β |  | -67.75 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 2; `ORC-TSCJCSZJ5R.388de8` |  |
+| BCC_B2, AlCo |  | -58.46 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 4; `ORC-C22LGJ54LS.3d9907` |  |
+| BCC_B2, AlCo |  | -58.37 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 1; `ORC-7DKG7DJ5DH.b58340` |  |
+| BCC_B2, AlCo |  | -58.18 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 3; `ORC-LGTALYPKD6.91e8c0` |  |
+| Co2Al5 |  | -48.65 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 11; `ORC-BHPIDLUKUO.7203c5` |  |
+| Co2Al5 |  | -44.98 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites OQMD_ | Table 2, p. 2, row 9; `ORC-MSREM4JYEW.d310bc` |  |
+| Co2Al5 |  | -44.59 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites AFLOW_ | Table 2, p. 2, row 12; `ORC-EGIIFUTDZK.4c66e2` |  |
+| Co2Al5 |  | -44.21 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 8; `ORC-HNVDMOJ7WV.3b0d06` |  |
+| Co2Al9 |  | -33.98 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites NIST_ | Table 2, p. 2, row 3; `ORC-3S4KBXMVUB.7b1d19` |  |
+| Co2Al9 |  | -32.04 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites OQMD_ | Table 2, p. 2, row 2; `ORC-KYMD7FX7G3.f7d8f7` |  |
+| Co2Al9 |  | -31.47 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 1; `ORC-M6JJGFYDJP.4f8266` |  |
+| Co2Al9 |  | -31.18 kJ/mol-atom |  | DFT |  |  | [3] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 4; `ORC-ESTECYUS7G.985b95` |  |
+| L12-γ’ |  | -20.8 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 1; `ORC-KO4O6TOD2C.8bb3ac` |  |
+| L12-γ’ |  | -18.62 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 3; `ORC-VKJQHODF5T.15bf02` |  |
+| o’-Al13Co4 |  | -39.46 kJ/mol-atom | 0 | DFT |  |  | [2] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 8; `ORC-S3NLLRZNRV.5a46dd` |  |
+| γ' |  | -20.8 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 1; `ORC-KO4O6TOD2C.9e808c` |  |
+| γ' |  | -18.62 kJ/mol-atom | 0 | DFT |  |  | [4] Liu 2016 | Table 7, p. 41, row 3; `ORC-VKJQHODF5T.5c032c` |  |
 
 ## Other properties
 
@@ -466,20 +491,20 @@ Table: Mixing / partial, Al–Co system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | -21.69 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Co 0.5_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 2; `ORC-4GEM5JXZRL` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -8.71 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Co 0.25_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 1; `ORC-67RITL3LR6` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -8.99 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Co 0.25_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 1; `ORC-E6DMZWDIKX` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -18.42 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Co 0.75_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 3; `ORC-S64HIAEBDF` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -21.58 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 2; `ORC-TSCJCSZJ5R.aae49e` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -18.57 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Co 0.75_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 3; `ORC-YLKF46ZAQF` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -67.75 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 8, p. 42, row 4; `ORC-ACXPBGUOKW` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -67.75 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Co 0.5_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 26; `ORC-E7AOQYLW7C` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -67.75 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016 | Table 8, p. 42, row 13; `ORC-MIQXBA63Y6` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -18 kJ/mol-atom | 0 | γ; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016 | Table 7, p. 41, row 2; `ORC-ETBNSP746Y` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -9.28 kJ/mol-atom | 0 | γ; _alloy: Al 0.75, Co 0.25_ | DFT | [4] Liu 2016 | Table 7, p. 41, row 1; `ORC-KO4O6TOD2C.cb06e3` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -13.54 kJ/mol-atom | 0 | γ; _alloy: Al 0.25, Co 0.75_ | DFT | [4] Liu 2016 | Table 7, p. 41, row 3; `ORC-VKJQHODF5T.d1c4e1` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -20.8 kJ/mol-atom | 0 | γ’; _alloy: Al 0.75, Co 0.25_ | DFT | [4] Liu 2016 | Table 9, p. 43, row 4; `ORC-3VAP5U3PYE` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -18.62 kJ/mol-atom | 0 | γ’; _alloy: Al 0.25, Co 0.75_ | DFT | [4] Liu 2016 | Table 9, p. 43, row 10; `ORC-4EGJ77QJYM` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -21.69 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Co 0.5_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 2; `ORC-4GEM5JXZRL.5ffc76` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -8.71 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Co 0.25_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 1; `ORC-67RITL3LR6.ee949d` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -8.99 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Co 0.25_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 1; `ORC-E6DMZWDIKX.6407d8` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -18.42 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Co 0.75_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 3; `ORC-S64HIAEBDF.65e058` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -21.58 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 2; `ORC-TSCJCSZJ5R.aaa2a8` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -18.57 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Co 0.75_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 3; `ORC-YLKF46ZAQF.c4806e` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -67.75 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016; _cites Al11Cr2_ | Table 8, p. 42, row 4; `ORC-ACXPBGUOKW.e5dbc1` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -67.75 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Co 0.5_ | DFT | [5] Liu 2015 | Table 4, p. 13, row 26; `ORC-E7AOQYLW7C.bdaa87` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -67.75 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016 | Table 8, p. 42, row 13; `ORC-MIQXBA63Y6.6ce9cd` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -18 kJ/mol-atom | 0 | γ; _alloy: Al 0.5, Co 0.5_ | DFT | [4] Liu 2016 | Table 7, p. 41, row 2; `ORC-ETBNSP746Y.03147a` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -9.28 kJ/mol-atom | 0 | γ; _alloy: Al 0.75, Co 0.25_ | DFT | [4] Liu 2016 | Table 7, p. 41, row 1; `ORC-KO4O6TOD2C.6692b6` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -13.54 kJ/mol-atom | 0 | γ; _alloy: Al 0.25, Co 0.75_ | DFT | [4] Liu 2016 | Table 7, p. 41, row 3; `ORC-VKJQHODF5T.f90df8` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -20.8 kJ/mol-atom | 0 | γ’; _alloy: Al 0.75, Co 0.25_ | DFT | [4] Liu 2016 | Table 9, p. 43, row 4; `ORC-3VAP5U3PYE.4496cf` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -18.62 kJ/mol-atom | 0 | γ’; _alloy: Al 0.25, Co 0.75_ | DFT | [4] Liu 2016 | Table 9, p. 43, row 10; `ORC-4EGJ77QJYM.60d6e0` |  |
 
 ### Crystal structure (5)
 
@@ -487,11 +512,11 @@ Table: Crystal structure, Al–Co system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Molar volume; _printed: V0_ | 12.932 Å3/atom |  | γ'-L12 Al3Co; _alloy: Co 0.25_ | model | [4] Liu 2016; _cites ref. 86_ | Table 2, p. 36, row 17; `ORC-WLOBEFFZOI` |  |
-| Molar volume; _printed: V0_ | 10.857 Å3/atom |  | γ'-L12 Co3Al; _alloy: Co 0.75_ | model | [4] Liu 2016; _cites ref. 86_ | Table 2, p. 36, row 19; `ORC-NPSSATCCVZ` |  |
-| Molar volume; _printed: V0_ | 11.615 Å3/atom | 298.15 | B2 CoAl; _alloy: Co 0.5_ | DFT | [4] Liu 2016 | Table 2, p. 36, row 1; `ORC-JUI6YZIOZP` |  |
-| Molar volume; _printed: V0_ | 13.663 Å3/atom | 298.15 | γ'-L12 Al3Co; _alloy: Co 0.25_ | DFT | [4] Liu 2016 | Table 2, p. 36, row 16; `ORC-3AGNCDWUEM` |  |
-| Molar volume; _printed: V0_ | 11.472 Å3/atom | 298.15 | γ'-L12 Co3Al; _alloy: Co 0.75_ | DFT | [4] Liu 2016 | Table 2, p. 36, row 18; `ORC-Z2NZPQJJKG` |  |
+| Molar volume; _printed: V0_ | 12.932 Å3/atom |  | γ'-L12 Al3Co; _alloy: Co 0.25_ | model | [4] Liu 2016; _cites ref. 86_ | Table 2, p. 36, row 17; `ORC-WLOBEFFZOI.0205c9` |  |
+| Molar volume; _printed: V0_ | 10.857 Å3/atom |  | γ'-L12 Co3Al; _alloy: Co 0.75_ | model | [4] Liu 2016; _cites ref. 86_ | Table 2, p. 36, row 19; `ORC-NPSSATCCVZ.5880bd` |  |
+| Molar volume; _printed: V0_ | 11.615 Å3/atom | 298.15 | B2 CoAl; _alloy: Co 0.5_ | DFT | [4] Liu 2016 | Table 2, p. 36, row 1; `ORC-JUI6YZIOZP.716a32` |  |
+| Molar volume; _printed: V0_ | 13.663 Å3/atom | 298.15 | γ'-L12 Al3Co; _alloy: Co 0.25_ | DFT | [4] Liu 2016 | Table 2, p. 36, row 16; `ORC-3AGNCDWUEM.5506e4` |  |
+| Molar volume; _printed: V0_ | 11.472 Å3/atom | 298.15 | γ'-L12 Co3Al; _alloy: Co 0.75_ | DFT | [4] Liu 2016 | Table 2, p. 36, row 18; `ORC-Z2NZPQJJKG.b10216` |  |
 
 ## Sources
 
@@ -505,10 +530,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -518,42 +543,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

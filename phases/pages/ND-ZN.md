@@ -44,35 +44,35 @@ _tdb: _tdb:NdZn-08Li.tdb:BCC_A2, tdb:NdZn-08Qi.tdb:BCC_A2, tdb:NdZn-09Liu.tdb:BC
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): BCC_A2, type code %B, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): BCC_A2, type code %B, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : ND ZN : VA% : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): BCC_A2, type code %B, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): BCC_A2, type code %B, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : ND ZN : VA : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): BCC_A2, type code %B, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): BCC_A2, type code %B, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : ND ZN : VA : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): A2_BCC, type code %B, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): A2_BCC, type code %B, sha256 `bde1185454f2d062…`
 
 ~~~~text
 44: PHASE A2_BCC %B 2 1 3 !
 45: CONST A2_BCC : ND ZN : VA% : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): BCC_A2, type code %B, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): BCC_A2, type code %B, sha256 `bde1185454f2d062…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
@@ -111,7 +111,7 @@ _tdb: _tdb:NdZn-11Qi.tdb:B2_BCC
 
 ### TDB models of B2_BCC (1): PHASE and CONSTITUENT statements as written
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): B2_BCC, type code %BO, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): B2_BCC, type code %BO, sha256 `bde1185454f2d062…`
 
 ~~~~text
 49: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -140,28 +140,28 @@ _tdb: _tdb:NdZn-08Li.tdb:DHCP, tdb:NdZn-08Qi.tdb:DHCP, tdb:NdZn-09Liu.tdb:DHCP, 
 
 ### TDB models of DHCP (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): DHCP, type code %A, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): DHCP, type code %A, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 44: PHASE DHCP %A 2 1 0.5 !
 45: CONST DHCP : ND : VA% : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): DHCP, type code %A, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): DHCP, type code %A, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 45: PHASE DHCP %A 2 1 0.5 !
 46: CONST DHCP : ND : VA : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): DHCP, type code %A, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): DHCP, type code %A, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 46: PHASE DHCP %A 2 1 0.5 !
 47: CONST DHCP : ND% ZN : VA : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): DHCP, type code %A, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): DHCP, type code %A, sha256 `bde1185454f2d062…`
 
 ~~~~text
 59: PHASE DHCP %A 2 1 0.5 !
@@ -197,28 +197,28 @@ _tdb: _tdb:NdZn-08Li.tdb:FCC_A1, tdb:NdZn-08Qi.tdb:FCC_A1, tdb:NdZn-09Liu.tdb:FC
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): FCC_A1, type code %A, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): FCC_A1, type code %A, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : ND ZN : VA% : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): FCC_A1, type code %A, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): FCC_A1, type code %A, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : ND ZN : VA : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): FCC_A1, type code %A, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): FCC_A1, type code %A, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : ND ZN : VA : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): FCC_A1, type code %A, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): FCC_A1, type code %A, sha256 `bde1185454f2d062…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
@@ -251,28 +251,28 @@ _tdb: _tdb:NdZn-08Li.tdb:HCP_A3, tdb:NdZn-08Qi.tdb:HCP_A3, tdb:NdZn-09Liu.tdb:HC
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): HCP_A3, type code %A, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): HCP_A3, type code %A, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : ND ZN : VA% : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): HCP_A3, type code %A, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): HCP_A3, type code %A, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : ND ZN : VA : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): HCP_A3, type code %A, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): HCP_A3, type code %A, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : ND ZN : VA : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): HCP_A3, type code %A, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): HCP_A3, type code %A, sha256 `bde1185454f2d062…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
@@ -307,28 +307,28 @@ _tdb: _tdb:NdZn-08Li.tdb:LIQUID, tdb:NdZn-08Qi.tdb:LIQUID, tdb:NdZn-09Liu.tdb:LI
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): LIQUID, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): LIQUID, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : ND ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): LIQUID, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): LIQUID, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : ND ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): LIQUID, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): LIQUID, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : ND ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): LIQUID, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): LIQUID, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
@@ -368,28 +368,28 @@ _tdb: _tdb:NdZn-08Li.tdb:ND13ZN58, tdb:NdZn-08Qi.tdb:ND13ZN58, tdb:NdZn-09Liu.td
 
 ### TDB models of ND13ZN58 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): ND13ZN58, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): ND13ZN58, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 69: PHASE ND13ZN58 % 2 13 58 !
 70: CONST ND13ZN58 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): ND13ZN58, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): ND13ZN58, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 70: PHASE ND13ZN58 % 2 13 58 !
 71: CONST ND13ZN58 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): ND13ZN58, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): ND13ZN58, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 71: PHASE ND13ZN58 % 2 13 58 !
 72: CONST ND13ZN58 : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): ND13ZN58, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): ND13ZN58, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 79: PHASE ND13ZN58 % 2 13 58 !
@@ -437,28 +437,28 @@ _tdb: _tdb:NdZn-08Li.tdb:ND2ZN17, tdb:NdZn-08Qi.tdb:ND2ZN17, tdb:NdZn-09Liu.tdb:
 
 ### TDB models of ND2ZN17 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): ND2ZN17, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): ND2ZN17, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 80: PHASE ND2ZN17 % 2 2 17 !
 81: CONST ND2ZN17 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): ND2ZN17, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): ND2ZN17, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 81: PHASE ND2ZN17 % 2 2 17 !
 82: CONST ND2ZN17 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): ND2ZN17, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): ND2ZN17, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 82: PHASE ND2ZN17 % 2 2 17 !
 83: CONST ND2ZN17 : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): ND2ZN17, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): ND2ZN17, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 90: PHASE ND2ZN17 % 2 2 17 !
@@ -500,28 +500,28 @@ _tdb: _tdb:NdZn-08Li.tdb:ND3ZN11, tdb:NdZn-08Qi.tdb:ND3ZN11, tdb:NdZn-09Liu.tdb:
 
 ### TDB models of ND3ZN11 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): ND3ZN11, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): ND3ZN11, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 64: PHASE ND3ZN11 % 2 3 11 !
 65: CONST ND3ZN11 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): ND3ZN11, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): ND3ZN11, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 65: PHASE ND3ZN11 % 2 3 11 !
 66: CONST ND3ZN11 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): ND3ZN11, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): ND3ZN11, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 66: PHASE ND3ZN11 % 2 3 11 !
 67: CONST ND3ZN11 : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): ND3ZN11, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): ND3ZN11, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 74: PHASE ND3ZN11 % 2 3 11 !
@@ -563,28 +563,28 @@ _tdb: _tdb:NdZn-08Li.tdb:ND3ZN22, tdb:NdZn-08Qi.tdb:ND3ZN22, tdb:NdZn-09Liu.tdb:
 
 ### TDB models of ND3ZN22 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): ND3ZN22, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): ND3ZN22, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 74: PHASE ND3ZN22 % 2 3 22 !
 75: CONST ND3ZN22 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): ND3ZN22, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): ND3ZN22, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 75: PHASE ND3ZN22 % 2 3 22 !
 76: CONST ND3ZN22 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): ND3ZN22, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): ND3ZN22, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 76: PHASE ND3ZN22 % 2 3 22 !
 77: CONST ND3ZN22 : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): ND3ZN22, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): ND3ZN22, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 84: PHASE ND3ZN22 % 2 3 22 !
@@ -627,21 +627,21 @@ _tdb: _tdb:NdZn-08Li.tdb:NDZN_B2, tdb:NdZn-08Qi.tdb:NDZN_B2, tdb:NdZn-09Liu.tdb:
 
 ### TDB models of NDZN_B2 (3): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): NDZN_B2, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): NDZN_B2, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 49: PHASE NDZN_B2 % 2 1 1 !
 50: CONST NDZN_B2 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): NDZN_B2, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): NDZN_B2, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 50: PHASE NDZN_B2 % 2 1 1 !
 51: CONST NDZN_B2 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): NDZN_B2, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): NDZN_B2, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 51: PHASE NDZN_B2 % 2 1 1 !
@@ -679,14 +679,14 @@ _tdb: _tdb:NdZn-08Li.tdb:NDZN11, tdb:NdZn-09Liu.tdb:NDZN11
 
 ### TDB models of NDZN11 (2): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): NDZN11, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): NDZN11, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 86: PHASE NDZN11 % 2 1 11 !
 87: CONST NDZN11 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): NDZN11, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): NDZN11, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 88: PHASE NDZN11 % 2 1 11 !
@@ -722,14 +722,14 @@ _tdb: _tdb:NdZn-08Qi.tdb:NDZN11_HT, tdb:NdZn-11Qi.tdb:NDZN11_HT
 
 ### TDB models of NDZN11_HT (2): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): NDZN11_HT, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): NDZN11_HT, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 91: PHASE NDZN11_HT % 2 1 11 !
 92: CONST NDZN11_HT : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): NDZN11_HT, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): NDZN11_HT, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 100: PHASE NDZN11_HT % 2 1 11 !
@@ -765,14 +765,14 @@ _tdb: _tdb:NdZn-08Qi.tdb:NDZN11_LT, tdb:NdZn-11Qi.tdb:NDZN11_LT
 
 ### TDB models of NDZN11_LT (2): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): NDZN11_LT, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): NDZN11_LT, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 86: PHASE NDZN11_LT % 2 1 11 !
 87: CONST NDZN11_LT : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): NDZN11_LT, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): NDZN11_LT, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 95: PHASE NDZN11_LT % 2 1 11 !
@@ -806,28 +806,28 @@ _tdb: _tdb:NdZn-08Li.tdb:NDZN2, tdb:NdZn-08Qi.tdb:NDZN2, tdb:NdZn-09Liu.tdb:NDZN
 
 ### TDB models of NDZN2 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): NDZN2, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): NDZN2, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 54: PHASE NDZN2 % 2 1 2 !
 55: CONST NDZN2 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): NDZN2, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): NDZN2, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 55: PHASE NDZN2 % 2 1 2 !
 56: CONST NDZN2 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): NDZN2, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): NDZN2, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 56: PHASE NDZN2 % 2 1 2 !
 57: CONST NDZN2 : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): NDZN2, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): NDZN2, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 64: PHASE NDZN2 % 2 1 2 !
@@ -869,28 +869,28 @@ _tdb: _tdb:NdZn-08Li.tdb:NDZN3, tdb:NdZn-08Qi.tdb:NDZN3, tdb:NdZn-09Liu.tdb:NDZN
 
 ### TDB models of NDZN3 (4): PHASE and CONSTITUENT statements as written
 
-[NdZn-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Li.tdb): NDZN3, type code %, sha256 `444f5672a4f277d1…`
+[NdZn-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Li.tdb): NDZN3, type code %, sha256 `444f5672a4f277d1…`
 
 ~~~~text
 59: PHASE NDZN3 % 2 1 3 !
 60: CONST NDZN3 : ND : ZN : !
 ~~~~
 
-[NdZn-08Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-08Qi.tdb): NDZN3, type code %, sha256 `fb8224b25f93f743…`
+[NdZn-08Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-08Qi.tdb): NDZN3, type code %, sha256 `fb8224b25f93f743…`
 
 ~~~~text
 60: PHASE NDZN3 % 2 1 3 !
 61: CONST NDZN3 : ND : ZN : !
 ~~~~
 
-[NdZn-09Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-09Liu.tdb): NDZN3, type code %, sha256 `76c7a1a6d99b7296…`
+[NdZn-09Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-09Liu.tdb): NDZN3, type code %, sha256 `76c7a1a6d99b7296…`
 
 ~~~~text
 61: PHASE NDZN3 % 2 1 3 !
 62: CONST NDZN3 : ND : ZN : !
 ~~~~
 
-[NdZn-11Qi.tdb](https://orchid-project.org/data/databases/sgte-binary/NdZn-11Qi.tdb): NDZN3, type code %, sha256 `bde1185454f2d062…`
+[NdZn-11Qi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NdZn-11Qi.tdb): NDZN3, type code %, sha256 `bde1185454f2d062…`
 
 ~~~~text
 69: PHASE NDZN3 % 2 1 3 !
@@ -916,8 +916,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -927,22 +927,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -14,12 +14,12 @@ Table: Enthalpy of formation of HfC reported in the literature (6)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -262.7 kJ/mol (basis unstated) | HfC | 298.15 | experimental | Langmuir method | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites Coffman 1963_ | Table 3, p. 3, row 1; `ORC-HKOEZXIF3S` |  |
+| -262.7 kJ/mol (basis unstated) | HfC | 298.15 | experimental | Langmuir method | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites Coffman 1963_ | Table 3, p. 3, row 1; `ORC-HKOEZXIF3S.1bc6db` |  |
 | -231.1 kJ/mol (basis unstated) ± 2.1 | HfC1.00 | 298.15 | experimental | Combustion calorimetry | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites Zehlankin 1964_ | Table 3, p. 3, row 4; `ORC-ETLPIOEYDC.f02cd6` |  |
 | -210.5 kJ/mol (basis unstated) ± 20.9 | HfC | 298.15 | experimental | Langmuir method | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites Fesenko 1966_ | Table 3, p. 3, row 5; `ORC-RMCGK62JBP` |  |
-| -209.4 kJ/mol (basis unstated) | HfC1.0 | 298.15 | experimental | Combustion calorimetry of Hf oxycarbides | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites ref. 77Kor_ | Table 3, p. 3, row 6; `ORC-4EMGIZRDJ4.f2aab5` |  |
-| -209.4 kJ/mol (basis unstated) | HfC | 298.15 | experimental |  | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites ref. 77Kor_ | p. 7; `ORC-RSG35SBR5A` | “Thus, the value Ae/-/(HfC, 298 K) = -209.4 kJ/mol from \[77Kor\] was selected in the present assessment, which was also confirmed by the calculation of the phase relations in the ternary Hf-B-C system \[97Bit\].” |
-| -209.4 kJ/mol (basis unstated) | HfC | 298.15 | model |  | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997 | Table 3, p. 3, row 9; `ORC-NMJERRALKA` |  |
+| -209.4 kJ/mol (basis unstated) | HfC1.0 | 298.15 | experimental | Combustion calorimetry of Hf oxycarbides | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites ref. 77Kor_ | Table 3, p. 3, row 6; `ORC-4EMGIZRDJ4.eead21` |  |
+| -209.4 kJ/mol (basis unstated) | HfC | 298.15 | experimental |  | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997; _cites ref. 77Kor_ | p. 7; `ORC-RSG35SBR5A.0245dd` | “Thus, the value Ae/-/(HfC, 298 K) = -209.4 kJ/mol from \[77Kor\] was selected in the present assessment, which was also confirmed by the calculation of the phase relations in the ternary Hf-B-C system \[97Bit\].” |
+| -209.4 kJ/mol (basis unstated) | HfC | 298.15 | model |  | [C–Hf](https://data.orchid-project.org/systems/C-HF.html) | [1] Bittermann 1997 | Table 3, p. 3, row 9; `ORC-NMJERRALKA.db811d` |  |
 
 ### Uncertainty budget
 
@@ -42,9 +42,9 @@ Table: Uncertainty budget of the literature values of HfC
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -54,33 +54,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -14,16 +14,16 @@ Table: Enthalpy of formation of NiSi reported in the literature (10)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -43.1 kJ/mol-atom | NiSi | 298.15 | experimental |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [1] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 12; `ORC-23VAE3URZS.63e02f` |  |
-| -43.1 kJ/mol-atom | NiSi | 298.15 | experimental |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.50f636` |  |
-| -42.4 kJ/mol-atom | NiSi | 298.15 | experimental |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003; _cites Topor 1986_ | Table 4, p. 7, row 2; `ORC-Z2VICYTCCX` |  |
-| -41.9 kJ/mol-atom | NiSi |  | model | CALPHAD assessment | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.388d19` |  |
-| -40.169 kJ/mol-atom | NiSi–L10 | 0 | model | CALPHAD | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [3] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 1, p. 4, row 13; `ORC-5PAGD6Z62N` |  |
-| -38.7 kJ/mol-atom | NiSi |  | model |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.4115b8` |  |
-| -27.981 kJ/mol-atom | NiSi–L10 | 0 | model | FP | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [3] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 2, p. 4, row 12; `ORC-6TJWCGXADM` |  |
-| -25.99 kJ/mol-atom | NiSi(B2) | 0 | DFT | Ab initio | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [4] Tokunaga 2004 | Table 2, p. 3, row 1; `ORC-KCUQRF4EAO.96a041` |  |
-| -38.7 kJ/mol-atom | NiSi | 298.15 | unspecified |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [1] Lindholm 1996 | Table I, p. 2, row 13; `ORC-UF2P5FN4CJ.1c98ed` |  |
-| -28.028 kJ/mol-atom | NiSi–L10 | 0 | unspecified | FP | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [3] Yuan 2012 | Table 2, p. 4, row 11; `ORC-I6X23ADHXM` |  |
+| -43.1 kJ/mol-atom | NiSi | 298.15 | experimental |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [1] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 12; `ORC-23VAE3URZS.cb8739` |  |
+| -43.1 kJ/mol-atom | NiSi | 298.15 | experimental |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.6dd509` |  |
+| -42.4 kJ/mol-atom | NiSi | 298.15 | experimental |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003; _cites Topor 1986_ | Table 4, p. 7, row 2; `ORC-Z2VICYTCCX.d059fd` |  |
+| -41.9 kJ/mol-atom | NiSi |  | model | CALPHAD assessment | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.3951eb` |  |
+| -40.169 kJ/mol-atom | NiSi–L10 | 0 | model | CALPHAD | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [3] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 1, p. 4, row 13; `ORC-5PAGD6Z62N.3bb6d4` |  |
+| -38.7 kJ/mol-atom | NiSi |  | model |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [2] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.f81a53` |  |
+| -27.981 kJ/mol-atom | NiSi–L10 | 0 | model | FP | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [3] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 2, p. 4, row 12; `ORC-6TJWCGXADM.52b672` |  |
+| -25.99 kJ/mol-atom | NiSi(B2) | 0 | DFT | Ab initio | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [4] Tokunaga 2004 | Table 2, p. 3, row 1; `ORC-KCUQRF4EAO.9120a6` |  |
+| -38.7 kJ/mol-atom | NiSi | 298.15 | unspecified |  | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [1] Lindholm 1996 | Table I, p. 2, row 13; `ORC-UF2P5FN4CJ.7f9e52` |  |
+| -28.028 kJ/mol-atom | NiSi–L10 | 0 | unspecified | FP | [Ni–Si](https://data.orchid-project.org/systems/NI-SI.html) | [3] Yuan 2012 | Table 2, p. 4, row 11; `ORC-I6X23ADHXM.c425b3` |  |
 
 ### Uncertainty budget
 
@@ -66,9 +66,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -78,33 +78,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -326,88 +326,88 @@ Table: Enthalpies of formation, Nb–Si system (83)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -53.7 kJ/mol-atom ± 1.6 | 273.15 | experimental | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 4, row 10; `ORC-MDJMCVRYSE.1f557a` |  |
-| (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -51.2033 kJ/mol-atom | 273.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009 | Table 3, p. 4, row 7; `ORC-M5MZBNJBK5` |  |
-| (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 273.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009; _cites Barin 1977_ | Table 3, p. 4, row 8; `ORC-AMMWQUBKMU` |  |
-| (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 273.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009; _cites Chart 1973_ | Table 3, p. 4, row 9; `ORC-PXRD4KUPTR` |  |
-| Nb3Si |  | -37.3 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 11; `ORC-H4A2C3P26Y` |  |
-| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -35.85 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 4; `ORC-6ICZLOG2AB` |  |
-| Nb3Si |  | -34.73 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 15; `ORC-KOBBW4DSPM` |  |
-| Nb3Si |  | -33.75 per mol-atom | 298.15 | model |  |  | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 22; `ORC-KWVLTCABHF` |  |
-| Nb3Si |  | -33.357 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 12; `ORC-JWSBVNHBNK` |  |
-| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -33.163 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 3, p. 6, row 1; `ORC-T2Z475FDRC` |  |
-| Nb3Si |  | -32 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 16; `ORC-HWQNBEHH2K` |  |
-| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -30.301 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 3, p. 6, row 2; `ORC-HIXXLBV3DH` |  |
-| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -29.6425 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004 | Table 3, p. 6, row 5; `ORC-LNB6D3ORYX` |  |
-| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -28.175 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [4] Liang 1999; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 2, p. 4, row 9; `ORC-527UGG2XQ5` |  |
-| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -28.175 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 3, p. 6, row 3; `ORC-K7KBPE7NTQ` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.792 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 3, p. 6, row 6; `ORC-N7NYRFHQSW` |  |
+| (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -51.2033 kJ/mol-atom | 273.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009 | Table 3, p. 4, row 7; `ORC-M5MZBNJBK5.3c971a` |  |
+| (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 273.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009; _cites Barin 1977_ | Table 3, p. 4, row 8; `ORC-AMMWQUBKMU.2773e3` |  |
+| (NbSi2) | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 273.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [5] Geng 2009; _cites Chart 1973_ | Table 3, p. 4, row 9; `ORC-PXRD4KUPTR.7fbc40` |  |
+| Nb3Si |  | -37.3 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 11; `ORC-H4A2C3P26Y.9f8a89` |  |
+| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -35.85 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 4; `ORC-6ICZLOG2AB.53768e` |  |
+| Nb3Si |  | -34.73 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 15; `ORC-KOBBW4DSPM.589839` |  |
+| Nb3Si |  | -33.75 per mol-atom | 298.15 | model |  |  | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 22; `ORC-KWVLTCABHF.09fb0b` |  |
+| Nb3Si |  | -33.357 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 12; `ORC-JWSBVNHBNK.37402b` |  |
+| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -33.163 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 3, p. 6, row 1; `ORC-T2Z475FDRC.80c3a4` |  |
+| Nb3Si |  | -32 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 16; `ORC-HWQNBEHH2K.e1f724` |  |
+| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -30.301 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 3, p. 6, row 2; `ORC-HIXXLBV3DH.af7acc` |  |
+| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -29.6425 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004 | Table 3, p. 6, row 5; `ORC-LNB6D3ORYX.65556d` |  |
+| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -28.175 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [4] Liang 1999; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 2, p. 4, row 9; `ORC-527UGG2XQ5.bf43a4` |  |
+| Nb3Si | [Nb3Si](https://data.orchid-project.org/compounds/Nb3Si.html) | -28.175 kJ/mol-atom | 298.15 | model | -40.615 (mp-aaaabakm) | -42.633 (oqmd-2033) | [1] Shao 2004; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 3, p. 6, row 3; `ORC-K7KBPE7NTQ.e84cf7` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.792 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 3, p. 6, row 6; `ORC-N7NYRFHQSW.c31113` |  |
 | Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.6 kJ/mol-atom ± 2.4 | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 6, row 9; `ORC-H2QQ35B76K.0b3ce5` |  |
-| Nb5Si3 |  | -63.001 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 4; `ORC-EWMB3SRKGY` |  |
-| Nb5Si3 |  | -62.658 per mol-atom | 298.15 | model |  |  | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 23; `ORC-AVHJT2KBYW` |  |
-| Nb5Si3 |  | -61.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 3; `ORC-MA72BGHW5F` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -61 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Chart 1973_ | Table 3, p. 6, row 11; `ORC-FOQWOPIIZJ` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.887 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004 | Table 3, p. 6, row 13; `ORC-JVOY3NZOF2` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.887 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 12; `ORC-S5CPI5JI2P` |  |
-| Nb5Si3 |  | -58.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 7; `ORC-UQIISK46K5` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -57 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Barin 2004_ | Table 3, p. 6, row 10; `ORC-WV5DN42ZZ4` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -52 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 3, p. 6, row 7; `ORC-QSJXR2PWWX` |  |
-| Nb5Si3 |  | -50.636 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 8; `ORC-PXGGLNZ3SN` |  |
-| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -47.69 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 3, p. 6, row 8; `ORC-XH56NHZPX5` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -90.7 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 7, p. 8, row 3; `ORC-M6YI3ZG6ZU.664291` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -59.37 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 2, p. 4, row 7; `ORC-3LN3PBDH7S` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -59.37 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 3, p. 6, row 19; `ORC-OONHAKUF7E` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 20; `ORC-7BGJPC6UD2` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [7] Fernandes 2002 | Table 3, p. 6, row 7; `ORC-OBSCZ5RGJF` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 8; `ORC-OR7P6CYI7R.950143` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Shao 2004_ [doi](https://doi.org/10.1016/j.intermet.2004.03.011) | Table 7, p. 8, row 10; `ORC-T5APMLGDOY.762f19` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004 | Table 3, p. 6, row 21; `ORC-VHPXKX5UDO` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.5 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 7; `ORC-6A2WC4LPZP.1799de` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.5 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 7, p. 8, row 9; `ORC-TSPGIBJDSC.6da2bb` |  |
-| NbSi2 |  | -55.483 per mol-atom | 298.15 | model |  |  | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 24; `ORC-5L2QGISI2N` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.467 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 3, p. 6, row 17; `ORC-JRQ5HR4OLC` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.4667 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [7] Fernandes 2002 | Table 3, p. 6, row 6; `ORC-KCTLOGHEMW` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -53.7 kJ/mol-atom | 298.15 | experimental | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [7] Fernandes 2002; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 6, row 8; `ORC-25YMX5AZDL` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -53.7 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 7, p. 8, row 5; `ORC-AO642VMZO5.7b85c3` |  |
+| Nb5Si3 |  | -63.001 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 4; `ORC-EWMB3SRKGY.1f1ebf` |  |
+| Nb5Si3 |  | -62.658 per mol-atom | 298.15 | model |  |  | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 23; `ORC-AVHJT2KBYW.98cfbc` |  |
+| Nb5Si3 |  | -61.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 3; `ORC-MA72BGHW5F.395eed` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -61 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Chart 1973_ | Table 3, p. 6, row 11; `ORC-FOQWOPIIZJ.f44369` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.887 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004 | Table 3, p. 6, row 13; `ORC-JVOY3NZOF2.60d738` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.887 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 12; `ORC-S5CPI5JI2P.c5deb2` |  |
+| Nb5Si3 |  | -58.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 7; `ORC-UQIISK46K5.35448d` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -57 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Barin 2004_ | Table 3, p. 6, row 10; `ORC-WV5DN42ZZ4.9e571b` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -52 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 3, p. 6, row 7; `ORC-QSJXR2PWWX.55a116` |  |
+| Nb5Si3 |  | -50.636 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 8; `ORC-PXGGLNZ3SN.dc0219` |  |
+| Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -47.69 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [1] Shao 2004; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 3, p. 6, row 8; `ORC-XH56NHZPX5.d18543` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -90.7 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 7, p. 8, row 3; `ORC-M6YI3ZG6ZU.9f8dfb` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -59.37 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 2, p. 4, row 7; `ORC-3LN3PBDH7S.971a8f` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -59.37 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 3, p. 6, row 19; `ORC-OONHAKUF7E.a16572` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 20; `ORC-7BGJPC6UD2.6e828f` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [7] Fernandes 2002 | Table 3, p. 6, row 7; `ORC-OBSCZ5RGJF.d6780b` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 8; `ORC-OR7P6CYI7R.73349a` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Shao 2004_ [doi](https://doi.org/10.1016/j.intermet.2004.03.011) | Table 7, p. 8, row 10; `ORC-T5APMLGDOY.fc43c0` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -56 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004 | Table 3, p. 6, row 21; `ORC-VHPXKX5UDO.023016` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.5 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 7; `ORC-6A2WC4LPZP.bc5e2b` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.5 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 7, p. 8, row 9; `ORC-TSPGIBJDSC.8ad4c8` |  |
+| NbSi2 |  | -55.483 per mol-atom | 298.15 | model |  |  | [1] Shao 2004; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 6, row 24; `ORC-5L2QGISI2N.4c08d6` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.467 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 3, p. 6, row 17; `ORC-JRQ5HR4OLC.a5f56a` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -55.4667 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [7] Fernandes 2002 | Table 3, p. 6, row 6; `ORC-KCTLOGHEMW.cdf7be` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -53.7 kJ/mol-atom | 298.15 | experimental | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [7] Fernandes 2002; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 6, row 8; `ORC-25YMX5AZDL.0800e1` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -53.7 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 7, p. 8, row 5; `ORC-AO642VMZO5.dab1a7` |  |
 | NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -53.7 kJ/mol-atom ± 1.6 | 298.15 | experimental | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 6, row 15; `ORC-D2GEUAFSA3.17618f` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -51.5 kJ/mol-atom | 298.15 | unspecified | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006 | Table 7, p. 8, row 11; `ORC-5B3XLKKPF3.afe0f1` |  |
-| NbSi2 |  | -51.2 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 20; `ORC-UEWLRKY6AH` |  |
-| NbSi2 |  | -49.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 19; `ORC-AJZQKV43NY` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -47 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999 | Table 2, p. 4, row 5; `ORC-5NMVMEQTMX` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -47 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 7, p. 8, row 6; `ORC-LLYIQM4PHA.1e077b` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -47 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 3, p. 6, row 18; `ORC-QPELC4H3AG` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Chart 1973_ | Table 3, p. 6, row 14; `ORC-2ZTCYVL23H` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 2, p. 4, row 8; `ORC-5VHEDUXEW4` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | unspecified | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 7, p. 8, row 4; `ORC-6H3EOWZ5VR.378965` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Barin 2004_ | Table 3, p. 6, row 16; `ORC-6M6IYNTWXJ` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -51.5 kJ/mol-atom | 298.15 | unspecified | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006 | Table 7, p. 8, row 11; `ORC-5B3XLKKPF3.43a566` |  |
+| NbSi2 |  | -51.2 kJ/mol (basis unstated) | 298.15 | model |  |  | [6] Utton 2017 | Table 2, p. 6, row 20; `ORC-UEWLRKY6AH.f0036b` |  |
+| NbSi2 |  | -49.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Utton 2017; _cites Papadimitriou 2015_ [doi](https://doi.org/10.1007/s11661-015-3149-0) | Table 2, p. 6, row 19; `ORC-AJZQKV43NY.69e034` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -47 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999 | Table 2, p. 4, row 5; `ORC-5NMVMEQTMX.98b01b` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -47 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 7, p. 8, row 6; `ORC-LLYIQM4PHA.81d093` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -47 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 3, p. 6, row 18; `ORC-QPELC4H3AG.0395b2` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Chart 1973_ | Table 3, p. 6, row 14; `ORC-2ZTCYVL23H.ff4971` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 2, p. 4, row 8; `ORC-5VHEDUXEW4.f9d8bb` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | unspecified | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 7, p. 8, row 4; `ORC-6H3EOWZ5VR.e1afc9` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | model | -48.426 (mp-aaaaadri) | -53.117 (oqmd-2027994) | [1] Shao 2004; _cites Barin 2004_ | Table 3, p. 6, row 16; `ORC-6M6IYNTWXJ.b0f394` |  |
 | NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom ± 16 | 298.15 | model | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [4] Liang 1999; _cites Chart 1973_ | Table 2, p. 4, row 6; `ORC-HGFSOJSSNW` |  |
-| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | experimental | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Chart 1973_ | Table 7, p. 8, row 2; `ORC-OWMXI4C2MG.e1e30a` |  |
-| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -65.379 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 4, row 4; `ORC-RZLCOOXKFO` |  |
+| NbSi2 | [NbSi2](https://data.orchid-project.org/compounds/NbSi2.html) | -46 kJ/mol-atom | 298.15 | experimental | -48.427 (mp-aaaaarxo) | -53.121 (oqmd-30789) | [2] David 2006; _cites Chart 1973_ | Table 7, p. 8, row 2; `ORC-OWMXI4C2MG.3ead9f` |  |
+| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -65.379 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 3, p. 4, row 4; `ORC-RZLCOOXKFO.d8f99c` |  |
 | α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.6 kJ/mol-atom ± 2.4 | 273.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 4, row 2; `ORC-IWJLELXHAM.752c54` |  |
-| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 273.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Gorelkin 1972_ | Table 3, p. 4, row 3; `ORC-USOVYAEYSE` |  |
-| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.0044 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009 | Table 3, p. 4, row 1; `ORC-FTN4KSTZWI` |  |
-| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -61 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Chart 1973_ | Table 3, p. 4, row 6; `ORC-2RBOATHKB4` |  |
-| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -57 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Barin 1977_ | Table 3, p. 4, row 5; `ORC-LKZCCXGAJK` |  |
-| α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999; _cites Gorelkin 1972_ | Table 2, p. 4, row 2; `ORC-ULZ2MKVVFH` |  |
+| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 273.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Gorelkin 1972_ | Table 3, p. 4, row 3; `ORC-USOVYAEYSE.6aaa8d` |  |
+| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.0044 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009 | Table 3, p. 4, row 1; `ORC-FTN4KSTZWI.3b3e67` |  |
+| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -61 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Chart 1973_ | Table 3, p. 4, row 6; `ORC-2RBOATHKB4.8a94bc` |  |
+| α(Nb5Si3) | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -57 kJ/mol-atom | 273.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [5] Geng 2009; _cites Barin 1977_ | Table 3, p. 4, row 5; `ORC-LKZCCXGAJK.390b1f` |  |
+| α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999; _cites Gorelkin 1972_ | Table 2, p. 4, row 2; `ORC-ULZ2MKVVFH.7d6a36` |  |
 | α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.7 kJ/mol-atom ± 13 | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999; _cites Chart 1973_ | Table 2, p. 4, row 3; `ORC-HQTSXUS7V3` |  |
-| α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -52 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999 | Table 2, p. 4, row 1; `ORC-SL47WER6XI` |  |
-| α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -47.69 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 2, p. 4, row 4; `ORC-FCR2NGRTRE` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -66.4 kJ/mol-atom | 298.15 | unspecified | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006 | Table 7, p. 8, row 11; `ORC-5B3XLKKPF3.70b83b` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -65.379 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002; _cites Nunes_ | Table 3, p. 6, row 5; `ORC-FSRUIRZJG4` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -65.3 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 7, p. 8, row 3; `ORC-M6YI3ZG6ZU.c46220` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.8 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 7, p. 8, row 9; `ORC-TSPGIBJDSC.343b72` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.6 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 7, p. 8, row 5; `ORC-AO642VMZO5.a07d6c` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.6 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 6, row 3; `ORC-KZDYU66P5R` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Gorelkin 1972_ | Table 7, p. 8, row 1; `ORC-5QFZ2F6H7K` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002; _cites Gorelkin 1972_ | Table 3, p. 6, row 4; `ORC-FCT7QRGYPB` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -62.7 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 7; `ORC-6A2WC4LPZP.9bcd50` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -62.6575 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002 | Table 3, p. 6, row 1; `ORC-2R6YUPDYN5` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.9 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 8; `ORC-OR7P6CYI7R.e2ea90` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.9 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Shao 2004_ [doi](https://doi.org/10.1016/j.intermet.2004.03.011) | Table 7, p. 8, row 10; `ORC-T5APMLGDOY.d07abf` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.8871 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002 | Table 3, p. 6, row 2; `ORC-5XUMFE3CWP` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.7 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Chart 1973_ | Table 7, p. 8, row 2; `ORC-OWMXI4C2MG.5b54dc` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -56 kJ/mol-atom | 298.15 | unspecified | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 7, p. 8, row 4; `ORC-6H3EOWZ5VR.0ad79a` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -56 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Shao 2004_ [doi](https://doi.org/10.1016/j.intermet.2004.03.011) | Table 7, p. 8, row 10; `ORC-T5APMLGDOY.cc3ca4` |  |
-| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -52 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 7, p. 8, row 6; `ORC-LLYIQM4PHA.da7bba` |  |
+| α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -52 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999 | Table 2, p. 4, row 1; `ORC-SL47WER6XI.07d775` |  |
+| α-Nb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -47.69 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [4] Liang 1999; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 2, p. 4, row 4; `ORC-FCR2NGRTRE.9505f6` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -66.4 kJ/mol-atom | 298.15 | unspecified | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006 | Table 7, p. 8, row 11; `ORC-5B3XLKKPF3.676e82` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -65.379 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002; _cites Nunes_ | Table 3, p. 6, row 5; `ORC-FSRUIRZJG4.d85ff9` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -65.3 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990020-8) | Table 7, p. 8, row 3; `ORC-M6YI3ZG6ZU.b171f6` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.8 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Yang 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900021-9) | Table 7, p. 8, row 9; `ORC-TSPGIBJDSC.bfca80` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.6 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 7, p. 8, row 5; `ORC-AO642VMZO5.8948d1` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -64.6 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 3, p. 6, row 3; `ORC-KZDYU66P5R.84af59` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Gorelkin 1972_ | Table 7, p. 8, row 1; `ORC-5QFZ2F6H7K.8a658c` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -63.8 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002; _cites Gorelkin 1972_ | Table 3, p. 6, row 4; `ORC-FCT7QRGYPB.2f498b` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -62.7 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 7; `ORC-6A2WC4LPZP.9d1227` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -62.6575 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002 | Table 3, p. 6, row 1; `ORC-2R6YUPDYN5.c984e4` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.9 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Fernandes 2002_ [doi](https://doi.org/10.1016/s0966-9795%2802%2900125-5) | Table 7, p. 8, row 8; `ORC-OR7P6CYI7R.cc7961` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.9 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Shao 2004_ [doi](https://doi.org/10.1016/j.intermet.2004.03.011) | Table 7, p. 8, row 10; `ORC-T5APMLGDOY.825a5f` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.8871 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [7] Fernandes 2002 | Table 3, p. 6, row 2; `ORC-5XUMFE3CWP.c29f11` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -60.7 kJ/mol-atom | 298.15 | experimental | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Chart 1973_ | Table 7, p. 8, row 2; `ORC-OWMXI4C2MG.874ea9` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -56 kJ/mol-atom | 298.15 | unspecified | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 7, p. 8, row 4; `ORC-6H3EOWZ5VR.668cd7` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -56 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Shao 2004_ [doi](https://doi.org/10.1016/j.intermet.2004.03.011) | Table 7, p. 8, row 10; `ORC-T5APMLGDOY.f8d959` |  |
+| αNb5Si3 | [Nb5Si3](https://data.orchid-project.org/compounds/Nb5Si3.html) | -52 kJ/mol-atom | 298.15 | model | -62.965 (mp-aaaaaugk) | -65.593 (oqmd-3572) | [2] David 2006; _cites Liang 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900073-9) | Table 7, p. 8, row 6; `ORC-LLYIQM4PHA.03011d` |  |
 
 ## Other properties
 
@@ -485,10 +485,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -498,42 +498,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

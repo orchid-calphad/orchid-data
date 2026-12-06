@@ -44,7 +44,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:BCT_A5
 
 ### TDB models of BCT_A5 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): BCT_A5, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): BCT_A5, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 50: PHASE BCT_A5 % 1 1 !
@@ -71,7 +71,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): BCC_A2, type code %B, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): BCC_A2, type code %B, sha256 `24426b5c698632e0…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
@@ -105,7 +105,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): FCC_A1, type code %A, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): FCC_A1, type code %A, sha256 `24426b5c698632e0…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
@@ -131,7 +131,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): HCP_A3, type code %A, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): HCP_A3, type code %A, sha256 `24426b5c698632e0…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
@@ -158,7 +158,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): LIQUID, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): LIQUID, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
@@ -201,7 +201,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NA15SN4_D86
 
 ### TDB models of NA15SN4_D86 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NA15SN4_D86, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NA15SN4_D86, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 55: PHASE NA15SN4_D86 % 2 15 4 !
@@ -243,7 +243,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NA3SN
 
 ### TDB models of NA3SN (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NA3SN, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NA3SN, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 60: PHASE NA3SN % 2 3 1 !
@@ -277,7 +277,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NA4SN3
 
 ### TDB models of NA4SN3 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NA4SN3, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NA4SN3, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 70: PHASE NA4SN3 % 2 4 3 !
@@ -315,7 +315,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NA5SN13
 
 ### TDB models of NA5SN13 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NA5SN13, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NA5SN13, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 95: PHASE NA5SN13 % 2 5 13 !
@@ -345,7 +345,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NA7SN12
 
 ### TDB models of NA7SN12 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NA7SN12, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NA7SN12, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 85: PHASE NA7SN12 % 2 7 12 !
@@ -375,7 +375,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NA9SN4
 
 ### TDB models of NA9SN4 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NA9SN4, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NA9SN4, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 65: PHASE NA9SN4 % 2 9 4 !
@@ -417,7 +417,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NASN_HT
 
 ### TDB models of NASN_HT (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NASN_HT, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NASN_HT, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 80: PHASE NASN_HT % 2 1 1 !
@@ -455,7 +455,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NASN_LT
 
 ### TDB models of NASN_LT (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NASN_LT, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NASN_LT, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 75: PHASE NASN_LT % 2 1 1 !
@@ -492,7 +492,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NASN2
 
 ### TDB models of NASN2 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NASN2, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NASN2, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 90: PHASE NASN2 % 2 1 2 !
@@ -520,7 +520,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NASN4
 
 ### TDB models of NASN4 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NASN4, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NASN4, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 100: PHASE NASN4 % 2 1 4 !
@@ -550,7 +550,7 @@ _tdb: _tdb:NaSn-17Dre.tdb:NASN5
 
 ### TDB models of NASN5 (1): PHASE and CONSTITUENT statements as written
 
-[NaSn-17Dre.tdb](https://orchid-project.org/data/databases/sgte-binary/NaSn-17Dre.tdb): NASN5, type code %, sha256 `24426b5c698632e0…`
+[NaSn-17Dre.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NaSn-17Dre.tdb): NASN5, type code %, sha256 `24426b5c698632e0…`
 
 ~~~~text
 105: PHASE NASN5 % 2 1 5 !
@@ -564,8 +564,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -575,22 +575,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

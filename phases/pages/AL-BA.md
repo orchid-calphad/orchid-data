@@ -39,21 +39,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:AL13BA7, tdb:AlBa-17Azz.tdb:AL13BA7, tdb:AlBa-19Ben.td
 
 ### TDB models of AL13BA7 (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): AL13BA7, type code %, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): AL13BA7, type code %, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 50: PHASE AL13BA7 % 2 13 7 !
 51: CONST AL13BA7 : AL : BA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): AL13BA7, type code %, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): AL13BA7, type code %, sha256 `b714036187c03e1c…`
 
 ~~~~text
 52: PHASE AL13BA7 % 2 13 7 !
 53: CONST AL13BA7 : AL : BA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): AL13BA7, type code %, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): AL13BA7, type code %, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 48: PHASE AL13BA7 % 2 13 7 !
@@ -96,21 +96,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:AL4BA_D13, tdb:AlBa-17Azz.tdb:AL4BA_D13, tdb:AlBa-19Be
 
 ### TDB models of AL4BA_D13 (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): AL4BA_D13, type code %, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): AL4BA_D13, type code %, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 45: PHASE AL4BA_D13 % 2 4 1 !
 46: CONST AL4BA_D13 : AL : BA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): AL4BA_D13, type code %, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): AL4BA_D13, type code %, sha256 `b714036187c03e1c…`
 
 ~~~~text
 47: PHASE AL4BA_D13 % 2 4 1 !
 48: CONST AL4BA_D13 : AL : BA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): AL4BA_D13, type code %, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): AL4BA_D13, type code %, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 43: PHASE AL4BA_D13 % 2 4 1 !
@@ -154,14 +154,14 @@ _tdb: _tdb:AlBa-17Azz.tdb:AL5BA3, tdb:AlBa-19Ben.tdb:AL5BA3
 
 ### TDB models of AL5BA3 (2): PHASE and CONSTITUENT statements as written
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): AL5BA3, type code %, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): AL5BA3, type code %, sha256 `b714036187c03e1c…`
 
 ~~~~text
 57: PHASE AL5BA3 % 2 5 3 !
 58: CONST AL5BA3 : AL : BA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): AL5BA3, type code %, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): AL5BA3, type code %, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 53: PHASE AL5BA3 % 2 5 3 !
@@ -203,21 +203,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:AL5BA4, tdb:AlBa-17Azz.tdb:AL5BA4, tdb:AlBa-19Ben.tdb:
 
 ### TDB models of AL5BA4 (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): AL5BA4, type code %, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): AL5BA4, type code %, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 55: PHASE AL5BA4 % 2 5 4 !
 56: CONST AL5BA4 : AL : BA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): AL5BA4, type code %, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): AL5BA4, type code %, sha256 `b714036187c03e1c…`
 
 ~~~~text
 62: PHASE AL5BA4 % 2 5 4 !
 63: CONST AL5BA4 : AL : BA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): AL5BA4, type code %, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): AL5BA4, type code %, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 58: PHASE AL5BA4 % 2 5 4 !
@@ -256,21 +256,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:BCC_A2, tdb:AlBa-17Azz.tdb:BCC_A2, tdb:AlBa-19Ben.tdb:
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): BCC_A2, type code %B, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): BCC_A2, type code %B, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : AL BA% : VA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): BCC_A2, type code %B, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): BCC_A2, type code %B, sha256 `b714036187c03e1c…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : AL BA% : VA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): BCC_A2, type code %B, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): BCC_A2, type code %B, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -307,21 +307,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:FCC_A1, tdb:AlBa-17Azz.tdb:FCC_A1, tdb:AlBa-19Ben.tdb:
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): FCC_A1, type code %A, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): FCC_A1, type code %A, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : AL% BA : VA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): FCC_A1, type code %A, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): FCC_A1, type code %A, sha256 `b714036187c03e1c…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : AL% BA : VA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): FCC_A1, type code %A, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): FCC_A1, type code %A, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -359,21 +359,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:HCP_A3, tdb:AlBa-17Azz.tdb:HCP_A3, tdb:AlBa-19Ben.tdb:
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): HCP_A3, type code %A, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): HCP_A3, type code %A, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : AL BA : VA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): HCP_A3, type code %A, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): HCP_A3, type code %A, sha256 `b714036187c03e1c…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : AL BA : VA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): HCP_A3, type code %A, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): HCP_A3, type code %A, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -404,21 +404,21 @@ _tdb: _tdb:AlBa-16Bao.tdb:LIQUID, tdb:AlBa-17Azz.tdb:LIQUID, tdb:AlBa-19Ben.tdb:
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[AlBa-16Bao.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-16Bao.tdb): LIQUID, type code %, sha256 `8449c815abb5e15a…`
+[AlBa-16Bao.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-16Bao.tdb): LIQUID, type code %, sha256 `8449c815abb5e15a…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : AL BA : !
 ~~~~
 
-[AlBa-17Azz.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-17Azz.tdb): LIQUID, type code %, sha256 `b714036187c03e1c…`
+[AlBa-17Azz.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-17Azz.tdb): LIQUID, type code %, sha256 `b714036187c03e1c…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : AL BA : !
 ~~~~
 
-[AlBa-19Ben.tdb](https://orchid-project.org/data/databases/sgte-binary/AlBa-19Ben.tdb): LIQUID, type code %, sha256 `75aa4cde7e1bdd7e…`
+[AlBa-19Ben.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlBa-19Ben.tdb): LIQUID, type code %, sha256 `75aa4cde7e1bdd7e…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -444,8 +444,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -455,22 +455,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

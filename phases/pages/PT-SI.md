@@ -44,7 +44,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): DIAMOND_A4, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): DIAMOND_A4, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
@@ -72,7 +72,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): BCC_A2, type code %B, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): BCC_A2, type code %B, sha256 `10c16b80054347fb…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
@@ -99,7 +99,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): FCC_A1, type code %A, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): FCC_A1, type code %A, sha256 `10c16b80054347fb…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
@@ -127,7 +127,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): HCP_A3, type code %A, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): HCP_A3, type code %A, sha256 `10c16b80054347fb…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
@@ -154,7 +154,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): LIQUID, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): LIQUID, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
@@ -186,7 +186,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT17SI8_ALPHA
 
 ### TDB models of PT17SI8_ALPHA (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT17SI8_ALPHA, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT17SI8_ALPHA, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 66: PHASE PT17SI8_ALPHA % 2 17 8 !
@@ -218,7 +218,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT17SI8_BETA
 
 ### TDB models of PT17SI8_BETA (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT17SI8_BETA, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT17SI8_BETA, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 71: PHASE PT17SI8_BETA % 2 17 8 !
@@ -250,7 +250,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT25SI7
 
 ### TDB models of PT25SI7 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT25SI7, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT25SI7, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 46: PHASE PT25SI7 % 2 0.782 0.218 !
@@ -280,7 +280,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT2SI_C22
 
 ### TDB models of PT2SI_C22 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT2SI_C22, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT2SI_C22, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 76: PHASE PT2SI_C22 % 2 2 1 !
@@ -312,7 +312,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT2SI_L2B
 
 ### TDB models of PT2SI_L2B (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT2SI_L2B, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT2SI_L2B, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 81: PHASE PT2SI_L2B % 2 2 1 !
@@ -344,7 +344,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT3SI_ALPHA
 
 ### TDB models of PT3SI_ALPHA (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT3SI_ALPHA, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT3SI_ALPHA, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 51: PHASE PT3SI_ALPHA % 2 3 1 !
@@ -374,7 +374,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT3SI_D011
 
 ### TDB models of PT3SI_D011 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT3SI_D011, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT3SI_D011, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 56: PHASE PT3SI_D011 % 2 3 1 !
@@ -406,7 +406,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT5SI2
 
 ### TDB models of PT5SI2 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT5SI2, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT5SI2, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 61: PHASE PT5SI2 % 2 0.714 0.286 !
@@ -438,7 +438,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PT6SI5
 
 ### TDB models of PT6SI5 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PT6SI5, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PT6SI5, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 86: PHASE PT6SI5 % 2 6 5 !
@@ -471,7 +471,7 @@ _tdb: _tdb:PtSi-08Xu.tdb:PTSI_B31
 
 ### TDB models of PTSI_B31 (1): PHASE and CONSTITUENT statements as written
 
-[PtSi-08Xu.tdb](https://orchid-project.org/data/databases/sgte-binary/PtSi-08Xu.tdb): PTSI_B31, type code %, sha256 `10c16b80054347fb…`
+[PtSi-08Xu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/PtSi-08Xu.tdb): PTSI_B31, type code %, sha256 `10c16b80054347fb…`
 
 ~~~~text
 92: PHASE PTSI_B31 % 2 1 1 !
@@ -487,8 +487,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -498,22 +498,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

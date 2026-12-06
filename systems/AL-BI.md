@@ -192,20 +192,20 @@ Table: Mixing / partial, Al–Bi system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH_ | 6.278 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.7, Bi 0.3_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 2; `ORC-AUYCQF5V3P.758178` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 7.323 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.51, Bi 0.49_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 5; `ORC-BVBVFODNJX.0276dc` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 7.952 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.6, Bi 0.4_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 4; `ORC-KPVWDH2QSE.b1bd9d` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 5.859 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.4, Bi 0.6_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 7; `ORC-MHA2OFIL35.4314c1` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 4.101 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.2, Bi 0.8_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 9; `ORC-PN5VANG4CB.fc6f1a` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 6.8 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.7, Bi 0.3_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 3; `ORC-RA7QBHUYER.d1cd2f` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 3.766 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.9, Bi 0.1_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 1; `ORC-SKEDOZDKMD.881d16` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 4.52 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.3, Bi 0.7_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 8; `ORC-U3TYEPGY5T.95def1` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 6.319 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.4, Bi 0.6_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 6; `ORC-YIQ5JPJ4UG.50a930` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 1.75 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.09, Bi 0.91_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 13; `ORC-APQT7ZKMRO.e7799d` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 1.962 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.1, Bi 0.9_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 12; `ORC-IBRQIR6GFI.6b950a` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 2.561 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.15, Bi 0.85_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 11; `ORC-IGR7SO3LTS.fbd99d` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 0.832 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.04, Bi 0.96_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 14; `ORC-TEUZLVFVW4.23d0fa` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 0.433 kJ/mol (basis unstated) | 1077.15 | liquid; _alloy: Al 0.98, Bi 0.02_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 10; `ORC-MRXG4QVO4K.a93890` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 6.278 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.7, Bi 0.3_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 2; `ORC-AUYCQF5V3P.fe6402` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 7.323 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.51, Bi 0.49_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 5; `ORC-BVBVFODNJX.0071c1` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 7.952 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.6, Bi 0.4_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 4; `ORC-KPVWDH2QSE.bf45d3` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 5.859 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.4, Bi 0.6_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 7; `ORC-MHA2OFIL35.78b807` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 4.101 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.2, Bi 0.8_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 9; `ORC-PN5VANG4CB.f67e15` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 6.8 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.7, Bi 0.3_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 3; `ORC-RA7QBHUYER.9230f3` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 3.766 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.9, Bi 0.1_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 1; `ORC-SKEDOZDKMD.2de5d4` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 4.52 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.3, Bi 0.7_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 8; `ORC-U3TYEPGY5T.0e257d` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 6.319 kJ/mol (basis unstated) |  | liquid; _alloy: Al 0.4, Bi 0.6_ | experimental | [1] McAlister 1984; _cites ref. 69Pre_ | Table 4, p. 3, row 6; `ORC-YIQ5JPJ4UG.f34420` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 1.75 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.09, Bi 0.91_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 13; `ORC-APQT7ZKMRO.e92653` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 1.962 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.1, Bi 0.9_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 12; `ORC-IBRQIR6GFI.f19ae7` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 2.561 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.15, Bi 0.85_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 11; `ORC-IGR7SO3LTS.b047a7` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 0.832 kJ/mol (basis unstated) | 975.15 | liquid; _alloy: Al 0.04, Bi 0.96_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 14; `ORC-TEUZLVFVW4.2ca09c` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 0.433 kJ/mol (basis unstated) | 1077.15 | liquid; _alloy: Al 0.98, Bi 0.02_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 4, p. 3, row 10; `ORC-MRXG4QVO4K.2b8554` |  |
 
 ### Activity / EMF / Gibbs energy (1)
 
@@ -213,7 +213,7 @@ Table: Activity / EMF / Gibbs energy, Al–Bi system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Chemical potential; _printed: ... C_ | 25397 J/mol | 1173.15 | liquid; _alloy: Al 0.35, Bi 0.65_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 5, p. 3, row 1; `ORC-NDU6ONDCNG.fcbfa4` |  |
+| Chemical potential; _printed: ... C_ | 25397 J/mol | 1173.15 | liquid; _alloy: Al 0.35, Bi 0.65_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 5, p. 3, row 1; `ORC-NDU6ONDCNG.ede669` |  |
 
 ### Model expression (15)
 
@@ -221,21 +221,21 @@ Table: Model expression, Al–Bi system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 18125 J/mol |  | liquid; _alloy: Al 0.125, Bi 0.875_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 9; `ORC-3PICIOMUQE` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 23662 J/mol |  | liquid; _alloy: Al 0.015, Bi 0.985_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 16; `ORC-4ZQSBDF5OG` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 21963 J/mol |  | liquid; _alloy: Al 0.02, Bi 0.98_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 15; `ORC-7KRKHFOW3H` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 19339 J/mol |  | liquid; _alloy: Al 0.08, Bi 0.92_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 11; `ORC-E6YADDIUKC` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 15204 J/mol |  | liquid; _alloy: Al 0.2, Bi 0.8_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 5; `ORC-FBRIRDIVOW` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 18134 J/mol |  | liquid; _alloy: Al 0.155, Bi 0.845_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 7; `ORC-IAF6NFNYPG` |  |
-| chemical potential expression term; _printed: ΔmixGAl = x²(A + Bx) + 8.314T ln(1-x): A_ | 32384 J/mol |  | liquid; _alloy: Al 0.2, Bi 0.8_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 5, p. 3, row 2; `ORC-MRNSOOASCT` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 23051 J/mol |  | liquid; _alloy: Al 0.01, Bi 0.99_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 17; `ORC-MWMGCYNELN` |  |
-| chemical potential expression term; _printed: ΔmixGAl = x²(A + Bx + Cx²) + 8.314T ln(1-x): A_ | 52178 J/mol |  | liquid; _alloy: Al 0.35, Bi 0.65_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 5, p. 3, row 1; `ORC-NDU6ONDCNG.72f6f3` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 18606 J/mol |  | liquid; _alloy: Al 0.1, Bi 0.9_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 10; `ORC-PMZ6OULXDD` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 21030 J/mol |  | liquid; _alloy: Al 0.065, Bi 0.935_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 12; `ORC-R26DAAEDM6` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 17451 J/mol |  | liquid; _alloy: Al 0.15, Bi 0.85_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 8; `ORC-TRZYUSLBNI` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 12702 J/mol |  | liquid; _alloy: Al 0.275, Bi 0.725_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 3; `ORC-UEOLGMREPJ` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 22666 J/mol |  | liquid; _alloy: Al 0.05, Bi 0.95_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 13; `ORC-VOBPCQWKI7` |  |
-| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 21109 J/mol |  | liquid; _alloy: Al 0.03, Bi 0.97_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 14; `ORC-YD6QOCE76D` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 18125 J/mol |  | liquid; _alloy: Al 0.125, Bi 0.875_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 9; `ORC-3PICIOMUQE.c43d27` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 23662 J/mol |  | liquid; _alloy: Al 0.015, Bi 0.985_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 16; `ORC-4ZQSBDF5OG.db2e36` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 21963 J/mol |  | liquid; _alloy: Al 0.02, Bi 0.98_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 15; `ORC-7KRKHFOW3H.bb30ef` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 19339 J/mol |  | liquid; _alloy: Al 0.08, Bi 0.92_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 11; `ORC-E6YADDIUKC.d232af` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 15204 J/mol |  | liquid; _alloy: Al 0.2, Bi 0.8_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 5; `ORC-FBRIRDIVOW.2082dd` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 18134 J/mol |  | liquid; _alloy: Al 0.155, Bi 0.845_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 7; `ORC-IAF6NFNYPG.18feaf` |  |
+| chemical potential expression term; _printed: ΔmixGAl = x²(A + Bx) + 8.314T ln(1-x): A_ | 32384 J/mol |  | liquid; _alloy: Al 0.2, Bi 0.8_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 5, p. 3, row 2; `ORC-MRNSOOASCT.5f51b5` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 23051 J/mol |  | liquid; _alloy: Al 0.01, Bi 0.99_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 17; `ORC-MWMGCYNELN.3f9970` |  |
+| chemical potential expression term; _printed: ΔmixGAl = x²(A + Bx + Cx²) + 8.314T ln(1-x): A_ | 52178 J/mol |  | liquid; _alloy: Al 0.35, Bi 0.65_ | experimental | [1] McAlister 1984; _cites ref. 63Wit_ | Table 5, p. 3, row 1; `ORC-NDU6ONDCNG.101ce6` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 18606 J/mol |  | liquid; _alloy: Al 0.1, Bi 0.9_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 10; `ORC-PMZ6OULXDD.194f3d` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 21030 J/mol |  | liquid; _alloy: Al 0.065, Bi 0.935_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 12; `ORC-R26DAAEDM6.e6e2d1` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 17451 J/mol |  | liquid; _alloy: Al 0.15, Bi 0.85_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 8; `ORC-TRZYUSLBNI.a336ef` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 12702 J/mol |  | liquid; _alloy: Al 0.275, Bi 0.725_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 3; `ORC-UEOLGMREPJ.01ab18` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 22666 J/mol |  | liquid; _alloy: Al 0.05, Bi 0.95_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 13; `ORC-VOBPCQWKI7.cd386d` |  |
+| chemical potential expression term; _printed: ΔmixGAl (constant)_ | 21109 J/mol |  | liquid; _alloy: Al 0.03, Bi 0.97_ | experimental | [1] McAlister 1984; _cites ref. 66Mar_ | Table 5, p. 3, row 14; `ORC-YD6QOCE76D.e011d1` |  |
 
 ## Sources
 
@@ -245,10 +245,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -258,42 +258,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

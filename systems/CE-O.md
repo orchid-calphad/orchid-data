@@ -1,12 +1,12 @@
 # Ce–O system
 
-> Ce–O system: 90 accepted literature values (invariant reaction 48, crystal structure 22, phase equilibrium 12, phase transition 6) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ce–O system: 90 accepted literature values (invariant reaction 48, crystal structure 22, phase equilibrium 12, phase transition 6) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CE-O.html · Markdown: https://data.orchid-project.org/systems/CE-O.md
 
-90 accepted literature values from 3 paper(s) (experimental 51, model 29, unspecified 10); 2 calculated phase diagram(s). 5 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+90 accepted literature values from 3 paper(s) (experimental 51, model 29, unspecified 10); 1 calculated phase diagram(s). 5 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
-Data: [JSON](https://data.orchid-project.org/literature/systems/CE-O.json) · [CSV](https://data.orchid-project.org/systems/CE-O.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CE-O) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CE-O/CeO-06Zin.json) · [phases (19)](https://data.orchid-project.org/phases/pages/CE-O.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CE-O.html) · [Markdown](https://data.orchid-project.org/systems/CE-O.md)
+Data: [JSON](https://data.orchid-project.org/literature/systems/CE-O.json) · [CSV](https://data.orchid-project.org/systems/CE-O.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CE-O) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CE-O/CeO-08Dju.json) · [phases (19)](https://data.orchid-project.org/phases/pages/CE-O.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CE-O.html) · [Markdown](https://data.orchid-project.org/systems/CE-O.md)
 
 Table: Accepted values by evidence class
 
@@ -35,43 +35,24 @@ Table: Assessments with a calculated phase diagram
 
 | TDB file | Assessment | SHA-256 | Links |
 |---|---|---|---|
-| CeO-06Zin.tdb | M. Zinkevich, D. Djurovic, F. Aldinger, Solid State Ionics, 177, 989-1001(2006). [doi:10.1016/j.ssi.2006.02.044](https://doi.org/10.1016/j.ssi.2006.02.044) | `3e9afdf3d632ed92a545cdbb44b9053159e64a22da8fab0f8874e7119e0742f4` | [viewer](https://orchid-project.org/phase-diagrams/#CE-O/CeO-06Zin.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/CeO-06Zin.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/CeO-06Zin.json) |
 | CeO-08Dju.tdb | D. Djurovic, M. Zinkevich, F. Aldinger, Solid State Ionics, 179, 1902-11(2008). [doi:10.1016/j.ssi.2008.06.011](https://doi.org/10.1016/j.ssi.2008.06.011) | `f4f16a6dae7120a8e76e4d1338142a8b5828227ff3a7a7f06df9f0cdd3997600` | [viewer](https://orchid-project.org/phase-diagrams/#CE-O/CeO-08Dju.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/CeO-08Dju.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/CeO-08Dju.json) |
 
 Table: Calculated three-phase invariants (model, mole fraction of the second component)
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
-| CeO-06Zin.tdb | 2471.49 | LIQUID (x(O) 0.63936) + CE62O112 (x(O) 0.64368) + GAS (x(O) 1) |
-| CeO-06Zin.tdb | 2469.6 | LIQUID (x(O) 0.63912) + CE40O72 (x(O) 0.64286) + CE62O112 (x(O) 0.64368) |
-| CeO-06Zin.tdb | 2416.78 | LIQUID (x(O) 0.51016) + ION (x(O) 0.52277) + X_R2O3 (x(O) 0.57274) |
-| CeO-06Zin.tdb | 2416.14 | CE62O112 (x(O) 0.64368) + CE11O20 (x(O) 0.64516) + GAS (x(O) 1) |
-| CeO-06Zin.tdb | 2413 | LIQUID (x(O) 0.50656) + X_R2O3 (x(O) 0.57255) + H_R2O3 (x(O) 0.57255) |
-| CeO-06Zin.tdb | 2413 | H_R2O3 (x(O) 0.59253) + X_R2O3 (x(O) 0.59253) + ION (x(O) 0.60059) |
-| CeO-06Zin.tdb | 2361.24 | LIQUID (x(O) 0.63143) + CE19O34 (x(O) 0.64151) + CE40O72 (x(O) 0.64286) |
-| CeO-06Zin.tdb | 2293.5 | LIQUID (x(O) 0.62835) + CE9O16 (x(O) 0.64) + CE19O34 (x(O) 0.64151) |
-| CeO-06Zin.tdb | 2027.12 | LIQUID (x(O) 0.15131) + H_R2O3#2 (x(O) 0.54663) + H_R2O3 (x(O) 0.56414) |
-| CeO-06Zin.tdb | 1760.54 | ION (x(O) 0.04374) + LIQUID (x(O) 0.06211) + H_R2O3 (x(O) 0.51823) |
-| CeO-06Zin.tdb | 1080.24 | ION (x(O) 0.00117) + BCC_A2 (x(O) 0.00578) + H_R2O3 (x(O) 0.5016) |
-| CeO-06Zin.tdb | 1005 | BCC_A2 (x(O) 0.00314) + FCC_A1 (x(O) 0.0049) + H_R2O3 (x(O) 0.50107) |
-| CeO-06Zin.tdb | 435.98 | CE19O34 (x(O) 0.64151) + CE40O72 (x(O) 0.64286) + CE62O112 (x(O) 0.64368) |
-| CeO-06Zin.tdb | 431.2 | CE19O34 (x(O) 0.64151) + CE62O112 (x(O) 0.64368) + CE11O20 (x(O) 0.64516) |
-| CeO-06Zin.tdb | 420.08 | CE9O16 (x(O) 0.64) + CE19O34 (x(O) 0.64151) + CE11O20 (x(O) 0.64516) |
-| CeO-06Zin.tdb | 398.92 | CE7O12 (x(O) 0.63158) + CE9O16 (x(O) 0.64) + CE11O20 (x(O) 0.64516) |
-| CeO-08Dju.tdb | 2471.49 | LIQUID (x(O) 0.63936) + CE62O112 (x(O) 0.64368) + GAS (x(O) 1) |
-| CeO-08Dju.tdb | 2469.6 | LIQUID (x(O) 0.63912) + CE40O72 (x(O) 0.64286) + CE62O112 (x(O) 0.64368) |
 | CeO-08Dju.tdb | 2440.09 | LIQUID (x(O) 0.50447) + ION (x(O) 0.5185) + X_R2O3 (x(O) 0.57468) |
-| CeO-08Dju.tdb | 2416.14 | CE62O112 (x(O) 0.64368) + CE11O20 (x(O) 0.64516) + GAS (x(O) 1) |
+| CeO-08Dju.tdb | 2413.08 | H_R2O3 (x(O) 0.59266) + X_R2O3 (x(O) 0.59267) + ION (x(O) 0.60127) |
 | CeO-08Dju.tdb | 2412.9 | LIQUID (x(O) 0.47388) + X_R2O3 (x(O) 0.57395) + H_R2O3 (x(O) 0.57419) |
-| CeO-08Dju.tdb | 2361.24 | LIQUID (x(O) 0.63143) + CE19O34 (x(O) 0.64151) + CE40O72 (x(O) 0.64286) |
-| CeO-08Dju.tdb | 1692.18 | ION (x(O) 0.0372) + LIQUID (x(O) 0.05324) + H_R2O3 (x(O) 0.57993) |
-| CeO-08Dju.tdb | 1684.13 | ION (x(O) 0.03625) + X_R2O3 (x(O) 0.52354) + H_R2O3 (x(O) 0.58012) |
-| CeO-08Dju.tdb | 1081.23 | ION (x(O) 0.00131) + BCC_A2 (x(O) 0.00647) + X_R2O3 (x(O) 0.50116) |
-| CeO-08Dju.tdb | 1005.61 | BCC_A2 (x(O) 0.00352) + FCC_A1 (x(O) 0.0055) + X_R2O3 (x(O) 0.50069) |
-| CeO-08Dju.tdb | 435.98 | CE19O34 (x(O) 0.64151) + CE40O72 (x(O) 0.64286) + CE62O112 (x(O) 0.64368) |
-| CeO-08Dju.tdb | 431.2 | CE19O34 (x(O) 0.64151) + CE62O112 (x(O) 0.64368) + CE11O20 (x(O) 0.64516) |
-| CeO-08Dju.tdb | 420.08 | CE9O16 (x(O) 0.64) + CE19O34 (x(O) 0.64151) + CE11O20 (x(O) 0.64516) |
-| CeO-08Dju.tdb | 398.92 | CE7O12 (x(O) 0.63158) + CE9O16 (x(O) 0.64) + CE11O20 (x(O) 0.64516) |
+| CeO-08Dju.tdb | 2337.98 | LIQUID (x(O) 0.35906) + A_R2O3_D52 (x(O) 0.57355) + H_R2O3 (x(O) 0.57355) |
+| CeO-08Dju.tdb | 2337.98 | H_R2O3 (x(O) 0.59608) + A_R2O3_D52 (x(O) 0.59608) + ION (x(O) 0.60316) |
+| CeO-08Dju.tdb | 2225.04 | ION (x(O) 0.62132) + LIQUID (x(O) 0.62167) + FLUORITE_C1 (x(O) 0.63077) |
+| CeO-08Dju.tdb | 2075.86 | A_R2O3_D52 (x(O) 0.59974) + ION (x(O) 0.61448) + FLUORITE_C1 (x(O) 0.62306) |
+| CeO-08Dju.tdb | 1891.07 | ION (x(O) 0.05819) + LIQUID (x(O) 0.08125) + A_R2O3_D52 (x(O) 0.58095) |
+| CeO-08Dju.tdb | 1675.63 | A_R2O3_D52 (x(O) 0.59995) + C_R2O3_D53 (x(O) 0.6222) + FLUORITE_C1 (x(O) 0.62882) |
+| CeO-08Dju.tdb | 1320.19 | C_R2O3_D53 (x(O) 0.62782) + CE7O12 (x(O) 0.63158) + FLUORITE_C1 (x(O) 0.63547) |
+| CeO-08Dju.tdb | 1080 | ION (x(O) 0.00113) + BCC_A2 (x(O) 0.00562) + A_R2O3_D52 (x(O) 0.59692) |
+| CeO-08Dju.tdb | 1004.92 | BCC_A2 (x(O) 0.00309) + FCC_A1 (x(O) 0.00483) + A_R2O3_D52 (x(O) 0.59771) |
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/CE/CE-O.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/CE/CE-O.json) · [CALPHAD hull CeO-06Zin](https://data.orchid-project.org/hulls/calphad-sgte/CE/CE-O--CeO-06Zin.json)
 
@@ -138,7 +119,7 @@ Table: Enthalpies of formation, Ce–O system (1)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| A-Ce2O3 | [Ce2O3](https://data.orchid-project.org/compounds/Ce2O3.html) | -358.476 kJ/mol-atom | 298.15 | model | -363.729 (mp-aaabewgf) | -339.664 (oqmd-16544) | [3] ZINKEVICH 2007 | Table 6.1, p. 24, row 19; `ORC-4HKVPHGJ7S.36bcc7` |  |
+| A-Ce2O3 | [Ce2O3](https://data.orchid-project.org/compounds/Ce2O3.html) | -358.476 kJ/mol-atom | 298.15 | model | -363.729 (mp-aaabewgf) | -339.664 (oqmd-16544) | [3] ZINKEVICH 2007 | Table 6.1, p. 24, row 19; `ORC-4HKVPHGJ7S.cedcfc` |  |
 
 ## Other properties
 
@@ -180,7 +161,7 @@ Table: Heat capacity / entropy / enthalpy, Ce–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: °S_ | 148.8 unknown | 298.15 | A-Ce2O3; _alloy: O 0.6_ | model | [3] ZINKEVICH 2007 | Table 6.1, p. 24, row 19; `ORC-4HKVPHGJ7S.15a4f6` |  |
+| Entropy; _printed: °S_ | 148.8 unknown | 298.15 | A-Ce2O3; _alloy: O 0.6_ | model | [3] ZINKEVICH 2007 | Table 6.1, p. 24, row 19; `ORC-4HKVPHGJ7S.225b10` |  |
 
 ### Crystal structure (22)
 
@@ -221,10 +202,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -234,42 +215,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

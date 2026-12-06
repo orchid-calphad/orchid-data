@@ -86,12 +86,12 @@ Table: Enthalpies of formation, Nb–Zn system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| NbZn15 |  | -3.637 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-XFGGEBTNXN.45d3d4` |  |
-| NbZn15 |  | -3.636 kJ/mol (basis unstated) | 0 | model |  |  | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-XFGGEBTNXN.975701` |  |
-| NbZn2 |  | -15.236 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-K4YR4OOKHZ.031277` |  |
-| NbZn2 |  | -15.233 kJ/mol (basis unstated) | 0 | model |  |  | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-K4YR4OOKHZ.25acee` |  |
-| NbZn3 |  | -15.192 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Long 2016 | Table 1, p. 3, row 3; `ORC-PB3SVTA6UM.7be4b2` |  |
-| NbZn3 |  | -13.57 kJ/mol (basis unstated) | 0 | model |  |  | [1] Long 2016 | Table 1, p. 3, row 3; `ORC-PB3SVTA6UM.1c499c` |  |
+| NbZn15 |  | -3.637 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-XFGGEBTNXN.d778e7` |  |
+| NbZn15 |  | -3.636 kJ/mol (basis unstated) | 0 | model |  |  | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-XFGGEBTNXN.7471f5` |  |
+| NbZn2 |  | -15.236 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-K4YR4OOKHZ.ce0de7` |  |
+| NbZn2 |  | -15.233 kJ/mol (basis unstated) | 0 | model |  |  | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-K4YR4OOKHZ.d37377` |  |
+| NbZn3 |  | -15.192 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Long 2016 | Table 1, p. 3, row 3; `ORC-PB3SVTA6UM.2ff57c` |  |
+| NbZn3 |  | -13.57 kJ/mol (basis unstated) | 0 | model |  |  | [1] Long 2016 | Table 1, p. 3, row 3; `ORC-PB3SVTA6UM.8ba3d7` |  |
 
 ## Other properties
 
@@ -101,16 +101,16 @@ Table: Crystal structure, Nb–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 7.696 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016; _cites Nasch 1999_ [doi](https://doi.org/10.1006/jssc.1998.8091) | Table 1, p. 3, row 6; `ORC-NUV6MJ3CX7.81ae56` |  |
-| Lattice a; _printed: a_ | 7.737 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-P4LADV42LV.68a4c8` |  |
-| Lattice a; _printed: a_ | 5.068 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-AO3JJIPYUK.66c1c3` |  |
-| Lattice a; _printed: a_ | 5.05 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016; _cites Vold 1961_ [doi](https://doi.org/10.1107/s0365110x61003764) | Table 1, p. 3, row 2; `ORC-KTSEQ64QQJ.8fa6ee` |  |
-| Lattice a; _printed: a_ | 3.933 Å | 0 | NbZn3; _alloy: Zn 0.75_ | model | [1] Long 2016; _cites Nasch 1999_ [doi](https://doi.org/10.1006/jssc.1998.8091) | Table 1, p. 3, row 4; `ORC-HQJ6G5TGYI.54ec7b` |  |
-| Lattice a; _printed: a_ | 3.944 Å | 0 | NbZn3; _alloy: Zn 0.75_ | model | [1] Long 2016 | Table 1, p. 3, row 3; `ORC-NMO44RSJCU.6dac44` |  |
-| Lattice c; _printed: c_ | 11.663 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016; _cites Nasch 1999_ [doi](https://doi.org/10.1006/jssc.1998.8091) | Table 1, p. 3, row 6; `ORC-NUV6MJ3CX7.259062` |  |
-| Lattice c; _printed: c_ | 11.627 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-P4LADV42LV.9a1a07` |  |
-| Lattice c; _printed: c_ | 16.356 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-AO3JJIPYUK.11f673` |  |
-| Lattice c; _printed: c_ | 16.32 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016; _cites Vold 1961_ [doi](https://doi.org/10.1107/s0365110x61003764) | Table 1, p. 3, row 2; `ORC-KTSEQ64QQJ.442ba9` |  |
+| Lattice a; _printed: a_ | 7.696 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016; _cites Nasch 1999_ [doi](https://doi.org/10.1006/jssc.1998.8091) | Table 1, p. 3, row 6; `ORC-NUV6MJ3CX7.cd39ee` |  |
+| Lattice a; _printed: a_ | 7.737 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-P4LADV42LV.5e9054` |  |
+| Lattice a; _printed: a_ | 5.068 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-AO3JJIPYUK.953464` |  |
+| Lattice a; _printed: a_ | 5.05 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016; _cites Vold 1961_ [doi](https://doi.org/10.1107/s0365110x61003764) | Table 1, p. 3, row 2; `ORC-KTSEQ64QQJ.b02944` |  |
+| Lattice a; _printed: a_ | 3.933 Å | 0 | NbZn3; _alloy: Zn 0.75_ | model | [1] Long 2016; _cites Nasch 1999_ [doi](https://doi.org/10.1006/jssc.1998.8091) | Table 1, p. 3, row 4; `ORC-HQJ6G5TGYI.b85eab` |  |
+| Lattice a; _printed: a_ | 3.944 Å | 0 | NbZn3; _alloy: Zn 0.75_ | model | [1] Long 2016 | Table 1, p. 3, row 3; `ORC-NMO44RSJCU.977768` |  |
+| Lattice c; _printed: c_ | 11.663 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016; _cites Nasch 1999_ [doi](https://doi.org/10.1006/jssc.1998.8091) | Table 1, p. 3, row 6; `ORC-NUV6MJ3CX7.280006` |  |
+| Lattice c; _printed: c_ | 11.627 Å | 0 | NbZn15; _alloy: Zn 0.9375_ | model | [1] Long 2016 | Table 1, p. 3, row 5; `ORC-P4LADV42LV.15e0af` |  |
+| Lattice c; _printed: c_ | 16.356 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016 | Table 1, p. 3, row 1; `ORC-AO3JJIPYUK.17ceae` |  |
+| Lattice c; _printed: c_ | 16.32 Å | 0 | NbZn2; _alloy: Zn 0.666667_ | model | [1] Long 2016; _cites Vold 1961_ [doi](https://doi.org/10.1107/s0365110x61003764) | Table 1, p. 3, row 2; `ORC-KTSEQ64QQJ.e8450e` |  |
 
 ## Sources
 
@@ -120,10 +120,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -133,42 +133,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

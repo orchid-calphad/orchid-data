@@ -102,24 +102,24 @@ Table: Enthalpies of formation, Au–Sb system (18)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| AuSb | [AuSb](https://data.orchid-project.org/compounds/AuSb.html) | -4.895 kJ/mol-atom | 363 | experimental |  | -5.168 (oqmd-1105404) | [3] Chevalier 1989; _cites Biltz 1934_ | p. 3; `ORC-2MQGSC5SZ6.e5993b` | “The heat of formation of the intermetallic compound AuSb, referred to the pure solid components was measured calorimetrically by: Jena and Bever \[16\], T = 273 K, AH = - 4351 J (g at.))'; by Kleppa \[17\], T = 723 K, AH = - 3138 J (g at.)-'; and by Biltz et al. \[18\], T = 363 K, AH = - 4895 J (g at.))'.” |
-| AuSb | [AuSb](https://data.orchid-project.org/compounds/AuSb.html) | -4.351 kJ/mol-atom | 273 | experimental |  | -5.168 (oqmd-1105404) | [3] Chevalier 1989; _cites Jena 1968_ | p. 3; `ORC-2MQGSC5SZ6.666712` | “The heat of formation of the intermetallic compound AuSb, referred to the pure solid components was measured calorimetrically by: Jena and Bever \[16\], T = 273 K, AH = - 4351 J (g at.))'; by Kleppa \[17\], T = 723 K, AH = - 3138 J (g at.)-'; and by Biltz et al. \[18\], T = 363 K, AH = - 4895 J (g at.))'.” |
-| AuSb | [AuSb](https://data.orchid-project.org/compounds/AuSb.html) | -3.138 kJ/mol-atom | 723 | experimental |  | -5.168 (oqmd-1105404) | [3] Chevalier 1989; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a006) | p. 3; `ORC-2MQGSC5SZ6.e3f181` | “The heat of formation of the intermetallic compound AuSb, referred to the pure solid components was measured calorimetrically by: Jena and Bever \[16\], T = 273 K, AH = - 4351 J (g at.))'; by Kleppa \[17\], T = 723 K, AH = - 3138 J (g at.)-'; and by Biltz et al. \[18\], T = 363 K, AH = - 4895 J (g at.))'.” |
-| AuSb2 |  | -6.364 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kim 2002; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table III, p. 4, row 5; `ORC-E5NFJBJZ4V` |  |
-| AuSb2 |  | -6.364 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table 2, p. 2, row 3; `ORC-QBIBDUA3LC` |  |
-| AuSb2 |  | -5.54 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Liu 2003_ [doi](https://doi.org/10.1007/s11664-003-0240-x) | Table 2, p. 2, row 6; `ORC-BHOYVKYMGY` |  |
-| AuSb2 |  | -5.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Kim 2002_ [doi](https://doi.org/10.1007/s11664-002-0125-4) | Table 2, p. 2, row 5; `ORC-K6LKSCUPDV` |  |
-| AuSb2 |  | -5.41 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table 2, p. 2, row 2; `ORC-4T2EX3FKWH` |  |
-| AuSb2 |  | -5.41 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kim 2002; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table III, p. 4, row 4; `ORC-FPBFDILKWN` |  |
-| AuSb2 |  | -5.40955 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Wang 2011 | p. 5; `ORC-VD4C6PJR6U.2b5ea6` | “The enthalpy of formation of AuSb2 referred to fcc A1(Au) and rhombohedral A7(Sb) at 298 K is calculated to be -5409.55 J/mol, which agrees well with the experimental values measured by Hayer and Castanet \[41\] (-5400 ± 600 J/mol) as well as the assessed values by Liu et al. \[20\] (-4962 J/mol) and Kim et al. \[32\] (-5500 J/mol).” |
+| AuSb | [AuSb](https://data.orchid-project.org/compounds/AuSb.html) | -4.895 kJ/mol-atom | 363 | experimental |  | -5.168 (oqmd-1105404) | [3] Chevalier 1989; _cites Biltz 1934_ | p. 3; `ORC-2MQGSC5SZ6.2a9e2f` | “The heat of formation of the intermetallic compound AuSb, referred to the pure solid components was measured calorimetrically by: Jena and Bever \[16\], T = 273 K, AH = - 4351 J (g at.))'; by Kleppa \[17\], T = 723 K, AH = - 3138 J (g at.)-'; and by Biltz et al. \[18\], T = 363 K, AH = - 4895 J (g at.))'.” |
+| AuSb | [AuSb](https://data.orchid-project.org/compounds/AuSb.html) | -4.351 kJ/mol-atom | 273 | experimental |  | -5.168 (oqmd-1105404) | [3] Chevalier 1989; _cites Jena 1968_ | p. 3; `ORC-2MQGSC5SZ6.bc0abb` | “The heat of formation of the intermetallic compound AuSb, referred to the pure solid components was measured calorimetrically by: Jena and Bever \[16\], T = 273 K, AH = - 4351 J (g at.))'; by Kleppa \[17\], T = 723 K, AH = - 3138 J (g at.)-'; and by Biltz et al. \[18\], T = 363 K, AH = - 4895 J (g at.))'.” |
+| AuSb | [AuSb](https://data.orchid-project.org/compounds/AuSb.html) | -3.138 kJ/mol-atom | 723 | experimental |  | -5.168 (oqmd-1105404) | [3] Chevalier 1989; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a006) | p. 3; `ORC-2MQGSC5SZ6.7ef817` | “The heat of formation of the intermetallic compound AuSb, referred to the pure solid components was measured calorimetrically by: Jena and Bever \[16\], T = 273 K, AH = - 4351 J (g at.))'; by Kleppa \[17\], T = 723 K, AH = - 3138 J (g at.)-'; and by Biltz et al. \[18\], T = 363 K, AH = - 4895 J (g at.))'.” |
+| AuSb2 |  | -6.364 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kim 2002; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table III, p. 4, row 5; `ORC-E5NFJBJZ4V.4b0436` |  |
+| AuSb2 |  | -6.364 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table 2, p. 2, row 3; `ORC-QBIBDUA3LC.6c1094` |  |
+| AuSb2 |  | -5.54 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Liu 2003_ [doi](https://doi.org/10.1007/s11664-003-0240-x) | Table 2, p. 2, row 6; `ORC-BHOYVKYMGY.6b2e60` |  |
+| AuSb2 |  | -5.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Kim 2002_ [doi](https://doi.org/10.1007/s11664-002-0125-4) | Table 2, p. 2, row 5; `ORC-K6LKSCUPDV.861ad6` |  |
+| AuSb2 |  | -5.41 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table 2, p. 2, row 2; `ORC-4T2EX3FKWH.1dbd58` |  |
+| AuSb2 |  | -5.41 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kim 2002; _cites Chevalier 1989_ [doi](https://doi.org/10.1016/0040-6031%2889%2987147-3) | Table III, p. 4, row 4; `ORC-FPBFDILKWN.1da79d` |  |
+| AuSb2 |  | -5.40955 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Wang 2011 | p. 5; `ORC-VD4C6PJR6U.198dbb` | “The enthalpy of formation of AuSb2 referred to fcc A1(Au) and rhombohedral A7(Sb) at 298 K is calculated to be -5409.55 J/mol, which agrees well with the experimental values measured by Hayer and Castanet \[41\] (-5400 ± 600 J/mol) as well as the assessed values by Liu et al. \[20\] (-4962 J/mol) and Kim et al. \[32\] (-5500 J/mol).” |
 | AuSb2 |  | -5.4 kJ/mol (basis unstated) ± 0.6 | 298.15 | experimental |  |  | [2] Gierlotka 2013; _cites Hayer 1995_ | Table 2, p. 2, row 4; `ORC-O2HFB5F4VP` |  |
-| AuSb2 |  | -5.148 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013 | Table 2, p. 2, row 7; `ORC-3T7A4QOXU7` |  |
-| AuSb2 |  | -4.9 kJ/mol (basis unstated) | 363 | experimental |  |  | [1] Kim 2002; _cites Biltz 1934_ [doi](https://doi.org/10.1002/zaac.19342200202) | Table III, p. 4, row 1; `ORC-KOMUEHZIKL` |  |
-| AuSb2 |  | -4.9 kJ/mol (basis unstated) | 363 | experimental |  |  | [2] Gierlotka 2013; _cites Blitz 1934_ | Table 2, p. 2, row 8; `ORC-QOIYQMXN4S` |  |
+| AuSb2 |  | -5.148 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Gierlotka 2013 | Table 2, p. 2, row 7; `ORC-3T7A4QOXU7.b995db` |  |
+| AuSb2 |  | -4.9 kJ/mol (basis unstated) | 363 | experimental |  |  | [1] Kim 2002; _cites Biltz 1934_ [doi](https://doi.org/10.1002/zaac.19342200202) | Table III, p. 4, row 1; `ORC-KOMUEHZIKL.f4956c` |  |
+| AuSb2 |  | -4.9 kJ/mol (basis unstated) | 363 | experimental |  |  | [2] Gierlotka 2013; _cites Blitz 1934_ | Table 2, p. 2, row 8; `ORC-QOIYQMXN4S.15b03f` |  |
 | AuSb2 |  | -4.35 kJ/mol (basis unstated) ± 0.13 | 298.15 | experimental |  |  | [1] Kim 2002; _cites Jena 1968_ | Table III, p. 4, row 2; `ORC-FLEY5QWPG6` |  |
 | AuSb2 |  | -4.35 kJ/mol (basis unstated) ± 0.13 | 298.15 | experimental |  |  | [2] Gierlotka 2013; _cites Jena 1968_ | Table 2, p. 2, row 1; `ORC-QSPJIEFNOJ` |  |
-| AuSb2 |  | -3.14 kJ/mol (basis unstated) | 723 | experimental |  |  | [1] Kim 2002; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a006) | Table III, p. 4, row 3; `ORC-ALIZ7RB3FR` |  |
-| AuSb2 |  | -3.14 kJ/mol (basis unstated) | 723 | experimental |  |  | [2] Gierlotka 2013; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a006) | Table 2, p. 2, row 9; `ORC-MBGFCGHQ42` |  |
+| AuSb2 |  | -3.14 kJ/mol (basis unstated) | 723 | experimental |  |  | [1] Kim 2002; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a006) | Table III, p. 4, row 3; `ORC-ALIZ7RB3FR.f4e404` |  |
+| AuSb2 |  | -3.14 kJ/mol (basis unstated) | 723 | experimental |  |  | [2] Gierlotka 2013; _cites Kleppa 1956_ [doi](https://doi.org/10.1021/j150541a006) | Table 2, p. 2, row 9; `ORC-MBGFCGHQ42.fe8329` |  |
 
 ## Sources
 
@@ -132,10 +132,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -145,42 +145,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

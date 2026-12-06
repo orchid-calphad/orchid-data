@@ -31,9 +31,9 @@ Table: Mixing / partial, Ba system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 0 | Bcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 16; `ORC-RIAAFE4Z6F` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 0 | Fcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 21; `ORC-JFLLJLLIJE` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 0 | Hcp; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 26; `ORC-CHPMSHGULC` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 0 | Bcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 16; `ORC-RIAAFE4Z6F.e04698` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 0 | Fcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 21; `ORC-JFLLJLLIJE.ac9eac` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 0 | Hcp; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 26; `ORC-CHPMSHGULC.349d6b` |  |
 
 ### Crystal structure (19)
 
@@ -43,9 +43,9 @@ Table: Crystal structure, Ba system
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 5.012 Å | 0 | (Ba); _alloy: Ba 1_ | DFT | [2] Li 2013 | Table 1, p. 2, row 13; `ORC-KWJPOTICYW` |  |
 | Lattice a | 4.991 Å | 0 | (Ba); _(Ba): Ba 1_ | DFT | [3] Benhafid 2019 | Table 1, p. 2, row 12; `ORC-PXR653NUKJ.c26402` |  |
-| Lattice a; _printed: a_ | 4.999 Å | 0 | Bcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 16; `ORC-XZB5TUT3XV` |  |
-| Lattice a; _printed: a_ | 6.316 Å | 0 | Fcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 21; `ORC-V3XV6XGL3Y` |  |
-| Lattice a; _printed: a_ | 4.448 Å | 0 | Hcp; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 26; `ORC-QCLR4BIFAS` |  |
+| Lattice a; _printed: a_ | 4.999 Å | 0 | Bcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 16; `ORC-XZB5TUT3XV.cb4f12` |  |
+| Lattice a; _printed: a_ | 6.316 Å | 0 | Fcc; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 21; `ORC-V3XV6XGL3Y.c4c783` |  |
+| Lattice a; _printed: a_ | 4.448 Å | 0 | Hcp; _alloy: Ba 1_ | DFT | [1] Shang 2007 | Table 2, p. 2, row 26; `ORC-QCLR4BIFAS.99b5e0` |  |
 | Lattice a | 5.013 Å | 298.15 | (Ba); _(Ba): Ba 1_ | experimental | [3] Benhafid 2019; _cites Hirst 1956_ [doi](https://doi.org/10.1021/j150537a011) | Table 1, p. 2, row 11; `ORC-PYJOZCXBIV.dea7be` |  |
 | Lattice a | 5.021 Å | 298.15 | (Ba); _alloy: Ba 1_ | experimental | [2] Li 2013; _cites Bruzzone 1966_ | Table 1, p. 2, row 12; `ORC-RYTLPCURVF` |  |
 | Lattice a | 0.5023 not_printed | 298.15 | (βCa, Ba); _(βCa, Ba): Ba 1_ | unspecified | [4] Alcock 1986; _cites ref. 1_ | Table 1, p. 2, row 4; `ORC-XA64SQ3LNS` |  |
@@ -58,8 +58,8 @@ Table: Crystal structure, Ba system
 | Lattice b | 4.36 Å | 298.15 | Bcc-Ba | DFT | [5] Liu 2019 | Table 1, p. 4, row 2; `ORC-ZD7LB4IZLP.ea07ce` |  |
 | Lattice c | 4.35 Å | 298.15 | Bcc-Ba | experimental | [5] Liu 2019; _cites Evers 1992_ [doi](https://doi.org/10.1016/0925-8388%2892%2990586-x) | Table 1, p. 4, row 1; `ORC-2FWUWERKCR.9674a5` |  |
 | Lattice c | 4.36 Å | 298.15 | Bcc-Ba | DFT | [5] Liu 2019 | Table 1, p. 4, row 2; `ORC-ZD7LB4IZLP.c21c10` |  |
-| Molar volume; _printed: V0_ | 62.875 Å3/atom |  | Ba | experimental | [5] Liu 2019; _cites Evers 1992_ [doi](https://doi.org/10.1016/0925-8388%2892%2990586-x) | Table 2, p. 4, row 2; `ORC-F2TI5GPVK3.008acf` |  |
-| Molar volume; _printed: V0_ | 62.522 Å3/atom | 0 | Ba | DFT | [5] Liu 2019 | Table 2, p. 4, row 1; `ORC-RJNENUUHTK.7e994d` |  |
+| Molar volume; _printed: V0_ | 62.875 Å3/atom |  | Ba | experimental | [5] Liu 2019; _cites Evers 1992_ [doi](https://doi.org/10.1016/0925-8388%2892%2990586-x) | Table 2, p. 4, row 2; `ORC-F2TI5GPVK3.f2ec66` |  |
+| Molar volume; _printed: V0_ | 62.522 Å3/atom | 0 | Ba | DFT | [5] Liu 2019 | Table 2, p. 4, row 1; `ORC-RJNENUUHTK.f2d847` |  |
 
 ## Sources
 
@@ -74,8 +74,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -85,22 +85,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

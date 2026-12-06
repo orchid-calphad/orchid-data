@@ -62,48 +62,48 @@ Table: Enthalpies of formation, O–U system (44)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -327.265 kJ/mol-atom | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Burdese 1958_ | Table 10, p. 8, row 20; `ORC-JXRMSJESWZ` |  |
+| U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -327.265 kJ/mol-atom | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Burdese 1958_ | Table 10, p. 8, row 20; `ORC-JXRMSJESWZ.ad24e0` |  |
 | U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -325.781 kJ/mol-atom ± 1.17913 | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Popov 1957_ [doi](https://doi.org/10.1007/bf01489634) | Table 10, p. 8, row 18; `ORC-BINDL33Z3F` |  |
 | U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.983 kJ/mol-atom ± 0.228218 | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Huber 1969_ [doi](https://doi.org/10.1016/0021-9614%2869%2990046-9) | Table 10, p. 8, row 17; `ORC-DQTILNZCUZ` |  |
 | U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.982 kJ/mol-atom ± 0.227273 | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 21; `ORC-2QTBGDKN7R.9e917b` |  |
-| U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.869 kJ/mol-atom | 298.15 | model | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002 | Table 10, p. 8, row 22; `ORC-OF5TA7DHXW.332eb4` |  |
+| U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.869 kJ/mol-atom | 298.15 | model | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002 | Table 10, p. 8, row 22; `ORC-OF5TA7DHXW.7da627` |  |
 | U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.869 kJ/mol-atom ± 0.760727 | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Rand 1963_ | Table 10, p. 8, row 19; `ORC-HP4S7PXZM7` |  |
 | U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.64 kJ/mol-atom ± 0.608582 | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Huber 1952_ [doi](https://doi.org/10.1021/ja01133a056) | Table 10, p. 8, row 16; `ORC-S3ZG2MBUFO` |  |
-| U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -321.483 kJ/mol-atom | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Mixter 1912_ [doi](https://doi.org/10.1002/zaac.19120780119) | Table 10, p. 8, row 15; `ORC-LT4Z22F4ZN` |  |
-| U3O8 (s) | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -325.22 kJ/mol-atom | 298.15 | model | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [2] Guéneau 2002 | Table 4, p. 9, row 5; `ORC-CGXG2LYDLD.cfa217` |  |
+| U3O8 | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -321.483 kJ/mol-atom | 298.15 | experimental | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [1] Chevalier 2002; _cites Mixter 1912_ [doi](https://doi.org/10.1002/zaac.19120780119) | Table 10, p. 8, row 15; `ORC-LT4Z22F4ZN.c64219` |  |
+| U3O8 (s) | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -325.22 kJ/mol-atom | 298.15 | model | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [2] Guéneau 2002 | Table 4, p. 9, row 5; `ORC-CGXG2LYDLD.aaba93` |  |
 | U3O8 (s) | [U3O8](https://data.orchid-project.org/compounds/U3O8.html) | -324.979 kJ/mol-atom ± 0.218 | 298.15 | model | -357.65 (mp-aaaaaalw) | -323.13 (oqmd-5464) | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 6; `ORC-2EUAFG7A5P.4e7fd1` |  |
-| U4O9 |  | -350.04 kJ/mol-atom | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Burdese 1958_ | Table 10, p. 8, row 12; `ORC-LOILM6JJDF` |  |
+| U4O9 |  | -350.04 kJ/mol-atom | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Burdese 1958_ | Table 10, p. 8, row 12; `ORC-LOILM6JJDF.c37858` |  |
 | U4O9 |  | -347.077 kJ/mol-atom ± 0.538462 | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 13; `ORC-7IP3Y4UNA3.d6c98c` |  |
-| U4O9 |  | -347.077 kJ/mol-atom | 298.15 | model |  |  | [1] Chevalier 2002 | Table 10, p. 8, row 14; `ORC-EPLGXKZ6WU.b4773c` |  |
+| U4O9 |  | -347.077 kJ/mol-atom | 298.15 | model |  |  | [1] Chevalier 2002 | Table 10, p. 8, row 14; `ORC-EPLGXKZ6WU.74e077` |  |
 | U4O9 |  | -346.982 kJ/mol-atom ± 1.15865 | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Fitzgibbon 1967_ [doi](https://doi.org/10.1021/je60032a039) | Table 10, p. 8, row 6; `ORC-6J45QBQACM` |  |
 | U4O9 |  | -346.95 kJ/mol-atom ± 1.28738 | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Rand 1963_ | Table 10, p. 8, row 8; `ORC-3NYZH37FQR` |  |
-| U4O9 |  | -345.437 kJ/mol-atom | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Duquesnoy 1964_ | Table 10, p. 8, row 10; `ORC-YYPLL34JZZ` |  |
+| U4O9 |  | -345.437 kJ/mol-atom | 298.15 | experimental |  |  | [1] Chevalier 2002; _cites Duquesnoy 1964_ | Table 10, p. 8, row 10; `ORC-YYPLL34JZZ.acfeb9` |  |
 | U4O9 (s) |  | -347.077 kJ/mol-atom ± 0.523 | 298.15 | model |  |  | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 4; `ORC-JAS6F66KNN.682a48` |  |
-| U4O9 (s) |  | -346.864 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 3; `ORC-ARH6QFMUVX.c56014` |  |
-| UO (g) |  | 7.954 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 11; `ORC-SAHSUVBSIT.0df3aa` |  |
+| U4O9 (s) |  | -346.864 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 3; `ORC-ARH6QFMUVX.13c539` |  |
+| UO (g) |  | 7.954 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 11; `ORC-SAHSUVBSIT.83980a` |  |
 | UO (g) |  | 15.25 kJ/mol-atom ± 8.5 | 298.15 | model |  |  | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 12; `ORC-KFBTWYZAFF.209a9b` |  |
-| UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.637 kJ/mol-atom | 298.15 | model | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002 | Table 10, p. 8, row 5; `ORC-E4WJ4DM2JX.eeaeb6` |  |
+| UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.637 kJ/mol-atom | 298.15 | model | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002 | Table 10, p. 8, row 5; `ORC-E4WJ4DM2JX.d104b9` |  |
 | UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.637 kJ/mol-atom ± 0.278933 | 298.15 | experimental | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002; _cites Rand 1978_ | Table 10, p. 8, row 3; `ORC-RWSO6GJ6PB.39ba8c` |  |
-| UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.637 kJ/mol-atom | 298.15 | experimental | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 4; `ORC-T4WJT4BQP5.4c7213` |  |
+| UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.637 kJ/mol-atom | 298.15 | experimental | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 4; `ORC-T4WJT4BQP5.29ed65` |  |
 | UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.637 kJ/mol-atom ± 0.278933 | 298.15 | experimental | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002; _cites Huber 1969_ [doi](https://doi.org/10.1016/0021-9614%2869%2990046-9) | Table 10, p. 8, row 1; `ORC-XB7LFM5ZC5` |  |
 | UO2 | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.219 kJ/mol-atom ± 0.8368 | 298.15 | experimental | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [1] Chevalier 2002; _cites Rand 1963_ | Table 10, p. 8, row 2; `ORC-R46T3CX36D` |  |
 | UO2 (g) |  | -159.267 kJ/mol-atom ± 6.667 | 298.15 | model |  |  | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 14; `ORC-52W2CDZBY4.dc559e` |  |
-| UO2 (g) |  | -158.176 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 13; `ORC-O4MOZLURZJ.ceb2c2` |  |
+| UO2 (g) |  | -158.176 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 13; `ORC-O4MOZLURZJ.d32d51` |  |
 | UO2 (s) | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.667 kJ/mol-atom ± 0.333 | 298.15 | model | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 2; `ORC-KGDWLXXJ7L.b8eb71` |  |
-| UO2 (s) | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.374 kJ/mol-atom | 298.15 | model | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [2] Guéneau 2002 | Table 4, p. 9, row 1; `ORC-WJS56OFWF2.db26d2` |  |
-| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -317.879 kJ/mol-atom | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Mixter 1912_ [doi](https://doi.org/10.1002/zaac.19120780119) | Table 10, p. 8, row 23; `ORC-BMPPU42IE7` |  |
+| UO2 (s) | [UO2](https://data.orchid-project.org/compounds/UO2.html) | -361.374 kJ/mol-atom | 298.15 | model | -361.862 (mp-aaaaacjl) | -368.505 (oqmd-20358) | [2] Guéneau 2002 | Table 4, p. 9, row 1; `ORC-WJS56OFWF2.edeeb5` |  |
+| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -317.879 kJ/mol-atom | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Mixter 1912_ [doi](https://doi.org/10.1002/zaac.19120780119) | Table 10, p. 8, row 23; `ORC-BMPPU42IE7.d1162f` |  |
 | UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -309.407 kJ/mol-atom ± 0.4707 | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Vidavskii 1965_ | Table 10, p. 8, row 28; `ORC-5ZBHGDRWSZ` |  |
-| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -307.942 kJ/mol-atom | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Burdese 1958_ | Table 10, p. 8, row 30; `ORC-WEJ7JF5DM7` |  |
+| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -307.942 kJ/mol-atom | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Burdese 1958_ | Table 10, p. 8, row 30; `ORC-WEJ7JF5DM7.a7c8b9` |  |
 | UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -307.001 kJ/mol-atom ± 1.046 | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Cordfunke 1965_ [doi](https://doi.org/10.1039/tf9656100050) | Table 10, p. 8, row 27; `ORC-M3KGYFSANX.22068f` |  |
 | UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -306.478 kJ/mol-atom ± 2.092 | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Rand 1963_ | Table 10, p. 8, row 26; `ORC-3B6ALRURNQ` |  |
-| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -306.129 kJ/mol-atom | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Biltz 1928_ | Table 10, p. 8, row 24; `ORC-HRR3N5ZPTU` |  |
+| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -306.129 kJ/mol-atom | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Biltz 1928_ | Table 10, p. 8, row 24; `ORC-HRR3N5ZPTU.758118` |  |
 | UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -306.025 kJ/mol-atom ± 0.65 | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Johnson 1978_ [doi](https://doi.org/10.1016/0021-9614%2878%2990046-0) | Table 10, p. 8, row 32; `ORC-FI4CELD56Y` |  |
 | UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -305.95 kJ/mol-atom ± 0.5 | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 33; `ORC-22YU3WTHSU.11f98d` |  |
-| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -305.95 kJ/mol-atom | 298.15 | model | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002 | Table 10, p. 8, row 34; `ORC-ZBNU4LYAXN.e66d89` |  |
+| UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -305.95 kJ/mol-atom | 298.15 | model | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002 | Table 10, p. 8, row 34; `ORC-ZBNU4LYAXN.fd5bfd` |  |
 | UO3 | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -305.746 kJ/mol-atom ± 1.4644 | 298.15 | experimental | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [1] Chevalier 2002; _cites Fitzgibbon 1967_ [doi](https://doi.org/10.1021/je60032a039) | Table 10, p. 8, row 25; `ORC-5OOJQ5V2RS` |  |
 | UO3 (g) |  | -199.8 kJ/mol-atom ± 0.375 | 298.15 | model |  |  | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 16; `ORC-B4PR3PU365.1dabf4` |  |
-| UO3 (g) |  | -198.613 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 15; `ORC-U6QFEWSDKO.90f187` |  |
-| UO3 (s) | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -305.95 kJ/mol-atom | 298.15 | model | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [2] Guéneau 2002 | Table 4, p. 9, row 7; `ORC-VJKQQEBA2V.4dc903` |  |
+| UO3 (g) |  | -198.613 kJ/mol-atom | 298.15 | model |  |  | [2] Guéneau 2002 | Table 4, p. 9, row 15; `ORC-U6QFEWSDKO.e4cd27` |  |
+| UO3 (s) | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -305.95 kJ/mol-atom | 298.15 | model | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [2] Guéneau 2002 | Table 4, p. 9, row 7; `ORC-VJKQQEBA2V.19b0b1` |  |
 | UO3 (s) | [UO3](https://data.orchid-project.org/compounds/UO3.html) | -304.375 kJ/mol-atom ± 0.75 | 298.15 | model | -348.521 (mp-aaaaaaol) | -302.1 (oqmd-32532) | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 8; `ORC-NBHL4NNFQR.65f769` |  |
 | UO3(s) |  | -304375 per mol-atom ± 750 | 298.15 | model |  |  | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 8; `ORC-NBHL4NNFQR.30e385` |  |
 
@@ -916,62 +916,62 @@ Table: Heat capacity / entropy / enthalpy, O–U system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Entropy; _printed: S°\_f(298.15 K)_ | 25.6864 J/mol-atom/K ± 0.0454545 | 298.15 | U3O8; _alloy: U 0.272727_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 21; `ORC-2QTBGDKN7R.be139a` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 25.6746 J/mol-atom/K | 298.15 | U3O8; _alloy: U 0.272727_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 22; `ORC-OF5TA7DHXW.4ea9d9` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 25.6746 J/mol-atom/K | 298.15 | U3O8; _alloy: U 0.272727_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 22; `ORC-OF5TA7DHXW.9c7936` |  |
 | Entropy; _printed: S0 (298 K)_ | 25.68 per mol-atom ± 0.05 | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 6; `ORC-2EUAFG7A5P.0acc88` |  |
 | Entropy; _printed: S0 (298 K)_ | 25.68 J/mol-atom/K ± 0.05 | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 6; `ORC-2EUAFG7A5P.2263d1` |  |
-| Entropy; _printed: S0 (298 K)_ | 25.83 J/mol-atom/K | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 5; `ORC-CGXG2LYDLD.3c4990` |  |
+| Entropy; _printed: S0 (298 K)_ | 25.83 J/mol-atom/K | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 5; `ORC-CGXG2LYDLD.f7a3e5` |  |
 | Entropy; _printed: S°\_f(298.15 K)_ | 25.7 J/mol-atom/K ± 0.0538462 | 298.15 | U4O9; _alloy: U 0.307692_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 13; `ORC-7IP3Y4UNA3.6d7e2b` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 25.7 J/mol-atom/K | 298.15 | U4O9; _alloy: U 0.307692_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 14; `ORC-EPLGXKZ6WU.3bafdf` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 25.7 J/mol-atom/K | 298.15 | U4O9; _alloy: U 0.307692_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 14; `ORC-EPLGXKZ6WU.1ad2fc` |  |
 | Entropy; _printed: S°\_f(298.15 K)_ | 25.841 J/mol-atom/K ± 0.0257477 | 298.15 | U4O9; _alloy: U 0.307692_ | experimental | [1] Chevalier 2002; _cites Osborne 1957_ [doi](https://doi.org/10.1021/ja01560a008) | Table 10, p. 8, row 7; `ORC-GSUCRMLDTW` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 25.6679 J/mol-atom/K | 298.15 | U4O9; _alloy: U 0.307692_ | experimental | [1] Chevalier 2002; _cites Macleod 1972_ [doi](https://doi.org/10.1016/0021-9614%2872%2990042-0) | Table 10, p. 8, row 11; `ORC-R7K6J2XEJJ` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 26.887 J/mol-atom/K | 298.15 | U4O9; _alloy: U 0.307692_ | experimental | [1] Chevalier 2002; _cites Gronvold 1970_ | Table 10, p. 8, row 9; `ORC-WDLVUYG56E` |  |
-| Entropy; _printed: S0 (298 K)_ | 25.73 J/mol-atom/K | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 3; `ORC-ARH6QFMUVX.21b037` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 25.6679 J/mol-atom/K | 298.15 | U4O9; _alloy: U 0.307692_ | experimental | [1] Chevalier 2002; _cites Macleod 1972_ [doi](https://doi.org/10.1016/0021-9614%2872%2990042-0) | Table 10, p. 8, row 11; `ORC-R7K6J2XEJJ.fdf5be` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 26.887 J/mol-atom/K | 298.15 | U4O9; _alloy: U 0.307692_ | experimental | [1] Chevalier 2002; _cites Gronvold 1970_ | Table 10, p. 8, row 9; `ORC-WDLVUYG56E.cccdbc` |  |
+| Entropy; _printed: S0 (298 K)_ | 25.73 J/mol-atom/K | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 3; `ORC-ARH6QFMUVX.14c578` |  |
 | Entropy; _printed: S0 (298 K)_ | 25.7 per mol-atom ± 0.5 | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 4; `ORC-JAS6F66KNN.830490` |  |
 | Entropy; _printed: S0 (298 K)_ | 25.7 J/mol-atom/K ± 0.5 | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 4; `ORC-JAS6F66KNN.df43e4` |  |
 | Entropy; _printed: S0 (298 K)_ | 124.4 J/mol-atom/K ± 1 | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 12; `ORC-KFBTWYZAFF.3dc430` |  |
 | Entropy; _printed: S0 (298 K)_ | 124.4 per mol-atom ± 1 | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 12; `ORC-KFBTWYZAFF.cb4d8f` |  |
-| Entropy; _printed: S0 (298 K)_ | 126.1 J/mol-atom/K | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 11; `ORC-SAHSUVBSIT.4bcc25` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 25.6758 J/mol-atom/K | 298.15 | UO2; _alloy: U 0.333333_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 5; `ORC-E4WJ4DM2JX.e0942a` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 25.6758 J/mol-atom/K | 298.15 | UO2; _alloy: U 0.333333_ | experimental | [1] Chevalier 2002; _cites Rand 1978_ | Table 10, p. 8, row 3; `ORC-RWSO6GJ6PB.31c653` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 25.6758 J/mol-atom/K | 298.15 | UO2; _alloy: U 0.333333_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 4; `ORC-T4WJT4BQP5.64d6b9` |  |
+| Entropy; _printed: S0 (298 K)_ | 126.1 J/mol-atom/K | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 11; `ORC-SAHSUVBSIT.51a801` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 25.6758 J/mol-atom/K | 298.15 | UO2; _alloy: U 0.333333_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 5; `ORC-E4WJ4DM2JX.5a03f7` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 25.6758 J/mol-atom/K | 298.15 | UO2; _alloy: U 0.333333_ | experimental | [1] Chevalier 2002; _cites Rand 1978_ | Table 10, p. 8, row 3; `ORC-RWSO6GJ6PB.a9ef7f` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 25.6758 J/mol-atom/K | 298.15 | UO2; _alloy: U 0.333333_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 4; `ORC-T4WJT4BQP5.6421da` |  |
 | Entropy; _printed: S0 (298 K)_ | 88.8 J/mol-atom/K ± 1.33 | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 14; `ORC-52W2CDZBY4.04466b` |  |
 | Entropy; _printed: S0 (298 K)_ | 88.8 per mol-atom ± 1.33 | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 14; `ORC-52W2CDZBY4.812723` |  |
-| Entropy; _printed: S0 (298 K)_ | 88.8 J/mol-atom/K | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 13; `ORC-O4MOZLURZJ.5adaab` |  |
+| Entropy; _printed: S0 (298 K)_ | 88.8 J/mol-atom/K | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 13; `ORC-O4MOZLURZJ.216dd9` |  |
 | Entropy; _printed: S0 (298 K)_ | 25.68 J/mol-atom/K ± 0.07 | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 2; `ORC-KGDWLXXJ7L.c219cf` |  |
 | Entropy; _printed: S0 (298 K)_ | 25.68 per mol-atom ± 0.07 | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 2; `ORC-KGDWLXXJ7L.d29478` |  |
-| Entropy; _printed: S0 (298 K)_ | 25.65 J/mol-atom/K | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 1; `ORC-WJS56OFWF2.2e9cf7` |  |
+| Entropy; _printed: S0 (298 K)_ | 25.65 J/mol-atom/K | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 1; `ORC-WJS56OFWF2.f43d0a` |  |
 | Entropy; _printed: S°\_f(298.15 K)_ | 24.0275 J/mol-atom/K ± 0.1 | 298.15 | UO3; _alloy: U 0.25_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 33; `ORC-22YU3WTHSU.5930f2` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 21.2755 J/mol-atom/K | 298.15 | UO3; _alloy: U 0.25_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1965_ [doi](https://doi.org/10.1039/tf9656100050) | Table 10, p. 8, row 27; `ORC-M3KGYFSANX.55ff17` |  |
-| Entropy; _printed: S°\_f(298.15 K)_ | 24.0275 J/mol-atom/K | 298.15 | UO3; _alloy: U 0.25_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 31; `ORC-M5Z7DPJRG6` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 21.2755 J/mol-atom/K | 298.15 | UO3; _alloy: U 0.25_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1965_ [doi](https://doi.org/10.1039/tf9656100050) | Table 10, p. 8, row 27; `ORC-M3KGYFSANX.44a988` |  |
+| Entropy; _printed: S°\_f(298.15 K)_ | 24.0275 J/mol-atom/K | 298.15 | UO3; _alloy: U 0.25_ | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | Table 10, p. 8, row 31; `ORC-M5Z7DPJRG6.5b87f1` |  |
 | Entropy; _printed: S°\_f(298.15 K)_ | 24.6543 J/mol-atom/K ± 0.0625 | 298.15 | UO3; _alloy: U 0.25_ | experimental | [1] Chevalier 2002; _cites Jones 1952_ [doi](https://doi.org/10.1063/1.1700518) | Table 10, p. 8, row 29; `ORC-WGGAK7S3TN` |  |
 | Entropy; _printed: S°\_f(298.15 K)_ | 24.0275 J/mol-atom/K ± 0.1 | 298.15 | UO3; _alloy: U 0.25_ | model | [1] Chevalier 2002 | Table 10, p. 8, row 34; `ORC-ZBNU4LYAXN.309856` |  |
 | Entropy; _printed: S0 (298 K)_ | 77.4 per mol-atom ± 0.5 | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 16; `ORC-B4PR3PU365.40bd5d` |  |
 | Entropy; _printed: S0 (298 K)_ | 77.4 J/mol-atom/K ± 0.5 | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 16; `ORC-B4PR3PU365.9829e5` |  |
-| Entropy; _printed: S0 (298 K)_ | 77.4 J/mol-atom/K | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 15; `ORC-U6QFEWSDKO.e2e472` |  |
+| Entropy; _printed: S0 (298 K)_ | 77.4 J/mol-atom/K | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 15; `ORC-U6QFEWSDKO.4cf9c6` |  |
 | Entropy; _printed: S0 (298 K)_ | 24.92 J/mol-atom/K ± 0.33 | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 8; `ORC-NBHL4NNFQR.184983` |  |
 | Entropy; _printed: S0 (298 K)_ | 24.92 per mol-atom ± 0.33 | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 8; `ORC-NBHL4NNFQR.9a4e16` |  |
-| Entropy; _printed: S0 (298 K)_ | 24.03 J/mol-atom/K | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 7; `ORC-VJKQQEBA2V.8abf86` |  |
+| Entropy; _printed: S0 (298 K)_ | 24.03 J/mol-atom/K | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 7; `ORC-VJKQQEBA2V.9ede57` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 21.63 J/mol-atom/K ± 0.04 | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 6; `ORC-2EUAFG7A5P.85e26b` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 21.63 per mol-atom ± 0.04 | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 6; `ORC-2EUAFG7A5P.b64195` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 21.73 J/mol-atom/K | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 5; `ORC-CGXG2LYDLD.d64f3b` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 22.35 J/mol-atom/K | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 3; `ORC-ARH6QFMUVX.0a724d` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 21.73 J/mol-atom/K | 298.15 | U3O8 (s); _alloy: U 0.272727_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 5; `ORC-CGXG2LYDLD.53c248` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 22.35 J/mol-atom/K | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 3; `ORC-ARH6QFMUVX.dd7283` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 22.57 J/mol-atom/K ± 0.05 | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 4; `ORC-JAS6F66KNN.685103` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 22.57 per mol-atom ± 0.05 | 298.15 | U4O9 (s); _alloy: U 0.307692_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 4; `ORC-JAS6F66KNN.bb30ce` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 21 J/mol-atom/K ± 1 | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 12; `ORC-KFBTWYZAFF.1e4ae6` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 21 per mol-atom ± 1 | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 12; `ORC-KFBTWYZAFF.dad5d3` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 19.67 J/mol-atom/K | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 11; `ORC-SAHSUVBSIT.6eb5d4` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 19.67 J/mol-atom/K | 298.15 | UO (g); _alloy: U 0.5_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 11; `ORC-SAHSUVBSIT.66d90d` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 19.83 per mol-atom ± 0.67 | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 14; `ORC-52W2CDZBY4.19f198` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 19.83 J/mol-atom/K ± 0.67 | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 14; `ORC-52W2CDZBY4.787b74` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 19.84 J/mol-atom/K | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 13; `ORC-O4MOZLURZJ.86d5e5` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 19.84 J/mol-atom/K | 298.15 | UO2 (g); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 13; `ORC-O4MOZLURZJ.212acd` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 21.2 J/mol-atom/K ± 0.03 | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 2; `ORC-KGDWLXXJ7L.b95627` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 21.2 per mol-atom ± 0.03 | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 2; `ORC-KGDWLXXJ7L.b9d7c7` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 20.98 J/mol-atom/K | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 1; `ORC-WJS56OFWF2.ad73b1` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 20.98 J/mol-atom/K | 298.15 | UO2 (s); _alloy: U 0.333333_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 1; `ORC-WJS56OFWF2.af0358` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 16.12 J/mol-atom/K ± 0.5 | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 16; `ORC-B4PR3PU365.879f1f` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 16.12 per mol-atom ± 0.5 | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 16; `ORC-B4PR3PU365.a2a082` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 16.12 J/mol-atom/K | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 15; `ORC-U6QFEWSDKO.afae9f` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 16.12 J/mol-atom/K | 298.15 | UO3 (g); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 15; `ORC-U6QFEWSDKO.6e8814` |  |
 | Heat capacity; _printed: C0p (298 K)_ | 20.46 J/mol-atom/K ± 0.07 | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 8; `ORC-NBHL4NNFQR.57b247` |  |
 | Heat capacity; _printed: Cp0 (298 K)_ | 20.46 per mol-atom ± 0.07 | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002; _cites Grenthe 1992_ | Table 4, p. 9, row 8; `ORC-NBHL4NNFQR.919e49` |  |
-| Heat capacity; _printed: C0p (298 K)_ | 20.42 J/mol-atom/K | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 7; `ORC-VJKQQEBA2V.8e168c` |  |
+| Heat capacity; _printed: C0p (298 K)_ | 20.42 J/mol-atom/K | 298.15 | UO3 (s); _alloy: U 0.25_ | model | [2] Guéneau 2002 | Table 4, p. 9, row 7; `ORC-VJKQQEBA2V.168d4f` |  |
 
 ### Other property (11)
 
@@ -979,17 +979,17 @@ Table: Other property, O–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Other; _printed: enthalpy of transition_ | 2845 J mol 1 | 330 | U4O9 | experimental | [1] Chevalier 2002; _cites Gotoo 1965_ [doi](https://doi.org/10.1016/0022-3697%2865%2990061-2) | p. 11; `ORC-U4DXCOIE7P.aa387f` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
-| Other; _printed: enthalpy of transition_ | 2527 unspecified ± 50 | 342 | U4O9 | experimental | [1] Chevalier 2002; _cites Inaba 1973_ | p. 11; `ORC-U4DXCOIE7P.b9167a` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
-| Other; _printed: enthalpy of transition_ | 2510 unspecified ± 33 | 348 | U4O9 | experimental | [1] Chevalier 2002; _cites Westrum 1965_ [doi](https://doi.org/10.1021/j100893a515) | p. 11; `ORC-U4DXCOIE7P.0f21d4` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
-| Other; _printed: enthalpy of transition_ | 2760 unspecified ± 280 | 348 | U4O9 | experimental | [1] Chevalier 2002; _cites Gronvold 1970_ | p. 11; `ORC-U4DXCOIE7P.1aae82` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
-| Other; _printed: enthalpy of transition_ | 2594 unspecified | 348 | U4O9 | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | p. 11; `ORC-U4DXCOIE7P.f99467` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
+| Other; _printed: enthalpy of transition_ | 2845 J/mol (basis unstated) | 330 | U4O9 | experimental | [1] Chevalier 2002; _cites Gotoo 1965_ [doi](https://doi.org/10.1016/0022-3697%2865%2990061-2) | p. 11; `ORC-U4DXCOIE7P.0c0d3a` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
+| Other; _printed: enthalpy of transition_ | 2527 J/mol (basis unstated) ± 50 | 342 | U4O9 | experimental | [1] Chevalier 2002; _cites Inaba 1973_ | p. 11; `ORC-U4DXCOIE7P.b0e421` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
+| Other; _printed: enthalpy of transition_ | 2510 J/mol (basis unstated) ± 33 | 348 | U4O9 | experimental | [1] Chevalier 2002; _cites Westrum 1965_ [doi](https://doi.org/10.1021/j100893a515) | p. 11; `ORC-U4DXCOIE7P.54fa7f` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
+| Other; _printed: enthalpy of transition_ | 2594 J/mol (basis unstated) | 348 | U4O9 | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | p. 11; `ORC-U4DXCOIE7P.ba0b7a` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
+| Other; _printed: enthalpy of transition_ | 2760 J/mol (basis unstated) ± 280 | 348 | U4O9 | experimental | [1] Chevalier 2002; _cites Gronvold 1970_ | p. 11; `ORC-U4DXCOIE7P.c857ab` | “A k-type anomaly was observed with a maximum at 330 K, and an associated enthalpy of transition equal to 2845 J mol1 \[51\], 348 K, 2510  33 J mol1 \[52\], 348 K, 2760  280 J mol1 \[53\], 2427 J mol1 \[54\], 342 K, 2527  50 J mol1 \[55\], 348 K, 2594 J mol1 \[37\]. A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-…” |
 | Other; _printed: enthalpy of transition_ | 172 J mol 1 ± 4 | 482.7 | U3O8 | experimental | [1] Chevalier 2002; _cites Popov 1958_ | p. 11; `ORC-GSD7BMN2PE.fbb2ec` | “\[59\] from 310 to 970 K. A reversible k-type anomaly was observed at 482.7 K with an enthalpy of transition of 172  4 J mol1 \[56\], 481 K \[57\]. Three k-type anomalies were observed at 483, 568 and 850 K, indicating second-order phase transitions, with associated enthalpies of transition of 405  21, 444  21, 942  81 J mol1 \[58\] assessed by Cordfunke et al. \[37\].” |
 | Other; _printed: enthalpy of transition_ | 405 J mol 1 ± 21 | 483 | U3O8 | experimental | [1] Chevalier 2002; _cites Maglic 2002_ | p. 11; `ORC-GSD7BMN2PE.f97b36` | “\[59\] from 310 to 970 K. A reversible k-type anomaly was observed at 482.7 K with an enthalpy of transition of 172  4 J mol1 \[56\], 481 K \[57\]. Three k-type anomalies were observed at 483, 568 and 850 K, indicating second-order phase transitions, with associated enthalpies of transition of 405  21, 444  21, 942  81 J mol1 \[58\] assessed by Cordfunke et al. \[37\].” |
 | Other; _printed: enthalpy of transition_ | 444 J mol 1 ± 21 | 568 | U3O8 | experimental | [1] Chevalier 2002; _cites Maglic 2002_ | p. 11; `ORC-GSD7BMN2PE.e978df` | “\[59\] from 310 to 970 K. A reversible k-type anomaly was observed at 482.7 K with an enthalpy of transition of 172  4 J mol1 \[56\], 481 K \[57\]. Three k-type anomalies were observed at 483, 568 and 850 K, indicating second-order phase transitions, with associated enthalpies of transition of 405  21, 444  21, 942  81 J mol1 \[58\] assessed by Cordfunke et al. \[37\].” |
 | Other; _printed: enthalpy of transition_ | 942 J mol 1 ± 81 | 850 | U3O8 | experimental | [1] Chevalier 2002; _cites Maglic 2002_ | p. 11; `ORC-GSD7BMN2PE.5f3045` | “\[59\] from 310 to 970 K. A reversible k-type anomaly was observed at 482.7 K with an enthalpy of transition of 172  4 J mol1 \[56\], 481 K \[57\]. Three k-type anomalies were observed at 483, 568 and 850 K, indicating second-order phase transitions, with associated enthalpies of transition of 405  21, 444  21, 942  81 J mol1 \[58\] assessed by Cordfunke et al. \[37\].” |
-| Other; _printed: enthalpy increment_ | 11900 J mol 1 | 1400 |  | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | p. 11; `ORC-U4DXCOIE7P.004f2e` | “A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-disorder transition occurs at 1398  8 K with an associated enthalpy increment of 9372  418 J mol1 \[54\], 1400 K and 11900 J mol1 \[37\].” |
-| Other; _printed: enthalpy of transition_ | 1824.22 J | 2670 | UO2 | experimental | [1] Chevalier 2002 | p. 11; `ORC-NETZJ3OHSU` | “The second-order transition is approximated by a first-order one with an enthalpy of transition equal to 1824.224 J at 2670 K.” |
+| Other; _printed: enthalpy increment_ | 11900 J/mol (basis unstated) | 1400 |  | experimental | [1] Chevalier 2002; _cites Cordfunke 1988_ | p. 11; `ORC-U4DXCOIE7P.5fa146` | “A small irregularity in the heat capacity was observed in the region 900-950 K with an entropy increment of 0.15 J mol1 K1 . An order-disorder transition occurs at 1398  8 K with an associated enthalpy increment of 9372  418 J mol1 \[54\], 1400 K and 11900 J mol1 \[37\].” |
+| Other; _printed: enthalpy of transition_ | 1824.22 J | 2670 | UO2 | experimental | [1] Chevalier 2002 | p. 11; `ORC-NETZJ3OHSU.bb0808` | “The second-order transition is approximated by a first-order one with an enthalpy of transition equal to 1824.224 J at 2670 K.” |
 
 ## Sources
 
@@ -1002,9 +1002,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -1014,32 +1014,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

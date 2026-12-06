@@ -32,10 +32,10 @@ Table: Enthalpies of formation, Se system (4)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| α-Se |  | 21.468 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 6; `ORC-CZGXHBS3WD` |  |
-| α-Se |  | 22.869 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 5; `ORC-BI46WSY6N6` |  |
-| β-Se |  | 43.164 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 10; `ORC-HZD6GVO3YJ` |  |
-| β-Se |  | 53.402 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 9; `ORC-3TBTKPQUR5` |  |
+| α-Se |  | 21.468 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 6; `ORC-CZGXHBS3WD.2c681c` |  |
+| α-Se |  | 22.869 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 5; `ORC-BI46WSY6N6.746440` |  |
+| β-Se |  | 43.164 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 10; `ORC-HZD6GVO3YJ.66e52b` |  |
+| β-Se |  | 53.402 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2018 | Table 4, p. 6, row 9; `ORC-3TBTKPQUR5.7d6eb9` |  |
 
 ## Other properties
 
@@ -58,16 +58,16 @@ Table: Crystal structure, Se system
 | Lattice c | 0.931 Å | 298.15 | (αSe); _alloy: Se 1_ | experimental | [4] Shi 2019; _cites Steigmann 1966_ [doi](https://doi.org/10.1107/s0365110x66001506) | Table 2, p. 3, row 6; `ORC-YEKOL6C7S4.257605` |  |
 | Lattice c | 1.161 Å | 298.15 | (βSe); _alloy: Se 1_ | experimental | [4] Shi 2019; _cites Howe 1989_ | Table 2, p. 3, row 7; `ORC-YLLOZCSYSY.d53f83` |  |
 | Lattice c | 4.9537 Å | 298.15 | Hex(Se); _alloy: Se 1_ | experimental | [5] Liu 2023; _cites Massalski 1990_ | Table 1, p. 3, row 3; `ORC-M7G2KDQNAK.89f193` |  |
-| volume; _printed: Volume_ | 28.19 Å3/atom | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 13; `ORC-2J3IJF7YJO.257b0d` |  |
-| volume; _printed: Volume_ | 32.13 Å3/atom | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 12; `ORC-RDYP4KAE4D.b971b4` |  |
-| volume; _printed: Volume_ | 31.49 Å3/atom | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 20; `ORC-3643HULYWQ.b09946` |  |
-| volume; _printed: Volume_ | 26.68 Å3/atom | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 21; `ORC-LFYBM7T4H2.609e2f` |  |
-| volume; _printed: Volume_ | 29.78 Å3/atom |  | α′-Se; _alloy: Se 1_ | experimental | [6] Guan 2017; _cites Gattow 1964_ [doi](https://doi.org/10.1002/zaac.19643310504) | Table 1, p. 5, row 19; `ORC-WMYFLDJS4K` |  |
-| volume; _printed: Volume_ | 27.74 Å3/atom | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 15; `ORC-KNFD5X5M6B.543c0f` |  |
-| volume; _printed: Volume_ | 32.52 Å3/atom | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 14; `ORC-RNUEKYIHKT.6b90a1` |  |
-| volume; _printed: Volume_ | 23.08 Å3/atom | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 18; `ORC-25Y5G5CDO6.7e9b6c` |  |
-| volume; _printed: Volume_ | 25.99 Å3/atom | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 17; `ORC-MNDDAGHKJK.fadd55` |  |
-| volume; _printed: Volume_ | 26.57 Å3/atom |  | δ-Se; _alloy: Se 1_ | experimental | [6] Guan 2017; _cites Hamilton 1974_ [doi](https://doi.org/10.1016/s0022-3697%2874%2980126-5) | Table 1, p. 5, row 16; `ORC-VLZTITXMO3.a8eafe` |  |
+| volume; _printed: Volume_ | 28.19 Å3/atom | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 13; `ORC-2J3IJF7YJO.a63f27` |  |
+| volume; _printed: Volume_ | 32.13 Å3/atom | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 12; `ORC-RDYP4KAE4D.0a0deb` |  |
+| volume; _printed: Volume_ | 31.49 Å3/atom | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 20; `ORC-3643HULYWQ.15ea31` |  |
+| volume; _printed: Volume_ | 26.68 Å3/atom | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 21; `ORC-LFYBM7T4H2.69d28f` |  |
+| volume; _printed: Volume_ | 29.78 Å3/atom |  | α′-Se; _alloy: Se 1_ | experimental | [6] Guan 2017; _cites Gattow 1964_ [doi](https://doi.org/10.1002/zaac.19643310504) | Table 1, p. 5, row 19; `ORC-WMYFLDJS4K.169f30` |  |
+| volume; _printed: Volume_ | 27.74 Å3/atom | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 15; `ORC-KNFD5X5M6B.07c7f7` |  |
+| volume; _printed: Volume_ | 32.52 Å3/atom | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 14; `ORC-RNUEKYIHKT.6fdfae` |  |
+| volume; _printed: Volume_ | 23.08 Å3/atom | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 18; `ORC-25Y5G5CDO6.fe4173` |  |
+| volume; _printed: Volume_ | 25.99 Å3/atom | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 17; `ORC-MNDDAGHKJK.d1821c` |  |
+| volume; _printed: Volume_ | 26.57 Å3/atom |  | δ-Se; _alloy: Se 1_ | experimental | [6] Guan 2017; _cites Hamilton 1974_ [doi](https://doi.org/10.1016/s0022-3697%2874%2980126-5) | Table 1, p. 5, row 16; `ORC-VLZTITXMO3.6b9a4c` |  |
 
 ### Other property (9)
 
@@ -75,14 +75,14 @@ Table: Other property, Se system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B0_ | 15.142 GPa | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 13; `ORC-2J3IJF7YJO.66716e` |  |
-| bulk modulus; _printed: B0_ | 9.058 GPa | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 12; `ORC-RDYP4KAE4D.5d8149` |  |
-| bulk modulus; _printed: B0_ | 7.737 GPa | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 20; `ORC-3643HULYWQ.be3809` |  |
-| bulk modulus; _printed: B0_ | 13.342 GPa | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 21; `ORC-LFYBM7T4H2.b0f046` |  |
-| bulk modulus; _printed: B0_ | 14.033 GPa | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 15; `ORC-KNFD5X5M6B.98b597` |  |
-| bulk modulus; _printed: B0_ | 8.393 GPa | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 14; `ORC-RNUEKYIHKT.777876` |  |
-| bulk modulus; _printed: B0_ | 34.163 GPa | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 18; `ORC-25Y5G5CDO6.af81fd` |  |
-| bulk modulus; _printed: B0_ | 14.359 GPa | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 17; `ORC-MNDDAGHKJK.95c0b0` |  |
+| bulk modulus; _printed: B0_ | 15.142 GPa | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 13; `ORC-2J3IJF7YJO.ab8a37` |  |
+| bulk modulus; _printed: B0_ | 9.058 GPa | 0 | α-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 12; `ORC-RDYP4KAE4D.f88852` |  |
+| bulk modulus; _printed: B0_ | 7.737 GPa | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 20; `ORC-3643HULYWQ.e2013d` |  |
+| bulk modulus; _printed: B0_ | 13.342 GPa | 0 | α′-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 21; `ORC-LFYBM7T4H2.53b1d4` |  |
+| bulk modulus; _printed: B0_ | 14.033 GPa | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 15; `ORC-KNFD5X5M6B.0cd6d5` |  |
+| bulk modulus; _printed: B0_ | 8.393 GPa | 0 | β-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 14; `ORC-RNUEKYIHKT.757faa` |  |
+| bulk modulus; _printed: B0_ | 34.163 GPa | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 18; `ORC-25Y5G5CDO6.46570c` |  |
+| bulk modulus; _printed: B0_ | 14.359 GPa | 0 | δ-Se; _alloy: Se 1_ | DFT | [6] Guan 2017 | Table 1, p. 5, row 17; `ORC-MNDDAGHKJK.0d7e6c` |  |
 | bulk modulus; _printed: B0_ | 10.9925 GPa (range 7.085 to 14.9) |  | δ-Se; _alloy: Se 1_ | experimental | [6] Guan 2017; _cites Hamilton 1974_ [doi](https://doi.org/10.1016/s0022-3697%2874%2980126-5) | Table 1, p. 5, row 16; `ORC-VLZTITXMO3.9644a0` |  |
 
 ## Sources
@@ -98,8 +98,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -109,22 +109,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

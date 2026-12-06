@@ -153,16 +153,16 @@ Table: Enthalpies of formation, Al–Ta system (10)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ta39Al69 | [Al23Ta13](https://data.orchid-project.org/compounds/Al23Ta13.html) | -25.9 kJ/mol-atom | 298.15 | model | -23.899 (mp-aaacrhpr) |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 2; `ORC-3END6IXWVP.82a915` |  |
-| ε |  | -29.954 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 1; `ORC-QD7X25AAWF.689dba` |  |
-| σ |  | -24.788 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 4; `ORC-NAJ5GPIB5R.f1dbd7` |  |
-| σ |  | -23.622 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 5; `ORC-NK2OEGHRJH.d0d563` |  |
-| σ |  | -22.394 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 6; `ORC-DQ4E5JX3BI.d6a932` |  |
-| σ |  | -22.05 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 7; `ORC-WRBL2AS6C4.b1514d` |  |
-| σ |  | -19.867 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 8; `ORC-CDME223J3K.a09145` |  |
-| σ |  | -16.556 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 9; `ORC-UM2PBLRTLW.9d2855` |  |
-| σ |  | -13.246 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 10; `ORC-3RDX6Y2ZV5.4c1bb6` |  |
-| φ |  | -24.654 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 3; `ORC-UWXPAOPY2K.3a747a` |  |
+| Ta39Al69 | [Al23Ta13](https://data.orchid-project.org/compounds/Al23Ta13.html) | -25.9 kJ/mol-atom | 298.15 | model | -23.899 (mp-aaacrhpr) |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 2; `ORC-3END6IXWVP.ce3039` |  |
+| ε |  | -29.954 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 1; `ORC-QD7X25AAWF.75b81a` |  |
+| σ |  | -24.788 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 4; `ORC-NAJ5GPIB5R.e3a525` |  |
+| σ |  | -23.622 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 5; `ORC-NK2OEGHRJH.a40c42` |  |
+| σ |  | -22.394 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 6; `ORC-DQ4E5JX3BI.ebbd5f` |  |
+| σ |  | -22.05 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 7; `ORC-WRBL2AS6C4.e3206f` |  |
+| σ |  | -19.867 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 8; `ORC-CDME223J3K.91bfb0` |  |
+| σ |  | -16.556 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 9; `ORC-UM2PBLRTLW.8bd52d` |  |
+| σ |  | -13.246 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 10; `ORC-3RDX6Y2ZV5.7ba046` |  |
+| φ |  | -24.654 kJ/mol-atom | 298.15 | model |  |  | [1] Witusiewicz 2010 | Table 5, p. 11, row 3; `ORC-UWXPAOPY2K.0bca4e` |  |
 
 ## Other properties
 
@@ -279,16 +279,16 @@ Table: Heat capacity / entropy / enthalpy, Al–Ta system
 |---|---:|---:|---|---|---|---|---|
 | Entropy; _printed: entropy at constant volume_ | 95.4 J K 1 mol 1 | 298.15 |  | DFT | [4] Gebauer 2022; _cites Online_ | p. 6; `ORC-7SOXEQPCAB` | “The entropy at constant volume of AlTaO4 is available in an online database for ab initio phonon calculations\[36\] and is 95.4 J K1 mol1 at 25 °C.” |
 | Entropy; _printed: entropy at constant pressure_ | 95 J K 1 mol 1 | 298.15 |  | model | [4] Gebauer 2022 | p. 6; `ORC-VO6DXUD6L7` | “The entropy at constant pressure calculated from our dataset is 95.0 J K1 mol1 at 25 °C.” |
-| Entropy; _printed: Δ298S_ | -3.506 J K^-1 mol^-1 per mol-atom | 298.15 | Ta39Al69; _alloy: Ta 0.361111_ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 2; `ORC-3END6IXWVP.2afff1` |  |
-| Entropy; _printed: Δ298S_ | -5.688 J K^-1 mol^-1 per mol-atom | 298.15 | ε | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 1; `ORC-QD7X25AAWF.6c54ec` |  |
-| Entropy; _printed: Δ298S_ | -0.969 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 10; `ORC-3RDX6Y2ZV5.58387f` |  |
-| Entropy; _printed: Δ298S_ | -2.122 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 8; `ORC-CDME223J3K.ac6e2e` |  |
-| Entropy; _printed: Δ298S_ | -2.58 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 6; `ORC-DQ4E5JX3BI.322ff4` |  |
-| Entropy; _printed: Δ298S_ | -2.611 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 4; `ORC-NAJ5GPIB5R.222b63` |  |
-| Entropy; _printed: Δ298S_ | -2.542 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 5; `ORC-NK2OEGHRJH.719f38` |  |
-| Entropy; _printed: Δ298S_ | -1.37 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 9; `ORC-UM2PBLRTLW.acd1c1` |  |
-| Entropy; _printed: Δ298S_ | -3.071 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 7; `ORC-WRBL2AS6C4.a72294` |  |
-| Entropy; _printed: Δ298S_ | -2.515 J K^-1 mol^-1 per mol-atom | 298.15 | φ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 3; `ORC-UWXPAOPY2K.62ad51` |  |
+| Entropy; _printed: Δ298S_ | -3.506 J K^-1 mol^-1 per mol-atom | 298.15 | Ta39Al69; _alloy: Ta 0.361111_ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 2; `ORC-3END6IXWVP.c71b07` |  |
+| Entropy; _printed: Δ298S_ | -5.688 J K^-1 mol^-1 per mol-atom | 298.15 | ε | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 1; `ORC-QD7X25AAWF.74e59d` |  |
+| Entropy; _printed: Δ298S_ | -0.969 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 10; `ORC-3RDX6Y2ZV5.043431` |  |
+| Entropy; _printed: Δ298S_ | -2.122 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 8; `ORC-CDME223J3K.8b4a3d` |  |
+| Entropy; _printed: Δ298S_ | -2.58 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 6; `ORC-DQ4E5JX3BI.c54451` |  |
+| Entropy; _printed: Δ298S_ | -2.611 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 4; `ORC-NAJ5GPIB5R.62d232` |  |
+| Entropy; _printed: Δ298S_ | -2.542 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 5; `ORC-NK2OEGHRJH.2fb0e0` |  |
+| Entropy; _printed: Δ298S_ | -1.37 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 9; `ORC-UM2PBLRTLW.cbb54b` |  |
+| Entropy; _printed: Δ298S_ | -3.071 J K^-1 mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 7; `ORC-WRBL2AS6C4.9a0156` |  |
+| Entropy; _printed: Δ298S_ | -2.515 J K^-1 mol^-1 per mol-atom | 298.15 | φ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 3; `ORC-UWXPAOPY2K.801970` |  |
 
 ### Activity / EMF / Gibbs energy (10)
 
@@ -296,16 +296,16 @@ Table: Activity / EMF / Gibbs energy, Al–Ta system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: Δ298G_ | -24850 J mol^-1 per mol-atom | 298.15 | Ta39Al69; _alloy: Ta 0.361111_ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 2; `ORC-3END6IXWVP.e1d415` |  |
-| Gibbs energy; _printed: Δ298G_ | -27986 J mol^-1 per mol-atom | 298.15 | ε | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 1; `ORC-QD7X25AAWF.ab66d8` |  |
-| Gibbs energy; _printed: Δ298G_ | -12951 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 10; `ORC-3RDX6Y2ZV5.de6ea4` |  |
-| Gibbs energy; _printed: Δ298G_ | -19229 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 8; `ORC-CDME223J3K.7c632b` |  |
-| Gibbs energy; _printed: Δ298G_ | -21619 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 6; `ORC-DQ4E5JX3BI.103b49` |  |
-| Gibbs energy; _printed: Δ298G_ | -24005 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 4; `ORC-NAJ5GPIB5R.7ae356` |  |
-| Gibbs energy; _printed: Δ298G_ | -22859 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 5; `ORC-NK2OEGHRJH.23e00f` |  |
-| Gibbs energy; _printed: Δ298G_ | -16142 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 9; `ORC-UM2PBLRTLW.403d81` |  |
-| Gibbs energy; _printed: Δ298G_ | -21129 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 7; `ORC-WRBL2AS6C4.cc61f8` |  |
-| Gibbs energy; _printed: Δ298G_ | -23900 J mol^-1 per mol-atom | 298.15 | φ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 3; `ORC-UWXPAOPY2K.25e2bb` |  |
+| Gibbs energy; _printed: Δ298G_ | -24850 J mol^-1 per mol-atom | 298.15 | Ta39Al69; _alloy: Ta 0.361111_ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 2; `ORC-3END6IXWVP.04dfb1` |  |
+| Gibbs energy; _printed: Δ298G_ | -27986 J mol^-1 per mol-atom | 298.15 | ε | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 1; `ORC-QD7X25AAWF.f51799` |  |
+| Gibbs energy; _printed: Δ298G_ | -12951 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 10; `ORC-3RDX6Y2ZV5.4e11ed` |  |
+| Gibbs energy; _printed: Δ298G_ | -19229 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 8; `ORC-CDME223J3K.ad3995` |  |
+| Gibbs energy; _printed: Δ298G_ | -21619 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 6; `ORC-DQ4E5JX3BI.1e4b8b` |  |
+| Gibbs energy; _printed: Δ298G_ | -24005 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 4; `ORC-NAJ5GPIB5R.fb2ddb` |  |
+| Gibbs energy; _printed: Δ298G_ | -22859 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 5; `ORC-NK2OEGHRJH.d363ba` |  |
+| Gibbs energy; _printed: Δ298G_ | -16142 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 9; `ORC-UM2PBLRTLW.56f316` |  |
+| Gibbs energy; _printed: Δ298G_ | -21129 J mol^-1 per mol-atom | 298.15 | σ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 7; `ORC-WRBL2AS6C4.2ef5d4` |  |
+| Gibbs energy; _printed: Δ298G_ | -23900 J mol^-1 per mol-atom | 298.15 | φ | model | [1] Witusiewicz 2010 | Table 5, p. 11, row 3; `ORC-UWXPAOPY2K.91d2e7` |  |
 
 ### Crystal structure (52)
 
@@ -377,10 +377,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -390,42 +390,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

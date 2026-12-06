@@ -21,7 +21,7 @@ Table: Phases of the Cu–Ga system (10)
 | [CUGA2](#phase-cu-ga-cuga2); _phase:cu-ga:cuga2_ | FeSi2-l · tP3 · P4/mmm (123) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–532.65 K, x(Ga) 0.66667–0.66667 | 14 | 2 |
 | [FCC_A1](#phase-cu-ga-fcc-a1); _phase:cu-ga:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–1360.77 K, x(Ga) 0–0.20279 | 21 | 2 |
 | [HCP_A3](#phase-cu-ga-hcp-a3); _phase:cu-ga:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 590.71–895.49 K, x(Ga) 0.20497–0.22601 | 29 | 2 |
-| [LIQUID](#phase-cu-ga-liquid); _phase:cu-ga:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 302.15–2500 K, x(Ga) 0–1 | 49 | 2 |
+| [LIQUID](#phase-cu-ga-liquid); _phase:cu-ga:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 302.15–2500 K, x(Ga) 0–1 | 51 | 2 |
 
 ## ORTHORHOMBIC_A11 (Cu–Ga)
 
@@ -39,14 +39,14 @@ _tdb: _tdb:CuGa-08Li.tdb:ORTHORHOMBIC_A11, tdb:CuGa-15Jen.tdb:ORTHORHOMBIC_A11
 
 ### TDB models of ORTHORHOMBIC_A11 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): ORTHORHOMBIC_A11, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): ORTHORHOMBIC_A11, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 41: PHASE ORTHORHOMBIC_A11 % 1 1 !
 42: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): ORTHORHOMBIC_A11, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): ORTHORHOMBIC_A11, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 47: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -77,14 +77,14 @@ _tdb: _tdb:CuGa-08Li.tdb:BCC_A2, tdb:CuGa-15Jen.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): BCC_A2, type code %B, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): BCC_A2, type code %B, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : CU GA : VA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): BCC_A2, type code %B, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): BCC_A2, type code %B, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
@@ -124,14 +124,14 @@ _tdb: _tdb:CuGa-08Li.tdb:CU3GA_D019, tdb:CuGa-15Jen.tdb:CU3GA_D019
 
 ### TDB models of CU3GA_D019 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): CU3GA_D019, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): CU3GA_D019, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 46: PHASE CU3GA_D019 % 2 0.778 0.222 !
 47: CONST CU3GA_D019 : CU : GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): CU3GA_D019, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): CU3GA_D019, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 52: PHASE CU3GA_D019 % 2 0.778 0.222 !
@@ -162,14 +162,14 @@ _tdb: _tdb:CuGa-08Li.tdb:CUGA_GAM_1, tdb:CuGa-15Jen.tdb:CUGA_GAM_1
 
 ### TDB models of CUGA_GAM_1 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): CUGA_GAM_1, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): CUGA_GAM_1, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 51: PHASE CUGA_GAM_1 % 4 6 3 3 1 !
 52: CONST CUGA_GAM_1 : CU : CU GA : CU GA : GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): CUGA_GAM_1, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): CUGA_GAM_1, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 57: PHASE CUGA_GAM_1 % 4 6 3 3 1 !
@@ -202,14 +202,14 @@ _tdb: _tdb:CuGa-08Li.tdb:CUGA_GAM_2, tdb:CuGa-15Jen.tdb:CUGA_GAM_2
 
 ### TDB models of CUGA_GAM_2 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): CUGA_GAM_2, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): CUGA_GAM_2, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 56: PHASE CUGA_GAM_2 % 4 3 3 3 4 !
 57: CONST CUGA_GAM_2 : CU : CU VA : CU GA : GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): CUGA_GAM_2, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): CUGA_GAM_2, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 62: PHASE CUGA_GAM_2 % 4 3 3 3 4 !
@@ -240,14 +240,14 @@ _tdb: _tdb:CuGa-08Li.tdb:CUGA_GAM_3, tdb:CuGa-15Jen.tdb:CUGA_GAM_3
 
 ### TDB models of CUGA_GAM_3 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): CUGA_GAM_3, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): CUGA_GAM_3, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 61: PHASE CUGA_GAM_3 % 3 6 3 4 !
 62: CONST CUGA_GAM_3 : CU VA : CU GA : GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): CUGA_GAM_3, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): CUGA_GAM_3, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 67: PHASE CUGA_GAM_3 % 3 6 3 4 !
@@ -281,14 +281,14 @@ _tdb: _tdb:CuGa-08Li.tdb:CUGA2, tdb:CuGa-15Jen.tdb:CUGA2
 
 ### TDB models of CUGA2 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): CUGA2, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): CUGA2, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 66: PHASE CUGA2 % 2 1 2 !
 67: CONST CUGA2 : CU : GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): CUGA2, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): CUGA2, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 72: PHASE CUGA2 % 2 1 2 !
@@ -319,14 +319,14 @@ _tdb: _tdb:CuGa-08Li.tdb:FCC_A1, tdb:CuGa-15Jen.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): FCC_A1, type code %A, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): FCC_A1, type code %A, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CU% GA : VA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): FCC_A1, type code %A, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): FCC_A1, type code %A, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
@@ -359,14 +359,14 @@ _tdb: _tdb:CuGa-08Li.tdb:HCP_A3, tdb:CuGa-15Jen.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): HCP_A3, type code %A, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): HCP_A3, type code %A, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : CU GA : VA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): HCP_A3, type code %A, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): HCP_A3, type code %A, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
@@ -385,24 +385,24 @@ _assessment that models this phase; reports values for this phase_
 - Id: `phase:cu-ga:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
 - Stability: stable in 2 of 2 calculated diagram(s): 302.15–2500 K, x(Ga) 0–1
-- Literature: 49 values (48 accepted) from 2 papers
+- Literature: 51 values (49 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cu-ga:liquid)
 
-Names (5): _corpus: _corpus:phase:cu-ga:liquid  
-_paper: _paper:10.1016/j.calphad.2008.03.006:L, paper:10.1016/j.jallcom.2014.08.037:LIQUID  
+Names (6): _corpus: _corpus:phase:cu-ga:liquid  
+_paper: _paper:10.1016/j.calphad.2008.03.006:L, paper:10.1016/j.jallcom.2014.08.037:LIQUID, paper:10.1016/j.jallcom.2014.08.037:liquid  
 _tdb: _tdb:CuGa-08Li.tdb:LIQUID, tdb:CuGa-15Jen.tdb:LIQUID  
 
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[CuGa-08Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-08Li.tdb): LIQUID, type code %, sha256 `f727ba216ebfbc64…`
+[CuGa-08Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-08Li.tdb): LIQUID, type code %, sha256 `f727ba216ebfbc64…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CU GA : !
 ~~~~
 
-[CuGa-15Jen.tdb](https://orchid-project.org/data/databases/sgte-binary/CuGa-15Jen.tdb): LIQUID, type code %, sha256 `7aa7535e9f6134ba…`
+[CuGa-15Jen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuGa-15Jen.tdb): LIQUID, type code %, sha256 `7aa7535e9f6134ba…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
@@ -422,8 +422,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -433,22 +433,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

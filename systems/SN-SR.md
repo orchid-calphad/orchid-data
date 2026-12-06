@@ -143,19 +143,19 @@ Table: Enthalpies of formation, Sn–Sr system (13)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Sr2Sn | [SnSr2](https://data.orchid-project.org/compounds/SnSr2.html) | -115.42 kJ/mol-atom | 298.15 | experimental | -59.752 (mp-aaaaablq) | -63.382 (oqmd-18120) | [1] Zhao 2012; _cites Morozova 1959_ | p. 3; `ORC-TAKXQRFS7O` | “Using the heat of reaction of Sr2 Sn + 4.42HCl = 2SrCl2 + 0.21SnCl2 + 2.21H2 + 0.79Sn, Morozova et al. \[15\] estimated the enthalpy of formation at 25 ◦ C for Sr2 Sn compound to be -115.42 kJ/mol-atom.” |
-| Sr2Sn | [SnSr2](https://data.orchid-project.org/compounds/SnSr2.html) | -68.02 kJ/mol-atom | 0 | unspecified | -59.752 (mp-aaaaablq) | -63.382 (oqmd-18120) | [1] Zhao 2012 | Table 2, p. 3, row 1; `ORC-UMTUMKFGXQ` |  |
-| Sr2Sn | [SnSr2](https://data.orchid-project.org/compounds/SnSr2.html) | -63.4 kJ/mol-atom | 0 | unspecified | -59.752 (mp-aaaaablq) | -63.382 (oqmd-18120) | [1] Zhao 2012 | Table 2, p. 3, row 2; `ORC-VHDOE3BUQR` |  |
-| Sr3Sn5 | [Sn5Sr3](https://data.orchid-project.org/compounds/Sn5Sr3.html) | -88.83 kJ/mol-atom | 0 | unspecified | -54.548 (mp-aaaabaxs) | -60.195 (oqmd-20936) | [1] Zhao 2012 | Table 2, p. 3, row 7; `ORC-MXAZ7P6QVG` |  |
-| Sr3Sn5 | [Sn5Sr3](https://data.orchid-project.org/compounds/Sn5Sr3.html) | -57.93 kJ/mol-atom | 0 | unspecified | -54.548 (mp-aaaabaxs) | -60.195 (oqmd-20936) | [1] Zhao 2012 | Table 2, p. 3, row 8; `ORC-NPJUDWGBJ5` |  |
-| Sr5Sn3 | [Sn3Sr5](https://data.orchid-project.org/compounds/Sn3Sr5.html) | -75.47 kJ/mol-atom | 0 | unspecified | -61.137 (mp-aaaabafo) | -64.807 (oqmd-1865) | [1] Zhao 2012 | Table 2, p. 3, row 3; `ORC-CRRV6KPPMJ` |  |
-| Sr5Sn3 | [Sn3Sr5](https://data.orchid-project.org/compounds/Sn3Sr5.html) | -64.47 kJ/mol-atom | 0 | unspecified | -61.137 (mp-aaaabafo) | -64.807 (oqmd-1865) | [1] Zhao 2012 | Table 2, p. 3, row 4; `ORC-BIXPRHQUH3` |  |
-| SrSn | [SnSr](https://data.orchid-project.org/compounds/SnSr.html) | -90.55 kJ/mol-atom | 0 | unspecified | -65.229 (mp-aaaaacni) | -70.078 (oqmd-18119) | [1] Zhao 2012 | Table 2, p. 3, row 5; `ORC-ATLSQIF3TH` |  |
-| SrSn | [SnSr](https://data.orchid-project.org/compounds/SnSr.html) | -68.88 kJ/mol-atom | 0 | unspecified | -65.229 (mp-aaaaacni) | -70.078 (oqmd-18119) | [1] Zhao 2012 | Table 2, p. 3, row 6; `ORC-4HYDH3DPOF` |  |
-| SrSn3 | [Sn3Sr](https://data.orchid-project.org/compounds/Sn3Sr.html) | -67.84 kJ/mol-atom | 0 | unspecified | -39.502 (mp-aaaabast) | -45.132 (oqmd-25284) | [1] Zhao 2012 | Table 2, p. 3, row 9; `ORC-AVCBRFPJLP` |  |
-| SrSn3 | [Sn3Sr](https://data.orchid-project.org/compounds/Sn3Sr.html) | -41.74 kJ/mol-atom | 0 | unspecified | -39.502 (mp-aaaabast) | -45.132 (oqmd-25284) | [1] Zhao 2012 | Table 2, p. 3, row 10; `ORC-5Y5MXMLL2I` |  |
-| SrSn4 | [Sn4Sr](https://data.orchid-project.org/compounds/Sn4Sr.html) | -55.32 kJ/mol-atom | 0 | unspecified | -29.632 (mp-aaaaabbm) | -37.579 (oqmd-647491) | [1] Zhao 2012 | Table 2, p. 3, row 11; `ORC-PGPH6V5VTR` |  |
-| SrSn4 | [Sn4Sr](https://data.orchid-project.org/compounds/Sn4Sr.html) | -33.96 kJ/mol-atom | 0 | unspecified | -29.632 (mp-aaaaabbm) | -37.579 (oqmd-647491) | [1] Zhao 2012 | Table 2, p. 3, row 12; `ORC-JVGOUHV4JL` |  |
+| Sr2Sn | [SnSr2](https://data.orchid-project.org/compounds/SnSr2.html) | -115.42 kJ/mol-atom | 298.15 | experimental | -59.752 (mp-aaaaablq) | -63.382 (oqmd-18120) | [1] Zhao 2012; _cites Morozova 1959_ | p. 3; `ORC-TAKXQRFS7O.1a0c87` | “Using the heat of reaction of Sr2 Sn + 4.42HCl = 2SrCl2 + 0.21SnCl2 + 2.21H2 + 0.79Sn, Morozova et al. \[15\] estimated the enthalpy of formation at 25 ◦ C for Sr2 Sn compound to be -115.42 kJ/mol-atom.” |
+| Sr2Sn | [SnSr2](https://data.orchid-project.org/compounds/SnSr2.html) | -68.02 kJ/mol-atom | 0 | unspecified | -59.752 (mp-aaaaablq) | -63.382 (oqmd-18120) | [1] Zhao 2012 | Table 2, p. 3, row 1; `ORC-UMTUMKFGXQ.bc06cd` |  |
+| Sr2Sn | [SnSr2](https://data.orchid-project.org/compounds/SnSr2.html) | -63.4 kJ/mol-atom | 0 | unspecified | -59.752 (mp-aaaaablq) | -63.382 (oqmd-18120) | [1] Zhao 2012 | Table 2, p. 3, row 2; `ORC-VHDOE3BUQR.31b972` |  |
+| Sr3Sn5 | [Sn5Sr3](https://data.orchid-project.org/compounds/Sn5Sr3.html) | -88.83 kJ/mol-atom | 0 | unspecified | -54.548 (mp-aaaabaxs) | -60.195 (oqmd-20936) | [1] Zhao 2012 | Table 2, p. 3, row 7; `ORC-MXAZ7P6QVG.c8ba9b` |  |
+| Sr3Sn5 | [Sn5Sr3](https://data.orchid-project.org/compounds/Sn5Sr3.html) | -57.93 kJ/mol-atom | 0 | unspecified | -54.548 (mp-aaaabaxs) | -60.195 (oqmd-20936) | [1] Zhao 2012 | Table 2, p. 3, row 8; `ORC-NPJUDWGBJ5.084e6a` |  |
+| Sr5Sn3 | [Sn3Sr5](https://data.orchid-project.org/compounds/Sn3Sr5.html) | -75.47 kJ/mol-atom | 0 | unspecified | -61.137 (mp-aaaabafo) | -64.807 (oqmd-1865) | [1] Zhao 2012 | Table 2, p. 3, row 3; `ORC-CRRV6KPPMJ.0155d2` |  |
+| Sr5Sn3 | [Sn3Sr5](https://data.orchid-project.org/compounds/Sn3Sr5.html) | -64.47 kJ/mol-atom | 0 | unspecified | -61.137 (mp-aaaabafo) | -64.807 (oqmd-1865) | [1] Zhao 2012 | Table 2, p. 3, row 4; `ORC-BIXPRHQUH3.028c15` |  |
+| SrSn | [SnSr](https://data.orchid-project.org/compounds/SnSr.html) | -90.55 kJ/mol-atom | 0 | unspecified | -65.229 (mp-aaaaacni) | -70.078 (oqmd-18119) | [1] Zhao 2012 | Table 2, p. 3, row 5; `ORC-ATLSQIF3TH.639abf` |  |
+| SrSn | [SnSr](https://data.orchid-project.org/compounds/SnSr.html) | -68.88 kJ/mol-atom | 0 | unspecified | -65.229 (mp-aaaaacni) | -70.078 (oqmd-18119) | [1] Zhao 2012 | Table 2, p. 3, row 6; `ORC-4HYDH3DPOF.e9af8f` |  |
+| SrSn3 | [Sn3Sr](https://data.orchid-project.org/compounds/Sn3Sr.html) | -67.84 kJ/mol-atom | 0 | unspecified | -39.502 (mp-aaaabast) | -45.132 (oqmd-25284) | [1] Zhao 2012 | Table 2, p. 3, row 9; `ORC-AVCBRFPJLP.8fcfb3` |  |
+| SrSn3 | [Sn3Sr](https://data.orchid-project.org/compounds/Sn3Sr.html) | -41.74 kJ/mol-atom | 0 | unspecified | -39.502 (mp-aaaabast) | -45.132 (oqmd-25284) | [1] Zhao 2012 | Table 2, p. 3, row 10; `ORC-5Y5MXMLL2I.0db126` |  |
+| SrSn4 | [Sn4Sr](https://data.orchid-project.org/compounds/Sn4Sr.html) | -55.32 kJ/mol-atom | 0 | unspecified | -29.632 (mp-aaaaabbm) | -37.579 (oqmd-647491) | [1] Zhao 2012 | Table 2, p. 3, row 11; `ORC-PGPH6V5VTR.aae6da` |  |
+| SrSn4 | [Sn4Sr](https://data.orchid-project.org/compounds/Sn4Sr.html) | -33.96 kJ/mol-atom | 0 | unspecified | -29.632 (mp-aaaaabbm) | -37.579 (oqmd-647491) | [1] Zhao 2012 | Table 2, p. 3, row 12; `ORC-JVGOUHV4JL.f33d56` |  |
 
 ## Other properties
 
@@ -288,12 +288,12 @@ Table: Crystal structure, Sn–Sr system
 | Lattice c | 7.06 not_printed ± 0.001 | 298.15 | SrSn4; _alloy: Sr 0.2_ | experimental | [1] Zhao 2012; _cites Hoffmann 2003_ [doi](https://doi.org/10.1021/ic0302128) | Table 1, p. 2, row 21; `ORC-44FOP4XQJY.ff70af` |  |
 | Lattice c | 7.07 not_printed ± 0.001 | 298.15 | SrSn4; _alloy: Sr 0.2_ | experimental | [1] Zhao 2012; _cites Palenzona 2004_ [doi](https://doi.org/10.1016/j.jallcom.2004.04.097) | Table 1, p. 2, row 22; `ORC-EZZDYA7UW3.0fdf47` |  |
 | Lattice c | 7.072 not_printed ± 0.004 | 298.15 | SrSn4; _alloy: Sr 0.2_ | experimental | [1] Zhao 2012; _cites Palenzona 2004_ [doi](https://doi.org/10.1016/j.jallcom.2004.04.097) | Table 1, p. 2, row 23; `ORC-OUFVLJJYFT.139f5b` |  |
-| volume; _printed: V_ | 29.695 Å3/atom | 0 | Sn3Sr; _alloy: Sn 0.75, Sr 0.25_ | model | [2] Zhou 2014 | Table 3, p. 4, row 8; `ORC-UVVICCTBRH.4900d8` |  |
-| volume; _printed: V_ | 38.4 Å3/atom | 0 | Sn3Sr5; _alloy: Sn 0.375, Sr 0.625_ | model | [2] Zhou 2014 | Table 3, p. 4, row 11; `ORC-JFS6ZLSLY6.a6fd2d` |  |
-| volume; _printed: V_ | 29.588 Å3/atom | 0 | Sn4Sr; _alloy: Sn 0.8, Sr 0.2_ | model | [2] Zhou 2014 | Table 3, p. 4, row 7; `ORC-J5QM76AIKD.9ee3e0` |  |
-| volume; _printed: V_ | 32.178 Å3/atom | 0 | Sn5Sr3; _alloy: Sn 0.625, Sr 0.375_ | model | [2] Zhou 2014 | Table 3, p. 4, row 9; `ORC-PDX3TB4NNY.747147` |  |
-| volume; _printed: V_ | 35.413 Å3/atom | 0 | SnSr; _alloy: Sn 0.5, Sr 0.5_ | model | [2] Zhou 2014 | Table 3, p. 4, row 10; `ORC-HGMZM23P2V.109533` |  |
-| volume; _printed: V_ | 38.73 Å3/atom | 0 | SnSr2; _alloy: Sn 0.333333, Sr 0.666667_ | model | [2] Zhou 2014 | Table 3, p. 4, row 12; `ORC-HLYNQKPPU6.dabef0` |  |
+| volume; _printed: V_ | 29.695 Å3/atom | 0 | Sn3Sr; _alloy: Sn 0.75, Sr 0.25_ | model | [2] Zhou 2014 | Table 3, p. 4, row 8; `ORC-UVVICCTBRH.d6e8ee` |  |
+| volume; _printed: V_ | 38.4 Å3/atom | 0 | Sn3Sr5; _alloy: Sn 0.375, Sr 0.625_ | model | [2] Zhou 2014 | Table 3, p. 4, row 11; `ORC-JFS6ZLSLY6.b15c03` |  |
+| volume; _printed: V_ | 29.588 Å3/atom | 0 | Sn4Sr; _alloy: Sn 0.8, Sr 0.2_ | model | [2] Zhou 2014 | Table 3, p. 4, row 7; `ORC-J5QM76AIKD.8dd21d` |  |
+| volume; _printed: V_ | 32.178 Å3/atom | 0 | Sn5Sr3; _alloy: Sn 0.625, Sr 0.375_ | model | [2] Zhou 2014 | Table 3, p. 4, row 9; `ORC-PDX3TB4NNY.736297` |  |
+| volume; _printed: V_ | 35.413 Å3/atom | 0 | SnSr; _alloy: Sn 0.5, Sr 0.5_ | model | [2] Zhou 2014 | Table 3, p. 4, row 10; `ORC-HGMZM23P2V.bac1aa` |  |
+| volume; _printed: V_ | 38.73 Å3/atom | 0 | SnSr2; _alloy: Sn 0.333333, Sr 0.666667_ | model | [2] Zhou 2014 | Table 3, p. 4, row 12; `ORC-HLYNQKPPU6.c478ff` |  |
 
 ### Other property (6)
 
@@ -301,12 +301,12 @@ Table: Other property, Sn–Sr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B_ | 35.613 GPa | 0 | Sn3Sr; _alloy: Sn 0.75, Sr 0.25_ | model | [2] Zhou 2014 | Table 3, p. 4, row 8; `ORC-UVVICCTBRH.6de9a0` |  |
-| bulk modulus; _printed: B_ | 25.73 GPa | 0 | Sn3Sr5; _alloy: Sn 0.375, Sr 0.625_ | model | [2] Zhou 2014 | Table 3, p. 4, row 11; `ORC-JFS6ZLSLY6.c3c533` |  |
-| bulk modulus; _printed: B_ | 38.748 GPa | 0 | Sn4Sr; _alloy: Sn 0.8, Sr 0.2_ | model | [2] Zhou 2014 | Table 3, p. 4, row 7; `ORC-J5QM76AIKD.9ba52e` |  |
-| bulk modulus; _printed: B_ | 32.027 GPa | 0 | Sn5Sr3; _alloy: Sn 0.625, Sr 0.375_ | model | [2] Zhou 2014 | Table 3, p. 4, row 9; `ORC-PDX3TB4NNY.54cce3` |  |
-| bulk modulus; _printed: B_ | 32.459 GPa | 0 | SnSr; _alloy: Sn 0.5, Sr 0.5_ | model | [2] Zhou 2014 | Table 3, p. 4, row 10; `ORC-HGMZM23P2V.bb706e` |  |
-| bulk modulus; _printed: B_ | 23.308 GPa | 0 | SnSr2; _alloy: Sn 0.333333, Sr 0.666667_ | model | [2] Zhou 2014 | Table 3, p. 4, row 12; `ORC-HLYNQKPPU6.f6a3b1` |  |
+| bulk modulus; _printed: B_ | 35.613 GPa | 0 | Sn3Sr; _alloy: Sn 0.75, Sr 0.25_ | model | [2] Zhou 2014 | Table 3, p. 4, row 8; `ORC-UVVICCTBRH.51a305` |  |
+| bulk modulus; _printed: B_ | 25.73 GPa | 0 | Sn3Sr5; _alloy: Sn 0.375, Sr 0.625_ | model | [2] Zhou 2014 | Table 3, p. 4, row 11; `ORC-JFS6ZLSLY6.04bd06` |  |
+| bulk modulus; _printed: B_ | 38.748 GPa | 0 | Sn4Sr; _alloy: Sn 0.8, Sr 0.2_ | model | [2] Zhou 2014 | Table 3, p. 4, row 7; `ORC-J5QM76AIKD.725381` |  |
+| bulk modulus; _printed: B_ | 32.027 GPa | 0 | Sn5Sr3; _alloy: Sn 0.625, Sr 0.375_ | model | [2] Zhou 2014 | Table 3, p. 4, row 9; `ORC-PDX3TB4NNY.16f46e` |  |
+| bulk modulus; _printed: B_ | 32.459 GPa | 0 | SnSr; _alloy: Sn 0.5, Sr 0.5_ | model | [2] Zhou 2014 | Table 3, p. 4, row 10; `ORC-HGMZM23P2V.28c103` |  |
+| bulk modulus; _printed: B_ | 23.308 GPa | 0 | SnSr2; _alloy: Sn 0.333333, Sr 0.666667_ | model | [2] Zhou 2014 | Table 3, p. 4, row 12; `ORC-HLYNQKPPU6.00e0a6` |  |
 
 ## Sources
 
@@ -317,10 +317,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -330,42 +330,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

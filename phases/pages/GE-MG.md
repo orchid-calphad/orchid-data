@@ -34,21 +34,21 @@ _tdb: _tdb:GeMg-06Isl.tdb:DIAMOND_A4, tdb:GeMg-10Yan-1.tdb:DIAMOND_A4, tdb:GeMg-
 
 ### TDB models of DIAMOND_A4 (3): PHASE and CONSTITUENT statements as written
 
-[GeMg-06Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-06Isl.tdb): DIAMOND_A4, type code %, sha256 `8081df690d59d028…`
+[GeMg-06Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-06Isl.tdb): DIAMOND_A4, type code %, sha256 `8081df690d59d028…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : GE : !
 ~~~~
 
-[GeMg-10Yan-1.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-1.tdb): DIAMOND_A4, type code %, sha256 `22c07581734a5757…`
+[GeMg-10Yan-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-1.tdb): DIAMOND_A4, type code %, sha256 `22c07581734a5757…`
 
 ~~~~text
 47: PHASE DIAMOND_A4 % 1 1 !
 48: CONST DIAMOND_A4 : GE : !
 ~~~~
 
-[GeMg-10Yan-2.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-2.tdb): DIAMOND_A4, type code %, sha256 `12570a7d080460a4…`
+[GeMg-10Yan-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-2.tdb): DIAMOND_A4, type code %, sha256 `12570a7d080460a4…`
 
 ~~~~text
 49: PHASE DIAMOND_A4 % 1 1 !
@@ -76,21 +76,21 @@ _tdb: _tdb:GeMg-06Isl.tdb:BCC_A2, tdb:GeMg-10Yan-1.tdb:BCC_A2, tdb:GeMg-10Yan-2.
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[GeMg-06Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-06Isl.tdb): BCC_A2, type code %B, sha256 `8081df690d59d028…`
+[GeMg-06Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-06Isl.tdb): BCC_A2, type code %B, sha256 `8081df690d59d028…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : GE MG : VA : !
 ~~~~
 
-[GeMg-10Yan-1.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-1.tdb): BCC_A2, type code %B, sha256 `22c07581734a5757…`
+[GeMg-10Yan-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-1.tdb): BCC_A2, type code %B, sha256 `22c07581734a5757…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : GE MG : VA : !
 ~~~~
 
-[GeMg-10Yan-2.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-2.tdb): BCC_A2, type code %B, sha256 `12570a7d080460a4…`
+[GeMg-10Yan-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-2.tdb): BCC_A2, type code %B, sha256 `12570a7d080460a4…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
@@ -118,21 +118,21 @@ _tdb: _tdb:GeMg-06Isl.tdb:FCC_A1, tdb:GeMg-10Yan-1.tdb:FCC_A1, tdb:GeMg-10Yan-2.
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[GeMg-06Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-06Isl.tdb): FCC_A1, type code %A, sha256 `8081df690d59d028…`
+[GeMg-06Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-06Isl.tdb): FCC_A1, type code %A, sha256 `8081df690d59d028…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : GE MG : VA : !
 ~~~~
 
-[GeMg-10Yan-1.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-1.tdb): FCC_A1, type code %A, sha256 `22c07581734a5757…`
+[GeMg-10Yan-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-1.tdb): FCC_A1, type code %A, sha256 `22c07581734a5757…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : GE MG : VA : !
 ~~~~
 
-[GeMg-10Yan-2.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-2.tdb): FCC_A1, type code %A, sha256 `12570a7d080460a4…`
+[GeMg-10Yan-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-2.tdb): FCC_A1, type code %A, sha256 `12570a7d080460a4…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
@@ -164,21 +164,21 @@ _tdb: _tdb:GeMg-06Isl.tdb:GEMG2_C1, tdb:GeMg-10Yan-1.tdb:GEMG2_C1, tdb:GeMg-10Ya
 
 ### TDB models of GEMG2_C1 (3): PHASE and CONSTITUENT statements as written
 
-[GeMg-06Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-06Isl.tdb): GEMG2_C1, type code %, sha256 `8081df690d59d028…`
+[GeMg-06Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-06Isl.tdb): GEMG2_C1, type code %, sha256 `8081df690d59d028…`
 
 ~~~~text
 47: PHASE GEMG2_C1 % 2 1 2 !
 48: CONST GEMG2_C1 : GE : MG : !
 ~~~~
 
-[GeMg-10Yan-1.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-1.tdb): GEMG2_C1, type code %, sha256 `22c07581734a5757…`
+[GeMg-10Yan-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-1.tdb): GEMG2_C1, type code %, sha256 `22c07581734a5757…`
 
 ~~~~text
 52: PHASE GEMG2_C1 % 2 1 2 !
 53: CONST GEMG2_C1 : GE : MG : !
 ~~~~
 
-[GeMg-10Yan-2.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-2.tdb): GEMG2_C1, type code %, sha256 `12570a7d080460a4…`
+[GeMg-10Yan-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-2.tdb): GEMG2_C1, type code %, sha256 `12570a7d080460a4…`
 
 ~~~~text
 54: PHASE GEMG2_C1 % 2 1 2 !
@@ -206,21 +206,21 @@ _tdb: _tdb:GeMg-06Isl.tdb:HCP_A3, tdb:GeMg-10Yan-1.tdb:HCP_A3, tdb:GeMg-10Yan-2.
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[GeMg-06Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-06Isl.tdb): HCP_A3, type code %, sha256 `8081df690d59d028…`
+[GeMg-06Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-06Isl.tdb): HCP_A3, type code %, sha256 `8081df690d59d028…`
 
 ~~~~text
 37: PHASE HCP_A3 % 2 1 0.5 !
 38: CONST HCP_A3 : GE MG% : VA : !
 ~~~~
 
-[GeMg-10Yan-1.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-1.tdb): HCP_A3, type code %A, sha256 `22c07581734a5757…`
+[GeMg-10Yan-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-1.tdb): HCP_A3, type code %A, sha256 `22c07581734a5757…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : GE MG% : VA : !
 ~~~~
 
-[GeMg-10Yan-2.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-2.tdb): HCP_A3, type code %A, sha256 `12570a7d080460a4…`
+[GeMg-10Yan-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-2.tdb): HCP_A3, type code %A, sha256 `12570a7d080460a4…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
@@ -248,21 +248,21 @@ _tdb: _tdb:GeMg-06Isl.tdb:LIQUID, tdb:GeMg-10Yan-1.tdb:LIQUID, tdb:GeMg-10Yan-2.
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[GeMg-06Isl.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-06Isl.tdb): LIQUID, type code %, sha256 `8081df690d59d028…`
+[GeMg-06Isl.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-06Isl.tdb): LIQUID, type code %, sha256 `8081df690d59d028…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : GE MG : !
 ~~~~
 
-[GeMg-10Yan-1.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-1.tdb): LIQUID, type code %, sha256 `22c07581734a5757…`
+[GeMg-10Yan-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-1.tdb): LIQUID, type code %, sha256 `22c07581734a5757…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : GE MG : !
 ~~~~
 
-[GeMg-10Yan-2.tdb](https://orchid-project.org/data/databases/sgte-binary/GeMg-10Yan-2.tdb): LIQUID, type code %, sha256 `12570a7d080460a4…`
+[GeMg-10Yan-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeMg-10Yan-2.tdb): LIQUID, type code %, sha256 `12570a7d080460a4…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
@@ -278,8 +278,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -289,22 +289,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

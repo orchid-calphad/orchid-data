@@ -32,11 +32,11 @@ Table: Enthalpies of formation, C–Ni system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni3C |  | 26.3 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Oikawa 2022; _cites Nishitani 1985_ [doi](https://doi.org/10.1007/bf00720526) | Table 4, p. 9, row 3; `ORC-SYRLMVBFEC` |  |
-| Ni3C |  | 33.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Oikawa 2022 | Table 4, p. 9, row 5; `ORC-QSATOEEC7V` |  |
-| Ni3C |  | 38.5 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Oikawa 2022; _cites Roth 1929_ [doi](https://doi.org/10.1002/ange.19290424102) | Table 4, p. 9, row 1; `ORC-U2U5OS77XA` |  |
-| Ni3C |  | 39.5 kJ/mol (basis unstated) | 0 | model |  |  | [1] Oikawa 2022; _cites Gibson 2010_ [doi](https://doi.org/10.1088/0953-8984/22/44/445503) | Table 4, p. 9, row 2; `ORC-QY66R5VMDZ` |  |
-| Ni3C |  | 40.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Oikawa 2022; _cites Gabriel 1988_ | Table 4, p. 9, row 4; `ORC-3P3RXICTZK` |  |
+| Ni3C |  | 26.3 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Oikawa 2022; _cites Nishitani 1985_ [doi](https://doi.org/10.1007/bf00720526) | Table 4, p. 9, row 3; `ORC-SYRLMVBFEC.d61369` |  |
+| Ni3C |  | 33.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Oikawa 2022 | Table 4, p. 9, row 5; `ORC-QSATOEEC7V.53b1df` |  |
+| Ni3C |  | 38.5 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Oikawa 2022; _cites Roth 1929_ [doi](https://doi.org/10.1002/ange.19290424102) | Table 4, p. 9, row 1; `ORC-U2U5OS77XA.61f614` |  |
+| Ni3C |  | 39.5 kJ/mol (basis unstated) | 0 | model |  |  | [1] Oikawa 2022; _cites Gibson 2010_ [doi](https://doi.org/10.1088/0953-8984/22/44/445503) | Table 4, p. 9, row 2; `ORC-QY66R5VMDZ.09d8f5` |  |
+| Ni3C |  | 40.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Oikawa 2022; _cites Gabriel 1988_ | Table 4, p. 9, row 4; `ORC-3P3RXICTZK.b5a290` |  |
 
 ## Other properties
 
@@ -46,12 +46,12 @@ Table: Formation, C–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Formation energy_ | 29.8 kJ/mol (basis unstated) | 500.15 | Ni3C; _alloy: Ni 0.75_ | experimental | [1] Oikawa 2022; _cites Browning 1952_ [doi](https://doi.org/10.1021/ja01127a021) | Table 4, p. 9, row 6; `ORC-KTQFQBVSOX` |  |
-| Gibbs energy of formation; _printed: Formation energy_ | 25.6 kJ/mol (basis unstated) | 500.15 | Ni3C; _alloy: Ni 0.75_ | model | [1] Oikawa 2022; _cites Gabriel 1987_ [doi](https://doi.org/10.1016/0364-5916%2887%2990039-3) | Table 4, p. 9, row 8; `ORC-MQVMDEQTYG` |  |
-| Gibbs energy of formation; _printed: Formation energy_ | 25.3 kJ/mol (basis unstated) | 500.15 | Ni3C; _alloy: Ni 0.75_ | unspecified | [1] Oikawa 2022 | Table 4, p. 9, row 10; `ORC-UTXBXBGZK2` |  |
-| Gibbs energy of formation; _printed: Formation energy_ | 23.1 kJ/mol (basis unstated) | 600.15 | Ni3C; _alloy: Ni 0.75_ | model | [1] Oikawa 2022; _cites Gabriel 1987_ [doi](https://doi.org/10.1016/0364-5916%2887%2990039-3) | Table 4, p. 9, row 9; `ORC-26SKABOKNL` |  |
-| Gibbs energy of formation; _printed: Formation energy_ | 24.1 kJ/mol (basis unstated) | 600.15 | Ni3C; _alloy: Ni 0.75_ | unspecified | [1] Oikawa 2022 | Table 4, p. 9, row 11; `ORC-GG47FAYLL3` |  |
-| Gibbs energy of formation; _printed: Formation energy_ | 19.4 kJ/mol (basis unstated) | 600.15 | Ni3C; _alloy: Ni 0.75_ | experimental | [1] Oikawa 2022; _cites Browning 1952_ [doi](https://doi.org/10.1021/ja01127a021) | Table 4, p. 9, row 7; `ORC-RJ2KCXJRAM` |  |
+| Gibbs energy of formation; _printed: Formation energy_ | 29.8 kJ/mol (basis unstated) | 500.15 | Ni3C; _alloy: Ni 0.75_ | experimental | [1] Oikawa 2022; _cites Browning 1952_ [doi](https://doi.org/10.1021/ja01127a021) | Table 4, p. 9, row 6; `ORC-KTQFQBVSOX.24c5d8` |  |
+| Gibbs energy of formation; _printed: Formation energy_ | 25.6 kJ/mol (basis unstated) | 500.15 | Ni3C; _alloy: Ni 0.75_ | model | [1] Oikawa 2022; _cites Gabriel 1987_ [doi](https://doi.org/10.1016/0364-5916%2887%2990039-3) | Table 4, p. 9, row 8; `ORC-MQVMDEQTYG.586e4d` |  |
+| Gibbs energy of formation; _printed: Formation energy_ | 25.3 kJ/mol (basis unstated) | 500.15 | Ni3C; _alloy: Ni 0.75_ | unspecified | [1] Oikawa 2022 | Table 4, p. 9, row 10; `ORC-UTXBXBGZK2.e4552d` |  |
+| Gibbs energy of formation; _printed: Formation energy_ | 23.1 kJ/mol (basis unstated) | 600.15 | Ni3C; _alloy: Ni 0.75_ | model | [1] Oikawa 2022; _cites Gabriel 1987_ [doi](https://doi.org/10.1016/0364-5916%2887%2990039-3) | Table 4, p. 9, row 9; `ORC-26SKABOKNL.c1ac80` |  |
+| Gibbs energy of formation; _printed: Formation energy_ | 24.1 kJ/mol (basis unstated) | 600.15 | Ni3C; _alloy: Ni 0.75_ | unspecified | [1] Oikawa 2022 | Table 4, p. 9, row 11; `ORC-GG47FAYLL3.7ba45b` |  |
+| Gibbs energy of formation; _printed: Formation energy_ | 19.4 kJ/mol (basis unstated) | 600.15 | Ni3C; _alloy: Ni 0.75_ | experimental | [1] Oikawa 2022; _cites Browning 1952_ [doi](https://doi.org/10.1021/ja01127a021) | Table 4, p. 9, row 7; `ORC-RJ2KCXJRAM.a54153` |  |
 
 ## Sources
 
@@ -61,9 +61,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -73,32 +73,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

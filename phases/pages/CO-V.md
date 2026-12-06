@@ -39,42 +39,42 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:BCC_A2, tdb:CoV-04Hua.tdb:BCC_A2, tdb:CoV-15Wan.tdb:
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): BCC_A2, type code %B, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): BCC_A2, type code %B, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 53: PHASE BCC_A2 %B 2 1 3 !
 54: CONST BCC_A2 : CO V% : VA : !
 ~~~~
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): BCC_A2, type code %B, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): BCC_A2, type code %B, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : CO V% : VA : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): BCC_A2, type code %B, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): BCC_A2, type code %B, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CO V% : VA : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): BCC_A2, type code %B, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): BCC_A2, type code %B, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 68: PHASE BCC_A2 %B 2 1 3 !
 69: CONST BCC_A2 : CO V% : VA : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): BCC_A2, type code %B, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): BCC_A2, type code %B, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : CO V% : VA : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): BCC_A2, type code %B, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): BCC_A2, type code %B, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
@@ -113,35 +113,35 @@ _tdb: _tdb:CoV-04Hua.tdb:CO3V, tdb:CoV-15Wan.tdb:CO3V, tdb:CoV-20Wan-mod.tdb:CO3
 
 ### TDB models of CO3V (5): PHASE and CONSTITUENT statements as written
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): CO3V, type code %, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): CO3V, type code %, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 45: PHASE CO3V % 2 3 1 !
 46: CONST CO3V : CO : V : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): CO3V, type code %, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): CO3V, type code %, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 44: PHASE CO3V % 2 3 1 !
 45: CONST CO3V : CO% V : CO V% : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): CO3V, type code %, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): CO3V, type code %, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 78: PHASE CO3V % 2 3 1 !
 79: CONST CO3V : CO% V : CO V% : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): CO3V, type code %, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): CO3V, type code %, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 59: PHASE CO3V % 2 3 1 !
 60: CONST CO3V : CO% V : CO V% : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): CO3V, type code %, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): CO3V, type code %, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 50: PHASE CO3V % 2 3 1 !
@@ -176,42 +176,42 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:COV3_A15, tdb:CoV-04Hua.tdb:COV3_A15, tdb:CoV-15Wan.
 
 ### TDB models of COV3_A15 (6): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): COV3_A15, type code %, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): COV3_A15, type code %, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 80: PHASE COV3_A15 % 2 1 3 !
 81: CONST COV3_A15 : CO : V : !
 ~~~~
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): COV3_A15, type code %, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): COV3_A15, type code %, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 55: PHASE COV3_A15 % 2 1 3 !
 56: CONST COV3_A15 : CO : V : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): COV3_A15, type code %, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): COV3_A15, type code %, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 54: PHASE COV3_A15 % 2 1 3 !
 55: CONST COV3_A15 : CO : V : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): COV3_A15, type code %, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): COV3_A15, type code %, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 96: PHASE COV3_A15 % 2 1 3 !
 97: CONST COV3_A15 : CO% V : V : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): COV3_A15, type code %, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): COV3_A15, type code %, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 74: PHASE COV3_A15 % 2 1 3 !
 75: CONST COV3_A15 : CO : V : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): COV3_A15, type code %, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): COV3_A15, type code %, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 60: PHASE COV3_A15 % 2 1 3 !
@@ -250,28 +250,28 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:SIGMA_D8B, tdb:CoV-20Wan-mod.tdb:SIGMA_D8B, tdb:CoV-
 
 ### TDB models of SIGMA_D8B (4): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): SIGMA_D8B, type code %, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): SIGMA_D8B, type code %, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 75: PHASE SIGMA_D8B % 3 10 4 16 !
 76: CONST SIGMA_D8B : CO V : V : CO V : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): SIGMA_D8B, type code %, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): SIGMA_D8B, type code %, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 91: PHASE SIGMA_D8B % 3 10 4 16 !
 92: CONST SIGMA_D8B : CO V : V : CO V : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): SIGMA_D8B, type code %AP, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): SIGMA_D8B, type code %AP, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 69: PHASE SIGMA_D8B %AP 3 10 4 16 !
 70: CONST SIGMA_D8B : CO V : CO V : CO V : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): SIGMA_D8B, type code %, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): SIGMA_D8B, type code %, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 55: PHASE SIGMA_D8B % 2 10 20 !
@@ -304,7 +304,7 @@ _tdb: _tdb:CoV-20Wan.tdb:DIS_SIGMA
 
 ### TDB models of DIS_SIGMA (1): PHASE and CONSTITUENT statements as written
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): DIS_SIGMA, type code %A, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): DIS_SIGMA, type code %A, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 64: PHASE DIS_SIGMA %A 1 1 !
@@ -336,21 +336,21 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:FCC_4SL, tdb:CoV-20Wan-mod.tdb:FCC_4SL, tdb:CoV-20Wa
 
 ### TDB models of FCC_4SL (3): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): FCC_4SL, type code %AY, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): FCC_4SL, type code %AY, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 48: PHASE FCC_4SL %AY 5 0.25 0.25 0.25 0.25 1 !
 49: CONST FCC_4SL : CO V : CO V : CO V : CO V : VA : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): FCC_4SL, type code %AY, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): FCC_4SL, type code %AY, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 63: PHASE FCC_4SL:F %AY 5 0.25 0.25 0.25 0.25 1 !
 64: CONST FCC_4SL:F : CO V : CO V : CO V : CO V : VA : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): FCC_4SL, type code %AY, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): FCC_4SL, type code %AY, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 44: PHASE FCC_4SL:F %AY 5 0.25 0.25 0.25 0.25 1 !
@@ -379,63 +379,63 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:A1_FCC, tdb:CoV-03Bra-LB.tdb:FCC_A1, tdb:CoV-04Hua.t
 
 ### TDB models of FCC_A1 (9): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): A1_FCC, type code %A, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): A1_FCC, type code %A, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 43: PHASE A1_FCC %A 2 1 1 !
 44: CONST A1_FCC : CO% V : VA : !
 ~~~~
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): FCC_A1, type code %A, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): FCC_A1, type code %A, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
 39: CONST FCC_A1 : CO% V : VA : !
 ~~~~
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): FCC_A1, type code %A, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): FCC_A1, type code %A, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : CO% V : VA : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): FCC_A1, type code %A, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): FCC_A1, type code %A, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CO% V : VA : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): A1_FCC, type code %A, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): A1_FCC, type code %A, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 58: PHASE A1_FCC %A 2 1 1 !
 59: CONST A1_FCC : CO% V : VA : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): FCC_A1, type code %A, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): FCC_A1, type code %A, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 53: PHASE FCC_A1 %A 2 1 1 !
 54: CONST FCC_A1 : CO% V : VA : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): A1_FCC, type code %A, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): A1_FCC, type code %A, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 39: PHASE A1_FCC %A 2 1 1 !
 40: CONST A1_FCC : CO% V : VA : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): FCC_A1, type code %A, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): FCC_A1, type code %A, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : CO% V : VA : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): FCC_A1, type code %A, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): FCC_A1, type code %A, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
@@ -480,7 +480,7 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:HCP_4SL
 
 ### TDB models of HCP_4SL (1): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): HCP_4SL, type code %AX, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): HCP_4SL, type code %AX, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 70: PHASE HCP_4SL %AX 5 0.25 0.25 0.25 0.25 0.5 !
@@ -507,49 +507,49 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:A3_HCP, tdb:CoV-03Bra-LB.tdb:HCP_A3, tdb:CoV-04Hua.t
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): A3_HCP, type code %A, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): A3_HCP, type code %A, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 63: PHASE A3_HCP %A 2 1 0.5 !
 64: CONST A3_HCP : CO% V : VA : !
 ~~~~
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): HCP_A3, type code %A, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): HCP_A3, type code %A, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 58: PHASE HCP_A3 %A 2 1 0.5 !
 59: CONST HCP_A3 : CO% V : VA : !
 ~~~~
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): HCP_A3, type code %A, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): HCP_A3, type code %A, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : CO% V : VA : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): HCP_A3, type code %A, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): HCP_A3, type code %A, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CO% V : VA : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): HCP_A3, type code %A, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): HCP_A3, type code %A, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 73: PHASE HCP_A3 %A 2 1 0.5 !
 74: CONST HCP_A3 : CO% V : VA : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): HCP_A3, type code %A, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): HCP_A3, type code %A, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : CO% V : VA : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): HCP_A3, type code %A, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): HCP_A3, type code %A, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
@@ -584,42 +584,42 @@ _tdb: _tdb:CoV-03Bra-LB.tdb:LIQUID, tdb:CoV-04Hua.tdb:LIQUID, tdb:CoV-15Wan.tdb:
 
 ### TDB models of LIQUID (6): PHASE and CONSTITUENT statements as written
 
-[CoV-03Bra-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-03Bra-LB.tdb): LIQUID, type code %, sha256 `9989e5b98aef44c6…`
+[CoV-03Bra-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-03Bra-LB.tdb): LIQUID, type code %, sha256 `9989e5b98aef44c6…`
 
 ~~~~text
 33: PHASE LIQUID:L % 1 1 !
 34: CONST LIQUID:L : CO V : !
 ~~~~
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): LIQUID, type code %, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): LIQUID, type code %, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : CO V : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): LIQUID, type code %, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): LIQUID, type code %, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CO V : !
 ~~~~
 
-[CoV-20Wan-mod.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan-mod.tdb): LIQUID, type code %, sha256 `80e65f032fcdd04e…`
+[CoV-20Wan-mod.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan-mod.tdb): LIQUID, type code %, sha256 `80e65f032fcdd04e…`
 
 ~~~~text
 48: PHASE LIQUID:L % 1 1 !
 49: CONST LIQUID:L : CO V : !
 ~~~~
 
-[CoV-20Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-20Wan.tdb): LIQUID, type code %, sha256 `37a72b9c68686fd9…`
+[CoV-20Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-20Wan.tdb): LIQUID, type code %, sha256 `37a72b9c68686fd9…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : CO V : !
 ~~~~
 
-[CoV-24Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-24Sun.tdb): LIQUID, type code %, sha256 `df9c23b303bbb880…`
+[CoV-24Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-24Sun.tdb): LIQUID, type code %, sha256 `df9c23b303bbb880…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
@@ -656,14 +656,14 @@ _tdb: _tdb:CoV-04Hua.tdb:SIGMA_OLD, tdb:CoV-15Wan.tdb:SIGMA_OLD
 
 ### TDB models of SIGMA_OLD (2): PHASE and CONSTITUENT statements as written
 
-[CoV-04Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-04Hua.tdb): SIGMA_OLD, type code %, sha256 `dd5238a73f44104a…`
+[CoV-04Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-04Hua.tdb): SIGMA_OLD, type code %, sha256 `dd5238a73f44104a…`
 
 ~~~~text
 50: PHASE SIGMA_OLD % 3 8 4 18 !
 51: CONST SIGMA_OLD : CO : V : CO V : !
 ~~~~
 
-[CoV-15Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoV-15Wan.tdb): SIGMA_OLD, type code %, sha256 `806d7a1de1b823d0…`
+[CoV-15Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoV-15Wan.tdb): SIGMA_OLD, type code %, sha256 `806d7a1de1b823d0…`
 
 ~~~~text
 49: PHASE SIGMA_OLD % 3 8 4 18 !
@@ -681,8 +681,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -692,22 +692,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

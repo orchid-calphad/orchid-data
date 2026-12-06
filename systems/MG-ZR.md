@@ -1,10 +1,10 @@
 # Mg–Zr system
 
-> Mg–Zr system: 32 accepted literature values (mixing / partial 19, invariant reaction 11, heat capacity / entropy / enthalpy 2) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Mg–Zr system: 30 accepted literature values (mixing / partial 19, invariant reaction 11) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/MG-ZR.html · Markdown: https://data.orchid-project.org/systems/MG-ZR.md
 
-32 accepted literature values from 3 paper(s) (experimental 5, model 14, DFT 13); 3 calculated phase diagram(s). 5 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+30 accepted literature values from 2 paper(s) (experimental 3, model 14, DFT 13); 3 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/MG-ZR.json) · [CSV](https://data.orchid-project.org/systems/MG-ZR.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#MG-ZR) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#MG-ZR/MgZr-05Arr.json) · [phases (4)](https://data.orchid-project.org/phases/pages/MG-ZR.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/MG-ZR.html) · [Markdown](https://data.orchid-project.org/systems/MG-ZR.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 5 |
+| experimental | 3 |
 | model | 14 |
 | DFT | 13 |
 
@@ -22,7 +22,6 @@ Table: Accepted values by property group
 |---|---:|
 | invariant reaction | 11 |
 | mixing / partial | 19 |
-| heat capacity / entropy / enthalpy | 2 |
 
 ## Calculated phase diagrams
 
@@ -93,21 +92,12 @@ Table: Mixing / partial, Mg–Zr system
 | Enthalpy of mixing; _printed: enthalpy of mixing_ | 0.856 kJ/mol (basis unstated) ± 1 | 0 | hcp; _alloy: Mg 0.981481, Zr 0.018519_ | DFT | [1] Arroyave 2005 | Table 2, p. 5, row 2; `ORC-PMPPOYSUJI` |  |
 | Enthalpy of mixing; _printed: enthalpy of mixing_ | 6.969 kJ/mol (basis unstated) ± 1 | 0 | hcp; _alloy: Mg 0.5, Zr 0.5_ | DFT | [1] Arroyave 2005 | Table 2, p. 5, row 9; `ORC-PNDJB4KLNT` |  |
 | Enthalpy of mixing; _printed: enthalpy of mixing_ | 4.233 kJ/mol (basis unstated) ± 1 | 0 | hcp; _alloy: Mg 0.25, Zr 0.75_ | DFT | [1] Arroyave 2005 | Table 2, p. 5, row 10; `ORC-QTABSEHDO3` |  |
-| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | -15.738 kJ/mol (basis unstated) |  | bcc | model | [1] Arroyave 2005; _cites Hamalainen 1998_ [doi](https://doi.org/10.1016/s0364-5916%2898%2900037-6) | Table 3, p. 7, row 4; `ORC-6ZCCCRWCEE` |  |
-| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 19.512 kJ/mol (basis unstated) |  | bcc | model | [1] Arroyave 2005 | Table 3, p. 7, row 3; `ORC-UBCK6G3ISV` |  |
-| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 40.147 kJ/mol (basis unstated) |  | hcp | model | [1] Arroyave 2005; _cites Hamalainen 1998_ [doi](https://doi.org/10.1016/s0364-5916%2898%2900037-6) | Table 3, p. 7, row 6; `ORC-PWSM63PVHK` |  |
-| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 48.973 kJ/mol (basis unstated) |  | hcp | model | [1] Arroyave 2005 | Table 3, p. 7, row 5; `ORC-SG2I2BZONS` |  |
-| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 4.961 kJ/mol (basis unstated) |  | liquid | model | [1] Arroyave 2005 | Table 3, p. 7, row 1; `ORC-42J3KKQT5S` |  |
-| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 7.363 kJ/mol (basis unstated) |  | liquid | model | [1] Arroyave 2005; _cites Hamalainen 1998_ [doi](https://doi.org/10.1016/s0364-5916%2898%2900037-6) | Table 3, p. 7, row 2; `ORC-SWNP43IHAM` |  |
-
-### Heat capacity / entropy / enthalpy (2)
-
-Table: Heat capacity / entropy / enthalpy, Mg–Zr system
-
-| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
-|---|---:|---:|---|---|---|---|---|
-| Heat capacity; _printed: Heat capacity Cp_ | 0.972 J/g/K | 298.15 | UNKNOWN; _alloy: Mg 0.991, Zr 0.001_ | experimental | [3] Zhu 2018 | Table 5, p. 11, row 2; `ORC-7RH5I2DJLP` |  |
-| Heat capacity; _printed: Heat capacity Cp_ | 0.991 J/g/K | 298.15 | UNKNOWN; _alloy: Mg 0.997, Zr 0.001_ | experimental | [3] Zhu 2018 | Table 5, p. 11, row 1; `ORC-VKVQ25457O` |  |
+| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | -15.738 kJ/mol (basis unstated) |  | bcc | model | [1] Arroyave 2005; _cites Hamalainen 1998_ [doi](https://doi.org/10.1016/s0364-5916%2898%2900037-6) | Table 3, p. 7, row 4; `ORC-6ZCCCRWCEE.5d2b4b` |  |
+| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 19.512 kJ/mol (basis unstated) |  | bcc | model | [1] Arroyave 2005 | Table 3, p. 7, row 3; `ORC-UBCK6G3ISV.7d903a` |  |
+| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 40.147 kJ/mol (basis unstated) |  | hcp | model | [1] Arroyave 2005; _cites Hamalainen 1998_ [doi](https://doi.org/10.1016/s0364-5916%2898%2900037-6) | Table 3, p. 7, row 6; `ORC-PWSM63PVHK.c8dc2a` |  |
+| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 48.973 kJ/mol (basis unstated) |  | hcp | model | [1] Arroyave 2005 | Table 3, p. 7, row 5; `ORC-SG2I2BZONS.6e3409` |  |
+| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 4.961 kJ/mol (basis unstated) |  | liquid | model | [1] Arroyave 2005 | Table 3, p. 7, row 1; `ORC-42J3KKQT5S.370d84` |  |
+| Partial enthalpy; _printed: enthalpy of mixing at infinite dilution_ | 7.363 kJ/mol (basis unstated) |  | liquid | model | [1] Arroyave 2005; _cites Hamalainen 1998_ [doi](https://doi.org/10.1016/s0364-5916%2898%2900037-6) | Table 3, p. 7, row 2; `ORC-SWNP43IHAM.c069bf` |  |
 
 ## Sources
 
@@ -115,14 +105,13 @@ Reporting papers the values were read from (a value cited from another work name
 
 1. R. Arroyave, D. Shin, Z.K. Liu, Modification of the thermodynamic model for the Mg–Zr system, Calphad 29, 230-238 (2005). [doi:10.1016/j.calphad.2005.07.004](https://doi.org/10.1016/j.calphad.2005.07.004)
 2. I. Ansara, A. T. Dinsdale, M. H. Rand (eds.), COST 507: Thermochemical database for light metal alloys, Volume 2, EUR 18499 EN, Office for Official Publications of the European Communities, Luxembourg (1998), ISBN 92-828-3902-8.
-3. Wen-Fei Zhu, Qun Luo, Jie-Yu Zhang, Qian Li, Phase equilibria of Mg-La-Zr system and thermal conductivity of selected alloys, Journal of Alloys and Compounds 731, 784-795 (2018). [doi:10.1016/j.jallcom.2017.10.013](https://doi.org/10.1016/j.jallcom.2017.10.013)
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -132,42 +121,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

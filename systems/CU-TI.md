@@ -210,17 +210,17 @@ Table: Enthalpies of formation, Cu–Ti system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cu2Ti |  | -9.871 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 11; `ORC-LHN5SH3S3B` |  |
-| Cu3Ti2 |  | -13.927 kJ/mol (basis unstated) |  | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 13; `ORC-WKQX6QJBMJ.fa3c92` |  |
+| Cu2Ti |  | -9.871 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 11; `ORC-LHN5SH3S3B.8d6127` |  |
+| Cu3Ti2 |  | -13.927 kJ/mol (basis unstated) |  | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 13; `ORC-WKQX6QJBMJ.8f8abc` |  |
 | Cu3Ti2 |  | -9.35 kJ/mol (basis unstated) ± 1.3 | 298.15 | experimental |  |  | [1] Turchanin 2008; _cites Kaufman 1978_ [doi](https://doi.org/10.1016/0364-5916%2878%2990031-7) | Table 3, p. 8, row 12; `ORC-ADYPH65COU` |  |
-| Cu4Ti |  | -7.346 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 6; `ORC-KYTFMQT52M.101726` |  |
+| Cu4Ti |  | -7.346 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 6; `ORC-KYTFMQT52M.f6dda7` |  |
 | Cu4Ti |  | -5.53 kJ/mol (basis unstated) ± 1.07 | 298.15 | experimental |  |  | [1] Turchanin 2008; _cites Kaufman 1978_ [doi](https://doi.org/10.1016/0364-5916%2878%2990031-7) | Table 3, p. 8, row 1; `ORC-IC47SCQHME` |  |
-| Cu4Ti3 |  | -14.921 kJ/mol (basis unstated) |  | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 15; `ORC-KDHOLTOPHY.817f89` |  |
+| Cu4Ti3 |  | -14.921 kJ/mol (basis unstated) |  | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 15; `ORC-KDHOLTOPHY.8e4e8e` |  |
 | Cu4Ti3 |  | -9.65 kJ/mol (basis unstated) ± 0.88 | 298.15 | experimental |  |  | [1] Turchanin 2008; _cites Kaufman 1978_ [doi](https://doi.org/10.1016/0364-5916%2878%2990031-7) | Table 3, p. 8, row 14; `ORC-CCNOFAUMDV` |  |
-| CuTi |  | -17.534 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 22; `ORC-7MEPJ2GNFJ.0698d4` |  |
+| CuTi |  | -17.534 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 22; `ORC-7MEPJ2GNFJ.f30b06` |  |
 | CuTi |  | -11.12 kJ/mol (basis unstated) ± 1.72 | 298.15 | experimental |  |  | [1] Turchanin 2008; _cites Kaufman 1978_ [doi](https://doi.org/10.1016/0364-5916%2878%2990031-7) | Table 3, p. 8, row 16; `ORC-UHI37KOOZK` |  |
 | CuTi |  | -9.61 kJ/mol (basis unstated) ± 0.37 | 298.15 | experimental |  |  | [1] Turchanin 2008; _cites Colinet 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902590-x) | Table 3, p. 8, row 17; `ORC-TKLBJ6R4ZS` |  |
-| CuTi2 |  | -24.22 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 29; `ORC-TJRHMFLGA4.a3f29f` |  |
+| CuTi2 |  | -24.22 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Turchanin 2008 | Table 3, p. 8, row 29; `ORC-TJRHMFLGA4.f790ac` |  |
 | CuTi2 |  | -8.6 kJ/mol (basis unstated) ± 1.62 | 298.15 | experimental |  |  | [1] Turchanin 2008; _cites Kaufman 1978_ [doi](https://doi.org/10.1016/0364-5916%2878%2990031-7) | Table 3, p. 8, row 27; `ORC-B4TMQOJZHZ` |  |
 
 ## Other properties
@@ -231,29 +231,29 @@ Table: Formation, Cu–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | -2.08 J/mol (basis unstated)/K |  | Cu3Ti2; _alloy: Ti 0.4_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 13; `ORC-WKQX6QJBMJ.b58426` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.32 J/mol (basis unstated)/K |  | Cu4Ti3; _alloy: Ti 0.428571_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 15; `ORC-KDHOLTOPHY.0a6527` |  |
-| Entropy of formation; _printed: ΔfS_ | -1.85 J/mol (basis unstated)/K | 298.15 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 6; `ORC-KYTFMQT52M.29ebbf` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.37 J/mol (basis unstated)/K | 298.15 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 22; `ORC-7MEPJ2GNFJ.ef4318` |  |
-| Entropy of formation; _printed: ΔfS_ | -8.5 J/mol (basis unstated)/K | 298.15 | CuTi2; _alloy: Ti 0.666667_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 29; `ORC-TJRHMFLGA4.3b23df` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -6.864 kJ/mol (basis unstated) | 673 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 7; `ORC-FXPILCKKYF` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.627 kJ/mol (basis unstated) | 673 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 2; `ORC-QQX7J5E322` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -9.815 kJ/mol (basis unstated) | 673 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 18; `ORC-E7SRCKVXSX` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -16.384 kJ/mol (basis unstated) | 673 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 23; `ORC-IRJ3CDNHCU` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -6.793 kJ/mol (basis unstated) | 723 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 8; `ORC-23YGIDKDHP` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.694 kJ/mol (basis unstated) | 723 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 3; `ORC-ZEUXUABMNR` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -9.875 kJ/mol (basis unstated) | 723 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 19; `ORC-TSWWJ4VDL5` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -16.077 kJ/mol (basis unstated) | 723 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 24; `ORC-YZE54VST4O` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.789 kJ/mol (basis unstated) | 773 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 4; `ORC-H6CL4TBHU6` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -6.731 kJ/mol (basis unstated) | 773 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 9; `ORC-OHVHLBIE7Q` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -15.776 kJ/mol (basis unstated) | 773 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 25; `ORC-CSWR4DJE2G` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -9.715 kJ/mol (basis unstated) | 773 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 20; `ORC-GMFMM4NTMB` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -8.75 kJ/mol (basis unstated) | 773 | CuTi2; _alloy: Ti 0.666667_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 28; `ORC-4XLP3NQIY6` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -18.778 kJ/mol (basis unstated) | 773 | CuTi2; _alloy: Ti 0.666667_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 30; `ORC-MFCIYD77CV` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -6.676 kJ/mol (basis unstated) | 823 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 10; `ORC-Q26BTBSYKM` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.501 kJ/mol (basis unstated) | 823 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 5; `ORC-R74YEZ5TGI` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -9.835 kJ/mol (basis unstated) | 823 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 21; `ORC-DJNIQU22IQ` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -15.481 kJ/mol (basis unstated) | 823 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 26; `ORC-FW6BAAOS7H` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.08 J/mol (basis unstated)/K |  | Cu3Ti2; _alloy: Ti 0.4_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 13; `ORC-WKQX6QJBMJ.1023af` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.32 J/mol (basis unstated)/K |  | Cu4Ti3; _alloy: Ti 0.428571_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 15; `ORC-KDHOLTOPHY.f7afe6` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.85 J/mol (basis unstated)/K | 298.15 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 6; `ORC-KYTFMQT52M.1c612e` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.37 J/mol (basis unstated)/K | 298.15 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 22; `ORC-7MEPJ2GNFJ.428626` |  |
+| Entropy of formation; _printed: ΔfS_ | -8.5 J/mol (basis unstated)/K | 298.15 | CuTi2; _alloy: Ti 0.666667_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 29; `ORC-TJRHMFLGA4.2701c7` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -6.864 kJ/mol (basis unstated) | 673 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 7; `ORC-FXPILCKKYF.aec73a` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.627 kJ/mol (basis unstated) | 673 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 2; `ORC-QQX7J5E322.2ac323` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.815 kJ/mol (basis unstated) | 673 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 18; `ORC-E7SRCKVXSX.7d948d` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -16.384 kJ/mol (basis unstated) | 673 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 23; `ORC-IRJ3CDNHCU.d86f21` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -6.793 kJ/mol (basis unstated) | 723 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 8; `ORC-23YGIDKDHP.1d77ba` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.694 kJ/mol (basis unstated) | 723 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 3; `ORC-ZEUXUABMNR.ab643c` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.875 kJ/mol (basis unstated) | 723 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 19; `ORC-TSWWJ4VDL5.f663c5` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -16.077 kJ/mol (basis unstated) | 723 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 24; `ORC-YZE54VST4O.b1a710` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.789 kJ/mol (basis unstated) | 773 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 4; `ORC-H6CL4TBHU6.1008f1` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -6.731 kJ/mol (basis unstated) | 773 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 9; `ORC-OHVHLBIE7Q.eeeb9d` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -15.776 kJ/mol (basis unstated) | 773 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 25; `ORC-CSWR4DJE2G.d652ed` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.715 kJ/mol (basis unstated) | 773 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 20; `ORC-GMFMM4NTMB.51d2bf` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -8.75 kJ/mol (basis unstated) | 773 | CuTi2; _alloy: Ti 0.666667_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 28; `ORC-4XLP3NQIY6.c60f1a` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -18.778 kJ/mol (basis unstated) | 773 | CuTi2; _alloy: Ti 0.666667_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 30; `ORC-MFCIYD77CV.0f216f` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -6.676 kJ/mol (basis unstated) | 823 | Cu4Ti; _alloy: Ti 0.2_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 10; `ORC-Q26BTBSYKM.e616de` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.501 kJ/mol (basis unstated) | 823 | Cu4Ti; _alloy: Ti 0.2_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 5; `ORC-R74YEZ5TGI.eb6bb8` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.835 kJ/mol (basis unstated) | 823 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 8, row 21; `ORC-DJNIQU22IQ.300705` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -15.481 kJ/mol (basis unstated) | 823 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 26; `ORC-FW6BAAOS7H.fa3c77` |  |
 
 ### Heat capacity / entropy / enthalpy (3)
 
@@ -261,9 +261,9 @@ Table: Heat capacity / entropy / enthalpy, Cu–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔmS_ | 12.7 J/(mole · K) | 1248 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Colinet 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902590-x) | Table 3, p. 8, row 31; `ORC-HX24QSAJQL` |  |
-| Entropy; _printed: ΔmS_ | 15 J/(mole · K) | 1250 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Alisova 1994_ | Table 3, p. 8, row 32; `ORC-LYMJHVCIQ7` |  |
-| Entropy; _printed: ΔmS_ | 12.64 J/(mole · K) | 1251 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 33; `ORC-SGINKP4Z7Z` |  |
+| Entropy; _printed: ΔmS_ | 12.7 J/(mole · K) | 1248 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Colinet 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902590-x) | Table 3, p. 8, row 31; `ORC-HX24QSAJQL.5b86b9` |  |
+| Entropy; _printed: ΔmS_ | 15 J/(mole · K) | 1250 | CuTi; _alloy: Ti 0.5_ | experimental | [1] Turchanin 2008; _cites Alisova 1994_ | Table 3, p. 8, row 32; `ORC-LYMJHVCIQ7.16afee` |  |
+| Entropy; _printed: ΔmS_ | 12.64 J/(mole · K) | 1251 | CuTi; _alloy: Ti 0.5_ | model | [1] Turchanin 2008 | Table 3, p. 8, row 33; `ORC-SGINKP4Z7Z.3ca053` |  |
 
 ## Sources
 
@@ -273,10 +273,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -286,42 +286,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

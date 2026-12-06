@@ -55,7 +55,7 @@ Table: Activity / EMF / Gibbs energy, Ge system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: G^ex_ | 0 kJ/mol | 1723 | liquid; _alloy: Ge 1_ | experimental | [4] Bergman 1992 | Table 3, p. 3, row 1; `ORC-MX4X76FL6C.b65724` |  |
+| Gibbs energy; _printed: G^ex_ | 0 kJ/mol | 1723 | liquid; _alloy: Ge 1_ | experimental | [4] Bergman 1992 | Table 3, p. 3, row 1; `ORC-MX4X76FL6C.e6275b` |  |
 
 ### Crystal structure (19)
 
@@ -70,8 +70,8 @@ Table: Crystal structure, Ge system
 | Lattice a | 5.657 Å | 298.15 | (Ge); _alloy: Ge 1_ | experimental | [6] Chen 2022; _cites King 1981_ | Table I, p. 2, row 4; `ORC-N6ECYXPGTF` |  |
 | Lattice a | 5.62 Å | 298.15 | (Ge); _(Ge): Ge 1_ | experimental | [7] Cheng 2012 | Table 3, p. 3, row 19; `ORC-OA4JA5FK5B` |  |
 | Lattice a | 5.657 Å | 298.15 | (Ge); _(Ge): Ge 1_ | model | [7] Cheng 2012; _cites King 1981_ [doi](https://doi.org/10.1007/bf02868307) | Table 3, p. 3, row 18; `ORC-XZTISEGZWS` |  |
+| Lattice a | 5.6575 Å | 298.15 | A4; _alloy: Ge 1_ | unspecified | [8] Olesinski 1984 | Table 2, p. 3, row 1; `ORC-HACVQMPGDH.c927c5` |  |
 | Lattice a | 4.884 Å | 298.15 | Ge | unspecified | [8] Olesinski 1984 | Table 1, p. 3, row 3; `ORC-F2ADRLYIQM.235914` |  |
-| Lattice a | 5.6575 Å | 298.15 | UNKNOWN; _alloy: Ge 1_ | unspecified | [8] Olesinski 1984 | Table 2, p. 3, row 1; `ORC-HACVQMPGDH.dcff40` |  |
 | Lattice b | 4.9908 Å | 0 | (Ba); _(Ba): Ge 1_ | DFT | [5] Benhafid 2019 | Table 2, p. 3, row 2; `ORC-KJZLBWR2S6.4ce079` |  |
 | Lattice b | 5.69 Å | 0 | (Ge); _(Ge): Ge 1_ | DFT | [5] Benhafid 2019 | Table 2, p. 3, row 26; `ORC-NSJQHMTBJH.f1951e` |  |
 | Lattice b | 5.013 Å | 298.15 | (Ba); _(Ba): Ge 1_ | experimental | [5] Benhafid 2019; _cites Hirst 1956_ [doi](https://doi.org/10.1021/j150537a011) | Table 2, p. 3, row 1; `ORC-FA7CKYVYIC.7dade3` |  |
@@ -81,7 +81,7 @@ Table: Crystal structure, Ge system
 | Lattice c | 5.013 Å | 298.15 | (Ba); _(Ba): Ge 1_ | experimental | [5] Benhafid 2019; _cites Hirst 1956_ [doi](https://doi.org/10.1021/j150537a011) | Table 2, p. 3, row 1; `ORC-FA7CKYVYIC.6db94b` |  |
 | Lattice c | 5.656 Å | 298.15 | (Ge); _(Ge): Ge 1_ | experimental | [5] Benhafid 2019; _cites Straumanis 1952_ [doi](https://doi.org/10.1063/1.1702202) | Table 2, p. 3, row 25; `ORC-EDEEBW47YC.0ec0d8` |  |
 | Lattice c | 2.692 Å | 298.15 | Ge | unspecified | [8] Olesinski 1984 | Table 1, p. 3, row 3; `ORC-F2ADRLYIQM.581dad` |  |
-| lattice unspecified axis | 5.6575 Å | 298.15 | UNKNOWN; _alloy: Ge 1_ | unspecified | [8] Olesinski 1984 | Table 2, p. 3, row 1; `ORC-HACVQMPGDH.0fd5bb` |  |
+| lattice unspecified axis | 5.6575 Å | 298.15 | A4; _alloy: Ge 1_ | unspecified | [8] Olesinski 1984 | Table 2, p. 3, row 1; `ORC-HACVQMPGDH.dff0d8` |  |
 
 ## Sources
 
@@ -98,8 +98,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -109,22 +109,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

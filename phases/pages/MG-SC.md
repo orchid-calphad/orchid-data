@@ -32,14 +32,14 @@ _tdb: _tdb:MgSc-22Wan.tdb:BCC_A2, tdb:MgSc-98Pis-LB.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[MgSc-22Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-22Wan.tdb): BCC_A2, type code %B, sha256 `0c840466b260fee1…`
+[MgSc-22Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-22Wan.tdb): BCC_A2, type code %B, sha256 `0c840466b260fee1…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : MG SC% : VA : !
 ~~~~
 
-[MgSc-98Pis-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-98Pis-LB.tdb): BCC_A2, type code %B, sha256 `a01e1abe7e26d7d9…`
+[MgSc-98Pis-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-98Pis-LB.tdb): BCC_A2, type code %B, sha256 `a01e1abe7e26d7d9…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
@@ -67,14 +67,14 @@ _tdb: _tdb:MgSc-22Wan.tdb:FCC_A1, tdb:MgSc-98Pis-LB.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[MgSc-22Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-22Wan.tdb): FCC_A1, type code %A, sha256 `0c840466b260fee1…`
+[MgSc-22Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-22Wan.tdb): FCC_A1, type code %A, sha256 `0c840466b260fee1…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : MG SC : VA : !
 ~~~~
 
-[MgSc-98Pis-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-98Pis-LB.tdb): FCC_A1, type code %A, sha256 `a01e1abe7e26d7d9…`
+[MgSc-98Pis-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-98Pis-LB.tdb): FCC_A1, type code %A, sha256 `a01e1abe7e26d7d9…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
@@ -102,14 +102,14 @@ _tdb: _tdb:MgSc-22Wan.tdb:HCP_A3, tdb:MgSc-98Pis-LB.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[MgSc-22Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-22Wan.tdb): HCP_A3, type code %A, sha256 `0c840466b260fee1…`
+[MgSc-22Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-22Wan.tdb): HCP_A3, type code %A, sha256 `0c840466b260fee1…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : MG SC : VA : !
 ~~~~
 
-[MgSc-98Pis-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-98Pis-LB.tdb): HCP_A3, type code %A, sha256 `a01e1abe7e26d7d9…`
+[MgSc-98Pis-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-98Pis-LB.tdb): HCP_A3, type code %A, sha256 `a01e1abe7e26d7d9…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
@@ -137,14 +137,14 @@ _tdb: _tdb:MgSc-22Wan.tdb:LIQUID, tdb:MgSc-98Pis-LB.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[MgSc-22Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-22Wan.tdb): LIQUID, type code %, sha256 `0c840466b260fee1…`
+[MgSc-22Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-22Wan.tdb): LIQUID, type code %, sha256 `0c840466b260fee1…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : MG SC : !
 ~~~~
 
-[MgSc-98Pis-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-98Pis-LB.tdb): LIQUID, type code %, sha256 `a01e1abe7e26d7d9…`
+[MgSc-98Pis-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-98Pis-LB.tdb): LIQUID, type code %, sha256 `a01e1abe7e26d7d9…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
@@ -172,14 +172,14 @@ _tdb: _tdb:MgSc-22Wan.tdb:MGSC_B2, tdb:MgSc-98Pis-LB.tdb:MGSC_B2
 
 ### TDB models of MGSC_B2 (2): PHASE and CONSTITUENT statements as written
 
-[MgSc-22Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-22Wan.tdb): MGSC_B2, type code %, sha256 `0c840466b260fee1…`
+[MgSc-22Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-22Wan.tdb): MGSC_B2, type code %, sha256 `0c840466b260fee1…`
 
 ~~~~text
 42: PHASE MGSC_B2 % 2 1 1 !
 43: CONST MGSC_B2 : MG : MG SC% : !
 ~~~~
 
-[MgSc-98Pis-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MgSc-98Pis-LB.tdb): MGSC_B2, type code %, sha256 `a01e1abe7e26d7d9…`
+[MgSc-98Pis-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MgSc-98Pis-LB.tdb): MGSC_B2, type code %, sha256 `a01e1abe7e26d7d9…`
 
 ~~~~text
 41: PHASE MGSC_B2 % 2 1 1 !
@@ -195,8 +195,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -206,22 +206,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

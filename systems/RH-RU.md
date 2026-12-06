@@ -46,16 +46,16 @@ Table: Mixing / partial, Rh–Ru system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -1.2926 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.25, Ru 0.75_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 12; `ORC-6M2B5PL7AS.8ea5c5` |  |
-| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -0.9132 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.94, Ru 0.06_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 15; `ORC-B63XKXWKXH.a4ec3f` |  |
-| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | 0.0707 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.06, Ru 0.94_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 11; `ORC-EVKDX3KH5Y.250728` |  |
-| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -1.3808 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.75, Ru 0.25_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 14; `ORC-NXMD7NBPUQ.2e7376` |  |
-| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -1.2842 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.5, Ru 0.5_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 13; `ORC-Y6QRFWYB6L.8ccc78` |  |
-| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.4479 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.25, Ru 0.75_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 12; `ORC-6M2B5PL7AS.12f334` |  |
-| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.3147 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.94, Ru 0.06_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 15; `ORC-B63XKXWKXH.f1798e` |  |
-| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | 0.2358 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.06, Ru 0.94_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 11; `ORC-EVKDX3KH5Y.024b91` |  |
-| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.2123 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.75, Ru 0.25_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 14; `ORC-NXMD7NBPUQ.820ebc` |  |
-| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.8385 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.5, Ru 0.5_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 13; `ORC-Y6QRFWYB6L.dfd496` |  |
+| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -1.2926 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.25, Ru 0.75_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 12; `ORC-6M2B5PL7AS.576fcb` |  |
+| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -0.9132 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.94, Ru 0.06_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 15; `ORC-B63XKXWKXH.048581` |  |
+| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | 0.0707 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.06, Ru 0.94_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 11; `ORC-EVKDX3KH5Y.3785c1` |  |
+| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -1.3808 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.75, Ru 0.25_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 14; `ORC-NXMD7NBPUQ.e0525e` |  |
+| Enthalpy of mixing; _printed: FCC mixing enthalpy_ | -1.2842 kJ/mol (basis unstated) | 0 | FCC; _alloy: Rh 0.5, Ru 0.5_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 13; `ORC-Y6QRFWYB6L.793b46` |  |
+| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.4479 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.25, Ru 0.75_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 12; `ORC-6M2B5PL7AS.0f8976` |  |
+| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.3147 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.94, Ru 0.06_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 15; `ORC-B63XKXWKXH.c30023` |  |
+| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | 0.2358 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.06, Ru 0.94_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 11; `ORC-EVKDX3KH5Y.6149c6` |  |
+| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.2123 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.75, Ru 0.25_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 14; `ORC-NXMD7NBPUQ.19ff4a` |  |
+| Enthalpy of mixing; _printed: HCP mixing enthalpy_ | -0.8385 kJ/mol (basis unstated) | 0 | HCP; _alloy: Rh 0.5, Ru 0.5_ | DFT | [1] Gossé 2016 | Table 2, p. 4, row 13; `ORC-Y6QRFWYB6L.2bfc79` |  |
 
 ## Sources
 
@@ -65,10 +65,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -78,42 +78,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,10 +1,10 @@
 # Co–Nb–Ni system
 
-> Co–Nb–Ni system: 87 accepted literature values (phase equilibrium 62, crystal structure 25) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Co–Nb–Ni system: 69 accepted literature values (phase equilibrium 62, crystal structure 7) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CO-NB-NI.html · Markdown: https://data.orchid-project.org/systems/CO-NB-NI.md
 
-87 accepted literature values from 1 paper(s) (experimental 12, DFT 7, unspecified 68); 0 calculated phase diagram(s).
+69 accepted literature values from 1 paper(s) (experimental 12, DFT 7, unspecified 50); 0 calculated phase diagram(s). 18 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CO-NB-NI.json) · [CSV](https://data.orchid-project.org/systems/CO-NB-NI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CO-NB-NI) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CO-NB-NI.html) · [Markdown](https://data.orchid-project.org/systems/CO-NB-NI.md)
 
@@ -14,14 +14,14 @@ Table: Accepted values by evidence class
 |---|---:|
 | experimental | 12 |
 | DFT | 7 |
-| unspecified | 68 |
+| unspecified | 50 |
 
 Table: Accepted values by property group
 
 | Property group | Values |
 |---|---:|
 | phase equilibrium | 62 |
-| crystal structure | 25 |
+| crystal structure | 7 |
 
 ## Other properties
 
@@ -94,37 +94,19 @@ Table: Phase equilibrium, Co–Nb–Ni system
 | Phase composition |  | 1373.15 | τ + fcc(Co,Ni); _τ: Co 0.543, Nb 0.226, Ni 0.231; fcc(Co,Ni): Co 0.676, Nb 0.052, Ni 0.272_ | unspecified | [1] Zhou 2020 | Table II, p. 4, row 41; `ORC-NDZB242OVD` |  |
 | Phase composition |  | 1373.15 | τ + fcc(Co,Ni); _τ: Co 0.285, Nb 0.222, Ni 0.493; fcc(Co,Ni): Co 0.388, Nb 0.089, Ni 0.523_ | unspecified | [1] Zhou 2020 | Table II, p. 4, row 45; `ORC-UR7DFCGFVS` |  |
 
-### Crystal structure (25)
+### Crystal structure (7)
 
 Table: Crystal structure, Co–Nb–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a | 4.5445 Å | 298.15 | UNKNOWN; _alloy: Co 0.61, Nb 0.23, Ni 0.16_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 1; `ORC-SE5XY5ZKEF.26aa24` |  |
-| Lattice a | 5.1932 Å | 298.15 | UNKNOWN; _alloy: Co 0.4, Nb 0.24, Ni 0.36_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 3; `ORC-W3BHGAOC73.dcd683` |  |
-| Lattice a | 5.1975 Å | 298.15 | UNKNOWN; _alloy: Co 0.51, Nb 0.23, Ni 0.26_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 2; `ORC-YEBLOFRIJD.8b49a5` |  |
-| Lattice b | 8.1949 Å | 298.15 | UNKNOWN; _alloy: Co 0.61, Nb 0.23, Ni 0.16_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 1; `ORC-SE5XY5ZKEF.dc26a0` |  |
-| Lattice b | 5.1932 Å | 298.15 | UNKNOWN; _alloy: Co 0.4, Nb 0.24, Ni 0.36_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 3; `ORC-W3BHGAOC73.358a12` |  |
-| Lattice b | 5.1975 Å | 298.15 | UNKNOWN; _alloy: Co 0.51, Nb 0.23, Ni 0.26_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 2; `ORC-YEBLOFRIJD.aeb167` |  |
-| Lattice c | 6.1644 Å | 298.15 | UNKNOWN; _alloy: Co 0.61, Nb 0.23, Ni 0.16_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 1; `ORC-SE5XY5ZKEF.69142e` |  |
-| Lattice c | 4.194 Å | 298.15 | UNKNOWN; _alloy: Co 0.4, Nb 0.24, Ni 0.36_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 3; `ORC-W3BHGAOC73.fad171` |  |
-| Lattice c | 4.1915 Å | 298.15 | UNKNOWN; _alloy: Co 0.51, Nb 0.23, Ni 0.26_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 2; `ORC-YEBLOFRIJD.c4fcac` |  |
-| Molar volume; _printed: V0_ | 12.73 Å3/atom | 0 | (Co,Ni)Nb | DFT | [1] Zhou 2020 | Table V, p. 12, row 11; `ORC-H6GARNUE7K` |  |
-| Molar volume; _printed: V0_ | 13.63 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.461538, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 13; `ORC-IUDN6WVASJ` |  |
-| Molar volume; _printed: V0_ | 13.35 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.384615, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 12; `ORC-KHJB652JXW` |  |
-| Molar volume; _printed: V0_ | 14.23 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.538462, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 14; `ORC-PK646WNFBM` |  |
-| Molar volume; _printed: V0_ | 12.71 Å3/atom | 0 | λ1; _alloy: Nb 0.333333, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 7; `ORC-NCTGLP4PZS` |  |
-| Molar volume; _printed: V0_ | 12.64 Å3/atom | 0 | λ2; _alloy: Nb 0.333333, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 6; `ORC-L4MGLFYI2T` |  |
-| Molar volume; _printed: V0_ | 12.66 Å3/atom | 0 | λ3; _alloy: Nb 0.333333, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 5; `ORC-3V3SAZZ2S2` |  |
-| lattice alpha | 90 deg | 298.15 | UNKNOWN; _alloy: Co 0.61, Nb 0.23, Ni 0.16_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 1; `ORC-SE5XY5ZKEF.59d5cc` |  |
-| lattice alpha | 90 deg | 298.15 | UNKNOWN; _alloy: Co 0.4, Nb 0.24, Ni 0.36_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 3; `ORC-W3BHGAOC73.275dc8` |  |
-| lattice alpha | 90 deg | 298.15 | UNKNOWN; _alloy: Co 0.51, Nb 0.23, Ni 0.26_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 2; `ORC-YEBLOFRIJD.359b92` |  |
-| lattice beta | 109.4 deg | 298.15 | UNKNOWN; _alloy: Co 0.61, Nb 0.23, Ni 0.16_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 1; `ORC-SE5XY5ZKEF.30bb57` |  |
-| lattice beta | 90 deg | 298.15 | UNKNOWN; _alloy: Co 0.4, Nb 0.24, Ni 0.36_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 3; `ORC-W3BHGAOC73.30b83b` |  |
-| lattice beta | 90 deg | 298.15 | UNKNOWN; _alloy: Co 0.51, Nb 0.23, Ni 0.26_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 2; `ORC-YEBLOFRIJD.715494` |  |
-| lattice gamma | 90 deg | 298.15 | UNKNOWN; _alloy: Co 0.61, Nb 0.23, Ni 0.16_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 1; `ORC-SE5XY5ZKEF.1e107f` |  |
-| lattice gamma | 120 deg | 298.15 | UNKNOWN; _alloy: Co 0.4, Nb 0.24, Ni 0.36_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 3; `ORC-W3BHGAOC73.779f78` |  |
-| lattice gamma | 120 deg | 298.15 | UNKNOWN; _alloy: Co 0.51, Nb 0.23, Ni 0.26_ | unspecified | [1] Zhou 2020 | Table III, p. 9, row 2; `ORC-YEBLOFRIJD.d20fa8` |  |
+| Molar volume; _printed: V0_ | 12.73 Å3/atom | 0 | (Co,Ni)Nb | DFT | [1] Zhou 2020 | Table V, p. 12, row 11; `ORC-H6GARNUE7K.935b12` |  |
+| Molar volume; _printed: V0_ | 13.63 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.461538, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 13; `ORC-IUDN6WVASJ.3d7459` |  |
+| Molar volume; _printed: V0_ | 13.35 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.384615, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 12; `ORC-KHJB652JXW.10520c` |  |
+| Molar volume; _printed: V0_ | 14.23 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.538462, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 14; `ORC-PK646WNFBM.b95aed` |  |
+| Molar volume; _printed: V0_ | 12.71 Å3/atom | 0 | λ1; _alloy: Nb 0.333333, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 7; `ORC-NCTGLP4PZS.f19e1b` |  |
+| Molar volume; _printed: V0_ | 12.64 Å3/atom | 0 | λ2; _alloy: Nb 0.333333, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 6; `ORC-L4MGLFYI2T.9df7e7` |  |
+| Molar volume; _printed: V0_ | 12.66 Å3/atom | 0 | λ3; _alloy: Nb 0.333333, Ni 0_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 5; `ORC-3V3SAZZ2S2.c5b7c5` |  |
 
 ## Sources
 
@@ -134,8 +116,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -145,22 +127,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

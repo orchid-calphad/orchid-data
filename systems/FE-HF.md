@@ -88,18 +88,18 @@ Table: Enthalpies of formation, Fe–Hf system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -40.33 kJ/mol-atom | 1723 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 5; `ORC-33R32KVOQ6` |  |
+| Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -40.33 kJ/mol-atom | 1723 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 5; `ORC-33R32KVOQ6.4fdb9c` |  |
 | Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -39.4 kJ/mol-atom ± 4.3 | 1723 | experimental | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008; _cites Gachon 1992_ [doi](https://doi.org/10.1007/bf02665763) | Table 2, p. 3, row 1; `ORC-U33KIRTKYB` |  |
-| Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -28 kJ/mol-atom | 298.15 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 3, row 3; `ORC-P4EXKTIHXS` |  |
-| Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -25 kJ/mol-atom |  | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 2; `ORC-TNJW5QELWK` |  |
+| Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -28 kJ/mol-atom | 298.15 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 3, row 3; `ORC-P4EXKTIHXS.82759a` |  |
+| Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -25 kJ/mol-atom |  | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 2; `ORC-TNJW5QELWK.0ae631` |  |
 | Fe2Hf-HT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -12.3 kJ/mol-atom ± 1.1 | 1373 | experimental | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008; _cites Meschel 2006_ [doi](https://doi.org/10.1016/j.jallcom.2005.08.006) | Table 2, p. 3, row 4; `ORC-QJ56PUEUMY` |  |
-| Fe2Hf-LT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -39.86 kJ/mol-atom | 1460 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 7; `ORC-2635SW7ZRV` |  |
-| Fe2Hf-LT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -39.847 kJ/mol-atom | 1480 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 6; `ORC-PKTL5ELOYF` |  |
-| Fe2Hf-LT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -34.525 kJ/mol-atom | 298.15 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 8; `ORC-VV7IHGPMSC` |  |
+| Fe2Hf-LT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -39.86 kJ/mol-atom | 1460 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 7; `ORC-2635SW7ZRV.3d873a` |  |
+| Fe2Hf-LT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -39.847 kJ/mol-atom | 1480 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 6; `ORC-PKTL5ELOYF.6719bd` |  |
+| Fe2Hf-LT | [Fe2Hf](https://data.orchid-project.org/compounds/Fe2Hf.html) | -34.525 kJ/mol-atom | 298.15 | model | -33.396 (mp-aaaaaamv) | -33.317 (oqmd-30206) | [1] Idbenali 2008 | Table 2, p. 3, row 8; `ORC-VV7IHGPMSC.84ae6f` |  |
 | FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -24 kJ/mol-atom ± 3.5 | 1493 | experimental | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008; _cites Gachon 1992_ [doi](https://doi.org/10.1007/bf02665763) | Table 2, p. 3, row 9; `ORC-SZSL3Q5JC4` |  |
-| FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -23.9 kJ/mol-atom | 1493 | model | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008 | Table 2, p. 3, row 12; `ORC-C6YLJ6N5BU` |  |
-| FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -23 kJ/mol-atom | 298.15 | model | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 3, row 11; `ORC-DCOLHL4X65` |  |
-| FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -22 kJ/mol-atom |  | model | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008; _cites Yu 1973_ | Table 2, p. 3, row 10; `ORC-P2Z2XXT6AU` |  |
+| FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -23.9 kJ/mol-atom | 1493 | model | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008 | Table 2, p. 3, row 12; `ORC-C6YLJ6N5BU.845e4a` |  |
+| FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -23 kJ/mol-atom | 298.15 | model | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 3, row 11; `ORC-DCOLHL4X65.868af1` |  |
+| FeHf2 | [FeHf2](https://data.orchid-project.org/compounds/FeHf2.html) | -22 kJ/mol-atom |  | model | -17.607 (mp-aaaaaeby) | -17.862 (oqmd-18331) | [1] Idbenali 2008; _cites Yu 1973_ | Table 2, p. 3, row 10; `ORC-P2Z2XXT6AU.b05aa0` |  |
 
 ## Other properties
 
@@ -131,10 +131,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -144,42 +144,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

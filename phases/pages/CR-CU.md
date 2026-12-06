@@ -32,42 +32,42 @@ _tdb: _tdb:CrCu-00Jac.tdb:BCC_A2, tdb:CrCu-06Tur.tdb:BCC_A2, tdb:CrCu-17Liu.tdb:
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[CrCu-00Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-00Jac.tdb): BCC_A2, type code %B, sha256 `aba29d210640bde6…`
+[CrCu-00Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-00Jac.tdb): BCC_A2, type code %B, sha256 `aba29d210640bde6…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
 30: CONST BCC_A2 : CR% CU : VA : !
 ~~~~
 
-[CrCu-06Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-06Tur.tdb): BCC_A2, type code %B, sha256 `43b7d9002998d575…`
+[CrCu-06Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-06Tur.tdb): BCC_A2, type code %B, sha256 `43b7d9002998d575…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
 30: CONST BCC_A2 : CR% CU : VA : !
 ~~~~
 
-[CrCu-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-17Liu.tdb): BCC_A2, type code %B, sha256 `795ca2b88d6ba391…`
+[CrCu-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-17Liu.tdb): BCC_A2, type code %B, sha256 `795ca2b88d6ba391…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
 30: CONST BCC_A2 : CR% CU : VA : !
 ~~~~
 
-[CrCu-87Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-87Sau.tdb): BCC_A2, type code %B, sha256 `af63c1df4db3f5b9…`
+[CrCu-87Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-87Sau.tdb): BCC_A2, type code %B, sha256 `af63c1df4db3f5b9…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CR% CU : VA : !
 ~~~~
 
-[CrCu-90Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-90Ham.tdb): BCC_A2, type code %B, sha256 `7070dbd542901790…`
+[CrCu-90Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-90Ham.tdb): BCC_A2, type code %B, sha256 `7070dbd542901790…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CR% CU : VA : !
 ~~~~
 
-[CrCu-95Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-95Zen-LB.tdb): BCC_A2, type code %B, sha256 `bc9cd744f47d1be2…`
+[CrCu-95Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-95Zen-LB.tdb): BCC_A2, type code %B, sha256 `bc9cd744f47d1be2…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
@@ -112,42 +112,42 @@ _tdb: _tdb:CrCu-00Jac.tdb:FCC_A1, tdb:CrCu-06Tur.tdb:FCC_A1, tdb:CrCu-17Liu.tdb:
 
 ### TDB models of FCC_A1 (6): PHASE and CONSTITUENT statements as written
 
-[CrCu-00Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-00Jac.tdb): FCC_A1, type code %A, sha256 `aba29d210640bde6…`
+[CrCu-00Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-00Jac.tdb): FCC_A1, type code %A, sha256 `aba29d210640bde6…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
 25: CONST FCC_A1 : CR CU% : VA : !
 ~~~~
 
-[CrCu-06Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-06Tur.tdb): FCC_A1, type code %A, sha256 `43b7d9002998d575…`
+[CrCu-06Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-06Tur.tdb): FCC_A1, type code %A, sha256 `43b7d9002998d575…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
 25: CONST FCC_A1 : CR CU% : VA : !
 ~~~~
 
-[CrCu-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-17Liu.tdb): FCC_A1, type code %A, sha256 `795ca2b88d6ba391…`
+[CrCu-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-17Liu.tdb): FCC_A1, type code %A, sha256 `795ca2b88d6ba391…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
 25: CONST FCC_A1 : CR CU% : VA : !
 ~~~~
 
-[CrCu-87Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-87Sau.tdb): FCC_A1, type code %A, sha256 `af63c1df4db3f5b9…`
+[CrCu-87Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-87Sau.tdb): FCC_A1, type code %A, sha256 `af63c1df4db3f5b9…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CR CU% : VA : !
 ~~~~
 
-[CrCu-90Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-90Ham.tdb): FCC_A1, type code %A, sha256 `7070dbd542901790…`
+[CrCu-90Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-90Ham.tdb): FCC_A1, type code %A, sha256 `7070dbd542901790…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CR CU% : VA : !
 ~~~~
 
-[CrCu-95Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-95Zen-LB.tdb): FCC_A1, type code %A, sha256 `bc9cd744f47d1be2…`
+[CrCu-95Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-95Zen-LB.tdb): FCC_A1, type code %A, sha256 `bc9cd744f47d1be2…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
@@ -191,42 +191,42 @@ _tdb: _tdb:CrCu-00Jac.tdb:HCP_A3, tdb:CrCu-06Tur.tdb:HCP_A3, tdb:CrCu-17Liu.tdb:
 
 ### TDB models of HCP_A3 (6): PHASE and CONSTITUENT statements as written
 
-[CrCu-00Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-00Jac.tdb): HCP_A3, type code %A, sha256 `aba29d210640bde6…`
+[CrCu-00Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-00Jac.tdb): HCP_A3, type code %A, sha256 `aba29d210640bde6…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
 35: CONST HCP_A3 : CR CU : VA : !
 ~~~~
 
-[CrCu-06Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-06Tur.tdb): HCP_A3, type code %A, sha256 `43b7d9002998d575…`
+[CrCu-06Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-06Tur.tdb): HCP_A3, type code %A, sha256 `43b7d9002998d575…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
 35: CONST HCP_A3 : CR CU : VA : !
 ~~~~
 
-[CrCu-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-17Liu.tdb): HCP_A3, type code %A, sha256 `795ca2b88d6ba391…`
+[CrCu-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-17Liu.tdb): HCP_A3, type code %A, sha256 `795ca2b88d6ba391…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
 35: CONST HCP_A3 : CR CU : VA : !
 ~~~~
 
-[CrCu-87Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-87Sau.tdb): HCP_A3, type code %A, sha256 `af63c1df4db3f5b9…`
+[CrCu-87Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-87Sau.tdb): HCP_A3, type code %A, sha256 `af63c1df4db3f5b9…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CR CU : VA : !
 ~~~~
 
-[CrCu-90Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-90Ham.tdb): HCP_A3, type code %A, sha256 `7070dbd542901790…`
+[CrCu-90Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-90Ham.tdb): HCP_A3, type code %A, sha256 `7070dbd542901790…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CR CU : VA : !
 ~~~~
 
-[CrCu-95Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-95Zen-LB.tdb): HCP_A3, type code %A, sha256 `bc9cd744f47d1be2…`
+[CrCu-95Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-95Zen-LB.tdb): HCP_A3, type code %A, sha256 `bc9cd744f47d1be2…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
@@ -263,42 +263,42 @@ _tdb: _tdb:CrCu-00Jac.tdb:LIQUID, tdb:CrCu-06Tur.tdb:LIQUID, tdb:CrCu-17Liu.tdb:
 
 ### TDB models of LIQUID (6): PHASE and CONSTITUENT statements as written
 
-[CrCu-00Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-00Jac.tdb): LIQUID, type code %, sha256 `aba29d210640bde6…`
+[CrCu-00Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-00Jac.tdb): LIQUID, type code %, sha256 `aba29d210640bde6…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
 20: CONST LIQUID:L : CR CU : !
 ~~~~
 
-[CrCu-06Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-06Tur.tdb): LIQUID, type code %, sha256 `43b7d9002998d575…`
+[CrCu-06Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-06Tur.tdb): LIQUID, type code %, sha256 `43b7d9002998d575…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
 20: CONST LIQUID:L : CR CU : !
 ~~~~
 
-[CrCu-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-17Liu.tdb): LIQUID, type code %, sha256 `795ca2b88d6ba391…`
+[CrCu-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-17Liu.tdb): LIQUID, type code %, sha256 `795ca2b88d6ba391…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
 20: CONST LIQUID:L : CR CU : !
 ~~~~
 
-[CrCu-87Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-87Sau.tdb): LIQUID, type code %, sha256 `af63c1df4db3f5b9…`
+[CrCu-87Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-87Sau.tdb): LIQUID, type code %, sha256 `af63c1df4db3f5b9…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CR CU : !
 ~~~~
 
-[CrCu-90Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-90Ham.tdb): LIQUID, type code %, sha256 `7070dbd542901790…`
+[CrCu-90Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-90Ham.tdb): LIQUID, type code %, sha256 `7070dbd542901790…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CR CU : !
 ~~~~
 
-[CrCu-95Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrCu-95Zen-LB.tdb): LIQUID, type code %, sha256 `bc9cd744f47d1be2…`
+[CrCu-95Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrCu-95Zen-LB.tdb): LIQUID, type code %, sha256 `bc9cd744f47d1be2…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
@@ -330,8 +330,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -341,22 +341,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

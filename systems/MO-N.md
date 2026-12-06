@@ -57,47 +57,47 @@ Table: Enthalpies of formation, Mo–N system (41)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.982f1c` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.c9424c` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.141bb7` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.9498c6` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.0974 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.3f4f74` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.0974 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.cf7a90` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.097 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.aaa2be` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.097 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.c3d6ae` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.953 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.950636` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.953 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.fe6b62` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.9526 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.912a94` |  |
-| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.9526 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.b274f7` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.0797 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.8536f3` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.0797 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.e68d75` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.079 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.229e49` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.079 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.81dea9` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.1081 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.40655f` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.1081 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.c89f76` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.108 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.c79ed7` |  |
-| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.108 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.ed0b5e` |  |
-| MoN | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -24.5 kJ/mol-atom | 298.15 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [2] Frisk 1991 | Table I, p. 6, row 9; `ORC-GPC3ZUWDUO` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.7423 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.70cb3f` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.7423 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.7723a2` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.742 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.0cba83` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.742 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.ff279c` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.8126 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.80b22b` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.8126 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.8e4721` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.812 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.a6ad4a` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.812 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.ae9955` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.2868 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.2852cb` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.2868 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.2fbf4a` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.286 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.10c72a` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.286 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.b14827` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.2512 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.6c898b` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.2512 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.7d83d8` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.251 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.6d413b` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.251 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.9b16d7` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.7537 kJ/mol-atom | 0 | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.c0656f` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.7537 kJ/mol-atom |  | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.cf89c6` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.753 kJ/mol-atom | 0 | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.18934a` |  |
-| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.753 kJ/mol-atom |  | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.907ce3` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.1282ed` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.3796b0` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.ef85bd` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -35.989 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 3; `ORC-BFS3GXRQ6M.f6490e` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.0974 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.6db9bd` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.0974 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.7cf0b1` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.097 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.090c04` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -26.097 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 1; `ORC-K2B2TGUKRH.e35867` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.953 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.ad65f1` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.953 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.f17c9b` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.9526 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.2d45ba` |  |
+| Mo2N-beta | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -25.9526 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 2; `ORC-AXSSHG4VVU.a1fd5c` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.0797 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.7b9284` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.0797 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.98377b` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.079 kJ/mol-atom |  | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.e0e4df` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -22.079 kJ/mol-atom | 0 | model | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 5; `ORC-VGJUJBVTO3.e798f8` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.1081 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.12d5ff` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.1081 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.44e5eb` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.108 kJ/mol-atom |  | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.4860f6` |  |
+| Mo2N-gamma | [Mo2N](https://data.orchid-project.org/compounds/Mo2N.html) | -21.108 kJ/mol-atom | 0 | unspecified | -34.8 (mp-aaaabpjd) | -32.521 (oqmd-2032475) | [1] Daclan 2023 | Table 2, p. 6, row 4; `ORC-ASD2KE3EJB.e3ed80` |  |
+| MoN | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -24.5 kJ/mol-atom | 298.15 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [2] Frisk 1991 | Table I, p. 6, row 9; `ORC-GPC3ZUWDUO.2ccbf0` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.7423 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.7c8158` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.7423 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.8d95ea` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.742 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.30f2cd` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -53.742 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites JARVIS 2020_ | Table 2, p. 6, row 10; `ORC-X7WLHNSPJC.432cc6` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.8126 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.204dda` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.8126 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.33fda3` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.812 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.21a8f8` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -51.812 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Materials 2019_ | Table 2, p. 6, row 8; `ORC-7SZTQCGGDZ.46dbeb` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.2868 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.052fe9` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.2868 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.a06d42` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.286 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.1727cd` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -44.286 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites The 2019_ | Table 2, p. 6, row 9; `ORC-7WLDD4OSHZ.ed0bca` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.2512 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.4052f1` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.2512 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.5781d0` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.251 kJ/mol-atom | 0 | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.203361` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -39.251 kJ/mol-atom |  | model | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023; _cites Klimashin 2016_ [doi](https://doi.org/10.1063/1.4966664) | Table 2, p. 6, row 7; `ORC-5R77KSWT2C.785ab7` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.7537 kJ/mol-atom |  | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.522e4a` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.7537 kJ/mol-atom | 0 | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.cbf2b1` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.753 kJ/mol-atom |  | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.3ffbed` |  |
+| MoN-delta | [MoN](https://data.orchid-project.org/compounds/MoN.html) | -37.753 kJ/mol-atom | 0 | unspecified | -52.788 (mp-aaaaaeed) | -45.43 (oqmd-19511) | [1] Daclan 2023 | Table 2, p. 6, row 6; `ORC-KL4UEBDQZA.477242` |  |
 
 ## Other properties
 
@@ -115,7 +115,7 @@ Table: Formation, Mo–N system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: Entropy of Formation_ | -24.3 J/mol-atom/K | 298.15 | MoN; _alloy: Mo 0.5, N 0.5_ | model | [2] Frisk 1991 | Table I, p. 6, row 12; `ORC-2FNJXL4W7S` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | -24.3 J/mol-atom/K | 298.15 | MoN; _alloy: Mo 0.5, N 0.5_ | model | [2] Frisk 1991 | Table I, p. 6, row 12; `ORC-2FNJXL4W7S.e304e0` |  |
 
 ## Sources
 
@@ -126,10 +126,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -139,42 +139,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

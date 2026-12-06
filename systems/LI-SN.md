@@ -178,42 +178,42 @@ Table: Enthalpies of formation, Li–Sn system (36)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Li13Sn5 |  | -45.8 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 14; `ORC-CMKJ4QPGP2` |  |
-| Li13Sn5 |  | -44 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 13; `ORC-CB362C45TO` |  |
-| Li13Sn5 |  | -39.9 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 17; `ORC-K57I5ETFM4` |  |
-| Li13Sn5 |  | -38.1 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 18; `ORC-YRP6AKCMWM` |  |
-| Li13Sn5 |  | -35.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 16; `ORC-DUCJDQ4NR3` |  |
-| Li13Sn5 |  | -35.1 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 15; `ORC-QOPNZB6ZUQ` |  |
-| Li22Sn5 |  | -47.1 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 1; `ORC-PMIAXIHL5M` |  |
-| Li22Sn5 |  | -43.3 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 5; `ORC-3OX2TNSINV` |  |
-| Li22Sn5 |  | -40.7 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 2; `ORC-DHTZQRLRDT` |  |
-| Li22Sn5 |  | -39.3 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 6; `ORC-3IT2X5DLN3` |  |
-| Li22Sn5 |  | -33 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 3; `ORC-DLLK2Y6GYP` |  |
-| Li22Sn5 |  | -31.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 4; `ORC-Y2BW3T3ISI` |  |
-| Li2Sn5 |  | -21.8 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 35; `ORC-2MV5DYLEMR` |  |
-| Li2Sn5 |  | -20.1 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 36; `ORC-TP3OGWQY5C` |  |
-| Li5Sn2 |  | -45.4 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 20; `ORC-QC36ZUXWCU` |  |
-| Li5Sn2 |  | -43.8 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 19; `ORC-H73YPCU7XO` |  |
-| Li5Sn2 |  | -39.7 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 23; `ORC-RCJZI5CDBZ` |  |
-| Li5Sn2 |  | -38.9 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 24; `ORC-WJ7GKTEJAC` |  |
-| Li5Sn2 |  | -35.7 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 22; `ORC-E4VD5SJJDR` |  |
-| Li5Sn2 |  | -35.2 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 21; `ORC-URV5LTOPWR` |  |
-| Li7Sn2 |  | -45.6 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 7; `ORC-UXV77PGAD6` |  |
-| Li7Sn2 |  | -43.8 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 8; `ORC-YRO2OCOPOL` |  |
-| Li7Sn2 |  | -41.7 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 11; `ORC-HX5YQYO5N3` |  |
-| Li7Sn2 |  | -40.2 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 12; `ORC-QCPUHQRIMU` |  |
-| Li7Sn2 |  | -34.4 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 9; `ORC-C3QMK6MG3W` |  |
-| Li7Sn2 |  | -34.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 10; `ORC-ZKXWUJPL72` |  |
-| Li7Sn3 |  | -45.3 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 26; `ORC-SO64DODPB2` |  |
-| Li7Sn3 |  | -43.6 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 25; `ORC-FEPBTEJCPN` |  |
-| Li7Sn3 |  | -35.5 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 28; `ORC-4OZWT4PCLG` |  |
-| Li7Sn3 |  | -35 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 27; `ORC-2BPST4I7MU` |  |
-| LiSn |  | -40.9 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 29; `ORC-AOSZM4XKFO` |  |
-| LiSn |  | -35.8 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 33; `ORC-FCEMBQHYWL` |  |
-| LiSn |  | -35.2 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 34; `ORC-4Z5FTDXLPX` |  |
-| LiSn |  | -35 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 30; `ORC-3OPPV43PMV` |  |
-| LiSn |  | -31.7 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 31; `ORC-E3RDAQSU3C` |  |
-| LiSn |  | -26.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 32; `ORC-TZIS6HOV4B` |  |
+| Li13Sn5 |  | -45.8 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 14; `ORC-CMKJ4QPGP2.de8489` |  |
+| Li13Sn5 |  | -44 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 13; `ORC-CB362C45TO.afc67b` |  |
+| Li13Sn5 |  | -39.9 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 17; `ORC-K57I5ETFM4.a69c14` |  |
+| Li13Sn5 |  | -38.1 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 18; `ORC-YRP6AKCMWM.cec918` |  |
+| Li13Sn5 |  | -35.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 16; `ORC-DUCJDQ4NR3.9de8c5` |  |
+| Li13Sn5 |  | -35.1 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 15; `ORC-QOPNZB6ZUQ.43f0f2` |  |
+| Li22Sn5 |  | -47.1 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 1; `ORC-PMIAXIHL5M.f7bcb1` |  |
+| Li22Sn5 |  | -43.3 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 5; `ORC-3OX2TNSINV.a7feb8` |  |
+| Li22Sn5 |  | -40.7 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 2; `ORC-DHTZQRLRDT.026db6` |  |
+| Li22Sn5 |  | -39.3 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 6; `ORC-3IT2X5DLN3.fdd5ef` |  |
+| Li22Sn5 |  | -33 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 3; `ORC-DLLK2Y6GYP.e53fc8` |  |
+| Li22Sn5 |  | -31.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 4; `ORC-Y2BW3T3ISI.db64cc` |  |
+| Li2Sn5 |  | -21.8 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 35; `ORC-2MV5DYLEMR.f8215d` |  |
+| Li2Sn5 |  | -20.1 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 36; `ORC-TP3OGWQY5C.ee55ae` |  |
+| Li5Sn2 |  | -45.4 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 20; `ORC-QC36ZUXWCU.9ae8df` |  |
+| Li5Sn2 |  | -43.8 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 19; `ORC-H73YPCU7XO.3a3a24` |  |
+| Li5Sn2 |  | -39.7 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 23; `ORC-RCJZI5CDBZ.3e516f` |  |
+| Li5Sn2 |  | -38.9 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 24; `ORC-WJ7GKTEJAC.056532` |  |
+| Li5Sn2 |  | -35.7 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 22; `ORC-E4VD5SJJDR.c46734` |  |
+| Li5Sn2 |  | -35.2 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 21; `ORC-URV5LTOPWR.c04655` |  |
+| Li7Sn2 |  | -45.6 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 7; `ORC-UXV77PGAD6.2adbbd` |  |
+| Li7Sn2 |  | -43.8 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 8; `ORC-YRO2OCOPOL.91153e` |  |
+| Li7Sn2 |  | -41.7 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 11; `ORC-HX5YQYO5N3.0b0afa` |  |
+| Li7Sn2 |  | -40.2 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 12; `ORC-QCPUHQRIMU.e4d8f9` |  |
+| Li7Sn2 |  | -34.4 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 9; `ORC-C3QMK6MG3W.43e477` |  |
+| Li7Sn2 |  | -34.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 10; `ORC-ZKXWUJPL72.8673fe` |  |
+| Li7Sn3 |  | -45.3 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 26; `ORC-SO64DODPB2.14d546` |  |
+| Li7Sn3 |  | -43.6 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 25; `ORC-FEPBTEJCPN.6332dc` |  |
+| Li7Sn3 |  | -35.5 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 28; `ORC-4OZWT4PCLG.414481` |  |
+| Li7Sn3 |  | -35 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 27; `ORC-2BPST4I7MU.196331` |  |
+| LiSn |  | -40.9 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 29; `ORC-AOSZM4XKFO.dac49e` |  |
+| LiSn |  | -35.8 unknown | 298.15 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 33; `ORC-FCEMBQHYWL.546cd4` |  |
+| LiSn |  | -35.2 unknown | 298.15 | experimental |  |  | [1] Yin 2005; _cites Kubaschewski 1938_ | Table 3, p. 3, row 34; `ORC-4Z5FTDXLPX.502f45` |  |
+| LiSn |  | -35 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 30; `ORC-3OPPV43PMV.5765a5` |  |
+| LiSn |  | -31.7 unknown | 688 | model |  |  | [1] Yin 2005 | Table 3, p. 3, row 31; `ORC-E3RDAQSU3C.c1f39f` |  |
+| LiSn |  | -26.1 unknown | 688 | experimental |  |  | [1] Yin 2005; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | Table 3, p. 3, row 32; `ORC-TZIS6HOV4B.81af8f` |  |
 
 ## Other properties
 
@@ -286,8 +286,8 @@ Table: Activity / EMF / Gibbs energy, Li–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| EMF | 0.46 V | 688 | LiSn + Li7Sn3 | experimental | [2] Li 2014; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | p. 1; `ORC-OBZXZ6N52R.5c861d` | “(0.57 and 0.46 V for Li-Sn alloys in the liquid þ LiSn and LiSn þ Li7 Sn3 two-phase fields, respectively, vs. pure Li at 688 K \[5\]) they can be combined with cathode materials to produce batteries with high energy density.” |
-| EMF | 0.57 V | 688 | liquid + LiSn | experimental | [2] Li 2014; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | p. 1; `ORC-OBZXZ6N52R.bd175b` | “(0.57 and 0.46 V for Li-Sn alloys in the liquid þ LiSn and LiSn þ Li7 Sn3 two-phase fields, respectively, vs. pure Li at 688 K \[5\]) they can be combined with cathode materials to produce batteries with high energy density.” |
+| EMF | 0.46 V | 688 | LiSn + Li7Sn3 | experimental | [2] Li 2014; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | p. 1; `ORC-OBZXZ6N52R.b6a79a` | “(0.57 and 0.46 V for Li-Sn alloys in the liquid þ LiSn and LiSn þ Li7 Sn3 two-phase fields, respectively, vs. pure Li at 688 K \[5\]) they can be combined with cathode materials to produce batteries with high energy density.” |
+| EMF | 0.57 V | 688 | liquid + LiSn | experimental | [2] Li 2014; _cites Wen 1981_ [doi](https://doi.org/10.1149/1.2127590) | p. 1; `ORC-OBZXZ6N52R.9b5497` | “(0.57 and 0.46 V for Li-Sn alloys in the liquid þ LiSn and LiSn þ Li7 Sn3 two-phase fields, respectively, vs. pure Li at 688 K \[5\]) they can be combined with cathode materials to produce batteries with high energy density.” |
 
 ### Crystal structure (23)
 
@@ -328,10 +328,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -341,42 +341,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

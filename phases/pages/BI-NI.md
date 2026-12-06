@@ -36,49 +36,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:RHOMBOHEDRAL_A7, tdb:BiNi-07Seo.tdb:RHOMBOHEDRAL_A7, t
 
 ### TDB models of RHOMBOHEDRAL_A7 (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 42: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 43: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 43: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 44: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 49: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 50: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 44: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 45: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 48: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 49: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 44: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 45: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 43: PHASE RHOMBOHEDRAL_A7 % 1 1 !
@@ -122,49 +122,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:BCC_A2, tdb:BiNi-07Seo.tdb:BCC_A2, tdb:BiNi-07Vas.tdb:
 
 ### TDB models of BCC_A2 (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): BCC_A2, type code %B, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): BCC_A2, type code %B, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : BI NI : VA : !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): BCC_A2, type code %B, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): BCC_A2, type code %B, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : BI NI : VA : !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): BCC_A2, type code %B, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): BCC_A2, type code %B, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : BI NI : VA : !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): BCC_A2, type code %B, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): BCC_A2, type code %B, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : BI NI : VA : !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): BCC_A2, type code %B, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): BCC_A2, type code %B, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : BI NI : VA : !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): BCC_A2, type code %B, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): BCC_A2, type code %B, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : BI NI : VA : !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): BCC_A2, type code %B, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): BCC_A2, type code %B, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -206,49 +206,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:BI3NI, tdb:BiNi-07Seo.tdb:BI3NI, tdb:BiNi-07Vas.tdb:BI
 
 ### TDB models of BI3NI (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): BI3NI, type code %, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): BI3NI, type code %, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 47: PHASE BI3NI % 2 3 1 !
 48: CONST BI3NI : BI : NI : !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): BI3NI, type code %, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): BI3NI, type code %, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 48: PHASE BI3NI % 2 3 1 !
 49: CONST BI3NI : BI : NI : !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): BI3NI, type code %, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): BI3NI, type code %, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 54: PHASE BI3NI % 2 3 1 !
 55: CONST BI3NI : BI : NI : !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): BI3NI, type code %, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): BI3NI, type code %, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 49: PHASE BI3NI % 2 3 1 !
 50: CONST BI3NI : BI : NI : !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): BI3NI, type code %, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): BI3NI, type code %, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 53: PHASE BI3NI % 2 3 1 !
 54: CONST BI3NI : BI : NI : !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): BI3NI, type code %, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): BI3NI, type code %, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 49: PHASE BI3NI % 2 3 1 !
 50: CONST BI3NI : BI : NI : !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): BI3NI, type code %, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): BI3NI, type code %, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 48: PHASE BI3NI % 2 3 1 !
@@ -293,49 +293,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:BINI_B81, tdb:BiNi-07Seo.tdb:BINI_B81, tdb:BiNi-07Vas.
 
 ### TDB models of BINI_B81 (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): BINI_B81, type code %, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): BINI_B81, type code %, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 52: PHASE BINI_B81 % 2 1 1 !
 53: CONST BINI_B81 : BI : BI NI% : !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): BINI_B81, type code %, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): BINI_B81, type code %, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 53: PHASE BINI_B81 % 3 1 1 1 !
 54: CONST BINI_B81 : BI : NI : BI VA% : !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): BINI_B81, type code %, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): BINI_B81, type code %, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 59: PHASE BINI_B81 % 2 1 1 !
 60: CONST BINI_B81 : BI : NI% VA : !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): BINI_B81, type code %, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): BINI_B81, type code %, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 54: PHASE BINI_B81 % 3 1 1 1 !
 55: CONST BINI_B81 : BI : NI : BI VA% : !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): BINI_B81, type code %, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): BINI_B81, type code %, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 58: PHASE BINI_B81 % 3 1 1 1 !
 59: CONST BINI_B81 : BI : NI VA : NI VA : !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): BINI_B81, type code %A, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): BINI_B81, type code %A, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 54: PHASE BINI_B81 %A 3 0.3334 0.3333 0.3333 !
 55: CONST BINI_B81 : BI : NI VA : NI VA : !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): BINI_B81, type code %, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): BINI_B81, type code %, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 53: PHASE BINI_B81 % 3 1 1 1 !
@@ -380,49 +380,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:FCC_A1, tdb:BiNi-07Seo.tdb:FCC_A1, tdb:BiNi-07Vas.tdb:
 
 ### TDB models of FCC_A1 (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): FCC_A1, type code %A, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): FCC_A1, type code %A, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : BI NI% : VA : !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): FCC_A1, type code %A, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): FCC_A1, type code %A, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : BI NI% : VA : !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): FCC_A1, type code %A, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): FCC_A1, type code %A, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : BI NI% : VA : !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): FCC_A1, type code %A, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): FCC_A1, type code %A, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : BI NI% : VA : !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): FCC_A1, type code %A, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): FCC_A1, type code %A, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : BI NI% : VA : !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): FCC_A1, type code %A, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): FCC_A1, type code %A, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : BI NI% : VA : !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): FCC_A1, type code %A, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): FCC_A1, type code %A, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -466,49 +466,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:HCP_A3, tdb:BiNi-07Seo.tdb:HCP_A3, tdb:BiNi-07Vas.tdb:
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): HCP_A3, type code %A, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): HCP_A3, type code %A, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : BI NI : VA: !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): HCP_A3, type code %A, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): HCP_A3, type code %A, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : BI NI : VA: !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): HCP_A3, type code %A, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): HCP_A3, type code %A, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : BI NI : VA: !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): HCP_A3, type code %A, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): HCP_A3, type code %A, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : BI NI : VA: !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): HCP_A3, type code %A, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): HCP_A3, type code %A, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : BI NI : VA: !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): HCP_A3, type code %A, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): HCP_A3, type code %A, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : BI NI : VA: !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): HCP_A3, type code %A, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): HCP_A3, type code %A, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -547,49 +547,49 @@ _tdb: _tdb:BiNi-05Vas.tdb:LIQUID, tdb:BiNi-07Seo.tdb:LIQUID, tdb:BiNi-07Vas.tdb:
 
 ### TDB models of LIQUID (7): PHASE and CONSTITUENT statements as written
 
-[BiNi-05Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-05Vas.tdb): LIQUID, type code %, sha256 `ad600d039b2e958f…`
+[BiNi-05Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-05Vas.tdb): LIQUID, type code %, sha256 `ad600d039b2e958f…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : BI NI : !
 ~~~~
 
-[BiNi-07Seo.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Seo.tdb): LIQUID, type code %, sha256 `8d44fd0da5fd31a5…`
+[BiNi-07Seo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Seo.tdb): LIQUID, type code %, sha256 `8d44fd0da5fd31a5…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : BI NI : !
 ~~~~
 
-[BiNi-07Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-07Vas.tdb): LIQUID, type code %, sha256 `f08f20b79c718bd3…`
+[BiNi-07Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-07Vas.tdb): LIQUID, type code %, sha256 `f08f20b79c718bd3…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : BI NI : !
 ~~~~
 
-[BiNi-09Vas.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-09Vas.tdb): LIQUID, type code %, sha256 `1bbdd3b0fa5e8e35…`
+[BiNi-09Vas.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-09Vas.tdb): LIQUID, type code %, sha256 `1bbdd3b0fa5e8e35…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : BI NI : !
 ~~~~
 
-[BiNi-11Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-11Wan.tdb): LIQUID, type code %, sha256 `2d2d0758cb2cff93…`
+[BiNi-11Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-11Wan.tdb): LIQUID, type code %, sha256 `2d2d0758cb2cff93…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : BI NI : !
 ~~~~
 
-[BiNi-16Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-16Liu.tdb): LIQUID, type code %, sha256 `dcdf56b33716ef70…`
+[BiNi-16Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-16Liu.tdb): LIQUID, type code %, sha256 `dcdf56b33716ef70…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : BI NI : !
 ~~~~
 
-[BiNi-20Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/BiNi-20Gie.tdb): LIQUID, type code %, sha256 `6ee1cd85b3441fba…`
+[BiNi-20Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiNi-20Gie.tdb): LIQUID, type code %, sha256 `6ee1cd85b3441fba…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -621,8 +621,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -632,22 +632,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

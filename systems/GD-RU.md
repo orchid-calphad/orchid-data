@@ -68,12 +68,12 @@ Table: Enthalpies of formation, Gd–Ru system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Gd3Ru |  | -27.175 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 7, row 15; `ORC-P7EA2ELA5Y.2e5b96` |  |
-| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -26.599 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023; _cites Debski 2014_ [doi](https://doi.org/10.2478/amm-2014-0228) | Table 2, p. 7, row 13; `ORC-INS43BVSYP.81a26e` |  |
-| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -23.258 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 2, p. 7, row 14; `ORC-75YMFKH4U6.9e3b96` |  |
-| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -21.447 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023 | Table 2, p. 7, row 10; `ORC-LBYRUHMM2U.b72fdd` |  |
-| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -15.612 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023 | Table 2, p. 7, row 11; `ORC-WIIK4ASMKH.908d4f` |  |
-| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -15.131 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023 | Table 2, p. 7, row 12; `ORC-XEZDK76DL3.56a7bb` |  |
+| Gd3Ru |  | -27.175 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 7, row 15; `ORC-P7EA2ELA5Y.1eb065` |  |
+| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -26.599 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023; _cites Debski 2014_ [doi](https://doi.org/10.2478/amm-2014-0228) | Table 2, p. 7, row 13; `ORC-INS43BVSYP.170cf4` |  |
+| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -23.258 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 2, p. 7, row 14; `ORC-75YMFKH4U6.7c2de1` |  |
+| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -21.447 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023 | Table 2, p. 7, row 10; `ORC-LBYRUHMM2U.0b8012` |  |
+| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -15.612 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023 | Table 2, p. 7, row 11; `ORC-WIIK4ASMKH.338893` |  |
+| Gd3Ru | [Gd3Ru](https://data.orchid-project.org/compounds/Gd3Ru.html) | -15.131 kJ/mol-atom |  | model |  | -27.234 (oqmd-1437320) | [1] Kardellass 2023 | Table 2, p. 7, row 12; `ORC-XEZDK76DL3.2a950c` |  |
 
 ## Other properties
 
@@ -91,12 +91,12 @@ Table: Formation, Gd–Ru system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -0.139 J/mol-atom/K |  | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 10; `ORC-LBYRUHMM2U.21cf94` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.056 J/mol-atom/K |  | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 11; `ORC-WIIK4ASMKH.4327aa` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.329 J/mol-atom/K |  | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 12; `ORC-XEZDK76DL3.68a8ed` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -21.307 kJ/mol-atom | 1000 | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 10; `ORC-LBYRUHMM2U.3ba680` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -15.555 kJ/mol-atom | 1000 | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 11; `ORC-WIIK4ASMKH.72ff60` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.802 kJ/mol-atom | 1000 | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 12; `ORC-XEZDK76DL3.315c59` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.139 J/mol-atom/K |  | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 10; `ORC-LBYRUHMM2U.e057be` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.056 J/mol-atom/K |  | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 11; `ORC-WIIK4ASMKH.07233b` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.329 J/mol-atom/K |  | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 12; `ORC-XEZDK76DL3.22b88d` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -21.307 kJ/mol-atom | 1000 | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 10; `ORC-LBYRUHMM2U.0da967` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -15.555 kJ/mol-atom | 1000 | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 11; `ORC-WIIK4ASMKH.b51f33` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.802 kJ/mol-atom | 1000 | Gd3Ru; _alloy: Gd 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 2, p. 7, row 12; `ORC-XEZDK76DL3.cf9d18` |  |
 
 ## Sources
 
@@ -106,10 +106,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -119,42 +119,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

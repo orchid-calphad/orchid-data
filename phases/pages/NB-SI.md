@@ -41,77 +41,77 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:DIAMOND_A4, tdb:NbSi-02Fer.tdb:DIAMOND_A4, tdb:NbS
 
 ### TDB models of DIAMOND_A4 (11): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): DIAMOND_A4, type code %, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): DIAMOND_A4, type code %, sha256 `8dad947189abee9d…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
 44: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): DIAMOND_A4, type code %, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): DIAMOND_A4, type code %, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
 44: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): DIAMOND_A4, type code %, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): DIAMOND_A4, type code %, sha256 `d0927671fb32f539…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
 44: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): DIAMOND_A4, type code %, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): DIAMOND_A4, type code %, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
 42: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): DIAMOND_A4, type code %, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): DIAMOND_A4, type code %, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
 44: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): DIAMOND_A4, type code %, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): DIAMOND_A4, type code %, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
 44: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): DIAMOND_A4, type code %, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): DIAMOND_A4, type code %, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): DIAMOND_A4, type code %, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): DIAMOND_A4, type code %, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): DIAMOND_A4, type code %, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): DIAMOND_A4, type code %, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 49: PHASE DIAMOND_A4 % 1 1 !
 50: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): DIAMOND_A4, type code %, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): DIAMOND_A4, type code %, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 45: PHASE DIAMOND_A4 % 1 1 !
 46: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): DIAMOND_A4, type code %, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): DIAMOND_A4, type code %, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 39: PHASE DIAMOND_A4 % 1 1 !
@@ -156,77 +156,77 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:BCC_A2, tdb:NbSi-02Fer.tdb:BCC_A2, tdb:NbSi-03Yan.
 
 ### TDB models of BCC_A2 (11): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): BCC_A2, type code %B, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): BCC_A2, type code %B, sha256 `8dad947189abee9d…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): BCC_A2, type code %B, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): BCC_A2, type code %B, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): BCC_A2, type code %B, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): BCC_A2, type code %B, sha256 `d0927671fb32f539…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): BCC_A2, type code %B, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): BCC_A2, type code %B, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): BCC_A2, type code %B, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): BCC_A2, type code %B, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): BCC_A2, type code %B, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): BCC_A2, type code %B, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): BCC_A2, type code %B, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): BCC_A2, type code %B, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): BCC_A2, type code %B, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): BCC_A2, type code %B, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): BCC_A2, type code %B, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): BCC_A2, type code %B, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): BCC_A2, type code %B, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): BCC_A2, type code %B, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : NB% SI : VA : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): BCC_A2, type code %B, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): BCC_A2, type code %B, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
@@ -272,14 +272,14 @@ _tdb: _tdb:NbSi-16Jac.tdb:MSI2_C40, tdb:NbSi-17Jac.tdb:MSI2_C40
 
 ### TDB models of MSI2_C40 (2): PHASE and CONSTITUENT statements as written
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): MSI2_C40, type code %, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): MSI2_C40, type code %, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 69: PHASE MSI2_C40 % 2 1 2 !
 70: CONST MSI2_C40 : NB% SI : SI : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): MSI2_C40, type code %, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): MSI2_C40, type code %, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 65: PHASE MSI2_C40 % 2 1 2 !
@@ -310,14 +310,14 @@ _tdb: _tdb:NbSi-16Jac.tdb:M5SI3_D8M, tdb:NbSi-17Jac.tdb:M5SI3_D8M
 
 ### TDB models of M5SI3_D8M (2): PHASE and CONSTITUENT statements as written
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): M5SI3_D8M, type code %, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): M5SI3_D8M, type code %, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 64: PHASE M5SI3_D8M % 3 4 1 3 !
 65: CONST M5SI3_D8M : NB : NB SI : SI : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): M5SI3_D8M, type code %, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): M5SI3_D8M, type code %, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 60: PHASE M5SI3_D8M % 3 4 1 3 !
@@ -345,77 +345,77 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:FCC_A1, tdb:NbSi-02Fer.tdb:FCC_A1, tdb:NbSi-03Yan.
 
 ### TDB models of FCC_A1 (11): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): FCC_A1, type code %A, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): FCC_A1, type code %A, sha256 `8dad947189abee9d…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): FCC_A1, type code %A, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): FCC_A1, type code %A, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): FCC_A1, type code %A, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): FCC_A1, type code %A, sha256 `d0927671fb32f539…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): FCC_A1, type code %A, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): FCC_A1, type code %A, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): FCC_A1, type code %A, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): FCC_A1, type code %A, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): FCC_A1, type code %A, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): FCC_A1, type code %A, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): FCC_A1, type code %A, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): FCC_A1, type code %A, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): FCC_A1, type code %A, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): FCC_A1, type code %A, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): FCC_A1, type code %A, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): FCC_A1, type code %A, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): FCC_A1, type code %A, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): FCC_A1, type code %A, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : NB SI : VA : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): FCC_A1, type code %A, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): FCC_A1, type code %A, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
@@ -459,77 +459,77 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:HCP_A3, tdb:NbSi-02Fer.tdb:HCP_A3, tdb:NbSi-03Yan.
 
 ### TDB models of HCP_A3 (11): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): HCP_A3, type code %A, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): HCP_A3, type code %A, sha256 `8dad947189abee9d…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): HCP_A3, type code %A, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): HCP_A3, type code %A, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): HCP_A3, type code %A, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): HCP_A3, type code %A, sha256 `d0927671fb32f539…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): HCP_A3, type code %A, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): HCP_A3, type code %A, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): HCP_A3, type code %A, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): HCP_A3, type code %A, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): HCP_A3, type code %A, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): HCP_A3, type code %A, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): HCP_A3, type code %A, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): HCP_A3, type code %A, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): HCP_A3, type code %A, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): HCP_A3, type code %A, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): HCP_A3, type code %A, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): HCP_A3, type code %A, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): HCP_A3, type code %A, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): HCP_A3, type code %A, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : NB SI : VA : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): HCP_A3, type code %A, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): HCP_A3, type code %A, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
@@ -574,77 +574,77 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:LIQUID, tdb:NbSi-02Fer.tdb:LIQUID, tdb:NbSi-03Yan.
 
 ### TDB models of LIQUID (11): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): LIQUID, type code %, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): LIQUID, type code %, sha256 `8dad947189abee9d…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): LIQUID, type code %, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): LIQUID, type code %, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): LIQUID, type code %, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): LIQUID, type code %, sha256 `d0927671fb32f539…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): LIQUID, type code %, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): LIQUID, type code %, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): LIQUID, type code %, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): LIQUID, type code %, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): LIQUID, type code %, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): LIQUID, type code %, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): LIQUID, type code %, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): LIQUID, type code %, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): LIQUID, type code %, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): LIQUID, type code %, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): LIQUID, type code %, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): LIQUID, type code %, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): LIQUID, type code %, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): LIQUID, type code %, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : NB SI : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): LIQUID, type code %, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): LIQUID, type code %, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
@@ -692,77 +692,77 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:NB3SI, tdb:NbSi-02Fer.tdb:NB3SI, tdb:NbSi-03Yan.td
 
 ### TDB models of NB3SI (11): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): NB3SI, type code %, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): NB3SI, type code %, sha256 `8dad947189abee9d…`
 
 ~~~~text
 48: PHASE NB3SI % 2 3 1 !
 49: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): NB3SI, type code %, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): NB3SI, type code %, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 48: PHASE NB3SI % 2 3 1 !
 49: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): NB3SI, type code %, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): NB3SI, type code %, sha256 `d0927671fb32f539…`
 
 ~~~~text
 48: PHASE NB3SI % 2 3 1 !
 49: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): NB3SI, type code %, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): NB3SI, type code %, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 46: PHASE NB3SI % 2 3 1 !
 47: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): NB3SI, type code %, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): NB3SI, type code %, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 48: PHASE NB3SI % 2 3 1 !
 49: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): NB3SI, type code %, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): NB3SI, type code %, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 48: PHASE NB3SI % 2 3 1 !
 49: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): NB3SI, type code %, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): NB3SI, type code %, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 47: PHASE NB3SI % 2 3 1 !
 48: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): NB3SI, type code %, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): NB3SI, type code %, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 47: PHASE NB3SI % 2 3 1 !
 48: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): NB3SI, type code %, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): NB3SI, type code %, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 54: PHASE NB3SI % 2 3 1 !
 55: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): NB3SI, type code %, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): NB3SI, type code %, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 50: PHASE NB3SI % 2 3 1 !
 51: CONST NB3SI : NB : SI : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): NB3SI, type code %, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): NB3SI, type code %, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 44: PHASE NB3SI % 2 3 1 !
@@ -812,7 +812,7 @@ _tdb: _tdb:NbSi-99Lia.tdb:NB5SI3
 
 ### TDB models of NB5SI3 (1): PHASE and CONSTITUENT statements as written
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): NB5SI3, type code %, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): NB5SI3, type code %, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 50: PHASE NB5SI3 % 2 5 3 !
@@ -855,70 +855,70 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:NB5SI3_D8L, tdb:NbSi-02Fer.tdb:NB5SI3_D8L, tdb:NbS
 
 ### TDB models of NB5SI3_D8L (10): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): NB5SI3_D8L, type code %, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): NB5SI3_D8L, type code %, sha256 `8dad947189abee9d…`
 
 ~~~~text
 53: PHASE NB5SI3_D8L % 2 5 3 !
 54: CONST NB5SI3_D8L : NB : SI : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): NB5SI3_D8L, type code %, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): NB5SI3_D8L, type code %, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 53: PHASE NB5SI3_D8L % 2 5 3 !
 54: CONST NB5SI3_D8L : NB : SI : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): NB5SI3_D8L, type code %, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): NB5SI3_D8L, type code %, sha256 `d0927671fb32f539…`
 
 ~~~~text
 53: PHASE NB5SI3_D8L % 2 5 3 !
 54: CONST NB5SI3_D8L : NB : SI : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): NB5SI3_D8L, type code %, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): NB5SI3_D8L, type code %, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 51: PHASE NB5SI3_D8L % 2 5 3 !
 52: CONST NB5SI3_D8L : NB : SI : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): NB5SI3_D8L, type code %, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): NB5SI3_D8L, type code %, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 53: PHASE NB5SI3_D8L % 2 5 3 !
 54: CONST NB5SI3_D8L : NB% SI : SI : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): NB5SI3_D8L, type code %, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): NB5SI3_D8L, type code %, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 53: PHASE NB5SI3_D8L % 2 5 3 !
 54: CONST NB5SI3_D8L : NB% SI : SI : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): NB5SI3_D8L, type code %, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): NB5SI3_D8L, type code %, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 52: PHASE NB5SI3_D8L % 2 5 3 !
 53: CONST NB5SI3_D8L : NB% SI : SI : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): NB5SI3_D8L, type code %, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): NB5SI3_D8L, type code %, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 52: PHASE NB5SI3_D8L % 2 5 3 !
 53: CONST NB5SI3_D8L : NB% SI : SI : !
 ~~~~
 
-[NbSi-16Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-16Jac.tdb): NB5SI3_D8L, type code %, sha256 `684fbb477b2e39d4…`
+[NbSi-16Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-16Jac.tdb): NB5SI3_D8L, type code %, sha256 `684fbb477b2e39d4…`
 
 ~~~~text
 59: PHASE NB5SI3_D8L % 2 5 3 !
 60: CONST NB5SI3_D8L : NB% SI : SI : !
 ~~~~
 
-[NbSi-17Jac.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-17Jac.tdb): NB5SI3_D8L, type code %, sha256 `9de41d5e8d379706…`
+[NbSi-17Jac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-17Jac.tdb): NB5SI3_D8L, type code %, sha256 `9de41d5e8d379706…`
 
 ~~~~text
 55: PHASE NB5SI3_D8L % 2 5 3 !
@@ -965,56 +965,56 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:NB5SI3_D8M, tdb:NbSi-02Fer.tdb:NB5SI3_D8M, tdb:NbS
 
 ### TDB models of NB5SI3_D8M (8): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): NB5SI3_D8M, type code %, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): NB5SI3_D8M, type code %, sha256 `8dad947189abee9d…`
 
 ~~~~text
 58: PHASE NB5SI3_D8M % 3 4 1 3 !
 59: CONST NB5SI3_D8M : NB : NB VA : SI : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): NB5SI3_D8M, type code %, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): NB5SI3_D8M, type code %, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 58: PHASE NB5SI3_D8M % 3 4 1 3 !
 59: CONST NB5SI3_D8M : NB : NB SI : SI : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): NB5SI3_D8M, type code %, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): NB5SI3_D8M, type code %, sha256 `d0927671fb32f539…`
 
 ~~~~text
 58: PHASE NB5SI3_D8M % 3 4 1 3 !
 59: CONST NB5SI3_D8M : NB : NB SI : SI : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): NB5SI3_D8M, type code %, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): NB5SI3_D8M, type code %, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 56: PHASE NB5SI3_D8M % 3 4 1 3 !
 57: CONST NB5SI3_D8M : NB : NB SI : SI : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): NB5SI3_D8M, type code %, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): NB5SI3_D8M, type code %, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 58: PHASE NB5SI3_D8M % 3 4 1 3 !
 59: CONST NB5SI3_D8M : NB : NB SI : SI : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): NB5SI3_D8M, type code %, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): NB5SI3_D8M, type code %, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 58: PHASE NB5SI3_D8M % 3 4 1 3 !
 59: CONST NB5SI3_D8M : NB : NB SI : SI : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): NB5SI3_D8M, type code %, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): NB5SI3_D8M, type code %, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 57: PHASE NB5SI3_D8M % 3 4 1 3 !
 58: CONST NB5SI3_D8M : NB : NB SI : NB SI% : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): NB5SI3_D8M, type code %, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): NB5SI3_D8M, type code %, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 57: PHASE NB5SI3_D8M % 3 4 1 3 !
@@ -1057,63 +1057,63 @@ _tdb: _tdb:NbSi-02Fer-alt.tdb:NBSI2_C40, tdb:NbSi-02Fer.tdb:NBSI2_C40, tdb:NbSi-
 
 ### TDB models of NBSI2_C40 (9): PHASE and CONSTITUENT statements as written
 
-[NbSi-02Fer-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer-alt.tdb): NBSI2_C40, type code %, sha256 `8dad947189abee9d…`
+[NbSi-02Fer-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer-alt.tdb): NBSI2_C40, type code %, sha256 `8dad947189abee9d…`
 
 ~~~~text
 63: PHASE NBSI2_C40 % 2 1 2 !
 64: CONST NBSI2_C40 : NB : SI : !
 ~~~~
 
-[NbSi-02Fer.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-02Fer.tdb): NBSI2_C40, type code %, sha256 `9feec68a8a1d936a…`
+[NbSi-02Fer.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-02Fer.tdb): NBSI2_C40, type code %, sha256 `9feec68a8a1d936a…`
 
 ~~~~text
 63: PHASE NBSI2_C40 % 2 1 2 !
 64: CONST NBSI2_C40 : NB : SI : !
 ~~~~
 
-[NbSi-03Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-03Yan.tdb): NBSI2_C40, type code %, sha256 `d0927671fb32f539…`
+[NbSi-03Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-03Yan.tdb): NBSI2_C40, type code %, sha256 `d0927671fb32f539…`
 
 ~~~~text
 63: PHASE NBSI2_C40 % 2 1 2 !
 64: CONST NBSI2_C40 : NB : SI : !
 ~~~~
 
-[NbSi-04Sha.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-04Sha.tdb): NBSI2_C40, type code %, sha256 `025b4cfcca64b229…`
+[NbSi-04Sha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-04Sha.tdb): NBSI2_C40, type code %, sha256 `025b4cfcca64b229…`
 
 ~~~~text
 61: PHASE NBSI2_C40 % 2 1 2 !
 62: CONST NBSI2_C40 : NB : SI : !
 ~~~~
 
-[NbSi-06Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-06Dav.tdb): NBSI2_C40, type code %, sha256 `4b08671f6aca1fa7…`
+[NbSi-06Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-06Dav.tdb): NBSI2_C40, type code %, sha256 `4b08671f6aca1fa7…`
 
 ~~~~text
 63: PHASE NBSI2_C40 % 2 1 2 !
 64: CONST NBSI2_C40 : NB% SI : SI : !
 ~~~~
 
-[NbSi-09Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-09Gen.tdb): NBSI2_C40, type code %, sha256 `b11d9c4dae1a0e23…`
+[NbSi-09Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-09Gen.tdb): NBSI2_C40, type code %, sha256 `b11d9c4dae1a0e23…`
 
 ~~~~text
 63: PHASE NBSI2_C40 % 2 1 2 !
 64: CONST NBSI2_C40 : NB% SI : SI : !
 ~~~~
 
-[NbSi-10Gen.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-10Gen.tdb): NBSI2_C40, type code %, sha256 `e5e7beb9629a351a…`
+[NbSi-10Gen.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-10Gen.tdb): NBSI2_C40, type code %, sha256 `e5e7beb9629a351a…`
 
 ~~~~text
 62: PHASE NBSI2_C40 % 2 1 2 !
 63: CONST NBSI2_C40 : NB% SI : SI : !
 ~~~~
 
-[NbSi-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-13Li.tdb): NBSI2_C40, type code %, sha256 `1f452b276f51d19f…`
+[NbSi-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-13Li.tdb): NBSI2_C40, type code %, sha256 `1f452b276f51d19f…`
 
 ~~~~text
 62: PHASE NBSI2_C40 % 2 1 2 !
 63: CONST NBSI2_C40 : NB% SI : SI : !
 ~~~~
 
-[NbSi-99Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/NbSi-99Lia.tdb): NBSI2_C40, type code %, sha256 `e706c2b5c4734dec…`
+[NbSi-99Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NbSi-99Lia.tdb): NBSI2_C40, type code %, sha256 `e706c2b5c4734dec…`
 
 ~~~~text
 55: PHASE NBSI2_C40 % 2 1 2 !
@@ -1145,8 +1145,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -1156,22 +1156,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

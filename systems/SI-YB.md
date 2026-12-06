@@ -99,19 +99,19 @@ Table: Enthalpies of formation, Si–Yb system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Yb3Si11 |  | -49.1 kJ/mol-atom | 298.15 | model |  |  | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.8888e0` |  |
+| Yb3Si11 |  | -49.1 kJ/mol-atom | 298.15 | model |  |  | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.57c2ed` |  |
 | Yb3Si11 |  | -48 kJ/mol-atom ± 3.1 | 298.15 | experimental |  |  | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 10; `ORC-IMUKKQP2HM.bab35b` |  |
-| Yb3Si5 | [Si5Yb3](https://data.orchid-project.org/compounds/Si5Yb3.html) | -45 kJ/mol-atom | 298.15 | model |  | -40.886 (oqmd-646768) | [1] Brutti 2005 | Table 6, p. 7, row 11; `ORC-Y3467HFFVN.b8cb6e` |  |
+| Yb3Si5 | [Si5Yb3](https://data.orchid-project.org/compounds/Si5Yb3.html) | -45 kJ/mol-atom | 298.15 | model |  | -40.886 (oqmd-646768) | [1] Brutti 2005 | Table 6, p. 7, row 11; `ORC-Y3467HFFVN.a9275b` |  |
 | Yb3Si5 | [Si5Yb3](https://data.orchid-project.org/compounds/Si5Yb3.html) | -41.3 kJ/mol-atom ± 2.6 | 298.15 | experimental |  | -40.886 (oqmd-646768) | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 12; `ORC-LCHDNP4URT.46b2e6` |  |
-| Yb5Si3 | [Si3Yb5](https://data.orchid-project.org/compounds/Si3Yb5.html) | -49.8 kJ/mol-atom | 298.15 | model |  | -47.727 (oqmd-1437174) | [1] Brutti 2005 | Table 6, p. 7, row 1; `ORC-7R5RIVEM5Z.d2992b` |  |
+| Yb5Si3 | [Si3Yb5](https://data.orchid-project.org/compounds/Si3Yb5.html) | -49.8 kJ/mol-atom | 298.15 | model |  | -47.727 (oqmd-1437174) | [1] Brutti 2005 | Table 6, p. 7, row 1; `ORC-7R5RIVEM5Z.73be3b` |  |
 | Yb5Si3 | [Si3Yb5](https://data.orchid-project.org/compounds/Si3Yb5.html) | -48.3 kJ/mol-atom ± 3.6 | 298.15 | experimental |  | -47.727 (oqmd-1437174) | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 2; `ORC-5JLYA7TSHI.2c4fd9` |  |
 | Yb5Si4 | [Si4Yb5](https://data.orchid-project.org/compounds/Si4Yb5.html) | -53.2 kJ/mol-atom ± 4.6 | 298.15 | experimental |  | -45.285 (oqmd-19744) | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 4; `ORC-N6RXSPOU7I.c18e4e` |  |
-| Yb5Si4 | [Si4Yb5](https://data.orchid-project.org/compounds/Si4Yb5.html) | -51.1 kJ/mol-atom | 298.15 | model |  | -45.285 (oqmd-19744) | [1] Brutti 2005 | Table 6, p. 7, row 3; `ORC-KIVT5CBN7U.85e60c` |  |
-| Yb8Si11 | [Si11Yb8](https://data.orchid-project.org/compounds/Si11Yb8.html) | -49.1 kJ/mol-atom | 298.15 | model |  | -46.119 (oqmd-19800) | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.42c00b` |  |
+| Yb5Si4 | [Si4Yb5](https://data.orchid-project.org/compounds/Si4Yb5.html) | -51.1 kJ/mol-atom | 298.15 | model |  | -45.285 (oqmd-19744) | [1] Brutti 2005 | Table 6, p. 7, row 3; `ORC-KIVT5CBN7U.6fcc60` |  |
+| Yb8Si11 | [Si11Yb8](https://data.orchid-project.org/compounds/Si11Yb8.html) | -49.1 kJ/mol-atom | 298.15 | model |  | -46.119 (oqmd-19800) | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.faeb17` |  |
 | Yb8Si11 | [Si11Yb8](https://data.orchid-project.org/compounds/Si11Yb8.html) | -48 kJ/mol-atom ± 3.1 | 298.15 | experimental |  | -46.119 (oqmd-19800) | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 10; `ORC-IMUKKQP2HM.a5dccb` |  |
 | YbSi | [SiYb](https://data.orchid-project.org/compounds/SiYb.html) | -51.1 kJ/mol-atom ± 5.1 | 298.15 | experimental |  | -54.503 (oqmd-646927) | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 7; `ORC-NBVCD3AWCO.5f3a9a` |  |
-| YbSi | [SiYb](https://data.orchid-project.org/compounds/SiYb.html) | -51 kJ/mol-atom | 298.15 | model |  | -54.503 (oqmd-646927) | [1] Brutti 2005 | Table 6, p. 7, row 6; `ORC-TXHXLMW4C6.e17668` |  |
-| YbSi1.74 |  | -41.1 kJ/mol-atom | 298.15 | model |  |  | [1] Brutti 2005 | Table 6, p. 7, row 14; `ORC-RF4ARV2TWA.98739d` |  |
+| YbSi | [SiYb](https://data.orchid-project.org/compounds/SiYb.html) | -51 kJ/mol-atom | 298.15 | model |  | -54.503 (oqmd-646927) | [1] Brutti 2005 | Table 6, p. 7, row 6; `ORC-TXHXLMW4C6.4b26d9` |  |
+| YbSi1.74 |  | -41.1 kJ/mol-atom | 298.15 | model |  |  | [1] Brutti 2005 | Table 6, p. 7, row 14; `ORC-RF4ARV2TWA.e61ee7` |  |
 | YbSi1.74 |  | -37.4 kJ/mol-atom ± 0.9 | 298.15 | experimental |  |  | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 15; `ORC-F6QZLKXH6T.6d5b62` |  |
 
 ## Other properties
@@ -198,23 +198,23 @@ Table: Formation, Si–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS°298_ | 3.3 J/mol-atom/K | 298.15 | Yb3Si11; _alloy: Yb 0.214286_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 10; `ORC-IMUKKQP2HM.58e758` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 3.9 J/mol-atom/K | 298.15 | Yb3Si11; _alloy: Yb 0.214286_ | model | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.571634` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 5.2 J/mol-atom/K | 298.15 | Yb3Si5; _alloy: Yb 0.375_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 12; `ORC-LCHDNP4URT.d9e56e` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 0.4 J/mol-atom/K | 298.15 | Yb3Si5; _alloy: Yb 0.375_ | model | [1] Brutti 2005; _cites Dhar 2002_ | Table 6, p. 7, row 13; `ORC-NJMA2NRD4Y` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 4.2 J/mol-atom/K | 298.15 | Yb3Si5; _alloy: Yb 0.375_ | model | [1] Brutti 2005 | Table 6, p. 7, row 11; `ORC-Y3467HFFVN.343fa3` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 4.5 J/mol-atom/K | 298.15 | Yb5Si3; _alloy: Yb 0.625_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 2; `ORC-5JLYA7TSHI.f51426` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 4.2 J/mol-atom/K | 298.15 | Yb5Si3; _alloy: Yb 0.625_ | model | [1] Brutti 2005 | Table 6, p. 7, row 1; `ORC-7R5RIVEM5Z.02c17e` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 6.2 J/mol-atom/K | 298.15 | Yb5Si4; _alloy: Yb 0.555556_ | model | [1] Brutti 2005 | Table 6, p. 7, row 3; `ORC-KIVT5CBN7U.8acfcd` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 1.3 J/mol-atom/K | 298.15 | Yb5Si4; _alloy: Yb 0.555556_ | model | [1] Brutti 2005; _cites Dhar 2002_ | Table 6, p. 7, row 5; `ORC-L4OG4CHNIU` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 2.8 J/mol-atom/K | 298.15 | Yb5Si4; _alloy: Yb 0.555556_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 4; `ORC-N6RXSPOU7I.74d94c` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 3.3 J/mol-atom/K | 298.15 | Yb8Si11; _alloy: Si 0.578947, Yb 0.421053_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 10; `ORC-IMUKKQP2HM.6c3660` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 3.9 J/mol-atom/K | 298.15 | Yb8Si11; _alloy: Si 0.578947, Yb 0.421053_ | model | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.04fffd` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 0.8 J/mol-atom/K | 298.15 | YbSi; _alloy: Yb 0.5_ | model | [1] Brutti 2005; _cites Dhar 2002_ | Table 6, p. 7, row 8; `ORC-6QEUCTQF5T` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 4.9 J/mol-atom/K | 298.15 | YbSi; _alloy: Yb 0.5_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 7; `ORC-NBVCD3AWCO.afcc31` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 7.4 J/mol-atom/K | 298.15 | YbSi; _alloy: Yb 0.5_ | model | [1] Brutti 2005 | Table 6, p. 7, row 6; `ORC-TXHXLMW4C6.4c9e08` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 7.6 J/mol-atom/K | 298.15 | YbSi1.74; _alloy: Yb 0.364964_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 15; `ORC-F6QZLKXH6T.04c2c8` |  |
-| Entropy of formation; _printed: ΔfS°298_ | 6.7 J/mol-atom/K | 298.15 | YbSi1.74; _alloy: Yb 0.364964_ | model | [1] Brutti 2005 | Table 6, p. 7, row 14; `ORC-RF4ARV2TWA.409218` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 3.3 J/mol-atom/K | 298.15 | Yb3Si11; _alloy: Yb 0.214286_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 10; `ORC-IMUKKQP2HM.f82836` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 3.9 J/mol-atom/K | 298.15 | Yb3Si11; _alloy: Yb 0.214286_ | model | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.0b7610` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 5.2 J/mol-atom/K | 298.15 | Yb3Si5; _alloy: Yb 0.375_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 12; `ORC-LCHDNP4URT.3bce98` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 0.4 J/mol-atom/K | 298.15 | Yb3Si5; _alloy: Yb 0.375_ | model | [1] Brutti 2005; _cites Dhar 2002_ | Table 6, p. 7, row 13; `ORC-NJMA2NRD4Y.02d4f5` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 4.2 J/mol-atom/K | 298.15 | Yb3Si5; _alloy: Yb 0.375_ | model | [1] Brutti 2005 | Table 6, p. 7, row 11; `ORC-Y3467HFFVN.7a9633` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 4.5 J/mol-atom/K | 298.15 | Yb5Si3; _alloy: Yb 0.625_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 2; `ORC-5JLYA7TSHI.370aca` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 4.2 J/mol-atom/K | 298.15 | Yb5Si3; _alloy: Yb 0.625_ | model | [1] Brutti 2005 | Table 6, p. 7, row 1; `ORC-7R5RIVEM5Z.89511b` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 6.2 J/mol-atom/K | 298.15 | Yb5Si4; _alloy: Yb 0.555556_ | model | [1] Brutti 2005 | Table 6, p. 7, row 3; `ORC-KIVT5CBN7U.9769cb` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 1.3 J/mol-atom/K | 298.15 | Yb5Si4; _alloy: Yb 0.555556_ | model | [1] Brutti 2005; _cites Dhar 2002_ | Table 6, p. 7, row 5; `ORC-L4OG4CHNIU.4f83a3` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 2.8 J/mol-atom/K | 298.15 | Yb5Si4; _alloy: Yb 0.555556_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 4; `ORC-N6RXSPOU7I.3f2527` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 3.3 J/mol-atom/K | 298.15 | Yb8Si11; _alloy: Si 0.578947, Yb 0.421053_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 10; `ORC-IMUKKQP2HM.e57e14` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 3.9 J/mol-atom/K | 298.15 | Yb8Si11; _alloy: Si 0.578947, Yb 0.421053_ | model | [1] Brutti 2005 | Table 6, p. 7, row 9; `ORC-SQXXJQONU6.72cc57` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 0.8 J/mol-atom/K | 298.15 | YbSi; _alloy: Yb 0.5_ | model | [1] Brutti 2005; _cites Dhar 2002_ | Table 6, p. 7, row 8; `ORC-6QEUCTQF5T.5e34fc` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 4.9 J/mol-atom/K | 298.15 | YbSi; _alloy: Yb 0.5_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 7; `ORC-NBVCD3AWCO.c5d5c8` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 7.4 J/mol-atom/K | 298.15 | YbSi; _alloy: Yb 0.5_ | model | [1] Brutti 2005 | Table 6, p. 7, row 6; `ORC-TXHXLMW4C6.332ecf` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 7.6 J/mol-atom/K | 298.15 | YbSi1.74; _alloy: Yb 0.364964_ | experimental | [1] Brutti 2005; _cites Brutti 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900152-3) | Table 6, p. 7, row 15; `ORC-F6QZLKXH6T.a695f6` |  |
+| Entropy of formation; _printed: ΔfS°298_ | 6.7 J/mol-atom/K | 298.15 | YbSi1.74; _alloy: Yb 0.364964_ | model | [1] Brutti 2005 | Table 6, p. 7, row 14; `ORC-RF4ARV2TWA.873821` |  |
 
 ### Activity / EMF / Gibbs energy (13)
 
@@ -222,19 +222,19 @@ Table: Activity / EMF / Gibbs energy, Si–Yb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Yb; _printed: Yb activity_ | 1.400e-5 1 | 1421 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 2; `ORC-I2L3Z6SKK5` |  |
-| Activity Yb; _printed: Yb activity_ | 5.200e-5 1 | 1424 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 7; `ORC-BPLZDLIEP5` |  |
-| Activity Yb; _printed: Yb activity_ | 1.100e-5 1 | 1432 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 1; `ORC-4TVP4HBZ2O` |  |
-| Activity Yb; _printed: Yb activity_ | 1.200e-5 1 | 1434 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 8; `ORC-4EWTYH6BJ4` |  |
-| Activity Yb; _printed: Yb activity_ | 1.400e-5 1 | 1449 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 13; `ORC-BC4WVDIJLJ` |  |
-| Activity Yb; _printed: Yb activity_ | 1.200e-5 1 | 1450 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 3; `ORC-XCLKWKHUB7` |  |
-| Activity Yb; _printed: Yb activity_ | 8.500e-5 1 | 1456 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 6; `ORC-UO5WU2Q7IS` |  |
-| Activity Yb; _printed: Yb activity_ | 2.000e-5 1 | 1465 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 9; `ORC-BSLAZ5JSD2` |  |
-| Activity Yb; _printed: Yb activity_ | 2.300e-5 1 | 1484 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 12; `ORC-ZTRTSJJ4B2` |  |
-| Activity Yb; _printed: Yb activity_ | 1.300e-5 1 | 1485 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 4; `ORC-E2AP7IHQB7` |  |
-| Activity Yb; _printed: Yb activity_ | 1.500e-5 1 | 1493 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 5; `ORC-ARSXBWSNYK` |  |
-| Activity Yb; _printed: Yb activity_ | 3.200e-5 1 | 1500 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 10; `ORC-6IHQHNW4OZ` |  |
-| Activity Yb; _printed: Yb activity_ | 3.500e-5 1 | 1512 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 11; `ORC-HE5K2GMT4J` |  |
+| Activity Yb; _printed: Yb activity_ | 1.400e-5 1 | 1421 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 2; `ORC-I2L3Z6SKK5.306659` |  |
+| Activity Yb; _printed: Yb activity_ | 5.200e-5 1 | 1424 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 7; `ORC-BPLZDLIEP5.01789b` |  |
+| Activity Yb; _printed: Yb activity_ | 1.100e-5 1 | 1432 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 1; `ORC-4TVP4HBZ2O.f24f46` |  |
+| Activity Yb; _printed: Yb activity_ | 1.200e-5 1 | 1434 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 8; `ORC-4EWTYH6BJ4.3f2547` |  |
+| Activity Yb; _printed: Yb activity_ | 1.400e-5 1 | 1449 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 13; `ORC-BC4WVDIJLJ.7f6390` |  |
+| Activity Yb; _printed: Yb activity_ | 1.200e-5 1 | 1450 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 3; `ORC-XCLKWKHUB7.02b055` |  |
+| Activity Yb; _printed: Yb activity_ | 8.500e-5 1 | 1456 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 6; `ORC-UO5WU2Q7IS.e31127` |  |
+| Activity Yb; _printed: Yb activity_ | 2.000e-5 1 | 1465 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 9; `ORC-BSLAZ5JSD2.1d2061` |  |
+| Activity Yb; _printed: Yb activity_ | 2.300e-5 1 | 1484 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 12; `ORC-ZTRTSJJ4B2.940bcd` |  |
+| Activity Yb; _printed: Yb activity_ | 1.300e-5 1 | 1485 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 4; `ORC-E2AP7IHQB7.8559df` |  |
+| Activity Yb; _printed: Yb activity_ | 1.500e-5 1 | 1493 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 5; `ORC-ARSXBWSNYK.289a61` |  |
+| Activity Yb; _printed: Yb activity_ | 3.200e-5 1 | 1500 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 10; `ORC-6IHQHNW4OZ.ead77c` |  |
+| Activity Yb; _printed: Yb activity_ | 3.500e-5 1 | 1512 | YbSi1.74 + liquid solution; _alloy: Si 0.65, Yb 0.35_ | experimental | [1] Brutti 2005 | Table 3, p. 4, row 11; `ORC-HE5K2GMT4J.3b27fa` |  |
 
 ### Crystal structure (15)
 
@@ -266,10 +266,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -279,42 +279,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

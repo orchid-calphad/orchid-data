@@ -49,11 +49,11 @@ Table: Enthalpies of formation, Hf system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| A3-Hf |  | 0 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Berche 2016 | Table 2, p. 4, row 2; `ORC-KK7EJAUGXF.42068c` |  |
-| λ |  | -38.22 kJ/mol-atom | 1723 | model |  |  | [5] Idbenali 2008 | Table 2, p. 3, row 16; `ORC-5HP7QEQD47` |  |
+| A3-Hf |  | 0 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Berche 2016 | Table 2, p. 4, row 2; `ORC-KK7EJAUGXF.de840b` |  |
+| λ |  | -38.22 kJ/mol-atom | 1723 | model |  |  | [5] Idbenali 2008 | Table 2, p. 3, row 16; `ORC-5HP7QEQD47.69c3d4` |  |
 | λ |  | -38 kJ/mol-atom ± 2.7 | 1723 | experimental |  |  | [5] Idbenali 2008; _cites Mahdouk 1995_ | Table 2, p. 3, row 13; `ORC-3YJJYC3JGE` |  |
-| λ |  | -23 kJ/mol-atom |  | model |  |  | [5] Idbenali 2008; _cites F 1988_ | Table 2, p. 3, row 15; `ORC-IQKD2HWIVK` |  |
-| λ |  | -21 kJ/mol-atom |  | model |  |  | [5] Idbenali 2008; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 14; `ORC-XYEHWQH57I` |  |
+| λ |  | -23 kJ/mol-atom |  | model |  |  | [5] Idbenali 2008; _cites F 1988_ | Table 2, p. 3, row 15; `ORC-IQKD2HWIVK.22edf2` |  |
+| λ |  | -21 kJ/mol-atom |  | model |  |  | [5] Idbenali 2008; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 14; `ORC-XYEHWQH57I.e22ca3` |  |
 
 ## Other properties
 
@@ -63,24 +63,24 @@ Table: Mixing / partial, Hf system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH^mix_ | -61.928 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 1; `ORC-2YZOFV56CJ.00f1fd` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -61.2715 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 2; `ORC-3W2Z54QUS2.44d27e` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -107.768 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 8; `ORC-AKPZ4D6H7J.ee0fb8` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -108.075 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 4; `ORC-DEO5HUNULG.b6782f` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -144.356 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 10; `ORC-DRRHQC5ZIR.334d00` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -107.818 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 6; `ORC-DS2NGVBTBD.40f1a7` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -146.428 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 9; `ORC-KHGATN33HO.7ddabe` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -109.187 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 5; `ORC-MAC2376W6S.42e838` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -109.481 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 3; `ORC-ND54NP3FBI.91e8ad` |  |
-| Enthalpy of mixing; _printed: ΔH^mix_ | -109.23 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 7; `ORC-THBFWIV4FE.a52327` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -176.866 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 12; `ORC-6AMQE2AFOK.28507f` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -181.908 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 16; `ORC-A7A3F6TKIV.49d53e` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -307.1 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 15; `ORC-CTTAQNNYO7.92db8b` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -311.16 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 13; `ORC-FTVXGSEMQ5.218976` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -139.345 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 10; `ORC-MKVYONNEQE.cb21b1` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -180.37 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 14; `ORC-O4EMLPFSLV.b41ab9` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -227.299 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 9; `ORC-QLXWW26LQG.5a00f8` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -315.52 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 11; `ORC-VI7XZOVZ3W.4892ab` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -61.928 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 1; `ORC-2YZOFV56CJ.b8454a` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -61.2715 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 2; `ORC-3W2Z54QUS2.233b6f` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -107.768 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 8; `ORC-AKPZ4D6H7J.9f8a19` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -108.075 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 4; `ORC-DEO5HUNULG.e033bb` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -144.356 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 10; `ORC-DRRHQC5ZIR.7ba827` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -107.818 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 6; `ORC-DS2NGVBTBD.99a243` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -146.428 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 9; `ORC-KHGATN33HO.6dbda9` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -109.187 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 5; `ORC-MAC2376W6S.7b82cd` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -109.481 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 3; `ORC-ND54NP3FBI.7f90dc` |  |
+| Enthalpy of mixing; _printed: ΔH^mix_ | -109.23 kJ/mol-atom | 0 | α-Hf SQS | DFT | [6] Shin 2006 | Table 6, p. 7, row 7; `ORC-THBFWIV4FE.eb0efa` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -176.866 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 12; `ORC-6AMQE2AFOK.4915bb` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -181.908 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 16; `ORC-A7A3F6TKIV.7a0351` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -307.1 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 15; `ORC-CTTAQNNYO7.d04a12` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -311.16 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 13; `ORC-FTVXGSEMQ5.e66a8e` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -139.345 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 10; `ORC-MKVYONNEQE.8c469d` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -180.37 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 14; `ORC-O4EMLPFSLV.f1df64` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -227.299 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 9; `ORC-QLXWW26LQG.862c2f` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -315.52 kJ/mol-atom | 0 | β-Hf | DFT | [6] Shin 2006 | Table 7, p. 7, row 11; `ORC-VI7XZOVZ3W.7a4eb9` |  |
 
 ### Crystal structure (58)
 
@@ -90,7 +90,7 @@ Table: Crystal structure, Hf system
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 3.192 Å |  | (αHf); _alloy: Hf 1_ | unspecified | [7] Tang 2014 | Table 4, p. 5, row 3; `ORC-G6BOWG6HHB.2981fe` |  |
 | Lattice a | 3.532 Å |  | (βHf); _alloy: Hf 1_ | unspecified | [7] Tang 2014 | Table 4, p. 5, row 5; `ORC-XOLDWVQYZQ.b8ebe9` |  |
-| Lattice a; _printed: a_ | 3.2 Å | 0 | A3-Hf | DFT | [4] Berche 2016 | Table 2, p. 4, row 2; `ORC-P2WKLNVONK.af8db0` |  |
+| Lattice a; _printed: a_ | 3.2 Å | 0 | A3-Hf | DFT | [4] Berche 2016 | Table 2, p. 4, row 2; `ORC-P2WKLNVONK.e3ece5` |  |
 | Lattice a | 3.537 Å |  | Hf (bcc) | DFT | [8] Lieser 2012 | Table 1, p. 4, row 1; `ORC-PV5OYN6LTH` |  |
 | Lattice a | 3.538 Å |  | Hf (bcc) | model | [8] Lieser 2012; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 4, row 3; `ORC-WBLSX3T5HG` |  |
 | Lattice a | 3.2 Å |  | Hf (hcp) | model | [8] Lieser 2012; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 4, row 6; `ORC-HI5ZUOSSRW.b59d80` |  |
@@ -116,7 +116,7 @@ Table: Crystal structure, Hf system
 | Lattice a | 3.1946 Å | 1743 (\<) | α(HfxZr1-x); _α(HfxZr1-x): Hf 1_ | model | [10] Bittermann 2002; _cites Massalski 1990_ | Table 1, p. 4, row 2; `ORC-CWO6VQU3TT.6209c6` |  |
 | Lattice a | 3.61 Å | 1987 | (βHf); _alloy: Hf 1_ | model | [10] Bittermann 2002; _cites Massalski 1990_ | Table 1, p. 4, row 15; `ORC-ZBU7PUPHJU` |  |
 | Lattice c | 5.046 Å |  | (αHf); _alloy: Hf 1_ | unspecified | [7] Tang 2014 | Table 4, p. 5, row 3; `ORC-G6BOWG6HHB.4ad0dd` |  |
-| Lattice c; _printed: c_ | 5.064 Å | 0 | A3-Hf | DFT | [4] Berche 2016 | Table 2, p. 4, row 2; `ORC-P2WKLNVONK.2840bc` |  |
+| Lattice c; _printed: c_ | 5.064 Å | 0 | A3-Hf | DFT | [4] Berche 2016 | Table 2, p. 4, row 2; `ORC-P2WKLNVONK.cd7463` |  |
 | Lattice c | 9.505 Å | 0 | Hf2Hf (C14); _alloy: Hf 1_ | DFT | [9] Pavlů 2010 | Table 2, p. 3, row 38; `ORC-J5H7UN4VH3.6d751f` |  |
 | Lattice c | 9.505 Å |  | Hf2Hf (C14); _alloy: Hf 1_ | unspecified | [9] Pavlů 2010 | Table 2, p. 3, row 7; `ORC-RXHDNYUTKM.6e5ba0` |  |
 | Lattice c | 19.1581 Å |  | Hf2Hf (C36); _alloy: Hf 1_ | unspecified | [9] Pavlů 2010 | Table 2, p. 3, row 14; `ORC-QFDI6WYEZA.e9b1b7` |  |
@@ -164,8 +164,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -175,22 +175,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

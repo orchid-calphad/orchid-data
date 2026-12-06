@@ -209,17 +209,17 @@ Table: Enthalpies of formation, Al–Mg system (11)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al2Mg-C14 |  | -2.713 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-YZTJPJLSUX.2fae14` |  |
-| Al2Mg-C15 |  | -2.301 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-5N5TJPYRTK.a04419` |  |
-| Al2Mg-C36 |  | -2.802 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-RNUDMKJN4F.a61040` |  |
-| γ-Al5Al12Al12 |  | 5.721 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-UX7FJ7AJTY.3a840d` |  |
-| γ-Al5Al12Mg12 |  | 11.684 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-V66VHTLYCQ.124e99` |  |
-| γ-Al5Mg12Al12 |  | 1.383 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-325SZJBAO5.b9a071` |  |
-| γ-Al5Mg12Mg12 |  | 9.891 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-FU2KJBEZG4.1deee7` |  |
-| γ-Mg5Al12Al12 |  | 0.288 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-6QVK2PWBON.ba1b55` |  |
-| γ-Mg5Al12Mg12 |  | 6.226 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-WZK7OHVGB2.4190df` |  |
-| γ-Mg5Mg12Al12 |  | -3.599 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-5JHDJP47EQ.130cf6` |  |
-| ε-Al30Mg23 |  | -3.423 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-AZGHIDCIC2.ae4029` |  |
+| Al2Mg-C14 |  | -2.713 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-YZTJPJLSUX.ea2309` |  |
+| Al2Mg-C15 |  | -2.301 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-5N5TJPYRTK.7bec69` |  |
+| Al2Mg-C36 |  | -2.802 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-RNUDMKJN4F.a7f3ec` |  |
+| γ-Al5Al12Al12 |  | 5.721 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-UX7FJ7AJTY.61c6e6` |  |
+| γ-Al5Al12Mg12 |  | 11.684 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-V66VHTLYCQ.ca3136` |  |
+| γ-Al5Mg12Al12 |  | 1.383 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-325SZJBAO5.ec3354` |  |
+| γ-Al5Mg12Mg12 |  | 9.891 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-FU2KJBEZG4.5d24a3` |  |
+| γ-Mg5Al12Al12 |  | 0.288 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-6QVK2PWBON.8d879e` |  |
+| γ-Mg5Al12Mg12 |  | 6.226 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-WZK7OHVGB2.d23e62` |  |
+| γ-Mg5Mg12Al12 |  | -3.599 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-5JHDJP47EQ.1cc271` |  |
+| ε-Al30Mg23 |  | -3.423 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-AZGHIDCIC2.ee5076` |  |
 
 ## Other properties
 
@@ -244,34 +244,34 @@ Table: Mixing / partial, Al–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 2.093 kJ/mol-atom | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 4; `ORC-7VF2CT632M.75731f` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.186 kJ/mol-atom | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 6; `ORC-AR57A6WMGC.8aa1ce` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.394 kJ/mol-atom | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 5; `ORC-BVR5PMWDCG.2540f2` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.14 kJ/mol-atom | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 2; `ORC-CUJISJC54G.09cc41` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | fcc; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 1; `ORC-KKRW6R53AK.ea937e` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | fcc; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 8; `ORC-MKALDERBXF.7e4f1e` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.146 kJ/mol-atom | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 7; `ORC-WRREWJWEZO.0ec89a` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.372 kJ/mol-atom | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 3; `ORC-X5EZP64D7F.9b82e0` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.399 kJ/mol-atom | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 10; `ORC-4F6STIFPU6.8177d2` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | hcp; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 9; `ORC-KMOOFILEJE.859c21` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.174 kJ/mol-atom | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 13; `ORC-KMSY3FJMID.9c63d4` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.525 kJ/mol-atom | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 11; `ORC-LKZXHWNTG4.396b6d` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 2.489 kJ/mol-atom | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 12; `ORC-NTTYHHRLNN.cb0c99` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.852 kJ/mol-atom | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 15; `ORC-XGNOU7GYQW.9e3939` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | hcp; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 16; `ORC-ZMQUVOP4CS.945737` |  |
-| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.959 kJ/mol-atom | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 14; `ORC-ZNUHXRNJOP.039645` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.6 unknown | 723.35 | Al8Mg5; _alloy: Mg 0.384615_ | model | [2] Zuo 1993 | Table 4, p. 12, row 2; `ORC-2QRTXQ3EZI` |  |
-| Entropy of mixing; _printed: ΔSm_ | 16.2 unknown | 723.35 | Al8Mg5; _alloy: Mg 0.384615_ | model | [2] Zuo 1993 | Table 4, p. 12, row 3; `ORC-EDMFZBQ3OL` |  |
-| Entropy of mixing; _printed: ΔSm_ | 12 unknown | 723.35 | Al8Mg5; _alloy: Mg 0.384615_ | model | [2] Zuo 1993 | Table 4, p. 12, row 1; `ORC-VZH7VRUDNF` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.7 unknown | 723.75 | Al0.56Mg0.44; _alloy: Mg 0.44_ | model | [2] Zuo 1993 | Table 4, p. 12, row 4; `ORC-3KXRPS5LPH` |  |
-| Entropy of mixing; _printed: ΔSm_ | 16.2 unknown | 723.75 | Al0.56Mg0.44; _alloy: Mg 0.44_ | model | [2] Zuo 1993 | Table 4, p. 12, row 6; `ORC-AYW76S27G6` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.5 unknown | 723.75 | Al0.56Mg0.44; _alloy: Mg 0.44_ | model | [2] Zuo 1993 | Table 4, p. 12, row 5; `ORC-JT25AVW4BC` |  |
-| Entropy of mixing; _printed: ΔSm_ | 16.2 unknown | 726.75 | Al0.525Mg0.475; _alloy: Mg 0.475_ | model | [2] Zuo 1993 | Table 4, p. 12, row 9; `ORC-2LYZW4SENG` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.4 unknown | 726.75 | Al0.525Mg0.475; _alloy: Mg 0.475_ | model | [2] Zuo 1993 | Table 4, p. 12, row 8; `ORC-M4MSOPDFVG` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.6 unknown | 726.75 | Al0.525Mg0.475; _alloy: Mg 0.475_ | model | [2] Zuo 1993 | Table 4, p. 12, row 7; `ORC-N5SV3HNL25` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.4 unknown | 736.05 | Al12Mg17; _alloy: Mg 0.586207_ | model | [2] Zuo 1993 | Table 4, p. 12, row 10; `ORC-6C36RNM7XL` |  |
-| Entropy of mixing; _printed: ΔSm_ | 10.1 unknown | 736.05 | Al12Mg17; _alloy: Mg 0.586207_ | model | [2] Zuo 1993 | Table 4, p. 12, row 11; `ORC-HKWS26X5HT` |  |
-| Entropy of mixing; _printed: ΔSm_ | 16 unknown | 736.05 | Al12Mg17; _alloy: Mg 0.586207_ | model | [2] Zuo 1993 | Table 4, p. 12, row 12; `ORC-HUKTI3JDGG` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 2.093 kJ/mol-atom | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 4; `ORC-7VF2CT632M.8965cc` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.186 kJ/mol-atom | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 6; `ORC-AR57A6WMGC.fd9f8c` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.394 kJ/mol-atom | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 5; `ORC-BVR5PMWDCG.eda18f` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.14 kJ/mol-atom | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 2; `ORC-CUJISJC54G.f18409` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | fcc; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 1; `ORC-KKRW6R53AK.3f4957` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | fcc; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 8; `ORC-MKALDERBXF.6e322b` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.146 kJ/mol-atom | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 7; `ORC-WRREWJWEZO.faa2d5` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.372 kJ/mol-atom | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 3; `ORC-X5EZP64D7F.11e208` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.399 kJ/mol-atom | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 10; `ORC-4F6STIFPU6.27f3f8` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | hcp; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 9; `ORC-KMOOFILEJE.046d96` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.174 kJ/mol-atom | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 13; `ORC-KMSY3FJMID.70663a` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.525 kJ/mol-atom | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 11; `ORC-LKZXHWNTG4.08f1c7` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 2.489 kJ/mol-atom | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 12; `ORC-NTTYHHRLNN.a95f2c` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0.852 kJ/mol-atom | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 15; `ORC-XGNOU7GYQW.ba5329` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 0 kJ/mol-atom | 0 | hcp; _alloy: Mg 1_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 16; `ORC-ZMQUVOP4CS.4d8195` |  |
+| Enthalpy of mixing; _printed: Enthalpies of mixing_ | 1.959 kJ/mol-atom | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 14; `ORC-ZNUHXRNJOP.4f4371` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.6 unknown | 723.35 | Al8Mg5; _alloy: Mg 0.384615_ | model | [2] Zuo 1993 | Table 4, p. 12, row 2; `ORC-2QRTXQ3EZI.e03e3d` |  |
+| Entropy of mixing; _printed: ΔSm_ | 16.2 unknown | 723.35 | Al8Mg5; _alloy: Mg 0.384615_ | model | [2] Zuo 1993 | Table 4, p. 12, row 3; `ORC-EDMFZBQ3OL.fdff9e` |  |
+| Entropy of mixing; _printed: ΔSm_ | 12 unknown | 723.35 | Al8Mg5; _alloy: Mg 0.384615_ | model | [2] Zuo 1993 | Table 4, p. 12, row 1; `ORC-VZH7VRUDNF.dad70d` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.7 unknown | 723.75 | Al0.56Mg0.44; _alloy: Mg 0.44_ | model | [2] Zuo 1993 | Table 4, p. 12, row 4; `ORC-3KXRPS5LPH.7c7203` |  |
+| Entropy of mixing; _printed: ΔSm_ | 16.2 unknown | 723.75 | Al0.56Mg0.44; _alloy: Mg 0.44_ | model | [2] Zuo 1993 | Table 4, p. 12, row 6; `ORC-AYW76S27G6.35041d` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.5 unknown | 723.75 | Al0.56Mg0.44; _alloy: Mg 0.44_ | model | [2] Zuo 1993 | Table 4, p. 12, row 5; `ORC-JT25AVW4BC.c51672` |  |
+| Entropy of mixing; _printed: ΔSm_ | 16.2 unknown | 726.75 | Al0.525Mg0.475; _alloy: Mg 0.475_ | model | [2] Zuo 1993 | Table 4, p. 12, row 9; `ORC-2LYZW4SENG.790298` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.4 unknown | 726.75 | Al0.525Mg0.475; _alloy: Mg 0.475_ | model | [2] Zuo 1993 | Table 4, p. 12, row 8; `ORC-M4MSOPDFVG.1d34ea` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.6 unknown | 726.75 | Al0.525Mg0.475; _alloy: Mg 0.475_ | model | [2] Zuo 1993 | Table 4, p. 12, row 7; `ORC-N5SV3HNL25.cdbb09` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.4 unknown | 736.05 | Al12Mg17; _alloy: Mg 0.586207_ | model | [2] Zuo 1993 | Table 4, p. 12, row 10; `ORC-6C36RNM7XL.be0328` |  |
+| Entropy of mixing; _printed: ΔSm_ | 10.1 unknown | 736.05 | Al12Mg17; _alloy: Mg 0.586207_ | model | [2] Zuo 1993 | Table 4, p. 12, row 11; `ORC-HKWS26X5HT.fc97c5` |  |
+| Entropy of mixing; _printed: ΔSm_ | 16 unknown | 736.05 | Al12Mg17; _alloy: Mg 0.586207_ | model | [2] Zuo 1993 | Table 4, p. 12, row 12; `ORC-HUKTI3JDGG.5252e1` |  |
 
 ### Crystal structure (69)
 
@@ -279,75 +279,75 @@ Table: Crystal structure, Al–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 5.448 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.067631` |  |
-| Lattice a; _printed: a_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.57186b` |  |
-| Lattice a; _printed: a_ | 5.45 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.8219fe` |  |
-| Lattice a; _printed: a_ | 4.376 Å | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 7; `ORC-AQRLI7X5RV` |  |
-| Lattice a; _printed: a_ | 4.382 Å | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 6; `ORC-BWY4YFEJR2` |  |
-| Lattice a; _printed: a_ | 4.264 Å | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 4; `ORC-DZL3WNCRPI` |  |
-| Lattice a; _printed: a_ | 4.27 Å | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 5; `ORC-HVIL2PKZVT` |  |
-| Lattice a; _printed: a_ | 4.041 Å | 0 | fcc; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 1; `ORC-J7DH3CNZD3` |  |
-| Lattice a; _printed: a_ | 4.154 Å | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 2; `ORC-P4VQXNXPSO` |  |
-| Lattice a; _printed: a_ | 4.136 Å | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 3; `ORC-TDIOXNNPM4` |  |
-| Lattice a; _printed: a_ | 3.07 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 15; `ORC-AFDLCTD3KH.0b912d` |  |
-| Lattice a; _printed: a_ | 3.018 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 12; `ORC-G37MRBWKD7.46e704` |  |
-| Lattice a; _printed: a_ | 3.103 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 14; `ORC-HL2CDQX5WV.d659f0` |  |
-| Lattice a; _printed: a_ | 2.844 Å | 0 | hcp; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 9; `ORC-KVENEBIB35.0b3c6b` |  |
-| Lattice a; _printed: a_ | 2.926 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 11; `ORC-M7UIN6V342.8e0d57` |  |
-| Lattice a; _printed: a_ | 2.993 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 13; `ORC-PRKSE4IRE2.a0c187` |  |
-| Lattice a; _printed: a_ | 2.938 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 10; `ORC-R5TIAYWQ3U.509962` |  |
-| Lattice a; _printed: a_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.c293fb` |  |
-| Lattice a; _printed: a_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.d2a381` |  |
-| Lattice a; _printed: a_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.bb9354` |  |
-| Lattice a; _printed: a_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.d5cf0b` |  |
-| Lattice a; _printed: a_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.483993` |  |
-| Lattice a; _printed: a_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.5c7314` |  |
-| Lattice a; _printed: a_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.766d3b` |  |
-| Lattice a; _printed: a_ | 12.718 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.6ab2ed` |  |
+| Lattice a; _printed: a_ | 5.448 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.867602` |  |
+| Lattice a; _printed: a_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.deaec6` |  |
+| Lattice a; _printed: a_ | 5.45 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.c08636` |  |
+| Lattice a; _printed: a_ | 4.376 Å | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 7; `ORC-AQRLI7X5RV.ea6efd` |  |
+| Lattice a; _printed: a_ | 4.382 Å | 0 | fcc; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 6; `ORC-BWY4YFEJR2.02d819` |  |
+| Lattice a; _printed: a_ | 4.264 Å | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 4; `ORC-DZL3WNCRPI.d5d1ff` |  |
+| Lattice a; _printed: a_ | 4.27 Å | 0 | fcc; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 5; `ORC-HVIL2PKZVT.7037b0` |  |
+| Lattice a; _printed: a_ | 4.041 Å | 0 | fcc; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 1; `ORC-J7DH3CNZD3.05a66c` |  |
+| Lattice a; _printed: a_ | 4.154 Å | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 2; `ORC-P4VQXNXPSO.99e585` |  |
+| Lattice a; _printed: a_ | 4.136 Å | 0 | fcc; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 3; `ORC-TDIOXNNPM4.571608` |  |
+| Lattice a; _printed: a_ | 3.07 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 15; `ORC-AFDLCTD3KH.247f4a` |  |
+| Lattice a; _printed: a_ | 3.018 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 12; `ORC-G37MRBWKD7.22b7d7` |  |
+| Lattice a; _printed: a_ | 3.103 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 14; `ORC-HL2CDQX5WV.4388e6` |  |
+| Lattice a; _printed: a_ | 2.844 Å | 0 | hcp; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 9; `ORC-KVENEBIB35.ecb188` |  |
+| Lattice a; _printed: a_ | 2.926 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 11; `ORC-M7UIN6V342.52b639` |  |
+| Lattice a; _printed: a_ | 2.993 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 13; `ORC-PRKSE4IRE2.8f2507` |  |
+| Lattice a; _printed: a_ | 2.938 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 10; `ORC-R5TIAYWQ3U.9694c8` |  |
+| Lattice a; _printed: a_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.928a3d` |  |
+| Lattice a; _printed: a_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.3a014d` |  |
+| Lattice a; _printed: a_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.a270c2` |  |
+| Lattice a; _printed: a_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.cadec9` |  |
+| Lattice a; _printed: a_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.62b557` |  |
+| Lattice a; _printed: a_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.716bac` |  |
+| Lattice a; _printed: a_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.4dd046` |  |
+| Lattice a; _printed: a_ | 12.718 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.97ff45` |  |
 | Lattice a | 12.8254 Å | 330 | ε, Mg30Al23; _alloy: Mg 0.566038_ | model | [4] Wang 2011; _cites SGTE 2002_ | Table 1, p. 3, row 9; `ORC-LJXJPPFLSL.7077e1` |  |
 | Lattice a | 28.16 Å | 725.15 (\<) | β, Al3Mg2; _alloy: Mg 0.4_ | model | [4] Wang 2011; _cites SGTE 2002_ | Table 1, p. 3, row 7; `ORC-3KZKRQGBJG` |  |
 | Lattice a | 10.5438 Å | 731.15 (\<) | γ, Mg17Al12; _alloy: Mg 0.586207_ | model | [4] Wang 2011; _cites SGTE 2002_ | Table 1, p. 3, row 8; `ORC-ZH6RT56GFM` |  |
-| Lattice b; _printed: b_ | 5.448 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.9b3e5f` |  |
-| Lattice b; _printed: b_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.e99dc4` |  |
-| Lattice b; _printed: b_ | 5.45 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.88e0f7` |  |
-| Lattice b; _printed: b_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.8a14a6` |  |
-| Lattice b; _printed: b_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.77ea12` |  |
-| Lattice b; _printed: b_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.93938d` |  |
-| Lattice b; _printed: b_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.3a4817` |  |
-| Lattice b; _printed: b_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.6e9ff8` |  |
-| Lattice b; _printed: b_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.1a05fd` |  |
-| Lattice b; _printed: b_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.b272d5` |  |
-| Lattice b; _printed: b_ | 12.718 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.579a15` |  |
-| Lattice c; _printed: c_ | 8.742 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.532170` |  |
-| Lattice c; _printed: c_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.8ce587` |  |
-| Lattice c; _printed: c_ | 17.514 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.1a5e48` |  |
-| Lattice c; _printed: c_ | 5.081 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 15; `ORC-AFDLCTD3KH.7aec51` |  |
-| Lattice c; _printed: c_ | 4.92 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 12; `ORC-G37MRBWKD7.546391` |  |
-| Lattice c; _printed: c_ | 5.043 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 14; `ORC-HL2CDQX5WV.0ca8b3` |  |
-| Lattice c; _printed: c_ | 4.732 Å | 0 | hcp; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 9; `ORC-KVENEBIB35.4aecba` |  |
-| Lattice c; _printed: c_ | 4.831 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 11; `ORC-M7UIN6V342.b24ef0` |  |
-| Lattice c; _printed: c_ | 4.952 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 13; `ORC-PRKSE4IRE2.15eb1e` |  |
-| Lattice c; _printed: c_ | 4.803 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 10; `ORC-R5TIAYWQ3U.95c1bd` |  |
-| Lattice c; _printed: c_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.18553a` |  |
-| Lattice c; _printed: c_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.b808c4` |  |
-| Lattice c; _printed: c_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.6edb47` |  |
-| Lattice c; _printed: c_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.d8b97a` |  |
-| Lattice c; _printed: c_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.258c09` |  |
-| Lattice c; _printed: c_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.ca7c8e` |  |
-| Lattice c; _printed: c_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.06883d` |  |
-| Lattice c; _printed: c_ | 21.848 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.4eb33a` |  |
+| Lattice b; _printed: b_ | 5.448 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.eea9ad` |  |
+| Lattice b; _printed: b_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.cc95a6` |  |
+| Lattice b; _printed: b_ | 5.45 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.390c71` |  |
+| Lattice b; _printed: b_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.de4cc1` |  |
+| Lattice b; _printed: b_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.c6d236` |  |
+| Lattice b; _printed: b_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.0fcd1b` |  |
+| Lattice b; _printed: b_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.c252d3` |  |
+| Lattice b; _printed: b_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.dcc50e` |  |
+| Lattice b; _printed: b_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.b73213` |  |
+| Lattice b; _printed: b_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.e68aec` |  |
+| Lattice b; _printed: b_ | 12.718 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.da9c90` |  |
+| Lattice c; _printed: c_ | 8.742 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.220416` |  |
+| Lattice c; _printed: c_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.34d89f` |  |
+| Lattice c; _printed: c_ | 17.514 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.95afab` |  |
+| Lattice c; _printed: c_ | 5.081 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 15; `ORC-AFDLCTD3KH.f46cd4` |  |
+| Lattice c; _printed: c_ | 4.92 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 12; `ORC-G37MRBWKD7.cb23f0` |  |
+| Lattice c; _printed: c_ | 5.043 Å | 0 | hcp; _alloy: Al 0.25, Mg 0.75_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 14; `ORC-HL2CDQX5WV.bab0ff` |  |
+| Lattice c; _printed: c_ | 4.732 Å | 0 | hcp; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 9; `ORC-KVENEBIB35.47926a` |  |
+| Lattice c; _printed: c_ | 4.831 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 11; `ORC-M7UIN6V342.ff6b71` |  |
+| Lattice c; _printed: c_ | 4.952 Å | 0 | hcp; _alloy: Al 0.5, Mg 0.5_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 13; `ORC-PRKSE4IRE2.96a820` |  |
+| Lattice c; _printed: c_ | 4.803 Å | 0 | hcp; _alloy: Al 0.75, Mg 0.25_ | DFT | [3] Zhong 2005 | Table 1, p. 3, row 10; `ORC-R5TIAYWQ3U.ae0136` |  |
+| Lattice c; _printed: c_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.e124b9` |  |
+| Lattice c; _printed: c_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.e0d4f7` |  |
+| Lattice c; _printed: c_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.3d04e1` |  |
+| Lattice c; _printed: c_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.8d21e4` |  |
+| Lattice c; _printed: c_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.bf1ebf` |  |
+| Lattice c; _printed: c_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.cad22d` |  |
+| Lattice c; _printed: c_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.364397` |  |
+| Lattice c; _printed: c_ | 21.848 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.d50335` |  |
 | Lattice c | 21.7478 Å | 330 | ε, Mg30Al23; _alloy: Mg 0.566038_ | model | [4] Wang 2011; _cites SGTE 2002_ | Table 1, p. 3, row 9; `ORC-LJXJPPFLSL.3b6126` |  |
-| lattice unspecified axis; _printed: a = b_ | 5.448 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.0521a3` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.43ebff` |  |
-| lattice unspecified axis; _printed: a = b_ | 5.45 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.c0ec5e` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.1a42e2` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.920bd6` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.3ab887` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.533650` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.8b52d5` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.fcc589` |  |
-| lattice unspecified axis; _printed: a = b = c_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.76e960` |  |
-| lattice unspecified axis; _printed: a = b_ | 12.718 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.df7a9e` |  |
+| lattice unspecified axis; _printed: a = b_ | 5.448 Å | 0 | Al2Mg-C14; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 3; `ORC-DLQ5DW5XH6.702b44` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 7.667 Å | 0 | Al2Mg-C15; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 2; `ORC-2CNSECKY5K.ba0f56` |  |
+| lattice unspecified axis; _printed: a = b_ | 5.45 Å | 0 | Al2Mg-C36; _alloy: Mg 0.333333_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 4; `ORC-MUMQS4AXJI.015953` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 9.953 Å | 0 | γ-Al5Al12Al12; _alloy: Mg 0_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 12; `ORC-WWZTVLDDK6.c66962` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 10.424 Å | 0 | γ-Al5Al12Mg12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 14; `ORC-E25URREPGQ.774cee` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 10.419 Å | 0 | γ-Al5Mg12Al12; _alloy: Mg 0.413793_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 11; `ORC-WBSHIM25DO.ed435a` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 10.903 Å | 0 | γ-Al5Mg12Mg12; _alloy: Mg 0.827586_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 13; `ORC-2IEA5G5YZT.985cb6` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 10.102 Å | 0 | γ-Mg5Al12Al12; _alloy: Mg 0.172414_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 8; `ORC-I5PXAEF6DJ.61b473` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 10.584 Å | 0 | γ-Mg5Al12Mg12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 10; `ORC-OQKEGXCFOQ.f0f9c0` |  |
+| lattice unspecified axis; _printed: a = b = c_ | 10.514 Å | 0 | γ-Mg5Mg12Al12; _alloy: Mg 0.586207_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 7; `ORC-VFK7UM4UIX.eeee4a` |  |
+| lattice unspecified axis; _printed: a = b_ | 12.718 Å | 0 | ε-Al30Mg23; _alloy: Mg 0.433962_ | DFT | [3] Zhong 2005 | Table 3, p. 4, row 6; `ORC-HF55GV46B6.3c40d4` |  |
 
 ## Sources
 
@@ -360,10 +360,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -373,42 +373,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

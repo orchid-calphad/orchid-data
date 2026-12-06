@@ -1,10 +1,10 @@
 # Al–Nb–Ti system
 
-> Al–Nb–Ti system: 285 accepted literature values (phase transition 217, phase equilibrium 40, invariant reaction 28) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Al–Nb–Ti system: 289 accepted literature values (phase transition 221, phase equilibrium 40, invariant reaction 28) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AL-NB-TI.html · Markdown: https://data.orchid-project.org/systems/AL-NB-TI.md
 
-285 accepted literature values from 1 paper(s) (experimental 175, model 96, unspecified 14); 0 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+289 accepted literature values from 1 paper(s) (experimental 178, model 97, unspecified 14); 0 calculated phase diagram(s). 3 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AL-NB-TI.json) · [CSV](https://data.orchid-project.org/systems/AL-NB-TI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-NB-TI) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-NB-TI.html) · [Markdown](https://data.orchid-project.org/systems/AL-NB-TI.md)
 
@@ -12,8 +12,8 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 175 |
-| model | 96 |
+| experimental | 178 |
+| model | 97 |
 | unspecified | 14 |
 
 Table: Accepted values by property group
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 28 |
-| phase transition | 217 |
+| phase transition | 221 |
 | phase equilibrium | 40 |
 
 ## Invariant reactions (literature)
@@ -61,7 +61,7 @@ Table: Invariant reactions reported in the literature for the Al–Nb–Ti syste
 
 ## Other properties
 
-### Phase transition (217)
+### Phase transition (221)
 
 Table: Phase transition, Al–Nb–Ti system
 
@@ -70,6 +70,7 @@ Table: Phase transition, Al–Nb–Ti system
 | Phase transition | 928 K | 928 | (αAl)+ε↔L+ε; _alloy: Al 0.949, Nb 0.051, Ti 0_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 2; `ORC-IR7MTH6IHB` |  |
 | Phase transition | 930 K | 930 | (αAl)+ε↔L+ε; _alloy: Al 0.949, Nb 0.051, Ti 0_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 1; `ORC-OTPPCT7OHD` |  |
 | Phase transition | 934.6 K | 934.6 | (αAl)+ε↔L+ε; _alloy: Al 0.949, Nb 0.051, Ti 0_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 3; `ORC-MNO2J6ATYO` |  |
+| Phase transition | 1023 K | 1023 | α2+γ+τ↔α2+γ; _alloy: Al 0.37, Nb 0.126, Ti 0.504_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 139; `ORC-MM4BTTUEOP.a94f19` |  |
 | Phase transition | 1084 K | 1084 | α2+γ+τ↔α2+γ; _alloy: Al 0.37, Nb 0.126, Ti 0.504_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 140; `ORC-A2HIWYTBI7` |  |
 | Phase transition | 1093 K | 1093 | α2+γ+τ↔α2+γ; _alloy: Al 0.37, Nb 0.126, Ti 0.504_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 138; `ORC-WZS5MGIVVQ` |  |
 | Phase transition | 1119 K | 1119 | α2+O2↔α2+β0+O2; _alloy: Nb 0.106, Ti 0.673_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 113; `ORC-4UHV6ZYMS7` |  |
@@ -183,6 +184,8 @@ Table: Phase transition, Al–Nb–Ti system
 | Phase transition | 1770 K | 1770 | α+L↔L; _alloy: Al 0.541, Nb 0.076, Ti 0.383_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 111; `ORC-EUHDGE6B6D` |  |
 | Phase transition | 1770 K | 1770 | α+β+L↔β+L; _alloy: Nb 0.041, Ti 0.488_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 274; `ORC-EUCKHMD5MJ` |  |
 | Phase transition | 1770 K | 1770 | β↔β+L; _alloy: Al 0.442, Nb 0, Ti 0.558_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 175; `ORC-CLYTJMOZ7N` |  |
+| Phase transition | 1771 K | 1771 | α+L↔L; _alloy: Al 0.541, Nb 0.076, Ti 0.383_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 109; `ORC-D5SSCLQRHX.a36c11` |  |
+| Phase transition | 1773 K | 1773 | incipient melting; _alloy: Al 0.458, Nb 0.081, Ti 0.461_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 63; `ORC-IYLGPHINFQ.e035de` |  |
 | Phase transition | 1774 K | 1774 | α↔α+L; _alloy: Al 0.496, Nb 0.073, Ti 0.431_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 95; `ORC-AQB6WMPUWA` |  |
 | Phase transition | 1775 K | 1775 | α+β+L↔β+L; _alloy: Al 0.478, Nb 0.077, Ti 0.445_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 82; `ORC-D2FO7STMDG` |  |
 | Phase transition | 1778 K | 1778 | α+β↔α+β+L; _alloy: Nb 0.041, Ti 0.488_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 270; `ORC-PBGLF6FRJ2` |  |
@@ -240,6 +243,7 @@ Table: Phase transition, Al–Nb–Ti system
 | Phase transition | 1882 K | 1882 | ε↔L+ε; _alloy: Al 0.745, Nb 0.255, Ti 0_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 22; `ORC-5KTMVE6CJX` |  |
 | Phase transition | 1893 K | 1893 | L+ε↔L; _alloy: Al 0.544, Nb 0.456, Ti 0_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 40; `ORC-MPQOZUQI7T` |  |
 | Phase transition | 1899 K | 1899 | ε↔L+ε; _alloy: Al 0.749, Nb 0.251, Ti 0_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 9; `ORC-6LLT65LMEF` |  |
+| Phase transition | 1904 K | 1904 | ε↔L+ε; _alloy: Al 0.745, Nb 0.255, Ti 0_ | model | [1] Witusiewicz 2009 | Table 3, p. 8, row 23; `ORC-SWBBBB3ADA.56cf55` |  |
 | Phase transition | 1908 K | 1908 | β↔β+L; _alloy: Al 0.37, Nb 0.126, Ti 0.504_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 152; `ORC-OOLKLLTA7X` |  |
 | Phase transition | 1910 K | 1910 | L+ε↔L; _alloy: Al 0.747, Nb 0.253, Ti 0_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 19; `ORC-S442OFJCZM` |  |
 | Phase transition | 1911 K | 1911 | L+ε↔L; _alloy: Al 0.544, Nb 0.456, Ti 0_ | experimental | [1] Witusiewicz 2009 | Table 3, p. 8, row 39; `ORC-WIT6PN3FSV` |  |
@@ -340,8 +344,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -351,22 +355,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

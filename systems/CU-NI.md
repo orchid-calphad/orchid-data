@@ -1,10 +1,10 @@
 # Cu–Ni system
 
-> Cu–Ni system: 31 accepted literature values (activity / EMF / Gibbs energy 28, mixing / partial 3) and 4 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Cu–Ni system: 4 accepted literature values (mixing / partial 3, activity / EMF / Gibbs energy 1) and 4 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CU-NI.html · Markdown: https://data.orchid-project.org/systems/CU-NI.md
 
-31 accepted literature values from 2 paper(s) (experimental 31); 4 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+4 accepted literature values from 2 paper(s) (experimental 4); 4 calculated phase diagram(s). 34 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CU-NI.json) · [CSV](https://data.orchid-project.org/systems/CU-NI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CU-NI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CU-NI/CuNi-07Tur.json) · [phases (4)](https://data.orchid-project.org/phases/pages/CU-NI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CU-NI.html) · [Markdown](https://data.orchid-project.org/systems/CU-NI.md)
 
@@ -12,14 +12,14 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 31 |
+| experimental | 4 |
 
 Table: Accepted values by property group
 
 | Property group | Values |
 |---|---:|
 | mixing / partial | 3 |
-| activity / EMF / Gibbs energy | 28 |
+| activity / EMF / Gibbs energy | 1 |
 
 ## Calculated phase diagrams
 
@@ -48,39 +48,12 @@ Table: Mixing / partial, Cu–Ni system
 | Enthalpy of mixing; _printed: ~Hmax_ | 8 kJ/mol (basis unstated) | 1773 |  | experimental | [1] Srikanth 1989; _cites EL'KHASAN 1966_ | p. 7; `ORC-XQUQ7SAMDG` | “El'Khasan et ai.39 report high exothermic values for the enthalpy of mixing (~Hmax= 8 kJ mol-1) at 1773 K and their results are not compatible with other calorimetric studies.” |
 | Partial enthalpy; _printed: ∞ ΔH Co_ | 42 kJ/mol (basis unstated) ± 2.4 | 1385 |  | experimental | [2] Turchanin 2007; _cites ref. 19_ | p. 2; `ORC-74OQIYYQLF` | “The above results are in agreement with \[19\], which established the first enthalpy of cobalt mixing ∞ ΔH Co = 42.0 ± 2.4 kJ/mole at 1385 K using a high-temperature Tian-Calvet calorimeter.” |
 
-### Activity / EMF / Gibbs energy (28)
+### Activity / EMF / Gibbs energy (1)
 
 Table: Activity / EMF / Gibbs energy, Cu–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Cu; _printed: aCu_ | 0.5141 1 | 1000 | UNKNOWN; _alloy: Cu 0.2, Ni 0.8_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 8; `ORC-5MEPERYJCL.8faa72` |  |
-| Activity Cu; _printed: aCu_ | 0.7926 1 | 1000 | UNKNOWN; _alloy: Cu 0.7, Ni 0.3_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 3; `ORC-5XYQJEMZ2N.0bc5e1` |  |
-| Activity Cu; _printed: aCu_ | 0.8463 1 | 1000 | UNKNOWN; _alloy: Cu 0.8, Ni 0.2_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 2; `ORC-7Q5B7KK6BM.b409e7` |  |
-| Activity Cu; _printed: aCu_ | 0.9128 1 | 1000 | UNKNOWN; _alloy: Cu 0.9, Ni 0.1_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 1; `ORC-C3DI5KDVRN.aae52a` |  |
-| Activity Cu; _printed: aCu_ | 0.5873 1 | 1000 | UNKNOWN; _alloy: Cu 0.3, Ni 0.7_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 7; `ORC-M3GPQTXI67.3fbee9` |  |
-| Activity Cu; _printed: aCu_ | 0.6391 1 | 1000 | UNKNOWN; _alloy: Cu 0.4, Ni 0.6_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 6; `ORC-NLCSWJRWJL.d62675` |  |
-| Activity Cu; _printed: aCu_ | 0.3649 1 | 1000 | UNKNOWN; _alloy: Cu 0.1, Ni 0.9_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 9; `ORC-OVBISCQRR3.0d531c` |  |
-| Activity Cu; _printed: aCu_ | 0.6856 1 | 1000 | UNKNOWN; _alloy: Cu 0.5, Ni 0.5_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 5; `ORC-SXW2H2R4L3.e76519` |  |
-| Activity Cu; _printed: aCu_ | 0.7376 1 | 1000 | UNKNOWN; _alloy: Cu 0.6, Ni 0.4_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 4; `ORC-ZR6JQH755A.9414f6` |  |
-| Activity Ni; _printed: aNi_ | 0.8686 1 | 1000 | UNKNOWN; _alloy: Cu 0.2, Ni 0.8_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 8; `ORC-5MEPERYJCL.657690` |  |
-| Activity Ni; _printed: aNi_ | 0.5985 1 | 1000 | UNKNOWN; _alloy: Cu 0.7, Ni 0.3_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 3; `ORC-5XYQJEMZ2N.4317bb` |  |
-| Activity Ni; _printed: aNi_ | 0.4894 1 | 1000 | UNKNOWN; _alloy: Cu 0.8, Ni 0.2_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 2; `ORC-7Q5B7KK6BM.68ac20` |  |
-| Activity Ni; _printed: aNi_ | 0.3103 1 | 1000 | UNKNOWN; _alloy: Cu 0.9, Ni 0.1_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 1; `ORC-C3DI5KDVRN.f5319d` |  |
-| Activity Ni; _printed: aNi_ | 0.8322 1 | 1000 | UNKNOWN; _alloy: Cu 0.3, Ni 0.7_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 7; `ORC-M3GPQTXI67.ae8b5d` |  |
-| Activity Ni; _printed: aNi_ | 0.7953 1 | 1000 | UNKNOWN; _alloy: Cu 0.4, Ni 0.6_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 6; `ORC-NLCSWJRWJL.fc62d0` |  |
-| Activity Ni; _printed: aNi_ | 0.9185 1 | 1000 | UNKNOWN; _alloy: Cu 0.1, Ni 0.9_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 9; `ORC-OVBISCQRR3.2d4099` |  |
-| Activity Ni; _printed: aNi_ | 0.7506 1 | 1000 | UNKNOWN; _alloy: Cu 0.5, Ni 0.5_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 5; `ORC-SXW2H2R4L3.a951e6` |  |
-| Activity Ni; _printed: aNi_ | 0.6856 1 | 1000 | UNKNOWN; _alloy: Cu 0.6, Ni 0.4_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 4; `ORC-ZR6JQH755A.03d344` |  |
-| EMF; _printed: E_ | 6.1 mV | 1000 | UNKNOWN; _alloy: Cu 0.2, Ni 0.8_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 8; `ORC-5MEPERYJCL.337fc2` |  |
-| EMF; _printed: E_ | 22.1 mV | 1000 | UNKNOWN; _alloy: Cu 0.7, Ni 0.3_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 3; `ORC-5XYQJEMZ2N.07f833` |  |
-| EMF; _printed: E_ | 30.8 mV | 1000 | UNKNOWN; _alloy: Cu 0.8, Ni 0.2_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 2; `ORC-7Q5B7KK6BM.ff0a8e` |  |
-| EMF; _printed: E_ | 50.5 mV | 1000 | UNKNOWN; _alloy: Cu 0.9, Ni 0.1_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 1; `ORC-C3DI5KDVRN.d13afb` |  |
-| EMF; _printed: E_ | 7.9 mV | 1000 | UNKNOWN; _alloy: Cu 0.3, Ni 0.7_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 7; `ORC-M3GPQTXI67.f0fd88` |  |
-| EMF; _printed: E_ | 9.9 mV | 1000 | UNKNOWN; _alloy: Cu 0.4, Ni 0.6_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 6; `ORC-NLCSWJRWJL.0619bb` |  |
-| EMF; _printed: E_ | 3.7 mV | 1000 | UNKNOWN; _alloy: Cu 0.1, Ni 0.9_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 9; `ORC-OVBISCQRR3.5a6146` |  |
-| EMF; _printed: E_ | 12.4 mV | 1000 | UNKNOWN; _alloy: Cu 0.5, Ni 0.5_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 5; `ORC-SXW2H2R4L3.0c666f` |  |
-| EMF; _printed: E_ | 16.3 mV | 1000 | UNKNOWN; _alloy: Cu 0.6, Ni 0.4_ | experimental | [1] Srikanth 1989 | Table 1, p. 4, row 4; `ORC-ZR6JQH755A.c9f27e` |  |
 | Gibbs energy; _printed: ΔfG°(CuI) - ΔfG°(0.5NiI2)_ | 39 kJ mol-1 | 1000 |  | experimental | [1] Srikanth 1989; _cites KUBASCHEWSKI 1979_ | p. 6; `ORC-UNMFYHKB64` | “Since the standard Gibbs' energies of formation of CuI and 0'5NiI2 differ by only 39 kJ mol-1 (Ref. 30) at 1000 K, it is possible that their measurements may be affected by the displacement reaction Ni(alloy) + 2Cu + ~ Nj2+ + 2Cu(alloy)” |
 
 ## Sources
@@ -92,10 +65,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -105,42 +78,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

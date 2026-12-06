@@ -15,10 +15,10 @@ Table: Phases of the Co–Ti system (9)
 | [BCC_A2](#phase-co-ti-bcc-a2); _phase:co-ti:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 1050–1920 K, x(Ti) 0.89–0.96 | 31 | 12 |
 | [B2_BCC](#phase-co-ti-bcc-b2); _phase:co-ti:bcc-b2_ | CsCl · B2 · cP2 · Pm-3m (221) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–2499.95 K, x(Ti) 0.41482–1 | 50 | 6 |
 | [C15_LAVES](#phase-co-ti-c15-laves); _phase:co-ti:c15-laves_ | Cu2Mg · C15 · cF24 · Fd-3m (227) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–1524.39 K, x(Ti) 0.31983–0.34062 | 33 | 6 |
-| [C36_LAVES](#phase-co-ti-c36-laves); _phase:co-ti:c36-laves_ | MgNi2 · C36 · hP24 · P6_3/mmc (194) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–1550 K, x(Ti) 0.28715–0.3333 | 36 | 6 |
+| [C36_LAVES](#phase-co-ti-c36-laves); _phase:co-ti:c36-laves_ | MgNi2 · C36 · hP24 · P6_3/mmc (194) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–1550 K, x(Ti) 0.28509–0.3333 | 36 | 6 |
 | [COTI2](#phase-co-ti-coti2); _phase:co-ti:coti2_ | NiTi2 · cF96 · Fd-3m (227) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 6 of 6 calculated diagram(s): 300–1340 K, x(Ti) 0.66667–0.66667 | 49 | 6 |
-| [FCC_A1](#phase-co-ti-fcc-a1); _phase:co-ti:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 593.41–1885.95 K, x(Ti) 0–0.15423 | 37 | 12 |
-| [L12_FCC](#phase-co-ti-fcc-l12); _phase:co-ti:fcc-l12_ | AuCu3 · L1_2 · cP4 · Pm-3m (221) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–1885.95 K, x(Ti) 0–0.25 | 55 | 6 |
+| [FCC_A1](#phase-co-ti-fcc-a1); _phase:co-ti:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 584.3–1895.95 K, x(Ti) 0–0.15423 | 37 | 12 |
+| [L12_FCC](#phase-co-ti-fcc-l12); _phase:co-ti:fcc-l12_ | AuCu3 · L1_2 · cP4 · Pm-3m (221) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–1883.45 K, x(Ti) 0–0.25 | 55 | 6 |
 | [HCP_A3](#phase-co-ti-hcp-a3); _phase:co-ti:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | stable in 6 of 6 calculated diagram(s): 300–1163.96 K, x(Ti) 0–1 | 18 | 6 |
 | [LIQUID](#phase-co-ti-liquid); _phase:co-ti:liquid_ | liquid | liquid | stable in 6 of 6 calculated diagram(s): 1282.88–2500 K, x(Ti) 0–1 | 139 | 6 |
 
@@ -37,84 +37,84 @@ _tdb: _tdb:CoTi-00Cac.tdb:A2_BCC, tdb:CoTi-00Cac.tdb:BCC_A2, tdb:CoTi-01Dav-LB.t
 
 ### TDB models of BCC_A2 (12): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): A2_BCC, type code %B, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): A2_BCC, type code %B, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 45: PHASE A2_BCC %B 2 1 3 !
 46: CONST A2_BCC : CO TI VA : VA : !
 ~~~~
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): BCC_A2, type code %B, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): BCC_A2, type code %B, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
 41: CONST BCC_A2 : CO TI% : VA : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): A2_BCC, type code %B, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): A2_BCC, type code %B, sha256 `b8589e70960bb053…`
 
 ~~~~text
 46: PHASE A2_BCC %B 2 1 3 !
 47: CONST A2_BCC : CO TI VA : VA : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): BCC_A2, type code %B, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): BCC_A2, type code %B, sha256 `b8589e70960bb053…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
 42: CONST BCC_A2 : CO TI% : VA : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): A2_BCC, type code %B, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): A2_BCC, type code %B, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 46: PHASE A2_BCC %B 2 1 3 !
 47: CONST A2_BCC : CO TI VA : VA : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): BCC_A2, type code %B, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): BCC_A2, type code %B, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
 42: CONST BCC_A2 : CO TI% : VA : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): A2_BCC, type code %B, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): A2_BCC, type code %B, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 47: PHASE A2_BCC %B 2 1 3 !
 48: CONST A2_BCC : CO TI VA : VA : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): BCC_A2, type code %B, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): BCC_A2, type code %B, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : CO TI% : VA : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): A2_BCC, type code %B, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): A2_BCC, type code %B, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 48: PHASE A2_BCC %B 2 1 3 !
 49: CONST A2_BCC : CO TI VA : VA : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): BCC_A2, type code %B, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): BCC_A2, type code %B, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 43: PHASE BCC_A2 %B 2 1 3 !
 44: CONST BCC_A2 : CO TI% : VA : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): A2_BCC, type code %B, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): A2_BCC, type code %B, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 62: PHASE A2_BCC %B 2 1 3 !
 63: CONST A2_BCC : CO TI VA : VA : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): BCC_A2, type code %B, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): BCC_A2, type code %B, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 57: PHASE BCC_A2 %B 2 1 3 !
@@ -165,42 +165,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:B2_BCC, tdb:CoTi-01Dav-LB.tdb:B2_BCC, tdb:CoTi-18Zho.t
 
 ### TDB models of B2_BCC (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): B2_BCC, type code %BO, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): B2_BCC, type code %BO, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 50: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 51: CONST B2_BCC : CO% TI VA : CO TI% VA : VA : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): B2_BCC, type code %BO, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): B2_BCC, type code %BO, sha256 `b8589e70960bb053…`
 
 ~~~~text
 51: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 52: CONST B2_BCC : CO% TI VA : CO TI% VA : VA : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): B2_BCC, type code %BO, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): B2_BCC, type code %BO, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 51: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 52: CONST B2_BCC : CO% TI VA : CO TI% VA : VA : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): B2_BCC, type code %BO, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): B2_BCC, type code %BO, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 52: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 53: CONST B2_BCC : CO% TI VA : CO TI% VA : VA : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): B2_BCC, type code %BO, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): B2_BCC, type code %BO, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 53: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 54: CONST B2_BCC : CO% TI VA : CO TI% VA : VA : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): B2_BCC, type code %BO, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): B2_BCC, type code %BO, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 67: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -247,42 +247,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:C15_LAVES, tdb:CoTi-01Dav-LB.tdb:C15_LAVES, tdb:CoTi-1
 
 ### TDB models of C15_LAVES (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): C15_LAVES, type code %, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): C15_LAVES, type code %, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 65: PHASE C15_LAVES % 2 2 1 !
 66: CONST C15_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): C15_LAVES, type code %, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): C15_LAVES, type code %, sha256 `b8589e70960bb053…`
 
 ~~~~text
 66: PHASE C15_LAVES % 2 2 1 !
 67: CONST C15_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): C15_LAVES, type code %, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): C15_LAVES, type code %, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 66: PHASE C15_LAVES % 2 2 1 !
 67: CONST C15_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): C15_LAVES, type code %, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): C15_LAVES, type code %, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 67: PHASE C15_LAVES % 2 2 1 !
 68: CONST C15_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): C15_LAVES, type code %, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): C15_LAVES, type code %, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 68: PHASE C15_LAVES % 2 2 1 !
 69: CONST C15_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): C15_LAVES, type code %, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): C15_LAVES, type code %, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 82: PHASE C15_LAVES % 2 2 1 !
@@ -318,7 +318,7 @@ _cited as the source of values for this phase_
 - Caveat: partitioned order/disorder model in CoTi-20Wu.tdb also describes the disordered state
 - Caveat: partitioned order/disorder model in CoTi-22Yan.tdb also describes the disordered state
 - Caveat: partitioned order/disorder model in CoTi-24Tur.tdb also describes the disordered state
-- Stability: stable in 6 of 6 calculated diagram(s): 300–1550 K, x(Ti) 0.28715–0.3333
+- Stability: stable in 6 of 6 calculated diagram(s): 300–1550 K, x(Ti) 0.28509–0.3333
 - Literature: 36 values (36 accepted) from 4 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:co-ti:c36-laves)
 
@@ -329,42 +329,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:C36_LAVES, tdb:CoTi-01Dav-LB.tdb:C36_LAVES, tdb:CoTi-1
 
 ### TDB models of C36_LAVES (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): C36_LAVES, type code %, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): C36_LAVES, type code %, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 60: PHASE C36_LAVES % 2 2 1 !
 61: CONST C36_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): C36_LAVES, type code %, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): C36_LAVES, type code %, sha256 `b8589e70960bb053…`
 
 ~~~~text
 61: PHASE C36_LAVES % 2 2 1 !
 62: CONST C36_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): C36_LAVES, type code %, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): C36_LAVES, type code %, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 61: PHASE C36_LAVES % 2 2 1 !
 62: CONST C36_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): C36_LAVES, type code %, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): C36_LAVES, type code %, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 62: PHASE C36_LAVES % 2 2 1 !
 63: CONST C36_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): C36_LAVES, type code %, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): C36_LAVES, type code %, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 63: PHASE C36_LAVES % 2 2 1 !
 64: CONST C36_LAVES : CO% TI : CO TI% : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): C36_LAVES, type code %, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): C36_LAVES, type code %, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 77: PHASE C36_LAVES % 2 2 1 !
@@ -408,42 +408,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:COTI2, tdb:CoTi-01Dav-LB.tdb:COTI2, tdb:CoTi-18Zho.tdb
 
 ### TDB models of COTI2 (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): COTI2, type code %, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): COTI2, type code %, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 70: PHASE COTI2 % 2 1 2 !
 71: CONST COTI2 : CO : TI : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): COTI2, type code %, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): COTI2, type code %, sha256 `b8589e70960bb053…`
 
 ~~~~text
 71: PHASE COTI2 % 2 1 2 !
 72: CONST COTI2 : CO : TI : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): COTI2, type code %, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): COTI2, type code %, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 71: PHASE COTI2 % 2 1 2 !
 72: CONST COTI2 : CO : TI : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): COTI2, type code %, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): COTI2, type code %, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 72: PHASE COTI2 % 2 1 2 !
 73: CONST COTI2 : CO : TI : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): COTI2, type code %, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): COTI2, type code %, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 73: PHASE COTI2 % 2 1 2 !
 74: CONST COTI2 : CO : TI : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): COTI2, type code %, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): COTI2, type code %, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 87: PHASE COTI2 % 2 1 2 !
@@ -471,7 +471,7 @@ _cited as the source of values for this phase_
 
 - Id: `phase:co-ti:fcc-a1`; status `assigned`
 - Structure: Cu · A1 · cF4 · Fm-3m (225); type `st:a1-cu-cf4`; tier A: standard phase name; confidence high
-- Stability: stable in 6 of 6 calculated diagram(s): 593.41–1885.95 K, x(Ti) 0–0.15423
+- Stability: stable in 6 of 6 calculated diagram(s): 584.3–1895.95 K, x(Ti) 0–0.15423
 - Literature: 37 values (37 accepted) from 5 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:co-ti:fcc-a1)
 
@@ -482,84 +482,84 @@ _tdb: _tdb:CoTi-00Cac.tdb:A1_FCC, tdb:CoTi-00Cac.tdb:FCC_A1, tdb:CoTi-01Dav-LB.t
 
 ### TDB models of FCC_A1 (12): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): A1_FCC, type code %A, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): A1_FCC, type code %A, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 30: PHASE A1_FCC %A 2 1 1 !
 31: CONST A1_FCC : CO% TI : VA : !
 ~~~~
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): FCC_A1, type code %A, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): FCC_A1, type code %A, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : CO% TI : VA : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): A1_FCC, type code %A, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): A1_FCC, type code %A, sha256 `b8589e70960bb053…`
 
 ~~~~text
 31: PHASE A1_FCC %A 2 1 1 !
 32: CONST A1_FCC : CO% TI : VA : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): FCC_A1, type code %A, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): FCC_A1, type code %A, sha256 `b8589e70960bb053…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CO% TI : VA : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): A1_FCC, type code %A, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): A1_FCC, type code %A, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 31: PHASE A1_FCC %A 2 1 1 !
 32: CONST A1_FCC : CO% TI : VA : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): FCC_A1, type code %A, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): FCC_A1, type code %A, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CO% TI : VA : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): A1_FCC, type code %A, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): A1_FCC, type code %A, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 32: PHASE A1_FCC %A 2 1 1 !
 33: CONST A1_FCC : CO% TI : VA : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): FCC_A1, type code %A, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): FCC_A1, type code %A, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : CO% TI : VA : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): A1_FCC, type code %A, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): A1_FCC, type code %A, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 33: PHASE A1_FCC %A 2 1 1 !
 34: CONST A1_FCC : CO% TI : VA : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): FCC_A1, type code %A, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): FCC_A1, type code %A, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : CO% TI : VA : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): A1_FCC, type code %A, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): A1_FCC, type code %A, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 47: PHASE A1_FCC %A 2 1 1 !
 48: CONST A1_FCC : CO% TI : VA : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): FCC_A1, type code %A, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): FCC_A1, type code %A, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 42: PHASE FCC_A1 %A 2 1 1 !
@@ -601,7 +601,7 @@ _cited as the source of values for this phase_
 - Caveat: partitioned order/disorder model in CoTi-20Wu.tdb also describes the disordered state
 - Caveat: partitioned order/disorder model in CoTi-22Yan.tdb also describes the disordered state
 - Caveat: partitioned order/disorder model in CoTi-24Tur.tdb also describes the disordered state
-- Stability: stable in 6 of 6 calculated diagram(s): 300–1885.95 K, x(Ti) 0–0.25
+- Stability: stable in 6 of 6 calculated diagram(s): 300–1883.45 K, x(Ti) 0–0.25
 - Literature: 55 values (55 accepted) from 5 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:co-ti:fcc-l12)
 
@@ -612,42 +612,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:L12_FCC, tdb:CoTi-01Dav-LB.tdb:L12_FCC, tdb:CoTi-18Zho
 
 ### TDB models of L12_FCC (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): L12_FCC, type code %AY, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): L12_FCC, type code %AY, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 35: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 36: CONST L12_FCC : CO% TI : CO TI% : VA :  !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): L12_FCC, type code %AY, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): L12_FCC, type code %AY, sha256 `b8589e70960bb053…`
 
 ~~~~text
 36: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 37: CONST L12_FCC : CO% TI : CO TI% : VA :  !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): L12_FCC, type code %AY, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): L12_FCC, type code %AY, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 36: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 37: CONST L12_FCC : CO% TI : CO TI% : VA :  !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): L12_FCC, type code %AY, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): L12_FCC, type code %AY, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 37: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 38: CONST L12_FCC : CO% TI : CO TI% : VA :  !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): L12_FCC, type code %AY, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): L12_FCC, type code %AY, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 38: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 39: CONST L12_FCC : CO% TI : CO TI% : VA :  !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): L12_FCC, type code %AY, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): L12_FCC, type code %AY, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 52: PHASE L12_FCC %AY 3 0.75 0.25 1 !
@@ -688,42 +688,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:HCP_A3, tdb:CoTi-01Dav-LB.tdb:HCP_A3, tdb:CoTi-18Zho.t
 
 ### TDB models of HCP_A3 (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): HCP_A3, type code %A, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): HCP_A3, type code %A, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 55: PHASE HCP_A3 %A 2 1 0.5 !
 56: CONST HCP_A3 : CO% TI% : VA : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): HCP_A3, type code %A, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): HCP_A3, type code %A, sha256 `b8589e70960bb053…`
 
 ~~~~text
 56: PHASE HCP_A3 %A 2 1 0.5 !
 57: CONST HCP_A3 : CO% TI% : VA : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): HCP_A3, type code %A, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): HCP_A3, type code %A, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 56: PHASE HCP_A3 %A 2 1 0.5 !
 57: CONST HCP_A3 : CO% TI% : VA : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): HCP_A3, type code %A, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): HCP_A3, type code %A, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 57: PHASE HCP_A3 %A 2 1 0.5 !
 58: CONST HCP_A3 : CO% TI% : VA : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): HCP_A3, type code %A, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): HCP_A3, type code %A, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 58: PHASE HCP_A3 %A 2 1 0.5 !
 59: CONST HCP_A3 : CO% TI% : VA : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): HCP_A3, type code %A, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): HCP_A3, type code %A, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 72: PHASE HCP_A3 %A 2 1 0.5 !
@@ -762,42 +762,42 @@ _tdb: _tdb:CoTi-00Cac.tdb:LIQUID, tdb:CoTi-01Dav-LB.tdb:LIQUID, tdb:CoTi-18Zho.t
 
 ### TDB models of LIQUID (6): PHASE and CONSTITUENT statements as written
 
-[CoTi-00Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-00Cac.tdb): LIQUID, type code %, sha256 `6fb1ebbac943b8ac…`
+[CoTi-00Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-00Cac.tdb): LIQUID, type code %, sha256 `6fb1ebbac943b8ac…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : CO TI : !
 ~~~~
 
-[CoTi-01Dav-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-01Dav-LB.tdb): LIQUID, type code %, sha256 `b8589e70960bb053…`
+[CoTi-01Dav-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-01Dav-LB.tdb): LIQUID, type code %, sha256 `b8589e70960bb053…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CO TI : !
 ~~~~
 
-[CoTi-18Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-18Zho.tdb): LIQUID, type code %, sha256 `647d0f8bf6e642c1…`
+[CoTi-18Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-18Zho.tdb): LIQUID, type code %, sha256 `647d0f8bf6e642c1…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CO TI : !
 ~~~~
 
-[CoTi-20Wu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-20Wu.tdb): LIQUID, type code %, sha256 `c8f2189ee1f4e5d7…`
+[CoTi-20Wu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-20Wu.tdb): LIQUID, type code %, sha256 `c8f2189ee1f4e5d7…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : CO TI : !
 ~~~~
 
-[CoTi-22Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-22Yan.tdb): LIQUID, type code %, sha256 `18ac015ba2b74def…`
+[CoTi-22Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-22Yan.tdb): LIQUID, type code %, sha256 `18ac015ba2b74def…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : CO TI : !
 ~~~~
 
-[CoTi-24Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CoTi-24Tur.tdb): LIQUID, type code %, sha256 `8e8ceb6778fdc32a…`
+[CoTi-24Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoTi-24Tur.tdb): LIQUID, type code %, sha256 `8e8ceb6778fdc32a…`
 
 ~~~~text
 37: PHASE LIQUID:L % 1 1 !
@@ -825,8 +825,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -836,22 +836,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -51,9 +51,9 @@ Table: Enthalpies of formation, Co system (3)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| m-(Co,Fe)4Al13 |  | -40.44 kJ/mol-atom |  | DFT |  |  | [6] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 6; `ORC-BOFTHCMKTY` |  |
-| m-(Co,Fe)4Al13 |  | -37.64 kJ/mol-atom |  | DFT |  |  | [6] Ostrowska 2019; _cites AFLOW_ | Table 2, p. 2, row 7; `ORC-EPVZKAS77L` |  |
-| m-(Co,Fe)4Al13 |  | -37.26 kJ/mol-atom |  | DFT |  |  | [6] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 5; `ORC-AV6E53YJPK` |  |
+| m-(Co,Fe)4Al13 |  | -40.44 kJ/mol-atom |  | DFT |  |  | [6] Ostrowska 2019; _cites Shevchenko 2014_ [doi](https://doi.org/10.1134/s003602441405029x) | Table 2, p. 2, row 6; `ORC-BOFTHCMKTY.bf8d3d` |  |
+| m-(Co,Fe)4Al13 |  | -37.64 kJ/mol-atom |  | DFT |  |  | [6] Ostrowska 2019; _cites AFLOW_ | Table 2, p. 2, row 7; `ORC-EPVZKAS77L.271c1a` |  |
+| m-(Co,Fe)4Al13 |  | -37.26 kJ/mol-atom |  | DFT |  |  | [6] Ostrowska 2019; _cites materialsproject_ | Table 2, p. 2, row 5; `ORC-AV6E53YJPK.96e968` |  |
 
 ## Other properties
 
@@ -72,9 +72,9 @@ Table: Mixing / partial, Co system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH^E_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 1_ | experimental | [9] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.76ad95` |  |
-| Entropy of mixing; _printed: ΔS^E_ | 0 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 1_ | experimental | [9] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.125cc1` |  |
-| Gibbs energy of mixing; _printed: ΔG^E_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 1_ | experimental | [9] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.be92d6` |  |
+| Enthalpy of mixing; _printed: ΔH^E_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 1_ | experimental | [9] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.46278b` |  |
+| Entropy of mixing; _printed: ΔS^E_ | 0 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 1_ | experimental | [9] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.44b47d` |  |
+| Gibbs energy of mixing; _printed: ΔG^E_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 1_ | experimental | [9] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.cbf1b4` |  |
 
 ### Activity / EMF / Gibbs energy (1)
 
@@ -82,7 +82,7 @@ Table: Activity / EMF / Gibbs energy, Co system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG°_ | -98862 J/mol | 1873 | liquid Co | experimental | [7] Chen 2003; _cites Fischer 1971_ | Table 7, p. 11, row 4; `ORC-VUIL5KUVVB` |  |
+| Gibbs energy; _printed: ΔG°_ | -98862 J/mol | 1873 | liquid Co | experimental | [7] Chen 2003; _cites Fischer 1971_ | Table 7, p. 11, row 4; `ORC-VUIL5KUVVB.5e72c8` |  |
 
 ### Crystal structure (9)
 
@@ -98,7 +98,7 @@ Table: Crystal structure, Co system
 | Lattice a | 2.505 Å | 298.15 | εCo | model | [11] Cacciamani 2000; _cites Villars 1991_ | Table 1, p. 2, row 1; `ORC-JG7PSBO7MK.3eae46` |  |
 | Lattice c | 4.089 Å | 298.15 | εCo | model | [11] Cacciamani 2000; _cites Villars 1991_ | Table 1, p. 2, row 1; `ORC-JG7PSBO7MK.36df5f` |  |
 | Lattice c | 4.07 Å | 298.15 | εCo | model | [11] Cacciamani 2000; _cites Villars 1991_ | Table 1, p. 2, row 1; `ORC-JG7PSBO7MK.eac3cf` |  |
-| Molar volume; _printed: V0_ | 10.82 Å3/atom | 0 | hcp(Co) | DFT | [12] Zhou 2020 | Table V, p. 12, row 1; `ORC-RSFI3WEZR3` |  |
+| Molar volume; _printed: V0_ | 10.82 Å3/atom | 0 | hcp(Co) | DFT | [12] Zhou 2020 | Table V, p. 12, row 1; `ORC-RSFI3WEZR3.859e39` |  |
 
 ## Sources
 
@@ -119,8 +119,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -130,22 +130,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

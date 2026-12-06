@@ -269,64 +269,64 @@ Table: Enthalpies of formation, Sb–Zn system (58)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -25.086 kJ/mol-atom | 804 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.c040bc` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -24.9572 kJ/mol-atom | 804.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 12; `ORC-LUMCSKWV67.d3c06c` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -20.011 kJ/mol-atom | 804 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.0a3b52` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -20.011 kJ/mol-atom | 804.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 11; `ORC-KGYH6LY3EJ.84a3f9` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.149 kJ/mol-atom | 750 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.1812cf` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.102 kJ/mol-atom | 750.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 10; `ORC-KRTUSQP322.d2235c` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.052 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Oelsen 1937_ | Table 4, p. 4, row 12; `ORC-27XO4HPAOZ.560330` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.052 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Oelsen 1937_ | Table 8, p. 14, row 2; `ORC-VZTUEMSCRU` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -14.853 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 4, p. 4, row 6; `ORC-2MDAMARU3A.3ab478` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -14.853 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 8, p. 14, row 3; `ORC-7EXHM5F5PH` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -12.845 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 8; `ORC-5FM66R6W4S.2b6a0c` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -12.845 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 1; `ORC-O5PVWPM5VG` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.89 kJ/mol-atom | 750.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 9; `ORC-UN32LPDZOH.9644de` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.89 kJ/mol-atom | 750 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.4f3489` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.4879 kJ/mol-atom | 298.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 4; `ORC-L5MAOTGUXB.e42c9a` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.4875 kJ/mol-atom | 420.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 6; `ORC-ZFD2AE7PNV.b37398` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.459 kJ/mol-atom | 298.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 7; `ORC-UBYA6L7PJN.34975c` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.455 kJ/mol-atom | 420 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.a8b5fd` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.455 kJ/mol-atom | 700 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 3; `ORC-N4ABGBP2DJ.0ae061` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.4395 kJ/mol-atom | 700.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 8; `ORC-ZF4IE5PFSW.0ba69c` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -10.9 kJ/mol-atom | 420.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 5; `ORC-QB7KEQZ7NP.753ee0` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -10.9 kJ/mol-atom | 420 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.2cc9d4` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -9.517 kJ/mol-atom | 700.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Hultgren 1978_ | Table 8, p. 14, row 7; `ORC-WP35MO5EGA.5dfe3e` |  |
-| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -9.517 kJ/mol-atom | 700 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.0b26c2` |  |
-| α-Zn9Sb7 |  | -21.3989 kJ/mol-atom | 806.15 | model |  |  | [1] Zhang 2022 | Table 8, p. 14, row 16; `ORC-UQLMRPUW7V.8bd61b` |  |
-| α-Zn9Sb7 |  | -12.6041 kJ/mol-atom | 800.15 | model |  |  | [1] Zhang 2022 | Table 8, p. 14, row 18; `ORC-WN6Q6YN6LT.acd3a4` |  |
-| α-Zn9Sb7 |  | -12.379 kJ/mol-atom | 806.15 | experimental |  |  | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 15; `ORC-37FC3SIAD7.bccaa4` |  |
-| α-Zn9Sb7 |  | -4.35 kJ/mol-atom | 800.15 | experimental |  |  | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 17; `ORC-HTTS63YOJG.aceeb6` |  |
-| β(SbZn) | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.89 kJ/mol-atom | 723.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 11; `ORC-WYL2GD26DJ.21e8e6` |  |
-| β(SbZn) | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.541 kJ/mol-atom |  | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [4] Liu 2000 | Table 2, p. 3, row 10; `ORC-CFKGQIIWYF.4e66c7` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -25.086 kJ/mol-atom | 804 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.b74d13` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -24.9572 kJ/mol-atom | 804.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 12; `ORC-LUMCSKWV67.4b74f8` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -20.011 kJ/mol-atom | 804 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.88d406` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -20.011 kJ/mol-atom | 804.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 11; `ORC-KGYH6LY3EJ.5cbdd8` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.149 kJ/mol-atom | 750 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.aee834` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.102 kJ/mol-atom | 750.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 10; `ORC-KRTUSQP322.8bc1f0` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.052 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Oelsen 1937_ | Table 4, p. 4, row 12; `ORC-27XO4HPAOZ.f1a6d3` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -15.052 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Oelsen 1937_ | Table 8, p. 14, row 2; `ORC-VZTUEMSCRU.d5534c` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -14.853 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 4, p. 4, row 6; `ORC-2MDAMARU3A.4c97f2` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -14.853 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 8, p. 14, row 3; `ORC-7EXHM5F5PH.a3e3d2` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -12.845 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 8; `ORC-5FM66R6W4S.24884b` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -12.845 kJ/mol-atom | 298.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 1; `ORC-O5PVWPM5VG.44d935` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.89 kJ/mol-atom | 750.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 9; `ORC-UN32LPDZOH.d106c9` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.89 kJ/mol-atom | 750 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.8d8a10` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.4879 kJ/mol-atom | 298.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 4; `ORC-L5MAOTGUXB.e13e4d` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.4875 kJ/mol-atom | 420.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 6; `ORC-ZFD2AE7PNV.c3b542` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.459 kJ/mol-atom | 298.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 7; `ORC-UBYA6L7PJN.412000` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.455 kJ/mol-atom | 420 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.2f4acd` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.455 kJ/mol-atom | 700 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007 | Table 4, p. 4, row 3; `ORC-N4ABGBP2DJ.b93ef8` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.4395 kJ/mol-atom | 700.15 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022 | Table 8, p. 14, row 8; `ORC-ZF4IE5PFSW.e6b76d` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -10.9 kJ/mol-atom | 420.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 5; `ORC-QB7KEQZ7NP.2ad704` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -10.9 kJ/mol-atom | 420 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.d1074e` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -9.517 kJ/mol-atom | 700.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [1] Zhang 2022; _cites Hultgren 1978_ | Table 8, p. 14, row 7; `ORC-WP35MO5EGA.3eb501` |  |
+| SbZn | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -9.517 kJ/mol-atom | 700 | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [2] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.0ada2d` |  |
+| α-Zn9Sb7 |  | -21.3989 kJ/mol-atom | 806.15 | model |  |  | [1] Zhang 2022 | Table 8, p. 14, row 16; `ORC-UQLMRPUW7V.026273` |  |
+| α-Zn9Sb7 |  | -12.6041 kJ/mol-atom | 800.15 | model |  |  | [1] Zhang 2022 | Table 8, p. 14, row 18; `ORC-WN6Q6YN6LT.cdf67a` |  |
+| α-Zn9Sb7 |  | -12.379 kJ/mol-atom | 806.15 | experimental |  |  | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 15; `ORC-37FC3SIAD7.a7bc3f` |  |
+| α-Zn9Sb7 |  | -4.35 kJ/mol-atom | 800.15 | experimental |  |  | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 17; `ORC-HTTS63YOJG.e1f06b` |  |
+| β(SbZn) | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.89 kJ/mol-atom | 723.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 11; `ORC-WYL2GD26DJ.ff0e9a` |  |
+| β(SbZn) | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -11.541 kJ/mol-atom |  | model | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [4] Liu 2000 | Table 2, p. 3, row 10; `ORC-CFKGQIIWYF.0039b9` |  |
 | β(SbZn) | [SbZn](https://data.orchid-project.org/compounds/SbZn.html) | -9.517 kJ/mol-atom ± 0.627 | 700.15 | experimental | -11.964 (mp-aaaaabcz) | -3.464 (oqmd-2031988) | [4] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 3, row 12; `ORC-LXX7M4I7II.8ceaee` |  |
-| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -10.7 kJ/mol-atom | 420.15 | experimental | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 19; `ORC-TIHVTPDIMR.d86e1c` |  |
-| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -9.6151 kJ/mol-atom | 420.15 | model | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022 | Table 8, p. 14, row 20; `ORC-RUE7NCC2QK.4625ea` |  |
-| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -9.607 kJ/mol-atom | 600.15 | model | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022 | Table 8, p. 14, row 22; `ORC-5FN2IJMMAY.0adc31` |  |
-| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -5.28 kJ/mol-atom | 600.15 | experimental | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 21; `ORC-EVZXBKPOLW.4a10f8` |  |
-| β-Zn3Sb2 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -10.434 kJ/mol-atom | 800.15 | model |  | -1.685 (oqmd-994658) | [1] Zhang 2022 | Table 8, p. 14, row 24; `ORC-JVUQCUY4PL.cd2875` |  |
-| β-Zn3Sb2 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -5.78 kJ/mol-atom | 800.15 | experimental |  | -1.685 (oqmd-994658) | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 23; `ORC-O44M4ZW6TJ.25c16b` |  |
-| β-Zn9Sb7 |  | -20.551 kJ/mol-atom | 826.15 | experimental |  |  | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 13; `ORC-5XSEGZQBR3.c07b17` |  |
-| β-Zn9Sb7 |  | -18.6235 kJ/mol-atom | 826.15 | model |  |  | [1] Zhang 2022 | Table 8, p. 14, row 14; `ORC-TVM3BDOS7V.3380af` |  |
-| γ(Sb9Zn11) |  | -8.749 kJ/mol-atom |  | model |  |  | [4] Liu 2000 | Table 2, p. 3, row 13; `ORC-U6ELHFN72M.0869c4` |  |
-| δ(Sb17Zn23) |  | -7.348 kJ/mol-atom |  | model |  |  | [4] Liu 2000 | Table 2, p. 3, row 14; `ORC-VLOMHAIR5Q.1b0fad` |  |
-| δ(Sb17Zn23) |  | -4.35 kJ/mol-atom | 298.15 | experimental |  |  | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 15; `ORC-QHEFWJN2FX.5cafc3` |  |
-| δ(Sb4Zn6) | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -5.78 kJ/mol-atom | 298.15 | experimental |  | -1.685 (oqmd-994658) | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 19; `ORC-SEAEWZOJ7K.ef3226` |  |
-| δ(Sb4Zn6) | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -4.918 kJ/mol-atom |  | model |  | -1.685 (oqmd-994658) | [4] Liu 2000 | Table 2, p. 3, row 18; `ORC-OY2ENCQXV6.ca42e0` |  |
-| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -17.878 kJ/mol-atom | 806 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 17; `ORC-R4WK4SK6PB.425011` |  |
-| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -12.379 kJ/mol-atom | 806 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 18; `ORC-7VPUF5XRGG.2a862c` |  |
-| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -10.707 kJ/mol-atom | 800 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 19; `ORC-THQ7S4MRBN.008989` |  |
-| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -4.35 kJ/mol-atom | 800 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 20; `ORC-NZUTUZNKYH.3f1124` |  |
-| δ′-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -20.551 kJ/mol-atom | 826 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 16; `ORC-LJ7NTT3MZM.0521f9` |  |
-| δ′-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -16.028 kJ/mol-atom | 826 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 15; `ORC-I5P7YJ6ZTR.05380b` |  |
-| ε(Sb17Zn23) |  | -7.731 kJ/mol-atom |  | model |  |  | [4] Liu 2000 | Table 2, p. 3, row 16; `ORC-XU6AY7QWWN.bae207` |  |
-| ε(Sb17Zn23) |  | -5.28 kJ/mol-atom | 298.15 | experimental |  |  | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 17; `ORC-SUB2ZPFKEO.9ee9a2` |  |
-| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -10.7 kJ/mol-atom | 420 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 22; `ORC-GEOHQLQG2H.60a4e1` |  |
-| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -9.378 kJ/mol-atom | 600 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 23; `ORC-7A2QTKMYRH.003111` |  |
-| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -9.378 kJ/mol-atom | 420 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 21; `ORC-E76ESIXAL7.7546d1` |  |
-| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -5.28 kJ/mol-atom | 600 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 24; `ORC-6OOPELOSIS.274e9e` |  |
-| ξ-Sb2Zn3 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -9.839 kJ/mol-atom | 800 | model |  | -1.685 (oqmd-994658) | [2] Li 2007 | Table 4, p. 4, row 25; `ORC-XD2QFXBABL.a4f923` |  |
-| ξ-Sb2Zn3 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -5.78 kJ/mol-atom | 800 | experimental |  | -1.685 (oqmd-994658) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 26; `ORC-NNBDCYEADO.98dc51` |  |
+| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -10.7 kJ/mol-atom | 420.15 | experimental | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 19; `ORC-TIHVTPDIMR.7bdda5` |  |
+| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -9.6151 kJ/mol-atom | 420.15 | model | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022 | Table 8, p. 14, row 20; `ORC-RUE7NCC2QK.27856c` |  |
+| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -9.607 kJ/mol-atom | 600.15 | model | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022 | Table 8, p. 14, row 22; `ORC-5FN2IJMMAY.5f7b7a` |  |
+| β-Zn13Sb10 | [Sb10Zn13](https://data.orchid-project.org/compounds/Sb10Zn13.html) | -5.28 kJ/mol-atom | 600.15 | experimental | -9.34 (mp-aaabgmhw) |  | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 21; `ORC-EVZXBKPOLW.b0c8ad` |  |
+| β-Zn3Sb2 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -10.434 kJ/mol-atom | 800.15 | model |  | -1.685 (oqmd-994658) | [1] Zhang 2022 | Table 8, p. 14, row 24; `ORC-JVUQCUY4PL.0aab6d` |  |
+| β-Zn3Sb2 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -5.78 kJ/mol-atom | 800.15 | experimental |  | -1.685 (oqmd-994658) | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 23; `ORC-O44M4ZW6TJ.7ad733` |  |
+| β-Zn9Sb7 |  | -20.551 kJ/mol-atom | 826.15 | experimental |  |  | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 13; `ORC-5XSEGZQBR3.1a1663` |  |
+| β-Zn9Sb7 |  | -18.6235 kJ/mol-atom | 826.15 | model |  |  | [1] Zhang 2022 | Table 8, p. 14, row 14; `ORC-TVM3BDOS7V.ac5aee` |  |
+| γ(Sb9Zn11) |  | -8.749 kJ/mol-atom |  | model |  |  | [4] Liu 2000 | Table 2, p. 3, row 13; `ORC-U6ELHFN72M.4e93a5` |  |
+| δ(Sb17Zn23) |  | -7.348 kJ/mol-atom |  | model |  |  | [4] Liu 2000 | Table 2, p. 3, row 14; `ORC-VLOMHAIR5Q.0d41b5` |  |
+| δ(Sb17Zn23) |  | -4.35 kJ/mol-atom | 298.15 | experimental |  |  | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 15; `ORC-QHEFWJN2FX.e67fce` |  |
+| δ(Sb4Zn6) | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -5.78 kJ/mol-atom | 298.15 | experimental |  | -1.685 (oqmd-994658) | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 19; `ORC-SEAEWZOJ7K.fd8c1b` |  |
+| δ(Sb4Zn6) | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -4.918 kJ/mol-atom |  | model |  | -1.685 (oqmd-994658) | [4] Liu 2000 | Table 2, p. 3, row 18; `ORC-OY2ENCQXV6.f85026` |  |
+| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -17.878 kJ/mol-atom | 806 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 17; `ORC-R4WK4SK6PB.23f11e` |  |
+| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -12.379 kJ/mol-atom | 806 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 18; `ORC-7VPUF5XRGG.004410` |  |
+| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -10.707 kJ/mol-atom | 800 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 19; `ORC-THQ7S4MRBN.5bd2b7` |  |
+| δ-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -4.35 kJ/mol-atom | 800 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 20; `ORC-NZUTUZNKYH.26f874` |  |
+| δ′-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -20.551 kJ/mol-atom | 826 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 16; `ORC-LJ7NTT3MZM.70694f` |  |
+| δ′-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -16.028 kJ/mol-atom | 826 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 15; `ORC-I5P7YJ6ZTR.8a8734` |  |
+| ε(Sb17Zn23) |  | -7.731 kJ/mol-atom |  | model |  |  | [4] Liu 2000 | Table 2, p. 3, row 16; `ORC-XU6AY7QWWN.afe05b` |  |
+| ε(Sb17Zn23) |  | -5.28 kJ/mol-atom | 298.15 | experimental |  |  | [4] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 17; `ORC-SUB2ZPFKEO.916986` |  |
+| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -10.7 kJ/mol-atom | 420 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 22; `ORC-GEOHQLQG2H.e2ca7c` |  |
+| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -9.378 kJ/mol-atom | 600 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 23; `ORC-7A2QTKMYRH.8cbc04` |  |
+| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -9.378 kJ/mol-atom | 420 | model |  | 14.359 (oqmd-760143) | [2] Li 2007 | Table 4, p. 4, row 21; `ORC-E76ESIXAL7.c02ec2` |  |
+| ε-Sb3Zn4 | [Sb3Zn4](https://data.orchid-project.org/compounds/Sb3Zn4.html) | -5.28 kJ/mol-atom | 600 | experimental |  | 14.359 (oqmd-760143) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 24; `ORC-6OOPELOSIS.302edd` |  |
+| ξ-Sb2Zn3 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -9.839 kJ/mol-atom | 800 | model |  | -1.685 (oqmd-994658) | [2] Li 2007 | Table 4, p. 4, row 25; `ORC-XD2QFXBABL.8a536b` |  |
+| ξ-Sb2Zn3 | [Sb2Zn3](https://data.orchid-project.org/compounds/Sb2Zn3.html) | -5.78 kJ/mol-atom | 800 | experimental |  | -1.685 (oqmd-994658) | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 26; `ORC-NNBDCYEADO.395e7c` |  |
 
 ## Other properties
 
@@ -375,46 +375,46 @@ Table: Formation, Sb–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation | -10.3364 kJ/mol-atom | 298.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 4; `ORC-L5MAOTGUXB.332468` |  |
-| Gibbs energy of formation | -9.508 kJ/mol-atom | 420 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.4202a3` |  |
-| Gibbs energy of formation | -9.7 kJ/mol-atom | 420 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.5e199a` |  |
-| Gibbs energy of formation | -8.494 kJ/mol-atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 21; `ORC-E76ESIXAL7.c2b223` |  |
-| Gibbs energy of formation | -8.8 kJ/mol-atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 22; `ORC-GEOHQLQG2H.b78abb` |  |
-| Gibbs energy of formation | -9.7 kJ/mol-atom | 420.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 5; `ORC-QB7KEQZ7NP.1ec8c7` |  |
-| Gibbs energy of formation | -9.8384 kJ/mol-atom | 420.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 6; `ORC-ZFD2AE7PNV.7dfc8a` |  |
-| Gibbs energy of formation | -8.9298 kJ/mol-atom | 420.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | model | [1] Zhang 2022 | Table 8, p. 14, row 20; `ORC-RUE7NCC2QK.019adc` |  |
-| Gibbs energy of formation | -8.8 kJ/mol-atom | 420.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | experimental | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 19; `ORC-TIHVTPDIMR.f1d784` |  |
-| Gibbs energy of formation | -6.99 kJ/mol-atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 24; `ORC-6OOPELOSIS.eb17ad` |  |
-| Gibbs energy of formation | -8.115 kJ/mol-atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 23; `ORC-7A2QTKMYRH.ceb081` |  |
-| Gibbs energy of formation | -8.6373 kJ/mol-atom | 600.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | model | [1] Zhang 2022 | Table 8, p. 14, row 22; `ORC-5FN2IJMMAY.6d04a2` |  |
-| Gibbs energy of formation | -6.99 kJ/mol-atom | 600.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 21; `ORC-EVZXBKPOLW.5b7b0c` |  |
-| Gibbs energy of formation | -7.946 kJ/mol-atom | 700 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.2eb85c` |  |
-| Gibbs energy of formation | -7.946 kJ/mol-atom | 700.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Hultgren 1978_ | Table 8, p. 14, row 7; `ORC-WP35MO5EGA.ea905b` |  |
-| Gibbs energy of formation | -8.7714 kJ/mol-atom | 700.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 8; `ORC-ZF4IE5PFSW.209bf2` |  |
-| Gibbs energy of formation | -7.674 kJ/mol-atom | 750 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.af7241` |  |
-| Gibbs energy of formation | -7.465 kJ/mol-atom | 750 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.257cf2` |  |
-| Gibbs energy of formation | -8.2591 kJ/mol-atom | 750.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 10; `ORC-KRTUSQP322.7e89f7` |  |
-| Gibbs energy of formation | -7.465 kJ/mol-atom | 750.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 9; `ORC-UN32LPDZOH.5dabc2` |  |
-| Gibbs energy of formation | -7.126 kJ/mol-atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 20; `ORC-NZUTUZNKYH.b1f117` |  |
-| Gibbs energy of formation | -7.2 kJ/mol-atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 19; `ORC-THQ7S4MRBN.80d8b3` |  |
-| Gibbs energy of formation | -6.916 kJ/mol-atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 26; `ORC-NNBDCYEADO.2a8dfa` |  |
-| Gibbs energy of formation | -7.131 kJ/mol-atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | model | [2] Li 2007 | Table 4, p. 4, row 25; `ORC-XD2QFXBABL.de3786` |  |
-| Gibbs energy of formation | -7.126 kJ/mol-atom | 800.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 17; `ORC-HTTS63YOJG.2f0354` |  |
-| Gibbs energy of formation | -7.7357 kJ/mol-atom | 800.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | model | [1] Zhang 2022 | Table 8, p. 14, row 18; `ORC-WN6Q6YN6LT.1b79e9` |  |
-| Gibbs energy of formation | -7.5476 kJ/mol-atom | 800.15 | β-Zn3Sb2; _alloy: Zn 0.6_ | model | [1] Zhang 2022 | Table 8, p. 14, row 24; `ORC-JVUQCUY4PL.a464a3` |  |
-| Gibbs energy of formation | -6.916 kJ/mol-atom | 800.15 | β-Zn3Sb2; _alloy: Zn 0.6_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 23; `ORC-O44M4ZW6TJ.030335` |  |
-| Gibbs energy of formation | -8.115 kJ/mol-atom | 804 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.3e7611` |  |
-| Gibbs energy of formation | -8.233 kJ/mol-atom | 804 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.7d9985` |  |
-| Gibbs energy of formation | -8.115 kJ/mol-atom | 804.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 11; `ORC-KGYH6LY3EJ.ae2d4a` |  |
-| Gibbs energy of formation | -8.8837 kJ/mol-atom | 804.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 12; `ORC-LUMCSKWV67.23262a` |  |
-| Gibbs energy of formation | -7.903 kJ/mol-atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 18; `ORC-7VPUF5XRGG.1e6b0e` |  |
-| Gibbs energy of formation | -7.982 kJ/mol-atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 17; `ORC-R4WK4SK6PB.aed88a` |  |
-| Gibbs energy of formation | -7.903 kJ/mol-atom | 806.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | experimental | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 15; `ORC-37FC3SIAD7.ecb149` |  |
-| Gibbs energy of formation | -8.6511 kJ/mol-atom | 806.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | model | [1] Zhang 2022 | Table 8, p. 14, row 16; `ORC-UQLMRPUW7V.000463` |  |
-| Gibbs energy of formation | -7.947 kJ/mol-atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 15; `ORC-I5P7YJ6ZTR.b53eb8` |  |
-| Gibbs energy of formation | -8.032 kJ/mol-atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 16; `ORC-LJ7NTT3MZM.f6971e` |  |
-| Gibbs energy of formation | -8.032 kJ/mol-atom | 826.15 | β-Zn9Sb7; _alloy: Zn 0.5625_ | experimental | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 13; `ORC-5XSEGZQBR3.c2c961` |  |
-| Gibbs energy of formation | -8.445 kJ/mol-atom | 826.15 | β-Zn9Sb7; _alloy: Zn 0.5625_ | model | [1] Zhang 2022 | Table 8, p. 14, row 14; `ORC-TVM3BDOS7V.b0b508` |  |
+| Gibbs energy of formation | -10.3364 kJ/mol-atom | 298.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 4; `ORC-L5MAOTGUXB.deab22` |  |
+| Gibbs energy of formation | -9.508 kJ/mol-atom | 420 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.044aeb` |  |
+| Gibbs energy of formation | -9.7 kJ/mol-atom | 420 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.8d5a84` |  |
+| Gibbs energy of formation | -8.494 kJ/mol-atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 21; `ORC-E76ESIXAL7.824039` |  |
+| Gibbs energy of formation | -8.8 kJ/mol-atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 22; `ORC-GEOHQLQG2H.65cb69` |  |
+| Gibbs energy of formation | -9.7 kJ/mol-atom | 420.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 5; `ORC-QB7KEQZ7NP.ea3f06` |  |
+| Gibbs energy of formation | -9.8384 kJ/mol-atom | 420.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 6; `ORC-ZFD2AE7PNV.5e6e3f` |  |
+| Gibbs energy of formation | -8.9298 kJ/mol-atom | 420.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | model | [1] Zhang 2022 | Table 8, p. 14, row 20; `ORC-RUE7NCC2QK.7137ce` |  |
+| Gibbs energy of formation | -8.8 kJ/mol-atom | 420.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | experimental | [1] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 19; `ORC-TIHVTPDIMR.ed07f9` |  |
+| Gibbs energy of formation | -6.99 kJ/mol-atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 24; `ORC-6OOPELOSIS.442ff0` |  |
+| Gibbs energy of formation | -8.115 kJ/mol-atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 23; `ORC-7A2QTKMYRH.ed61a0` |  |
+| Gibbs energy of formation | -8.6373 kJ/mol-atom | 600.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | model | [1] Zhang 2022 | Table 8, p. 14, row 22; `ORC-5FN2IJMMAY.cec90a` |  |
+| Gibbs energy of formation | -6.99 kJ/mol-atom | 600.15 | β-Zn13Sb10; _alloy: Zn 0.565217_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 21; `ORC-EVZXBKPOLW.6e465a` |  |
+| Gibbs energy of formation | -7.946 kJ/mol-atom | 700 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.ade93d` |  |
+| Gibbs energy of formation | -7.946 kJ/mol-atom | 700.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Hultgren 1978_ | Table 8, p. 14, row 7; `ORC-WP35MO5EGA.576729` |  |
+| Gibbs energy of formation | -8.7714 kJ/mol-atom | 700.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 8; `ORC-ZF4IE5PFSW.90e674` |  |
+| Gibbs energy of formation | -7.674 kJ/mol-atom | 750 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.5628b5` |  |
+| Gibbs energy of formation | -7.465 kJ/mol-atom | 750 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.0bda34` |  |
+| Gibbs energy of formation | -8.2591 kJ/mol-atom | 750.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 10; `ORC-KRTUSQP322.29ba84` |  |
+| Gibbs energy of formation | -7.465 kJ/mol-atom | 750.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 9; `ORC-UN32LPDZOH.a70a83` |  |
+| Gibbs energy of formation | -7.126 kJ/mol-atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 20; `ORC-NZUTUZNKYH.13c6cf` |  |
+| Gibbs energy of formation | -7.2 kJ/mol-atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 19; `ORC-THQ7S4MRBN.3c79f8` |  |
+| Gibbs energy of formation | -6.916 kJ/mol-atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 26; `ORC-NNBDCYEADO.43ad93` |  |
+| Gibbs energy of formation | -7.131 kJ/mol-atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | model | [2] Li 2007 | Table 4, p. 4, row 25; `ORC-XD2QFXBABL.99f64e` |  |
+| Gibbs energy of formation | -7.126 kJ/mol-atom | 800.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 17; `ORC-HTTS63YOJG.1ea63f` |  |
+| Gibbs energy of formation | -7.7357 kJ/mol-atom | 800.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | model | [1] Zhang 2022 | Table 8, p. 14, row 18; `ORC-WN6Q6YN6LT.409dce` |  |
+| Gibbs energy of formation | -7.5476 kJ/mol-atom | 800.15 | β-Zn3Sb2; _alloy: Zn 0.6_ | model | [1] Zhang 2022 | Table 8, p. 14, row 24; `ORC-JVUQCUY4PL.3c3b0a` |  |
+| Gibbs energy of formation | -6.916 kJ/mol-atom | 800.15 | β-Zn3Sb2; _alloy: Zn 0.6_ | experimental | [1] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 23; `ORC-O44M4ZW6TJ.66c8a1` |  |
+| Gibbs energy of formation | -8.115 kJ/mol-atom | 804 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.51bf3d` |  |
+| Gibbs energy of formation | -8.233 kJ/mol-atom | 804 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.89082b` |  |
+| Gibbs energy of formation | -8.115 kJ/mol-atom | 804.15 | SbZn; _alloy: Zn 0.5_ | experimental | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 11; `ORC-KGYH6LY3EJ.e65239` |  |
+| Gibbs energy of formation | -8.8837 kJ/mol-atom | 804.15 | SbZn; _alloy: Zn 0.5_ | model | [1] Zhang 2022 | Table 8, p. 14, row 12; `ORC-LUMCSKWV67.fd0361` |  |
+| Gibbs energy of formation | -7.903 kJ/mol-atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 18; `ORC-7VPUF5XRGG.8ca0b5` |  |
+| Gibbs energy of formation | -7.982 kJ/mol-atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 17; `ORC-R4WK4SK6PB.9a4370` |  |
+| Gibbs energy of formation | -7.903 kJ/mol-atom | 806.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | experimental | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 15; `ORC-37FC3SIAD7.95fd6e` |  |
+| Gibbs energy of formation | -8.6511 kJ/mol-atom | 806.15 | α-Zn9Sb7; _alloy: Zn 0.5625_ | model | [1] Zhang 2022 | Table 8, p. 14, row 16; `ORC-UQLMRPUW7V.7b3dc0` |  |
+| Gibbs energy of formation | -7.947 kJ/mol-atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 15; `ORC-I5P7YJ6ZTR.52da14` |  |
+| Gibbs energy of formation | -8.032 kJ/mol-atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 16; `ORC-LJ7NTT3MZM.c4761d` |  |
+| Gibbs energy of formation | -8.032 kJ/mol-atom | 826.15 | β-Zn9Sb7; _alloy: Zn 0.5625_ | experimental | [1] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 13; `ORC-5XSEGZQBR3.d65ba6` |  |
+| Gibbs energy of formation | -8.445 kJ/mol-atom | 826.15 | β-Zn9Sb7; _alloy: Zn 0.5625_ | model | [1] Zhang 2022 | Table 8, p. 14, row 14; `ORC-TVM3BDOS7V.854f9e` |  |
 
 ### Activity / EMF / Gibbs energy (20)
 
@@ -422,26 +422,26 @@ Table: Activity / EMF / Gibbs energy, Sb–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy | -9.508 kJ/mol atom | 420 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.95cc2b` |  |
-| Gibbs energy | -9.7 kJ/mol atom | 420 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.8c8c0f` |  |
-| Gibbs energy | -8.494 kJ/mol atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 21; `ORC-E76ESIXAL7.6898fa` |  |
-| Gibbs energy | -8.8 kJ/mol atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 22; `ORC-GEOHQLQG2H.fbe9d1` |  |
-| Gibbs energy | -6.99 kJ/mol atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 24; `ORC-6OOPELOSIS.803242` |  |
-| Gibbs energy | -8.115 kJ/mol atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 23; `ORC-7A2QTKMYRH.5b6dd2` |  |
-| Gibbs energy | -8210 kJ/mol atom | 700 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 3; `ORC-N4ABGBP2DJ.3cf714` |  |
-| Gibbs energy | -7.946 kJ/mol atom | 700 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.00f5f9` |  |
-| Gibbs energy | -7.674 kJ/mol atom | 750 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.57d4c5` |  |
-| Gibbs energy | -7.465 kJ/mol atom | 750 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.8c87f0` |  |
-| Gibbs energy | -7.126 kJ/mol atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 20; `ORC-NZUTUZNKYH.6bdff7` |  |
-| Gibbs energy | -7.2 kJ/mol atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 19; `ORC-THQ7S4MRBN.0af948` |  |
-| Gibbs energy | -6.916 kJ/mol atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 26; `ORC-NNBDCYEADO.7e788a` |  |
-| Gibbs energy | -7.131 kJ/mol atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | model | [2] Li 2007 | Table 4, p. 4, row 25; `ORC-XD2QFXBABL.6a5fa7` |  |
-| Gibbs energy | -8.115 kJ/mol atom | 804 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.6ded93` |  |
-| Gibbs energy | -8.233 kJ/mol atom | 804 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.0ff417` |  |
-| Gibbs energy | -7.903 kJ/mol atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 18; `ORC-7VPUF5XRGG.29696a` |  |
-| Gibbs energy | -7.982 kJ/mol atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 17; `ORC-R4WK4SK6PB.8c3dda` |  |
-| Gibbs energy | -7.947 kJ/mol atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 15; `ORC-I5P7YJ6ZTR.b1205e` |  |
-| Gibbs energy | -8.032 kJ/mol atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 16; `ORC-LJ7NTT3MZM.b711d1` |  |
+| Gibbs energy | -9.508 kJ/mol atom | 420 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.277959` |  |
+| Gibbs energy | -9.7 kJ/mol atom | 420 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.bacf3a` |  |
+| Gibbs energy | -8.494 kJ/mol atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 21; `ORC-E76ESIXAL7.87c773` |  |
+| Gibbs energy | -8.8 kJ/mol atom | 420 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 22; `ORC-GEOHQLQG2H.681e85` |  |
+| Gibbs energy | -6.99 kJ/mol atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 24; `ORC-6OOPELOSIS.2a4421` |  |
+| Gibbs energy | -8.115 kJ/mol atom | 600 | ε-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 23; `ORC-7A2QTKMYRH.539865` |  |
+| Gibbs energy | -8210 kJ/mol atom | 700 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 3; `ORC-N4ABGBP2DJ.04de68` |  |
+| Gibbs energy | -7.946 kJ/mol atom | 700 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.3d80d7` |  |
+| Gibbs energy | -7.674 kJ/mol atom | 750 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.61faf1` |  |
+| Gibbs energy | -7.465 kJ/mol atom | 750 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.bf60eb` |  |
+| Gibbs energy | -7.126 kJ/mol atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 20; `ORC-NZUTUZNKYH.dd5a49` |  |
+| Gibbs energy | -7.2 kJ/mol atom | 800 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 19; `ORC-THQ7S4MRBN.1397e4` |  |
+| Gibbs energy | -6.916 kJ/mol atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | experimental | [2] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 26; `ORC-NNBDCYEADO.0e3d9d` |  |
+| Gibbs energy | -7.131 kJ/mol atom | 800 | ξ-Sb2Zn3; _alloy: Zn 0.6_ | model | [2] Li 2007 | Table 4, p. 4, row 25; `ORC-XD2QFXBABL.4812bd` |  |
+| Gibbs energy | -8.115 kJ/mol atom | 804 | SbZn; _alloy: Zn 0.5_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.af4015` |  |
+| Gibbs energy | -8.233 kJ/mol atom | 804 | SbZn; _alloy: Zn 0.5_ | model | [2] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.c2e539` |  |
+| Gibbs energy | -7.903 kJ/mol atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 18; `ORC-7VPUF5XRGG.c7c896` |  |
+| Gibbs energy | -7.982 kJ/mol atom | 806 | δ-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 17; `ORC-R4WK4SK6PB.746811` |  |
+| Gibbs energy | -7.947 kJ/mol atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | model | [2] Li 2007 | Table 4, p. 4, row 15; `ORC-I5P7YJ6ZTR.ebdcda` |  |
+| Gibbs energy | -8.032 kJ/mol atom | 826 | δ′-Sb3Zn4; _alloy: Zn 0.571429_ | experimental | [2] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 16; `ORC-LJ7NTT3MZM.a1477c` |  |
 
 ### Crystal structure (5)
 
@@ -466,10 +466,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -479,42 +479,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

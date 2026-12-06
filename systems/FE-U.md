@@ -139,26 +139,26 @@ Table: Enthalpies of formation, Fe–U system (21)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe0.143U0.857 |  | -20.931 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 20; `ORC-7LTO3XUXDK.6c0f84` |  |
-| Fe0.143U0.857 |  | -7.312 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 17; `ORC-WY6QHZTJPW.94afe4` |  |
+| Fe0.143U0.857 |  | -20.931 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 20; `ORC-7LTO3XUXDK.f03a18` |  |
+| Fe0.143U0.857 |  | -7.312 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 17; `ORC-WY6QHZTJPW.6dc157` |  |
 | Fe0.143U0.857 |  | -6.75 unspecified ± 1.3 | 298.15 | experimental |  |  | [1] Chatain 2003; _cites Labroche 2000_ | p. 3; `ORC-KDQSOP2EX7` | “For 1 mol Fe0.143U0.857, ⌬H0f (298 K) ⳱ (-6.75 ± 1.3) kJ/mol.” |
 | Fe0.143U0.857 |  | -2.33 kJ/mol (basis unstated) ± 0.72 | 298.15 | model |  |  | [1] Chatain 2003; _cites Ivanov 1962_ | Table 7, p. 8, row 18; `ORC-TTQMN7RO73.4fff1b` |  |
-| Fe0.66U0.33 |  | -30.08 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Kurata 2003_ | Table 7, p. 8, row 15; `ORC-RCRNRAUCL2.3e7f06` |  |
-| Fe0.66U0.33 |  | -20.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Campbell 1977_ [doi](https://doi.org/10.1007/bf02642864) | Table 7, p. 8, row 8; `ORC-X55MHENXWS.2cd47e` |  |
+| Fe0.66U0.33 |  | -30.08 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Kurata 2003_ | Table 7, p. 8, row 15; `ORC-RCRNRAUCL2.dfa383` |  |
+| Fe0.66U0.33 |  | -20.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Campbell 1977_ [doi](https://doi.org/10.1007/bf02642864) | Table 7, p. 8, row 8; `ORC-X55MHENXWS.bd6323` |  |
 | Fe0.66U0.33 |  | -16.3 kJ/mol (basis unstated) ± 0.6 | 298.15 | model |  |  | [1] Chatain 2003; _cites Labroche 2000_ | Table 7, p. 8, row 5; `ORC-VBXKMZ6DZF.444747` |  |
-| Fe0.66U0.33 |  | -15.886 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 6; `ORC-YH6KSH5EMG.116370` |  |
+| Fe0.66U0.33 |  | -15.886 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 6; `ORC-YH6KSH5EMG.591fe9` |  |
 | Fe0.66U0.33 |  | -14.01 kJ/mol (basis unstated) ± 1.8 | 298.15 | model |  |  | [1] Chatain 2003; _cites Antony 1996_ [doi](https://doi.org/10.1016/0022-3115%2895%2900164-6) | Table 7, p. 8, row 7; `ORC-MK4JLSOV4H.152668` |  |
 | Fe0.66U0.33 |  | -10.739 kJ/mol (basis unstated) ± 0.42 | 298.15 | model |  |  | [1] Chatain 2003; _cites Akhachinskiy 1962_ | Table 7, p. 8, row 9; `ORC-7LTITR3YTS.b419b9` |  |
-| Fe2U |  | -34.112 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 14; `ORC-IV62NRD2EY.0e33ca` |  |
-| Fe2U |  | -25.314 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Okamoto 1993_ [doi](https://doi.org/10.1007/bf02668229) | Table 7, p. 8, row 13; `ORC-HCLBHQ4LF6.4264b3` |  |
+| Fe2U |  | -34.112 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 14; `ORC-IV62NRD2EY.a37365` |  |
+| Fe2U |  | -25.314 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Okamoto 1993_ [doi](https://doi.org/10.1007/bf02668229) | Table 7, p. 8, row 13; `ORC-HCLBHQ4LF6.882fba` |  |
 | Fe2U |  | -23.54 kJ/mol (basis unstated) ± 0.45 | 298.15 | model |  |  | [1] Chatain 2003; _cites Kanno 1974_ | Table 7, p. 8, row 10; `ORC-CIRZQSRDRD.64fe30` |  |
-| Fe2U |  | -16.922 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 11; `ORC-CTC5MS5ZZV.6f0bb8` |  |
+| Fe2U |  | -16.922 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003 | Table 7, p. 8, row 11; `ORC-CTC5MS5ZZV.d57a8f` |  |
 | Fe2U | [Fe2U](https://data.orchid-project.org/compounds/Fe2U.html) | -16.3 kJ/mol-atom ± 0.6 | 298.15 | experimental | -9.82 (mp-aaaabfdq) | -8.017 (oqmd-19298) | [1] Chatain 2003; _cites Labroche 2000_ | Table 3, p. 3, row 3; `ORC-SB3XW4RX7Z.0a16cb` |  |
-| Fe2U |  | -15.025 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Gardie 1992_ [doi](https://doi.org/10.1016/0022-3115%2892%2990422-h) | Table 7, p. 8, row 12; `ORC-YVE44YNJYL.a555a7` |  |
+| Fe2U |  | -15.025 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Gardie 1992_ [doi](https://doi.org/10.1016/0022-3115%2892%2990422-h) | Table 7, p. 8, row 12; `ORC-YVE44YNJYL.3db9c5` |  |
 | Fe2U | [Fe2U](https://data.orchid-project.org/compounds/Fe2U.html) | -14.01 kJ/mol-atom ± 1.8 | 298.15 | experimental | -9.82 (mp-aaaabfdq) | -8.017 (oqmd-19298) | [1] Chatain 2003; _cites Antony 1996_ [doi](https://doi.org/10.1016/0022-3115%2895%2900164-6) | Table 3, p. 3, row 2; `ORC-CN3ILEUCE2.2aaf0a` |  |
 | Fe2U | [Fe2U](https://data.orchid-project.org/compounds/Fe2U.html) | -10.74 kJ/mol-atom ± 0.42 | 298.15 | experimental | -9.82 (mp-aaaabfdq) | -8.017 (oqmd-19298) | [1] Chatain 2003; _cites Akhachinskiy 1962_ | Table 3, p. 3, row 1; `ORC-STB5INE33U.082a43` |  |
-| FeU6 |  | -26.438 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Okamoto 1993_ [doi](https://doi.org/10.1007/bf02668229) | Table 7, p. 8, row 19; `ORC-XOOMW3BU7D.d7ee3d` |  |
-| FeU6 |  | -21.343 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Kurata 2003_ | Table 7, p. 8, row 21; `ORC-IL73XN3XZM.137782` |  |
+| FeU6 |  | -26.438 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Okamoto 1993_ [doi](https://doi.org/10.1007/bf02668229) | Table 7, p. 8, row 19; `ORC-XOOMW3BU7D.04b9d2` |  |
+| FeU6 |  | -21.343 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Chatain 2003; _cites Kurata 2003_ | Table 7, p. 8, row 21; `ORC-IL73XN3XZM.cc063a` |  |
 | FeU6 |  | -6.75 kJ/mol (basis unstated) ± 1.3 | 298.15 | model |  |  | [1] Chatain 2003; _cites Labroche 2000_ | Table 7, p. 8, row 16; `ORC-IZTHDDOKTE.101091` |  |
 
 ## Other properties
@@ -178,18 +178,18 @@ Table: Formation, Fe–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -5.4 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Leibowitz 1991_ [doi](https://doi.org/10.1016/0022-3115%2891%2990531-b) | Table 1, p. 3, row 6; `ORC-4ZTXCCW6MT` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -14.7 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Okamoto 1995_ | Table 1, p. 3, row 5; `ORC-ALCQKNUDAG` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -13 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | unspecified | [2] Kurata 1998; _cites Chiotti 1981_ | Table 1, p. 3, row 4; `ORC-CJVOL7CSNH` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -17.9 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Gardie 1992_ [doi](https://doi.org/10.1016/0022-3115%2892%2990422-h) | Table 1, p. 3, row 2; `ORC-CVGF3TMBIA` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -20 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Yoshihara 1974_ [doi](https://doi.org/10.1016/0022-1902%2874%2980014-x) | Table 1, p. 3, row 3; `ORC-K3XXTNUK6P` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -20.1 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998 | Table 1, p. 3, row 1; `ORC-NNWHGV32EF` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -13.4 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | unspecified | [2] Kurata 1998; _cites Chiotti 1981_ | Table 1, p. 3, row 10; `ORC-357XDIZZRU` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -3.1 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Leibowitz 1991_ [doi](https://doi.org/10.1016/0022-3115%2891%2990531-b) | Table 1, p. 3, row 12; `ORC-DGSCG2DR4N` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -18.5 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Yoshihara 1974_ [doi](https://doi.org/10.1016/0022-1902%2874%2980014-x) | Table 1, p. 3, row 9; `ORC-E35FUXJKCM` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -18.4 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Gardie 1992_ [doi](https://doi.org/10.1016/0022-3115%2892%2990422-h) | Table 1, p. 3, row 8; `ORC-EQEIUEKF4L` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -15.7 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Okamoto 1995_ | Table 1, p. 3, row 11; `ORC-JIG7I5ZCSG` |  |
-| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -18.8 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998 | Table 1, p. 3, row 7; `ORC-SOIZICWXLT` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -5.4 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Leibowitz 1991_ [doi](https://doi.org/10.1016/0022-3115%2891%2990531-b) | Table 1, p. 3, row 6; `ORC-4ZTXCCW6MT.7c2db6` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -14.7 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Okamoto 1995_ | Table 1, p. 3, row 5; `ORC-ALCQKNUDAG.a45eb8` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -13 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | unspecified | [2] Kurata 1998; _cites Chiotti 1981_ | Table 1, p. 3, row 4; `ORC-CJVOL7CSNH.576c75` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -17.9 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Gardie 1992_ [doi](https://doi.org/10.1016/0022-3115%2892%2990422-h) | Table 1, p. 3, row 2; `ORC-CVGF3TMBIA.234c71` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -20 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Yoshihara 1974_ [doi](https://doi.org/10.1016/0022-1902%2874%2980014-x) | Table 1, p. 3, row 3; `ORC-K3XXTNUK6P.21947d` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -20.1 kJ/mol-atom | 998 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998 | Table 1, p. 3, row 1; `ORC-NNWHGV32EF.dc9e48` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -13.4 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | unspecified | [2] Kurata 1998; _cites Chiotti 1981_ | Table 1, p. 3, row 10; `ORC-357XDIZZRU.1d4c0b` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -3.1 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Leibowitz 1991_ [doi](https://doi.org/10.1016/0022-3115%2891%2990531-b) | Table 1, p. 3, row 12; `ORC-DGSCG2DR4N.a4c37c` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -18.5 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Yoshihara 1974_ [doi](https://doi.org/10.1016/0022-1902%2874%2980014-x) | Table 1, p. 3, row 9; `ORC-E35FUXJKCM.233d8d` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -18.4 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | experimental | [2] Kurata 1998; _cites Gardie 1992_ [doi](https://doi.org/10.1016/0022-3115%2892%2990422-h) | Table 1, p. 3, row 8; `ORC-EQEIUEKF4L.c3c26e` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -15.7 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998; _cites Okamoto 1995_ | Table 1, p. 3, row 11; `ORC-JIG7I5ZCSG.8d7308` |  |
+| Gibbs energy of formation; _printed: Gibbs energy of Fe2U formation_ | -18.8 kJ/mol-atom | 1504 | Fe2U; _alloy: U 0.333333_ | model | [2] Kurata 1998 | Table 1, p. 3, row 7; `ORC-SOIZICWXLT.04ee96` |  |
 
 ### Activity / EMF / Gibbs energy (2)
 
@@ -219,10 +219,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -232,42 +232,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

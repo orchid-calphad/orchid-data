@@ -88,22 +88,22 @@ Table: Enthalpies of formation, Li–Pb system (16)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Li10Pb3 |  | -22 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 6; `ORC-SRRGTB4C6V` |  |
+| Li10Pb3 |  | -22 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 6; `ORC-SRRGTB4C6V.6eaa64` |  |
 | Li3Pb |  | -37.02 kJ/mol-atom ± 0.75 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Kalyanaraman 1982_ | Table 2, p. 2, row 8; `ORC-OHD2XWASAP` |  |
 | Li3Pb |  | -34.56 kJ/mol-atom ± 2.07 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Seith 1937_ | Table 2, p. 2, row 7; `ORC-VFIGWI7JDX` |  |
-| Li3Pb |  | -31.61 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 9; `ORC-V2CZ77GJUG` |  |
+| Li3Pb |  | -31.61 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 9; `ORC-V2CZ77GJUG.e926ba` |  |
 | Li4Pb |  | -34.06 kJ/mol-atom ± 2.04 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Seith 1937_ | Table 2, p. 2, row 1; `ORC-D7P6BZHDG2` |  |
-| Li4Pb |  | -26.81 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 2; `ORC-BCM6MB3NII` |  |
+| Li4Pb |  | -26.81 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 2; `ORC-BCM6MB3NII.e8cc3f` |  |
 | Li5Pb2 |  | -33.34 kJ/mol-atom ± 2 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Seith 1937_ | Table 2, p. 2, row 11; `ORC-X36D6HBRJ6` |  |
-| Li5Pb2 |  | -31 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 12; `ORC-ZU4IHATQRW` |  |
+| Li5Pb2 |  | -31 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 12; `ORC-ZU4IHATQRW.9d668f` |  |
 | Li7Pb2 |  | -35.14 kJ/mol-atom ± 2.11 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Seith 1937_ | Table 2, p. 2, row 3; `ORC-MGTI56NPGO` |  |
 | Li7Pb2 |  | -33.48 kJ/mol-atom ± 0.5 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Kalyanaraman 1982_ | Table 2, p. 2, row 4; `ORC-OHQ5J7W5VN` |  |
-| Li7Pb2 |  | -31.03 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 5; `ORC-U6PD4KRMCC` |  |
-| Li8Pb3 |  | -22.28 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 10; `ORC-LEGB6YEQY4` |  |
+| Li7Pb2 |  | -31.03 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 5; `ORC-U6PD4KRMCC.424526` |  |
+| Li8Pb3 |  | -22.28 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 10; `ORC-LEGB6YEQY4.1dab7b` |  |
 | αLiPb |  | -30.3 kJ/mol-atom ± 1.82 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Seith 1937_ | Table 2, p. 2, row 13; `ORC-OFZXBRQQKY` |  |
-| αLiPb |  | -26.44 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 15; `ORC-LZKQKVR4HB` |  |
+| αLiPb |  | -26.44 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 15; `ORC-LZKQKVR4HB.dc5a2c` |  |
 | αLiPb |  | -24.25 kJ/mol-atom ± 0.55 | 298.15 | DFT |  |  | [1] Zhou 2016; _cites Kalyanaraman 1982_ | Table 2, p. 2, row 14; `ORC-SUAON346AR` |  |
-| βLiPb |  | -1.08 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 16; `ORC-GGFVSTEJN4` |  |
+| βLiPb |  | -1.08 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2016 | Table 2, p. 2, row 16; `ORC-GGFVSTEJN4.8f68f4` |  |
 
 ## Other properties
 
@@ -135,25 +135,25 @@ Table: Crystal structure, Li–Pb system
 | Lattice b | 4.757 Å | 298.15 | Li8Pb3; _alloy: Pb 0.272727_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 1, p. 2, row 7; `ORC-Q3S7FCP23A.73bc51` |  |
 | Lattice c | 8.589 Å | 298.15 | Li7Pb2; _alloy: Pb 0.222222_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 1, p. 2, row 4; `ORC-JV7MMESE7P.9cb5c2` |  |
 | Lattice c | 11.03 Å | 298.15 | Li8Pb3; _alloy: Pb 0.272727_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 1, p. 2, row 7; `ORC-Q3S7FCP23A.30ad59` |  |
-| Molar volume; _printed: V0_ | 19.91 Å3/atom | 0 | Li10Pb3; _alloy: Pb 0.230769_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 7; `ORC-BYNZLGO6D6` |  |
-| Molar volume; _printed: V0_ | 19.7 Å3/atom |  | Li10Pb3; _alloy: Pb 0.230769_ | experimental | [1] Zhou 2016; _cites Rollier 1939_ | Table 4, p. 4, row 8; `ORC-GUXKZZQUNK` |  |
-| Molar volume; _printed: V0_ | 18.78 Å3/atom | 0 | Li3Pb; _alloy: Pb 0.25_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 9; `ORC-HPSXIQX3HX` |  |
-| Molar volume; _printed: V0_ | 18.69 Å3/atom |  | Li3Pb; _alloy: Pb 0.25_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 4, p. 4, row 10; `ORC-ONCV2O3V3J` |  |
-| Molar volume; _printed: V0_ | 18.6 Å3/atom | 0 | Li4Pb; _alloy: Pb 0.2_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 3; `ORC-2NGI5GOST2.e1038d` |  |
-| Molar volume; _printed: V0_ | 18.74 Å3/atom |  | Li4Pb; _alloy: Pb 0.2_ | experimental | [1] Zhou 2016; _cites Zalkin 1958_ [doi](https://doi.org/10.1021/j150564a013) | Table 4, p. 4, row 4; `ORC-HO2FND2RFQ.9873b7` |  |
-| Molar volume; _printed: V0_ | 19.54 Å3/atom | 0 | Li5Pb2; _alloy: Pb 0.285714_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 13; `ORC-IHMJ6XM7N5` |  |
-| Molar volume; _printed: V0_ | 18.7 Å3/atom | 0 | Li7Pb2; _alloy: Pb 0.222222_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 5; `ORC-3AI26NTLDP` |  |
-| Molar volume; _printed: V0_ | 18.65 Å3/atom |  | Li7Pb2; _alloy: Pb 0.222222_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 4, p. 4, row 6; `ORC-DDMDEDNUOK` |  |
-| Molar volume; _printed: V0_ | 20.39 Å3/atom | 0 | Li8Pb3; _alloy: Pb 0.272727_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 11; `ORC-DGQXNBOJAF` |  |
-| Molar volume; _printed: V0_ | 19.03 Å3/atom |  | Li8Pb3; _alloy: Pb 0.272727_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 4, p. 4, row 12; `ORC-YDGL2FWBKN` |  |
-| Molar volume; _printed: V0_ | 22.18 Å3/atom |  | αLiPb; _alloy: Pb 0.5_ | experimental | [1] Zhou 2016; _cites Zalkin 1957_ [doi](https://doi.org/10.1021/j150556a034) | Table 4, p. 4, row 15; `ORC-47H3J47SAG` |  |
-| Molar volume; _printed: V0_ | 22.8 Å3/atom | 0 | αLiPb; _alloy: Pb 0.5_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 14; `ORC-MAG4RGUQKC` |  |
-| Molar volume; _printed: V0_ | 22.62 Å3/atom |  | βLiPb; _alloy: Pb 0.5_ | experimental | [1] Zhou 2016; _cites Zalkin 1957_ [doi](https://doi.org/10.1021/j150556a034) | Table 4, p. 4, row 17; `ORC-LKFGURDX3X` |  |
-| Molar volume; _printed: V0_ | 24.48 Å3/atom | 0 | βLiPb; _alloy: Pb 0.5_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 16; `ORC-VPHM2T2TNM` |  |
+| Molar volume; _printed: V0_ | 19.91 Å3/atom | 0 | Li10Pb3; _alloy: Pb 0.230769_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 7; `ORC-BYNZLGO6D6.258f50` |  |
+| Molar volume; _printed: V0_ | 19.7 Å3/atom |  | Li10Pb3; _alloy: Pb 0.230769_ | experimental | [1] Zhou 2016; _cites Rollier 1939_ | Table 4, p. 4, row 8; `ORC-GUXKZZQUNK.a2c734` |  |
+| Molar volume; _printed: V0_ | 18.78 Å3/atom | 0 | Li3Pb; _alloy: Pb 0.25_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 9; `ORC-HPSXIQX3HX.6a9060` |  |
+| Molar volume; _printed: V0_ | 18.69 Å3/atom |  | Li3Pb; _alloy: Pb 0.25_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 4, p. 4, row 10; `ORC-ONCV2O3V3J.5dc99e` |  |
+| Molar volume; _printed: V0_ | 18.6 Å3/atom | 0 | Li4Pb; _alloy: Pb 0.2_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 3; `ORC-2NGI5GOST2.be2c16` |  |
+| Molar volume; _printed: V0_ | 18.74 Å3/atom |  | Li4Pb; _alloy: Pb 0.2_ | experimental | [1] Zhou 2016; _cites Zalkin 1958_ [doi](https://doi.org/10.1021/j150564a013) | Table 4, p. 4, row 4; `ORC-HO2FND2RFQ.974a57` |  |
+| Molar volume; _printed: V0_ | 19.54 Å3/atom | 0 | Li5Pb2; _alloy: Pb 0.285714_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 13; `ORC-IHMJ6XM7N5.a25da8` |  |
+| Molar volume; _printed: V0_ | 18.7 Å3/atom | 0 | Li7Pb2; _alloy: Pb 0.222222_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 5; `ORC-3AI26NTLDP.9dfda9` |  |
+| Molar volume; _printed: V0_ | 18.65 Å3/atom |  | Li7Pb2; _alloy: Pb 0.222222_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 4, p. 4, row 6; `ORC-DDMDEDNUOK.48499b` |  |
+| Molar volume; _printed: V0_ | 20.39 Å3/atom | 0 | Li8Pb3; _alloy: Pb 0.272727_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 11; `ORC-DGQXNBOJAF.ea8ef0` |  |
+| Molar volume; _printed: V0_ | 19.03 Å3/atom |  | Li8Pb3; _alloy: Pb 0.272727_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 4, p. 4, row 12; `ORC-YDGL2FWBKN.250e62` |  |
+| Molar volume; _printed: V0_ | 22.18 Å3/atom |  | αLiPb; _alloy: Pb 0.5_ | experimental | [1] Zhou 2016; _cites Zalkin 1957_ [doi](https://doi.org/10.1021/j150556a034) | Table 4, p. 4, row 15; `ORC-47H3J47SAG.82f9e5` |  |
+| Molar volume; _printed: V0_ | 22.8 Å3/atom | 0 | αLiPb; _alloy: Pb 0.5_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 14; `ORC-MAG4RGUQKC.c2ba4a` |  |
+| Molar volume; _printed: V0_ | 22.62 Å3/atom |  | βLiPb; _alloy: Pb 0.5_ | experimental | [1] Zhou 2016; _cites Zalkin 1957_ [doi](https://doi.org/10.1021/j150556a034) | Table 4, p. 4, row 17; `ORC-LKFGURDX3X.2c0593` |  |
+| Molar volume; _printed: V0_ | 24.48 Å3/atom | 0 | βLiPb; _alloy: Pb 0.5_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 16; `ORC-VPHM2T2TNM.e34e95` |  |
 | lattice unspecified angle | 104.5 deg | 298.15 | Li8Pb3; _alloy: Pb 0.272727_ | experimental | [1] Zhou 2016; _cites Zalkin 1956_ [doi](https://doi.org/10.1021/j150536a022) | Table 1, p. 2, row 7; `ORC-Q3S7FCP23A.105940` |  |
 | lattice unspecified angle | 89.5 deg | 298.15 | αLiPb; _alloy: Pb 0.5_ | experimental | [1] Zhou 2016; _cites Zalkin 1957_ [doi](https://doi.org/10.1021/j150556a034) | Table 1, p. 2, row 8; `ORC-AAVBVLHT5T.5001c3` |  |
-| volume; _printed: V0_ | 18.6 Å3/atom | 0 | Li4Pb (Li22Pb5); _alloy: Pb 0.2_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 3; `ORC-2NGI5GOST2.0d446a` |  |
-| volume; _printed: V0_ | 18.74 Å3/atom |  | Li4Pb (Li22Pb5); _alloy: Pb 0.2_ | experimental | [1] Zhou 2016; _cites Zalkin 1958_ [doi](https://doi.org/10.1021/j150564a013) | Table 4, p. 4, row 4; `ORC-HO2FND2RFQ.aea497` |  |
+| volume; _printed: V0_ | 18.6 Å3/atom | 0 | Li4Pb (Li22Pb5); _alloy: Pb 0.2_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 3; `ORC-2NGI5GOST2.974178` |  |
+| volume; _printed: V0_ | 18.74 Å3/atom |  | Li4Pb (Li22Pb5); _alloy: Pb 0.2_ | experimental | [1] Zhou 2016; _cites Zalkin 1958_ [doi](https://doi.org/10.1021/j150564a013) | Table 4, p. 4, row 4; `ORC-HO2FND2RFQ.c32bde` |  |
 
 ### Other property (1)
 
@@ -161,7 +161,7 @@ Table: Other property, Li–Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B0_ | 22.88 GPa | 0 | Li4Pb (Li22Pb5); _alloy: Pb 0.2_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 3; `ORC-2NGI5GOST2.dff09a` |  |
+| bulk modulus; _printed: B0_ | 22.88 GPa | 0 | Li4Pb (Li22Pb5); _alloy: Pb 0.2_ | DFT | [1] Zhou 2016 | Table 4, p. 4, row 3; `ORC-2NGI5GOST2.40b630` |  |
 
 ## Sources
 
@@ -171,10 +171,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -184,42 +184,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

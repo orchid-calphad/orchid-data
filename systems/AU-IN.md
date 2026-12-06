@@ -299,23 +299,23 @@ Table: Activity / EMF / Gibbs energy, Au–In system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG_ | -11457 J/mol | 298.15 | Au3In; _alloy: In 0.25_ | model | [3] Liu 2003 | Table 4, p. 7, row 5; `ORC-JMPANJV7D6` |  |
-| Gibbs energy; _printed: ΔG_ | -19478 J/mol | 298.15 | AuIn; _alloy: In 0.5_ | model | [3] Liu 2003 | Table 4, p. 7, row 14; `ORC-JFXH44HUTJ` |  |
-| Gibbs energy; _printed: ΔG_ | -23459 J/mol | 298.15 | AuIn2; _alloy: In 0.666667_ | model | [3] Liu 2003 | Table 4, p. 7, row 16; `ORC-WNL5LBIUOB` |  |
-| Gibbs energy; _printed: ΔG_ | -15528 J/mol | 298.15 | Ψ | model | [3] Liu 2003 | Table 4, p. 7, row 11; `ORC-2ZMRXVOD2S` |  |
-| Gibbs energy; _printed: ΔG_ | -9965 J/mol | 298.15 | β | model | [3] Liu 2003 | Table 4, p. 7, row 1; `ORC-PFCLKQ7EG5` |  |
-| Gibbs energy; _printed: ΔG_ | -10307 J/mol | 298.15 | β' | model | [3] Liu 2003 | Table 4, p. 7, row 3; `ORC-N7YCY5RHKL` |  |
-| Gibbs energy; _printed: ΔG_ | -12919 J/mol | 298.15 | γ | model | [3] Liu 2003 | Table 4, p. 7, row 9; `ORC-4AZUFGAQZK` |  |
-| Gibbs energy; _printed: ΔG_ | -13422 J/mol | 298.15 | γ' | model | [3] Liu 2003 | Table 4, p. 7, row 7; `ORC-RO7ROZ3TRV` |  |
-| Gibbs energy; _printed: ΔG_ | -10850 J/mol | 473.15 | β' | model | [3] Liu 2003 | Table 4, p. 7, row 4; `ORC-ZAZ3ILAYT7` |  |
-| Gibbs energy; _printed: ΔG_ | -10798 J/mol | 550.15 | β | model | [3] Liu 2003 | Table 4, p. 7, row 2; `ORC-NXYWFCXCVX` |  |
-| Gibbs energy; _printed: ΔG_ | -18823 J/mol | 573.15 | AuIn; _alloy: In 0.5_ | model | [3] Liu 2003 | Table 4, p. 7, row 15; `ORC-N4DVREK3QV` |  |
-| Gibbs energy; _printed: ΔG_ | -20068 J/mol | 573.15 | AuIn2; _alloy: In 0.666667_ | model | [3] Liu 2003 | Table 4, p. 7, row 17; `ORC-JH7BIZNYM2` |  |
-| Gibbs energy; _printed: ΔG_ | -16270 J/mol | 573.15 | Ψ | model | [3] Liu 2003 | Table 4, p. 7, row 12; `ORC-I77DBAQTRM` |  |
-| Gibbs energy; _printed: ΔG_ | -13987 J/mol | 573.15 | γ' | model | [3] Liu 2003 | Table 4, p. 7, row 8; `ORC-ONJWBCBH2Q` |  |
-| Gibbs energy; _printed: ΔG_ | -12556 J/mol | 673.15 | Au3In; _alloy: In 0.25_ | model | [3] Liu 2003 | Table 4, p. 7, row 6; `ORC-OYNLV7CRLK` |  |
-| Gibbs energy; _printed: ΔG_ | -16540 J/mol | 673.15 | Ψ | model | [3] Liu 2003 | Table 4, p. 7, row 13; `ORC-MLLAVS4XX4` |  |
-| Gibbs energy; _printed: ΔG_ | -14222 J/mol | 673.15 | γ | model | [3] Liu 2003 | Table 4, p. 7, row 10; `ORC-RCW3EOKOZA` |  |
+| Gibbs energy; _printed: ΔG_ | -11457 J/mol | 298.15 | Au3In; _alloy: In 0.25_ | model | [3] Liu 2003 | Table 4, p. 7, row 5; `ORC-JMPANJV7D6.5b46bb` |  |
+| Gibbs energy; _printed: ΔG_ | -19478 J/mol | 298.15 | AuIn; _alloy: In 0.5_ | model | [3] Liu 2003 | Table 4, p. 7, row 14; `ORC-JFXH44HUTJ.ba57b6` |  |
+| Gibbs energy; _printed: ΔG_ | -23459 J/mol | 298.15 | AuIn2; _alloy: In 0.666667_ | model | [3] Liu 2003 | Table 4, p. 7, row 16; `ORC-WNL5LBIUOB.b5eef4` |  |
+| Gibbs energy; _printed: ΔG_ | -15528 J/mol | 298.15 | Ψ | model | [3] Liu 2003 | Table 4, p. 7, row 11; `ORC-2ZMRXVOD2S.d14cbc` |  |
+| Gibbs energy; _printed: ΔG_ | -9965 J/mol | 298.15 | β | model | [3] Liu 2003 | Table 4, p. 7, row 1; `ORC-PFCLKQ7EG5.06a4d6` |  |
+| Gibbs energy; _printed: ΔG_ | -10307 J/mol | 298.15 | β' | model | [3] Liu 2003 | Table 4, p. 7, row 3; `ORC-N7YCY5RHKL.5162d3` |  |
+| Gibbs energy; _printed: ΔG_ | -12919 J/mol | 298.15 | γ | model | [3] Liu 2003 | Table 4, p. 7, row 9; `ORC-4AZUFGAQZK.c4ef55` |  |
+| Gibbs energy; _printed: ΔG_ | -13422 J/mol | 298.15 | γ' | model | [3] Liu 2003 | Table 4, p. 7, row 7; `ORC-RO7ROZ3TRV.c8bdcb` |  |
+| Gibbs energy; _printed: ΔG_ | -10850 J/mol | 473.15 | β' | model | [3] Liu 2003 | Table 4, p. 7, row 4; `ORC-ZAZ3ILAYT7.8bcd5a` |  |
+| Gibbs energy; _printed: ΔG_ | -10798 J/mol | 550.15 | β | model | [3] Liu 2003 | Table 4, p. 7, row 2; `ORC-NXYWFCXCVX.c28558` |  |
+| Gibbs energy; _printed: ΔG_ | -18823 J/mol | 573.15 | AuIn; _alloy: In 0.5_ | model | [3] Liu 2003 | Table 4, p. 7, row 15; `ORC-N4DVREK3QV.6b70e0` |  |
+| Gibbs energy; _printed: ΔG_ | -20068 J/mol | 573.15 | AuIn2; _alloy: In 0.666667_ | model | [3] Liu 2003 | Table 4, p. 7, row 17; `ORC-JH7BIZNYM2.e774de` |  |
+| Gibbs energy; _printed: ΔG_ | -16270 J/mol | 573.15 | Ψ | model | [3] Liu 2003 | Table 4, p. 7, row 12; `ORC-I77DBAQTRM.d45461` |  |
+| Gibbs energy; _printed: ΔG_ | -13987 J/mol | 573.15 | γ' | model | [3] Liu 2003 | Table 4, p. 7, row 8; `ORC-ONJWBCBH2Q.7617c5` |  |
+| Gibbs energy; _printed: ΔG_ | -12556 J/mol | 673.15 | Au3In; _alloy: In 0.25_ | model | [3] Liu 2003 | Table 4, p. 7, row 6; `ORC-OYNLV7CRLK.a00b53` |  |
+| Gibbs energy; _printed: ΔG_ | -16540 J/mol | 673.15 | Ψ | model | [3] Liu 2003 | Table 4, p. 7, row 13; `ORC-MLLAVS4XX4.e59d8d` |  |
+| Gibbs energy; _printed: ΔG_ | -14222 J/mol | 673.15 | γ | model | [3] Liu 2003 | Table 4, p. 7, row 10; `ORC-RCW3EOKOZA.9ff744` |  |
 
 ### Crystal structure (44)
 
@@ -379,10 +379,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -392,42 +392,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

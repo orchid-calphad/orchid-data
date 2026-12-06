@@ -34,8 +34,8 @@ Table: Enthalpies of formation, Cu system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cu-fcc |  | 0 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2007 | Table 1, p. 4, row 1; `ORC-DT52EQ3BEX` |  |
-| fcc-Cu |  | 0 kJ/mol-atom | 0 | DFT |  |  | [2] Zhou 2010 | Table 2, p. 3, row 1; `ORC-CRKNTRUNLX.931c23` |  |
+| Cu-fcc |  | 0 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2007 | Table 1, p. 4, row 1; `ORC-DT52EQ3BEX.0f870f` |  |
+| fcc-Cu |  | 0 kJ/mol-atom | 0 | DFT |  |  | [2] Zhou 2010 | Table 2, p. 3, row 1; `ORC-CRKNTRUNLX.06563b` |  |
 
 ## Other properties
 
@@ -45,11 +45,11 @@ Table: Mixing / partial, Cu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 1673 | liquid; _alloy: Cu 1_ | experimental | [3] Turchanin 2003 | Table 1, p. 3, row 1; `ORC-TXBDHTVQ6B.492950` |  |
-| Enthalpy of mixing; _printed: ΔHE_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Cu 1_ | experimental | [4] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.058b39` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 1873 | liquid; _alloy: Cu 1_ | experimental | [3] Turchanin 2003 | Table 1, p. 3, row 4; `ORC-BVC43B4VRA.69b1a3` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Cu 1_ | experimental | [4] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.46cae2` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Cu 1_ | experimental | [4] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.4c00bd` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 1673 | liquid; _alloy: Cu 1_ | experimental | [3] Turchanin 2003 | Table 1, p. 3, row 1; `ORC-TXBDHTVQ6B.ac8dd3` |  |
+| Enthalpy of mixing; _printed: ΔHE_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Cu 1_ | experimental | [4] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.78667d` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 1873 | liquid; _alloy: Cu 1_ | experimental | [3] Turchanin 2003 | Table 1, p. 3, row 4; `ORC-BVC43B4VRA.5368c8` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Cu 1_ | experimental | [4] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.39f980` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 0 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Cu 1_ | experimental | [4] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.2cfc42` |  |
 
 ### Heat capacity / entropy / enthalpy (1)
 
@@ -57,7 +57,7 @@ Table: Heat capacity / entropy / enthalpy, Cu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Entropy of fusion (-B)_ | 9.627 J/mol (basis unstated)/K |  | Cu (fcc) | unspecified | [5] Kao 1993; _cites ref. 7_ | Table 1, p. 3, row 1; `ORC-X3DWQAYIPD` |  |
+| Entropy; _printed: Entropy of fusion (-B)_ | 9.627 J/mol (basis unstated)/K |  | Cu (fcc) | unspecified | [5] Kao 1993; _cites ref. 7_ | Table 1, p. 3, row 1; `ORC-X3DWQAYIPD.512f40` |  |
 
 ### Activity / EMF / Gibbs energy (34)
 
@@ -65,40 +65,40 @@ Table: Activity / EMF / Gibbs energy, Cu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG0 \[printed: −76590\]_ | -76590 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fitzner 1978_ | Table 3, p. 9, row 35; `ORC-3EFJSN4QOF.495051` |  |
-| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −76200, −75820\]_ | -76200 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Diaz 1967_ | Table 3, p. 9, row 10; `ORC-4UXMCVB6KX.5e69cb` |  |
-| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −75400, −73550\]_ | -75400 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fitzner 1979_ [doi](https://doi.org/10.1179/030716979803276255) | Table 3, p. 9, row 37; `ORC-7U23KLOAO4.f871f7` |  |
-| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −76130, −75000\]_ | -76130 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 71Jac_ | Table 3, p. 9, row 23; `ORC-NMBWFWIITG.62f46f` |  |
-| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −76900, −75960\]_ | -76900 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Wilder 1966_ | Table 3, p. 9, row 9; `ORC-S3NQ2UDDAZ.ebddcf` |  |
-| Gibbs energy; _printed: ΔG0 at 1400 K \[printed: −78380, −77920\]_ | -78380 J/mol | 1400 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 9, row 39; `ORC-DPSOLMSOUE.eaa5e3` |  |
-| Gibbs energy; _printed: ΔG0_ | -78380 J/mol | 1400 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 10, row 14; `ORC-WN4CVXI72W` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −76650\]_ | -76650 J/mol | 1408 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Nanda 1970_ [doi](https://doi.org/10.1007/bf02900236) | Table 3, p. 9, row 20; `ORC-XZ62TAIPXP.9bf65f` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −76660\]_ | -76660 J/mol | 1418 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Rickert 1966_ [doi](https://doi.org/10.1016/0013-4686%2866%2985009-0) | Table 3, p. 9, row 8; `ORC-7BFVWN7U2H.586d9b` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −79570\]_ | -79570 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Moser 1975_ | Table 3, p. 9, row 33; `ORC-56337Y7FXN.f880db` |  |
-| Gibbs energy; _printed: ΔG0 at 1423 K \[printed: −85530, −85690\]_ | -85530 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites M 1967_ | Table 3, p. 9, row 11; `ORC-HLI7SHVJ2U.d1232a` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −75460\]_ | -75460 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fischer 1970_ [doi](https://doi.org/10.1002/srin.197003613) | Table 3, p. 9, row 19; `ORC-L5X7GLZTTJ.ba2b82` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −73640\]_ | -73640 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Janke 1975_ | Table 3, p. 9, row 32; `ORC-XAKXVF5BJV.4df163` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −77920\]_ | -77920 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Pluschkell 1965_ | Table 3, p. 9, row 5; `ORC-XB4JYCNZTJ.0149b2` |  |
-| Gibbs energy; _printed: ΔG0_ | -74600 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Sudavtsova 1979_ | Table 3, p. 10, row 2; `ORC-2ZXJFN7YTS.d2db4d` |  |
-| Gibbs energy; _printed: ΔG0 at 1473 K \[printed: −76200, −75820\]_ | -75820 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Diaz 1967_ | Table 3, p. 9, row 10; `ORC-4UXMCVB6KX.d6fb81` |  |
-| Gibbs energy; _printed: ΔG0 at 1473 K \[printed: −75400, −73550\]_ | -73550 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fitzner 1979_ [doi](https://doi.org/10.1179/030716979803276255) | Table 3, p. 9, row 37; `ORC-7U23KLOAO4.c76159` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −75940\]_ | -75940 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 69Blo_ | Table 3, p. 9, row 16; `ORC-F4TKBFITLY.72dcd5` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −76360\]_ | -76360 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Staffansson 1974_ | Table 3, p. 9, row 31; `ORC-JBEB4TYVMC.a1aac8` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −75400\]_ | -75400 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 83Aru_ | Table 3, p. 9, row 46; `ORC-MZOM5VWVM2.cf78d9` |  |
-| Gibbs energy; _printed: ΔG0_ | -75400 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 83Aru_ | Table 3, p. 10, row 8; `ORC-O76BQIVPLG.d016f9` |  |
-| Gibbs energy; _printed: ΔG0 at 1473 K \[printed: −76900, −75960\]_ | -75960 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Wilder 1966_ | Table 3, p. 9, row 9; `ORC-S3NQ2UDDAZ.85e491` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −74600\]_ | -74600 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Sudavtsova 1979_ | Table 3, p. 9, row 40; `ORC-Y2SS7PSHJF.c78b48` |  |
-| Gibbs energy; _printed: ΔG0 at 1479 K \[printed: −78380, −77920\]_ | -77920 J/mol | 1479 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 9, row 39; `ORC-DPSOLMSOUE.ce43c5` |  |
-| Gibbs energy; _printed: ΔG0_ | -77920 J/mol | 1479 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 10, row 15; `ORC-OCBN7T3CEJ` |  |
-| Gibbs energy; _printed: ΔG0 at 1523 K \[printed: −80940, −76620\]_ | -80940 J/mol | 1523 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Hendry 1974_ | Table 3, p. 9, row 30; `ORC-BQUFL322DG.a48893` |  |
-| Gibbs energy; _printed: ΔG0 at 1523 K \[printed: −85530, −85690\]_ | -85690 J/mol | 1523 | liquid Cu | experimental | [6] Hallstedt 1994; _cites M 1967_ | Table 3, p. 9, row 11; `ORC-HLI7SHVJ2U.13c860` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −75240\]_ | -75240 J/mol | 1573 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Kemori 1980_ [doi](https://doi.org/10.2320/matertrans1960.21.275) | Table 3, p. 9, row 42; `ORC-2PC2ERV2SY.7cecd4` |  |
-| Gibbs energy; _printed: ΔG0 at 1573 K \[printed: −76130, −75000\]_ | -75000 J/mol | 1573 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 71Jac_ | Table 3, p. 9, row 23; `ORC-NMBWFWIITG.a66981` |  |
-| Gibbs energy; _printed: ΔG0_ | -75240 J/mol | 1573 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Kemori 1980_ [doi](https://doi.org/10.2320/matertrans1960.21.275) | Table 3, p. 10, row 4; `ORC-XM4GY2U7ZY.a2c47d` |  |
-| Gibbs energy; _printed: ΔG0 at 1698 K \[printed: −80940, −76620\]_ | -76620 J/mol | 1698 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Hendry 1974_ | Table 3, p. 9, row 30; `ORC-BQUFL322DG.f41550` |  |
-| Gibbs energy; _printed: ΔG0 at 1773 K \[printed: −78150, −79080\]_ | -78150 J/mol | 1773 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Tankins 1965_ | Table 3, p. 9, row 6; `ORC-74F5ZZCFJB.d6ce7d` |  |
-| Gibbs energy; _printed: ΔG0 at 1823 K \[printed: −78150, −79080\]_ | -79080 J/mol | 1823 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Tankins 1965_ | Table 3, p. 9, row 6; `ORC-74F5ZZCFJB.ef3240` |  |
-| Gibbs energy; _printed: ΔG0 \[printed: −75160\]_ | -75160 J/mol | 1873 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fischer 1971_ | Table 3, p. 9, row 22; `ORC-2GMNJXTTAO.5d1acf` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −76590\]_ | -76590 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fitzner 1978_ | Table 3, p. 9, row 35; `ORC-3EFJSN4QOF.512534` |  |
+| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −76200, −75820\]_ | -76200 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Diaz 1967_ | Table 3, p. 9, row 10; `ORC-4UXMCVB6KX.47f0e0` |  |
+| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −75400, −73550\]_ | -75400 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fitzner 1979_ [doi](https://doi.org/10.1179/030716979803276255) | Table 3, p. 9, row 37; `ORC-7U23KLOAO4.0fbdce` |  |
+| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −76130, −75000\]_ | -76130 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 71Jac_ | Table 3, p. 9, row 23; `ORC-NMBWFWIITG.25cc7d` |  |
+| Gibbs energy; _printed: ΔG0 at 1373 K \[printed: −76900, −75960\]_ | -76900 J/mol | 1373 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Wilder 1966_ | Table 3, p. 9, row 9; `ORC-S3NQ2UDDAZ.b1a6fd` |  |
+| Gibbs energy; _printed: ΔG0 at 1400 K \[printed: −78380, −77920\]_ | -78380 J/mol | 1400 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 9, row 39; `ORC-DPSOLMSOUE.d7c21b` |  |
+| Gibbs energy; _printed: ΔG0_ | -78380 J/mol | 1400 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 10, row 14; `ORC-WN4CVXI72W.c32c4b` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −76650\]_ | -76650 J/mol | 1408 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Nanda 1970_ [doi](https://doi.org/10.1007/bf02900236) | Table 3, p. 9, row 20; `ORC-XZ62TAIPXP.19a9f3` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −76660\]_ | -76660 J/mol | 1418 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Rickert 1966_ [doi](https://doi.org/10.1016/0013-4686%2866%2985009-0) | Table 3, p. 9, row 8; `ORC-7BFVWN7U2H.74f312` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −79570\]_ | -79570 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Moser 1975_ | Table 3, p. 9, row 33; `ORC-56337Y7FXN.fca323` |  |
+| Gibbs energy; _printed: ΔG0 at 1423 K \[printed: −85530, −85690\]_ | -85530 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites M 1967_ | Table 3, p. 9, row 11; `ORC-HLI7SHVJ2U.501fcf` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −75460\]_ | -75460 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fischer 1970_ [doi](https://doi.org/10.1002/srin.197003613) | Table 3, p. 9, row 19; `ORC-L5X7GLZTTJ.ef21dd` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −73640\]_ | -73640 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Janke 1975_ | Table 3, p. 9, row 32; `ORC-XAKXVF5BJV.d47679` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −77920\]_ | -77920 J/mol | 1423 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Pluschkell 1965_ | Table 3, p. 9, row 5; `ORC-XB4JYCNZTJ.bae323` |  |
+| Gibbs energy; _printed: ΔG0_ | -74600 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Sudavtsova 1979_ | Table 3, p. 10, row 2; `ORC-2ZXJFN7YTS.159db2` |  |
+| Gibbs energy; _printed: ΔG0 at 1473 K \[printed: −76200, −75820\]_ | -75820 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Diaz 1967_ | Table 3, p. 9, row 10; `ORC-4UXMCVB6KX.8c49a5` |  |
+| Gibbs energy; _printed: ΔG0 at 1473 K \[printed: −75400, −73550\]_ | -73550 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fitzner 1979_ [doi](https://doi.org/10.1179/030716979803276255) | Table 3, p. 9, row 37; `ORC-7U23KLOAO4.4ee827` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −75940\]_ | -75940 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 69Blo_ | Table 3, p. 9, row 16; `ORC-F4TKBFITLY.6bb78e` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −76360\]_ | -76360 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Staffansson 1974_ | Table 3, p. 9, row 31; `ORC-JBEB4TYVMC.7238e7` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −75400\]_ | -75400 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 83Aru_ | Table 3, p. 9, row 46; `ORC-MZOM5VWVM2.80eae8` |  |
+| Gibbs energy; _printed: ΔG0_ | -75400 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 83Aru_ | Table 3, p. 10, row 8; `ORC-O76BQIVPLG.46118c` |  |
+| Gibbs energy; _printed: ΔG0 at 1473 K \[printed: −76900, −75960\]_ | -75960 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Wilder 1966_ | Table 3, p. 9, row 9; `ORC-S3NQ2UDDAZ.b6b2f1` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −74600\]_ | -74600 J/mol | 1473 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Sudavtsova 1979_ | Table 3, p. 9, row 40; `ORC-Y2SS7PSHJF.b43e70` |  |
+| Gibbs energy; _printed: ΔG0 at 1479 K \[printed: −78380, −77920\]_ | -77920 J/mol | 1479 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 9, row 39; `ORC-DPSOLMSOUE.f09ecb` |  |
+| Gibbs energy; _printed: ΔG0_ | -77920 J/mol | 1479 | liquid Cu | experimental | [6] Hallstedt 1994; _cites E Puchi 1979_ | Table 3, p. 10, row 15; `ORC-OCBN7T3CEJ.79f348` |  |
+| Gibbs energy; _printed: ΔG0 at 1523 K \[printed: −80940, −76620\]_ | -80940 J/mol | 1523 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Hendry 1974_ | Table 3, p. 9, row 30; `ORC-BQUFL322DG.ba7dca` |  |
+| Gibbs energy; _printed: ΔG0 at 1523 K \[printed: −85530, −85690\]_ | -85690 J/mol | 1523 | liquid Cu | experimental | [6] Hallstedt 1994; _cites M 1967_ | Table 3, p. 9, row 11; `ORC-HLI7SHVJ2U.8c1a29` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −75240\]_ | -75240 J/mol | 1573 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Kemori 1980_ [doi](https://doi.org/10.2320/matertrans1960.21.275) | Table 3, p. 9, row 42; `ORC-2PC2ERV2SY.044a3d` |  |
+| Gibbs energy; _printed: ΔG0 at 1573 K \[printed: −76130, −75000\]_ | -75000 J/mol | 1573 | liquid Cu | experimental | [6] Hallstedt 1994; _cites ref. 71Jac_ | Table 3, p. 9, row 23; `ORC-NMBWFWIITG.444ccc` |  |
+| Gibbs energy; _printed: ΔG0_ | -75240 J/mol | 1573 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Kemori 1980_ [doi](https://doi.org/10.2320/matertrans1960.21.275) | Table 3, p. 10, row 4; `ORC-XM4GY2U7ZY.b45f20` |  |
+| Gibbs energy; _printed: ΔG0 at 1698 K \[printed: −80940, −76620\]_ | -76620 J/mol | 1698 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Hendry 1974_ | Table 3, p. 9, row 30; `ORC-BQUFL322DG.9a6497` |  |
+| Gibbs energy; _printed: ΔG0 at 1773 K \[printed: −78150, −79080\]_ | -78150 J/mol | 1773 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Tankins 1965_ | Table 3, p. 9, row 6; `ORC-74F5ZZCFJB.1c4cbe` |  |
+| Gibbs energy; _printed: ΔG0 at 1823 K \[printed: −78150, −79080\]_ | -79080 J/mol | 1823 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Tankins 1965_ | Table 3, p. 9, row 6; `ORC-74F5ZZCFJB.f8f3bf` |  |
+| Gibbs energy; _printed: ΔG0 \[printed: −75160\]_ | -75160 J/mol | 1873 | liquid Cu | experimental | [6] Hallstedt 1994; _cites Fischer 1971_ | Table 3, p. 9, row 22; `ORC-2GMNJXTTAO.d2c14d` |  |
 
 ### Crystal structure (7)
 
@@ -132,8 +132,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -143,22 +143,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -14,22 +14,22 @@ Table: Enthalpy of formation of Bi3Er5 reported in the literature (16)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -81 kJ/mol-atom | Er5Bi3 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017; _cites Petrashkevich 1976_ | Table 9, p. 7, row 7; `ORC-C6VB6CISVZ` |  |
-| -81 kJ/mol-atom | Bi3Er5 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013; _cites Petrashkevich 1976_ | Table 4, p. 4, row 1; `ORC-XB7Q5N5BIW` |  |
-| -77 kJ/mol-atom | Bi3Er5 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013; _cites Yamshchikov 1979_ | Table 4, p. 4, row 2; `ORC-6PH6DFEBQC` |  |
-| -77 kJ/mol-atom | Er5Bi3 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017; _cites Yamshchikov 1979_ | Table 9, p. 7, row 8; `ORC-BHVDCM4D65` |  |
-| -70.28 kJ/mol-atom | Er5Bi3 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 21; `ORC-KQRUEKVUZ2` |  |
-| -69 kJ/mol-atom | Er5Bi3 |  | model | Miedema model | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 23; `ORC-DP5TQ73QNF` |  |
-| -69 kJ/mol-atom | Er5Bi3 |  | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 9, p. 7, row 6; `ORC-RDKNFZEWL2` |  |
-| -69 kJ/mol-atom | Bi3Er5 | 0 | model | Miedima model | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 4, p. 4, row 4; `ORC-VBNO6R7IGV` |  |
-| -66.486 kJ/mol-atom | Er5Bi3 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Wang 2017_ [doi](https://doi.org/10.1016/j.jnucmat.2017.08.016) | Table 2, p. 5, row 22; `ORC-NCVLRI3P2J` |  |
-| -66.486 kJ/mol-atom | Er5Bi3 |  | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017 | Table 9, p. 7, row 9; `ORC-Z6MHRZQXDW` |  |
-| -62.917 kJ/mol-atom | Er5Bi3 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022 | Table 2, p. 5, row 17; `ORC-BKIPLWISGK` |  |
-| -66.035 kJ/mol-atom | Bi3Er5 | 0 | DFT | first-principles | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013 | Table 4, p. 4, row 3; `ORC-6RCIZWHPCE` |  |
-| -66.035 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 20; `ORC-PDVG7NZMQP` |  |
-| -64.084 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 18; `ORC-Y4V2F5Q4GG` |  |
-| -63.496 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022 | Table 2, p. 5, row 16; `ORC-5MVWEQDFIK` |  |
-| -62.157 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 19; `ORC-IDWAU4QYRP` |  |
+| -81 kJ/mol-atom | Er5Bi3 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017; _cites Petrashkevich 1976_ | Table 9, p. 7, row 7; `ORC-C6VB6CISVZ.c7ac16` |  |
+| -81 kJ/mol-atom | Bi3Er5 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013; _cites Petrashkevich 1976_ | Table 4, p. 4, row 1; `ORC-XB7Q5N5BIW.f7352c` |  |
+| -77 kJ/mol-atom | Bi3Er5 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013; _cites Yamshchikov 1979_ | Table 4, p. 4, row 2; `ORC-6PH6DFEBQC.3c94fb` |  |
+| -77 kJ/mol-atom | Er5Bi3 | 298.15 | experimental |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017; _cites Yamshchikov 1979_ | Table 9, p. 7, row 8; `ORC-BHVDCM4D65.12695d` |  |
+| -70.28 kJ/mol-atom | Er5Bi3 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 21; `ORC-KQRUEKVUZ2.fb0274` |  |
+| -69 kJ/mol-atom | Er5Bi3 |  | model | Miedema model | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 2, p. 5, row 23; `ORC-DP5TQ73QNF.b05490` |  |
+| -69 kJ/mol-atom | Er5Bi3 |  | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 9, p. 7, row 6; `ORC-RDKNFZEWL2.ac39e4` |  |
+| -69 kJ/mol-atom | Bi3Er5 | 0 | model | Miedima model | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 4, p. 4, row 4; `ORC-VBNO6R7IGV.d469b1` |  |
+| -66.486 kJ/mol-atom | Er5Bi3 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Wang 2017_ [doi](https://doi.org/10.1016/j.jnucmat.2017.08.016) | Table 2, p. 5, row 22; `ORC-NCVLRI3P2J.11e1fc` |  |
+| -66.486 kJ/mol-atom | Er5Bi3 |  | model |  | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [1] Wang 2017 | Table 9, p. 7, row 9; `ORC-Z6MHRZQXDW.bc5295` |  |
+| -62.917 kJ/mol-atom | Er5Bi3 |  | model | CALPHAD | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022 | Table 2, p. 5, row 17; `ORC-BKIPLWISGK.eea968` |  |
+| -66.035 kJ/mol-atom | Bi3Er5 | 0 | DFT | first-principles | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [2] Wang 2013 | Table 4, p. 4, row 3; `ORC-6RCIZWHPCE.221091` |  |
+| -66.035 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Wang 2013_ [doi](https://doi.org/10.1016/j.tca.2013.05.024) | Table 2, p. 5, row 20; `ORC-PDVG7NZMQP.1597ac` |  |
+| -64.084 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 18; `ORC-Y4V2F5Q4GG.2cadf6` |  |
+| -63.496 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022 | Table 2, p. 5, row 16; `ORC-5MVWEQDFIK.b0e165` |  |
+| -62.157 kJ/mol-atom | Er5Bi3 | 0 | DFT | DFT | [Bi–Er](https://data.orchid-project.org/systems/BI-ER.html) | [3] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 19; `ORC-IDWAU4QYRP.1e3f55` |  |
 
 ### Uncertainty budget
 
@@ -77,9 +77,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -89,33 +89,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -31,34 +31,34 @@ Table: Enthalpies of formation, Al–Fe–Ti system (28)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| BCC_4SL |  | -47.9771 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 6; `ORC-3HOGUCJATR` |  |
-| BCC_4SL |  | -45.4458 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 5; `ORC-TUO4KAOCYS` |  |
-| BCC_4SL |  | -36.7619 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 3; `ORC-5SDEO3VM5Q` |  |
-| BCC_4SL |  | -36.7266 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 4; `ORC-YTMX76S2V7` |  |
-| BCC_4SL |  | -26.1482 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 9; `ORC-JT2TM3CGRT` |  |
-| BCC_4SL |  | -26.0676 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 12; `ORC-WAA44ISBTJ` |  |
-| BCC_4SL |  | -22.3852 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 1; `ORC-7TZD7LKTFM` |  |
-| BCC_4SL |  | -22.3503 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 2; `ORC-AVEOM5EPWU` |  |
-| BCC_4SL |  | -19.587 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 7; `ORC-JDJGMYIXNH` |  |
-| BCC_4SL |  | -19.533 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 8; `ORC-ZSN2XCRDJH` |  |
-| Laves C14 |  | -39.6565 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 24; `ORC-GJGHEPS2H7` |  |
-| Laves C14 |  | -39.6565 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 23; `ORC-XQI52UJGWD` |  |
-| Laves C14 |  | -36.5689 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 21; `ORC-7BBA57PZKG` |  |
-| Laves C14 |  | -36.5689 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 22; `ORC-VFF7NSNY2H` |  |
-| Laves C14 |  | -22.5666 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 13; `ORC-2P3GIUFSVK` |  |
-| Laves C14 |  | -22.5666 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 14; `ORC-Y4TDJAXBOP` |  |
-| Laves C14 |  | -9.93825 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 15; `ORC-QHGGCDASZM` |  |
-| Laves C14 |  | -9.93825 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 16; `ORC-RMBLIUW7VN` |  |
-| Laves C14 |  | 18.8576 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 18; `ORC-2BPM7WCXV2` |  |
-| Laves C14 |  | 18.8576 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 17; `ORC-SCQHR22ARE` |  |
-| Laves C14 |  | 33.4823 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 20; `ORC-4MIUGGSILV` |  |
-| Laves C14 |  | 33.4823 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 19; `ORC-MMYVRLU74K` |  |
-| τ2 |  | -50.7 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 26; `ORC-5SSQD2ATZ4` |  |
-| τ2 |  | -42.9292 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 25; `ORC-23BGDQX4H4` |  |
-| τ2 |  | -19.3143 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 28; `ORC-2LODD4MSZI` |  |
-| τ2 |  | -19.3143 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 27; `ORC-ZODMYVZFSB` |  |
-| τ3 |  | -45.6427 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 30; `ORC-EC7VIKJPN2` |  |
-| τ3 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 29; `ORC-PPKM6I4VOD` |  |
+| BCC_4SL |  | -47.9771 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 6; `ORC-3HOGUCJATR.3f841d` |  |
+| BCC_4SL |  | -45.4458 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 5; `ORC-TUO4KAOCYS.86e330` |  |
+| BCC_4SL |  | -36.7619 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 3; `ORC-5SDEO3VM5Q.63cf9c` |  |
+| BCC_4SL |  | -36.7266 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 4; `ORC-YTMX76S2V7.c33e21` |  |
+| BCC_4SL |  | -26.1482 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 9; `ORC-JT2TM3CGRT.737324` |  |
+| BCC_4SL |  | -26.0676 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 12; `ORC-WAA44ISBTJ.ca1796` |  |
+| BCC_4SL |  | -22.3852 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 1; `ORC-7TZD7LKTFM.5187da` |  |
+| BCC_4SL |  | -22.3503 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 2; `ORC-AVEOM5EPWU.a15c21` |  |
+| BCC_4SL |  | -19.587 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024; _cites Kirklin 1995_ | Table 8, p. 12, row 7; `ORC-JDJGMYIXNH.50a9cb` |  |
+| BCC_4SL |  | -19.533 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 8; `ORC-ZSN2XCRDJH.85e52d` |  |
+| Laves C14 |  | -39.6565 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 24; `ORC-GJGHEPS2H7.2a6dc9` |  |
+| Laves C14 |  | -39.6565 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 23; `ORC-XQI52UJGWD.6d45e7` |  |
+| Laves C14 |  | -36.5689 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 21; `ORC-7BBA57PZKG.2e6284` |  |
+| Laves C14 |  | -36.5689 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 22; `ORC-VFF7NSNY2H.72c70a` |  |
+| Laves C14 |  | -22.5666 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 13; `ORC-2P3GIUFSVK.68c0c5` |  |
+| Laves C14 |  | -22.5666 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 14; `ORC-Y4TDJAXBOP.9445a5` |  |
+| Laves C14 |  | -9.93825 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 15; `ORC-QHGGCDASZM.e0806a` |  |
+| Laves C14 |  | -9.93825 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 16; `ORC-RMBLIUW7VN.4d8f86` |  |
+| Laves C14 |  | 18.8576 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 18; `ORC-2BPM7WCXV2.5c509c` |  |
+| Laves C14 |  | 18.8576 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 17; `ORC-SCQHR22ARE.0b94cf` |  |
+| Laves C14 |  | 33.4823 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 20; `ORC-4MIUGGSILV.2336e4` |  |
+| Laves C14 |  | 33.4823 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 19; `ORC-MMYVRLU74K.c096e0` |  |
+| τ2 |  | -50.7 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 26; `ORC-5SSQD2ATZ4.19153f` |  |
+| τ2 |  | -42.9292 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 25; `ORC-23BGDQX4H4.a45b88` |  |
+| τ2 |  | -19.3143 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 28; `ORC-2LODD4MSZI.4401e3` |  |
+| τ2 |  | -19.3143 kJ/mol (basis unstated) |  | DFT |  |  | [1] Liang 2024 | Table 8, p. 12, row 27; `ORC-ZODMYVZFSB.e136b8` |  |
+| τ3 |  | -45.6427 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 30; `ORC-EC7VIKJPN2.b8c201` |  |
+| τ3 |  | 5 kJ/mol (basis unstated) |  | model |  |  | [1] Liang 2024 | Table 8, p. 12, row 29; `ORC-PPKM6I4VOD.507313` |  |
 
 ## Other properties
 
@@ -111,8 +111,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -122,22 +122,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

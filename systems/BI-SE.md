@@ -125,44 +125,44 @@ Table: Enthalpies of formation, Bi–Se system (38)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Bi2Se3 |  | -66.479 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 89; `ORC-QQOHUOXWAB` |  |
-| Bi2Se3 |  | -39.764 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 91; `ORC-RLXLRHKT2M` |  |
-| Bi2Se3 |  | -37.437 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 90; `ORC-F6WPSSDUDS` |  |
-| Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -30.653 kJ/mol-atom | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Stolyarova 1990_ | Table 3, p. 5, row 92; `ORC-OSTGUIVUJJ` |  |
-| Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -30.5 kJ/mol-atom | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Andreeva 1965_ | Table 3, p. 5, row 95; `ORC-JCDHIBDUDI` |  |
+| Bi2Se3 |  | -66.479 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 89; `ORC-QQOHUOXWAB.c040f9` |  |
+| Bi2Se3 |  | -39.764 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 91; `ORC-RLXLRHKT2M.39f282` |  |
+| Bi2Se3 |  | -37.437 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 90; `ORC-F6WPSSDUDS.73f984` |  |
+| Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -30.653 kJ/mol-atom | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Stolyarova 1990_ | Table 3, p. 5, row 92; `ORC-OSTGUIVUJJ.f8630a` |  |
+| Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -30.5 kJ/mol-atom | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Andreeva 1965_ | Table 3, p. 5, row 95; `ORC-JCDHIBDUDI.0d1119` |  |
 | Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -29 kJ/mol-atom ± 0.8 | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Sidorko 2008_ [doi](https://doi.org/10.1007/s11106-008-9009-3) | Table 3, p. 5, row 99; `ORC-4JY6KXJ5BR` |  |
 | Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -28.5 kJ/mol-atom ± 0.4 | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Vasilev 1968_ | Table 3, p. 5, row 97; `ORC-F2UXTZXH6C` |  |
 | Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -28.4 kJ/mol-atom ± 1.2 | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Boncheva-Mladenova 1968_ | Table 3, p. 5, row 96; `ORC-EABY7UHW54` |  |
 | Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -28.03 kJ/mol-atom ± 0.13 | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Howlett 1964_ | Table 3, p. 5, row 94; `ORC-MARLO5EQFN` |  |
-| Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -27.92 kJ/mol-atom | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 88; `ORC-T72I2OG4J2` |  |
+| Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -27.92 kJ/mol-atom | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 88; `ORC-T72I2OG4J2.2a15f2` |  |
 | Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -27.1 kJ/mol-atom ± 1.2 | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Bros 1976_ | Table 3, p. 5, row 98; `ORC-ILRXOJWE56` |  |
 | Bi2Se3 | [Bi2Se3](https://data.orchid-project.org/compounds/Bi2Se3.html) | -11.63 kJ/mol-atom ± 1.23 | 298.15 | experimental | -64.589 (mp-aaabevnx) | -37.388 (oqmd-3895) | [1] Zhou 2024; _cites Gattow 1955_ [doi](https://doi.org/10.1002/ange.19550671118) | Table 3, p. 5, row 93; `ORC-JCVUNKRB5B` |  |
-| Bi3Se2 |  | -26.405 kJ/mol-atom | 298.15 | model |  |  | [1] Zhou 2024 | Table 3, p. 5, row 64; `ORC-BVZNK33RJI` |  |
-| Bi3Se2 |  | -26.4 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 62; `ORC-CCJTFOHABK` |  |
-| Bi3Se2 |  | -24.893 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 63; `ORC-REKUR5QNIQ` |  |
-| Bi3Se4 |  | -60.4 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 66; `ORC-2EEPT3JBDQ` |  |
-| Bi3Se4 |  | -32.632 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 68; `ORC-7FK7WU3QYT` |  |
-| Bi3Se4 |  | -30.586 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 67; `ORC-YL7UEXIVMJ` |  |
-| Bi3Se4 | [Bi3Se4](https://data.orchid-project.org/compounds/Bi3Se4.html) | -29.22 kJ/mol-atom | 298.15 | model | -58.388 (mp-aaabewrv) | -30.625 (oqmd-3896) | [1] Zhou 2024 | Table 3, p. 5, row 69; `ORC-7PPATXKJRJ` |  |
-| Bi3Se4 | [Bi3Se4](https://data.orchid-project.org/compounds/Bi3Se4.html) | -29.214 kJ/mol-atom | 298.15 | experimental | -58.388 (mp-aaabewrv) | -30.625 (oqmd-3896) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 65; `ORC-GIJFGAPNZN` |  |
-| Bi4Se3 |  | -48.34 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 84; `ORC-QMDE45RVPQ` |  |
-| Bi4Se3 |  | -28.856 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 86; `ORC-6AP3XAROO2` |  |
-| Bi4Se3 | [Bi4Se3](https://data.orchid-project.org/compounds/Bi4Se3.html) | -27.691 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaabovv) | -26.325 (oqmd-3871) | [1] Zhou 2024 | Table 3, p. 5, row 87; `ORC-IXCB3J36C6` |  |
-| Bi4Se3 | [Bi4Se3](https://data.orchid-project.org/compounds/Bi4Se3.html) | -27.685 kJ/mol-atom | 298.15 | experimental | -45.563 (mp-aaaabovv) | -26.325 (oqmd-3871) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 83; `ORC-4I5SXKRJG3` |  |
-| Bi4Se3 |  | -26.341 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 85; `ORC-ZHRALGFAUO` |  |
-| Bi8Se7 |  | -51.813 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 79; `ORC-YYQXZ75T7K` |  |
-| Bi8Se7 |  | -31.136 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 81; `ORC-EVASSGXZGC` |  |
-| Bi8Se7 |  | -28.656 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 80; `ORC-GI6ECRILEG` |  |
-| Bi8Se7 | [Bi8Se7](https://data.orchid-project.org/compounds/Bi8Se7.html) | -28.612 kJ/mol-atom | 298.15 | model | -49.302 (mp-aaabmsgc) | -28.627 (oqmd-47594) | [1] Zhou 2024 | Table 3, p. 5, row 82; `ORC-QSFEJCAG3N` |  |
-| Bi8Se7 | [Bi8Se7](https://data.orchid-project.org/compounds/Bi8Se7.html) | -28.607 kJ/mol-atom | 298.15 | experimental | -49.302 (mp-aaabmsgc) | -28.627 (oqmd-47594) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 78; `ORC-WUXKJYNQXT` |  |
-| Bi8Se9 |  | -59.146 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 71; `ORC-R7IAM5HZMG` |  |
-| Bi8Se9 |  | -35.125 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 73; `ORC-2WSAH6X32J` |  |
-| Bi8Se9 |  | -32.709 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 72; `ORC-6BIKYHF6BF` |  |
-| Bi8Se9 | [Bi8Se9](https://data.orchid-project.org/compounds/Bi8Se9.html) | -29.429 kJ/mol-atom | 298.15 | experimental | -56.882 (mp-aaacpsue) | -32.736 (oqmd-47595) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 70; `ORC-KLVPYVWOUG` |  |
-| BiSe |  | -55.576 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 75; `ORC-GL63GEZ6H7` |  |
-| BiSe |  | -33.266 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 77; `ORC-RQ7JPYFCZN` |  |
-| BiSe |  | -31.165 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 76; `ORC-QVBJG5RXCX` |  |
-| BiSe | [BiSe](https://data.orchid-project.org/compounds/BiSe.html) | -29.25 kJ/mol-atom | 298.15 | experimental | -53.201 (mp-aaaabphe) | -30.829 (oqmd-3916) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 74; `ORC-RIK5PSHMNH` |  |
+| Bi3Se2 |  | -26.405 kJ/mol-atom | 298.15 | model |  |  | [1] Zhou 2024 | Table 3, p. 5, row 64; `ORC-BVZNK33RJI.031845` |  |
+| Bi3Se2 |  | -26.4 kJ/mol-atom | 298.15 | experimental |  |  | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 62; `ORC-CCJTFOHABK.cf2289` |  |
+| Bi3Se2 |  | -24.893 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 63; `ORC-REKUR5QNIQ.3c968a` |  |
+| Bi3Se4 |  | -60.4 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 66; `ORC-2EEPT3JBDQ.ddb641` |  |
+| Bi3Se4 |  | -32.632 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 68; `ORC-7FK7WU3QYT.e57fa5` |  |
+| Bi3Se4 |  | -30.586 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 67; `ORC-YL7UEXIVMJ.69e603` |  |
+| Bi3Se4 | [Bi3Se4](https://data.orchid-project.org/compounds/Bi3Se4.html) | -29.22 kJ/mol-atom | 298.15 | model | -58.388 (mp-aaabewrv) | -30.625 (oqmd-3896) | [1] Zhou 2024 | Table 3, p. 5, row 69; `ORC-7PPATXKJRJ.130f37` |  |
+| Bi3Se4 | [Bi3Se4](https://data.orchid-project.org/compounds/Bi3Se4.html) | -29.214 kJ/mol-atom | 298.15 | experimental | -58.388 (mp-aaabewrv) | -30.625 (oqmd-3896) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 65; `ORC-GIJFGAPNZN.566a30` |  |
+| Bi4Se3 |  | -48.34 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 84; `ORC-QMDE45RVPQ.126119` |  |
+| Bi4Se3 |  | -28.856 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 86; `ORC-6AP3XAROO2.0499d9` |  |
+| Bi4Se3 | [Bi4Se3](https://data.orchid-project.org/compounds/Bi4Se3.html) | -27.691 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaabovv) | -26.325 (oqmd-3871) | [1] Zhou 2024 | Table 3, p. 5, row 87; `ORC-IXCB3J36C6.401b83` |  |
+| Bi4Se3 | [Bi4Se3](https://data.orchid-project.org/compounds/Bi4Se3.html) | -27.685 kJ/mol-atom | 298.15 | experimental | -45.563 (mp-aaaabovv) | -26.325 (oqmd-3871) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 83; `ORC-4I5SXKRJG3.20cefb` |  |
+| Bi4Se3 |  | -26.341 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 85; `ORC-ZHRALGFAUO.01bda4` |  |
+| Bi8Se7 |  | -51.813 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 79; `ORC-YYQXZ75T7K.f9d5aa` |  |
+| Bi8Se7 |  | -31.136 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 81; `ORC-EVASSGXZGC.1b6e4f` |  |
+| Bi8Se7 |  | -28.656 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 80; `ORC-GI6ECRILEG.bf6b0c` |  |
+| Bi8Se7 | [Bi8Se7](https://data.orchid-project.org/compounds/Bi8Se7.html) | -28.612 kJ/mol-atom | 298.15 | model | -49.302 (mp-aaabmsgc) | -28.627 (oqmd-47594) | [1] Zhou 2024 | Table 3, p. 5, row 82; `ORC-QSFEJCAG3N.93ea57` |  |
+| Bi8Se7 | [Bi8Se7](https://data.orchid-project.org/compounds/Bi8Se7.html) | -28.607 kJ/mol-atom | 298.15 | experimental | -49.302 (mp-aaabmsgc) | -28.627 (oqmd-47594) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 78; `ORC-WUXKJYNQXT.c30eac` |  |
+| Bi8Se9 |  | -59.146 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 71; `ORC-R7IAM5HZMG.268762` |  |
+| Bi8Se9 |  | -35.125 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 73; `ORC-2WSAH6X32J.349879` |  |
+| Bi8Se9 |  | -32.709 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 72; `ORC-6BIKYHF6BF.02311f` |  |
+| Bi8Se9 | [Bi8Se9](https://data.orchid-project.org/compounds/Bi8Se9.html) | -29.429 kJ/mol-atom | 298.15 | experimental | -56.882 (mp-aaacpsue) | -32.736 (oqmd-47595) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 70; `ORC-KLVPYVWOUG.464bda` |  |
+| BiSe |  | -55.576 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 75; `ORC-GL63GEZ6H7.250235` |  |
+| BiSe |  | -33.266 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024 | Table 3, p. 5, row 77; `ORC-RQ7JPYFCZN.c59070` |  |
+| BiSe |  | -31.165 kJ/mol-atom | 0 | DFT |  |  | [1] Zhou 2024; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 3, p. 5, row 76; `ORC-QVBJG5RXCX.78dcd8` |  |
+| BiSe | [BiSe](https://data.orchid-project.org/compounds/BiSe.html) | -29.25 kJ/mol-atom | 298.15 | experimental | -53.201 (mp-aaaabphe) | -30.829 (oqmd-3916) | [1] Zhou 2024; _cites Hasanova 2021_ [doi](https://doi.org/10.1007/s11837-021-04621-1) | Table 3, p. 5, row 74; `ORC-RIK5PSHMNH.5dd858` |  |
 
 ## Other properties
 
@@ -210,10 +210,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -223,42 +223,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

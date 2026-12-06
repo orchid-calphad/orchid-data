@@ -96,40 +96,40 @@ Table: Enthalpies of formation, Cr–Ga system (34)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cr3Ga | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | -12 kJ/mol-atom | 298.15 | model | -4.035 (mp-aaaaabvj) | -5.328 (oqmd-29544) | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 44; `ORC-HPVWA4L4FN` |  |
-| Cr3Ga | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | -9.75 kJ/mol-atom | 298.15 | model | -4.035 (mp-aaaaabvj) | -5.328 (oqmd-29544) | [2] Gröbner 1999 | Table 1, p. 2, row 43; `ORC-O4PI5Z75L3` |  |
-| Cr3Ga | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | -3.3 kJ/mol-atom | 850 | experimental | -4.035 (mp-aaaaabvj) | -5.328 (oqmd-29544) | [2] Gröbner 1999; _cites Gonchuruk 1981_ | Table 1, p. 2, row 42; `ORC-53IIUR4NZJ` |  |
-| Cr3Ga (α) |  | -12 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Djaballah 1999_ | Table 4, p. 4, row 3; `ORC-B7HQFH6PTM.f0b169` |  |
-| Cr3Ga (α) |  | -9.75 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 2; `ORC-M5YUOI26LF.36378e` |  |
-| Cr3Ga (α) |  | -8.24 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 5; `ORC-IMJ2YHKYO4.557482` |  |
-| Cr3Ga (α) |  | -8.1 kJ/mol (basis unstated) ± 0.3 | 298.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 4; `ORC-YGA7IGDSYT.4883a2` |  |
-| Cr3Ga (α) |  | -3.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 1; `ORC-QKSWTRNKAC.21cf2d` |  |
-| Cr3Ga (β) |  | -7.25 kJ/mol (basis unstated) ± 0.7 | 298.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 6; `ORC-DMAPRTZ5PN.8e7adf` |  |
-| Cr3Ga (β) |  | -6.98 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 7; `ORC-VXXPI7UC5G.564607` |  |
-| Cr5Ga6 |  | -15.15 kJ/mol-atom | 298.15 | model |  |  | [2] Gröbner 1999 | Table 1, p. 2, row 48; `ORC-WVUHLIPTRD` |  |
-| Cr5Ga6 |  | -15.15 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 11; `ORC-Y6TCZY3IMC.285f2c` |  |
-| Cr5Ga6 |  | -15 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Djaballah 1999_ | Table 4, p. 4, row 12; `ORC-CI6UGP7Q7R.0aa357` |  |
-| Cr5Ga6 |  | -15 kJ/mol-atom | 298.15 | model |  |  | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 49; `ORC-VY6XNWUGCN` |  |
-| Cr5Ga6 |  | -12.31 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 13; `ORC-BOASBF7OYK.46886a` |  |
-| Cr5Ga6 |  | -4.7 kJ/mol-atom | 850 | experimental |  |  | [2] Gröbner 1999; _cites Gonchuruk 1981_ | Table 1, p. 2, row 47; `ORC-KLXBROIIET` |  |
-| Cr5Ga6 |  | -4.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 10; `ORC-ZXJAILDJIL.35d9e5` |  |
-| CrGa | [CrGa](https://data.orchid-project.org/compounds/CrGa.html) | -16 kJ/mol-atom | 298.15 | model | -1.491 (mp-aaacphey) | -0.148 (oqmd-2052343) | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 45; `ORC-OWKDAI3R4Q` |  |
-| CrGa |  | -7.29 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 8; `ORC-7BVXWGCWBF.6f6073` |  |
-| CrGa | [CrGa](https://data.orchid-project.org/compounds/CrGa.html) | -7.29 kJ/mol-atom | 298.15 | model | -1.491 (mp-aaacphey) | -0.148 (oqmd-2052343) | [2] Gröbner 1999 | Table 1, p. 2, row 46; `ORC-TCYNIHPGS5` |  |
-| CrGa |  | -6.06 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 9; `ORC-LJL6NCPKWK.a492bd` |  |
-| CrGa4 |  | -14.5 kJ/mol (basis unstated) ± 1 | 298.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 17; `ORC-2LSCEO6CFI.699584` |  |
-| CrGa4 |  | -13.3 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 18; `ORC-6RRP3SQF6Z.94431a` |  |
-| CrGa4 |  | -8.7 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 15; `ORC-BMIDUT3K6Z.241ef3` |  |
-| CrGa4 | [CrGa4](https://data.orchid-project.org/compounds/CrGa4.html) | -8.7 kJ/mol-atom | 298.15 | model | -15.083 (mp-aaacixqu) | -14.848 (oqmd-29545) | [2] Gröbner 1999 | Table 1, p. 2, row 51; `ORC-XSJOSAEFRS` |  |
-| CrGa4 | [CrGa4](https://data.orchid-project.org/compounds/CrGa4.html) | -8 kJ/mol-atom | 298.15 | model | -15.083 (mp-aaacixqu) | -14.848 (oqmd-29545) | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 52; `ORC-E75E4K7GGZ` |  |
-| CrGa4 |  | -8 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Djaballah 1999_ | Table 4, p. 4, row 16; `ORC-KBFYK3W67R.ab47df` |  |
-| CrGa4 |  | -7.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 14; `ORC-JDWJ6L5EI5.84864f` |  |
-| CrGa4 | [CrGa4](https://data.orchid-project.org/compounds/CrGa4.html) | -7.6 kJ/mol-atom | 850 | experimental | -15.083 (mp-aaacixqu) | -14.848 (oqmd-29545) | [2] Gröbner 1999; _cites Gonchuruk 1981_ | Table 1, p. 2, row 50; `ORC-L22J4J3CQP` |  |
-| α-Cr3Ga |  | -8.56 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 2; `ORC-CG5RML5MZE.101824` |  |
-| α-Cr3Ga |  | -8.1 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 2; `ORC-CG5RML5MZE.f69791` |  |
-| α-Cr3Ga |  | -7.97 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 4; `ORC-BCXMPWE2FO` |  |
-| α-Cr3Ga |  | -7.76 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 3; `ORC-A4UOZ35KKG` |  |
-| β-Cr3Ga |  | -7.25 kJ/mol (basis unstated) | 1423.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 2, p. 3, row 1; `ORC-23WTCH5NJA` |  |
+| Cr3Ga | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | -12 kJ/mol-atom | 298.15 | model | -4.035 (mp-aaaaabvj) | -5.328 (oqmd-29544) | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 44; `ORC-HPVWA4L4FN.f1c39b` |  |
+| Cr3Ga | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | -9.75 kJ/mol-atom | 298.15 | model | -4.035 (mp-aaaaabvj) | -5.328 (oqmd-29544) | [2] Gröbner 1999 | Table 1, p. 2, row 43; `ORC-O4PI5Z75L3.6db37b` |  |
+| Cr3Ga | [Cr3Ga](https://data.orchid-project.org/compounds/Cr3Ga.html) | -3.3 kJ/mol-atom | 850 | experimental | -4.035 (mp-aaaaabvj) | -5.328 (oqmd-29544) | [2] Gröbner 1999; _cites Gonchuruk 1981_ | Table 1, p. 2, row 42; `ORC-53IIUR4NZJ.cf834f` |  |
+| Cr3Ga (α) |  | -12 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Djaballah 1999_ | Table 4, p. 4, row 3; `ORC-B7HQFH6PTM.8586e9` |  |
+| Cr3Ga (α) |  | -9.75 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 2; `ORC-M5YUOI26LF.c6a70b` |  |
+| Cr3Ga (α) |  | -8.24 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 5; `ORC-IMJ2YHKYO4.ba9178` |  |
+| Cr3Ga (α) |  | -8.1 kJ/mol (basis unstated) ± 0.3 | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 4; `ORC-YGA7IGDSYT.54cbe0` |  |
+| Cr3Ga (α) |  | -3.3 kJ/mol (basis unstated) | 850.15 | experimental |  |  | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 1; `ORC-QKSWTRNKAC.024598` |  |
+| Cr3Ga (β) |  | -7.25 kJ/mol (basis unstated) ± 0.7 | 1423.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 6; `ORC-DMAPRTZ5PN.68f0b9` |  |
+| Cr3Ga (β) |  | -6.98 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 7; `ORC-VXXPI7UC5G.9745e5` |  |
+| Cr5Ga6 |  | -15.15 kJ/mol-atom | 298.15 | model |  |  | [2] Gröbner 1999 | Table 1, p. 2, row 48; `ORC-WVUHLIPTRD.b017e9` |  |
+| Cr5Ga6 |  | -15.15 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 11; `ORC-Y6TCZY3IMC.50f3b7` |  |
+| Cr5Ga6 |  | -15 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Djaballah 1999_ | Table 4, p. 4, row 12; `ORC-CI6UGP7Q7R.ca5227` |  |
+| Cr5Ga6 |  | -15 kJ/mol-atom | 298.15 | model |  |  | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 49; `ORC-VY6XNWUGCN.f876e6` |  |
+| Cr5Ga6 |  | -12.31 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 13; `ORC-BOASBF7OYK.16d370` |  |
+| Cr5Ga6 |  | -4.7 kJ/mol-atom | 850 | experimental |  |  | [2] Gröbner 1999; _cites Gonchuruk 1981_ | Table 1, p. 2, row 47; `ORC-KLXBROIIET.17f361` |  |
+| Cr5Ga6 |  | -4.7 kJ/mol (basis unstated) | 850.15 | experimental |  |  | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 10; `ORC-ZXJAILDJIL.23ad80` |  |
+| CrGa | [CrGa](https://data.orchid-project.org/compounds/CrGa.html) | -16 kJ/mol-atom | 298.15 | model | -1.491 (mp-aaacphey) | -0.148 (oqmd-2052343) | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 45; `ORC-OWKDAI3R4Q.ff4c4f` |  |
+| CrGa |  | -7.29 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 8; `ORC-7BVXWGCWBF.cd393f` |  |
+| CrGa | [CrGa](https://data.orchid-project.org/compounds/CrGa.html) | -7.29 kJ/mol-atom | 298.15 | model | -1.491 (mp-aaacphey) | -0.148 (oqmd-2052343) | [2] Gröbner 1999 | Table 1, p. 2, row 46; `ORC-TCYNIHPGS5.478932` |  |
+| CrGa |  | -6.06 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 9; `ORC-LJL6NCPKWK.359d1e` |  |
+| CrGa4 |  | -14.5 kJ/mol (basis unstated) ± 1 | 918.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 17; `ORC-2LSCEO6CFI.6e3d17` |  |
+| CrGa4 |  | -13.3 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 18; `ORC-6RRP3SQF6Z.470a72` |  |
+| CrGa4 |  | -8.7 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 15; `ORC-BMIDUT3K6Z.42bed4` |  |
+| CrGa4 | [CrGa4](https://data.orchid-project.org/compounds/CrGa4.html) | -8.7 kJ/mol-atom | 298.15 | model | -15.083 (mp-aaacixqu) | -14.848 (oqmd-29545) | [2] Gröbner 1999 | Table 1, p. 2, row 51; `ORC-XSJOSAEFRS.5e096d` |  |
+| CrGa4 | [CrGa4](https://data.orchid-project.org/compounds/CrGa4.html) | -8 kJ/mol-atom | 298.15 | model | -15.083 (mp-aaacixqu) | -14.848 (oqmd-29545) | [2] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 52; `ORC-E75E4K7GGZ.827cef` |  |
+| CrGa4 |  | -8 kJ/mol (basis unstated) |  | model |  |  | [1] Belgacem-Bouzida 2005; _cites Djaballah 1999_ | Table 4, p. 4, row 16; `ORC-KBFYK3W67R.913995` |  |
+| CrGa4 |  | -7.6 kJ/mol (basis unstated) | 850.15 | experimental |  |  | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 14; `ORC-JDWJ6L5EI5.9b9951` |  |
+| CrGa4 | [CrGa4](https://data.orchid-project.org/compounds/CrGa4.html) | -7.6 kJ/mol-atom | 850 | experimental | -15.083 (mp-aaacixqu) | -14.848 (oqmd-29545) | [2] Gröbner 1999; _cites Gonchuruk 1981_ | Table 1, p. 2, row 50; `ORC-L22J4J3CQP.5eef7c` |  |
+| α-Cr3Ga |  | -8.56 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 2; `ORC-CG5RML5MZE.bb156c` |  |
+| α-Cr3Ga |  | -8.1 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 2; `ORC-CG5RML5MZE.e31e6e` |  |
+| α-Cr3Ga |  | -7.97 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 4; `ORC-BCXMPWE2FO.a9dc2b` |  |
+| α-Cr3Ga |  | -7.76 kJ/mol (basis unstated) | 1323.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 3; `ORC-A4UOZ35KKG.a6d427` |  |
+| β-Cr3Ga |  | -7.25 kJ/mol (basis unstated) | 1423.15 | experimental |  |  | [1] Belgacem-Bouzida 2005 | Table 2, p. 3, row 1; `ORC-23WTCH5NJA.cc3709` |  |
 
 ## Other properties
 
@@ -139,18 +139,18 @@ Table: Formation, Cr–Ga system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | 5.444 J/mol (basis unstated)/K |  | Cr3Ga (α); _alloy: Ga 0.25_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 5; `ORC-IMJ2YHKYO4.a3d6b3` |  |
-| Entropy of formation; _printed: ΔfS_ | 1.884 J/mol (basis unstated)/K |  | Cr3Ga (α); _alloy: Ga 0.25_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 2; `ORC-M5YUOI26LF.9a402c` |  |
-| Entropy of formation; _printed: ΔfS_ | 6.362 J/mol (basis unstated)/K |  | Cr3Ga (β); _alloy: Ga 0.25_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 7; `ORC-VXXPI7UC5G.1c11de` |  |
-| Entropy of formation; _printed: ΔfS_ | 2.37 J/mol (basis unstated)/K |  | Cr5Ga6; _alloy: Ga 0.545455_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 13; `ORC-BOASBF7OYK.6590e8` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.792 J/mol (basis unstated)/K |  | Cr5Ga6; _alloy: Ga 0.545455_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 11; `ORC-Y6TCZY3IMC.4dd12a` |  |
-| Entropy of formation; _printed: ΔfS_ | 6.146 J/mol (basis unstated)/K |  | CrGa; _alloy: Ga 0.5_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 8; `ORC-7BVXWGCWBF.514e22` |  |
-| Entropy of formation; _printed: ΔfS_ | 8.378 J/mol (basis unstated)/K |  | CrGa; _alloy: Ga 0.5_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 9; `ORC-LJL6NCPKWK.1cf8f7` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.435 J/mol (basis unstated)/K |  | CrGa4; _alloy: Ga 0.8_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 18; `ORC-6RRP3SQF6Z.9c9238` |  |
-| Entropy of formation; _printed: ΔfS_ | 6.3 J/mol (basis unstated)/K |  | CrGa4; _alloy: Ga 0.8_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 15; `ORC-BMIDUT3K6Z.8fa4d7` |  |
-| Entropy of formation; _printed: ΔfS_ | 2.7 J/mol (basis unstated)/K | 298.15 | Cr3Ga (α); _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 1; `ORC-QKSWTRNKAC.12a0a7` |  |
-| Entropy of formation; _printed: ΔfS_ | 4.8 J/mol (basis unstated)/K | 298.15 | Cr5Ga6; _alloy: Ga 0.545455_ | experimental | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 10; `ORC-ZXJAILDJIL.21e882` |  |
-| Entropy of formation; _printed: ΔfS_ | 2.9 J/mol (basis unstated)/K | 298.15 | CrGa4; _alloy: Ga 0.8_ | experimental | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 14; `ORC-JDWJ6L5EI5.0e8cb1` |  |
+| Entropy of formation; _printed: ΔfS_ | 5.444 J/mol (basis unstated)/K |  | Cr3Ga (α); _alloy: Ga 0.25_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 5; `ORC-IMJ2YHKYO4.13d28b` |  |
+| Entropy of formation; _printed: ΔfS_ | 1.884 J/mol (basis unstated)/K |  | Cr3Ga (α); _alloy: Ga 0.25_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 2; `ORC-M5YUOI26LF.604012` |  |
+| Entropy of formation; _printed: ΔfS_ | 6.362 J/mol (basis unstated)/K |  | Cr3Ga (β); _alloy: Ga 0.25_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 7; `ORC-VXXPI7UC5G.3f0790` |  |
+| Entropy of formation; _printed: ΔfS_ | 2.37 J/mol (basis unstated)/K |  | Cr5Ga6; _alloy: Ga 0.545455_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 13; `ORC-BOASBF7OYK.b6949c` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.792 J/mol (basis unstated)/K |  | Cr5Ga6; _alloy: Ga 0.545455_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 11; `ORC-Y6TCZY3IMC.2be9ce` |  |
+| Entropy of formation; _printed: ΔfS_ | 6.146 J/mol (basis unstated)/K |  | CrGa; _alloy: Ga 0.5_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 8; `ORC-7BVXWGCWBF.64ee98` |  |
+| Entropy of formation; _printed: ΔfS_ | 8.378 J/mol (basis unstated)/K |  | CrGa; _alloy: Ga 0.5_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 9; `ORC-LJL6NCPKWK.611780` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.435 J/mol (basis unstated)/K |  | CrGa4; _alloy: Ga 0.8_ | model | [1] Belgacem-Bouzida 2005 | Table 4, p. 4, row 18; `ORC-6RRP3SQF6Z.91a52e` |  |
+| Entropy of formation; _printed: ΔfS_ | 6.3 J/mol (basis unstated)/K |  | CrGa4; _alloy: Ga 0.8_ | model | [1] Belgacem-Bouzida 2005; _cites Grobner 1999_ [doi](https://doi.org/10.1361/105497199770340608) | Table 4, p. 4, row 15; `ORC-BMIDUT3K6Z.629b0a` |  |
+| Entropy of formation; _printed: ΔfS_ | 2.7 J/mol (basis unstated)/K | 298.15 | Cr3Ga (α); _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 1; `ORC-QKSWTRNKAC.1feb09` |  |
+| Entropy of formation; _printed: ΔfS_ | 4.8 J/mol (basis unstated)/K | 298.15 | Cr5Ga6; _alloy: Ga 0.545455_ | experimental | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 10; `ORC-ZXJAILDJIL.375c40` |  |
+| Entropy of formation; _printed: ΔfS_ | 2.9 J/mol (basis unstated)/K | 298.15 | CrGa4; _alloy: Ga 0.8_ | experimental | [1] Belgacem-Bouzida 2005; _cites Goncharuk 1981_ | Table 4, p. 4, row 14; `ORC-JDWJ6L5EI5.61deb1` |  |
 
 ### Heat capacity / entropy / enthalpy (3)
 
@@ -158,9 +158,9 @@ Table: Heat capacity / entropy / enthalpy, Cr–Ga system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Heat content; _printed: Enthalpy of heating_ | 31390 J/mol | 810.65 | α-Cr3Ga; _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 5; `ORC-V35LLF2C3L` |  |
-| Heat content; _printed: Enthalpy of heating_ | 34900 J/mol | 860.65 | β-Cr3Ga; _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005 | Table 2, p. 3, row 4; `ORC-Q2Y4GNQN2Z` |  |
-| Heat content; _printed: Enthalpy of heating_ | 31390 J/mol | 1323.15 | α-Cr3Ga; _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 1; `ORC-IQR7EIJLTI` |  |
+| Heat content; _printed: Enthalpy of heating_ | 31390 J/mol | 810.65 | α-Cr3Ga; _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 5; `ORC-V35LLF2C3L.a94738` |  |
+| Heat content; _printed: Enthalpy of heating_ | 34900 J/mol | 860.65 | β-Cr3Ga; _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005 | Table 2, p. 3, row 4; `ORC-Q2Y4GNQN2Z.b0659b` |  |
+| Heat content; _printed: Enthalpy of heating_ | 31390 J/mol | 1323.15 | α-Cr3Ga; _alloy: Ga 0.25_ | experimental | [1] Belgacem-Bouzida 2005 | Table 1, p. 3, row 1; `ORC-IQR7EIJLTI.1170bf` |  |
 
 ## Sources
 
@@ -171,10 +171,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -184,42 +184,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

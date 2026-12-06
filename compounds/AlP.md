@@ -14,34 +14,34 @@ Table: Enthalpy of formation of AlP reported in the literature (28)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -90.2 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Peviak 1974_ | Table 4, p. 6, row 8; `ORC-C2MP6ECWTH` |  |
+| -90.2 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Peviak 1974_ | Table 4, p. 6, row 8; `ORC-C2MP6ECWTH.f143eb` |  |
 | -90.2 per mol-atom ± 4 | AlP | 298.15 | experimental | Measured | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Peviak 1974_ | Table 3, p. 3, row 4; `ORC-SKLXQ5SK5Y` |  |
 | -82.6 per mol-atom ± 1 | AlP | 298.15 | experimental | Measured | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Kischio 1965_ [doi](https://doi.org/10.1016/0022-1902%2865%2980287-1) | Table 3, p. 3, row 2; `ORC-S4MMRQUPVI` |  |
-| -82.6 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Kischio 1965_ [doi](https://doi.org/10.1016/0022-1902%2865%2980287-1) | Table 4, p. 6, row 6; `ORC-Y4GCFEKXA5` |  |
+| -82.6 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Kischio 1965_ [doi](https://doi.org/10.1016/0022-1902%2865%2980287-1) | Table 4, p. 6, row 6; `ORC-Y4GCFEKXA5.dbe451` |  |
 | -81.6 per mol-atom ± 1 | AlP | 298.15 | experimental | Measured | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Martosudirdjo 1974_ [doi](https://doi.org/10.1016/0040-6031%2874%2985019-7) | Table 3, p. 3, row 3; `ORC-HQMUO6H5DT` |  |
-| -81.6 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Martosudirdjo 1974_ [doi](https://doi.org/10.1016/0040-6031%2874%2985019-7) | Table 4, p. 6, row 7; `ORC-SJ7BY3I35U` |  |
+| -81.6 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Martosudirdjo 1974_ [doi](https://doi.org/10.1016/0040-6031%2874%2985019-7) | Table 4, p. 6, row 7; `ORC-SJ7BY3I35U.9ab6bd` |  |
 | -69.4 per mol-atom ± 4 | AlP | 298.15 | experimental | Measured | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Wang 1963_ [doi](https://doi.org/10.1016/0022-1902%2863%2980071-8) | Table 3, p. 3, row 1; `ORC-IVQQNZDCYK` |  |
-| -69.4 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Wang 1963_ [doi](https://doi.org/10.1016/0022-1902%2863%2980071-8) | Table 4, p. 6, row 5; `ORC-YACG6AQ43C` |  |
+| -69.4 kJ/mol (basis unstated) | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Wang 1963_ [doi](https://doi.org/10.1016/0022-1902%2863%2980071-8) | Table 4, p. 6, row 5; `ORC-YACG6AQ43C.939242` |  |
 | -41.3 kJ/mol-atom ± 0.55 | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [3] Tu 2009; _cites Kischio 1965_ [doi](https://doi.org/10.1016/0022-1902%2865%2980287-1) | Table 3, p. 4, row 2; `ORC-A3TK3RSOWQ` |  |
 | -34.77 kJ/mol-atom ± 2.3 | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [3] Tu 2009; _cites Wang 1963_ [doi](https://doi.org/10.1016/0022-1902%2863%2980071-8) | Table 3, p. 4, row 1; `ORC-AMM5CYBKX7` |  |
 | -29.5 kJ/mol-atom ± 3.35 | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [3] Tu 2009; _cites G 1968_ | Table 3, p. 4, row 3; `ORC-VSKJCGX4YM` |  |
 | -28.8 kJ/mol-atom ± 8.85 | AlP | 298.15 | experimental |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [3] Tu 2009; _cites Martosudirdjo 1974_ [doi](https://doi.org/10.1016/0040-6031%2874%2985019-7) | Table 3, p. 4, row 4; `ORC-BVWDFFOBII` |  |
-| -164.5 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [4] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 19, row 8; `ORC-RWG4CSVSSQ` |  |
-| -148.6 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [4] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 6; `ORC-5256XVKBSM.cd4a24` |  |
-| -91.5 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Kaufman 1981_ [doi](https://doi.org/10.1016/0364-5916%2881%2990020-1) | Table 3, p. 3, row 5; `ORC-6W2764KCGG.3beb49` |  |
-| -82.2 per mol-atom | AlP | 298.15 | model | Reviewed | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Barin 1977_ | Table 3, p. 3, row 12; `ORC-IFG25P7NFF.6d560f` |  |
-| -82.2 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Wu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.005) | Table 3, p. 3, row 9; `ORC-T4A3VZGQC2.8fce70` |  |
-| -81.8 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015 | Table 4, p. 6, row 4; `ORC-GX4RQ2FGJ3` |  |
-| -81.6 per mol-atom | AlP | 298.15 | model | Calphad | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013 | Table 3, p. 3, row 14; `ORC-QPXL563LZK.7eed37` |  |
-| -81.6 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Liang 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.001) | Table 4, p. 6, row 3; `ORC-WOS5MKXV6V` |  |
-| -80.4 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites McAlister 2013_ | Table 3, p. 3, row 6; `ORC-EODCGTI733.17bd76` |  |
-| -74.3 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Ansara 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990027-2) | Table 3, p. 3, row 7; `ORC-K2UELGMSEL.b80bd7` |  |
-| -74.3 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Ansara 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990027-2) | Table 4, p. 6, row 1; `ORC-VD2LVU46DJ` |  |
+| -164.5 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [4] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 19, row 8; `ORC-RWG4CSVSSQ.4dbaab` |  |
+| -148.6 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [4] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 6; `ORC-5256XVKBSM.78e4ef` |  |
+| -91.5 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Kaufman 1981_ [doi](https://doi.org/10.1016/0364-5916%2881%2990020-1) | Table 3, p. 3, row 5; `ORC-6W2764KCGG.dbdd79` |  |
+| -82.2 per mol-atom | AlP | 298.15 | model | Reviewed | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Barin 1977_ | Table 3, p. 3, row 12; `ORC-IFG25P7NFF.73e0cf` |  |
+| -82.2 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Wu 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.03.005) | Table 3, p. 3, row 9; `ORC-T4A3VZGQC2.fe52bb` |  |
+| -81.8 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015 | Table 4, p. 6, row 4; `ORC-GX4RQ2FGJ3.3dbc51` |  |
+| -81.6 per mol-atom | AlP | 298.15 | model | Calphad | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013 | Table 3, p. 3, row 14; `ORC-QPXL563LZK.c48ce7` |  |
+| -81.6 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Liang 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.001) | Table 4, p. 6, row 3; `ORC-WOS5MKXV6V.de0235` |  |
+| -80.4 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites McAlister 2013_ | Table 3, p. 3, row 6; `ORC-EODCGTI733.74c13a` |  |
+| -74.3 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Ansara 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990027-2) | Table 3, p. 3, row 7; `ORC-K2UELGMSEL.b9f417` |  |
+| -74.3 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Ansara 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990027-2) | Table 4, p. 6, row 1; `ORC-VD2LVU46DJ.96d8d3` |  |
 | -67.7 per mol-atom ± 6.7 | AlP | 298.15 | model | Derived | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites De 1968_ | Table 3, p. 3, row 13; `ORC-W2YWDUUAFL` |  |
-| -51 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 2; `ORC-7JEA2OET6I` |  |
-| -51 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 3, p. 3, row 8; `ORC-7TTMWV5LU3.62f04c` |  |
-| -25.5 kJ/mol-atom | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [3] Tu 2009 | Table 3, p. 4, row 5; `ORC-HN6OKJZHTO` |  |
-| -166.5 kJ/mol (basis unstated) | AlP | 298.15 | unspecified |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [4] Onderka 2002; _cites Wagman 1968_ | Table AI, p. 19, row 7; `ORC-3P2UCAWWEI` |  |
+| -51 kJ/mol (basis unstated) | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [1] Miettinen 2015; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 2; `ORC-7JEA2OET6I.b57d13` |  |
+| -51 per mol-atom | AlP | 298.15 | model | Calculated | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [2] Liang 2013; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 3, p. 3, row 8; `ORC-7TTMWV5LU3.060db2` |  |
+| -25.5 kJ/mol-atom | AlP | 298.15 | model |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [3] Tu 2009 | Table 3, p. 4, row 5; `ORC-HN6OKJZHTO.4a2b2d` |  |
+| -166.5 kJ/mol (basis unstated) | AlP | 298.15 | unspecified |  | [Al–P](https://data.orchid-project.org/systems/AL-P.html) | [4] Onderka 2002; _cites Wagman 1968_ | Table AI, p. 19, row 7; `ORC-3P2UCAWWEI.fef49b` |  |
 
 ### Uncertainty budget
 
@@ -102,9 +102,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -114,33 +114,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

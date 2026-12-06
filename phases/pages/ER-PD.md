@@ -41,7 +41,7 @@ _tdb: _tdb:ErPd-00Du.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): BCC_A2, type code %B, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): BCC_A2, type code %B, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -71,7 +71,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ER10PD21
 
 ### TDB models of ER10PD21 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ER10PD21, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ER10PD21, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 78: PHASE ER10PD21 % 2 10 21 !
@@ -102,7 +102,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ER2PD3_HT
 
 ### TDB models of ER2PD3_HT (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ER2PD3_HT, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ER2PD3_HT, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 73: PHASE ER2PD3_HT % 2 2 3 !
@@ -133,7 +133,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ER2PD3_LT
 
 ### TDB models of ER2PD3_LT (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ER2PD3_LT, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ER2PD3_LT, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 68: PHASE ER2PD3_LT % 2 2 3 !
@@ -163,7 +163,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ER3PD2_D5A
 
 ### TDB models of ER3PD2_D5A (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ER3PD2_D5A, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ER3PD2_D5A, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 48: PHASE ER3PD2_D5A % 2 3 2 !
@@ -195,7 +195,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ER3PD4
 
 ### TDB models of ER3PD4 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ER3PD4, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ER3PD4, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 63: PHASE ER3PD4 % 2 3 4 !
@@ -227,7 +227,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ER5PD2
 
 ### TDB models of ER5PD2 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ER5PD2, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ER5PD2, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 43: PHASE ER5PD2 % 2 5 2 !
@@ -256,7 +256,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ERPD_B2
 
 ### TDB models of ERPD_B2 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ERPD_B2, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ERPD_B2, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 58: PHASE ERPD_B2 % 2 1 1 !
@@ -285,7 +285,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ERPD_B27
 
 ### TDB models of ERPD_B27 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ERPD_B27, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ERPD_B27, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 53: PHASE ERPD_B27 % 2 1 1 !
@@ -314,7 +314,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ERPD3_L12
 
 ### TDB models of ERPD3_L12 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ERPD3_L12, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ERPD3_L12, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 83: PHASE ERPD3_L12 % 2 1 3 !
@@ -348,7 +348,7 @@ _tdb: _tdb:ErPd-00Du.tdb:ERPD7
 
 ### TDB models of ERPD7 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): ERPD7, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): ERPD7, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 88: PHASE ERPD7 % 2 1 7 !
@@ -379,7 +379,7 @@ _tdb: _tdb:ErPd-00Du.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): FCC_A1, type code %A, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): FCC_A1, type code %A, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -410,7 +410,7 @@ _tdb: _tdb:ErPd-00Du.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): HCP_A3, type code %A, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): HCP_A3, type code %A, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -439,7 +439,7 @@ _tdb: _tdb:ErPd-00Du.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[ErPd-00Du.tdb](https://orchid-project.org/data/databases/sgte-binary/ErPd-00Du.tdb): LIQUID, type code %, sha256 `cc635afc1ea75b34…`
+[ErPd-00Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/ErPd-00Du.tdb): LIQUID, type code %, sha256 `cc635afc1ea75b34…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -455,8 +455,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -466,22 +466,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

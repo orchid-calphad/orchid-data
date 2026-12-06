@@ -36,35 +36,35 @@ _tdb: _tdb:CrRe-10Pal.tdb:BCC_A2, tdb:CrRe-18Guo.tdb:BCC_A2, tdb:CrRe-24Per.tdb:
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[CrRe-10Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-10Pal.tdb): BCC_A2, type code %B, sha256 `314bff08cc395635…`
+[CrRe-10Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-10Pal.tdb): BCC_A2, type code %B, sha256 `314bff08cc395635…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : CR% RE : VA : !
 ~~~~
 
-[CrRe-18Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-18Guo.tdb): BCC_A2, type code %B, sha256 `0d9eb3deb13b10c1…`
+[CrRe-18Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-18Guo.tdb): BCC_A2, type code %B, sha256 `0d9eb3deb13b10c1…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : CR% RE : VA : !
 ~~~~
 
-[CrRe-24Per.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-24Per.tdb): BCC_A2, type code %B, sha256 `ea858eb0298693a4…`
+[CrRe-24Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-24Per.tdb): BCC_A2, type code %B, sha256 `ea858eb0298693a4…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CR% RE : VA : !
 ~~~~
 
-[CrRe-98Hua-newsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): BCC_A2, type code %B, sha256 `59cdf7ec1d69771a…`
+[CrRe-98Hua-newsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): BCC_A2, type code %B, sha256 `59cdf7ec1d69771a…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : CR% RE : VA : !
 ~~~~
 
-[CrRe-98Hua-oldsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): BCC_A2, type code %B, sha256 `a7917c884c427729…`
+[CrRe-98Hua-oldsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): BCC_A2, type code %B, sha256 `a7917c884c427729…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -103,28 +103,28 @@ _tdb: _tdb:CrRe-10Pal.tdb:SIGMA_D8B, tdb:CrRe-18Guo.tdb:SIGMA_D8B, tdb:CrRe-24Pe
 
 ### TDB models of SIGMA_D8B (4): PHASE and CONSTITUENT statements as written
 
-[CrRe-10Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-10Pal.tdb): SIGMA_D8B, type code %SP, sha256 `314bff08cc395635…`
+[CrRe-10Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-10Pal.tdb): SIGMA_D8B, type code %SP, sha256 `314bff08cc395635…`
 
 ~~~~text
 54: PHASE SIGMA_D8B %SP 5 2 4 8 8 8 !
 55: CONST SIGMA_D8B : CR RE : CR RE : CR RE : CR RE : CR RE : !
 ~~~~
 
-[CrRe-18Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-18Guo.tdb): SIGMA_D8B, type code %, sha256 `0d9eb3deb13b10c1…`
+[CrRe-18Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-18Guo.tdb): SIGMA_D8B, type code %, sha256 `0d9eb3deb13b10c1…`
 
 ~~~~text
 47: PHASE SIGMA_D8B % 2 10 20 !
 48: CONST SIGMA_D8B : CR% RE : CR RE% : !
 ~~~~
 
-[CrRe-24Per.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-24Per.tdb): SIGMA_D8B, type code %AS, sha256 `ea858eb0298693a4…`
+[CrRe-24Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-24Per.tdb): SIGMA_D8B, type code %AS, sha256 `ea858eb0298693a4…`
 
 ~~~~text
 49: PHASE SIGMA_D8B %AS 5 2 4 8 8 8 !
 50: CONST SIGMA_D8B : CR RE : CR RE : CR RE : CR RE : CR RE : !
 ~~~~
 
-[CrRe-98Hua-newsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): SIGMA_D8B, type code %, sha256 `59cdf7ec1d69771a…`
+[CrRe-98Hua-newsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): SIGMA_D8B, type code %, sha256 `59cdf7ec1d69771a…`
 
 ~~~~text
 45: PHASE SIGMA_D8B % 3 10 4 16 !
@@ -159,7 +159,7 @@ _tdb: _tdb:CrRe-24Per.tdb:DIS_SIG
 
 ### TDB models of DIS_SIG (1): PHASE and CONSTITUENT statements as written
 
-[CrRe-24Per.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-24Per.tdb): DIS_SIG, type code %A, sha256 `ea858eb0298693a4…`
+[CrRe-24Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-24Per.tdb): DIS_SIG, type code %A, sha256 `ea858eb0298693a4…`
 
 ~~~~text
 44: PHASE DIS_SIG %A 1 1 !
@@ -187,7 +187,7 @@ _tdb: _tdb:CrRe-10Pal.tdb:DIS_SIGMA
 
 ### TDB models of DIS_SIGMA (1): PHASE and CONSTITUENT statements as written
 
-[CrRe-10Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-10Pal.tdb): DIS_SIGMA, type code %, sha256 `314bff08cc395635…`
+[CrRe-10Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-10Pal.tdb): DIS_SIGMA, type code %, sha256 `314bff08cc395635…`
 
 ~~~~text
 49: PHASE DIS_SIGMA % 1 1 !
@@ -213,35 +213,35 @@ _tdb: _tdb:CrRe-10Pal.tdb:FCC_A1, tdb:CrRe-18Guo.tdb:FCC_A1, tdb:CrRe-24Per.tdb:
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[CrRe-10Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-10Pal.tdb): FCC_A1, type code %A, sha256 `314bff08cc395635…`
+[CrRe-10Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-10Pal.tdb): FCC_A1, type code %A, sha256 `314bff08cc395635…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : CR RE : VA : !
 ~~~~
 
-[CrRe-18Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-18Guo.tdb): FCC_A1, type code %A, sha256 `0d9eb3deb13b10c1…`
+[CrRe-18Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-18Guo.tdb): FCC_A1, type code %A, sha256 `0d9eb3deb13b10c1…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : CR RE : VA : !
 ~~~~
 
-[CrRe-24Per.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-24Per.tdb): FCC_A1, type code %A, sha256 `ea858eb0298693a4…`
+[CrRe-24Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-24Per.tdb): FCC_A1, type code %A, sha256 `ea858eb0298693a4…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CR RE : VA : !
 ~~~~
 
-[CrRe-98Hua-newsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): FCC_A1, type code %A, sha256 `59cdf7ec1d69771a…`
+[CrRe-98Hua-newsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): FCC_A1, type code %A, sha256 `59cdf7ec1d69771a…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : CR RE : VA : !
 ~~~~
 
-[CrRe-98Hua-oldsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): FCC_A1, type code %A, sha256 `a7917c884c427729…`
+[CrRe-98Hua-oldsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): FCC_A1, type code %A, sha256 `a7917c884c427729…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -274,35 +274,35 @@ _tdb: _tdb:CrRe-10Pal.tdb:HCP_A3, tdb:CrRe-18Guo.tdb:HCP_A3, tdb:CrRe-24Per.tdb:
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[CrRe-10Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-10Pal.tdb): HCP_A3, type code %A, sha256 `314bff08cc395635…`
+[CrRe-10Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-10Pal.tdb): HCP_A3, type code %A, sha256 `314bff08cc395635…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : CR RE% : VA : !
 ~~~~
 
-[CrRe-18Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-18Guo.tdb): HCP_A3, type code %A, sha256 `0d9eb3deb13b10c1…`
+[CrRe-18Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-18Guo.tdb): HCP_A3, type code %A, sha256 `0d9eb3deb13b10c1…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : CR RE% : VA : !
 ~~~~
 
-[CrRe-24Per.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-24Per.tdb): HCP_A3, type code %A, sha256 `ea858eb0298693a4…`
+[CrRe-24Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-24Per.tdb): HCP_A3, type code %A, sha256 `ea858eb0298693a4…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CR RE% : VA : !
 ~~~~
 
-[CrRe-98Hua-newsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): HCP_A3, type code %A, sha256 `59cdf7ec1d69771a…`
+[CrRe-98Hua-newsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): HCP_A3, type code %A, sha256 `59cdf7ec1d69771a…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : CR RE% : VA : !
 ~~~~
 
-[CrRe-98Hua-oldsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): HCP_A3, type code %A, sha256 `a7917c884c427729…`
+[CrRe-98Hua-oldsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): HCP_A3, type code %A, sha256 `a7917c884c427729…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
@@ -337,35 +337,35 @@ _tdb: _tdb:CrRe-10Pal.tdb:LIQUID, tdb:CrRe-18Guo.tdb:LIQUID, tdb:CrRe-24Per.tdb:
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[CrRe-10Pal.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-10Pal.tdb): LIQUID, type code %, sha256 `314bff08cc395635…`
+[CrRe-10Pal.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-10Pal.tdb): LIQUID, type code %, sha256 `314bff08cc395635…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : CR RE : !
 ~~~~
 
-[CrRe-18Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-18Guo.tdb): LIQUID, type code %, sha256 `0d9eb3deb13b10c1…`
+[CrRe-18Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-18Guo.tdb): LIQUID, type code %, sha256 `0d9eb3deb13b10c1…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : CR RE : !
 ~~~~
 
-[CrRe-24Per.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-24Per.tdb): LIQUID, type code %, sha256 `ea858eb0298693a4…`
+[CrRe-24Per.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-24Per.tdb): LIQUID, type code %, sha256 `ea858eb0298693a4…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CR RE : !
 ~~~~
 
-[CrRe-98Hua-newsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): LIQUID, type code %, sha256 `59cdf7ec1d69771a…`
+[CrRe-98Hua-newsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-newsigma.tdb): LIQUID, type code %, sha256 `59cdf7ec1d69771a…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : CR RE : !
 ~~~~
 
-[CrRe-98Hua-oldsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): LIQUID, type code %, sha256 `a7917c884c427729…`
+[CrRe-98Hua-oldsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): LIQUID, type code %, sha256 `a7917c884c427729…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -399,7 +399,7 @@ _tdb: _tdb:CrRe-98Hua-oldsigma.tdb:SIGMA_OLD
 
 ### TDB models of SIGMA_OLD (1): PHASE and CONSTITUENT statements as written
 
-[CrRe-98Hua-oldsigma.tdb](https://orchid-project.org/data/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): SIGMA_OLD, type code %, sha256 `a7917c884c427729…`
+[CrRe-98Hua-oldsigma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrRe-98Hua-oldsigma.tdb): SIGMA_OLD, type code %, sha256 `a7917c884c427729…`
 
 ~~~~text
 45: PHASE SIGMA_OLD % 3 8 4 18 !
@@ -413,8 +413,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -424,22 +424,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

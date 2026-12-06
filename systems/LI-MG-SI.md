@@ -1,10 +1,10 @@
 # Li–Mg–Si system
 
-> Li–Mg–Si system: 117 accepted literature values (phase transition 80, invariant reaction 19, phase equilibrium 10, crystal structure 8) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Li–Mg–Si system: 126 accepted literature values (phase transition 89, invariant reaction 19, phase equilibrium 10, crystal structure 8) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/LI-MG-SI.html · Markdown: https://data.orchid-project.org/systems/LI-MG-SI.md
 
-117 accepted literature values from 1 paper(s) (experimental 77, model 36, unspecified 4); 0 calculated phase diagram(s). 15 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+126 accepted literature values from 1 paper(s) (experimental 84, model 38, unspecified 4); 0 calculated phase diagram(s). 6 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/LI-MG-SI.json) · [CSV](https://data.orchid-project.org/systems/LI-MG-SI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#LI-MG-SI) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/LI-MG-SI.html) · [Markdown](https://data.orchid-project.org/systems/LI-MG-SI.md)
 
@@ -12,8 +12,8 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 77 |
-| model | 36 |
+| experimental | 84 |
+| model | 38 |
 | unspecified | 4 |
 
 Table: Accepted values by property group
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 19 |
-| phase transition | 80 |
+| phase transition | 89 |
 | phase equilibrium | 10 |
 | crystal structure | 8 |
 
@@ -53,7 +53,7 @@ Table: Invariant reactions reported in the literature for the Li–Mg–Si syste
 
 ## Other properties
 
-### Phase transition (80)
+### Phase transition (89)
 
 Table: Phase transition, Li–Mg–Si system
 
@@ -66,7 +66,15 @@ Table: Phase transition, Li–Mg–Si system
 | Phase transition | 723.15 K | 723.15 | U9: L + τ3 = τ2 + (Li) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 28; `ORC-RZWN5MWJ3L` |  |
 | Phase transition | 725.15 K | 725.15 | U9: L + τ3 = τ2 + (Li) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 26; `ORC-Z2AIDLPACT` |  |
 | Phase transition | 728.15 K | 728.15 | U9: L + τ3 = τ2 + (Li) | model | [1] Kevorkov 2004 | Table 3, p. 7, row 29; `ORC-BZOUADNXUI` |  |
+| Phase transition | 823.15 K | 823.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 49; `ORC-UJMWTRJG4F.5b7c7e` |  |
+| Phase transition | 823.15 K | 823.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 43; `ORC-ZRQA5SEWGJ.0e7674` |  |
+| Phase transition | 824.15 K | 824.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 47; `ORC-7ZZWPHXVG2.90c08a` |  |
+| Phase transition | 824.15 K | 824.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 44; `ORC-JWBN3D2Z4A.158491` |  |
+| Phase transition | 825.15 K | 825.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 42; `ORC-ZE7VNXMNJ6.e55d17` |  |
+| Phase transition | 826.15 K | 826.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 48; `ORC-KDSFTNACRH.468d12` |  |
+| Phase transition | 829.15 K | 829.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 46; `ORC-QYEGO4YZFK.140dee` |  |
 | Phase transition | 870.15 K | 870.15 | U7: L + LixMg2Si = τ3 + (Mg) | model | [1] Kevorkov 2004 | Table 3, p. 7, row 60; `ORC-FQRB4S2SEI` |  |
+| Phase transition | 870.15 K | 870.15 | transition (U-type) invariant: U7: L + LixMg2Si = τ3 + (Mg) | model | [1] Kevorkov 2004 | Table 3, p. 7, row 45; `ORC-2AIYF6GSLX.707c66` |  |
 | Phase transition | 871.15 K | 871.15 | Sample f | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 89; `ORC-ZSLRP7FITW` |  |
 | Phase transition | 874.15 K | 874.15 | Sample f | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 85; `ORC-6D5MVDF2BQ` |  |
 | Phase transition | 875.15 K | 875.15 | Sample f | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 83; `ORC-C3SRCPBDBG` |  |
@@ -98,6 +106,7 @@ Table: Phase transition, Li–Mg–Si system
 | Phase transition | 934.15 K | 934.15 | U2: L + τ3 = τ1 + (Si) | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 11; `ORC-LKOU4F5UQU` |  |
 | Phase transition | 937.15 K | 937.15 | Sample a | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 17; `ORC-HGD6MFS6SF` |  |
 | Phase transition | 945.15 K | 945.15 | Sample h | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 111; `ORC-OOE455K5SI` |  |
+| Phase transition | 947.15 K | 947.15 | ? L + τ3/L + τ3 + τ2 | model | [1] Kevorkov 2004 | Table 3, p. 7, row 21; `ORC-VE6TBZABKY.91bfbe` |  |
 | Phase transition | 947.15 K | 947.15 | L/L = LixMg2Si | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 108; `ORC-63JFIBABJJ` |  |
 | Phase transition | 947.15 K | 947.15 | Sample h | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 110; `ORC-RIXU475HEV` |  |
 | Phase transition | 949.15 K | 949.15 | L/L = LixMg2Si | experimental | [1] Kevorkov 2004 | Table 3, p. 7, row 107; `ORC-V2LQIIPSEU` |  |
@@ -180,8 +189,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -191,22 +200,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

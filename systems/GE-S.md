@@ -63,24 +63,24 @@ Table: Enthalpies of formation, Ge–S system (18)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -69.55 kJ/mol-atom | 0 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 45; `ORC-37ZYCFUMUL.a312d4` |  |
+| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -69.55 kJ/mol-atom | 0 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 45; `ORC-37ZYCFUMUL.0db75d` |  |
 | GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -52.3 kJ/mol-atom ± 4.3 | 298.15 | experimental | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 60_ | Table II, p. 3, row 42; `ORC-4TF6HMXWH2.3852a2` |  |
-| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -50.03 kJ/mol-atom | 0 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 44; `ORC-M7S7BYQTFF.7d7343` |  |
+| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -50.03 kJ/mol-atom | 0 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 44; `ORC-M7S7BYQTFF.7d8deb` |  |
 | GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -50 kJ/mol-atom ± 6.7 | 298.15 | experimental | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 64_ | Table II, p. 3, row 43; `ORC-U6SKC776SP.f248ff` |  |
-| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -48.733 kJ/mol-atom | 298.15 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022 | Table II, p. 3, row 47; `ORC-TXLKM4EHRC.8d4e0d` |  |
-| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -45.91 kJ/mol-atom | 298.15 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 63_ | Table II, p. 3, row 41; `ORC-L4Z2KBX534.30941a` |  |
+| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -48.733 kJ/mol-atom | 298.15 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022 | Table II, p. 3, row 47; `ORC-TXLKM4EHRC.fc0112` |  |
+| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -45.91 kJ/mol-atom | 298.15 | model | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 63_ | Table II, p. 3, row 41; `ORC-L4Z2KBX534.418a9e` |  |
 | GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -42.6 kJ/mol-atom ± 0.4 | 298.15 | experimental | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 66_ | Table II, p. 3, row 39; `ORC-FQ6A25FGYJ.232cbd` |  |
 | GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -41.6 kJ/mol-atom ± 0.9 | 298.15 | experimental | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022; _cites ref. 65_ | Table II, p. 3, row 40; `ORC-SGPWYVDIGH.92a463` |  |
-| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -31.88 kJ/mol-atom | 0 | unspecified | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022 | Table II, p. 3, row 46; `ORC-2O5LFMT42I.b500e1` |  |
-| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -56.42 kJ/mol-atom | 0 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 36; `ORC-QC4TRWPUT7.b6296e` |  |
-| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -38.27 kJ/mol-atom | 0 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 35; `ORC-LBIO4HHJD6.356d98` |  |
+| GeS2 | [GeS2](https://data.orchid-project.org/compounds/GeS2.html) | -31.88 kJ/mol-atom | 0 | unspecified | -64.065 (mp-aaabgpmi) | -50.116 (oqmd-2017) | [1] Chen 2022 | Table II, p. 3, row 46; `ORC-2O5LFMT42I.a05bf6` |  |
+| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -56.42 kJ/mol-atom | 0 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 36; `ORC-QC4TRWPUT7.bd4090` |  |
+| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -38.27 kJ/mol-atom | 0 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 35; `ORC-LBIO4HHJD6.3f9da6` |  |
 | αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -38.1 kJ/mol-atom ± 4.2 | 298.15 | experimental | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 59_ | Table II, p. 3, row 30; `ORC-LDBZTNBWDG.bc7419` |  |
 | αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -38.1 kJ/mol-atom ± 2.1 | 298.15 | experimental | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 60_ | Table II, p. 3, row 33; `ORC-Y4ING52MDV.8ae466` |  |
 | αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -37.7 kJ/mol-atom ± 1.5 | 298.15 | experimental | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 61_ | Table II, p. 3, row 34; `ORC-DWH4MP7WIT.6f902c` |  |
-| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -37.172 kJ/mol-atom | 298.15 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022 | Table II, p. 3, row 38; `ORC-DOSOBVOIUF.22cbc6` |  |
+| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -37.172 kJ/mol-atom | 298.15 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022 | Table II, p. 3, row 38; `ORC-DOSOBVOIUF.3229b1` |  |
 | αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -30.6 kJ/mol-atom ± 0.6 | 298.15 | experimental | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 62_ | Table II, p. 3, row 31; `ORC-MS57O4PWNI.0e7348` |  |
-| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -29.96 kJ/mol-atom | 298.15 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 63_ | Table II, p. 3, row 32; `ORC-AOOE4WBZ55.539a1b` |  |
-| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -24.6 kJ/mol-atom | 0 | unspecified | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022 | Table II, p. 3, row 37; `ORC-AE6RBHXQHI.d5de65` |  |
+| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -29.96 kJ/mol-atom | 298.15 | model | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022; _cites ref. 63_ | Table II, p. 3, row 32; `ORC-AOOE4WBZ55.af47b2` |  |
+| αGeS | [GeS](https://data.orchid-project.org/compounds/GeS.html) | -24.6 kJ/mol-atom | 0 | unspecified | -48.403 (mp-aaaaadig) | -38.311 (oqmd-1877) | [1] Chen 2022 | Table II, p. 3, row 37; `ORC-AE6RBHXQHI.0b33fa` |  |
 
 ## Other properties
 
@@ -105,10 +105,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -118,42 +118,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

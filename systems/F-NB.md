@@ -35,17 +35,17 @@ Table: Enthalpies of formation, F–Nb system (11)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Nb2F10(g) |  | -294.263 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 6; `ORC-ZSMYDT6LEW.2d0fd8` |  |
-| Nb3F15(g) |  | -296.38 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 7; `ORC-5FDDV435DD.850cf0` |  |
-| NbF(g) |  | 117.88 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 1; `ORC-CLYRTLS66S.3ecef6` |  |
-| NbF2(g) |  | -112.887 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 2; `ORC-ZVWDFNQA6L.737c44` |  |
-| NbF3 (cr) | [NbF3](https://data.orchid-project.org/compounds/NbF3.html) | -294.228 kJ/mol-atom | 298.15 | unspecified | -283.574 (mp-aaaaacrb) | -279.161 (oqmd-11298) | [1] Capelli 2018 | Table 1, p. 3, row 1; `ORC-IQHZQM7MW3.8ab981` |  |
-| NbF3(g) |  | -201.102 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 3; `ORC-WUROX2PQVN.025e93` |  |
-| NbF4 (cr) | [NbF4](https://data.orchid-project.org/compounds/NbF4.html) | -303.534 kJ/mol-atom | 298.15 | unspecified | -307.535 (mp-aaaaaccm) | -301.623 (oqmd-4482) | [1] Capelli 2018 | Table 1, p. 3, row 3; `ORC-7UHF2ZCB75.cc67c7` |  |
-| NbF4(g) |  | -259.292 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 4; `ORC-2WQUWRMXXV.9e2da1` |  |
-| NbF5 (cr) | [NbF5](https://data.orchid-project.org/compounds/NbF5.html) | -302.293 kJ/mol-atom | 298.15 | unspecified | -323.687 (mp-aaaabbqt) | -314.07 (oqmd-5080) | [1] Capelli 2018 | Table 1, p. 3, row 5; `ORC-K6AKSHJ42X.2b9893` |  |
-| NbF5 (liq) |  | -299.917 kJ/mol-atom | 298.15 | unspecified |  |  | [1] Capelli 2018 | Table 1, p. 3, row 6; `ORC-P3ECFLP6FF.28ca3c` |  |
-| NbF5(g) |  | -286.708 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 5; `ORC-EN4I7UQFNU.9d25c8` |  |
+| Nb2F10(g) |  | -294.263 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 6; `ORC-ZSMYDT6LEW.0b0640` |  |
+| Nb3F15(g) |  | -296.38 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 7; `ORC-5FDDV435DD.e85f58` |  |
+| NbF(g) |  | 117.88 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 1; `ORC-CLYRTLS66S.3d835d` |  |
+| NbF2(g) |  | -112.887 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 2; `ORC-ZVWDFNQA6L.b59934` |  |
+| NbF3 (cr) | [NbF3](https://data.orchid-project.org/compounds/NbF3.html) | -294.228 kJ/mol-atom | 298.15 | unspecified | -283.574 (mp-aaaaacrb) | -279.161 (oqmd-11298) | [1] Capelli 2018 | Table 1, p. 3, row 1; `ORC-IQHZQM7MW3.6b8594` |  |
+| NbF3(g) |  | -201.102 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 3; `ORC-WUROX2PQVN.98e89f` |  |
+| NbF4 (cr) | [NbF4](https://data.orchid-project.org/compounds/NbF4.html) | -303.534 kJ/mol-atom | 298.15 | unspecified | -307.535 (mp-aaaaaccm) | -301.623 (oqmd-4482) | [1] Capelli 2018 | Table 1, p. 3, row 3; `ORC-7UHF2ZCB75.d69f15` |  |
+| NbF4(g) |  | -259.292 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 4; `ORC-2WQUWRMXXV.4b247a` |  |
+| NbF5 (cr) | [NbF5](https://data.orchid-project.org/compounds/NbF5.html) | -302.293 kJ/mol-atom | 298.15 | unspecified | -323.687 (mp-aaaabbqt) | -314.07 (oqmd-5080) | [1] Capelli 2018 | Table 1, p. 3, row 5; `ORC-K6AKSHJ42X.95961a` |  |
+| NbF5 (liq) |  | -299.917 kJ/mol-atom | 298.15 | unspecified |  |  | [1] Capelli 2018 | Table 1, p. 3, row 6; `ORC-P3ECFLP6FF.c78603` |  |
+| NbF5(g) |  | -286.708 kJ/mol-atom | 298.15 | model |  |  | [1] Capelli 2018 | Table 7, p. 6, row 5; `ORC-EN4I7UQFNU.3e9acc` |  |
 
 ## Other properties
 
@@ -64,17 +64,17 @@ Table: Heat capacity / entropy / enthalpy, F–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0(298)_ | 44.5767 J/mol-atom/K | 298.15 | Nb2F10(g); _alloy: Nb 0.166667_ | model | [1] Capelli 2018 | Table 7, p. 6, row 6; `ORC-ZSMYDT6LEW.9d1e34` |  |
-| Entropy; _printed: S0(298)_ | 40.6472 J/mol-atom/K | 298.15 | Nb3F15(g); _alloy: Nb 0.166667_ | model | [1] Capelli 2018 | Table 7, p. 6, row 7; `ORC-5FDDV435DD.c70c15` |  |
-| Entropy; _printed: S0(298)_ | 119.93 J/mol-atom/K | 298.15 | NbF(g); _alloy: Nb 0.5_ | model | [1] Capelli 2018 | Table 7, p. 6, row 1; `ORC-CLYRTLS66S.152174` |  |
-| Entropy; _printed: S0(298)_ | 94.9033 J/mol-atom/K | 298.15 | NbF2(g); _alloy: Nb 0.333333_ | model | [1] Capelli 2018 | Table 7, p. 6, row 2; `ORC-ZVWDFNQA6L.51465f` |  |
-| Entropy; _printed: S0(298)_ | 27.685 J/mol-atom/K | 298.15 | NbF3 (cr); _alloy: Nb 0.25_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 1; `ORC-IQHZQM7MW3.368d08` |  |
-| Entropy; _printed: S0(298)_ | 75.0625 J/mol-atom/K | 298.15 | NbF3(g); _alloy: Nb 0.25_ | model | [1] Capelli 2018 | Table 7, p. 6, row 3; `ORC-WUROX2PQVN.7d8d9a` |  |
-| Entropy; _printed: S0(298)_ | 27.098 J/mol-atom/K | 298.15 | NbF4 (cr); _alloy: Nb 0.2_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 3; `ORC-7UHF2ZCB75.ee676d` |  |
-| Entropy; _printed: S0(298)_ | 66.352 J/mol-atom/K | 298.15 | NbF4(g); _alloy: Nb 0.2_ | model | [1] Capelli 2018 | Table 7, p. 6, row 4; `ORC-2WQUWRMXXV.9e04fb` |  |
-| Entropy; _printed: S0(298)_ | 26.7083 J/mol-atom/K | 298.15 | NbF5 (cr); _alloy: Nb 0.166667_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 5; `ORC-K6AKSHJ42X.707f9b` |  |
-| Entropy; _printed: S0(298)_ | 33.4383 J/mol-atom/K | 298.15 | NbF5 (liq); _alloy: Nb 0.166667_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 6; `ORC-P3ECFLP6FF.2487f7` |  |
-| Entropy; _printed: S0(298)_ | 57.81 J/mol-atom/K | 298.15 | NbF5(g); _alloy: Nb 0.166667_ | model | [1] Capelli 2018 | Table 7, p. 6, row 5; `ORC-EN4I7UQFNU.6c0fe0` |  |
+| Entropy; _printed: S0(298)_ | 44.5767 J/mol-atom/K | 298.15 | Nb2F10(g); _alloy: Nb 0.166667_ | model | [1] Capelli 2018 | Table 7, p. 6, row 6; `ORC-ZSMYDT6LEW.8107bc` |  |
+| Entropy; _printed: S0(298)_ | 40.6472 J/mol-atom/K | 298.15 | Nb3F15(g); _alloy: Nb 0.166667_ | model | [1] Capelli 2018 | Table 7, p. 6, row 7; `ORC-5FDDV435DD.b50368` |  |
+| Entropy; _printed: S0(298)_ | 119.93 J/mol-atom/K | 298.15 | NbF(g); _alloy: Nb 0.5_ | model | [1] Capelli 2018 | Table 7, p. 6, row 1; `ORC-CLYRTLS66S.c34232` |  |
+| Entropy; _printed: S0(298)_ | 94.9033 J/mol-atom/K | 298.15 | NbF2(g); _alloy: Nb 0.333333_ | model | [1] Capelli 2018 | Table 7, p. 6, row 2; `ORC-ZVWDFNQA6L.6b6dc7` |  |
+| Entropy; _printed: S0(298)_ | 27.685 J/mol-atom/K | 298.15 | NbF3 (cr); _alloy: Nb 0.25_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 1; `ORC-IQHZQM7MW3.5325a6` |  |
+| Entropy; _printed: S0(298)_ | 75.0625 J/mol-atom/K | 298.15 | NbF3(g); _alloy: Nb 0.25_ | model | [1] Capelli 2018 | Table 7, p. 6, row 3; `ORC-WUROX2PQVN.57a32e` |  |
+| Entropy; _printed: S0(298)_ | 27.098 J/mol-atom/K | 298.15 | NbF4 (cr); _alloy: Nb 0.2_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 3; `ORC-7UHF2ZCB75.242857` |  |
+| Entropy; _printed: S0(298)_ | 66.352 J/mol-atom/K | 298.15 | NbF4(g); _alloy: Nb 0.2_ | model | [1] Capelli 2018 | Table 7, p. 6, row 4; `ORC-2WQUWRMXXV.0152ce` |  |
+| Entropy; _printed: S0(298)_ | 26.7083 J/mol-atom/K | 298.15 | NbF5 (cr); _alloy: Nb 0.166667_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 5; `ORC-K6AKSHJ42X.d3a2fe` |  |
+| Entropy; _printed: S0(298)_ | 33.4383 J/mol-atom/K | 298.15 | NbF5 (liq); _alloy: Nb 0.166667_ | unspecified | [1] Capelli 2018 | Table 1, p. 3, row 6; `ORC-P3ECFLP6FF.0f8cf6` |  |
+| Entropy; _printed: S0(298)_ | 57.81 J/mol-atom/K | 298.15 | NbF5(g); _alloy: Nb 0.166667_ | model | [1] Capelli 2018 | Table 7, p. 6, row 5; `ORC-EN4I7UQFNU.29a844` |  |
 
 ### Other property (1)
 
@@ -92,9 +92,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -104,32 +104,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

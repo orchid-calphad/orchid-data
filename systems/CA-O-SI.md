@@ -1,10 +1,10 @@
 # Ca–O–Si system
 
-> Ca–O–Si system: 111 accepted literature values (heat capacity / entropy / enthalpy 53, formation 26, invariant reaction 26, activity / EMF / Gibbs energy 4) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ca–O–Si system: 107 accepted literature values (heat capacity / entropy / enthalpy 53, formation 26, invariant reaction 26, phase transition 2) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CA-O-SI.html · Markdown: https://data.orchid-project.org/systems/CA-O-SI.md
 
-111 accepted literature values from 1 paper(s) (experimental 51, model 49, DFT 7, unspecified 4); 0 calculated phase diagram(s).
+107 accepted literature values from 1 paper(s) (experimental 47, model 49, DFT 7, unspecified 4); 0 calculated phase diagram(s). 4 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CA-O-SI.json) · [CSV](https://data.orchid-project.org/systems/CA-O-SI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CA-O-SI) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CA-O-SI.html) · [Markdown](https://data.orchid-project.org/systems/CA-O-SI.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 51 |
+| experimental | 47 |
 | model | 49 |
 | DFT | 7 |
 | unspecified | 4 |
@@ -25,7 +25,6 @@ Table: Accepted values by property group
 | phase transition | 2 |
 | formation | 26 |
 | heat capacity / entropy / enthalpy | 53 |
-| activity / EMF / Gibbs energy | 4 |
 
 ## Invariant reactions (literature)
 
@@ -68,25 +67,25 @@ Table: Enthalpies of formation, Ca–O–Si system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cyclowollastonite-CaSiO3 |  | -1627 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 10; `ORC-D24CXWORIZ.1ee8ea` |  |
-| Cyclowollastonite-CaSiO3 |  | -1627 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 9; `ORC-LNOSS6BP7G.989c1b` |  |
-| Monoclinic-Ca3SiO5 |  | -2932 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 1; `ORC-LR3E2JWMCJ.c2bd75` |  |
-| Rankinite-Ca3Si2O7 |  | -3973 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 6; `ORC-DPJJOCX34T.4f120f` |  |
-| Rankinite-Ca3Si2O7 |  | -3951 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 5; `ORC-YAPGGLBFMB.27d8c3` |  |
-| Rhombohedral-Ca3SiO5 |  | -2932 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 4; `ORC-MBGJUXIP4S.741729` |  |
-| Triclinic-Ca3SiO5 |  | -2933 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 3; `ORC-JROABWBD6S.061fb2` |  |
-| Triclinic-Ca3SiO5 |  | -2933 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 2; `ORC-SVDSIHBID2.df2c38` |  |
-| Wollastonite-CaSiO3 |  | -1634 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 8; `ORC-FJQUPO45FZ.d695f3` |  |
-| Wollastonite-CaSiO3 |  | -1634 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 7; `ORC-QVLNEA5VP5.ef9a1d` |  |
+| Cyclowollastonite-CaSiO3 |  | -1627 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 10; `ORC-D24CXWORIZ.4382e8` |  |
+| Cyclowollastonite-CaSiO3 |  | -1627 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 9; `ORC-LNOSS6BP7G.cd87aa` |  |
+| Monoclinic-Ca3SiO5 |  | -2932 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 1; `ORC-LR3E2JWMCJ.9e1437` |  |
+| Rankinite-Ca3Si2O7 |  | -3973 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 6; `ORC-DPJJOCX34T.1394f1` |  |
+| Rankinite-Ca3Si2O7 |  | -3951 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 5; `ORC-YAPGGLBFMB.c03a17` |  |
+| Rhombohedral-Ca3SiO5 |  | -2932 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 4; `ORC-MBGJUXIP4S.a2df4a` |  |
+| Triclinic-Ca3SiO5 |  | -2933 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 3; `ORC-JROABWBD6S.24dc01` |  |
+| Triclinic-Ca3SiO5 |  | -2933 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 2; `ORC-SVDSIHBID2.879c7f` |  |
+| Wollastonite-CaSiO3 |  | -1634 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 8; `ORC-FJQUPO45FZ.30fb7b` |  |
+| Wollastonite-CaSiO3 |  | -1634 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 7; `ORC-QVLNEA5VP5.4da88d` |  |
 | wollastonite-CaSiO3 |  | -1634.32 kJ/mol (basis unstated) ± 2.71 | 298.15 | unspecified |  |  | [1] Abdul 2023; _cites Grevel 2022_ | Table A.2, p. 13, row 21; `ORC-JHG5GVRDTR` |  |
-| α-Ca2SiO4 |  | -2548 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 12; `ORC-QQR4UGT3GS.ad28d4` |  |
-| α-Ca2SiO4 |  | -2293 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 11; `ORC-AMXBRCNROZ.9789a9` |  |
-| α′-Ca2SiO4 |  | -2304 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 13; `ORC-DOD36BIQRQ.dd12cd` |  |
-| α′-Ca2SiO4 |  | -2198 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 14; `ORC-PBAHCHHFYE.0275fc` |  |
-| β-Ca2SiO4 |  | -2307 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 15; `ORC-ETBEBYX5XW.89fdb7` |  |
-| β-Ca2SiO4 |  | -2306 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 16; `ORC-3QNEW2TV5R.e38ae3` |  |
-| γ-Ca2SiO4 |  | -2316 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 17; `ORC-N4E76HFI6M.5129ec` |  |
-| γ-Ca2SiO4 |  | -2316 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 18; `ORC-RFZ5DTDIVY.160aa4` |  |
+| α-Ca2SiO4 |  | -2548 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 12; `ORC-QQR4UGT3GS.f129c6` |  |
+| α-Ca2SiO4 |  | -2293 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 11; `ORC-AMXBRCNROZ.c862cf` |  |
+| α′-Ca2SiO4 |  | -2304 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 13; `ORC-DOD36BIQRQ.564f62` |  |
+| α′-Ca2SiO4 |  | -2198 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 14; `ORC-PBAHCHHFYE.75d27b` |  |
+| β-Ca2SiO4 |  | -2307 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 15; `ORC-ETBEBYX5XW.fc5123` |  |
+| β-Ca2SiO4 |  | -2306 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 16; `ORC-3QNEW2TV5R.eed1d3` |  |
+| γ-Ca2SiO4 |  | -2316 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023 | Table 7, p. 8, row 17; `ORC-N4E76HFI6M.b4de75` |  |
+| γ-Ca2SiO4 |  | -2316 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 18; `ORC-RFZ5DTDIVY.c2e5b5` |  |
 
 ## Other properties
 
@@ -105,13 +104,13 @@ Table: Formation, Ca–O–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| hm from compounds; _printed: Efor(0 K)_ | -17.6667 kJ/mol-atom | 0 | Ca3Si2O7; _alloy: O 0.583333, Si 0.166667_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 5; `ORC-7KM7ES5UHY.a50fc1` |  |
-| hm from compounds; _printed: Efor(0 K)_ | -15.5 kJ/mol-atom | 0 | CaSiO3-cyclowollastonite; _alloy: O 0.6, Si 0.2_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 7; `ORC-DYZ2DGOTA6.0e7594` |  |
-| hm from compounds; _printed: Efor(0 K)_ | -17.14 kJ/mol-atom | 0 | CaSiO3-wollastonite; _alloy: O 0.6, Si 0.2_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 6; `ORC-UXGF5MWXGO.1fb16b` |  |
-| hm from compounds; _printed: Efor_ | -13.1 kJ/mol-atom | 0 | Monoclinic-Ca3SiO5; _alloy: O 0.555556, Si 0.111111_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 1; `ORC-QCP6QIK2KF.6d086b` |  |
-| hm from compounds; _printed: Efor_ | -17.4857 kJ/mol-atom | 0 | α′-Ca2SiO4; _alloy: O 0.571429, Si 0.142857_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 4; `ORC-YFT6HW55OB.a24bba` |  |
-| hm from compounds; _printed: Efor_ | -17.8286 kJ/mol-atom | 0 | β-Ca2SiO4; _alloy: O 0.571429, Si 0.142857_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 3; `ORC-4AIBGJKEWA.ef9a26` |  |
-| hm from compounds; _printed: Efor_ | -18.7429 kJ/mol-atom | 0 | γ-Ca2SiO4; _alloy: O 0.571429, Si 0.142857_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 2; `ORC-NV32G2F3H2.5adccd` |  |
+| hm from compounds; _printed: Efor(0 K)_ | -17.6667 kJ/mol-atom | 0 | Ca3Si2O7; _alloy: O 0.583333, Si 0.166667_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 5; `ORC-7KM7ES5UHY.a81c1a` |  |
+| hm from compounds; _printed: Efor(0 K)_ | -15.5 kJ/mol-atom | 0 | CaSiO3-cyclowollastonite; _alloy: O 0.6, Si 0.2_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 7; `ORC-DYZ2DGOTA6.310a49` |  |
+| hm from compounds; _printed: Efor(0 K)_ | -17.14 kJ/mol-atom | 0 | CaSiO3-wollastonite; _alloy: O 0.6, Si 0.2_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 6; `ORC-UXGF5MWXGO.30deb0` |  |
+| hm from compounds; _printed: Efor_ | -13.1 kJ/mol-atom | 0 | Monoclinic-Ca3SiO5; _alloy: O 0.555556, Si 0.111111_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 1; `ORC-QCP6QIK2KF.eab178` |  |
+| hm from compounds; _printed: Efor_ | -17.4857 kJ/mol-atom | 0 | α′-Ca2SiO4; _alloy: O 0.571429, Si 0.142857_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 4; `ORC-YFT6HW55OB.2233fe` |  |
+| hm from compounds; _printed: Efor_ | -17.8286 kJ/mol-atom | 0 | β-Ca2SiO4; _alloy: O 0.571429, Si 0.142857_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 3; `ORC-4AIBGJKEWA.6d8332` |  |
+| hm from compounds; _printed: Efor_ | -18.7429 kJ/mol-atom | 0 | γ-Ca2SiO4; _alloy: O 0.571429, Si 0.142857_ | DFT | [1] Abdul 2023 | Table 6, p. 8, row 2; `ORC-NV32G2F3H2.5029f6` |  |
 
 ### Heat capacity / entropy / enthalpy (53)
 
@@ -119,24 +118,24 @@ Table: Heat capacity / entropy / enthalpy, Ca–O–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S298_ | 87.2 J/mol (basis unstated)/K | 298.15 | Cyclowollastonite-CaSiO3 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 10; `ORC-D24CXWORIZ.6cd51d` |  |
-| Entropy; _printed: S298_ | 87.6 J/mol (basis unstated)/K | 298.15 | Cyclowollastonite-CaSiO3 | model | [1] Abdul 2023 | Table 7, p. 8, row 9; `ORC-LNOSS6BP7G.9bf523` |  |
-| Entropy; _printed: S298_ | 166.4 J/mol (basis unstated)/K | 298.15 | Monoclinic-Ca3SiO5 | model | [1] Abdul 2023 | Table 7, p. 8, row 1; `ORC-LR3E2JWMCJ.598aa1` |  |
-| Entropy; _printed: S298_ | 210.6 J/mol (basis unstated)/K | 298.15 | Rankinite-Ca3Si2O7 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 6; `ORC-DPJJOCX34T.7f9689` |  |
-| Entropy; _printed: S298_ | 207.6 J/mol (basis unstated)/K | 298.15 | Rankinite-Ca3Si2O7 | model | [1] Abdul 2023 | Table 7, p. 8, row 5; `ORC-YAPGGLBFMB.c43f49` |  |
-| Entropy; _printed: S298_ | 166.4 J/mol (basis unstated)/K | 298.15 | Rhombohedral-Ca3SiO5 | model | [1] Abdul 2023 | Table 7, p. 8, row 4; `ORC-MBGJUXIP4S.7e1553` |  |
-| Entropy; _printed: S298_ | 168.6 J/mol (basis unstated)/K | 298.15 | Triclinic-Ca3SiO5 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 3; `ORC-JROABWBD6S.d7ada1` |  |
-| Entropy; _printed: S298_ | 166.5 J/mol (basis unstated)/K | 298.15 | Triclinic-Ca3SiO5 | model | [1] Abdul 2023 | Table 7, p. 8, row 2; `ORC-SVDSIHBID2.c72517` |  |
-| Entropy; _printed: S298_ | 81 J/mol (basis unstated)/K | 298.15 | Wollastonite-CaSiO3 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 8; `ORC-FJQUPO45FZ.b10135` |  |
-| Entropy; _printed: S298_ | 79.6 J/mol (basis unstated)/K | 298.15 | Wollastonite-CaSiO3 | model | [1] Abdul 2023 | Table 7, p. 8, row 7; `ORC-QVLNEA5VP5.e9a9ca` |  |
-| Entropy; _printed: S298_ | 132.7 J/mol (basis unstated)/K | 298.15 | α-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 11; `ORC-AMXBRCNROZ.f502b7` |  |
-| Entropy; _printed: S298_ | 84.91 J/mol (basis unstated)/K | 298.15 | α-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 12; `ORC-QQR4UGT3GS.b1ffe5` |  |
-| Entropy; _printed: S298_ | 130.4 J/mol (basis unstated)/K | 298.15 | α′-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 13; `ORC-DOD36BIQRQ.3e63bb` |  |
-| Entropy; _printed: S298_ | 116 J/mol (basis unstated)/K | 298.15 | α′-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 14; `ORC-PBAHCHHFYE.3df2c2` |  |
-| Entropy; _printed: S298_ | 126.7 J/mol (basis unstated)/K | 298.15 | β-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 16; `ORC-3QNEW2TV5R.50027f` |  |
-| Entropy; _printed: S298_ | 126.1 J/mol (basis unstated)/K | 298.15 | β-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 15; `ORC-ETBEBYX5XW.f3f23f` |  |
-| Entropy; _printed: S298_ | 119 J/mol (basis unstated)/K | 298.15 | γ-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 17; `ORC-N4E76HFI6M.f0561b` |  |
-| Entropy; _printed: S298_ | 120.5 J/mol (basis unstated)/K | 298.15 | γ-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 18; `ORC-RFZ5DTDIVY.059e41` |  |
+| Entropy; _printed: S298_ | 87.2 J/mol (basis unstated)/K | 298.15 | Cyclowollastonite-CaSiO3 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 10; `ORC-D24CXWORIZ.91e22a` |  |
+| Entropy; _printed: S298_ | 87.6 J/mol (basis unstated)/K | 298.15 | Cyclowollastonite-CaSiO3 | model | [1] Abdul 2023 | Table 7, p. 8, row 9; `ORC-LNOSS6BP7G.d2e401` |  |
+| Entropy; _printed: S298_ | 166.4 J/mol (basis unstated)/K | 298.15 | Monoclinic-Ca3SiO5 | model | [1] Abdul 2023 | Table 7, p. 8, row 1; `ORC-LR3E2JWMCJ.e48264` |  |
+| Entropy; _printed: S298_ | 210.6 J/mol (basis unstated)/K | 298.15 | Rankinite-Ca3Si2O7 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 6; `ORC-DPJJOCX34T.7649fb` |  |
+| Entropy; _printed: S298_ | 207.6 J/mol (basis unstated)/K | 298.15 | Rankinite-Ca3Si2O7 | model | [1] Abdul 2023 | Table 7, p. 8, row 5; `ORC-YAPGGLBFMB.a0a29e` |  |
+| Entropy; _printed: S298_ | 166.4 J/mol (basis unstated)/K | 298.15 | Rhombohedral-Ca3SiO5 | model | [1] Abdul 2023 | Table 7, p. 8, row 4; `ORC-MBGJUXIP4S.a88583` |  |
+| Entropy; _printed: S298_ | 168.6 J/mol (basis unstated)/K | 298.15 | Triclinic-Ca3SiO5 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 3; `ORC-JROABWBD6S.3f0908` |  |
+| Entropy; _printed: S298_ | 166.5 J/mol (basis unstated)/K | 298.15 | Triclinic-Ca3SiO5 | model | [1] Abdul 2023 | Table 7, p. 8, row 2; `ORC-SVDSIHBID2.a591cc` |  |
+| Entropy; _printed: S298_ | 81 J/mol (basis unstated)/K | 298.15 | Wollastonite-CaSiO3 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 8; `ORC-FJQUPO45FZ.ac732f` |  |
+| Entropy; _printed: S298_ | 79.6 J/mol (basis unstated)/K | 298.15 | Wollastonite-CaSiO3 | model | [1] Abdul 2023 | Table 7, p. 8, row 7; `ORC-QVLNEA5VP5.5a83f9` |  |
+| Entropy; _printed: S298_ | 132.7 J/mol (basis unstated)/K | 298.15 | α-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 11; `ORC-AMXBRCNROZ.790677` |  |
+| Entropy; _printed: S298_ | 84.91 J/mol (basis unstated)/K | 298.15 | α-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 12; `ORC-QQR4UGT3GS.f472e4` |  |
+| Entropy; _printed: S298_ | 130.4 J/mol (basis unstated)/K | 298.15 | α′-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 13; `ORC-DOD36BIQRQ.6e5a3f` |  |
+| Entropy; _printed: S298_ | 116 J/mol (basis unstated)/K | 298.15 | α′-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 14; `ORC-PBAHCHHFYE.65484a` |  |
+| Entropy; _printed: S298_ | 126.7 J/mol (basis unstated)/K | 298.15 | β-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 16; `ORC-3QNEW2TV5R.79e088` |  |
+| Entropy; _printed: S298_ | 126.1 J/mol (basis unstated)/K | 298.15 | β-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 15; `ORC-ETBEBYX5XW.24892f` |  |
+| Entropy; _printed: S298_ | 119 J/mol (basis unstated)/K | 298.15 | γ-Ca2SiO4 | model | [1] Abdul 2023 | Table 7, p. 8, row 17; `ORC-N4E76HFI6M.ff6cd2` |  |
+| Entropy; _printed: S298_ | 120.5 J/mol (basis unstated)/K | 298.15 | γ-Ca2SiO4 | model | [1] Abdul 2023; _cites Haas 1981_ [doi](https://doi.org/10.1063/1.555645) | Table 7, p. 8, row 18; `ORC-RFZ5DTDIVY.6ddf12` |  |
 | Heat capacity; _printed: Cp_ | 0.192 J/mol (basis unstated)/K ± 0.02 | 156.805 | wollastonite-CaSiO3; _alloy: O 0.6, Si 0.2_ | experimental | [1] Abdul 2023; _cites Wagner 1932_ [doi](https://doi.org/10.1002/zaac.19322080102) | Table A.2, p. 13, row 15; `ORC-UXMHHNYWV4` |  |
 | Heat capacity; _printed: Cp_ | 29.6 J/mol (basis unstated)/K ± 0.28 | 175.8 | rankinite-Ca3Si2O7; _alloy: O 0.583333, Si 0.166667_ | experimental | [1] Abdul 2023; _cites King 1957_ [doi](https://doi.org/10.1021/ja01577a028) | Table A.2, p. 13, row 9; `ORC-DAMLJ4NSYI` |  |
 | Heat capacity; _printed: Cp_ | 97.4 J/mol (basis unstated)/K ± 1 | 773.2 | wollastonite-CaSiO3; _alloy: O 0.6, Si 0.2_ | experimental | [1] Abdul 2023; _cites Wagner 1932_ [doi](https://doi.org/10.1002/zaac.19322080102) | Table A.2, p. 13, row 16; `ORC-EZB37CIS52` |  |
@@ -173,17 +172,6 @@ Table: Heat capacity / entropy / enthalpy, Ca–O–Si system
 | heat content from base t; _printed: HT - H273.15_ | 57803 J mol^-1 ± 2000 | 1152.4 | cyclowollastonite-CaSiO3; _alloy: O 0.6, Si 0.2_ | unspecified | [1] Abdul 2023; _cites Richet 1991_ [doi](https://doi.org/10.1029/90jb02172) | Table A.2, p. 13, row 25; `ORC-O666O3ZHIX` |  |
 | heat content from base t; _printed: HT - H273.15_ | 92588 J mol^-1 ± 2000 | 1454.4 | cyclowollastonite-CaSiO3; _alloy: O 0.6, Si 0.2_ | experimental | [1] Abdul 2023; _cites Courtial 2000_ [doi](https://doi.org/10.1007/s002690050253) | Table A.2, p. 13, row 26; `ORC-QZETOYXSHJ` |  |
 
-### Activity / EMF / Gibbs energy (4)
-
-Table: Activity / EMF / Gibbs energy, Ca–O–Si system
-
-| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
-|---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG_ | 10999.3 J mol^-1 ± 771.88 | 953 | UNKNOWN | experimental | [1] Abdul 2023; _cites Benz 1961_ [doi](https://doi.org/10.1021/j100826a007) | Table A.2, p. 13, row 11; `ORC-OIAZR5S46X` |  |
-| Gibbs energy; _printed: ΔG_ | 80082.8 J mol^-1 ± 1157.82 | 973.15 | UNKNOWN | experimental | [1] Abdul 2023; _cites Benz 1961_ [doi](https://doi.org/10.1021/j100826a007) | Table A.2, p. 13, row 29; `ORC-AMNAGVF63R` |  |
-| Gibbs energy; _printed: ΔG_ | 88380.6 J mol^-1 ± 771.88 | 1023.15 | UNKNOWN | experimental | [1] Abdul 2023; _cites Benz 1961_ [doi](https://doi.org/10.1021/j100826a007) | Table A.2, p. 13, row 22; `ORC-CUAWRJ4LGQ` |  |
-| Gibbs energy; _printed: ΔG_ | 11192.3 J mol^-1 ± 771.88 | 1057 | UNKNOWN | experimental | [1] Abdul 2023; _cites Benz 1961_ [doi](https://doi.org/10.1021/j100826a007) | Table A.2, p. 13, row 12; `ORC-ELB3PYE56N` |  |
-
 ## Sources
 
 Reporting papers the values were read from (a value cited from another work names that work in its row).
@@ -192,8 +180,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -203,22 +191,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

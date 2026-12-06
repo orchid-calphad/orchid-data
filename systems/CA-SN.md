@@ -72,38 +72,38 @@ Table: Enthalpies of formation, Ca–Sn system (34)
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -109.2 kJ/mol-atom ± 0.56 | 298.15 | experimental | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006; _cites Min 1988_ | Table 3, p. 5, row 2; `ORC-YCWRF7CP62` |  |
 | Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -104.6 kJ/mol-atom ± 12.6 | 298.15 | experimental | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006; _cites Kubaschewski 1949_ | Table 3, p. 5, row 1; `ORC-UBNOY6RWJD` |  |
-| Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -92 kJ/mol-atom | 298.15 | model | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006 | Table 3, p. 5, row 6; `ORC-BLZHYWCZR4` |  |
-| Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -83.1193 kJ/mol-atom | 298.15 | model | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 4; `ORC-4UKE2WDEHB` |  |
-| Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -66.3582 kJ/mol-atom | 298.15 | model | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006 | Table 3, p. 5, row 5; `ORC-HPRMH56GZ7` |  |
-| Ca2Sn |  | -66.3582 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 3; `ORC-MHYKPDR5YV` |  |
-| Ca31Sn20 | [Ca31Sn20](https://data.orchid-project.org/compounds/Ca31Sn20.html) | -85.4865 kJ/mol-atom | 298.15 | model | -63.307 (mp-aaabmsjm) | -67.809 (oqmd-32622) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 16; `ORC-TE4DW3YS44` |  |
-| Ca31Sn20 | [Ca31Sn20](https://data.orchid-project.org/compounds/Ca31Sn20.html) | -84.941 kJ/mol-atom | 298.15 | model | -63.307 (mp-aaabmsjm) | -67.809 (oqmd-32622) | [1] OHNO 2006 | Table 3, p. 5, row 18; `ORC-TG3SYGCH5W` |  |
-| Ca31Sn20 |  | -66.356 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 15; `ORC-Z3YDCNRAWB` |  |
-| Ca31Sn20 | [Ca31Sn20](https://data.orchid-project.org/compounds/Ca31Sn20.html) | -66.07 kJ/mol-atom | 298.15 | model | -63.307 (mp-aaabmsjm) | -67.809 (oqmd-32622) | [1] OHNO 2006 | Table 3, p. 5, row 17; `ORC-3TDQRJ5BDW` |  |
-| Ca36Sn23 | [Ca36Sn23](https://data.orchid-project.org/compounds/Ca36Sn23.html) | -85.7767 kJ/mol-atom | 298.15 | model | -63.054 (mp-aaabgjjy) |  | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 12; `ORC-5LP62FOECV` |  |
-| Ca36Sn23 | [Ca36Sn23](https://data.orchid-project.org/compounds/Ca36Sn23.html) | -85.22 kJ/mol-atom | 298.15 | model | -63.054 (mp-aaabgjjy) |  | [1] OHNO 2006 | Table 3, p. 5, row 14; `ORC-ROZXES36QF` |  |
-| Ca36Sn23 |  | -66.2987 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 11; `ORC-3KO4DSDZQ7` |  |
-| Ca36Sn23 | [Ca36Sn23](https://data.orchid-project.org/compounds/Ca36Sn23.html) | -66.1 kJ/mol-atom | 298.15 | model | -63.054 (mp-aaabgjjy) |  | [1] OHNO 2006 | Table 3, p. 5, row 13; `ORC-UDZ2L4WUVT` |  |
-| Ca5Sn3 | [Ca5Sn3](https://data.orchid-project.org/compounds/Ca5Sn3.html) | -87 kJ/mol-atom | 298.15 | model | -62.301 (mp-aaacrbwy) | -66.719 (oqmd-1800697) | [1] OHNO 2006 | Table 3, p. 5, row 10; `ORC-TSFBDBHFO4` |  |
-| Ca5Sn3 | [Ca5Sn3](https://data.orchid-project.org/compounds/Ca5Sn3.html) | -86.6079 kJ/mol-atom | 298.15 | model | -62.301 (mp-aaacrbwy) | -66.719 (oqmd-1800697) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 8; `ORC-RXJP37PL6V` |  |
-| Ca5Sn3 | [Ca5Sn3](https://data.orchid-project.org/compounds/Ca5Sn3.html) | -66.2 kJ/mol-atom | 298.15 | model | -62.301 (mp-aaacrbwy) | -66.719 (oqmd-1800697) | [1] OHNO 2006 | Table 3, p. 5, row 9; `ORC-BYNLZVBAFW` |  |
-| Ca5Sn3 |  | -65.8414 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 7; `ORC-FSTM22EFMW` |  |
-| Ca7Sn6 | [Ca7Sn6](https://data.orchid-project.org/compounds/Ca7Sn6.html) | -76.615 kJ/mol-atom | 298.15 | model | -61.718 (mp-aaaabulm) | -66.952 (oqmd-52518) | [1] OHNO 2006 | Table 3, p. 5, row 22; `ORC-PDE67U62I5` |  |
-| Ca7Sn6 | [Ca7Sn6](https://data.orchid-project.org/compounds/Ca7Sn6.html) | -75.6618 kJ/mol-atom | 298.15 | model | -61.718 (mp-aaaabulm) | -66.952 (oqmd-52518) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 20; `ORC-BNQFMTWZDM` |  |
-| Ca7Sn6 |  | -65.1455 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 19; `ORC-IIXZAZBMZ3` |  |
-| Ca7Sn6 | [Ca7Sn6](https://data.orchid-project.org/compounds/Ca7Sn6.html) | -64.7 kJ/mol-atom | 298.15 | model | -61.718 (mp-aaaabulm) | -66.952 (oqmd-52518) | [1] OHNO 2006 | Table 3, p. 5, row 21; `ORC-474XVOQWET` |  |
+| Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -92 kJ/mol-atom | 298.15 | model | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006 | Table 3, p. 5, row 6; `ORC-BLZHYWCZR4.543076` |  |
+| Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -83.1193 kJ/mol-atom | 298.15 | model | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 4; `ORC-4UKE2WDEHB.c923c9` |  |
+| Ca2Sn | [Ca2Sn](https://data.orchid-project.org/compounds/Ca2Sn.html) | -66.3582 kJ/mol-atom | 298.15 | model | -62.454 (mp-aaaabhql) | -66.713 (oqmd-11004) | [1] OHNO 2006 | Table 3, p. 5, row 5; `ORC-HPRMH56GZ7.6f8184` |  |
+| Ca2Sn |  | -66.3582 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 3; `ORC-MHYKPDR5YV.903b17` |  |
+| Ca31Sn20 | [Ca31Sn20](https://data.orchid-project.org/compounds/Ca31Sn20.html) | -85.4865 kJ/mol-atom | 298.15 | model | -63.307 (mp-aaabmsjm) | -67.809 (oqmd-32622) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 16; `ORC-TE4DW3YS44.aca278` |  |
+| Ca31Sn20 | [Ca31Sn20](https://data.orchid-project.org/compounds/Ca31Sn20.html) | -84.941 kJ/mol-atom | 298.15 | model | -63.307 (mp-aaabmsjm) | -67.809 (oqmd-32622) | [1] OHNO 2006 | Table 3, p. 5, row 18; `ORC-TG3SYGCH5W.f1e72b` |  |
+| Ca31Sn20 |  | -66.356 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 15; `ORC-Z3YDCNRAWB.e0e4c6` |  |
+| Ca31Sn20 | [Ca31Sn20](https://data.orchid-project.org/compounds/Ca31Sn20.html) | -66.07 kJ/mol-atom | 298.15 | model | -63.307 (mp-aaabmsjm) | -67.809 (oqmd-32622) | [1] OHNO 2006 | Table 3, p. 5, row 17; `ORC-3TDQRJ5BDW.5ffb07` |  |
+| Ca36Sn23 | [Ca36Sn23](https://data.orchid-project.org/compounds/Ca36Sn23.html) | -85.7767 kJ/mol-atom | 298.15 | model | -63.054 (mp-aaabgjjy) |  | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 12; `ORC-5LP62FOECV.77d06f` |  |
+| Ca36Sn23 | [Ca36Sn23](https://data.orchid-project.org/compounds/Ca36Sn23.html) | -85.22 kJ/mol-atom | 298.15 | model | -63.054 (mp-aaabgjjy) |  | [1] OHNO 2006 | Table 3, p. 5, row 14; `ORC-ROZXES36QF.c8eb04` |  |
+| Ca36Sn23 |  | -66.2987 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 11; `ORC-3KO4DSDZQ7.ee76aa` |  |
+| Ca36Sn23 | [Ca36Sn23](https://data.orchid-project.org/compounds/Ca36Sn23.html) | -66.1 kJ/mol-atom | 298.15 | model | -63.054 (mp-aaabgjjy) |  | [1] OHNO 2006 | Table 3, p. 5, row 13; `ORC-UDZ2L4WUVT.654174` |  |
+| Ca5Sn3 | [Ca5Sn3](https://data.orchid-project.org/compounds/Ca5Sn3.html) | -87 kJ/mol-atom | 298.15 | model | -62.301 (mp-aaacrbwy) | -66.719 (oqmd-1800697) | [1] OHNO 2006 | Table 3, p. 5, row 10; `ORC-TSFBDBHFO4.5afe2b` |  |
+| Ca5Sn3 | [Ca5Sn3](https://data.orchid-project.org/compounds/Ca5Sn3.html) | -86.6079 kJ/mol-atom | 298.15 | model | -62.301 (mp-aaacrbwy) | -66.719 (oqmd-1800697) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 8; `ORC-RXJP37PL6V.aa3523` |  |
+| Ca5Sn3 | [Ca5Sn3](https://data.orchid-project.org/compounds/Ca5Sn3.html) | -66.2 kJ/mol-atom | 298.15 | model | -62.301 (mp-aaacrbwy) | -66.719 (oqmd-1800697) | [1] OHNO 2006 | Table 3, p. 5, row 9; `ORC-BYNLZVBAFW.3b4d18` |  |
+| Ca5Sn3 |  | -65.8414 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 7; `ORC-FSTM22EFMW.e7a66f` |  |
+| Ca7Sn6 | [Ca7Sn6](https://data.orchid-project.org/compounds/Ca7Sn6.html) | -76.615 kJ/mol-atom | 298.15 | model | -61.718 (mp-aaaabulm) | -66.952 (oqmd-52518) | [1] OHNO 2006 | Table 3, p. 5, row 22; `ORC-PDE67U62I5.b7b539` |  |
+| Ca7Sn6 | [Ca7Sn6](https://data.orchid-project.org/compounds/Ca7Sn6.html) | -75.6618 kJ/mol-atom | 298.15 | model | -61.718 (mp-aaaabulm) | -66.952 (oqmd-52518) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 20; `ORC-BNQFMTWZDM.3d0d2d` |  |
+| Ca7Sn6 |  | -65.1455 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 19; `ORC-IIXZAZBMZ3.8a399c` |  |
+| Ca7Sn6 | [Ca7Sn6](https://data.orchid-project.org/compounds/Ca7Sn6.html) | -64.7 kJ/mol-atom | 298.15 | model | -61.718 (mp-aaaabulm) | -66.952 (oqmd-52518) | [1] OHNO 2006 | Table 3, p. 5, row 21; `ORC-474XVOQWET.66b032` |  |
 | CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -79.5 kJ/mol-atom ± 10.5 | 298.15 | experimental | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006; _cites Kubaschewski 1949_ | Table 3, p. 5, row 23; `ORC-75TF2UUIYX` |  |
-| CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -72 kJ/mol-atom | 298.15 | model | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006 | Table 3, p. 5, row 28; `ORC-ZFQFQQQZDG` |  |
-| CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -70.2455 kJ/mol-atom | 298.15 | model | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 26; `ORC-EP4RSXRRVS` |  |
-| CaSn |  | -66.3191 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 25; `ORC-IM3EKAHPKS` |  |
-| CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -63.6393 kJ/mol-atom | 298.15 | model | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006 | Table 3, p. 5, row 27; `ORC-XDMEJGVLCL` |  |
+| CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -72 kJ/mol-atom | 298.15 | model | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006 | Table 3, p. 5, row 28; `ORC-ZFQFQQQZDG.0251f7` |  |
+| CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -70.2455 kJ/mol-atom | 298.15 | model | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 26; `ORC-EP4RSXRRVS.c9d21e` |  |
+| CaSn |  | -66.3191 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 25; `ORC-IM3EKAHPKS.981cf6` |  |
+| CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -63.6393 kJ/mol-atom | 298.15 | model | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006 | Table 3, p. 5, row 27; `ORC-XDMEJGVLCL.a18d33` |  |
 | CaSn | [CaSn](https://data.orchid-project.org/compounds/CaSn.html) | -62 kJ/mol-atom ± 1 | 298.15 | experimental | -62.533 (mp-aaaaadqg) | -67.837 (oqmd-20943) | [1] OHNO 2006; _cites Bouirden 1984_ | Table 3, p. 5, row 24; `ORC-ROGHMCF5B4` |  |
 | CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -44.98 kJ/mol-atom ± 4.2 | 298.15 | experimental | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006; _cites Kubaschewski 1949_ | Table 3, p. 5, row 29; `ORC-76XCA5T7TG` |  |
-| CaSn3 |  | -40.9388 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 31; `ORC-KBPGMXAKUM` |  |
-| CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -39.3495 kJ/mol-atom | 298.15 | model | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006 | Table 3, p. 5, row 33; `ORC-A6YYGSS3RQ` |  |
-| CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -38.688 kJ/mol-atom | 298.15 | model | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006 | Table 3, p. 5, row 34; `ORC-RHYOJMTKQZ` |  |
+| CaSn3 |  | -40.9388 kJ/mol-atom | 298.15 | DFT |  |  | [1] OHNO 2006 | Table 3, p. 5, row 31; `ORC-KBPGMXAKUM.c9206e` |  |
+| CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -39.3495 kJ/mol-atom | 298.15 | model | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006 | Table 3, p. 5, row 33; `ORC-A6YYGSS3RQ.ae548b` |  |
+| CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -38.688 kJ/mol-atom | 298.15 | model | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006 | Table 3, p. 5, row 34; `ORC-RHYOJMTKQZ.cb1dc0` |  |
 | CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -38.6 kJ/mol-atom ± 0.8 | 298.15 | experimental | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006; _cites Bouirden 1984_ | Table 3, p. 5, row 30; `ORC-LOEFJGND7S` |  |
-| CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -37.7225 kJ/mol-atom | 298.15 | model | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 32; `ORC-MJHY3SQIM3` |  |
+| CaSn3 | [CaSn3](https://data.orchid-project.org/compounds/CaSn3.html) | -37.7225 kJ/mol-atom | 298.15 | model | -39.254 (mp-aaaaaqsg) | -44.752 (oqmd-11003) | [1] OHNO 2006; _cites Cartigny 2005_ | Table 3, p. 5, row 32; `ORC-MJHY3SQIM3.703dda` |  |
 
 ## Other properties
 
@@ -150,10 +150,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -163,42 +163,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

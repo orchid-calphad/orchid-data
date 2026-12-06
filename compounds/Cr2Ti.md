@@ -14,11 +14,11 @@ Table: Enthalpy of formation of Cr2Ti reported in the literature (5)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -10 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | semi-empirical model | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites F 1988_ | Table 2, p. 6, row 1; `ORC-N6DV6D3KOL.0392f6` |  |
-| -9.856 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002 | Table 2, p. 6, row 5; `ORC-FHRS433TMS.efa4b7` |  |
-| -6.835 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites Lee 1999_ [doi](https://doi.org/10.1016/s0925-8388%2899%2900144-9) | Table 2, p. 6, row 3; `ORC-5C2325SOPZ.ebba20` |  |
-| -6.754 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites Zhuang 2002_ | Table 2, p. 6, row 4; `ORC-GTFN46XEJH.2f9735` |  |
-| -0.593 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites Saunders 1994_ | Table 2, p. 6, row 2; `ORC-YSWMHPGTZG.1b84b3` |  |
+| -10 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | semi-empirical model | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites F 1988_ | Table 2, p. 6, row 1; `ORC-N6DV6D3KOL.411e11` |  |
+| -9.856 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002 | Table 2, p. 6, row 5; `ORC-FHRS433TMS.33a3c5` |  |
+| -6.835 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites Lee 1999_ [doi](https://doi.org/10.1016/s0925-8388%2899%2900144-9) | Table 2, p. 6, row 3; `ORC-5C2325SOPZ.b85098` |  |
+| -6.754 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites Zhuang 2002_ | Table 2, p. 6, row 4; `ORC-GTFN46XEJH.76a0b9` |  |
+| -0.593 kJ/mol (basis unstated) | α-Cr0.667Ti0.333 | 298.15 | model | phase diagram modeling | [Cr–Ti](https://data.orchid-project.org/systems/CR-TI.html) | [1] Ghosh 2002; _cites Saunders 1994_ | Table 2, p. 6, row 2; `ORC-YSWMHPGTZG.d6f9b6` |  |
 
 ### Uncertainty budget
 
@@ -40,9 +40,9 @@ Table: Uncertainty budget of the literature values of Cr2Ti
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -52,33 +52,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -23,7 +23,7 @@ Table: Phases of the Ge–Li system (16)
 | [GE4LI17](#phase-ge-li-ge4li17); _phase:ge-li:ge4li17_ | Ge4Li17 · cF436 · F-43m (216) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–795.07 K, x(Li) 0.80952–0.80952 | 36 | 2 |
 | [GE4LI9](#phase-ge-li-ge4li9); _phase:ge-li:ge4li9_ | Ge4Li9 · oC52 · Cmcm (63) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–1018.15 K, x(Li) 0.69231–0.69231 | 30 | 2 |
 | [GE6LI14](#phase-ge-li-ge6li14); _phase:ge-li:ge6li14_ | Li5Sn2 · hR7 · R-3m (166) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 1 of 1 calculated diagram(s): 300–1020.04 K, x(Li) 0.7–0.7 | 10 | 1 |
-| [GE7LI12](#phase-ge-li-ge7li12); _phase:ge-li:ge7li12_ | Li12Si7 · oP152 · Pnma (62) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–808.16 K, x(Li) 0.63158–0.63158 | 51 | 2 |
+| [GE7LI12](#phase-ge-li-ge7li12); _phase:ge-li:ge7li12_ | Li12Si7 · oP152 · Pnma (62) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–808.16 K, x(Li) 0.63158–0.63158 | 53 | 2 |
 | [GELI](#phase-ge-li-geli); _phase:ge-li:geli_ | GeLi · tI32 · I4_1/a (88) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–812.96 K, x(Li) 0.5–0.5 | 45 | 2 |
 | [GELI4](#phase-ge-li-geli4); _phase:ge-li:geli4_ |  | needs_review | stable in 2 of 2 calculated diagram(s): 670.84–900.21 K, x(Li) 0.80377–0.80392 | 27 | 2 |
 | [HCP_A3](#phase-ge-li-hcp-a3); _phase:ge-li:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
@@ -45,14 +45,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:DIAMOND_A4, tdb:GeLi-22Gie.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): DIAMOND_A4, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): DIAMOND_A4, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 46: PHASE DIAMOND_A4 % 1 1 !
 47: CONST DIAMOND_A4 : GE : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): DIAMOND_A4, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): DIAMOND_A4, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 52: PHASE DIAMOND_A4 % 1 1 !
@@ -85,14 +85,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:BCC_A2, tdb:GeLi-22Gie.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): BCC_A2, type code %B, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): BCC_A2, type code %B, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : GE LI : VA : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): BCC_A2, type code %B, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): BCC_A2, type code %B, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
@@ -124,14 +124,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:FCC_A1, tdb:GeLi-22Gie.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): FCC_A1, type code %A, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): FCC_A1, type code %A, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : GE LI : VA : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): FCC_A1, type code %A, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): FCC_A1, type code %A, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
@@ -163,14 +163,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE12LI7, tdb:GeLi-22Gie.tdb:GE12LI7
 
 ### TDB models of GE12LI7 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE12LI7, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE12LI7, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 51: PHASE GE12LI7 % 2 12 7 !
 52: CONST GE12LI7 : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE12LI7, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE12LI7, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 57: PHASE GE12LI7 % 2 12 7 !
@@ -206,7 +206,7 @@ _tdb: _tdb:GeLi-22Gie.tdb:GE2LI7
 
 ### TDB models of GE2LI7 (1): PHASE and CONSTITUENT statements as written
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE2LI7, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE2LI7, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 82: PHASE GE2LI7 % 2 2 7 !
@@ -236,7 +236,7 @@ _tdb: _tdb:GeLi-22Gie.tdb:GE3LI7
 
 ### TDB models of GE3LI7 (1): PHASE and CONSTITUENT statements as written
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE3LI7, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE3LI7, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 77: PHASE GE3LI7 % 2 3 7 !
@@ -268,7 +268,7 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE4LI13
 
 ### TDB models of GE4LI13 (1): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI13, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI13, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 76: PHASE GE4LI13 % 2 4 13 !
@@ -303,14 +303,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE4LI15_D86, tdb:GeLi-22Gie.tdb:GE4LI15_D86
 
 ### TDB models of GE4LI15_D86 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI15_D86, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI15_D86, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 81: PHASE GE4LI15_D86 % 2 4 15 !
 82: CONST GE4LI15_D86 : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE4LI15_D86, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE4LI15_D86, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 87: PHASE GE4LI15_D86 % 2 4 15 !
@@ -348,14 +348,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE4LI17, tdb:GeLi-22Gie.tdb:GE4LI17
 
 ### TDB models of GE4LI17 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI17, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI17, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 92: PHASE GE4LI17 % 2 4 17 !
 93: CONST GE4LI17 : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE4LI17, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE4LI17, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 98: PHASE GE4LI17 % 2 4 17 !
@@ -393,14 +393,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE4LI9, tdb:GeLi-22Gie.tdb:GE4LI9
 
 ### TDB models of GE4LI9 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI9, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE4LI9, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 66: PHASE GE4LI9 % 2 4 9 !
 67: CONST GE4LI9 : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE4LI9, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE4LI9, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 72: PHASE GE4LI9 % 2 4 9 !
@@ -438,7 +438,7 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE6LI14
 
 ### TDB models of GE6LI14 (1): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE6LI14, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE6LI14, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 71: PHASE GE6LI14 % 2 6 14 !
@@ -462,7 +462,7 @@ _cited as the source of values for this phase_
 - Caveat: not certain from the name or DFT alone (no_on_hull_entry_in_both, no_structure_token); structure as stated in the SGTE crystallographic table for this phase name and system
 - Stoichiometry: Ge 0.3684, Li 0.6316
 - Stability: stable in 2 of 2 calculated diagram(s): 300–808.16 K, x(Li) 0.63158–0.63158
-- Literature: 51 values (47 accepted) from 2 papers
+- Literature: 53 values (48 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ge-li:ge7li12)
 
 Names (5): _corpus: _corpus:phase:ge-li:ge7li12  
@@ -472,14 +472,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GE7LI12, tdb:GeLi-22Gie.tdb:GE7LI12
 
 ### TDB models of GE7LI12 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GE7LI12, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GE7LI12, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 61: PHASE GE7LI12 % 2 7 12 !
 62: CONST GE7LI12 : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GE7LI12, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GE7LI12, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 67: PHASE GE7LI12 % 2 7 12 !
@@ -517,14 +517,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GELI, tdb:GeLi-22Gie.tdb:GELI
 
 ### TDB models of GELI (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GELI, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GELI, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 56: PHASE GELI % 2 1 1 !
 57: CONST GELI : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GELI, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GELI, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 62: PHASE GELI % 2 1 1 !
@@ -561,14 +561,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:GELI4, tdb:GeLi-22Gie.tdb:GELI4
 
 ### TDB models of GELI4 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): GELI4, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): GELI4, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 86: PHASE GELI4 % 2 1 4.1 !
 87: CONST GELI4 : GE : LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): GELI4, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): GELI4, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 92: PHASE GELI4 % 2 1 4.096 !
@@ -602,14 +602,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:HCP_A3, tdb:GeLi-22Gie.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): HCP_A3, type code %A, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): HCP_A3, type code %A, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : GE LI : VA : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): HCP_A3, type code %A, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): HCP_A3, type code %A, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
@@ -638,14 +638,14 @@ _tdb: _tdb:GeLi-18Wan.tdb:LIQUID, tdb:GeLi-22Gie.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[GeLi-18Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-18Wan.tdb): LIQUID, type code %, sha256 `5eb8811b38c848da…`
+[GeLi-18Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-18Wan.tdb): LIQUID, type code %, sha256 `5eb8811b38c848da…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : GE LI : !
 ~~~~
 
-[GeLi-22Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/GeLi-22Gie.tdb): LIQUID, type code %, sha256 `ce9879aaebef3c3c…`
+[GeLi-22Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GeLi-22Gie.tdb): LIQUID, type code %, sha256 `ce9879aaebef3c3c…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
@@ -669,8 +669,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -680,22 +680,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

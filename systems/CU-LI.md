@@ -116,10 +116,10 @@ Table: Mixing / partial, Cu–Li system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Partial enthalpy; _printed: H_Li_ | -34.7072 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.99258b` |  |
-| Partial enthalpy; _printed: H_Li_ | -48.6058 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.62bb3d` |  |
-| Partial enthalpy; _printed: H_Li_ | -100.833 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.4437f3` |  |
-| Partial enthalpy; _printed: H_Li_ | -16.2861 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.e5b8fc` |  |
+| Partial enthalpy; _printed: H_Li_ | -34.7072 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.3ccb85` |  |
+| Partial enthalpy; _printed: H_Li_ | -48.6058 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.9aca28` |  |
+| Partial enthalpy; _printed: H_Li_ | -100.833 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.955a3a` |  |
+| Partial enthalpy; _printed: H_Li_ | -16.2861 kJ/mol (basis unstated) |  | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.eb923e` |  |
 
 ### Heat capacity / entropy / enthalpy (4)
 
@@ -127,10 +127,10 @@ Table: Heat capacity / entropy / enthalpy, Cu–Li system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S^ex_Li_ | -48.6 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.622818` |  |
-| Entropy; _printed: S^ex_Li_ | -61.9 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.004ecf` |  |
-| Entropy; _printed: S^ex_Li_ | -117 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.2bcf08` |  |
-| Entropy; _printed: S^ex_Li_ | -26.8 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.17878b` |  |
+| Entropy; _printed: S^ex_Li_ | -48.6 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.d789c9` |  |
+| Entropy; _printed: S^ex_Li_ | -61.9 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.3e6d04` |  |
+| Entropy; _printed: S^ex_Li_ | -117 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.53445d` |  |
+| Entropy; _printed: S^ex_Li_ | -26.8 J/mol (basis unstated)/K |  | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.e90507` |  |
 
 ### Activity / EMF / Gibbs energy (30)
 
@@ -138,34 +138,34 @@ Table: Activity / EMF / Gibbs energy, Cu–Li system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Li; _printed: a_Li_ | 0.01977 1 | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 6; `ORC-77B4KTZTGT` |  |
-| Activity Li; _printed: aLi (633 K)_ | 0.02076 1 | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 2; `ORC-EI4TX3N36O.164de5` |  |
-| Activity Li; _printed: aLi (773 K)_ | 0.11059 1 | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 2; `ORC-EI4TX3N36O.5f8a3e` |  |
-| Activity Li; _printed: aLi (873 K)_ | 0.26301 1 | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 2; `ORC-EI4TX3N36O.cb0df6` |  |
-| Activity Li; _printed: aLi (633 K)_ | 6.200e-4 1 | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 1; `ORC-KVBKZ3MJND.62acbf` |  |
-| Activity Li; _printed: aLi (873 K)_ | 0.1193 1 | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 1; `ORC-KVBKZ3MJND.88a224` |  |
-| Activity Li; _printed: aLi (633 K)_ | 0.07065 1 | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 3; `ORC-VCCPEXNAHP.1170d1` |  |
-| Activity Li; _printed: aLi (873 K)_ | 0.43305 1 | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 3; `ORC-VCCPEXNAHP.d26b6a` |  |
-| Activity Li; _printed: aLi (773 K)_ | 0.23328 1 | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 3; `ORC-VCCPEXNAHP.f40fde` |  |
-| Activity Li; _printed: aLi (633 K)_ | 0.19779 1 | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 4; `ORC-XC72JCWJXY.3a2a21` |  |
-| Activity Li; _printed: aLi (773 K)_ | 0.34645 1 | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 4; `ORC-XC72JCWJXY.619587` |  |
-| Activity Li; _printed: aLi (873 K)_ | 0.46314 1 | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 4; `ORC-XC72JCWJXY.8bc13d` |  |
-| Chemical potential; _printed: G^ex_Li (633 K)_ | -3962 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.98e211` |  |
-| Chemical potential; _printed: G^ex_Li (633 K)_ | -9447.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.cc3b1c` |  |
-| Chemical potential; _printed: G^ex_Li (633 K)_ | -26791.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.5512e9` |  |
-| Chemical potential; _printed: G^ex_Li (633 K)_ | 644.4 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.649a1e` |  |
-| Chemical potential; _printed: G^ex_Li (773 K)_ | 2837.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.d64e9e` |  |
-| Chemical potential; _printed: G^ex_Li (773 K)_ | -787.2 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.46710b` |  |
-| Chemical potential; _printed: G^ex_Li (773 K)_ | -10416.1 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.42b2b9` |  |
-| Chemical potential; _printed: G^ex_Li (773 K)_ | 4388.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.6559c6` |  |
-| Gibbs energy; _printed: G^ex_Li (633 K)_ | -3962 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.7f511a` |  |
-| Gibbs energy; _printed: G^ex_Li (633 K)_ | -9447.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.a4bc8f` |  |
-| Gibbs energy; _printed: G^ex_Li (633 K)_ | -26791.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.3d0158` |  |
-| Gibbs energy; _printed: G^ex_Li (633 K)_ | 644.4 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.64ce8d` |  |
-| Gibbs energy; _printed: G^ex_Li (773 K)_ | 2837.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.986ebd` |  |
-| Gibbs energy; _printed: G^ex_Li (773 K)_ | -787.2 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.b3903a` |  |
-| Gibbs energy; _printed: G^ex_Li (773 K)_ | -10416.1 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.10607d` |  |
-| Gibbs energy; _printed: G^ex_Li (773 K)_ | 4388.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.22fea9` |  |
+| Activity Li; _printed: a_Li_ | 0.01977 1 | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 6; `ORC-77B4KTZTGT.3c7af5` |  |
+| Activity Li; _printed: aLi (873 K)_ | 0.26301 1 | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 2; `ORC-EI4TX3N36O.63da74` |  |
+| Activity Li; _printed: aLi (773 K)_ | 0.11059 1 | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 2; `ORC-EI4TX3N36O.75b603` |  |
+| Activity Li; _printed: aLi (633 K)_ | 0.02076 1 | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 2; `ORC-EI4TX3N36O.7d2925` |  |
+| Activity Li; _printed: aLi (873 K)_ | 0.1193 1 | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 1; `ORC-KVBKZ3MJND.5c0b2a` |  |
+| Activity Li; _printed: aLi (633 K)_ | 6.200e-4 1 | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 1; `ORC-KVBKZ3MJND.b9fa78` |  |
+| Activity Li; _printed: aLi (633 K)_ | 0.07065 1 | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 3; `ORC-VCCPEXNAHP.25b7c1` |  |
+| Activity Li; _printed: aLi (773 K)_ | 0.23328 1 | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 3; `ORC-VCCPEXNAHP.6bdd13` |  |
+| Activity Li; _printed: aLi (873 K)_ | 0.43305 1 | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 3; `ORC-VCCPEXNAHP.bf1b9b` |  |
+| Activity Li; _printed: aLi (873 K)_ | 0.46314 1 | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 4; `ORC-XC72JCWJXY.39c441` |  |
+| Activity Li; _printed: aLi (773 K)_ | 0.34645 1 | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 4; `ORC-XC72JCWJXY.bb15bd` |  |
+| Activity Li; _printed: aLi (633 K)_ | 0.19779 1 | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 2, p. 3, row 4; `ORC-XC72JCWJXY.c56457` |  |
+| Chemical potential; _printed: G^ex_Li (633 K)_ | -3962 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.893834` |  |
+| Chemical potential; _printed: G^ex_Li (633 K)_ | -9447.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.619f59` |  |
+| Chemical potential; _printed: G^ex_Li (633 K)_ | -26791.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.f28d74` |  |
+| Chemical potential; _printed: G^ex_Li (633 K)_ | 644.4 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.f3e8ba` |  |
+| Chemical potential; _printed: G^ex_Li (773 K)_ | 2837.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.b13e51` |  |
+| Chemical potential; _printed: G^ex_Li (773 K)_ | -787.2 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.d37baf` |  |
+| Chemical potential; _printed: G^ex_Li (773 K)_ | -10416.1 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.24bf6d` |  |
+| Chemical potential; _printed: G^ex_Li (773 K)_ | 4388.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.be4724` |  |
+| Gibbs energy; _printed: G^ex_Li (633 K)_ | -3962 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.fcf236` |  |
+| Gibbs energy; _printed: G^ex_Li (633 K)_ | -9447.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.6a1feb` |  |
+| Gibbs energy; _printed: G^ex_Li (633 K)_ | -26791.7 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.e8cd84` |  |
+| Gibbs energy; _printed: G^ex_Li (633 K)_ | 644.4 J/mol | 633 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.8f3cb7` |  |
+| Gibbs energy; _printed: G^ex_Li (773 K)_ | 2837.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.85, Li 0.15_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 3; `ORC-6MGW4XGYPL.83acc4` |  |
+| Gibbs energy; _printed: G^ex_Li (773 K)_ | -787.2 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.9de399` |  |
+| Gibbs energy; _printed: G^ex_Li (773 K)_ | -10416.1 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.59bdf1` |  |
+| Gibbs energy; _printed: G^ex_Li (773 K)_ | 4388.9 J/mol | 773 | fcc-(Cu); _alloy: Cu 0.825, Li 0.175_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 4; `ORC-UIBSTP5I2J.2f3098` |  |
 | Gibbs energy; _printed: excess Gibbs free energy_ | 3.18 kJ/mol | 1373 |  | model | [2] Gąsior 2009 | p. 5; `ORC-W45U4USY57.4acb5e` | “Because of the low positive value of the excess entropy, the excess Gibbs free energy slowly decreases with the increasing of the temperature (3.18 kJ/mol at 1373 K (1100 ◦ C) and 3.02 kJ/mol at 1573 K (1300 ◦ C)).” |
 | Gibbs energy; _printed: excess Gibbs free energy_ | 3.02 kJ/mol | 1573 |  | model | [2] Gąsior 2009 | p. 5; `ORC-W45U4USY57.9de4ff` | “Because of the low positive value of the excess entropy, the excess Gibbs free energy slowly decreases with the increasing of the temperature (3.18 kJ/mol at 1373 K (1100 ◦ C) and 3.02 kJ/mol at 1573 K (1300 ◦ C)).” |
 
@@ -175,8 +175,8 @@ Table: Model expression, Cu–Li system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| emf expression term; _printed: E = a + bT: b_ | -0.4619 mV/K |  | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.2b9931` |  |
-| emf expression term; _printed: E = a + bT: b_ | -1.0137 mV/K |  | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.d79769` |  |
+| emf expression term; _printed: E = a + bT: b_ | -0.4619 mV/K |  | fcc-(Cu); _alloy: Cu 0.875, Li 0.125_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 2; `ORC-FUZSW6M67T.0cebf5` |  |
+| emf expression term; _printed: E = a + bT: b_ | -1.0137 mV/K |  | fcc-(Cu); _alloy: Cu 0.9, Li 0.1_ | experimental | [2] Gąsior 2009 | Table 1, p. 3, row 1; `ORC-MJVPXLIHRY.4fb87d` |  |
 
 ## Sources
 
@@ -187,10 +187,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -200,42 +200,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

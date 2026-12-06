@@ -144,47 +144,47 @@ Table: Enthalpies of formation, Zn–Zr system (42)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -18.4 kJ/mol-atom ± 0.8 | 298.15 | experimental | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006; _cites Chiotti 1960_ | Table 5, p. 8, row 1; `ORC-NPGSQT43MY` |  |
-| Zn22Zr |  | -6.66 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 2; `ORC-FMDP44XH4M` |  |
-| Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -6.03 kJ/mol-atom | 298.15 | model | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006 | Table 5, p. 8, row 6; `ORC-PF2GNVAO35` |  |
-| Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -5.89 kJ/mol-atom | 298.15 | model | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006 | Table 5, p. 8, row 4; `ORC-3ZPHGCCAXW` |  |
-| Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -5.84 kJ/mol-atom | 298.15 | model | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006 | Table 5, p. 8, row 5; `ORC-2BMJP4PHZJ` |  |
-| Zn22Zr |  | -5.57 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 3; `ORC-W5OW4QABV5` |  |
+| Zn22Zr |  | -6.66 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 2; `ORC-FMDP44XH4M.b61676` |  |
+| Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -6.03 kJ/mol-atom | 298.15 | model | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006 | Table 5, p. 8, row 6; `ORC-PF2GNVAO35.30e02d` |  |
+| Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -5.89 kJ/mol-atom | 298.15 | model | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006 | Table 5, p. 8, row 4; `ORC-3ZPHGCCAXW.d5b871` |  |
+| Zn22Zr | [Zn22Zr](https://data.orchid-project.org/compounds/Zn22Zr.html) | -5.84 kJ/mol-atom | 298.15 | model | -6.755 (mp-aaaabtsa) | -5.862 (oqmd-90927) | [1] Arroyave 2006 | Table 5, p. 8, row 5; `ORC-2BMJP4PHZJ.1fe2b5` |  |
+| Zn22Zr |  | -5.57 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 3; `ORC-W5OW4QABV5.00920b` |  |
 | Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -49.3 kJ/mol-atom ± 1 | 298.15 | experimental | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006; _cites Chiotti 1960_ | Table 5, p. 8, row 24; `ORC-HG3OULQVFJ` |  |
-| Zn2Zr |  | -31.76 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 25; `ORC-IZ5X3LVCKP` |  |
-| Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -31.31 kJ/mol-atom | 298.15 | model | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006 | Table 5, p. 8, row 29; `ORC-SG7MXG6FPZ` |  |
-| Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -31.27 kJ/mol-atom | 298.15 | model | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006 | Table 5, p. 8, row 27; `ORC-XWOAYGQECH` |  |
-| Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -30.07 kJ/mol-atom | 298.15 | model | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006 | Table 5, p. 8, row 28; `ORC-5JIR5K2CDY` |  |
-| Zn2Zr |  | -27.91 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 26; `ORC-AFSYGHLRS3` |  |
-| Zn2Zr3 |  | -20.96 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 36; `ORC-ST3LY3UKJI` |  |
-| Zn2Zr3 | [Zn2Zr3](https://data.orchid-project.org/compounds/Zn2Zr3.html) | -19.35 kJ/mol-atom | 298.15 | model | -18.32 (mp-aaacqsdh) |  | [1] Arroyave 2006 | Table 5, p. 8, row 38; `ORC-EUJQYKJ7PX` |  |
-| Zn2Zr3 |  | -17.74 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 37; `ORC-UPZJRFPNIT` |  |
+| Zn2Zr |  | -31.76 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 25; `ORC-IZ5X3LVCKP.e97256` |  |
+| Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -31.31 kJ/mol-atom | 298.15 | model | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006 | Table 5, p. 8, row 29; `ORC-SG7MXG6FPZ.dc7d16` |  |
+| Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -31.27 kJ/mol-atom | 298.15 | model | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006 | Table 5, p. 8, row 27; `ORC-XWOAYGQECH.ae7a98` |  |
+| Zn2Zr | [Zn2Zr](https://data.orchid-project.org/compounds/Zn2Zr.html) | -30.07 kJ/mol-atom | 298.15 | model | -29.192 (mp-aaaaacbx) | -28.719 (oqmd-18188) | [1] Arroyave 2006 | Table 5, p. 8, row 28; `ORC-5JIR5K2CDY.3862dd` |  |
+| Zn2Zr |  | -27.91 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 26; `ORC-AFSYGHLRS3.ed9815` |  |
+| Zn2Zr3 |  | -20.96 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 36; `ORC-ST3LY3UKJI.c47761` |  |
+| Zn2Zr3 | [Zn2Zr3](https://data.orchid-project.org/compounds/Zn2Zr3.html) | -19.35 kJ/mol-atom | 298.15 | model | -18.32 (mp-aaacqsdh) |  | [1] Arroyave 2006 | Table 5, p. 8, row 38; `ORC-EUJQYKJ7PX.882f4d` |  |
+| Zn2Zr3 |  | -17.74 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 37; `ORC-UPZJRFPNIT.98c89d` |  |
 | Zn39Zr |  | -31.7 kJ/mol-atom ± 0.8 | 298.15 | experimental |  |  | [1] Arroyave 2006; _cites Chiotti 1960_ | Table 5, p. 8, row 7; `ORC-ZAFWTX5LVT` |  |
-| Zn39Zr |  | -18.06 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 8; `ORC-54DWQ2F6OF` |  |
-| Zn39Zr |  | -16.3 kJ/mol-atom | 298.15 | model |  |  | [1] Arroyave 2006 | Table 5, p. 8, row 11; `ORC-O73MLSDK62` |  |
-| Zn39Zr |  | -16.25 kJ/mol-atom | 298.15 | model |  |  | [1] Arroyave 2006 | Table 5, p. 8, row 12; `ORC-Z4GS53W6RS` |  |
-| Zn39Zr |  | -16.08 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 9; `ORC-GAY3KHPVKU` |  |
-| Zn39Zr |  | -15.98 kJ/mol-atom | 298.15 | model |  |  | [1] Arroyave 2006 | Table 5, p. 8, row 10; `ORC-XLSHF6ENWL` |  |
-| Zn3Zr, h |  | -23.65 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 19; `ORC-EAHQMDHVXZ` |  |
-| Zn3Zr, h | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -22.75 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 22; `ORC-53O4WAQ574` |  |
-| Zn3Zr, h | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -22.57 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 23; `ORC-INZ5UXH4ZX` |  |
-| Zn3Zr, h | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -22.41 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 21; `ORC-77XIWTJFAI` |  |
-| Zn3Zr, h |  | -21.83 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 20; `ORC-YY23XDNLBM` |  |
+| Zn39Zr |  | -18.06 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 8; `ORC-54DWQ2F6OF.91a27a` |  |
+| Zn39Zr |  | -16.3 kJ/mol-atom | 298.15 | model |  |  | [1] Arroyave 2006 | Table 5, p. 8, row 11; `ORC-O73MLSDK62.f86aaa` |  |
+| Zn39Zr |  | -16.25 kJ/mol-atom | 298.15 | model |  |  | [1] Arroyave 2006 | Table 5, p. 8, row 12; `ORC-Z4GS53W6RS.e8c8ca` |  |
+| Zn39Zr |  | -16.08 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 9; `ORC-GAY3KHPVKU.5d2963` |  |
+| Zn39Zr |  | -15.98 kJ/mol-atom | 298.15 | model |  |  | [1] Arroyave 2006 | Table 5, p. 8, row 10; `ORC-XLSHF6ENWL.f3bf69` |  |
+| Zn3Zr, h |  | -23.65 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 19; `ORC-EAHQMDHVXZ.10de28` |  |
+| Zn3Zr, h | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -22.75 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 22; `ORC-53O4WAQ574.0d768d` |  |
+| Zn3Zr, h | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -22.57 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 23; `ORC-INZ5UXH4ZX.3f838e` |  |
+| Zn3Zr, h | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -22.41 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 21; `ORC-77XIWTJFAI.81755c` |  |
+| Zn3Zr, h |  | -21.83 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 20; `ORC-YY23XDNLBM.fa234d` |  |
 | Zn3Zr, l | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -46.5 kJ/mol-atom ± 0.8 | 298.15 | experimental | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006; _cites Chiotti 1960_ | Table 5, p. 8, row 13; `ORC-YCVTYEAVTE` |  |
-| Zn3Zr, l |  | -26.45 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 14; `ORC-ZJMMAP6DMJ` |  |
-| Zn3Zr, l | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -26.18 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 18; `ORC-SG4ZEM57OL` |  |
-| Zn3Zr, l | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -26.07 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 17; `ORC-HDKO5UT2W3` |  |
-| Zn3Zr, l |  | -25.68 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 15; `ORC-XK5NTDG53E` |  |
+| Zn3Zr, l |  | -26.45 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 14; `ORC-ZJMMAP6DMJ.13c483` |  |
+| Zn3Zr, l | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -26.18 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 18; `ORC-SG4ZEM57OL.d79be8` |  |
+| Zn3Zr, l | [Zn3Zr](https://data.orchid-project.org/compounds/Zn3Zr.html) | -26.07 kJ/mol-atom | 298.15 | model | -27.958 (mp-aaabxfkz) | -26.626 (oqmd-324277) | [1] Arroyave 2006 | Table 5, p. 8, row 17; `ORC-HDKO5UT2W3.204b75` |  |
+| Zn3Zr, l |  | -25.68 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 15; `ORC-XK5NTDG53E.14bf20` |  |
 | ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -58.4 kJ/mol-atom ± 1.3 | 298.15 | experimental | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006; _cites Chiotti 1960_ | Table 5, p. 8, row 30; `ORC-BQGVXCZIOR` |  |
-| ZnZr |  | -29.68 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 31; `ORC-AIA6QBUC23` |  |
-| ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -29.07 kJ/mol-atom | 298.15 | model | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006 | Table 5, p. 8, row 34; `ORC-BVFPBDDMPW` |  |
-| ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -28.62 kJ/mol-atom | 298.15 | model | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006 | Table 5, p. 8, row 33; `ORC-HFLPLAV234` |  |
-| ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -28.47 kJ/mol-atom | 298.15 | model | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006 | Table 5, p. 8, row 35; `ORC-QX6PTNP3VU` |  |
-| ZnZr |  | -27.6 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 32; `ORC-XGNHGIBKUK` |  |
-| ZnZr2 | [ZnZr2](https://data.orchid-project.org/compounds/ZnZr2.html) | -17.06 kJ/mol-atom | 298.15 | model | -17.135 (mp-aaacfybx) | -16.755 (oqmd-31125) | [1] Arroyave 2006 | Table 5, p. 8, row 44; `ORC-EURWMYHCXK` |  |
-| ZnZr2 |  | -17.06 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 42; `ORC-VNSZP7VZR5` |  |
-| ZnZr2 |  | -16.97 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 41; `ORC-DO2CUK7FM6` |  |
-| ZnZr2 | [ZnZr2](https://data.orchid-project.org/compounds/ZnZr2.html) | -16.89 kJ/mol-atom | 298.15 | model | -17.135 (mp-aaacfybx) | -16.755 (oqmd-31125) | [1] Arroyave 2006 | Table 5, p. 8, row 43; `ORC-PTITWFGMMG` |  |
-| ZnZr2 | [ZnZr2](https://data.orchid-project.org/compounds/ZnZr2.html) | -16.85 kJ/mol-atom | 298.15 | model | -17.135 (mp-aaacfybx) | -16.755 (oqmd-31125) | [1] Arroyave 2006 | Table 5, p. 8, row 45; `ORC-ZJ66IIA6S6` |  |
+| ZnZr |  | -29.68 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 31; `ORC-AIA6QBUC23.903dd8` |  |
+| ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -29.07 kJ/mol-atom | 298.15 | model | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006 | Table 5, p. 8, row 34; `ORC-BVFPBDDMPW.486608` |  |
+| ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -28.62 kJ/mol-atom | 298.15 | model | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006 | Table 5, p. 8, row 33; `ORC-HFLPLAV234.839b81` |  |
+| ZnZr | [ZnZr](https://data.orchid-project.org/compounds/ZnZr.html) | -28.47 kJ/mol-atom | 298.15 | model | -27.71 (mp-aaabglps) | -27.234 (oqmd-116235) | [1] Arroyave 2006 | Table 5, p. 8, row 35; `ORC-QX6PTNP3VU.f0f994` |  |
+| ZnZr |  | -27.6 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 32; `ORC-XGNHGIBKUK.cb6625` |  |
+| ZnZr2 | [ZnZr2](https://data.orchid-project.org/compounds/ZnZr2.html) | -17.06 kJ/mol-atom | 298.15 | model | -17.135 (mp-aaacfybx) | -16.755 (oqmd-31125) | [1] Arroyave 2006 | Table 5, p. 8, row 44; `ORC-EURWMYHCXK.5a7c92` |  |
+| ZnZr2 |  | -17.06 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 42; `ORC-VNSZP7VZR5.64bebf` |  |
+| ZnZr2 |  | -16.97 kJ/mol-atom | 298.15 | DFT |  |  | [1] Arroyave 2006; _cites Arroyave 2005_ | Table 5, p. 8, row 41; `ORC-DO2CUK7FM6.b82b69` |  |
+| ZnZr2 | [ZnZr2](https://data.orchid-project.org/compounds/ZnZr2.html) | -16.89 kJ/mol-atom | 298.15 | model | -17.135 (mp-aaacfybx) | -16.755 (oqmd-31125) | [1] Arroyave 2006 | Table 5, p. 8, row 43; `ORC-PTITWFGMMG.a0e342` |  |
+| ZnZr2 | [ZnZr2](https://data.orchid-project.org/compounds/ZnZr2.html) | -16.85 kJ/mol-atom | 298.15 | model | -17.135 (mp-aaacfybx) | -16.755 (oqmd-31125) | [1] Arroyave 2006 | Table 5, p. 8, row 45; `ORC-ZJ66IIA6S6.ae6c45` |  |
 
 ## Other properties
 
@@ -204,10 +204,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -217,42 +217,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

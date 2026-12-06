@@ -47,70 +47,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:DIAMOND_A4, tdb:NiSi-03Tok.tdb:DIAMOND_A4, tdb:NiSi-04
 
 ### TDB models of DIAMOND_A4 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): DIAMOND_A4, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): DIAMOND_A4, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 45: PHASE DIAMOND_A4 % 1 1 !
 46: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): DIAMOND_A4, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): DIAMOND_A4, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 56: PHASE DIAMOND_A4 % 1 1 !
 57: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): DIAMOND_A4, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): DIAMOND_A4, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 45: PHASE DIAMOND_A4 % 1 1 !
 46: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): DIAMOND_A4, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): DIAMOND_A4, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 45: PHASE DIAMOND_A4 % 1 1 !
 46: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): DIAMOND_A4, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): DIAMOND_A4, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 59: PHASE DIAMOND_A4 % 1 1 !
 60: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): DIAMOND_A4, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): DIAMOND_A4, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 59: PHASE DIAMOND_A4 % 1 1 !
 60: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): DIAMOND_A4, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): DIAMOND_A4, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 65: PHASE DIAMOND_A4 % 1 1 !
 66: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): DIAMOND_A4, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): DIAMOND_A4, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 49: PHASE DIAMOND_A4 % 1 1 !
 50: CONST DIAMOND_A4 : NI SI% : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): DIAMOND_A4, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): DIAMOND_A4, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 63: PHASE DIAMOND_A4 % 1 1 !
 64: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): DIAMOND_A4, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): DIAMOND_A4, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 72: PHASE DIAMOND_A4 % 1 1 !
@@ -152,70 +152,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:BCC_A2, tdb:NiSi-03Tok.tdb:BCC_A2, tdb:NiSi-04Tok.tdb:
 
 ### TDB models of BCC_A2 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): BCC_A2, type code %B, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): BCC_A2, type code %B, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): BCC_A2, type code %B, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): BCC_A2, type code %B, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
 47: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): BCC_A2, type code %B, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): BCC_A2, type code %B, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): BCC_A2, type code %B, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): BCC_A2, type code %B, sha256 `9648c90351118a83…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): BCC_A2, type code %B, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): BCC_A2, type code %B, sha256 `e633542474820818…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): BCC_A2, type code %B, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): BCC_A2, type code %B, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): BCC_A2, type code %B, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): BCC_A2, type code %B, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 55: PHASE BCC_A2 %B 2 1 3 !
 56: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): BCC_A2, type code %B, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): BCC_A2, type code %B, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): BCC_A2, type code %B, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): BCC_A2, type code %B, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 53: PHASE BCC_A2 %B 2 1 3 !
 54: CONST BCC_A2 : NI SI : VA : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): BCC_A2, type code %B, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): BCC_A2, type code %B, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 62: PHASE BCC_A2 %B 2 1 3 !
@@ -262,14 +262,14 @@ _tdb: _tdb:NiSi-12Yua-condensed.tdb:FCC_4SL, tdb:NiSi-12Yua.tdb:FCC_4SL
 
 ### TDB models of FCC_4SL (2): PHASE and CONSTITUENT statements as written
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): FCC_4SL, type code %AY, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): FCC_4SL, type code %AY, sha256 `e633542474820818…`
 
 ~~~~text
 44: PHASE FCC_4SL:F %AY 5 0.25 0.25 0.25 0.25 1 !
 45: CONST FCC_4SL:F : NI% SI : NI% SI : NI% SI : NI SI% : VA : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): FCC_4SL, type code %AY, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): FCC_4SL, type code %AY, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 44: PHASE FCC_4SL %AY 5 0.25 0.25 0.25 0.25 1 !
@@ -300,112 +300,112 @@ _tdb: _tdb:NiSi-01Tok.tdb:FCC_A1, tdb:NiSi-03Tok.tdb:A1_FCC, tdb:NiSi-03Tok.tdb:
 
 ### TDB models of FCC_A1 (16): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): FCC_A1, type code %A, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): FCC_A1, type code %A, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): A1_FCC, type code %A, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): A1_FCC, type code %A, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 36: PHASE A1_FCC %A 2 1 1 !
 37: CONST A1_FCC : NI% SI : VA : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): FCC_A1, type code %A, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): FCC_A1, type code %A, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): FCC_A1, type code %A, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): FCC_A1, type code %A, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): FCC_A1, type code %A, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): FCC_A1, type code %A, sha256 `9648c90351118a83…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): A1_FCC, type code %A, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): A1_FCC, type code %A, sha256 `e633542474820818…`
 
 ~~~~text
 39: PHASE A1_FCC %A 2 1 1 !
 40: CONST A1_FCC : NI% SI : VA : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): FCC_A1, type code %A, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): FCC_A1, type code %A, sha256 `e633542474820818…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): A1_FCC, type code %A, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): A1_FCC, type code %A, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 39: PHASE A1_FCC %A 2 1 1 !
 40: CONST A1_FCC : NI% SI : VA : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): FCC_A1, type code %A, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): FCC_A1, type code %A, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): A1_FCC, type code %A, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): A1_FCC, type code %A, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 45: PHASE A1_FCC %A 2 1 1 !
 46: CONST A1_FCC : NI% SI : VA : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): FCC_A1, type code %A, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): FCC_A1, type code %A, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 40: PHASE FCC_A1 %A 2 1 1 !
 41: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): FCC_A1, type code %A, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): FCC_A1, type code %A, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): A1_FCC, type code %A, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): A1_FCC, type code %A, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 43: PHASE A1_FCC %A 2 1 1 !
 44: CONST A1_FCC : NI% SI : VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): FCC_A1, type code %A, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): FCC_A1, type code %A, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 38: PHASE FCC_A1 %A 2 1 1 !
 39: CONST FCC_A1 : NI% SI : VA : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): A1_FCC, type code %A, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): A1_FCC, type code %A, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 47: PHASE A1_FCC %A 2 1 1 !
 48: CONST A1_FCC : NI% SI : VA : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): FCC_A1, type code %A, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): FCC_A1, type code %A, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 42: PHASE FCC_A1 %A 2 1 1 !
@@ -458,28 +458,28 @@ _tdb: _tdb:NiSi-03Tok.tdb:L12_FCC, tdb:NiSi-19Tan.tdb:L12_FCC, tdb:NiSi-96Lin-LB
 
 ### TDB models of L12_FCC (4): PHASE and CONSTITUENT statements as written
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): L12_FCC, type code %AY, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): L12_FCC, type code %AY, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 41: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 42: CONST L12_FCC : NI% SI : NI SI% : VA : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): L12_FCC, type code %AY, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): L12_FCC, type code %AY, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 50: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 51: CONST L12_FCC : NI% SI : NI SI% : VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): L12_FCC, type code %AY, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): L12_FCC, type code %AY, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 48: PHASE L12_FCC %AY 3 0.75 0.25 1 !
 49: CONST L12_FCC : NI% SI : NI SI% : VA : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): L12_FCC, type code %AY, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): L12_FCC, type code %AY, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 52: PHASE L12_FCC %AY 3 0.75 0.25 1 !
@@ -515,70 +515,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:HCP_A3, tdb:NiSi-03Tok.tdb:HCP_A3, tdb:NiSi-04Tok.tdb:
 
 ### TDB models of HCP_A3 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): HCP_A3, type code %A, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): HCP_A3, type code %A, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): HCP_A3, type code %A, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): HCP_A3, type code %A, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 51: PHASE HCP_A3 %A 2 1 0.5 !
 52: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): HCP_A3, type code %A, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): HCP_A3, type code %A, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): HCP_A3, type code %A, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): HCP_A3, type code %A, sha256 `9648c90351118a83…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): HCP_A3, type code %A, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): HCP_A3, type code %A, sha256 `e633542474820818…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): HCP_A3, type code %A, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): HCP_A3, type code %A, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): HCP_A3, type code %A, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): HCP_A3, type code %A, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 60: PHASE HCP_A3 %A 2 1 0.5 !
 61: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): HCP_A3, type code %A, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): HCP_A3, type code %A, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): HCP_A3, type code %A, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): HCP_A3, type code %A, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 58: PHASE HCP_A3 %A 2 1 0.5 !
 59: CONST HCP_A3 : NI SI : VA : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): HCP_A3, type code %A, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): HCP_A3, type code %A, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 67: PHASE HCP_A3 %A 2 1 0.5 !
@@ -619,70 +619,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:LIQUID, tdb:NiSi-03Tok.tdb:LIQUID, tdb:NiSi-04Tok.tdb:
 
 ### TDB models of LIQUID (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): LIQUID, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): LIQUID, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): LIQUID, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): LIQUID, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): LIQUID, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): LIQUID, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): LIQUID, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): LIQUID, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): LIQUID, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): LIQUID, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): LIQUID, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): LIQUID, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): LIQUID, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): LIQUID, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 35: PHASE LIQUID:L % 1 1 !
 36: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): LIQUID, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): LIQUID, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): LIQUID, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): LIQUID, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 33: PHASE LIQUID:L % 1 1 !
 34: CONST LIQUID:L : NI SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): LIQUID, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): LIQUID, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 37: PHASE LIQUID:L % 1 1 !
@@ -731,70 +731,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI2SI_C37, tdb:NiSi-03Tok.tdb:NI2SI_C37, tdb:NiSi-04To
 
 ### TDB models of NI2SI_C37 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI2SI_C37, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI2SI_C37, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 70: PHASE NI2SI_C37 % 2 2 1 !
 71: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NI2SI_C37, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NI2SI_C37, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 76: PHASE NI2SI_C37 % 2 2 1 !
 77: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI2SI_C37, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI2SI_C37, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 70: PHASE NI2SI_C37 % 2 2 1 !
 71: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI2SI_C37, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI2SI_C37, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 70: PHASE NI2SI_C37 % 2 2 1 !
 71: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI2SI_C37, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI2SI_C37, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 79: PHASE NI2SI_C37 % 2 2 1 !
 80: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NI2SI_C37, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NI2SI_C37, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 79: PHASE NI2SI_C37 % 2 2 1 !
 80: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NI2SI_C37, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NI2SI_C37, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 85: PHASE NI2SI_C37 % 2 2 1 !
 86: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI2SI_C37, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI2SI_C37, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 74: PHASE NI2SI_C37 % 2 2 1 !
 75: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI2SI_C37, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI2SI_C37, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 83: PHASE NI2SI_C37 % 2 2 1 !
 84: CONST NI2SI_C37 : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NI2SI_C37, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NI2SI_C37, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 92: PHASE NI2SI_C37 % 2 2 1 !
@@ -841,70 +841,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI2SI_THETA, tdb:NiSi-03Tok.tdb:NI2SI_THETA, tdb:NiSi-
 
 ### TDB models of NI2SI_THETA (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI2SI_THETA, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI2SI_THETA, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 76: PHASE NI2SI_THETA % 3 1 1 1 !
 77: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NI2SI_THETA, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NI2SI_THETA, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 82: PHASE NI2SI_THETA % 3 1 1 1 !
 83: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI2SI_THETA, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI2SI_THETA, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 76: PHASE NI2SI_THETA % 3 1 1 1 !
 77: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI2SI_THETA, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI2SI_THETA, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 76: PHASE NI2SI_THETA % 3 1 1 1 !
 77: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI2SI_THETA, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI2SI_THETA, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 85: PHASE NI2SI_THETA % 3 1 1 1 !
 86: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NI2SI_THETA, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NI2SI_THETA, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 85: PHASE NI2SI_THETA % 3 1 1 1 !
 86: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NI2SI_THETA, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NI2SI_THETA, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 91: PHASE NI2SI_THETA % 3 1 1 1 !
 92: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI2SI_THETA, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI2SI_THETA, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 80: PHASE NI2SI_THETA % 3 1 1 1 !
 81: CONST NI2SI_THETA : NI : NI% VA : SI% VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI2SI_THETA, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI2SI_THETA, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 89: PHASE NI2SI_THETA % 3 1 1 1 !
 90: CONST NI2SI_THETA : NI : NI% VA : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NI2SI_THETA, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NI2SI_THETA, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 98: PHASE NI2SI_THETA % 3 1 1 1 !
@@ -957,70 +957,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI3SI_H, tdb:NiSi-03Tok.tdb:NI3SI_H, tdb:NiSi-04Tok.td
 
 ### TDB models of NI3SI_H (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI_H, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI_H, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 60: PHASE NI3SI_H % 2 3 1 !
 61: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NI3SI_H, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NI3SI_H, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 66: PHASE NI3SI_H % 2 3 1 !
 67: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI_H, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI_H, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 60: PHASE NI3SI_H % 2 3 1 !
 61: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI_H, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI_H, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 60: PHASE NI3SI_H % 2 3 1 !
 61: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI3SI_H, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI3SI_H, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 69: PHASE NI3SI_H % 2 3 1 !
 70: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NI3SI_H, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NI3SI_H, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 69: PHASE NI3SI_H % 2 3 1 !
 70: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NI3SI_H, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NI3SI_H, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 75: PHASE NI3SI_H % 2 3 1 !
 76: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI_H, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI_H, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 64: PHASE NI3SI_H % 2 3 1 !
 65: CONST NI3SI_H : NI : NI SI% : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI3SI_H, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI3SI_H, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 73: PHASE NI3SI_H % 2 3 1 !
 74: CONST NI3SI_H : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NI3SI_H, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NI3SI_H, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 82: PHASE NI3SI_H % 2 3 1 !
@@ -1073,28 +1073,28 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI3SI_L12, tdb:NiSi-04Tok.tdb:NI3SI_L12, tdb:NiSi-05Mi
 
 ### TDB models of NI3SI_L12 (4): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI_L12, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI_L12, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 50: PHASE NI3SI_L12 % 2 0.763 0.237 !
 51: CONST NI3SI_L12 : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI_L12, type code %A, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI_L12, type code %A, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 50: PHASE NI3SI_L12 %A 2 0.75 0.25 !
 51: CONST NI3SI_L12 : NI% SI : NI SI% : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI_L12, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI_L12, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 50: PHASE NI3SI_L12 % 2 0.76 0.24 !
 51: CONST NI3SI_L12 : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI_L12, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI_L12, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 54: PHASE NI3SI_L12 % 2 0.75 0.25 !
@@ -1135,70 +1135,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI3SI_M, tdb:NiSi-03Tok.tdb:NI3SI_M, tdb:NiSi-04Tok.td
 
 ### TDB models of NI3SI_M (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI_M, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI_M, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 55: PHASE NI3SI_M % 2 3 1 !
 56: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NI3SI_M, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NI3SI_M, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 61: PHASE NI3SI_M % 2 3 1 !
 62: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI_M, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI_M, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 55: PHASE NI3SI_M % 2 3 1 !
 56: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI_M, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI_M, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 55: PHASE NI3SI_M % 2 3 1 !
 56: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI3SI_M, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI3SI_M, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 64: PHASE NI3SI_M % 2 3 1 !
 65: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NI3SI_M, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NI3SI_M, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 64: PHASE NI3SI_M % 2 3 1 !
 65: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NI3SI_M, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NI3SI_M, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 70: PHASE NI3SI_M % 2 3 1 !
 71: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI_M, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI_M, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 59: PHASE NI3SI_M % 2 3 1 !
 60: CONST NI3SI_M : NI : NI SI% : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI3SI_M, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI3SI_M, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 68: PHASE NI3SI_M % 2 3 1 !
 69: CONST NI3SI_M : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NI3SI_M, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NI3SI_M, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 77: PHASE NI3SI_M % 2 3 1 !
@@ -1246,63 +1246,63 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI3SI2, tdb:NiSi-03Tok.tdb:NI3SI2, tdb:NiSi-04Tok.tdb:
 
 ### TDB models of NI3SI2 (9): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI2, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI3SI2, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 81: PHASE NI3SI2 % 2 3 2 !
 82: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NI3SI2, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NI3SI2, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 87: PHASE NI3SI2 % 2 3 2 !
 88: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI2, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI3SI2, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 81: PHASE NI3SI2 % 2 3 2 !
 82: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI2, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI3SI2, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 81: PHASE NI3SI2 % 2 3 2 !
 82: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI3SI2, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI3SI2, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 90: PHASE NI3SI2 % 2 3 2 !
 91: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NI3SI2, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NI3SI2, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 90: PHASE NI3SI2 % 2 3 2 !
 91: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NI3SI2, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NI3SI2, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 96: PHASE NI3SI2 % 2 3 2 !
 97: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI3SI2, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI3SI2, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 94: PHASE NI3SI2 % 2 3 2 !
 95: CONST NI3SI2 : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NI3SI2, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NI3SI2, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 103: PHASE NI3SI2 % 2 3 2 !
@@ -1343,7 +1343,7 @@ _tdb: _tdb:NiSi-23Wit.tdb:NI3SI2_H
 
 ### TDB models of NI3SI2_H (1): PHASE and CONSTITUENT statements as written
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI2_H, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI2_H, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 90: PHASE NI3SI2_H % 2 0.61 0.39 !
@@ -1371,7 +1371,7 @@ _tdb: _tdb:NiSi-23Wit.tdb:NI3SI2_L
 
 ### TDB models of NI3SI2_L (1): PHASE and CONSTITUENT statements as written
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI2_L, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI3SI2_L, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 85: PHASE NI3SI2_L % 2 0.62 0.38 !
@@ -1400,70 +1400,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NI5SI2, tdb:NiSi-03Tok.tdb:NI5SI2, tdb:NiSi-04Tok.tdb:
 
 ### TDB models of NI5SI2 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NI5SI2, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NI5SI2, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 65: PHASE NI5SI2 % 2 5 2 !
 66: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NI5SI2, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NI5SI2, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 71: PHASE NI5SI2 % 2 5 2 !
 72: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NI5SI2, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NI5SI2, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 65: PHASE NI5SI2 % 2 5 2 !
 66: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NI5SI2, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NI5SI2, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 65: PHASE NI5SI2 % 2 5 2 !
 66: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI5SI2, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NI5SI2, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 74: PHASE NI5SI2 % 2 5 2 !
 75: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NI5SI2, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NI5SI2, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 74: PHASE NI5SI2 % 2 5 2 !
 75: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NI5SI2, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NI5SI2, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 80: PHASE NI5SI2 % 2 5 2 !
 81: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NI5SI2, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NI5SI2, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 69: PHASE NI5SI2 % 2 5 2 !
 70: CONST NI5SI2 : NI : SI% VA : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI5SI2, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NI5SI2, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 78: PHASE NI5SI2 % 2 5 2 !
 79: CONST NI5SI2 : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NI5SI2, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NI5SI2, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 87: PHASE NI5SI2 % 2 5 2 !
@@ -1512,70 +1512,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NISI_B31, tdb:NiSi-03Tok.tdb:NISI_B31, tdb:NiSi-04Tok.
 
 ### TDB models of NISI_B31 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NISI_B31, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NISI_B31, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 86: PHASE NISI_B31 % 2 1 1 !
 87: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NISI_B31, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NISI_B31, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 92: PHASE NISI_B31 % 2 1 1 !
 93: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NISI_B31, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NISI_B31, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 86: PHASE NISI_B31 % 2 1 1 !
 87: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NISI_B31, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NISI_B31, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 86: PHASE NISI_B31 % 2 1 1 !
 87: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NISI_B31, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NISI_B31, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 95: PHASE NISI_B31 % 2 1 1 !
 96: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NISI_B31, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NISI_B31, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 95: PHASE NISI_B31 % 2 1 1 !
 96: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NISI_B31, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NISI_B31, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 101: PHASE NISI_B31 % 2 1 1 !
 102: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NISI_B31, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NISI_B31, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 95: PHASE NISI_B31 % 2 1 1 !
 96: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NISI_B31, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NISI_B31, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 99: PHASE NISI_B31 % 2 1 1 !
 100: CONST NISI_B31 : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NISI_B31, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NISI_B31, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 108: PHASE NISI_B31 % 2 1 1 !
@@ -1619,70 +1619,70 @@ _tdb: _tdb:NiSi-01Tok.tdb:NISI2_C1, tdb:NiSi-03Tok.tdb:NISI2_C1, tdb:NiSi-04Tok.
 
 ### TDB models of NISI2_C1 (10): PHASE and CONSTITUENT statements as written
 
-[NiSi-01Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-01Tok.tdb): NISI2_C1, type code %, sha256 `9ab1c4ee638279e6…`
+[NiSi-01Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-01Tok.tdb): NISI2_C1, type code %, sha256 `9ab1c4ee638279e6…`
 
 ~~~~text
 91: PHASE NISI2_C1 % 2 1 2 !
 92: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-03Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-03Tok.tdb): NISI2_C1, type code %, sha256 `ee5e3bdd5a592a96…`
+[NiSi-03Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-03Tok.tdb): NISI2_C1, type code %, sha256 `ee5e3bdd5a592a96…`
 
 ~~~~text
 97: PHASE NISI2_C1 % 2 1 2 !
 98: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-04Tok.tdb): NISI2_C1, type code %, sha256 `fddb61bcca4568f7…`
+[NiSi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-04Tok.tdb): NISI2_C1, type code %, sha256 `fddb61bcca4568f7…`
 
 ~~~~text
 91: PHASE NISI2_C1 % 2 1 2 !
 92: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-05Mie.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-05Mie.tdb): NISI2_C1, type code %, sha256 `9648c90351118a83…`
+[NiSi-05Mie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-05Mie.tdb): NISI2_C1, type code %, sha256 `9648c90351118a83…`
 
 ~~~~text
 91: PHASE NISI2_C1 % 2 1 2 !
 92: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua-condensed.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NISI2_C1, type code %, sha256 `e633542474820818…`
+[NiSi-12Yua-condensed.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua-condensed.tdb): NISI2_C1, type code %, sha256 `e633542474820818…`
 
 ~~~~text
 100: PHASE NISI2_C1 % 2 1 2 !
 101: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-12Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-12Yua.tdb): NISI2_C1, type code %, sha256 `8ae79a3ebc52338b…`
+[NiSi-12Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-12Yua.tdb): NISI2_C1, type code %, sha256 `8ae79a3ebc52338b…`
 
 ~~~~text
 100: PHASE NISI2_C1 % 2 1 2 !
 101: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-19Tan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-19Tan.tdb): NISI2_C1, type code %, sha256 `475fc5ee08a75ffd…`
+[NiSi-19Tan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-19Tan.tdb): NISI2_C1, type code %, sha256 `475fc5ee08a75ffd…`
 
 ~~~~text
 106: PHASE NISI2_C1 % 2 1 2 !
 107: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NISI2_C1, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NISI2_C1, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 100: PHASE NISI2_C1 % 2 1 2 !
 101: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-96Lin-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-96Lin-LB.tdb): NISI2_C1, type code %, sha256 `5c51324a82a8ab23…`
+[NiSi-96Lin-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-96Lin-LB.tdb): NISI2_C1, type code %, sha256 `5c51324a82a8ab23…`
 
 ~~~~text
 104: PHASE NISI2_C1 % 2 1 2 !
 105: CONST NISI2_C1 : NI : SI : !
 ~~~~
 
-[NiSi-99Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-99Du.tdb): NISI2_C1, type code %, sha256 `d88fb63b655b9623…`
+[NiSi-99Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-99Du.tdb): NISI2_C1, type code %, sha256 `d88fb63b655b9623…`
 
 ~~~~text
 113: PHASE NISI2_C1 % 2 1 2 !
@@ -1728,7 +1728,7 @@ _tdb: _tdb:NiSi-23Wit.tdb:NISI2_H
 
 ### TDB models of NISI2_H (1): PHASE and CONSTITUENT statements as written
 
-[NiSi-23Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSi-23Wit.tdb): NISI2_H, type code %, sha256 `1e259769eaadd7a6…`
+[NiSi-23Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSi-23Wit.tdb): NISI2_H, type code %, sha256 `1e259769eaadd7a6…`
 
 ~~~~text
 105: PHASE NISI2_H % 2 1 2 !
@@ -1742,8 +1742,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -1753,22 +1753,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -92,13 +92,13 @@ Table: Enthalpies of formation, Ce–Cu–Sn system (7)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| τ1—Ce5CuSn3 |  | -66.441 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-M732RRAKWB.0c0585` |  |
-| τ2—CeCuSn |  | -63.066 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-FXLJAQAK6R.60f666` |  |
-| τ2—CeCuSn2 |  | -63.066 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-FXLJAQAK6R.213e4f` |  |
-| τ3—Ce3Cu4Sn4 |  | -58.915 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-MM5JG6BHYT.1517c5` |  |
-| τ6—CeCu2Sn2 |  | -51.578 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-BSOBVK222H.18e780` |  |
-| τ8—Ce2Cu9Sn3 |  | -26.662 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7AJPP2GYFL.3104e5` |  |
-| τ9—CeCu5Sn |  | -25.691 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-34SAX3SCGF.2c49fb` |  |
+| τ1—Ce5CuSn3 |  | -66.441 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-M732RRAKWB.ba6f05` |  |
+| τ2—CeCuSn |  | -63.066 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-FXLJAQAK6R.675d70` |  |
+| τ2—CeCuSn2 |  | -63.066 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-FXLJAQAK6R.756092` |  |
+| τ3—Ce3Cu4Sn4 |  | -58.915 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-MM5JG6BHYT.7b33c6` |  |
+| τ6—CeCu2Sn2 |  | -51.578 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-BSOBVK222H.438e19` |  |
+| τ8—Ce2Cu9Sn3 |  | -26.662 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7AJPP2GYFL.7d40ce` |  |
+| τ9—CeCu5Sn |  | -25.691 kJ/mol-atom | 0 | DFT |  |  | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-34SAX3SCGF.aa752b` |  |
 
 ## Other properties
 
@@ -123,81 +123,81 @@ Table: Crystal structure, Ce–Cu–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 9.486 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.96e9f8` |  |
-| Lattice a; _printed: a_ | 9.661 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.59c7ab` |  |
-| Lattice a; _printed: a_ | 4.588 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.d3cbab` |  |
-| Lattice a; _printed: a_ | 4.624 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.f20183` |  |
-| Lattice a; _printed: a_ | 4.588 Å | 0 | τ2—CeCuSn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.f1ae2c` |  |
-| Lattice a; _printed: a_ | 4.624 Å | 0 | τ2—CeCuSn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.76ebdc` |  |
-| Lattice a; _printed: a_ | 15.282 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.4148b3` |  |
-| Lattice a; _printed: a_ | 15.108 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.4e39bd` |  |
-| Lattice a; _printed: a_ | 4.5 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 24; `ORC-4SK7E3EVUG.11b1ba` |  |
-| Lattice a; _printed: a_ | 4.453 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.72f431` |  |
-| Lattice a; _printed: a_ | 4.526 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.718879` |  |
-| Lattice a; _printed: a_ | 12.21 Å | 0 | τ7—CeCu9Sn4 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 27; `ORC-PZJVMVPIBA.22848b` |  |
-| Lattice a; _printed: a_ | 10.817 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.b9f577` |  |
-| Lattice a; _printed: a_ | 10.669 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.5f0c5a` |  |
-| Lattice a; _printed: a_ | 8.323 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.ded633` |  |
-| Lattice a; _printed: a_ | 8.438 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.c5bf1d` |  |
-| Lattice b; _printed: b_ | 9.661 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.649d67` |  |
-| Lattice b; _printed: b_ | 4.624 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.7a4c51` |  |
-| Lattice b; _printed: b_ | 7.099 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.91115c` |  |
-| Lattice b; _printed: b_ | 7.026 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.494458` |  |
-| Lattice b; _printed: b_ | 4.526 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.a09ced` |  |
-| Lattice b; _printed: b_ | 7.402 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.299e5f` |  |
-| Lattice b; _printed: b_ | 16.7341 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.f171af` |  |
-| Lattice b; _printed: b_ | 5.064 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.1d6703` |  |
-| Lattice b; _printed: b_ | 5.133 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.c2fb2f` |  |
-| Lattice c; _printed: c_ | 6.712 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.d17812` |  |
-| Lattice c; _printed: c_ | 6.883 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.ebb5b9` |  |
-| Lattice c; _printed: c_ | 7.919 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.4cfabe` |  |
-| Lattice c; _printed: c_ | 8.009 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.26baed` |  |
-| Lattice c; _printed: c_ | 7.919 Å | 0 | τ2—CeCuSn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.aaf89b` |  |
-| Lattice c; _printed: c_ | 8.009 Å | 0 | τ2—CeCuSn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.70c1ae` |  |
-| Lattice c; _printed: c_ | 4.657 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.4fb429` |  |
-| Lattice c; _printed: c_ | 4.56 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.8ab3b0` |  |
-| Lattice c; _printed: c_ | 10.47 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.ecf037` |  |
-| Lattice c; _printed: c_ | 10.661 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.71b9d6` |  |
-| Lattice c; _printed: c_ | 5.196 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.5f81ce` |  |
-| Lattice c; _printed: c_ | 5.066 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.0982c7` |  |
-| Lattice c; _printed: c_ | 10.597 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.f07465` |  |
-| Lattice c; _printed: c_ | 10.729 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.c8636f` |  |
-| lattice unspecified axis; _printed: lattice a_ | 9.486 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.9790f3` |  |
-| lattice unspecified axis; _printed: lattice c_ | 6.712 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.b95e86` |  |
-| lattice unspecified axis; _printed: lattice a_ | 9.661 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.32bee3` |  |
-| lattice unspecified axis; _printed: lattice c_ | 6.883 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.ae92b3` |  |
-| lattice unspecified axis; _printed: lattice a_ | 4.588 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.2cbc06` |  |
-| lattice unspecified axis; _printed: lattice c_ | 7.919 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.901bad` |  |
-| lattice unspecified axis; _printed: lattice c_ | 8.009 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.24769a` |  |
-| lattice unspecified axis; _printed: lattice a_ | 4.624 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.50b67d` |  |
-| lattice unspecified axis; _printed: lattice b_ | 7.099 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.130814` |  |
-| lattice unspecified axis; _printed: lattice a_ | 15.282 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.dc4669` |  |
-| lattice unspecified axis; _printed: lattice c_ | 4.657 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.ffa098` |  |
-| lattice unspecified axis; _printed: lattice c_ | 4.56 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.46f277` |  |
-| lattice unspecified axis; _printed: lattice a_ | 15.108 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.ee4e06` |  |
-| lattice unspecified axis; _printed: lattice b_ | 7.026 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.fe12e2` |  |
-| lattice unspecified axis; _printed: lattice a (printed range '4.395−4.52')_ | 4.395 Å | 0 | τ4—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 24; `ORC-4SK7E3EVUG.00c7ff` |  |
-| lattice unspecified axis; _printed: lattice c (printed range '4.50−4.29')_ | 4.5 Å | 0 | τ4—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 24; `ORC-4SK7E3EVUG.2c12f6` |  |
-| lattice unspecified axis; _printed: lattice b (printed range '1.785−1.780')_ | 1.785 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 32; `ORC-5IG3HZRHD4.bb7738` |  |
-| lattice unspecified axis; _printed: lattice a_ | 4.5 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 32; `ORC-5IG3HZRHD4.e85ca3` |  |
-| lattice unspecified axis; _printed: lattice c (printed range '4.45-4.44')_ | 4.45 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 32; `ORC-5IG3HZRHD4.f3bdef` |  |
-| lattice unspecified axis; _printed: lattice c_ | 10.47 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.52de44` |  |
-| lattice unspecified axis; _printed: lattice a_ | 4.453 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.58ec97` |  |
-| lattice unspecified axis; _printed: lattice c_ | 10.661 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.632826` |  |
-| lattice unspecified axis; _printed: lattice a_ | 4.526 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.687999` |  |
-| lattice unspecified axis; _printed: lattice a_ | 12.21 Å | 0 | τ7—CeCu9Sn4 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 27; `ORC-PZJVMVPIBA.0f3c80` |  |
-| lattice unspecified axis; _printed: lattice b_ | 7.402 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.0a4840` |  |
-| lattice unspecified axis; _printed: lattice a_ | 10.817 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.63d659` |  |
-| lattice unspecified axis; _printed: lattice c_ | 5.196 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.9649a7` |  |
-| lattice unspecified axis; _printed: lattice c_ | 5.066 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.397b82` |  |
-| lattice unspecified axis; _printed: lattice a_ | 10.669 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.6fd04b` |  |
-| lattice unspecified axis; _printed: lattice b_ | 16.7341 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.eccb34` |  |
-| lattice unspecified axis; _printed: lattice b_ | 5.064 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.4505ee` |  |
-| lattice unspecified axis; _printed: lattice c_ | 10.597 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.ab0c34` |  |
-| lattice unspecified axis; _printed: lattice a_ | 8.323 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.da8b4c` |  |
-| lattice unspecified axis; _printed: lattice a_ | 8.438 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.2ce626` |  |
-| lattice unspecified axis; _printed: lattice b_ | 5.133 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.c3ba4c` |  |
-| lattice unspecified axis; _printed: lattice c_ | 10.729 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.f99add` |  |
+| Lattice a; _printed: a_ | 9.486 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.c11faa` |  |
+| Lattice a; _printed: a_ | 9.661 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.50ea19` |  |
+| Lattice a; _printed: a_ | 4.588 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.d0c6cb` |  |
+| Lattice a; _printed: a_ | 4.624 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.20b6a9` |  |
+| Lattice a; _printed: a_ | 4.588 Å | 0 | τ2—CeCuSn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.eb652c` |  |
+| Lattice a; _printed: a_ | 4.624 Å | 0 | τ2—CeCuSn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.6bbd4a` |  |
+| Lattice a; _printed: a_ | 15.282 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.50f497` |  |
+| Lattice a; _printed: a_ | 15.108 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.813949` |  |
+| Lattice a; _printed: a_ | 4.5 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 24; `ORC-4SK7E3EVUG.9bd048` |  |
+| Lattice a; _printed: a_ | 4.453 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.9ed374` |  |
+| Lattice a; _printed: a_ | 4.526 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.5615ca` |  |
+| Lattice a; _printed: a_ | 12.21 Å | 0 | τ7—CeCu9Sn4 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 27; `ORC-PZJVMVPIBA.cfac80` |  |
+| Lattice a; _printed: a_ | 10.817 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.f81e2e` |  |
+| Lattice a; _printed: a_ | 10.669 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.b7c4d6` |  |
+| Lattice a; _printed: a_ | 8.323 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.ed7dbb` |  |
+| Lattice a; _printed: a_ | 8.438 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.8acc0f` |  |
+| Lattice b; _printed: b_ | 9.661 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.5ee41c` |  |
+| Lattice b; _printed: b_ | 4.624 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.174363` |  |
+| Lattice b; _printed: b_ | 7.099 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.9295c6` |  |
+| Lattice b; _printed: b_ | 7.026 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.5455c0` |  |
+| Lattice b; _printed: b_ | 4.526 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.1e19a9` |  |
+| Lattice b; _printed: b_ | 7.402 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.0f6a31` |  |
+| Lattice b; _printed: b_ | 16.7341 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.e10576` |  |
+| Lattice b; _printed: b_ | 5.064 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.a9ce59` |  |
+| Lattice b; _printed: b_ | 5.133 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.18a070` |  |
+| Lattice c; _printed: c_ | 6.712 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.a50ecd` |  |
+| Lattice c; _printed: c_ | 6.883 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.b3fc46` |  |
+| Lattice c; _printed: c_ | 7.919 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.205582` |  |
+| Lattice c; _printed: c_ | 8.009 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.528cd4` |  |
+| Lattice c; _printed: c_ | 7.919 Å | 0 | τ2—CeCuSn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.69289b` |  |
+| Lattice c; _printed: c_ | 8.009 Å | 0 | τ2—CeCuSn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.317018` |  |
+| Lattice c; _printed: c_ | 4.657 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.e9cbc0` |  |
+| Lattice c; _printed: c_ | 4.56 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.866604` |  |
+| Lattice c; _printed: c_ | 10.47 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.43c7e1` |  |
+| Lattice c; _printed: c_ | 10.661 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.05f9e3` |  |
+| Lattice c; _printed: c_ | 5.196 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.4acc2a` |  |
+| Lattice c; _printed: c_ | 5.066 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.d40f1f` |  |
+| Lattice c; _printed: c_ | 10.597 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.7d783a` |  |
+| Lattice c; _printed: c_ | 10.729 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.ad8545` |  |
+| lattice unspecified axis; _printed: lattice c_ | 6.712 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.be6773` |  |
+| lattice unspecified axis; _printed: lattice a_ | 9.486 Å | 0 | τ1—Ce5CuSn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 17; `ORC-MKT2OKO6YO.c724cc` |  |
+| lattice unspecified axis; _printed: lattice a_ | 9.661 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.07c111` |  |
+| lattice unspecified axis; _printed: lattice c_ | 6.883 Å | 0 | τ1—Ce5CuSn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 18; `ORC-ZFGQFTGQ65.9fc405` |  |
+| lattice unspecified axis; _printed: lattice c_ | 7.919 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.d5b79b` |  |
+| lattice unspecified axis; _printed: lattice a_ | 4.588 Å | 0 | τ2—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 19; `ORC-HDYMZJT4WY.d8e0b4` |  |
+| lattice unspecified axis; _printed: lattice c_ | 8.009 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.a9aacf` |  |
+| lattice unspecified axis; _printed: lattice a_ | 4.624 Å | 0 | τ2—CeCuSn | DFT | [1] Li 2013 | Table 1, p. 3, row 20; `ORC-MJ6TG6F4JK.c65cf3` |  |
+| lattice unspecified axis; _printed: lattice b_ | 7.099 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.476e0c` |  |
+| lattice unspecified axis; _printed: lattice c_ | 4.657 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.53a305` |  |
+| lattice unspecified axis; _printed: lattice a_ | 15.282 Å | 0 | τ3—Ce3Cu4Sn4 | DFT | [1] Li 2013 | Table 1, p. 3, row 22; `ORC-CUVKW4XJM2.95586f` |  |
+| lattice unspecified axis; _printed: lattice a_ | 15.108 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.53bd06` |  |
+| lattice unspecified axis; _printed: lattice b_ | 7.026 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.8f96e8` |  |
+| lattice unspecified axis; _printed: lattice c_ | 4.56 Å | 0 | τ3—Ce3Cu4Sn4 | model | [1] Li 2013; _cites Marazza 1996_ [doi](https://doi.org/10.1016/0966-9795%2895%2900026-7) | Table 1, p. 3, row 21; `ORC-WHN4U3HZ6C.ba35e3` |  |
+| lattice unspecified axis; _printed: lattice a (printed range '4.395−4.52')_ | 4.395 Å | 0 | τ4—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 24; `ORC-4SK7E3EVUG.805eaa` |  |
+| lattice unspecified axis; _printed: lattice c (printed range '4.50−4.29')_ | 4.5 Å | 0 | τ4—CeCuSn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 24; `ORC-4SK7E3EVUG.d3c557` |  |
+| lattice unspecified axis; _printed: lattice a_ | 4.5 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 32; `ORC-5IG3HZRHD4.1f723c` |  |
+| lattice unspecified axis; _printed: lattice c (printed range '4.45-4.44')_ | 4.45 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 32; `ORC-5IG3HZRHD4.7ade60` |  |
+| lattice unspecified axis; _printed: lattice b (printed range '1.785−1.780')_ | 1.785 Å | 0 | τ5—CeCu1−xSn2−y | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 32; `ORC-5IG3HZRHD4.abb575` |  |
+| lattice unspecified axis; _printed: lattice a_ | 4.453 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.2a031e` |  |
+| lattice unspecified axis; _printed: lattice c_ | 10.47 Å | 0 | τ6—CeCu2Sn2 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 25; `ORC-GXQME7U4F2.2f5451` |  |
+| lattice unspecified axis; _printed: lattice a_ | 4.526 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.1122cf` |  |
+| lattice unspecified axis; _printed: lattice c_ | 10.661 Å | 0 | τ6—CeCu2Sn2 | DFT | [1] Li 2013 | Table 1, p. 3, row 26; `ORC-NL4Q2TZ4E6.9c24e8` |  |
+| lattice unspecified axis; _printed: lattice a_ | 12.21 Å | 0 | τ7—CeCu9Sn4 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 27; `ORC-PZJVMVPIBA.dc79af` |  |
+| lattice unspecified axis; _printed: lattice b_ | 7.402 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.956197` |  |
+| lattice unspecified axis; _printed: lattice a_ | 10.817 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.a2549e` |  |
+| lattice unspecified axis; _printed: lattice c_ | 5.196 Å | 0 | τ8—Ce2Cu9Sn3 | DFT | [1] Li 2013 | Table 1, p. 3, row 29; `ORC-7BUOUM2Y32.b7a028` |  |
+| lattice unspecified axis; _printed: lattice a_ | 10.669 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.519cde` |  |
+| lattice unspecified axis; _printed: lattice c_ | 5.066 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.8d4070` |  |
+| lattice unspecified axis; _printed: lattice b_ | 16.7341 Å | 0 | τ8—Ce2Cu9Sn3 | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 28; `ORC-YLO35BFUD5.b80a6e` |  |
+| lattice unspecified axis; _printed: lattice c_ | 10.597 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.877b53` |  |
+| lattice unspecified axis; _printed: lattice a_ | 8.323 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.8c2419` |  |
+| lattice unspecified axis; _printed: lattice b_ | 5.064 Å | 0 | τ9—CeCu5Sn | model | [1] Li 2013; _cites Riani 1998_ [doi](https://doi.org/10.1361/105497198770342256) | Table 1, p. 3, row 30; `ORC-E366XQNTDF.90a716` |  |
+| lattice unspecified axis; _printed: lattice a_ | 8.438 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.4f32f0` |  |
+| lattice unspecified axis; _printed: lattice b_ | 5.133 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.aa6a63` |  |
+| lattice unspecified axis; _printed: lattice c_ | 10.729 Å | 0 | τ9—CeCu5Sn | DFT | [1] Li 2013 | Table 1, p. 3, row 31; `ORC-OIAVZOPVL6.abfebd` |  |
 
 ## Sources
 
@@ -207,8 +207,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -218,22 +218,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

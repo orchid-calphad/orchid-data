@@ -41,14 +41,14 @@ _tdb: _tdb:CaSn-05Car.tdb:DIAMOND_A4, tdb:CaSn-06Ohn.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): DIAMOND_A4, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): DIAMOND_A4, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 45: PHASE DIAMOND_A4 % 1 1 !
 46: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): DIAMOND_A4, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): DIAMOND_A4, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 49: PHASE DIAMOND_A4 % 1 1 !
@@ -76,14 +76,14 @@ _tdb: _tdb:CaSn-05Car.tdb:BCT_A5, tdb:CaSn-06Ohn.tdb:BCT_A5
 
 ### TDB models of BCT_A5 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): BCT_A5, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): BCT_A5, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 50: PHASE BCT_A5 % 1 1 !
 51: CONST BCT_A5 : CA SN% : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): BCT_A5, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): BCT_A5, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 54: PHASE BCT_A5 % 1 1 !
@@ -111,14 +111,14 @@ _tdb: _tdb:CaSn-05Car.tdb:BCC_A2, tdb:CaSn-06Ohn.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): BCC_A2, type code %B, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): BCC_A2, type code %B, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : CA% SN : VA : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): BCC_A2, type code %B, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): BCC_A2, type code %B, sha256 `e68b6471da20d657…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
@@ -151,14 +151,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CA2SN_C37, tdb:CaSn-06Ohn.tdb:CA2SN_C37
 
 ### TDB models of CA2SN_C37 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CA2SN_C37, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CA2SN_C37, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 55: PHASE CA2SN_C37 % 2 2 1 !
 56: CONST CA2SN_C37 : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CA2SN_C37, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CA2SN_C37, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 59: PHASE CA2SN_C37 % 2 2 1 !
@@ -190,14 +190,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CA31SN20, tdb:CaSn-06Ohn.tdb:CA31SN20
 
 ### TDB models of CA31SN20 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CA31SN20, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CA31SN20, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 70: PHASE CA31SN20 % 2 31 20 !
 71: CONST CA31SN20 : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CA31SN20, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CA31SN20, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 74: PHASE CA31SN20 % 2 31 20 !
@@ -231,14 +231,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CA36SN23, tdb:CaSn-06Ohn.tdb:CA36SN23
 
 ### TDB models of CA36SN23 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CA36SN23, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CA36SN23, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 65: PHASE CA36SN23 % 2 36 23 !
 66: CONST CA36SN23 : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CA36SN23, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CA36SN23, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 69: PHASE CA36SN23 % 2 36 23 !
@@ -270,14 +270,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CA5SN3_D8L, tdb:CaSn-06Ohn.tdb:CA5SN3_D8L
 
 ### TDB models of CA5SN3_D8L (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CA5SN3_D8L, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CA5SN3_D8L, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 60: PHASE CA5SN3_D8L % 2 5 3 !
 61: CONST CA5SN3_D8L : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CA5SN3_D8L, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CA5SN3_D8L, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 64: PHASE CA5SN3_D8L % 2 5 3 !
@@ -309,14 +309,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CA7SN6, tdb:CaSn-06Ohn.tdb:CA7SN6
 
 ### TDB models of CA7SN6 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CA7SN6, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CA7SN6, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 75: PHASE CA7SN6 % 2 7 6 !
 76: CONST CA7SN6 : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CA7SN6, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CA7SN6, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 79: PHASE CA7SN6 % 2 7 6 !
@@ -351,14 +351,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CASN_B33, tdb:CaSn-06Ohn.tdb:CASN_B33
 
 ### TDB models of CASN_B33 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CASN_B33, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CASN_B33, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 80: PHASE CASN_B33 % 2 1 1 !
 81: CONST CASN_B33 : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CASN_B33, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CASN_B33, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 84: PHASE CASN_B33 % 2 1 1 !
@@ -391,14 +391,14 @@ _tdb: _tdb:CaSn-05Car.tdb:CASN3_L12, tdb:CaSn-06Ohn.tdb:CASN3_L12
 
 ### TDB models of CASN3_L12 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): CASN3_L12, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): CASN3_L12, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 85: PHASE CASN3_L12 % 2 1 3 !
 86: CONST CASN3_L12 : CA : SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): CASN3_L12, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): CASN3_L12, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 89: PHASE CASN3_L12 % 2 1 3 !
@@ -426,14 +426,14 @@ _tdb: _tdb:CaSn-05Car.tdb:FCC_A1, tdb:CaSn-06Ohn.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): FCC_A1, type code %A, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): FCC_A1, type code %A, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : CA% SN : VA : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): FCC_A1, type code %A, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): FCC_A1, type code %A, sha256 `e68b6471da20d657…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
@@ -461,14 +461,14 @@ _tdb: _tdb:CaSn-05Car.tdb:HCP_A3, tdb:CaSn-06Ohn.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): HCP_A3, type code %A, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): HCP_A3, type code %A, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : CA SN : VA : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): HCP_A3, type code %A, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): HCP_A3, type code %A, sha256 `e68b6471da20d657…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
@@ -497,14 +497,14 @@ _tdb: _tdb:CaSn-05Car.tdb:LIQUID, tdb:CaSn-06Ohn.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[CaSn-05Car.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-05Car.tdb): LIQUID, type code %, sha256 `b3f8ddc2d6b985ad…`
+[CaSn-05Car.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-05Car.tdb): LIQUID, type code %, sha256 `b3f8ddc2d6b985ad…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : CA CA2SN SN : !
 ~~~~
 
-[CaSn-06Ohn.tdb](https://orchid-project.org/data/databases/sgte-binary/CaSn-06Ohn.tdb): LIQUID, type code %, sha256 `e68b6471da20d657…`
+[CaSn-06Ohn.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaSn-06Ohn.tdb): LIQUID, type code %, sha256 `e68b6471da20d657…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
@@ -520,8 +520,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -531,22 +531,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -87,39 +87,39 @@ Table: Activity / EMF / Gibbs energy, Mo–Pd system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG_ | -5631 J/mol | 1200 | fcc; _alloy: Mo 0.1, Pd 0.9_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 12; `ORC-3K5B2BCPOC` |  |
-| Gibbs energy; _printed: ΔG_ | -8981 J/mol | 1200 | fcc; _alloy: Mo 0.3, Pd 0.7_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 23; `ORC-5WK3J2VAYE` |  |
-| Gibbs energy; _printed: ΔG_ | -7764 J/mol | 1200 | fcc; _alloy: Mo 0.15, Pd 0.85_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 14; `ORC-5YE52JDZ6X` |  |
-| Gibbs energy; _printed: ΔG_ | -1954 J/mol | 1200 | fcc; _alloy: Mo 0.025, Pd 0.975_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 3; `ORC-6HKIZCI6FO` |  |
-| Gibbs energy; _printed: ΔG_ | -10400 J/mol | 1200 | fcc; _alloy: Mo 0.25, Pd 0.75_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 19; `ORC-AWZ26Y64NF` |  |
-| Gibbs energy; _printed: ΔG_ | -6142 J/mol | 1200 | fcc; _alloy: Mo 0.1, Pd 0.9_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 11; `ORC-BILUWVVXWD` |  |
-| Gibbs energy; _printed: ΔG_ | -8253 J/mol | 1200 | fcc; _alloy: Mo 0.25, Pd 0.75_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 21; `ORC-CRBRICYILQ` |  |
-| Gibbs energy; _printed: ΔG_ | -7934 J/mol | 1200 | fcc; _alloy: Mo 0.2, Pd 0.8_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 18; `ORC-DGMACXB5LJ` |  |
-| Gibbs energy; _printed: ΔG_ | -3436 J/mol | 1200 | fcc; _alloy: Mo 0.05, Pd 0.95_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 6; `ORC-HD4RLFZED5` |  |
-| Gibbs energy; _printed: ΔG_ | -8113 J/mol | 1200 | fcc; _alloy: Mo 0.3, Pd 0.7_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 24; `ORC-HMM5CFEXNL` |  |
-| Gibbs energy; _printed: ΔG_ | -7200 J/mol | 1200 | fcc; _alloy: Mo 0.1, Pd 0.9_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 10; `ORC-I3WNJL3RAS` |  |
-| Gibbs energy; _printed: ΔG_ | -7089 J/mol | 1200 | fcc; _alloy: Mo 0.15, Pd 0.85_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 15; `ORC-I5SHW7LR7S` |  |
-| Gibbs energy; _printed: ΔG_ | -8719 J/mol | 1200 | fcc; _alloy: Mo 0.2, Pd 0.8_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 17; `ORC-LHKMANWIJT` |  |
-| Gibbs energy; _printed: ΔG_ | -10600 J/mol | 1200 | fcc; _alloy: Mo 0.3, Pd 0.7_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 22; `ORC-OXT5TH457I` |  |
-| Gibbs energy; _printed: ΔG_ | -9800 J/mol | 1200 | fcc; _alloy: Mo 0.2, Pd 0.8_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 16; `ORC-PAK3N7U4CX` |  |
-| Gibbs energy; _printed: ΔG_ | -5042 J/mol | 1200 | fcc; _alloy: Mo 0.075, Pd 0.925_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 8; `ORC-PNMHYEKHSC` |  |
-| Gibbs energy; _printed: ΔG_ | -2107 J/mol | 1200 | fcc; _alloy: Mo 0.025, Pd 0.975_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 2; `ORC-UJE2DSD6UA` |  |
-| Gibbs energy; _printed: ΔG_ | -6300 J/mol | 1200 | fcc; _alloy: Mo 0.075, Pd 0.925_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 7; `ORC-UOC72FMFSL` |  |
-| Gibbs energy; _printed: ΔG_ | -8800 J/mol | 1200 | fcc; _alloy: Mo 0.15, Pd 0.85_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 13; `ORC-UUKH66PWDV` |  |
-| Gibbs energy; _printed: ΔG_ | -3000 J/mol | 1200 | fcc; _alloy: Mo 0.025, Pd 0.975_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 1; `ORC-UW235PNO6H` |  |
-| Gibbs energy; _printed: ΔG_ | -3714 J/mol | 1200 | fcc; _alloy: Mo 0.05, Pd 0.95_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 5; `ORC-XOETU5KJTS` |  |
-| Gibbs energy; _printed: ΔG_ | -4634 J/mol | 1200 | fcc; _alloy: Mo 0.075, Pd 0.925_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 9; `ORC-YPPYYYCQV6` |  |
-| Gibbs energy; _printed: ΔG_ | -9100 J/mol | 1200 | fcc; _alloy: Mo 0.25, Pd 0.75_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 20; `ORC-ZEFMOZ2AVF` |  |
-| Gibbs energy; _printed: ΔG_ | -5000 J/mol | 1200 | fcc; _alloy: Mo 0.05, Pd 0.95_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 4; `ORC-ZJKIYVK5VJ` |  |
-| Gibbs energy; _printed: ΔG_ | -7648 J/mol | 1273 | fcc; _alloy: Mo 0.13, Pd 0.87_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 26; `ORC-4TUHWTFHOX` |  |
-| Gibbs energy; _printed: ΔG_ | -9551 J/mol | 1273 | fcc; _alloy: Mo 0.215, Pd 0.785_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 29; `ORC-7BWV4JGVZE` |  |
-| Gibbs energy; _printed: ΔG_ | -7055 J/mol | 1273 | fcc; _alloy: Mo 0.13, Pd 0.87_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 27; `ORC-EAV235OISM` |  |
-| Gibbs energy; _printed: ΔG_ | -9623 J/mol | 1273 | fcc; _alloy: Mo 0.215, Pd 0.785_ | experimental | [1] Ghosh 2000; _cites Yamawaki 1980_ | Table 3, p. 7, row 28; `ORC-H3UPDC6IB7` |  |
-| Gibbs energy; _printed: ΔG_ | -7950 J/mol | 1273 | fcc; _alloy: Mo 0.33, Pd 0.67_ | experimental | [1] Ghosh 2000; _cites Yamawaki 1980_ | Table 3, p. 7, row 31; `ORC-ID77BSX4HC` |  |
-| Gibbs energy; _printed: ΔG_ | -9581 J/mol | 1273 | fcc; _alloy: Mo 0.33, Pd 0.67_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 32; `ORC-LWWQBFOQXH` |  |
-| Gibbs energy; _printed: ΔG_ | -7531 J/mol | 1273 | fcc; _alloy: Mo 0.13, Pd 0.87_ | experimental | [1] Ghosh 2000; _cites Yamawaki 1980_ | Table 3, p. 7, row 25; `ORC-NFH52GQKLT` |  |
-| Gibbs energy; _printed: ΔG_ | -8749 J/mol | 1273 | fcc; _alloy: Mo 0.215, Pd 0.785_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 30; `ORC-TLQFDROSKQ` |  |
-| Gibbs energy; _printed: ΔG_ | -8677 J/mol | 1273 | fcc; _alloy: Mo 0.33, Pd 0.67_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 33; `ORC-ZJNVIZRMLP` |  |
+| Gibbs energy; _printed: ΔG_ | -5631 J/mol | 1200 | fcc; _alloy: Mo 0.1, Pd 0.9_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 12; `ORC-3K5B2BCPOC.a71549` |  |
+| Gibbs energy; _printed: ΔG_ | -8981 J/mol | 1200 | fcc; _alloy: Mo 0.3, Pd 0.7_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 23; `ORC-5WK3J2VAYE.b59771` |  |
+| Gibbs energy; _printed: ΔG_ | -7764 J/mol | 1200 | fcc; _alloy: Mo 0.15, Pd 0.85_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 14; `ORC-5YE52JDZ6X.67f77e` |  |
+| Gibbs energy; _printed: ΔG_ | -1954 J/mol | 1200 | fcc; _alloy: Mo 0.025, Pd 0.975_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 3; `ORC-6HKIZCI6FO.d739f2` |  |
+| Gibbs energy; _printed: ΔG_ | -10400 J/mol | 1200 | fcc; _alloy: Mo 0.25, Pd 0.75_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 19; `ORC-AWZ26Y64NF.dcfc72` |  |
+| Gibbs energy; _printed: ΔG_ | -6142 J/mol | 1200 | fcc; _alloy: Mo 0.1, Pd 0.9_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 11; `ORC-BILUWVVXWD.333044` |  |
+| Gibbs energy; _printed: ΔG_ | -8253 J/mol | 1200 | fcc; _alloy: Mo 0.25, Pd 0.75_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 21; `ORC-CRBRICYILQ.245860` |  |
+| Gibbs energy; _printed: ΔG_ | -7934 J/mol | 1200 | fcc; _alloy: Mo 0.2, Pd 0.8_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 18; `ORC-DGMACXB5LJ.eddace` |  |
+| Gibbs energy; _printed: ΔG_ | -3436 J/mol | 1200 | fcc; _alloy: Mo 0.05, Pd 0.95_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 6; `ORC-HD4RLFZED5.dffd52` |  |
+| Gibbs energy; _printed: ΔG_ | -8113 J/mol | 1200 | fcc; _alloy: Mo 0.3, Pd 0.7_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 24; `ORC-HMM5CFEXNL.302ba8` |  |
+| Gibbs energy; _printed: ΔG_ | -7200 J/mol | 1200 | fcc; _alloy: Mo 0.1, Pd 0.9_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 10; `ORC-I3WNJL3RAS.2ee50a` |  |
+| Gibbs energy; _printed: ΔG_ | -7089 J/mol | 1200 | fcc; _alloy: Mo 0.15, Pd 0.85_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 15; `ORC-I5SHW7LR7S.65ddc7` |  |
+| Gibbs energy; _printed: ΔG_ | -8719 J/mol | 1200 | fcc; _alloy: Mo 0.2, Pd 0.8_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 17; `ORC-LHKMANWIJT.7e9e65` |  |
+| Gibbs energy; _printed: ΔG_ | -10600 J/mol | 1200 | fcc; _alloy: Mo 0.3, Pd 0.7_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 22; `ORC-OXT5TH457I.5ed2af` |  |
+| Gibbs energy; _printed: ΔG_ | -9800 J/mol | 1200 | fcc; _alloy: Mo 0.2, Pd 0.8_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 16; `ORC-PAK3N7U4CX.fa977e` |  |
+| Gibbs energy; _printed: ΔG_ | -5042 J/mol | 1200 | fcc; _alloy: Mo 0.075, Pd 0.925_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 8; `ORC-PNMHYEKHSC.f436c4` |  |
+| Gibbs energy; _printed: ΔG_ | -2107 J/mol | 1200 | fcc; _alloy: Mo 0.025, Pd 0.975_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 2; `ORC-UJE2DSD6UA.ab11b7` |  |
+| Gibbs energy; _printed: ΔG_ | -6300 J/mol | 1200 | fcc; _alloy: Mo 0.075, Pd 0.925_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 7; `ORC-UOC72FMFSL.4a985a` |  |
+| Gibbs energy; _printed: ΔG_ | -8800 J/mol | 1200 | fcc; _alloy: Mo 0.15, Pd 0.85_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 13; `ORC-UUKH66PWDV.f99d04` |  |
+| Gibbs energy; _printed: ΔG_ | -3000 J/mol | 1200 | fcc; _alloy: Mo 0.025, Pd 0.975_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 1; `ORC-UW235PNO6H.5e6a47` |  |
+| Gibbs energy; _printed: ΔG_ | -3714 J/mol | 1200 | fcc; _alloy: Mo 0.05, Pd 0.95_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 5; `ORC-XOETU5KJTS.3e1434` |  |
+| Gibbs energy; _printed: ΔG_ | -4634 J/mol | 1200 | fcc; _alloy: Mo 0.075, Pd 0.925_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 9; `ORC-YPPYYYCQV6.4bbf95` |  |
+| Gibbs energy; _printed: ΔG_ | -9100 J/mol | 1200 | fcc; _alloy: Mo 0.25, Pd 0.75_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 20; `ORC-ZEFMOZ2AVF.5c4b67` |  |
+| Gibbs energy; _printed: ΔG_ | -5000 J/mol | 1200 | fcc; _alloy: Mo 0.05, Pd 0.95_ | experimental | [1] Ghosh 2000; _cites Kleykamp 1989_ [doi](https://doi.org/10.1016/0022-3115%2889%2990424-8) | Table 3, p. 7, row 4; `ORC-ZJKIYVK5VJ.babd29` |  |
+| Gibbs energy; _printed: ΔG_ | -7648 J/mol | 1273 | fcc; _alloy: Mo 0.13, Pd 0.87_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 26; `ORC-4TUHWTFHOX.a333d2` |  |
+| Gibbs energy; _printed: ΔG_ | -9551 J/mol | 1273 | fcc; _alloy: Mo 0.215, Pd 0.785_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 29; `ORC-7BWV4JGVZE.f07dd5` |  |
+| Gibbs energy; _printed: ΔG_ | -7055 J/mol | 1273 | fcc; _alloy: Mo 0.13, Pd 0.87_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 27; `ORC-EAV235OISM.95431c` |  |
+| Gibbs energy; _printed: ΔG_ | -9623 J/mol | 1273 | fcc; _alloy: Mo 0.215, Pd 0.785_ | experimental | [1] Ghosh 2000; _cites Yamawaki 1980_ | Table 3, p. 7, row 28; `ORC-H3UPDC6IB7.459dd4` |  |
+| Gibbs energy; _printed: ΔG_ | -7950 J/mol | 1273 | fcc; _alloy: Mo 0.33, Pd 0.67_ | experimental | [1] Ghosh 2000; _cites Yamawaki 1980_ | Table 3, p. 7, row 31; `ORC-ID77BSX4HC.d0d40e` |  |
+| Gibbs energy; _printed: ΔG_ | -9581 J/mol | 1273 | fcc; _alloy: Mo 0.33, Pd 0.67_ | experimental | [1] Ghosh 2000; _cites Gurler 1993_ | Table 3, p. 7, row 32; `ORC-LWWQBFOQXH.415b9d` |  |
+| Gibbs energy; _printed: ΔG_ | -7531 J/mol | 1273 | fcc; _alloy: Mo 0.13, Pd 0.87_ | experimental | [1] Ghosh 2000; _cites Yamawaki 1980_ | Table 3, p. 7, row 25; `ORC-NFH52GQKLT.2a2a59` |  |
+| Gibbs energy; _printed: ΔG_ | -8749 J/mol | 1273 | fcc; _alloy: Mo 0.215, Pd 0.785_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 30; `ORC-TLQFDROSKQ.dc7f7b` |  |
+| Gibbs energy; _printed: ΔG_ | -8677 J/mol | 1273 | fcc; _alloy: Mo 0.33, Pd 0.67_ | model | [1] Ghosh 2000 | Table 3, p. 7, row 33; `ORC-ZJNVIZRMLP.394ea2` |  |
 
 ## Sources
 
@@ -129,10 +129,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -142,42 +142,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

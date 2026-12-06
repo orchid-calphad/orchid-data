@@ -71,18 +71,18 @@ Table: Enthalpies of formation, B–Zr system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| ZrB(FeB-type) |  | -79.3 unknown |  | model |  |  | [4] Tokunaga 2008; _cites Rogl 1988_ [doi](https://doi.org/10.1016/0364-5916%2888%2990021-1) | Table 2, p. 5, row 4; `ORC-P2FQDJPH36` |  |
-| ZrB(FeB-type) |  | -72.6 unknown |  | model |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 3; `ORC-3DTVJ5FZEQ` |  |
-| ZrB(FeB-type) |  | -67.1 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 2; `ORC-Y5UAPVIRWF` |  |
-| ZrB(NaCl-type) |  | -39.6 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 1; `ORC-DEBUJA77QP` |  |
-| ZrB12 |  | -24.1 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 10; `ORC-ZTB43ZGUFK` |  |
-| ZrB12 |  | -22.5 unknown |  | model |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 11; `ORC-K3OWYJ7RPL` |  |
+| ZrB(FeB-type) |  | -79.3 unknown |  | model |  |  | [4] Tokunaga 2008; _cites Rogl 1988_ [doi](https://doi.org/10.1016/0364-5916%2888%2990021-1) | Table 2, p. 5, row 4; `ORC-P2FQDJPH36.07d221` |  |
+| ZrB(FeB-type) |  | -72.6 unknown |  | model |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 3; `ORC-3DTVJ5FZEQ.57f693` |  |
+| ZrB(FeB-type) |  | -67.1 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 2; `ORC-Y5UAPVIRWF.057eb0` |  |
+| ZrB(NaCl-type) |  | -39.6 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 1; `ORC-DEBUJA77QP.669443` |  |
+| ZrB12 |  | -24.1 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 10; `ORC-ZTB43ZGUFK.cfbf67` |  |
+| ZrB12 |  | -22.5 unknown |  | model |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 11; `ORC-K3OWYJ7RPL.e55780` |  |
 | ZrB2 |  | -108.9 unknown ± 2.1 | 298.15 | experimental |  |  | [4] Tokunaga 2008; _cites Johnson 1967_ [doi](https://doi.org/10.1021/je60032a044) | Table 2, p. 5, row 8; `ORC-R52FC6BRDW` |  |
 | ZrB2 |  | -107.7 unknown ± 1.7 | 298.15 | experimental |  |  | [4] Tokunaga 2008; _cites Huber 1964_ [doi](https://doi.org/10.1021/j100792a052) | Table 2, p. 5, row 7; `ORC-BMYSVI23Y7` |  |
-| ZrB2 |  | -107.368 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Pan 2019 | p. 8; `ORC-NM7F4TBT3C` | “The calculated enthalpy of formation of solid phases at 298 K is shown in Fig. 4 and the enthalpy of formation for ZrB2 was optimized to be - 107,368 J/mol, in accordance with the experimental values.\[19,20\]” |
-| ZrB2 |  | -100.6 unknown |  | model |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 6; `ORC-422UP665PU` |  |
-| ZrB2 |  | -100.3 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 5; `ORC-O4FGAPFJR3` |  |
-| ZrB2 |  | -93 unknown | 298.15 | experimental |  |  | [4] Tokunaga 2008; _cites Kirpichev 1979_ | Table 2, p. 5, row 9; `ORC-OJNP5U5XDT` |  |
+| ZrB2 |  | -107.368 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Pan 2019 | p. 8; `ORC-NM7F4TBT3C.82ceea` | “The calculated enthalpy of formation of solid phases at 298 K is shown in Fig. 4 and the enthalpy of formation for ZrB2 was optimized to be - 107,368 J/mol, in accordance with the experimental values.\[19,20\]” |
+| ZrB2 |  | -100.6 unknown |  | model |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 6; `ORC-422UP665PU.a3689c` |  |
+| ZrB2 |  | -100.3 unknown | 0 | DFT |  |  | [4] Tokunaga 2008 | Table 2, p. 5, row 5; `ORC-O4FGAPFJR3.04e5ed` |  |
+| ZrB2 |  | -93 unknown | 298.15 | experimental |  |  | [4] Tokunaga 2008; _cites Kirpichev 1979_ | Table 2, p. 5, row 9; `ORC-OJNP5U5XDT.906ced` |  |
 
 ## Other properties
 
@@ -107,9 +107,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -119,32 +119,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

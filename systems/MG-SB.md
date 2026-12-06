@@ -90,20 +90,20 @@ Table: Enthalpies of formation, Mg–Sb system (16)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -64 kJ/mol-atom ± 8 | 800 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Hultgren 1973_ | Table 1I, p. 4, row 8; `ORC-T7HTVUGFAK.701a22` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -60 kJ/mol-atom | 298.15 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table 1I, p. 4, row 2; `ORC-I5AHK7ATFQ.044853` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -60 kJ/mol-atom | 298.15 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table 1I, p. 4, row 2; `ORC-I5AHK7ATFQ.e1ac7c` |  |
 | Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -59.8 kJ/mol-atom ± 0.6 | 900 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Rao 1971_ | Table 1I, p. 4, row 10; `ORC-OH45YAVE2N.9feac7` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -57 kJ/mol-atom | 923 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Kubaschewski 1939_ | Table 1I, p. 4, row 12; `ORC-B6MRMXFRU4.88f72c` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -55.2 kJ/mol-atom | 298.15 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 1; `ORC-D4BOPSKDPA.88eb87` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -53.2 kJ/mol-atom | 773 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 5; `ORC-V6GXATDZD2.4ff1ca` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -53.2 kJ/mol-atom | 800 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 7; `ORC-WGUPYZ76WC.210064` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -52.6 kJ/mol-atom | 900 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 9; `ORC-TN5CSURPLF.6cc7e2` |  |
-| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -52.4 kJ/mol-atom | 923 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 11; `ORC-MQX3HO7MYO.7825da` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -57 kJ/mol-atom | 923 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Kubaschewski 1939_ | Table 1I, p. 4, row 12; `ORC-B6MRMXFRU4.b94f2d` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -55.2 kJ/mol-atom | 298.15 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 1; `ORC-D4BOPSKDPA.a91eff` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -53.2 kJ/mol-atom | 773 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 5; `ORC-V6GXATDZD2.b3ed81` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -53.2 kJ/mol-atom | 800 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 7; `ORC-WGUPYZ76WC.32a943` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -52.6 kJ/mol-atom | 900 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 9; `ORC-TN5CSURPLF.0f1eea` |  |
+| Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -52.4 kJ/mol-atom | 923 | model | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987 | Table 1I, p. 4, row 11; `ORC-MQX3HO7MYO.8fa5b0` |  |
 | Mg3Sb2 | [Mg3Sb2](https://data.orchid-project.org/compounds/Mg3Sb2.html) | -47 kJ/mol-atom ± 1.2 | 773 | experimental | -43.056 (mp-aaacqblj) | -36.528 (oqmd-116230) | [1] Jönsson 1987; _cites Eremenko 1964_ | Table 1I, p. 4, row 6; `ORC-LOEUZNK44H.0d74e1` |  |
-| α-Mg3Sb2 |  | -490 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Balakumar 2005 | Table 8, p. 9, row 6; `ORC-4VU7MLTQ6B.6995de` |  |
+| α-Mg3Sb2 |  | -490 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Balakumar 2005 | Table 8, p. 9, row 6; `ORC-4VU7MLTQ6B.ca837c` |  |
 | α-Mg3Sb2 |  | -320 kJ/mol (basis unstated) ± 40 | 800 | model |  |  | [2] Balakumar 2005; _cites Hultgren 1973_ | Table 8, p. 9, row 4; `ORC-P3PERMDXQV.6fe0c8` |  |
-| α-Mg3Sb2 |  | -300 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Balakumar 2005; _cites Barin 1977_ | Table 8, p. 9, row 5; `ORC-LGR5HFS5UH` |  |
+| α-Mg3Sb2 |  | -300 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Balakumar 2005; _cites Barin 1977_ | Table 8, p. 9, row 5; `ORC-LGR5HFS5UH.f76c67` |  |
 | α-Mg3Sb2 |  | -299 kJ/mol (basis unstated) ± 3 | 900 | experimental |  |  | [2] Balakumar 2005; _cites Rao 1971_ | Table 8, p. 9, row 1; `ORC-S73UBRDYOW.bf3b44` |  |
-| α-Mg3Sb2 |  | -285 kJ/mol (basis unstated) | 923 | experimental |  |  | [2] Balakumar 2005; _cites Kubaschewski 1939_ | Table 8, p. 9, row 3; `ORC-74VG6UDUNM` |  |
+| α-Mg3Sb2 |  | -285 kJ/mol (basis unstated) | 923 | experimental |  |  | [2] Balakumar 2005; _cites Kubaschewski 1939_ | Table 8, p. 9, row 3; `ORC-74VG6UDUNM.7257e1` |  |
 | α-Mg3Sb2 |  | -235 kJ/mol (basis unstated) ± 6 | 773 | experimental |  |  | [2] Balakumar 2005; _cites Eremenko 1964_ | Table 8, p. 9, row 2; `ORC-5K5LBJTMYL.bb5e36` |  |
 
 ## Other properties
@@ -122,7 +122,7 @@ Table: Formation, Mg–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -54 J/mol (basis unstated)/K | 298.15 | α-Mg3Sb2; _alloy: Sb 0.4_ | model | [2] Balakumar 2005 | Table 8, p. 9, row 6; `ORC-4VU7MLTQ6B.7c2b8d` |  |
+| Entropy of formation; _printed: ΔSf_ | -54 J/mol (basis unstated)/K | 298.15 | α-Mg3Sb2; _alloy: Sb 0.4_ | model | [2] Balakumar 2005 | Table 8, p. 9, row 6; `ORC-4VU7MLTQ6B.a4b93f` |  |
 | Entropy of formation; _printed: ΔSf_ | -15 J/mol (basis unstated)/K ± 10 | 773 | α-Mg3Sb2; _alloy: Sb 0.4_ | experimental | [2] Balakumar 2005; _cites Eremenko 1964_ | Table 8, p. 9, row 2; `ORC-5K5LBJTMYL.ec2e79` |  |
 | Entropy of formation; _printed: ΔSf_ | -91 J/mol (basis unstated)/K ± 52 | 800 | α-Mg3Sb2; _alloy: Sb 0.4_ | model | [2] Balakumar 2005; _cites Hultgren 1973_ | Table 8, p. 9, row 4; `ORC-P3PERMDXQV.78ff02` |  |
 | Entropy of formation; _printed: ΔSf_ | -59 J/mol (basis unstated)/K ± 5 | 900 | α-Mg3Sb2; _alloy: Sb 0.4_ | experimental | [2] Balakumar 2005; _cites Rao 1971_ | Table 8, p. 9, row 1; `ORC-S73UBRDYOW.d043af` |  |
@@ -133,10 +133,10 @@ Table: Heat capacity / entropy / enthalpy, Mg–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S^α\_298_ | 26.06 J/mol-atom/K | 298.15 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table 1I, p. 4, row 4; `ORC-7HDXOOQZGF.5bdf2a` |  |
-| Entropy; _printed: S°α 298_ | 29 J/mol-atom/K | 298.15 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987 | Table 1I, p. 4, row 3; `ORC-ZFEHOVLO3L.0f6ac9` |  |
-| Entropy; _printed: ΔS α→β 1203_ | 88.2 J/mol, K per formula unit | 1203 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987 | Table 1I, p. 4, row 15; `ORC-QYOZDZAJU5.6fef3e` |  |
-| Entropy; _printed: ΔS α→β 1203_ | 61.2 J/mol, K per formula unit | 1203 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table 1I, p. 4, row 16; `ORC-ZVPSOSNJRZ.86ed90` |  |
+| Entropy; _printed: S^α\_298_ | 26.06 J/mol-atom/K | 298.15 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table 1I, p. 4, row 4; `ORC-7HDXOOQZGF.b2d4f3` |  |
+| Entropy; _printed: S°α 298_ | 29 J/mol-atom/K | 298.15 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987 | Table 1I, p. 4, row 3; `ORC-ZFEHOVLO3L.32e9af` |  |
+| Entropy; _printed: ΔS α→β 1203_ | 88.2 J/mol, K per formula unit | 1203 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987 | Table 1I, p. 4, row 15; `ORC-QYOZDZAJU5.8b6853` |  |
+| Entropy; _printed: ΔS α→β 1203_ | 61.2 J/mol, K per formula unit | 1203 | Mg3Sb2; _alloy: Sb 0.4_ | model | [1] Jönsson 1987; _cites Barin 1977_ [doi](https://doi.org/10.1007/978-3-662-02293-1) | Table 1I, p. 4, row 16; `ORC-ZVPSOSNJRZ.5995d1` |  |
 
 ### Crystal structure (2)
 
@@ -156,10 +156,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -169,42 +169,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

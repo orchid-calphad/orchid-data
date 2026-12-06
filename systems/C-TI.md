@@ -56,38 +56,38 @@ Table: Enthalpies of formation, C–Ti system (32)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ti2C | [Ti2C](https://data.orchid-project.org/compounds/Ti2C.html) | -64 kJ/mol-atom |  | model | -62.057 (mp-aaaaapwj) | -63.158 (oqmd-13975) | [4] Frisk 2003 | Table 3, p. 5, row 3; `ORC-G5I7M6ELRX.d62d74` |  |
-| Ti2C | [Ti2C](https://data.orchid-project.org/compounds/Ti2C.html) | -64 kJ/mol-atom |  | model | -62.057 (mp-aaaaapwj) | -63.158 (oqmd-13975) | [4] Frisk 2003; _cites Fernandez 1992_ | Table 3, p. 5, row 1; `ORC-ZG6WG2V37S.458b9d` |  |
-| Ti2C | [Ti2C](https://data.orchid-project.org/compounds/Ti2C.html) | -57 kJ/mol-atom |  | model | -62.057 (mp-aaaaapwj) | -63.158 (oqmd-13975) | [4] Frisk 2003; _cites F 1988_ | Table 3, p. 5, row 2; `ORC-UKJDLPL43N.5029be` |  |
-| TiC |  | -95.2 per mol-atom | 277.15 | experimental |  |  | [5] Saeki 2020; _cites ref. 41_ | Table 1, p. 4, row 4; `ORC-RF7TEVTWQL.780acc` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -94 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Jonsson 1996_ | Table 1, p. 2, row 1; `ORC-TNZG72OOD4.877c0f` |  |
+| Ti2C | [Ti2C](https://data.orchid-project.org/compounds/Ti2C.html) | -64 kJ/mol-atom |  | model | -62.057 (mp-aaaaapwj) | -63.158 (oqmd-13975) | [4] Frisk 2003 | Table 3, p. 5, row 3; `ORC-G5I7M6ELRX.d682d0` |  |
+| Ti2C | [Ti2C](https://data.orchid-project.org/compounds/Ti2C.html) | -64 kJ/mol-atom |  | model | -62.057 (mp-aaaaapwj) | -63.158 (oqmd-13975) | [4] Frisk 2003; _cites Fernandez 1992_ | Table 3, p. 5, row 1; `ORC-ZG6WG2V37S.cbecd8` |  |
+| Ti2C | [Ti2C](https://data.orchid-project.org/compounds/Ti2C.html) | -57 kJ/mol-atom |  | model | -62.057 (mp-aaaaapwj) | -63.158 (oqmd-13975) | [4] Frisk 2003; _cites F 1988_ | Table 3, p. 5, row 2; `ORC-UKJDLPL43N.0272ac` |  |
+| TiC |  | -95.2 per mol-atom | 277.15 | experimental |  |  | [5] Saeki 2020; _cites ref. 41_ | Table 1, p. 4, row 4; `ORC-RF7TEVTWQL.58237e` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -94 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Jonsson 1996_ | Table 1, p. 2, row 1; `ORC-TNZG72OOD4.272706` |  |
 | TiC |  | -92.9 per mol-atom ± 8.9 | 277.15 | experimental |  |  | [5] Saeki 2020; _cites ref. 42_ | Table 1, p. 4, row 5; `ORC-MD54ZU7LXS.238f48` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -92 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Fernandez 1992_ | Table 1, p. 2, row 5; `ORC-M6IRHQCMO2.1c5370` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -92 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Fernandez 1992_ | Table 1, p. 2, row 5; `ORC-M6IRHQCMO2.a72a6f` |  |
 | TiC |  | -91.7 per mol-atom ± 0.8 | 277.15 | experimental |  |  | [5] Saeki 2020; _cites ref. 39_ | Table 1, p. 4, row 2; `ORC-M3HYGDB2FQ.05ab70` |  |
 | TiC |  | -91.6 per mol-atom ± 9.6 | 277.15 | experimental |  |  | [5] Saeki 2020; _cites ref. 40_ | Table 1, p. 4, row 3; `ORC-DKESL3FI6D.56cf92` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -90.5 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Albertsen 1995_ | Table 1, p. 2, row 2; `ORC-BDUDLQESZK` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -90 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003 | Table 1, p. 2, row 6; `ORC-M3ZR2NE26Z.7c2eff` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -82.4 kJ/mol-atom | 277.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [5] Saeki 2020 | Table 1, p. 4, row 1; `ORC-FV6WHG7AZ5.4c4bb7` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -78 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Seifert 1996_ [doi](https://doi.org/10.1007/bf02648366) | Table 1, p. 2, row 3; `ORC-2KQXTOCVPE.6e4607` |  |
-| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -74 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Dumitrescu 1999_ | Table 1, p. 2, row 4; `ORC-H3TSYIKWG6.b60d77` |  |
-| TiCx |  | 54 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 2; `ORC-VHMVJXT4WV` |  |
-| TiCx |  | 62.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Lihrmann 1991_ | Table 2, p. 3, row 6; `ORC-CKNC7YWN4K` |  |
-| TiCx |  | 65.2 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 19; `ORC-KOE7TYKCUF` |  |
-| TiCx |  | 66 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003 | Table 2, p. 3, row 1; `ORC-5TBQ3CTMCN` |  |
-| TiCx |  | 67.5 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 3; `ORC-MDUQ54U4GU` |  |
-| TiCx |  | 74.3 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 18; `ORC-NQVSFFKYUB` |  |
-| TiCx |  | 77 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites F 1988_ | Table 2, p. 3, row 13; `ORC-O3S7S222RW` |  |
-| TiCx |  | 78.5 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 4; `ORC-OAESTMZ5YS` |  |
-| TiCx |  | 79.8 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 17; `ORC-4RYIFCEKXG` |  |
-| TiCx |  | 84.4 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 16; `ORC-SG55K6GAQG` |  |
-| TiCx |  | 86.3 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 15; `ORC-5JX77AMBXU` |  |
-| TiCx |  | 86.6 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Kornilov 1981_ | Table 2, p. 3, row 11; `ORC-Y6DIPJDQFW` |  |
-| TiCx |  | 88 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Lowell 1961_ [doi](https://doi.org/10.1063/1.1717178) | Table 2, p. 3, row 8; `ORC-ZS2QUOMSF7` |  |
-| TiCx |  | 91.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Morozova 1962_ | Table 2, p. 3, row 9; `ORC-R5GBUTE3G5` |  |
-| TiCx |  | 92 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 5; `ORC-6D2CWF6PQH` |  |
-| TiCx |  | 92 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Humphrey 1951_ [doi](https://doi.org/10.1021/ja01149a100) | Table 2, p. 3, row 7; `ORC-AJ2WYH52HJ` |  |
-| TiCx |  | 96.4 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Mulokozi 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990058-8) | Table 2, p. 3, row 12; `ORC-5YHVF5OP6B` |  |
-| TiCx |  | 103.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Morozova 1962_ | Table 2, p. 3, row 10; `ORC-XNQ3YSL77J` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -90.5 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Albertsen 1995_ | Table 1, p. 2, row 2; `ORC-BDUDLQESZK.776eb3` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -90 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003 | Table 1, p. 2, row 6; `ORC-M3ZR2NE26Z.77d951` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -82.4 kJ/mol-atom | 277.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [5] Saeki 2020 | Table 1, p. 4, row 1; `ORC-FV6WHG7AZ5.5b3d29` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -78 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Seifert 1996_ [doi](https://doi.org/10.1007/bf02648366) | Table 1, p. 2, row 3; `ORC-2KQXTOCVPE.db115f` |  |
+| TiC | [TiC](https://data.orchid-project.org/compounds/TiC.html) | -74 kJ/mol-atom | 298.15 | model | -78.062 (mp-aaaaaayh) | -77.586 (oqmd-1949) | [4] Frisk 2003; _cites Dumitrescu 1999_ | Table 1, p. 2, row 4; `ORC-H3TSYIKWG6.f08d11` |  |
+| TiCx |  | 54 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 2; `ORC-VHMVJXT4WV.6f3767` |  |
+| TiCx |  | 62.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Lihrmann 1991_ | Table 2, p. 3, row 6; `ORC-CKNC7YWN4K.63415f` |  |
+| TiCx |  | 65.2 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 19; `ORC-KOE7TYKCUF.8f1cba` |  |
+| TiCx |  | 66 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003 | Table 2, p. 3, row 1; `ORC-5TBQ3CTMCN.97e3ba` |  |
+| TiCx |  | 67.5 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 3; `ORC-MDUQ54U4GU.1e2850` |  |
+| TiCx |  | 74.3 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 18; `ORC-NQVSFFKYUB.e22cdd` |  |
+| TiCx |  | 77 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites F 1988_ | Table 2, p. 3, row 13; `ORC-O3S7S222RW.4fb2e7` |  |
+| TiCx |  | 78.5 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 4; `ORC-OAESTMZ5YS.779cec` |  |
+| TiCx |  | 79.8 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 17; `ORC-4RYIFCEKXG.47af9d` |  |
+| TiCx |  | 84.4 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 16; `ORC-SG55K6GAQG.aca8f8` |  |
+| TiCx |  | 86.3 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Hugosson 2001_ [doi](https://doi.org/10.1103/physrevb.63.165116) | Table 2, p. 3, row 15; `ORC-5JX77AMBXU.d5eb9e` |  |
+| TiCx |  | 86.6 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Kornilov 1981_ | Table 2, p. 3, row 11; `ORC-Y6DIPJDQFW.2d34fa` |  |
+| TiCx |  | 88 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Lowell 1961_ [doi](https://doi.org/10.1063/1.1717178) | Table 2, p. 3, row 8; `ORC-ZS2QUOMSF7.aa58df` |  |
+| TiCx |  | 91.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Morozova 1962_ | Table 2, p. 3, row 9; `ORC-R5GBUTE3G5.23aa99` |  |
+| TiCx |  | 92 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Zueva 1999_ | Table 2, p. 3, row 5; `ORC-6D2CWF6PQH.875a12` |  |
+| TiCx |  | 92 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Humphrey 1951_ [doi](https://doi.org/10.1021/ja01149a100) | Table 2, p. 3, row 7; `ORC-AJ2WYH52HJ.832171` |  |
+| TiCx |  | 96.4 kJ/mol-atom | 298.15 | model |  |  | [4] Frisk 2003; _cites Mulokozi 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990058-8) | Table 2, p. 3, row 12; `ORC-5YHVF5OP6B.780846` |  |
+| TiCx |  | 103.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Frisk 2003; _cites Morozova 1962_ | Table 2, p. 3, row 10; `ORC-XNQ3YSL77J.539c2b` |  |
 
 ## Other properties
 
@@ -107,11 +107,11 @@ Table: Heat capacity / entropy / enthalpy, C–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S298_ | 15 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Seifert 1996_ [doi](https://doi.org/10.1007/bf02648366) | Table 1, p. 2, row 3; `ORC-2KQXTOCVPE.4db1cb` |  |
-| Entropy; _printed: S298_ | 19 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Dumitrescu 1999_ | Table 1, p. 2, row 4; `ORC-H3TSYIKWG6.6030f3` |  |
-| Entropy; _printed: S298_ | 12 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003 | Table 1, p. 2, row 6; `ORC-M3ZR2NE26Z.0a9e87` |  |
-| Entropy; _printed: S298_ | 12 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Fernandez 1992_ | Table 1, p. 2, row 5; `ORC-M6IRHQCMO2.e02674` |  |
-| Entropy; _printed: S298_ | 12 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Jonsson 1996_ | Table 1, p. 2, row 1; `ORC-TNZG72OOD4.44fb65` |  |
+| Entropy; _printed: S298_ | 15 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Seifert 1996_ [doi](https://doi.org/10.1007/bf02648366) | Table 1, p. 2, row 3; `ORC-2KQXTOCVPE.cbb625` |  |
+| Entropy; _printed: S298_ | 19 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Dumitrescu 1999_ | Table 1, p. 2, row 4; `ORC-H3TSYIKWG6.0ef071` |  |
+| Entropy; _printed: S298_ | 12 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003 | Table 1, p. 2, row 6; `ORC-M3ZR2NE26Z.f277a1` |  |
+| Entropy; _printed: S298_ | 12 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Fernandez 1992_ | Table 1, p. 2, row 5; `ORC-M6IRHQCMO2.55bb38` |  |
+| Entropy; _printed: S298_ | 12 J/mol-atom/K | 298.15 | TiC; _alloy: Ti 0.5_ | model | [4] Frisk 2003; _cites Jonsson 1996_ | Table 1, p. 2, row 1; `ORC-TNZG72OOD4.628ca6` |  |
 
 ### Crystal structure (50)
 
@@ -121,7 +121,7 @@ Table: Crystal structure, C–Ti system
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 4.326 Å | 83 | TiC1-x | unspecified | [3] Duschanek 1995; _cites ref. 85Vil_ | Table 3, p. 4, row 30; `ORC-FH2C7MVOX3` |  |
 | Lattice a | 4.326 Å | 83 | TiC1-x | experimental | [3] Duschanek 1995; _cites ref. 85Vil_ | Table 3, p. 5, row 2; `ORC-YF22H3MIK7` |  |
-| Lattice a; _printed: a_ | 4.33 Å | 277.15 | TiC; _alloy: Ti 0.5_ | model | [5] Saeki 2020 | Table 1, p. 4, row 1; `ORC-WEFTUL3XMU.7af108` |  |
+| Lattice a; _printed: a_ | 4.33 Å | 277.15 | TiC; _alloy: Ti 0.5_ | model | [5] Saeki 2020 | Table 1, p. 4, row 1; `ORC-WEFTUL3XMU.af4b44` |  |
 | Lattice a | 4.323 Å | 298.15 | TiC1-x | experimental | [3] Duschanek 1995; _cites Ordan'yan 1975_ | Table 3, p. 4, row 35; `ORC-2OIFNYVBWC` |  |
 | Lattice a | 4.323 Å | 298.15 | TiC1-x | experimental | [3] Duschanek 1995; _cites Ordan'yan 1975_ | Table 3, p. 5, row 7; `ORC-3TOVP4H6HJ` |  |
 | Lattice a | 4.332 Å | 298.15 | TiC1-x | experimental | [3] Duschanek 1995; _cites Ordan'yan 1975_ | Table 3, p. 4, row 33; `ORC-3TZ6STB7MG` |  |
@@ -182,9 +182,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -194,32 +194,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

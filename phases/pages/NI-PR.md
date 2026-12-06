@@ -40,14 +40,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:BCC_A2, tdb:NiPr-15Rah.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): BCC_A2, type code %B, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): BCC_A2, type code %B, sha256 `cc5105330c14229b…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : NI PR% : VA : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): BCC_A2, type code %B, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): BCC_A2, type code %B, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -78,14 +78,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:DHCP, tdb:NiPr-15Rah.tdb:DHCP
 
 ### TDB models of DHCP (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): DHCP, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): DHCP, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 42: PHASE DHCP % 1 1 !
 43: CONST DHCP : NI PR% : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): DHCP, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): DHCP, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 43: PHASE DHCP % 1 1 !
@@ -124,14 +124,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:FCC_A1, tdb:NiPr-15Rah.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): FCC_A1, type code %A, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): FCC_A1, type code %A, sha256 `cc5105330c14229b…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : NI% PR : VA : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): FCC_A1, type code %A, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): FCC_A1, type code %A, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -167,14 +167,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:HCP_A3, tdb:NiPr-15Rah.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): HCP_A3, type code %A, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): HCP_A3, type code %A, sha256 `cc5105330c14229b…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : NI PR : VA : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): HCP_A3, type code %A, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): HCP_A3, type code %A, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -203,14 +203,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:LIQUID, tdb:NiPr-15Rah.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): LIQUID, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): LIQUID, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : NI PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): LIQUID, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): LIQUID, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -252,14 +252,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NI2PR_C15, tdb:NiPr-15Rah.tdb:NI2PR_C15
 
 ### TDB models of NI2PR_C15 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NI2PR_C15, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NI2PR_C15, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 62: PHASE NI2PR_C15 % 2 2 1 !
 63: CONST NI2PR_C15 : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NI2PR_C15, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NI2PR_C15, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 63: PHASE NI2PR_C15 % 2 2 1 !
@@ -301,14 +301,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NI3PR, tdb:NiPr-15Rah.tdb:NI3PR
 
 ### TDB models of NI3PR (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NI3PR, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NI3PR, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 57: PHASE NI3PR % 2 3 1 !
 58: CONST NI3PR : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NI3PR, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NI3PR, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 58: PHASE NI3PR % 2 3 1 !
@@ -348,14 +348,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NI3PR7_D102, tdb:NiPr-15Rah.tdb:NI3PR7_D102
 
 ### TDB models of NI3PR7_D102 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NI3PR7_D102, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NI3PR7_D102, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 72: PHASE NI3PR7_D102 % 2 3 7 !
 73: CONST NI3PR7_D102 : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NI3PR7_D102, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NI3PR7_D102, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 73: PHASE NI3PR7_D102 % 2 3 7 !
@@ -396,14 +396,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NI5PR_D2D, tdb:NiPr-15Rah.tdb:NI5PR_D2D
 
 ### TDB models of NI5PR_D2D (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NI5PR_D2D, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NI5PR_D2D, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 47: PHASE NI5PR_D2D % 2 5 1 !
 48: CONST NI5PR_D2D : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NI5PR_D2D, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NI5PR_D2D, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 48: PHASE NI5PR_D2D % 2 5 1 !
@@ -448,14 +448,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NI7PR2, tdb:NiPr-15Rah.tdb:NI7PR2
 
 ### TDB models of NI7PR2 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NI7PR2, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NI7PR2, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 52: PHASE NI7PR2 % 2 7 2 !
 53: CONST NI7PR2 : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NI7PR2, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NI7PR2, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 53: PHASE NI7PR2 % 2 7 2 !
@@ -498,14 +498,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NIPR_B33, tdb:NiPr-15Rah.tdb:NIPR_B33
 
 ### TDB models of NIPR_B33 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NIPR_B33, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NIPR_B33, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 67: PHASE NIPR_B33 % 2 1 1 !
 68: CONST NIPR_B33 : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NIPR_B33, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NIPR_B33, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 68: PHASE NIPR_B33 % 2 1 1 !
@@ -548,14 +548,14 @@ _tdb: _tdb:NiPr-05Hua.tdb:NIPR3_D011, tdb:NiPr-15Rah.tdb:NIPR3_D011
 
 ### TDB models of NIPR3_D011 (2): PHASE and CONSTITUENT statements as written
 
-[NiPr-05Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-05Hua.tdb): NIPR3_D011, type code %, sha256 `cc5105330c14229b…`
+[NiPr-05Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-05Hua.tdb): NIPR3_D011, type code %, sha256 `cc5105330c14229b…`
 
 ~~~~text
 77: PHASE NIPR3_D011 % 2 1 3 !
 78: CONST NIPR3_D011 : NI : PR : !
 ~~~~
 
-[NiPr-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiPr-15Rah.tdb): NIPR3_D011, type code %, sha256 `a55bd7afc9e01e38…`
+[NiPr-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiPr-15Rah.tdb): NIPR3_D011, type code %, sha256 `a55bd7afc9e01e38…`
 
 ~~~~text
 78: PHASE NIPR3_D011 % 2 1 3 !
@@ -581,8 +581,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -592,22 +592,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

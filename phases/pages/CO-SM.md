@@ -42,14 +42,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:BCC_A2, tdb:CoSm-98Su.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): BCC_A2, type code %B, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): BCC_A2, type code %B, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : CO SM% : VA : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): BCC_A2, type code %B, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): BCC_A2, type code %B, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -82,14 +82,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO17SM2, tdb:CoSm-98Su.tdb:CO17SM2
 
 ### TDB models of CO17SM2 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO17SM2, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO17SM2, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 52: PHASE CO17SM2 %A 3 0.833333 0.111111 0.055556 !
 53: CONST CO17SM2 : CO : SM : CO2 SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO17SM2, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO17SM2, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 51: PHASE CO17SM2 %A 2 17 2 !
@@ -131,14 +131,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO19SM5, tdb:CoSm-98Su.tdb:CO19SM5
 
 ### TDB models of CO19SM5 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO19SM5, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO19SM5, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 63: PHASE CO19SM5 %A 2 0.791667 0.208333 !
 64: CONST CO19SM5 : CO : SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO19SM5, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO19SM5, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 62: PHASE CO19SM5 %A 2 19 5 !
@@ -172,14 +172,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO2SM_C15, tdb:CoSm-98Su.tdb:CO2SM_C15
 
 ### TDB models of CO2SM_C15 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO2SM_C15, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO2SM_C15, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 79: PHASE CO2SM_C15 %A 2 0.666667 0.333333 !
 80: CONST CO2SM_C15 : CO : SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO2SM_C15, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO2SM_C15, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 78: PHASE CO2SM_C15 %A 2 2 1 !
@@ -217,7 +217,7 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO2SM5
 
 ### TDB models of CO2SM5 (1): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO2SM5, type code %, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO2SM5, type code %, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 84: PHASE CO2SM5 % 2 0.285714 0.714286 !
@@ -253,14 +253,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO3SM, tdb:CoSm-98Su.tdb:CO3SM
 
 ### TDB models of CO3SM (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO3SM, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO3SM, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 74: PHASE CO3SM %A 2 0.75 0.25 !
 75: CONST CO3SM : CO : SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO3SM, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO3SM, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 73: PHASE CO3SM %A 2 3 1 !
@@ -297,7 +297,7 @@ _tdb: _tdb:CoSm-98Su.tdb:CO4SM9
 
 ### TDB models of CO4SM9 (1): PHASE and CONSTITUENT statements as written
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO4SM9, type code %, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO4SM9, type code %, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 83: PHASE CO4SM9 % 2 4 9 !
@@ -330,14 +330,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO5SM, tdb:CoSm-98Su.tdb:CO5SM
 
 ### TDB models of CO5SM (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO5SM, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO5SM, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 57: PHASE CO5SM %A 2 0.833333 0.166667 !
 58: CONST CO5SM : CO VA : CO2 SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO5SM, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO5SM, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 56: PHASE CO5SM %A 2 5 1 !
@@ -378,14 +378,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:CO7SM2, tdb:CoSm-98Su.tdb:CO7SM2
 
 ### TDB models of CO7SM2 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): CO7SM2, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): CO7SM2, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 69: PHASE CO7SM2 %A 2 0.777778 0.222222 !
 70: CONST CO7SM2 : CO : SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): CO7SM2, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): CO7SM2, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 68: PHASE CO7SM2 %A 2 7 2 !
@@ -422,14 +422,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:COSM3_D011, tdb:CoSm-98Su.tdb:COSM3_D011
 
 ### TDB models of COSM3_D011 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): COSM3_D011, type code %, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): COSM3_D011, type code %, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 89: PHASE COSM3_D011 % 2 0.25 0.75 !
 90: CONST COSM3_D011 : CO : SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): COSM3_D011, type code %, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): COSM3_D011, type code %, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 88: PHASE COSM3_D011 % 2 1 3 !
@@ -464,14 +464,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:FCC_A1, tdb:CoSm-98Su.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): FCC_A1, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): FCC_A1, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : CO% SM : VA : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): FCC_A1, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): FCC_A1, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -504,14 +504,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:HCP_A3, tdb:CoSm-98Su.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): HCP_A3, type code %A, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): HCP_A3, type code %A, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : CO% SM : VA : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): HCP_A3, type code %A, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): HCP_A3, type code %A, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
@@ -542,14 +542,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:LIQUID, tdb:CoSm-98Su.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): LIQUID, type code %, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): LIQUID, type code %, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : CO SM : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): LIQUID, type code %, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): LIQUID, type code %, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -586,14 +586,14 @@ _tdb: _tdb:CoSm-11Yua.tdb:RHOMB_C19, tdb:CoSm-98Su.tdb:RHOMB_C19
 
 ### TDB models of RHOMB_C19 (2): PHASE and CONSTITUENT statements as written
 
-[CoSm-11Yua.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-11Yua.tdb): RHOMB_C19, type code %, sha256 `2d48fb36760f4615…`
+[CoSm-11Yua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-11Yua.tdb): RHOMB_C19, type code %, sha256 `2d48fb36760f4615…`
 
 ~~~~text
 47: PHASE RHOMB_C19 % 1 1 !
 48: CONST RHOMB_C19 : CO SM% : !
 ~~~~
 
-[CoSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/CoSm-98Su.tdb): RHOMB_C19, type code %, sha256 `f5878d03ef199ecd…`
+[CoSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoSm-98Su.tdb): RHOMB_C19, type code %, sha256 `f5878d03ef199ecd…`
 
 ~~~~text
 46: PHASE RHOMB_C19 % 1 1 !
@@ -615,8 +615,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -626,22 +626,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

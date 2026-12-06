@@ -92,24 +92,24 @@ Table: Enthalpies of formation, Ge–Pt system (18)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ge2Pt | [Ge2Pt](https://data.orchid-project.org/compounds/Ge2Pt.html) | -35.88 kJ/mol-atom | 298.15 | model | -32.817 (mp-aaaaachj) | -33.15 (oqmd-8191) | [1] Wang 2009 | Table 1, p. 3, row 3; `ORC-AQ653W4TWL` |  |
-| Ge2Pt |  | -33.68 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 2; `ORC-BIKZWEGX4N` |  |
-| Ge2Pt | [Ge2Pt](https://data.orchid-project.org/compounds/Ge2Pt.html) | -32.4 kJ/mol-atom | 298.15 | experimental | -32.817 (mp-aaaaachj) | -33.15 (oqmd-8191) | [1] Wang 2009; _cites Kleppa 1991_ [doi](https://doi.org/10.1016/0925-8388%2891%2990038-w) | Table 1, p. 3, row 1; `ORC-37PORBARNP` |  |
-| Ge2Pt3 | [Ge2Pt3](https://data.orchid-project.org/compounds/Ge2Pt3.html) | -42.13 kJ/mol-atom | 298.15 | model | -41.232 (mp-aaaabgbp) | -42.023 (oqmd-32367) | [1] Wang 2009 | Table 1, p. 3, row 6; `ORC-EUD7QOCMOE` |  |
-| Ge2Pt3 |  | -41.95 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 5; `ORC-GYOEW6IWP2` |  |
-| Ge2Pt3 | [Ge2Pt3](https://data.orchid-project.org/compounds/Ge2Pt3.html) | -41.9 kJ/mol-atom | 298.15 | experimental | -41.232 (mp-aaaabgbp) | -42.023 (oqmd-32367) | [1] Wang 2009; _cites Kleppa 1991_ [doi](https://doi.org/10.1016/0925-8388%2891%2990038-w) | Table 1, p. 3, row 4; `ORC-YLJHHX6P2P` |  |
-| Ge3Pt2 | [Ge3Pt2](https://data.orchid-project.org/compounds/Ge3Pt2.html) | -42.4 kJ/mol-atom | 298.15 | experimental | -39.788 (mp-aaabewqt) | -40.315 (oqmd-7905) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 10; `ORC-XUU5YYA7K7` |  |
-| Ge3Pt2 | [Ge3Pt2](https://data.orchid-project.org/compounds/Ge3Pt2.html) | -41.47 kJ/mol-atom | 298.15 | model | -39.788 (mp-aaabewqt) | -40.315 (oqmd-7905) | [1] Wang 2009 | Table 1, p. 3, row 12; `ORC-B75YUYOURM` |  |
-| Ge3Pt2 |  | -40.54 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 11; `ORC-BHO537M33Q` |  |
-| GePt |  | -46.34 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 8; `ORC-MK4V7ZUI4X` |  |
-| GePt | [GePt](https://data.orchid-project.org/compounds/GePt.html) | -45 kJ/mol-atom | 298.15 | experimental | -45.207 (mp-aaabewsu) | -45.839 (oqmd-2258) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 7; `ORC-W7XJQSEUHL` |  |
-| GePt | [GePt](https://data.orchid-project.org/compounds/GePt.html) | -43.9 kJ/mol-atom | 298.15 | model | -45.207 (mp-aaabewsu) | -45.839 (oqmd-2258) | [1] Wang 2009 | Table 1, p. 3, row 9; `ORC-3IQU6OUOVS` |  |
-| GePt2 | [GePt2](https://data.orchid-project.org/compounds/GePt2.html) | -38.12 kJ/mol-atom | 298.15 | model | -33.167 (mp-aaaabdrp) | -39.089 (oqmd-1371420) | [1] Wang 2009 | Table 1, p. 3, row 15; `ORC-SFYZHZ6IPS` |  |
-| GePt2 | [GePt2](https://data.orchid-project.org/compounds/GePt2.html) | -37.3 kJ/mol-atom | 298.15 | experimental | -33.167 (mp-aaaabdrp) | -39.089 (oqmd-1371420) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 13; `ORC-X47OIWORTK` |  |
-| GePt2 |  | -34.49 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 14; `ORC-GAJPQB6A5V` |  |
-| GePt3 | [GePt3](https://data.orchid-project.org/compounds/GePt3.html) | -32.5 kJ/mol-atom | 298.15 | experimental | -29.939 (mp-aaaaaydn) | -31.572 (oqmd-2169233) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 16; `ORC-J4ZAQE2TNG` |  |
-| GePt3 |  | -31.06 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 17; `ORC-5EXMKJ3TN6` |  |
-| GePt3 | [GePt3](https://data.orchid-project.org/compounds/GePt3.html) | -29.78 kJ/mol-atom | 298.15 | model | -29.939 (mp-aaaaaydn) | -31.572 (oqmd-2169233) | [1] Wang 2009 | Table 1, p. 3, row 18; `ORC-LMLYJGWSXH` |  |
+| Ge2Pt | [Ge2Pt](https://data.orchid-project.org/compounds/Ge2Pt.html) | -35.88 kJ/mol-atom | 298.15 | model | -32.817 (mp-aaaaachj) | -33.15 (oqmd-8191) | [1] Wang 2009 | Table 1, p. 3, row 3; `ORC-AQ653W4TWL.d36254` |  |
+| Ge2Pt |  | -33.68 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 2; `ORC-BIKZWEGX4N.290236` |  |
+| Ge2Pt | [Ge2Pt](https://data.orchid-project.org/compounds/Ge2Pt.html) | -32.4 kJ/mol-atom | 298.15 | experimental | -32.817 (mp-aaaaachj) | -33.15 (oqmd-8191) | [1] Wang 2009; _cites Kleppa 1991_ [doi](https://doi.org/10.1016/0925-8388%2891%2990038-w) | Table 1, p. 3, row 1; `ORC-37PORBARNP.0ff24d` |  |
+| Ge2Pt3 | [Ge2Pt3](https://data.orchid-project.org/compounds/Ge2Pt3.html) | -42.13 kJ/mol-atom | 298.15 | model | -41.232 (mp-aaaabgbp) | -42.023 (oqmd-32367) | [1] Wang 2009 | Table 1, p. 3, row 6; `ORC-EUD7QOCMOE.ee24e5` |  |
+| Ge2Pt3 |  | -41.95 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 5; `ORC-GYOEW6IWP2.3acbe7` |  |
+| Ge2Pt3 | [Ge2Pt3](https://data.orchid-project.org/compounds/Ge2Pt3.html) | -41.9 kJ/mol-atom | 298.15 | experimental | -41.232 (mp-aaaabgbp) | -42.023 (oqmd-32367) | [1] Wang 2009; _cites Kleppa 1991_ [doi](https://doi.org/10.1016/0925-8388%2891%2990038-w) | Table 1, p. 3, row 4; `ORC-YLJHHX6P2P.daf328` |  |
+| Ge3Pt2 | [Ge3Pt2](https://data.orchid-project.org/compounds/Ge3Pt2.html) | -42.4 kJ/mol-atom | 298.15 | experimental | -39.788 (mp-aaabewqt) | -40.315 (oqmd-7905) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 10; `ORC-XUU5YYA7K7.cb30fd` |  |
+| Ge3Pt2 | [Ge3Pt2](https://data.orchid-project.org/compounds/Ge3Pt2.html) | -41.47 kJ/mol-atom | 298.15 | model | -39.788 (mp-aaabewqt) | -40.315 (oqmd-7905) | [1] Wang 2009 | Table 1, p. 3, row 12; `ORC-B75YUYOURM.1bbb92` |  |
+| Ge3Pt2 |  | -40.54 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 11; `ORC-BHO537M33Q.6e99d7` |  |
+| GePt |  | -46.34 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 8; `ORC-MK4V7ZUI4X.ca4cb5` |  |
+| GePt | [GePt](https://data.orchid-project.org/compounds/GePt.html) | -45 kJ/mol-atom | 298.15 | experimental | -45.207 (mp-aaabewsu) | -45.839 (oqmd-2258) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 7; `ORC-W7XJQSEUHL.f869ab` |  |
+| GePt | [GePt](https://data.orchid-project.org/compounds/GePt.html) | -43.9 kJ/mol-atom | 298.15 | model | -45.207 (mp-aaabewsu) | -45.839 (oqmd-2258) | [1] Wang 2009 | Table 1, p. 3, row 9; `ORC-3IQU6OUOVS.b650de` |  |
+| GePt2 | [GePt2](https://data.orchid-project.org/compounds/GePt2.html) | -38.12 kJ/mol-atom | 298.15 | model | -33.167 (mp-aaaabdrp) | -39.089 (oqmd-1371420) | [1] Wang 2009 | Table 1, p. 3, row 15; `ORC-SFYZHZ6IPS.33c1ee` |  |
+| GePt2 | [GePt2](https://data.orchid-project.org/compounds/GePt2.html) | -37.3 kJ/mol-atom | 298.15 | experimental | -33.167 (mp-aaaabdrp) | -39.089 (oqmd-1371420) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 13; `ORC-X47OIWORTK.163e79` |  |
+| GePt2 |  | -34.49 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 14; `ORC-GAJPQB6A5V.92a91e` |  |
+| GePt3 | [GePt3](https://data.orchid-project.org/compounds/GePt3.html) | -32.5 kJ/mol-atom | 298.15 | experimental | -29.939 (mp-aaaaaydn) | -31.572 (oqmd-2169233) | [1] Wang 2009; _cites Lbibb 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990056-s) | Table 1, p. 3, row 16; `ORC-J4ZAQE2TNG.2eb6e3` |  |
+| GePt3 |  | -31.06 kJ/mol-atom | 298.15 | DFT |  |  | [1] Wang 2009 | Table 1, p. 3, row 17; `ORC-5EXMKJ3TN6.1fc39e` |  |
+| GePt3 | [GePt3](https://data.orchid-project.org/compounds/GePt3.html) | -29.78 kJ/mol-atom | 298.15 | model | -29.939 (mp-aaaaaydn) | -31.572 (oqmd-2169233) | [1] Wang 2009 | Table 1, p. 3, row 18; `ORC-LMLYJGWSXH.f6a9c7` |  |
 
 ## Other properties
 
@@ -131,10 +131,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -144,42 +144,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

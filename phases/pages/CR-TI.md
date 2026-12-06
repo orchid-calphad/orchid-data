@@ -38,56 +38,56 @@ _tdb: _tdb:CrTi-00Zhu.tdb:BCC_A2, tdb:CrTi-02Gho.tdb:BCC_A2, tdb:CrTi-10Pav-3SL.
 
 ### TDB models of BCC_A2 (8): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): BCC_A2, type code %B, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): BCC_A2, type code %B, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
 42: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): BCC_A2, type code %B, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): BCC_A2, type code %B, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): BCC_A2, type code %B, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): BCC_A2, type code %B, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): BCC_A2, type code %B, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): BCC_A2, type code %B, sha256 `72d079567c30caf6…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
 47: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): BCC_A2, type code %B, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): BCC_A2, type code %B, sha256 `636c20714b97be05…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): BCC_A2, type code %B, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): BCC_A2, type code %B, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `ba7af58faf26ef72…`
+[CrTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-98Sau-LB.tdb): BCC_A2, type code %B, sha256 `ba7af58faf26ef72…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CR% TI% : VA : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): BCC_A2, type code %B, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): BCC_A2, type code %B, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
@@ -138,56 +138,56 @@ _tdb: _tdb:CrTi-00Zhu.tdb:C14_LAVES, tdb:CrTi-02Gho.tdb:C14_LAVES, tdb:CrTi-10Pa
 
 ### TDB models of C14_LAVES (8): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): C14_LAVES, type code %, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): C14_LAVES, type code %, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 51: PHASE C14_LAVES % 3 2 4 6 !
 52: CONST C14_LAVES : CR : CR TI : CR TI : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): C14_LAVES, type code %, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): C14_LAVES, type code %, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 40: PHASE C14_LAVES % 2 2 1 !
 41: CONST C14_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): C14_LAVES, type code %, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): C14_LAVES, type code %, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 43: PHASE C14_LAVES % 3 2 4 6 !
 44: CONST C14_LAVES : CR : CR TI : CR TI : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): C14_LAVES, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): C14_LAVES, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 71: PHASE C14_LAVES % 2 2 1 !
 72: CONST C14_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): C14_LAVES, type code %, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): C14_LAVES, type code %, sha256 `636c20714b97be05…`
 
 ~~~~text
 47: PHASE C14_LAVES % 2 2 1 !
 48: CONST C14_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): C14_LAVES, type code %, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): C14_LAVES, type code %, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 42: PHASE C14_LAVES % 2 2 1 !
 43: CONST C14_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-98Sau-LB.tdb): C14_LAVES, type code %, sha256 `ba7af58faf26ef72…`
+[CrTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-98Sau-LB.tdb): C14_LAVES, type code %, sha256 `ba7af58faf26ef72…`
 
 ~~~~text
 44: PHASE C14_LAVES % 2 2 1 !
 45: CONST C14_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): C14_LAVES, type code %, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): C14_LAVES, type code %, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 41: PHASE C14_LAVES % 2 2 1 !
@@ -236,56 +236,56 @@ _tdb: _tdb:CrTi-00Zhu.tdb:C15_LAVES, tdb:CrTi-02Gho.tdb:C15_LAVES, tdb:CrTi-10Pa
 
 ### TDB models of C15_LAVES (8): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): C15_LAVES, type code %, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): C15_LAVES, type code %, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 56: PHASE C15_LAVES % 2 2 1 !
 57: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): C15_LAVES, type code %, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): C15_LAVES, type code %, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 45: PHASE C15_LAVES % 2 2 1 !
 46: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): C15_LAVES, type code %, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): C15_LAVES, type code %, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 48: PHASE C15_LAVES % 2 2 1 !
 49: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): C15_LAVES, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): C15_LAVES, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 76: PHASE C15_LAVES % 2 2 1 !
 77: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): C15_LAVES, type code %, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): C15_LAVES, type code %, sha256 `636c20714b97be05…`
 
 ~~~~text
 52: PHASE C15_LAVES % 2 2 1 !
 53: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): C15_LAVES, type code %, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): C15_LAVES, type code %, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 47: PHASE C15_LAVES % 2 2 1 !
 48: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-98Sau-LB.tdb): C15_LAVES, type code %, sha256 `ba7af58faf26ef72…`
+[CrTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-98Sau-LB.tdb): C15_LAVES, type code %, sha256 `ba7af58faf26ef72…`
 
 ~~~~text
 49: PHASE C15_LAVES % 2 2 1 !
 50: CONST C15_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): C15_LAVES, type code %, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): C15_LAVES, type code %, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 46: PHASE C15_LAVES % 2 2 1 !
@@ -333,49 +333,49 @@ _tdb: _tdb:CrTi-00Zhu.tdb:C36_LAVES, tdb:CrTi-02Gho.tdb:C36_LAVES, tdb:CrTi-10Pa
 
 ### TDB models of C36_LAVES (7): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): C36_LAVES, type code %, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): C36_LAVES, type code %, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 61: PHASE C36_LAVES % 3 2 4 6 !
 62: CONST C36_LAVES : CR : CR TI : CR TI : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): C36_LAVES, type code %, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): C36_LAVES, type code %, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 50: PHASE C36_LAVES % 2 2 1 !
 51: CONST C36_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): C36_LAVES, type code %, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): C36_LAVES, type code %, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 53: PHASE C36_LAVES % 3 2 4 6 !
 54: CONST C36_LAVES : CR : CR TI : CR TI : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): C36_LAVES, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): C36_LAVES, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 81: PHASE C36_LAVES % 2 2 1 !
 82: CONST C36_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): C36_LAVES, type code %, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): C36_LAVES, type code %, sha256 `636c20714b97be05…`
 
 ~~~~text
 57: PHASE C36_LAVES % 2 2 1 !
 58: CONST C36_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): C36_LAVES, type code %, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): C36_LAVES, type code %, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 52: PHASE C36_LAVES % 2 2 1 !
 53: CONST C36_LAVES : CR TI : CR TI : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): C36_LAVES, type code %, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): C36_LAVES, type code %, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 51: PHASE C36_LAVES % 2 2 1 !
@@ -416,7 +416,7 @@ _tdb: _tdb:CrTi-10Pav.tdb:CR2TI_C14
 
 ### TDB models of CR2TI_C14 (1): PHASE and CONSTITUENT statements as written
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): CR2TI_C14, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): CR2TI_C14, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 56: PHASE CR2TI_C14 % 2 2 1 !
@@ -443,7 +443,7 @@ _tdb: _tdb:CrTi-10Pav.tdb:CR2TI_C15
 
 ### TDB models of CR2TI_C15 (1): PHASE and CONSTITUENT statements as written
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): CR2TI_C15, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): CR2TI_C15, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 61: PHASE CR2TI_C15 % 2 2 1 !
@@ -470,7 +470,7 @@ _tdb: _tdb:CrTi-10Pav.tdb:CR2TI_C36
 
 ### TDB models of CR2TI_C36 (1): PHASE and CONSTITUENT statements as written
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): CR2TI_C36, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): CR2TI_C36, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 66: PHASE CR2TI_C36 % 2 2 1 !
@@ -496,56 +496,56 @@ _tdb: _tdb:CrTi-00Zhu.tdb:FCC_A1, tdb:CrTi-02Gho.tdb:FCC_A1, tdb:CrTi-10Pav-3SL.
 
 ### TDB models of FCC_A1 (8): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): FCC_A1, type code %A, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): FCC_A1, type code %A, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 36: PHASE FCC_A1 %A 2 1 1 !
 37: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): FCC_A1, type code %A, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): FCC_A1, type code %A, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): FCC_A1, type code %A, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): FCC_A1, type code %A, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): FCC_A1, type code %A, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): FCC_A1, type code %A, sha256 `72d079567c30caf6…`
 
 ~~~~text
 41: PHASE FCC_A1 %A 2 1 1 !
 42: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): FCC_A1, type code %A, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): FCC_A1, type code %A, sha256 `636c20714b97be05…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): FCC_A1, type code %A, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): FCC_A1, type code %A, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `ba7af58faf26ef72…`
+[CrTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-98Sau-LB.tdb): FCC_A1, type code %A, sha256 `ba7af58faf26ef72…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CR TI : VA : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): FCC_A1, type code %A, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): FCC_A1, type code %A, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
@@ -582,56 +582,56 @@ _tdb: _tdb:CrTi-00Zhu.tdb:HCP_A3, tdb:CrTi-02Gho.tdb:HCP_A3, tdb:CrTi-10Pav-3SL.
 
 ### TDB models of HCP_A3 (8): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): HCP_A3, type code %A, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): HCP_A3, type code %A, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): HCP_A3, type code %A, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): HCP_A3, type code %A, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
 36: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): HCP_A3, type code %A, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): HCP_A3, type code %A, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): HCP_A3, type code %A, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): HCP_A3, type code %A, sha256 `72d079567c30caf6…`
 
 ~~~~text
 51: PHASE HCP_A3 %A 2 1 0.5 !
 52: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): HCP_A3, type code %A, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): HCP_A3, type code %A, sha256 `636c20714b97be05…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): HCP_A3, type code %A, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): HCP_A3, type code %A, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-98Sau-LB.tdb): HCP_A3, type code %A, sha256 `ba7af58faf26ef72…`
+[CrTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-98Sau-LB.tdb): HCP_A3, type code %A, sha256 `ba7af58faf26ef72…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CR TI% : VA : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): HCP_A3, type code %A, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): HCP_A3, type code %A, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
@@ -670,56 +670,56 @@ _tdb: _tdb:CrTi-00Zhu.tdb:LIQUID, tdb:CrTi-02Gho.tdb:LIQUID, tdb:CrTi-10Pav-3SL.
 
 ### TDB models of LIQUID (8): PHASE and CONSTITUENT statements as written
 
-[CrTi-00Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-00Zhu.tdb): LIQUID, type code %, sha256 `8e0045194fc6bbe4…`
+[CrTi-00Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-00Zhu.tdb): LIQUID, type code %, sha256 `8e0045194fc6bbe4…`
 
 ~~~~text
 31: PHASE LIQUID:L % 1 1 !
 32: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-02Gho.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-02Gho.tdb): LIQUID, type code %, sha256 `cfa98d3054ed1a83…`
+[CrTi-02Gho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-02Gho.tdb): LIQUID, type code %, sha256 `cfa98d3054ed1a83…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-10Pav-3SL.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav-3SL.tdb): LIQUID, type code %, sha256 `7566666f3d21bb88…`
+[CrTi-10Pav-3SL.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav-3SL.tdb): LIQUID, type code %, sha256 `7566666f3d21bb88…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-10Pav.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-10Pav.tdb): LIQUID, type code %, sha256 `72d079567c30caf6…`
+[CrTi-10Pav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-10Pav.tdb): LIQUID, type code %, sha256 `72d079567c30caf6…`
 
 ~~~~text
 36: PHASE LIQUID:L % 1 1 !
 37: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-22Sun.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-22Sun.tdb): LIQUID, type code %, sha256 `636c20714b97be05…`
+[CrTi-22Sun.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-22Sun.tdb): LIQUID, type code %, sha256 `636c20714b97be05…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-24Flo.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-24Flo.tdb): LIQUID, type code %, sha256 `aade304e745bf1bd…`
+[CrTi-24Flo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-24Flo.tdb): LIQUID, type code %, sha256 `aade304e745bf1bd…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-98Sau-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-98Sau-LB.tdb): LIQUID, type code %, sha256 `ba7af58faf26ef72…`
+[CrTi-98Sau-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-98Sau-LB.tdb): LIQUID, type code %, sha256 `ba7af58faf26ef72…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CR TI : !
 ~~~~
 
-[CrTi-99Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CrTi-99Lee.tdb): LIQUID, type code %, sha256 `6210a5bfed1fb282…`
+[CrTi-99Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrTi-99Lee.tdb): LIQUID, type code %, sha256 `6210a5bfed1fb282…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
@@ -747,8 +747,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -758,22 +758,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

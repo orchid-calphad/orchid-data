@@ -210,47 +210,47 @@ Table: Enthalpies of formation, Ni–Sn system (41)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni3Sn(γ1) |  | -26.66 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 5, p. 5, row 3; `ORC-6BDQVOIVTW` |  |
-| Ni3Sn(γ1) |  | -26.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003 | Table 5, p. 5, row 4; `ORC-VC25NCSUPJ` |  |
-| Ni3Sn(γ1) |  | -26.31 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 5, p. 5, row 1; `ORC-H2JLS7D6O5` |  |
-| Ni3Sn(γ1) |  | -23.43 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Korber 1937_ | Table 5, p. 5, row 2; `ORC-DN2NXFFRLF` |  |
-| Ni3Sn2(η) |  | -38.52 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1972_ [doi](https://doi.org/10.1016/0040-6031%2872%2987055-2) | Table 5, p. 5, row 6; `ORC-D6TBKVAOP6` |  |
-| Ni3Sn2(η) |  | -31.79 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003 | Table 5, p. 5, row 9; `ORC-2H2TNZIZWH` |  |
-| Ni3Sn2(η) |  | -31.79 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 5, p. 5, row 5; `ORC-7V2JE6NR2V` |  |
-| Ni3Sn2(η) |  | -31.38 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Korber 1937_ | Table 5, p. 5, row 7; `ORC-TMAMY7QJ7E` |  |
-| Ni3Sn2(η) |  | -30.32 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 5, p. 5, row 8; `ORC-SLBHVRSHDO` |  |
-| Ni3Sn2_HT |  | -38.644 kJ/mol (basis unstated) | 1023 | experimental |  |  | [2] Liu 2004; _cites Dannohl 1974_ | Table 3, p. 5, row 10; `ORC-AFRJKGBOS3` |  |
-| Ni3Sn2_HT |  | -32.871 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 11; `ORC-AEZ7FXXV5M` |  |
-| Ni3Sn2_HT |  | -32.714 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 12; `ORC-PNGZPLVANF` |  |
-| Ni3Sn2_LT |  | -38.519 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Liu 2004; _cites Predel 1972_ [doi](https://doi.org/10.1016/0040-6031%2872%2987055-2) | Table 3, p. 5, row 6; `ORC-HITWPD4FP6` |  |
-| Ni3Sn2_LT |  | -31.79 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Liu 2004; _cites Predel 1979_ | Table 3, p. 5, row 7; `ORC-3AINQZM2TB` |  |
-| Ni3Sn2_LT |  | -31.28 kJ/mol (basis unstated) | 273 | experimental |  |  | [2] Liu 2004; _cites Korber 1937_ | Table 3, p. 5, row 4; `ORC-HLXBBAFUEO` |  |
-| Ni3Sn2_LT |  | -30.322 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 8; `ORC-PD3UZK5USE` |  |
-| Ni3Sn2_LT |  | -28.868 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 9; `ORC-M5SHZYXCN4` |  |
-| Ni3Sn2_LT |  | -28.854 kJ/mol (basis unstated) | 273 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 5; `ORC-SSWC3A4JNC` |  |
-| Ni3Sn4 |  | -33.704 kJ/mol (basis unstated) | 1023 | experimental |  |  | [4] Ghosh 1999; _cites Dannohl 1974_ | Table III, p. 12, row 13; `ORC-LSA7QRYLEE` |  |
-| Ni3Sn4 |  | -33.704 kJ/mol (basis unstated) | 1023 | experimental |  |  | [2] Liu 2004; _cites Dannohl 1974_ | Table 3, p. 5, row 13; `ORC-SZR46YCIGY` |  |
-| Ni3Sn4 |  | -30.823 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 15; `ORC-7GNPDZFA7D` |  |
-| Ni3Sn4 |  | -29.359 kJ/mol (basis unstated) | 1023 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 14; `ORC-46XZZ52ZWY` |  |
-| Ni3Sn4 |  | -29.359 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 14; `ORC-KD4LBBV73D` |  |
-| Ni3Sn4 |  | -25.409 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 12; `ORC-IWL5UCJD4G` |  |
-| Ni3Sn4 |  | -25.33 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1979_ | Table III, p. 12, row 11; `ORC-TK3AO7PTAZ` |  |
-| Ni3Sn4(π) |  | -25.68 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003 | Table 5, p. 5, row 12; `ORC-DECTGNHSUV` |  |
-| Ni3Sn4(π) |  | -25.41 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 5, p. 5, row 11; `ORC-BQXNQJAPGW` |  |
-| Ni3Sn4(π) |  | -25.33 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 5, p. 5, row 10; `ORC-LPWK63T4HM` |  |
-| Ni3Sn_LT |  | -26.657 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 2; `ORC-OBR6NVVFVF` |  |
-| Ni3Sn_LT |  | -26.31 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Liu 2004; _cites Predel 1979_ | Table 3, p. 5, row 1; `ORC-LPSJTYXMLO` |  |
-| Ni3Sn_LT |  | -25.507 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 3; `ORC-STGC775PB6` |  |
-| η-Ni3Sn2 |  | -38.644 kJ/mol (basis unstated) | 1023 | experimental |  |  | [4] Ghosh 1999; _cites Dannohl 1974_ | Table III, p. 12, row 9; `ORC-PUXYD4STSZ` |  |
-| η-Ni3Sn2 |  | -32.871 kJ/mol (basis unstated) | 1023 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 10; `ORC-BSKLTV7IXM` |  |
-| λ-Ni3Sn |  | -26.657 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 3; `ORC-53D4KPUYUW` |  |
-| λ-Ni3Sn |  | -26.31 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1979_ | Table III, p. 12, row 1; `ORC-X3GBTLOG7A` |  |
-| λ-Ni3Sn |  | -19 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Ghosh 1999; _cites F 1988_ | Table III, p. 12, row 2; `ORC-7JDMNVEFG7` |  |
-| λ-Ni3Sn2 |  | -38.519 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1972_ | Table III, p. 12, row 5; `ORC-22YBVWGKYM` |  |
-| λ-Ni3Sn2 |  | -31.79 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1979_ | Table III, p. 12, row 6; `ORC-OLLBNQTNDB` |  |
-| λ-Ni3Sn2 |  | -31.28 kJ/mol (basis unstated) | 273 | experimental |  |  | [4] Ghosh 1999; _cites Koerber 1937_ | Table III, p. 12, row 4; `ORC-L5LB2LDYHK` |  |
-| λ-Ni3Sn2 |  | -30.322 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 8; `ORC-7ZZT6KGEXT` |  |
-| λ-Ni3Sn2 |  | -24 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Ghosh 1999; _cites F 1988_ | Table III, p. 12, row 7; `ORC-3TC6DGSOVJ` |  |
+| Ni3Sn(γ1) |  | -26.66 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 5, p. 5, row 3; `ORC-6BDQVOIVTW.8bc6cf` |  |
+| Ni3Sn(γ1) |  | -26.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003 | Table 5, p. 5, row 4; `ORC-VC25NCSUPJ.beac08` |  |
+| Ni3Sn(γ1) |  | -26.31 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 5, p. 5, row 1; `ORC-H2JLS7D6O5.d78035` |  |
+| Ni3Sn(γ1) |  | -23.43 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Korber 1937_ | Table 5, p. 5, row 2; `ORC-DN2NXFFRLF.64fc02` |  |
+| Ni3Sn2(η) |  | -38.52 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1972_ [doi](https://doi.org/10.1016/0040-6031%2872%2987055-2) | Table 5, p. 5, row 6; `ORC-D6TBKVAOP6.892590` |  |
+| Ni3Sn2(η) |  | -31.79 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003 | Table 5, p. 5, row 9; `ORC-2H2TNZIZWH.c3b1f6` |  |
+| Ni3Sn2(η) |  | -31.79 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 5, p. 5, row 5; `ORC-7V2JE6NR2V.18db91` |  |
+| Ni3Sn2(η) |  | -31.38 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Korber 1937_ | Table 5, p. 5, row 7; `ORC-TMAMY7QJ7E.57d080` |  |
+| Ni3Sn2(η) |  | -30.32 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 5, p. 5, row 8; `ORC-SLBHVRSHDO.4c904e` |  |
+| Ni3Sn2_HT |  | -38.644 kJ/mol (basis unstated) | 1023 | experimental |  |  | [2] Liu 2004; _cites Dannohl 1974_ | Table 3, p. 5, row 10; `ORC-AFRJKGBOS3.6ddd77` |  |
+| Ni3Sn2_HT |  | -32.871 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 11; `ORC-AEZ7FXXV5M.53bb3b` |  |
+| Ni3Sn2_HT |  | -32.714 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 12; `ORC-PNGZPLVANF.407c76` |  |
+| Ni3Sn2_LT |  | -38.519 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Liu 2004; _cites Predel 1972_ [doi](https://doi.org/10.1016/0040-6031%2872%2987055-2) | Table 3, p. 5, row 6; `ORC-HITWPD4FP6.48f1e6` |  |
+| Ni3Sn2_LT |  | -31.79 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Liu 2004; _cites Predel 1979_ | Table 3, p. 5, row 7; `ORC-3AINQZM2TB.c97eaf` |  |
+| Ni3Sn2_LT |  | -31.28 kJ/mol (basis unstated) | 273 | experimental |  |  | [2] Liu 2004; _cites Korber 1937_ | Table 3, p. 5, row 4; `ORC-HLXBBAFUEO.1b6e65` |  |
+| Ni3Sn2_LT |  | -30.322 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 8; `ORC-PD3UZK5USE.78ec03` |  |
+| Ni3Sn2_LT |  | -28.868 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 9; `ORC-M5SHZYXCN4.8d2264` |  |
+| Ni3Sn2_LT |  | -28.854 kJ/mol (basis unstated) | 273 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 5; `ORC-SSWC3A4JNC.95b042` |  |
+| Ni3Sn4 |  | -33.704 kJ/mol (basis unstated) | 1023 | experimental |  |  | [4] Ghosh 1999; _cites Dannohl 1974_ | Table III, p. 12, row 13; `ORC-LSA7QRYLEE.2402c2` |  |
+| Ni3Sn4 |  | -33.704 kJ/mol (basis unstated) | 1023 | experimental |  |  | [2] Liu 2004; _cites Dannohl 1974_ | Table 3, p. 5, row 13; `ORC-SZR46YCIGY.b71d3c` |  |
+| Ni3Sn4 |  | -30.823 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 15; `ORC-7GNPDZFA7D.e6888f` |  |
+| Ni3Sn4 |  | -29.359 kJ/mol (basis unstated) | 1023 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 14; `ORC-46XZZ52ZWY.338291` |  |
+| Ni3Sn4 |  | -29.359 kJ/mol (basis unstated) | 1023 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 14; `ORC-KD4LBBV73D.1d803e` |  |
+| Ni3Sn4 |  | -25.409 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 12; `ORC-IWL5UCJD4G.be491e` |  |
+| Ni3Sn4 |  | -25.33 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1979_ | Table III, p. 12, row 11; `ORC-TK3AO7PTAZ.efd022` |  |
+| Ni3Sn4(π) |  | -25.68 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003 | Table 5, p. 5, row 12; `ORC-DECTGNHSUV.8c68c3` |  |
+| Ni3Sn4(π) |  | -25.41 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Miettinen 2003; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 5, p. 5, row 11; `ORC-BQXNQJAPGW.a48ba1` |  |
+| Ni3Sn4(π) |  | -25.33 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Miettinen 2003; _cites Predel 1979_ [doi](https://doi.org/10.1016/0040-6031%2879%2985054-6) | Table 5, p. 5, row 10; `ORC-LPWK63T4HM.436cfd` |  |
+| Ni3Sn_LT |  | -26.657 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004; _cites Ghosh 1999_ [doi](https://doi.org/10.1007/s11661-999-0085-x) | Table 3, p. 5, row 2; `ORC-OBR6NVVFVF.8076ac` |  |
+| Ni3Sn_LT |  | -26.31 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Liu 2004; _cites Predel 1979_ | Table 3, p. 5, row 1; `ORC-LPSJTYXMLO.67c96a` |  |
+| Ni3Sn_LT |  | -25.507 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Liu 2004 | Table 3, p. 5, row 3; `ORC-STGC775PB6.de309f` |  |
+| η-Ni3Sn2 |  | -38.644 kJ/mol (basis unstated) | 1023 | experimental |  |  | [4] Ghosh 1999; _cites Dannohl 1974_ | Table III, p. 12, row 9; `ORC-PUXYD4STSZ.5361bc` |  |
+| η-Ni3Sn2 |  | -32.871 kJ/mol (basis unstated) | 1023 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 10; `ORC-BSKLTV7IXM.7e7c13` |  |
+| λ-Ni3Sn |  | -26.657 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 3; `ORC-53D4KPUYUW.53b82e` |  |
+| λ-Ni3Sn |  | -26.31 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1979_ | Table III, p. 12, row 1; `ORC-X3GBTLOG7A.66dbd2` |  |
+| λ-Ni3Sn |  | -19 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Ghosh 1999; _cites F 1988_ | Table III, p. 12, row 2; `ORC-7JDMNVEFG7.a3e26f` |  |
+| λ-Ni3Sn2 |  | -38.519 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1972_ | Table III, p. 12, row 5; `ORC-22YBVWGKYM.5535af` |  |
+| λ-Ni3Sn2 |  | -31.79 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Ghosh 1999; _cites Predel 1979_ | Table III, p. 12, row 6; `ORC-OLLBNQTNDB.0f919f` |  |
+| λ-Ni3Sn2 |  | -31.28 kJ/mol (basis unstated) | 273 | experimental |  |  | [4] Ghosh 1999; _cites Koerber 1937_ | Table III, p. 12, row 4; `ORC-L5LB2LDYHK.8db6ae` |  |
+| λ-Ni3Sn2 |  | -30.322 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [4] Ghosh 1999 | Table III, p. 12, row 8; `ORC-7ZZT6KGEXT.720297` |  |
+| λ-Ni3Sn2 |  | -24 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Ghosh 1999; _cites F 1988_ | Table III, p. 12, row 7; `ORC-3TC6DGSOVJ.6ac2e8` |  |
 
 ## Other properties
 
@@ -331,10 +331,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -344,42 +344,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

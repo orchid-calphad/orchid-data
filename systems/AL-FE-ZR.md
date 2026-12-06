@@ -97,22 +97,22 @@ Table: Enthalpies of formation, Al–Fe–Zr system (16)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Zr(AlxFe1−x)2 Laves |  | -232 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 12; `ORC-XSCUX74MEV.a7c63d` |  |
-| Zr(AlxFe1−x)2 Laves |  | -178 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 13; `ORC-NQYIVN57XT.be6159` |  |
-| Zr(AlxFe1−x)2 Laves |  | -162 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 10; `ORC-DTX5UA73FO.9bca75` |  |
-| Zr(AlxFe1−x)2 Laves |  | -157 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 16; `ORC-MDPVF3UBOB.6db735` |  |
-| Zr(AlxFe1−x)2 Laves |  | -154 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 15; `ORC-WYHHX2Y4UY.3e8209` |  |
-| Zr(AlxFe1−x)2 Laves |  | -153 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 14; `ORC-DCF2M2B2RP.54dda9` |  |
-| Zr(AlxFe1−x)2 Laves |  | -140 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 11; `ORC-WYJRQU6G5S.3b4848` |  |
-| Zr(AlxFe1−x)2 Laves |  | -125 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 9; `ORC-XHYRZUJBUK.f11728` |  |
-| Zr(AlxFe1−x)2 Laves |  | -121 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 7; `ORC-7VC7AKURLA.3244c0` |  |
-| Zr(AlxFe1−x)2 Laves |  | -105 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 8; `ORC-UDA42CULT3.b8cb79` |  |
-| Zr(AlxFe1−x)2 Laves |  | -101 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 4; `ORC-JPWLZVGWQS.50313b` |  |
-| Zr(AlxFe1−x)2 Laves |  | -86 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 5; `ORC-P3SVX6O6IM.343171` |  |
-| Zr(AlxFe1−x)2 Laves |  | -83 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 6; `ORC-W7XRHYEKQV.30ad06` |  |
-| Zr(AlxFe1−x)2 Laves |  | -74 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 3; `ORC-CJDRTAKOBW.073da1` |  |
-| Zr(AlxFe1−x)2 Laves |  | -71 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 1; `ORC-EKR33INWFK.8b4bbf` |  |
-| Zr(AlxFe1−x)2 Laves |  | -71 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 2; `ORC-OAU6ABFW5M.e81e35` |  |
+| Zr(AlxFe1−x)2 Laves |  | -232 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 12; `ORC-XSCUX74MEV.89a038` |  |
+| Zr(AlxFe1−x)2 Laves |  | -178 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 13; `ORC-NQYIVN57XT.bca2fe` |  |
+| Zr(AlxFe1−x)2 Laves |  | -162 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 10; `ORC-DTX5UA73FO.71f234` |  |
+| Zr(AlxFe1−x)2 Laves |  | -157 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 16; `ORC-MDPVF3UBOB.0fe8c5` |  |
+| Zr(AlxFe1−x)2 Laves |  | -154 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 15; `ORC-WYHHX2Y4UY.6c100f` |  |
+| Zr(AlxFe1−x)2 Laves |  | -153 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 14; `ORC-DCF2M2B2RP.39f735` |  |
+| Zr(AlxFe1−x)2 Laves |  | -140 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 11; `ORC-WYJRQU6G5S.3b2be2` |  |
+| Zr(AlxFe1−x)2 Laves |  | -125 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 9; `ORC-XHYRZUJBUK.56882d` |  |
+| Zr(AlxFe1−x)2 Laves |  | -121 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 7; `ORC-7VC7AKURLA.d7301e` |  |
+| Zr(AlxFe1−x)2 Laves |  | -105 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 8; `ORC-UDA42CULT3.251784` |  |
+| Zr(AlxFe1−x)2 Laves |  | -101 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009; _cites Goncalves 1996_ [doi](https://doi.org/10.1016/s0921-4526%2896%2900480-2) | Table 2, p. 5, row 4; `ORC-JPWLZVGWQS.b2936e` |  |
+| Zr(AlxFe1−x)2 Laves |  | -86 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 5; `ORC-P3SVX6O6IM.898ef6` |  |
+| Zr(AlxFe1−x)2 Laves |  | -83 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 6; `ORC-W7XRHYEKQV.b6263f` |  |
+| Zr(AlxFe1−x)2 Laves |  | -74 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 3; `ORC-CJDRTAKOBW.922aca` |  |
+| Zr(AlxFe1−x)2 Laves |  | -71 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Rigaud 2009; _cites Klein 1994_ [doi](https://doi.org/10.1006/jcht.1994.1069) | Table 2, p. 5, row 1; `ORC-EKR33INWFK.856491` |  |
+| Zr(AlxFe1−x)2 Laves |  | -71 kJ/mol (basis unstated) |  | model |  |  | [2] Rigaud 2009 | Table 2, p. 5, row 2; `ORC-OAU6ABFW5M.bcaccc` |  |
 
 ## Sources
 
@@ -123,8 +123,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -134,22 +134,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

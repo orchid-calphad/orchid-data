@@ -110,26 +110,26 @@ Table: Enthalpies of formation, Fe–Ho system (20)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe17Ho2 |  | -5.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 3; `ORC-AWBZOAR45I.96a337` |  |
+| Fe17Ho2 |  | -5.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 3; `ORC-AWBZOAR45I.f6c89c` |  |
 | Fe17Ho2 |  | -4.32 kJ/mol (basis unstated) ± 0.02 | 1066 | experimental |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 2; `ORC-UIPG4H4SKB.b9fcbf` |  |
-| Fe17Ho2 |  | -1.09 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 1; `ORC-ACOWIKVKUE.f7a0f5` |  |
-| Fe17Ho2 |  | -0.295 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 4; `ORC-X2SWNTMAHM.c87067` |  |
-| Fe23Ho6 |  | -6.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 7; `ORC-DZGZXMSEGH.5c7ba8` |  |
-| Fe23Ho6 |  | -6.2 kJ/mol (basis unstated) | 300 | model |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 6; `ORC-WKYXXFHLRY.69285f` |  |
-| Fe23Ho6 |  | -2.12 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 5; `ORC-5Z6DF3IBMI.d07e72` |  |
-| Fe23Ho6 |  | -1.84 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 8; `ORC-QSWE2CZ6ZY.8fa8db` |  |
-| Fe2Ho |  | -9.5 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 15; `ORC-J5ZAPW5P3R.623911` |  |
-| Fe2Ho |  | -6.2 kJ/mol (basis unstated) | 300 | experimental |  |  | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.88ebbd` |  |
-| Fe2Ho |  | -6.2 kJ/mol (basis unstated) | 300 | model |  |  | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 13; `ORC-VATGYD3ZK5.0981b4` |  |
-| Fe2Ho |  | -5.9 kJ/mol (basis unstated) | 290 | experimental |  |  | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.9c8eae` |  |
-| Fe2Ho |  | -4.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2014; _cites Latini 2013_ [doi](https://doi.org/10.1016/j.jct.2012.09.021) | Table 3, p. 3, row 14; `ORC-ZLQBKQ2PQ4.7e7a97` |  |
-| Fe2Ho |  | -3 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 11; `ORC-42OZZ22NRH.9d2805` |  |
-| Fe2Ho |  | -2.97 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 20; `ORC-FJUGJ2NCVS.e15efe` |  |
-| Fe2Ho |  | -2.9 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 3, p. 3, row 12; `ORC-KHGK7NMZJP.7769eb` |  |
-| Fe2Ho |  | -2.65 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.85e37a` |  |
+| Fe17Ho2 |  | -1.09 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 1; `ORC-ACOWIKVKUE.9d0d34` |  |
+| Fe17Ho2 |  | -0.295 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 4; `ORC-X2SWNTMAHM.90d314` |  |
+| Fe23Ho6 |  | -6.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 7; `ORC-DZGZXMSEGH.fb3f6d` |  |
+| Fe23Ho6 |  | -6.2 kJ/mol (basis unstated) | 300 | model |  |  | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 6; `ORC-WKYXXFHLRY.17b6cf` |  |
+| Fe23Ho6 |  | -2.12 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 5; `ORC-5Z6DF3IBMI.62bd42` |  |
+| Fe23Ho6 |  | -1.84 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 8; `ORC-QSWE2CZ6ZY.da2194` |  |
+| Fe2Ho |  | -9.5 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 15; `ORC-J5ZAPW5P3R.65ffa7` |  |
+| Fe2Ho |  | -6.2 kJ/mol (basis unstated) | 300 | experimental |  |  | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.7a4273` |  |
+| Fe2Ho |  | -6.2 kJ/mol (basis unstated) | 300 | model |  |  | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 13; `ORC-VATGYD3ZK5.857c8a` |  |
+| Fe2Ho |  | -5.9 kJ/mol (basis unstated) | 290 | experimental |  |  | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.dd27e9` |  |
+| Fe2Ho |  | -4.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2014; _cites Latini 2013_ [doi](https://doi.org/10.1016/j.jct.2012.09.021) | Table 3, p. 3, row 14; `ORC-ZLQBKQ2PQ4.11012a` |  |
+| Fe2Ho |  | -3 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 11; `ORC-42OZZ22NRH.b8ccc9` |  |
+| Fe2Ho |  | -2.97 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Pauling_ | Table 3, p. 3, row 20; `ORC-FJUGJ2NCVS.2c7e12` |  |
+| Fe2Ho |  | -2.9 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 3, p. 3, row 12; `ORC-KHGK7NMZJP.42b27c` |  |
+| Fe2Ho |  | -2.65 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.bcbe99` |  |
 | Fe2Ho |  | -2.6 kJ/mol (basis unstated) ± 3.3 | 1373 | experimental |  |  | [1] Kardellass 2014; _cites Meschel 2013_ [doi](https://doi.org/10.1016/j.jallcom.2012.11.035) | Table 3, p. 3, row 16; `ORC-NHNYJN3TVX.65dd16` |  |
-| Fe3Ho |  | -2.52 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 10; `ORC-7GTK6GP2WU.164376` |  |
-| Fe3Ho |  | -2 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 9; `ORC-NXERYNGQOW.20f9e2` |  |
+| Fe3Ho |  | -2.52 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014 | Table 3, p. 3, row 10; `ORC-7GTK6GP2WU.dcaeb4` |  |
+| Fe3Ho |  | -2 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 3, row 9; `ORC-NXERYNGQOW.2ccc98` |  |
 
 ## Other properties
 
@@ -172,7 +172,7 @@ Table: Formation, Fe–Ho system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation | 1.8 J/mol (basis unstated)/K | 298.15 | Fe17Ho2; _alloy: Ho 0.105263_ | model | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 3; `ORC-AWBZOAR45I.04c0ca` |  |
+| Entropy of formation | 1.8 J/mol (basis unstated)/K | 298.15 | Fe17Ho2; _alloy: Ho 0.105263_ | model | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 3; `ORC-AWBZOAR45I.094eb3` |  |
 | Entropy of formation | 0.85 J/mol (basis unstated)/K ± 0.01 | 1066 | Fe17Ho2; _alloy: Ho 0.105263_ | experimental | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 3, row 2; `ORC-UIPG4H4SKB.31fda0` |  |
 
 ### Heat capacity / entropy / enthalpy (13)
@@ -181,19 +181,19 @@ Table: Heat capacity / entropy / enthalpy, Fe–Ho system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Entropy of formation_ | 41.63 J/mol (basis unstated)/K | 290 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.694280` |  |
-| Entropy; _printed: Entropy of formation_ | 38.03 J/mol (basis unstated)/K | 298.15 | Fe17Ho2; _alloy: Ho 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 4; `ORC-X2SWNTMAHM.58fe1f` |  |
-| Entropy; _printed: Entropy of formation_ | 43.15 J/mol (basis unstated)/K | 298.15 | Fe23Ho6; _alloy: Ho 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 8; `ORC-QSWE2CZ6ZY.70e2aa` |  |
-| Entropy; _printed: Entropy of formation_ | 49.18 J/mol (basis unstated)/K | 298.15 | Fe2Ho; _alloy: Ho 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.629c33` |  |
-| Entropy; _printed: Entropy of formation_ | 45.02 J/mol (basis unstated)/K | 298.15 | Fe3Ho; _alloy: Ho 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 10; `ORC-7GTK6GP2WU.9376e3` |  |
-| Entropy; _printed: Entropy of formation_ | 42.66 J/mol (basis unstated)/K | 300 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.c0b072` |  |
-| Entropy; _printed: Entropy of formation_ | 42.66 J/mol (basis unstated)/K | 300 | Fe2Ho; _alloy: Ho 0.333333_ | model | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 13; `ORC-VATGYD3ZK5.bbf17c` |  |
-| Heat capacity | 30.09 J/mol (basis unstated)/K | 290 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.32961b` |  |
-| Heat capacity | 24.71 J/mol (basis unstated)/K | 298.15 | Fe17Ho2; _alloy: Ho 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 4; `ORC-X2SWNTMAHM.fdb434` |  |
-| Heat capacity | 24.98 J/mol (basis unstated)/K | 298.15 | Fe23Ho6; _alloy: Ho 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 8; `ORC-QSWE2CZ6ZY.6cf63f` |  |
-| Heat capacity | 25.33 J/mol (basis unstated)/K | 298.15 | Fe2Ho; _alloy: Ho 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.751e44` |  |
-| Heat capacity | 25.11 J/mol (basis unstated)/K | 298.15 | Fe3Ho; _alloy: Ho 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 10; `ORC-7GTK6GP2WU.b9726c` |  |
-| Heat capacity | 30.45 J/mol (basis unstated)/K | 300 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.524bc5` |  |
+| Entropy; _printed: Entropy of formation_ | 41.63 J/mol (basis unstated)/K | 290 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.8d0e69` |  |
+| Entropy; _printed: Entropy of formation_ | 38.03 J/mol (basis unstated)/K | 298.15 | Fe17Ho2; _alloy: Ho 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 4; `ORC-X2SWNTMAHM.74bf1f` |  |
+| Entropy; _printed: Entropy of formation_ | 43.15 J/mol (basis unstated)/K | 298.15 | Fe23Ho6; _alloy: Ho 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 8; `ORC-QSWE2CZ6ZY.226fb4` |  |
+| Entropy; _printed: Entropy of formation_ | 49.18 J/mol (basis unstated)/K | 298.15 | Fe2Ho; _alloy: Ho 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.1cc7c7` |  |
+| Entropy; _printed: Entropy of formation_ | 45.02 J/mol (basis unstated)/K | 298.15 | Fe3Ho; _alloy: Ho 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 10; `ORC-7GTK6GP2WU.3a109d` |  |
+| Entropy; _printed: Entropy of formation_ | 42.66 J/mol (basis unstated)/K | 300 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.893204` |  |
+| Entropy; _printed: Entropy of formation_ | 42.66 J/mol (basis unstated)/K | 300 | Fe2Ho; _alloy: Ho 0.333333_ | model | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 13; `ORC-VATGYD3ZK5.ca5a93` |  |
+| Heat capacity | 30.09 J/mol (basis unstated)/K | 290 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 18; `ORC-RV44IPUBUO.5616f1` |  |
+| Heat capacity | 24.71 J/mol (basis unstated)/K | 298.15 | Fe17Ho2; _alloy: Ho 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 4; `ORC-X2SWNTMAHM.f10db2` |  |
+| Heat capacity | 24.98 J/mol (basis unstated)/K | 298.15 | Fe23Ho6; _alloy: Ho 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 8; `ORC-QSWE2CZ6ZY.4af988` |  |
+| Heat capacity | 25.33 J/mol (basis unstated)/K | 298.15 | Fe2Ho; _alloy: Ho 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 17; `ORC-VUH3JZJG6S.725e33` |  |
+| Heat capacity | 25.11 J/mol (basis unstated)/K | 298.15 | Fe3Ho; _alloy: Ho 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 3, row 10; `ORC-7GTK6GP2WU.3df501` |  |
+| Heat capacity | 30.45 J/mol (basis unstated)/K | 300 | Fe2Ho; _alloy: Ho 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 3, p. 3, row 19; `ORC-O4O4JBXJXL.096108` |  |
 
 ## Sources
 
@@ -203,10 +203,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -216,42 +216,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

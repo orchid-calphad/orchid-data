@@ -39,14 +39,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:BCC_A2, tdb:CoLa-24Liu.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): BCC_A2, type code %B, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): BCC_A2, type code %B, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : CO LA% : VA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): BCC_A2, type code %B, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): BCC_A2, type code %B, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -76,14 +76,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:CO13LA_D23, tdb:CoLa-24Liu.tdb:CO13LA_D23
 
 ### TDB models of CO13LA_D23 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): CO13LA_D23, type code %A, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): CO13LA_D23, type code %A, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 46: PHASE CO13LA_D23 %A 2 13 1 !
 47: CONST CO13LA_D23 : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): CO13LA_D23, type code %A, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): CO13LA_D23, type code %A, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 50: PHASE CO13LA_D23 %A 2 13 1 !
@@ -115,14 +115,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:CO19LA5, tdb:CoLa-24Liu.tdb:CO19LA5
 
 ### TDB models of CO19LA5 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): CO19LA5, type code %A, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): CO19LA5, type code %A, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 56: PHASE CO19LA5 %A 2 19 5 !
 57: CONST CO19LA5 : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): CO19LA5, type code %A, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): CO19LA5, type code %A, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 60: PHASE CO19LA5 %A 2 19 5 !
@@ -154,14 +154,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:CO23LA27, tdb:CoLa-24Liu.tdb:CO23LA27
 
 ### TDB models of CO23LA27 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): CO23LA27, type code %, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): CO23LA27, type code %, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 72: PHASE CO23LA27 % 2 23 27 !
 73: CONST CO23LA27 : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): CO23LA27, type code %, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): CO23LA27, type code %, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 76: PHASE CO23LA27 % 2 23 27 !
@@ -193,14 +193,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:CO3LA2, tdb:CoLa-24Liu.tdb:CO3LA2
 
 ### TDB models of CO3LA2 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): CO3LA2, type code %, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): CO3LA2, type code %, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 67: PHASE CO3LA2 % 2 3 2 !
 68: CONST CO3LA2 : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): CO3LA2, type code %, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): CO3LA2, type code %, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 71: PHASE CO3LA2 % 2 3 2 !
@@ -230,14 +230,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:CO5LA_D2D, tdb:CoLa-24Liu.tdb:CO5LA_D2D
 
 ### TDB models of CO5LA_D2D (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): CO5LA_D2D, type code %A, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): CO5LA_D2D, type code %A, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 51: PHASE CO5LA_D2D %A 2 5 1 !
 52: CONST CO5LA_D2D : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): CO5LA_D2D, type code %A, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): CO5LA_D2D, type code %A, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 55: PHASE CO5LA_D2D %A 2 5 1 !
@@ -274,14 +274,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:CO7LA2, tdb:CoLa-24Liu.tdb:CO7LA2
 
 ### TDB models of CO7LA2 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): CO7LA2, type code %A, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): CO7LA2, type code %A, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 62: PHASE CO7LA2 %A 2 7 2 !
 63: CONST CO7LA2 : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): CO7LA2, type code %A, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): CO7LA2, type code %A, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 66: PHASE CO7LA2 %A 2 7 2 !
@@ -314,14 +314,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:COLA3_D011, tdb:CoLa-24Liu.tdb:COLA3_D011
 
 ### TDB models of COLA3_D011 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): COLA3_D011, type code %, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): COLA3_D011, type code %, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 77: PHASE COLA3_D011 % 2 1 3 !
 78: CONST COLA3_D011 : CO : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): COLA3_D011, type code %, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): COLA3_D011, type code %, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 81: PHASE COLA3_D011 % 2 1 3 !
@@ -350,14 +350,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:DHCP, tdb:CoLa-24Liu.tdb:DHCP
 
 ### TDB models of DHCP (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): DHCP, type code %, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): DHCP, type code %, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 41: PHASE DHCP % 1 1 !
 42: CONST DHCP : LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): DHCP, type code %, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): DHCP, type code %, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 45: PHASE DHCP % 1 1 !
@@ -386,14 +386,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:FCC_A1, tdb:CoLa-24Liu.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): FCC_A1, type code %A, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): FCC_A1, type code %A, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CO% LA% : VA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): FCC_A1, type code %A, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): FCC_A1, type code %A, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -421,14 +421,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:HCP_A3, tdb:CoLa-24Liu.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): HCP_A3, type code %A, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): HCP_A3, type code %A, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : CO : VA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): HCP_A3, type code %A, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): HCP_A3, type code %A, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
@@ -457,14 +457,14 @@ _tdb: _tdb:CoLa-08Wan.tdb:LIQUID, tdb:CoLa-24Liu.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[CoLa-08Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-08Wan.tdb): LIQUID, type code %, sha256 `0b3d3f1eb4712d81…`
+[CoLa-08Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-08Wan.tdb): LIQUID, type code %, sha256 `0b3d3f1eb4712d81…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CO LA : !
 ~~~~
 
-[CoLa-24Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CoLa-24Liu.tdb): LIQUID, type code %, sha256 `1f229b6d94fecc03…`
+[CoLa-24Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoLa-24Liu.tdb): LIQUID, type code %, sha256 `1f229b6d94fecc03…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -480,8 +480,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -491,22 +491,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

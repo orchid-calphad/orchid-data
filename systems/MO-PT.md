@@ -86,33 +86,33 @@ Table: Enthalpies of formation, Mo–Pt system (28)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | A1 |  | -27.1 kJ/mol (basis unstated) ± 4.2 | 298.15 | experimental |  |  | [1] Fiorani 2024; _cites My 2009_ | Table 4, p. 20, row 5; `ORC-5XGS7DPTPP.070b11` |  |
-| A1 |  | -25.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 10; `ORC-OBTGBJCVW2.433e32` |  |
+| A1 |  | -25.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 10; `ORC-OBTGBJCVW2.3be77e` |  |
 | A15 |  | -13 kJ/mol (basis unstated) ± 1.9 | 1768 | experimental |  |  | [1] Fiorani 2024; _cites My 2009_ | Table 4, p. 20, row 1; `ORC-LNJMJGZHHD.64dd0c` |  |
-| A15 |  | -10.839 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 18; `ORC-KKDDKR6IEK` |  |
-| A15 |  | -10.828 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 17; `ORC-KPOAGASRHG` |  |
-| A15 |  | -10.444 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 19; `ORC-SBTTAYJSBJ` |  |
-| A15 |  | -10.437 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 20; `ORC-E3Q2BQQXUL` |  |
-| A15 |  | -7.4 kJ/mol (basis unstated) | 1768 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 6; `ORC-LIKO753U43.0dda70` |  |
-| B19 |  | -34.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Lu 1994_ [doi](https://doi.org/10.1103/physrevb.50.5962) | Table 5, p. 21, row 14; `ORC-JBZEHEG2ZJ` |  |
-| B19 |  | -30.661 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 12; `ORC-7CLKYH3SFA` |  |
-| B19 |  | -30.65 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 13; `ORC-GZKPR7Z7CM` |  |
+| A15 |  | -10.839 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 18; `ORC-KKDDKR6IEK.b5b2a8` |  |
+| A15 |  | -10.828 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 17; `ORC-KPOAGASRHG.217708` |  |
+| A15 |  | -10.444 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 19; `ORC-SBTTAYJSBJ.8c623c` |  |
+| A15 |  | -10.437 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 20; `ORC-E3Q2BQQXUL.f524d7` |  |
+| A15 |  | -7.4 kJ/mol (basis unstated) | 1768 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 6; `ORC-LIKO753U43.294ae9` |  |
+| B19 |  | -34.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Lu 1994_ [doi](https://doi.org/10.1103/physrevb.50.5962) | Table 5, p. 21, row 14; `ORC-JBZEHEG2ZJ.d1fdc1` |  |
+| B19 |  | -30.661 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 12; `ORC-7CLKYH3SFA.a11f0e` |  |
+| B19 |  | -30.65 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 13; `ORC-GZKPR7Z7CM.9f9a8a` |  |
 | B19 |  | -27.7 kJ/mol (basis unstated) ± 3.9 | 298.15 | experimental |  |  | [1] Fiorani 2024; _cites My 2009_ | Table 4, p. 20, row 3; `ORC-JR3WTVRLRF.0b3990` |  |
-| B19 |  | -26.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 8; `ORC-ZR673LM2HY.ab1583` |  |
+| B19 |  | -26.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 8; `ORC-ZR673LM2HY.1a6af7` |  |
 | D019 |  | -26.1 kJ/mol (basis unstated) ± 4.9 | 298.15 | experimental |  |  | [1] Fiorani 2024; _cites My 2009_ | Table 4, p. 20, row 2; `ORC-W4XYTZRI52.a38c00` |  |
-| D019 |  | -22.026 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 11; `ORC-RDN62W5E3D` |  |
-| D019 |  | -22.005 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 10; `ORC-RHZEHTD3UW` |  |
-| D019 |  | -17.9 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 7; `ORC-FODZCK7KOL.92b3f6` |  |
-| D019 |  | -6.445 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 8; `ORC-XY26J5JBU5` |  |
-| D019 |  | -6.409 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 9; `ORC-VQMAGYP7A5` |  |
-| MoPt2 |  | -37.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Curtarolo 2005_ [doi](https://doi.org/10.1016/j.calphad.2005.01.002) | Table 5, p. 21, row 6; `ORC-EG3YLFFPFT` |  |
-| MoPt2 |  | -37.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Lu 1994_ [doi](https://doi.org/10.1103/physrevb.50.5962) | Table 5, p. 21, row 5; `ORC-QG5YOAORUT` |  |
-| MoPt2 |  | -37.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Stojkovic 2008_ [doi](https://doi.org/10.1103/physrevb.77.193111) | Table 5, p. 21, row 7; `ORC-UMNLX7ZOXL` |  |
+| D019 |  | -22.026 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 11; `ORC-RDN62W5E3D.a0fab1` |  |
+| D019 |  | -22.005 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 10; `ORC-RHZEHTD3UW.b79bac` |  |
+| D019 |  | -17.9 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 7; `ORC-FODZCK7KOL.e0e959` |  |
+| D019 |  | -6.445 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 8; `ORC-XY26J5JBU5.078f6b` |  |
+| D019 |  | -6.409 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 9; `ORC-VQMAGYP7A5.39fd47` |  |
+| MoPt2 |  | -37.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Curtarolo 2005_ [doi](https://doi.org/10.1016/j.calphad.2005.01.002) | Table 5, p. 21, row 6; `ORC-EG3YLFFPFT.8cd9e2` |  |
+| MoPt2 |  | -37.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Lu 1994_ [doi](https://doi.org/10.1103/physrevb.50.5962) | Table 5, p. 21, row 5; `ORC-QG5YOAORUT.aec361` |  |
+| MoPt2 |  | -37.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024; _cites Stojkovic 2008_ [doi](https://doi.org/10.1103/physrevb.77.193111) | Table 5, p. 21, row 7; `ORC-UMNLX7ZOXL.a999f5` |  |
 | MoPt2 |  | -36.9 kJ/mol (basis unstated) ± 1.8 | 298.15 | experimental |  |  | [1] Fiorani 2024; _cites My 2009_ | Table 4, p. 20, row 4; `ORC-XCPAW7JWPV.4acb9f` |  |
-| MoPt2 |  | -34.707 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 3; `ORC-UFFA4FS7BJ` |  |
-| MoPt2 |  | -34.639 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 4; `ORC-BGP3AMEMF7` |  |
-| MoPt2 |  | -32.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 9; `ORC-DVNUG26LLC.2acbec` |  |
-| MoPt2 |  | -4.053 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 2; `ORC-FWJ35QJEE4` |  |
-| MoPt2 |  | -4.049 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 1; `ORC-J34TXAXP7C` |  |
+| MoPt2 |  | -34.707 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 3; `ORC-UFFA4FS7BJ.154f20` |  |
+| MoPt2 |  | -34.639 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 4; `ORC-BGP3AMEMF7.ae89c7` |  |
+| MoPt2 |  | -32.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Fiorani 2024 | Table 4, p. 20, row 9; `ORC-DVNUG26LLC.4298ee` |  |
+| MoPt2 |  | -4.053 kJ/mol (basis unstated) | 0 | model |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 2; `ORC-FWJ35QJEE4.73cc52` |  |
+| MoPt2 |  | -4.049 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Fiorani 2024 | Table 5, p. 21, row 1; `ORC-J34TXAXP7C.7b8228` |  |
 
 ## Other properties
 
@@ -173,10 +173,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -186,42 +186,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

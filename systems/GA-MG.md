@@ -220,16 +220,16 @@ Table: Enthalpies of formation, Ga–Mg system (10)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mg2Ga | [GaMg2](https://data.orchid-project.org/compounds/GaMg2.html) | -11.7 kJ/mol-atom |  | model | -13.198 (mp-aaaabtiw) | -13.43 (oqmd-17255) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 29; `ORC-2MKDGJWQTX` |  |
-| Mg2Ga | [GaMg2](https://data.orchid-project.org/compounds/GaMg2.html) | -11.4 kJ/mol-atom |  | model | -13.198 (mp-aaaabtiw) | -13.43 (oqmd-17255) | [3] Notin 1991 | Table 5, p. 11, row 30; `ORC-Y4BQRNPLJT` |  |
-| Mg2Ga5 | [Ga5Mg2](https://data.orchid-project.org/compounds/Ga5Mg2.html) | -9.9 kJ/mol-atom |  | model | -11.993 (mp-aaaaboye) | -11.65 (oqmd-4243) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 35; `ORC-2J45CN6G3L` |  |
-| Mg2Ga5 | [Ga5Mg2](https://data.orchid-project.org/compounds/Ga5Mg2.html) | -9.7 kJ/mol-atom |  | model | -11.993 (mp-aaaaboye) | -11.65 (oqmd-4243) | [3] Notin 1991 | Table 5, p. 11, row 36; `ORC-P663O3OAQE` |  |
-| Mg5Ga2 | [Ga2Mg5](https://data.orchid-project.org/compounds/Ga2Mg5.html) | -10.9 kJ/mol-atom |  | model | -12.423 (mp-aaaaacqc) | -12.409 (oqmd-30297) | [3] Notin 1991 | Table 5, p. 11, row 28; `ORC-DN265ZCGMN` |  |
-| Mg5Ga2 | [Ga2Mg5](https://data.orchid-project.org/compounds/Ga2Mg5.html) | -10.9 kJ/mol-atom |  | model | -12.423 (mp-aaaaacqc) | -12.409 (oqmd-30297) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 27; `ORC-P3LGFCA5SH` |  |
-| MgGa | [GaMg](https://data.orchid-project.org/compounds/GaMg.html) | -13.1 kJ/mol-atom |  | model | -14.31 (mp-aaackhid) | -14.697 (oqmd-17254) | [3] Notin 1991 | Table 5, p. 11, row 32; `ORC-WSBEJZWMYI` |  |
-| MgGa | [GaMg](https://data.orchid-project.org/compounds/GaMg.html) | -13 kJ/mol-atom |  | model | -14.31 (mp-aaackhid) | -14.697 (oqmd-17254) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 31; `ORC-XOJ5EY2JAW` |  |
-| MgGa2 | [Ga2Mg](https://data.orchid-project.org/compounds/Ga2Mg.html) | -11.4 kJ/mol-atom |  | model | -12.026 (mp-aaaabtix) | -12.647 (oqmd-4242) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 33; `ORC-PGAZTQ253I` |  |
-| MgGa2 | [Ga2Mg](https://data.orchid-project.org/compounds/Ga2Mg.html) | -10.3 kJ/mol-atom |  | model | -12.026 (mp-aaaabtix) | -12.647 (oqmd-4242) | [3] Notin 1991 | Table 5, p. 11, row 34; `ORC-GJUKP26WGM` |  |
+| Mg2Ga | [GaMg2](https://data.orchid-project.org/compounds/GaMg2.html) | -11.7 kJ/mol-atom |  | model | -13.198 (mp-aaaabtiw) | -13.43 (oqmd-17255) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 29; `ORC-2MKDGJWQTX.769eaf` |  |
+| Mg2Ga | [GaMg2](https://data.orchid-project.org/compounds/GaMg2.html) | -11.4 kJ/mol-atom |  | model | -13.198 (mp-aaaabtiw) | -13.43 (oqmd-17255) | [3] Notin 1991 | Table 5, p. 11, row 30; `ORC-Y4BQRNPLJT.92ec37` |  |
+| Mg2Ga5 | [Ga5Mg2](https://data.orchid-project.org/compounds/Ga5Mg2.html) | -9.9 kJ/mol-atom |  | model | -11.993 (mp-aaaaboye) | -11.65 (oqmd-4243) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 35; `ORC-2J45CN6G3L.aabe0d` |  |
+| Mg2Ga5 | [Ga5Mg2](https://data.orchid-project.org/compounds/Ga5Mg2.html) | -9.7 kJ/mol-atom |  | model | -11.993 (mp-aaaaboye) | -11.65 (oqmd-4243) | [3] Notin 1991 | Table 5, p. 11, row 36; `ORC-P663O3OAQE.f06fcf` |  |
+| Mg5Ga2 | [Ga2Mg5](https://data.orchid-project.org/compounds/Ga2Mg5.html) | -10.9 kJ/mol-atom |  | model | -12.423 (mp-aaaaacqc) | -12.409 (oqmd-30297) | [3] Notin 1991 | Table 5, p. 11, row 28; `ORC-DN265ZCGMN.95e187` |  |
+| Mg5Ga2 | [Ga2Mg5](https://data.orchid-project.org/compounds/Ga2Mg5.html) | -10.9 kJ/mol-atom |  | model | -12.423 (mp-aaaaacqc) | -12.409 (oqmd-30297) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 27; `ORC-P3LGFCA5SH.7928b3` |  |
+| MgGa | [GaMg](https://data.orchid-project.org/compounds/GaMg.html) | -13.1 kJ/mol-atom |  | model | -14.31 (mp-aaackhid) | -14.697 (oqmd-17254) | [3] Notin 1991 | Table 5, p. 11, row 32; `ORC-WSBEJZWMYI.edbd3c` |  |
+| MgGa | [GaMg](https://data.orchid-project.org/compounds/GaMg.html) | -13 kJ/mol-atom |  | model | -14.31 (mp-aaackhid) | -14.697 (oqmd-17254) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 31; `ORC-XOJ5EY2JAW.20e1ca` |  |
+| MgGa2 | [Ga2Mg](https://data.orchid-project.org/compounds/Ga2Mg.html) | -11.4 kJ/mol-atom |  | model | -12.026 (mp-aaaabtix) | -12.647 (oqmd-4242) | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 33; `ORC-PGAZTQ253I.5f85e7` |  |
+| MgGa2 | [Ga2Mg](https://data.orchid-project.org/compounds/Ga2Mg.html) | -10.3 kJ/mol-atom |  | model | -12.026 (mp-aaaabtix) | -12.647 (oqmd-4242) | [3] Notin 1991 | Table 5, p. 11, row 34; `ORC-GJUKP26WGM.d734bf` |  |
 
 ## Other properties
 
@@ -253,21 +253,21 @@ Table: Formation, Ga–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfES_ | -3 J/mol-atom/K |  | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 19; `ORC-DV5RRTQAIA` |  |
-| Entropy of formation; _printed: ΔfES_ | -2.6 J/mol-atom/K |  | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991 | Table 5, p. 11, row 20; `ORC-VKJLL3DIB4` |  |
-| Entropy of formation; _printed: ΔfES_ | -1.4 J/mol-atom/K |  | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991 | Table 5, p. 11, row 26; `ORC-GPRWM2GI4F` |  |
-| Entropy of formation; _printed: ΔfES_ | -2.9 J/mol-atom/K |  | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 25; `ORC-QCIHT3NZE2` |  |
-| Entropy of formation; _printed: ΔfES_ | -3.1 J/mol-atom/K |  | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991 | Table 5, p. 11, row 18; `ORC-3RNCB5FUD2` |  |
-| Entropy of formation; _printed: ΔfES_ | -3.4 J/mol-atom/K |  | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 17; `ORC-P7JDHKCYNT` |  |
-| Entropy of formation; _printed: ΔfES_ | -3 J/mol-atom/K |  | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 21; `ORC-C3KTVOQJJP` |  |
-| Entropy of formation; _printed: ΔfES_ | -3 J/mol-atom/K |  | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 22; `ORC-N7PDKJCNU6` |  |
-| Entropy of formation; _printed: ΔfES_ | -2.7 J/mol-atom/K |  | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 23; `ORC-IGQCBBTZYE` |  |
-| Entropy of formation; _printed: ΔfES_ | -0.6 J/mol-atom/K |  | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991 | Table 5, p. 11, row 24; `ORC-WHV3RCU6HQ` |  |
-| Entropy of formation; _printed: ΔformS_ | 3.61 J/mol-atom/K | 511.8 | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991 | Table 4, p. 10, row 5; `ORC-AUWGLLWV7H.0d7810` |  |
-| Entropy of formation; _printed: ΔformS_ | 4.75 J/mol-atom/K | 555.5 | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991 | Table 4, p. 10, row 4; `ORC-DBMALPJ7QF.099160` |  |
-| Entropy of formation; _printed: ΔformS_ | 2.78 J/mol-atom/K | 642.7 | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991 | Table 4, p. 10, row 3; `ORC-GT2CXFPMRU.298f74` |  |
-| Entropy of formation; _printed: ΔformS_ | 2.73 J/mol-atom/K | 716.5 | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991 | Table 4, p. 10, row 2; `ORC-T7ENUUBEAU.45096b` |  |
-| Entropy of formation; _printed: ΔformS_ | 1.92 J/mol-atom/K | 736 | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991 | Table 4, p. 10, row 1; `ORC-NAJC5KI6MZ.1e8d17` |  |
+| Entropy of formation; _printed: ΔfES_ | -3 J/mol-atom/K |  | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 19; `ORC-DV5RRTQAIA.e2b98f` |  |
+| Entropy of formation; _printed: ΔfES_ | -2.6 J/mol-atom/K |  | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991 | Table 5, p. 11, row 20; `ORC-VKJLL3DIB4.647018` |  |
+| Entropy of formation; _printed: ΔfES_ | -1.4 J/mol-atom/K |  | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991 | Table 5, p. 11, row 26; `ORC-GPRWM2GI4F.fafb9d` |  |
+| Entropy of formation; _printed: ΔfES_ | -2.9 J/mol-atom/K |  | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 25; `ORC-QCIHT3NZE2.e25883` |  |
+| Entropy of formation; _printed: ΔfES_ | -3.1 J/mol-atom/K |  | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991 | Table 5, p. 11, row 18; `ORC-3RNCB5FUD2.fe9bf2` |  |
+| Entropy of formation; _printed: ΔfES_ | -3.4 J/mol-atom/K |  | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 17; `ORC-P7JDHKCYNT.74bc94` |  |
+| Entropy of formation; _printed: ΔfES_ | -3 J/mol-atom/K |  | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 21; `ORC-C3KTVOQJJP.5a0efc` |  |
+| Entropy of formation; _printed: ΔfES_ | -3 J/mol-atom/K |  | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 22; `ORC-N7PDKJCNU6.d5ac93` |  |
+| Entropy of formation; _printed: ΔfES_ | -2.7 J/mol-atom/K |  | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 23; `ORC-IGQCBBTZYE.7da351` |  |
+| Entropy of formation; _printed: ΔfES_ | -0.6 J/mol-atom/K |  | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991 | Table 5, p. 11, row 24; `ORC-WHV3RCU6HQ.a77986` |  |
+| Entropy of formation; _printed: ΔformS_ | 3.61 J/mol-atom/K | 511.8 | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991 | Table 4, p. 10, row 5; `ORC-AUWGLLWV7H.ce077e` |  |
+| Entropy of formation; _printed: ΔformS_ | 4.75 J/mol-atom/K | 555.5 | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991 | Table 4, p. 10, row 4; `ORC-DBMALPJ7QF.477e76` |  |
+| Entropy of formation; _printed: ΔformS_ | 2.78 J/mol-atom/K | 642.7 | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991 | Table 4, p. 10, row 3; `ORC-GT2CXFPMRU.8961b0` |  |
+| Entropy of formation; _printed: ΔformS_ | 2.73 J/mol-atom/K | 716.5 | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991 | Table 4, p. 10, row 2; `ORC-T7ENUUBEAU.d5ff49` |  |
+| Entropy of formation; _printed: ΔformS_ | 1.92 J/mol-atom/K | 736 | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991 | Table 4, p. 10, row 1; `ORC-NAJC5KI6MZ.9cd8e5` |  |
 
 ### Mixing / partial (16)
 
@@ -275,22 +275,22 @@ Table: Mixing / partial, Ga–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| g mix partial; _printed: ΔGMg_ | -26.5 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 5; `ORC-2S6AOA6HUI.35cbf8` |  |
-| g mix partial; _printed: ΔGMg_ | -26.3 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 6; `ORC-5R5NRUVK3Z.94d989` |  |
-| g mix partial; _printed: ΔGMg_ | -14.3 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 4; `ORC-BQY3CIXGGS.aa9def` |  |
-| g mix partial; _printed: ΔGMg_ | -14.7 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 3; `ORC-BXF5BCKDHM.53d97f` |  |
-| g mix partial; _printed: ΔGMg_ | -41 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 8; `ORC-GZM3PDQVT6.46ff18` |  |
-| g mix partial; _printed: ΔGMg_ | -5.6 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 2; `ORC-JPN5PO7THS.d533c5` |  |
-| g mix partial; _printed: ΔGMg_ | -41.2 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 7; `ORC-ONPJK5PLM6.34a37a` |  |
-| g mix partial; _printed: ΔGMg_ | -5 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 1; `ORC-SXIIVRQCAG.d0bbb2` |  |
-| g mix partial; _printed: ΔGMg_ | -5.7 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 10; `ORC-34K3EFJJUE.00a69f` |  |
-| g mix partial; _printed: ΔGMg_ | -42.6 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 15; `ORC-EERCLQV6BB.83c3ff` |  |
-| g mix partial; _printed: ΔGMg_ | -26.5 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 14; `ORC-IFU4ZDISUJ.40ff07` |  |
-| g mix partial; _printed: ΔGMg_ | -42.7 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 16; `ORC-JPBMC5ZZYX.15b8fd` |  |
-| g mix partial; _printed: ΔGMg_ | -5.6 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 9; `ORC-Q733YS5UPG.48691c` |  |
-| g mix partial; _printed: ΔGMg_ | -14.4 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 12; `ORC-W3ZHBAP7EW.33c5fd` |  |
-| g mix partial; _printed: ΔGMg_ | -14.7 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 11; `ORC-YTZBXDRVWY.210ded` |  |
-| g mix partial; _printed: ΔGMg_ | -26.6 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 13; `ORC-YXQGLCGJZ3.cff1a3` |  |
+| g mix partial; _printed: ΔGMg_ | -26.5 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 5; `ORC-2S6AOA6HUI.b0af4a` |  |
+| g mix partial; _printed: ΔGMg_ | -26.3 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 6; `ORC-5R5NRUVK3Z.8f42f4` |  |
+| g mix partial; _printed: ΔGMg_ | -14.3 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 4; `ORC-BQY3CIXGGS.3097ee` |  |
+| g mix partial; _printed: ΔGMg_ | -14.7 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 3; `ORC-BXF5BCKDHM.b2474b` |  |
+| g mix partial; _printed: ΔGMg_ | -41 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 8; `ORC-GZM3PDQVT6.592bb6` |  |
+| g mix partial; _printed: ΔGMg_ | -5.6 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 2; `ORC-JPN5PO7THS.86829d` |  |
+| g mix partial; _printed: ΔGMg_ | -41.2 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 7; `ORC-ONPJK5PLM6.2ef7ac` |  |
+| g mix partial; _printed: ΔGMg_ | -5 kJ/mol-atom | 770 | liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 1; `ORC-SXIIVRQCAG.f49fe6` |  |
+| g mix partial; _printed: ΔGMg_ | -5.7 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 10; `ORC-34K3EFJJUE.ac0f4f` |  |
+| g mix partial; _printed: ΔGMg_ | -42.6 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 15; `ORC-EERCLQV6BB.e1b368` |  |
+| g mix partial; _printed: ΔGMg_ | -26.5 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 14; `ORC-IFU4ZDISUJ.d853f2` |  |
+| g mix partial; _printed: ΔGMg_ | -42.7 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 16; `ORC-JPBMC5ZZYX.406d84` |  |
+| g mix partial; _printed: ΔGMg_ | -5.6 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 9; `ORC-Q733YS5UPG.f82a63` |  |
+| g mix partial; _printed: ΔGMg_ | -14.4 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 12; `ORC-W3ZHBAP7EW.6ffc20` |  |
+| g mix partial; _printed: ΔGMg_ | -14.7 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 11; `ORC-YTZBXDRVWY.44c604` |  |
+| g mix partial; _printed: ΔGMg_ | -26.6 kJ/mol-atom | 900 | liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 13; `ORC-YXQGLCGJZ3.9c3da2` |  |
 
 ### Heat capacity / entropy / enthalpy (5)
 
@@ -298,11 +298,11 @@ Table: Heat capacity / entropy / enthalpy, Ga–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔmeltS_ | 15.4 J K−1 (mol at)−1 | 511.8 | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991 | Table 4, p. 10, row 5; `ORC-AUWGLLWV7H.33114f` |  |
-| Entropy; _printed: ΔmeltS_ | 13.76 J K−1 (mol at)−1 | 555.5 | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991 | Table 4, p. 10, row 4; `ORC-DBMALPJ7QF.5ddffd` |  |
-| Entropy; _printed: ΔmeltS_ | 13.64 J K−1 (mol at)−1 | 642.7 | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991 | Table 4, p. 10, row 3; `ORC-GT2CXFPMRU.a5f194` |  |
-| Entropy; _printed: ΔmeltS_ | 11.7 J K−1 (mol at)−1 | 716.5 | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991 | Table 4, p. 10, row 2; `ORC-T7ENUUBEAU.91ba40` |  |
-| Entropy; _printed: ΔmeltS_ | 12.01 J K−1 (mol at)−1 | 736 | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991 | Table 4, p. 10, row 1; `ORC-NAJC5KI6MZ.ef6940` |  |
+| Entropy; _printed: ΔmeltS_ | 15.4 J K−1 (mol at)−1 | 511.8 | Mg2Ga5; _alloy: Mg 0.285714_ | model | [3] Notin 1991 | Table 4, p. 10, row 5; `ORC-AUWGLLWV7H.80d74c` |  |
+| Entropy; _printed: ΔmeltS_ | 13.76 J K−1 (mol at)−1 | 555.5 | MgGa2; _alloy: Mg 0.333333_ | model | [3] Notin 1991 | Table 4, p. 10, row 4; `ORC-DBMALPJ7QF.503090` |  |
+| Entropy; _printed: ΔmeltS_ | 13.64 J K−1 (mol at)−1 | 642.7 | MgGa; _alloy: Mg 0.5_ | model | [3] Notin 1991 | Table 4, p. 10, row 3; `ORC-GT2CXFPMRU.c7bb77` |  |
+| Entropy; _printed: ΔmeltS_ | 11.7 J K−1 (mol at)−1 | 716.5 | Mg2Ga; _alloy: Mg 0.666667_ | model | [3] Notin 1991 | Table 4, p. 10, row 2; `ORC-T7ENUUBEAU.725cd3` |  |
+| Entropy; _printed: ΔmeltS_ | 12.01 J K−1 (mol at)−1 | 736 | Mg5Ga2; _alloy: Mg 0.714286_ | model | [3] Notin 1991 | Table 4, p. 10, row 1; `ORC-NAJC5KI6MZ.8b2c7e` |  |
 
 ### Activity / EMF / Gibbs energy (16)
 
@@ -310,22 +310,22 @@ Table: Activity / EMF / Gibbs energy, Ga–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| g mix partial; _printed: ΔG_Mg_ | -26.5 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 5; `ORC-2S6AOA6HUI.cb8fcf` |  |
-| g mix partial; _printed: ΔG_Mg_ | -26.3 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 6; `ORC-5R5NRUVK3Z.2b3873` |  |
-| g mix partial; _printed: ΔG_Mg_ | -14.3 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 4; `ORC-BQY3CIXGGS.9fe769` |  |
-| g mix partial; _printed: ΔG_Mg_ | -14.7 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 3; `ORC-BXF5BCKDHM.d98592` |  |
-| g mix partial; _printed: ΔG_Mg_ | -41 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 8; `ORC-GZM3PDQVT6.40768e` |  |
-| g mix partial; _printed: ΔG_Mg_ | -5.6 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 2; `ORC-JPN5PO7THS.f1c624` |  |
-| g mix partial; _printed: ΔG_Mg_ | -41.2 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 7; `ORC-ONPJK5PLM6.573553` |  |
-| g mix partial; _printed: ΔG_Mg_ | -5 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 1; `ORC-SXIIVRQCAG.5c8f42` |  |
-| g mix partial; _printed: ΔG_Mg_ | -5.7 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 10; `ORC-34K3EFJJUE.498f48` |  |
-| g mix partial; _printed: ΔG_Mg_ | -42.6 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 15; `ORC-EERCLQV6BB.b22dc8` |  |
-| g mix partial; _printed: ΔG_Mg_ | -26.5 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 14; `ORC-IFU4ZDISUJ.b10321` |  |
-| g mix partial; _printed: ΔG_Mg_ | -42.7 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 16; `ORC-JPBMC5ZZYX.e22447` |  |
-| g mix partial; _printed: ΔG_Mg_ | -5.6 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 9; `ORC-Q733YS5UPG.f9138e` |  |
-| g mix partial; _printed: ΔG_Mg_ | -14.4 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 12; `ORC-W3ZHBAP7EW.d547e9` |  |
-| g mix partial; _printed: ΔG_Mg_ | -14.7 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 11; `ORC-YTZBXDRVWY.51200e` |  |
-| g mix partial; _printed: ΔG_Mg_ | -26.6 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 13; `ORC-YXQGLCGJZ3.8aa79e` |  |
+| g mix partial; _printed: ΔG_Mg_ | -26.5 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 5; `ORC-2S6AOA6HUI.a8772f` |  |
+| g mix partial; _printed: ΔG_Mg_ | -26.3 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 6; `ORC-5R5NRUVK3Z.586eba` |  |
+| g mix partial; _printed: ΔG_Mg_ | -14.3 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 4; `ORC-BQY3CIXGGS.00c30d` |  |
+| g mix partial; _printed: ΔG_Mg_ | -14.7 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 3; `ORC-BXF5BCKDHM.439ae7` |  |
+| g mix partial; _printed: ΔG_Mg_ | -41 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 8; `ORC-GZM3PDQVT6.815ba6` |  |
+| g mix partial; _printed: ΔG_Mg_ | -5.6 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 2; `ORC-JPN5PO7THS.df1321` |  |
+| g mix partial; _printed: ΔG_Mg_ | -41.2 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 7; `ORC-ONPJK5PLM6.f96ddd` |  |
+| g mix partial; _printed: ΔG_Mg_ | -5 kJ (mol at)−1 | 770 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 1; `ORC-SXIIVRQCAG.1182d9` |  |
+| g mix partial; _printed: ΔG_Mg_ | -5.7 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | model | [3] Notin 1991 | Table 5, p. 11, row 10; `ORC-34K3EFJJUE.7a4922` |  |
+| g mix partial; _printed: ΔG_Mg_ | -42.6 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 15; `ORC-EERCLQV6BB.fd2fbd` |  |
+| g mix partial; _printed: ΔG_Mg_ | -26.5 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | model | [3] Notin 1991 | Table 5, p. 11, row 14; `ORC-IFU4ZDISUJ.75d8f4` |  |
+| g mix partial; _printed: ΔG_Mg_ | -42.7 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.9, Mg 0.1_ | model | [3] Notin 1991 | Table 5, p. 11, row 16; `ORC-JPBMC5ZZYX.f1fe44` |  |
+| g mix partial; _printed: ΔG_Mg_ | -5.6 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.3, Mg 0.7_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 9; `ORC-Q733YS5UPG.72475c` |  |
+| g mix partial; _printed: ΔG_Mg_ | -14.4 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | model | [3] Notin 1991 | Table 5, p. 11, row 12; `ORC-W3ZHBAP7EW.3a6655` |  |
+| g mix partial; _printed: ΔG_Mg_ | -14.7 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.5, Mg 0.5_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 11; `ORC-YTZBXDRVWY.5be73d` |  |
+| g mix partial; _printed: ΔG_Mg_ | -26.6 kJ (mol at)−1 | 900 | Liquid; _alloy: Ga 0.7, Mg 0.3_ | experimental | [3] Notin 1991; _cites Moser 1982_ [doi](https://doi.org/10.1007/bf02666957) | Table 5, p. 11, row 13; `ORC-YXQGLCGJZ3.d530f7` |  |
 
 ## Sources
 
@@ -337,10 +337,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -350,42 +350,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

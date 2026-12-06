@@ -1,10 +1,10 @@
 # Au–Bi–Sn system
 
-> Au–Bi–Sn system: 41 accepted literature values (invariant reaction 24, phase equilibrium 17) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Au–Bi–Sn system: 54 accepted literature values (invariant reaction 24, phase equilibrium 17, phase transition 13) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AU-BI-SN.html · Markdown: https://data.orchid-project.org/systems/AU-BI-SN.md
 
-41 accepted literature values from 1 paper(s) (experimental 17, model 24); 0 calculated phase diagram(s). 25 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+54 accepted literature values from 1 paper(s) (experimental 30, model 24); 0 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AU-BI-SN.json) · [CSV](https://data.orchid-project.org/systems/AU-BI-SN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AU-BI-SN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AU-BI-SN.html) · [Markdown](https://data.orchid-project.org/systems/AU-BI-SN.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 17 |
+| experimental | 30 |
 | model | 24 |
 
 Table: Accepted values by property group
@@ -20,6 +20,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 24 |
+| phase transition | 13 |
 | phase equilibrium | 17 |
 
 ## Invariant reactions (literature)
@@ -55,6 +56,26 @@ Table: Invariant reactions reported in the literature for the Au–Bi–Sn syste
 
 ## Other properties
 
+### Phase transition (13)
+
+Table: Phase transition, Au–Bi–Sn system
+
+| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
+|---|---:|---:|---|---|---|---|---|
+| Phase transition | 502.15 K | 502.15 | Sn10Au40Bi50; _alloy: Au 0.4, Bi 0.5, Sn 0.1_ | experimental | [1] Gao 2010 | Table II, p. 4, row 16; `ORC-ZMONMZQQ2N.99b21c` |  |
+| Phase transition | 516.15 K | 516.15 | Sn10Au40Bi50; _alloy: Au 0.4, Bi 0.5, Sn 0.1_ | experimental | [1] Gao 2010 | Table II, p. 4, row 13; `ORC-XRPQKW2OAH.f6f13e` |  |
+| Phase transition | 516.15 K | 516.15 | Sn2Au48Bi50; _alloy: Au 0.48, Bi 0.5, Sn 0.02_ | experimental | [1] Gao 2010 | Table II, p. 4, row 7; `ORC-6NL7HCNTJR.e1f7a5` |  |
+| Phase transition | 528.15 K | 528.15 | Sn18Au32Bi50; _alloy: Au 0.32, Bi 0.5, Sn 0.18_ | experimental | [1] Gao 2010 | Table II, p. 4, row 19; `ORC-TV3XBHOA3L.f3a8e4` |  |
+| Phase transition | 551.15 K | 551.15 | Sn2Au48Bi50; _alloy: Au 0.48, Bi 0.5, Sn 0.02_ | experimental | [1] Gao 2010 | Table II, p. 4, row 12; `ORC-UZVYTDYCJ6.a220bb` |  |
+| Phase transition | 567.15 K | 567.15 | Sn2Au48Bi50; _alloy: Au 0.48, Bi 0.5, Sn 0.02_ | experimental | [1] Gao 2010 | Table II, p. 4, row 8; `ORC-263HGMUDL4.56b9e6` |  |
+| Phase transition | 570.15 K | 570.15 | Sn18Au32Bi50; _alloy: Au 0.32, Bi 0.5, Sn 0.18_ | experimental | [1] Gao 2010 | Table II, p. 4, row 24; `ORC-JIPPEYIY7F.53d796` |  |
+| Phase transition | 577.15 K | 577.15 | Sn18Au32Bi50; _alloy: Au 0.32, Bi 0.5, Sn 0.18_ | experimental | [1] Gao 2010 | Table II, p. 4, row 20; `ORC-4JPJYSP745.2fa711` |  |
+| Phase transition | 584.15 K | 584.15 | Sn10Au40Bi50; _alloy: Au 0.4, Bi 0.5, Sn 0.1_ | experimental | [1] Gao 2010 | Table II, p. 4, row 17; `ORC-AIRRRQNGDZ.ed194a` |  |
+| Phase transition | 586.15 K | 586.15 | Sn10Au40Bi50; _alloy: Au 0.4, Bi 0.5, Sn 0.1_ | experimental | [1] Gao 2010 | Table II, p. 4, row 15; `ORC-RNBTOP6F5S.92c762` |  |
+| Phase transition | 586.15 K | 586.15 | Sn12Au49Bi39; _alloy: Au 0.49, Bi 0.39, Sn 0.12_ | experimental | [1] Gao 2010 | Table II, p. 4, row 2; `ORC-E4LJI4IYYG.e62e26` |  |
+| Phase transition | 616.15 K | 616.15 | Sn12Au49Bi39; _alloy: Au 0.49, Bi 0.39, Sn 0.12_ | experimental | [1] Gao 2010 | Table II, p. 4, row 6; `ORC-PLYL6HKTJW.1ec7f0` |  |
+| Phase transition | 625.15 K | 625.15 | Sn12Au49Bi39; _alloy: Au 0.49, Bi 0.39, Sn 0.12_ | experimental | [1] Gao 2010 | Table II, p. 4, row 3; `ORC-GV4VZYCRAG.25089b` |  |
+
 ### Phase equilibrium (17)
 
 Table: Phase equilibrium, Au–Bi–Sn system
@@ -87,8 +108,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -98,22 +119,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

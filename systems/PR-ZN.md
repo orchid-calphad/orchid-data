@@ -178,23 +178,23 @@ Table: Formation, Pr–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.22 kJ/mol-atom | 773.15 | Pr13Zn58; _alloy: Zn 0.816901_ | model | [2] Wang 2008 | Table 8, p. 6, row 9; `ORC-CPN7SJHLOC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.15 kJ/mol-atom | 773.15 | Pr13Zn58; _alloy: Zn 0.816901_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 10; `ORC-MZ323ESQJ7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.33 kJ/mol-atom | 773.15 | Pr3Zn11; _alloy: Zn 0.785714_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 8; `ORC-33FDTG6NVN` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.41 kJ/mol-atom | 773.15 | Pr3Zn11; _alloy: Zn 0.785714_ | model | [2] Wang 2008 | Table 8, p. 6, row 7; `ORC-MJHZ7LDDWJ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.58 kJ/mol-atom | 773.15 | Pr3Zn22; _alloy: Zn 0.88_ | model | [2] Wang 2008 | Table 8, p. 6, row 11; `ORC-USJHXZ5OV3` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.28 kJ/mol-atom | 773.15 | Pr3Zn22; _alloy: Zn 0.88_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 12; `ORC-X2C2KWPUJS` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.88 kJ/mol-atom | 773.15 | PrZn; _alloy: Zn 0.5_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 2; `ORC-3UC2XEIAVB` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.9 kJ/mol-atom | 773.15 | PrZn; _alloy: Zn 0.5_ | model | [2] Wang 2008 | Table 8, p. 6, row 1; `ORC-JRLDDARQFL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.25 kJ/mol-atom | 773.15 | PrZn11; _alloy: Zn 0.916667_ | model | [2] Wang 2008 | Table 8, p. 6, row 15; `ORC-F47FQWARMS` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.25 kJ/mol-atom | 773.15 | PrZn11; _alloy: Zn 0.916667_ | experimental | [2] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 8, p. 6, row 17; `ORC-MZETKMPROX` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.91 kJ/mol-atom | 773.15 | PrZn11; _alloy: Zn 0.916667_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 16; `ORC-RVGYCWUQHI` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.4 kJ/mol-atom | 773.15 | PrZn3; _alloy: Zn 0.75_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 6; `ORC-D3LXCAMZ7F` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.5 kJ/mol-atom | 773.15 | PrZn3; _alloy: Zn 0.75_ | model | [2] Wang 2008 | Table 8, p. 6, row 5; `ORC-YVFTODIJZL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.92 kJ/mol-atom | 773.15 | αPr2Zn17; _alloy: Zn 0.894737_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 14; `ORC-2UZJC3N6JJ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.34 kJ/mol-atom | 773.15 | αPr2Zn17; _alloy: Zn 0.894737_ | model | [2] Wang 2008 | Table 8, p. 6, row 13; `ORC-KJTOQKTXMT` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.41 kJ/mol-atom | 773.15 | αPrZn2; _alloy: Zn 0.666667_ | model | [2] Wang 2008 | Table 8, p. 6, row 3; `ORC-7ELPIBBJFO` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.54 kJ/mol-atom | 773.15 | αPrZn2; _alloy: Zn 0.666667_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 4; `ORC-DX5UMN4EJ2` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.22 kJ/mol-atom | 773.15 | Pr13Zn58; _alloy: Zn 0.816901_ | model | [2] Wang 2008 | Table 8, p. 6, row 9; `ORC-CPN7SJHLOC.04fbea` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.15 kJ/mol-atom | 773.15 | Pr13Zn58; _alloy: Zn 0.816901_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 10; `ORC-MZ323ESQJ7.f07e56` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.33 kJ/mol-atom | 773.15 | Pr3Zn11; _alloy: Zn 0.785714_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 8; `ORC-33FDTG6NVN.ca7772` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.41 kJ/mol-atom | 773.15 | Pr3Zn11; _alloy: Zn 0.785714_ | model | [2] Wang 2008 | Table 8, p. 6, row 7; `ORC-MJHZ7LDDWJ.5b093b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.58 kJ/mol-atom | 773.15 | Pr3Zn22; _alloy: Zn 0.88_ | model | [2] Wang 2008 | Table 8, p. 6, row 11; `ORC-USJHXZ5OV3.c3a0a9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.28 kJ/mol-atom | 773.15 | Pr3Zn22; _alloy: Zn 0.88_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 12; `ORC-X2C2KWPUJS.33b0c8` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.88 kJ/mol-atom | 773.15 | PrZn; _alloy: Zn 0.5_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 2; `ORC-3UC2XEIAVB.dc58c6` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.9 kJ/mol-atom | 773.15 | PrZn; _alloy: Zn 0.5_ | model | [2] Wang 2008 | Table 8, p. 6, row 1; `ORC-JRLDDARQFL.f6240f` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.25 kJ/mol-atom | 773.15 | PrZn11; _alloy: Zn 0.916667_ | model | [2] Wang 2008 | Table 8, p. 6, row 15; `ORC-F47FQWARMS.fadab0` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.25 kJ/mol-atom | 773.15 | PrZn11; _alloy: Zn 0.916667_ | experimental | [2] Wang 2008; _cites Johnson 1970_ [doi](https://doi.org/10.1007/bf02811772) | Table 8, p. 6, row 17; `ORC-MZETKMPROX.226b85` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.91 kJ/mol-atom | 773.15 | PrZn11; _alloy: Zn 0.916667_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 16; `ORC-RVGYCWUQHI.6c671e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.4 kJ/mol-atom | 773.15 | PrZn3; _alloy: Zn 0.75_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 6; `ORC-D3LXCAMZ7F.dd258b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.5 kJ/mol-atom | 773.15 | PrZn3; _alloy: Zn 0.75_ | model | [2] Wang 2008 | Table 8, p. 6, row 5; `ORC-YVFTODIJZL.3c1e1d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.92 kJ/mol-atom | 773.15 | αPr2Zn17; _alloy: Zn 0.894737_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 14; `ORC-2UZJC3N6JJ.621232` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.34 kJ/mol-atom | 773.15 | αPr2Zn17; _alloy: Zn 0.894737_ | model | [2] Wang 2008 | Table 8, p. 6, row 13; `ORC-KJTOQKTXMT.327df5` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.41 kJ/mol-atom | 773.15 | αPrZn2; _alloy: Zn 0.666667_ | model | [2] Wang 2008 | Table 8, p. 6, row 3; `ORC-7ELPIBBJFO.a1aeb0` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -32.54 kJ/mol-atom | 773.15 | αPrZn2; _alloy: Zn 0.666667_ | experimental | [2] Wang 2008; _cites Chiotti 1971_ [doi](https://doi.org/10.1007/bf02664226) | Table 8, p. 6, row 4; `ORC-DX5UMN4EJ2.6ece56` |  |
 
 ## Sources
 
@@ -205,10 +205,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -218,42 +218,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

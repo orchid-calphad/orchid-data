@@ -1,10 +1,10 @@
 # Ag–Au–Sn system
 
-> Ag–Au–Sn system: 45 accepted literature values (invariant reaction 27, phase equilibrium 18) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ag–Au–Sn system: 63 accepted literature values (invariant reaction 27, phase equilibrium 18, phase transition 18) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AG-AU-SN.html · Markdown: https://data.orchid-project.org/systems/AG-AU-SN.md
 
-45 accepted literature values from 2 paper(s) (experimental 33, model 12); 0 calculated phase diagram(s). 40 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+63 accepted literature values from 2 paper(s) (experimental 51, model 12); 0 calculated phase diagram(s). 22 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AG-AU-SN.json) · [CSV](https://data.orchid-project.org/systems/AG-AU-SN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AG-AU-SN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AG-AU-SN.html) · [Markdown](https://data.orchid-project.org/systems/AG-AU-SN.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 33 |
+| experimental | 51 |
 | model | 12 |
 
 Table: Accepted values by property group
@@ -20,6 +20,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 27 |
+| phase transition | 18 |
 | phase equilibrium | 18 |
 
 ## Invariant reactions (literature)
@@ -58,6 +59,31 @@ Table: Invariant reactions reported in the literature for the Ag–Au–Sn syste
 
 ## Other properties
 
+### Phase transition (18)
+
+Table: Phase transition, Ag–Au–Sn system
+
+| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
+|---|---:|---:|---|---|---|---|---|
+| Phase transition | 470.15 K | 470.15 | E: L \<-> Ag3Sn + AuSn4 + Sn; _alloy: Ag 0.3, Au 0.1, Sn 0.6_ | experimental | [1] Gao 2009 | Table II, p. 5, row 7; `ORC-DAHSAEMOEN.10b959` |  |
+| Phase transition | 480.15 K | 480.15 | E: L \<-> Ag3Sn + AuSn4 + Sn; _alloy: Ag 0.3, Au 0.1, Sn 0.6_ | experimental | [1] Gao 2009 | Table II, p. 5, row 5; `ORC-YGUKU23O2C.13baf0` |  |
+| Phase transition | 504.15 K | 504.15 | U1: L + AuSn2 \<-> Ag3Sn + AuSn4; _alloy: Ag 0.3, Au 0.1, Sn 0.6_ | experimental | [1] Gao 2009 | Table II, p. 5, row 8; `ORC-732TX2X5BC.94ce36` |  |
+| Phase transition | 512.15 K | 512.15 | U1: L + AuSn2 \<-> Ag3Sn + AuSn4; _alloy: Ag 0.3, Au 0.1, Sn 0.6_ | experimental | [1] Gao 2009 | Table II, p. 5, row 6; `ORC-BHVYFZRN5R.524881` |  |
+| Phase transition | 566.15 K | 566.15 | U2: L + AuSn \<-> Ag3Sn + AuSn2; _alloy: Ag 0.53, Au 0.12, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 32; `ORC-UEWGCXCSJB.175d5d` |  |
+| Phase transition | 614.15 K | 614.15 | U3: L + hcp \<-> Ag3Sn + AuSn; _alloy: Ag 0.1, Au 0.45, Sn 0.45_ | experimental | [1] Gao 2009 | Table II, p. 5, row 15; `ORC-FGRQ4EZGDC.b967a7` |  |
+| Phase transition | 630.15 K | 630.15 | e': L \<-> AuSn + hcp; _alloy: Ag 0.2, Au 0.45, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 12; `ORC-IA2ELSXHFC.512151` |  |
+| Phase transition | 634.15 K | 634.15 | Ag10Au45Sn45; _alloy: Ag 0.1, Au 0.45, Sn 0.45_ | experimental | [1] Gao 2009 | Table II, p. 5, row 16; `ORC-6PDCI5AMJG.cc05bb` |  |
+| Phase transition | 641.15 K | 641.15 | e': L \<-> AuSn + hcp; _alloy: Ag 0.2, Au 0.45, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 10; `ORC-RJGKBB3NSQ.51b4fc` |  |
+| Phase transition | 678.15 K | 678.15 | Ag20Au45Sn35; _alloy: Ag 0.2, Au 0.45, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 13; `ORC-OQKN3DPVDX.a1da31` |  |
+| Phase transition | 683.15 K | 683.15 | Ag30Au10Sn60; _alloy: Ag 0.3, Au 0.1, Sn 0.6_ | experimental | [1] Gao 2009 | Table II, p. 5, row 9; `ORC-HUA4HU4FWU.4bcc1d` |  |
+| Phase transition | 703.15 K | 703.15 | Ag20Au45Sn35; _alloy: Ag 0.2, Au 0.45, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 11; `ORC-6OXENF2O6C.182075` |  |
+| Phase transition | 788.15 K | 788.15 | Ag35Au35Sn30; _alloy: Ag 0.35, Au 0.35, Sn 0.3_ | experimental | [1] Gao 2009 | Table II, p. 5, row 26; `ORC-DRO745X4P4.c0494a` |  |
+| Phase transition | 802.15 K | 802.15 | Ag35Au35Sn30; _alloy: Ag 0.35, Au 0.35, Sn 0.3_ | experimental | [1] Gao 2009 | Table II, p. 5, row 24; `ORC-SV6LIDUVOV.e934cc` |  |
+| Phase transition | 821.15 K | 821.15 | Ag53Au12Sn35; _alloy: Ag 0.53, Au 0.12, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 40; `ORC-O45SDUID5D.8b86a2` |  |
+| Phase transition | 830.15 K | 830.15 | Ag30Au45Sn25; _alloy: Ag 0.3, Au 0.45, Sn 0.25_ | experimental | [1] Gao 2009 | Table II, p. 5, row 4; `ORC-IDTMMN5TAS.71ee4a` |  |
+| Phase transition | 837.15 K | 837.15 | Ag53Au12Sn35; _alloy: Ag 0.53, Au 0.12, Sn 0.35_ | experimental | [1] Gao 2009 | Table II, p. 5, row 35; `ORC-7OYQ2U2WNE.71cc12` |  |
+| Phase transition | 840.15 K | 840.15 | Ag30Au45Sn25; _alloy: Ag 0.3, Au 0.45, Sn 0.25_ | experimental | [1] Gao 2009 | Table II, p. 5, row 2; `ORC-7JOCBNB2D7.5163a7` |  |
+
 ### Phase equilibrium (18)
 
 Table: Phase equilibrium, Ag–Au–Sn system
@@ -92,8 +118,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -103,22 +129,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

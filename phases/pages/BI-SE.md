@@ -43,28 +43,28 @@ _tdb: _tdb:BiSe-14Che.tdb:RHOMBOHEDRAL_A7, tdb:BiSe-18Pet.tdb:RHOMBOHEDRAL_A7, t
 
 ### TDB models of RHOMBOHEDRAL_A7 (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 51: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 52: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `786c91341c5c9003…`
 
 ~~~~text
 52: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 53: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `3896c882c74c8447…`
 
 ~~~~text
 52: PHASE RHOMBOHEDRAL_A7 % 1 1 !
 53: CONST RHOMBOHEDRAL_A7 : BI : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): RHOMBOHEDRAL_A7, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 51: PHASE RHOMBOHEDRAL_A7 % 1 1 !
@@ -100,28 +100,28 @@ _tdb: _tdb:BiSe-14Che.tdb:HEXAGONAL_A8, tdb:BiSe-18Pet.tdb:HEXAGONAL_A8, tdb:BiS
 
 ### TDB models of HEXAGONAL_A8 (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): HEXAGONAL_A8, type code %, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): HEXAGONAL_A8, type code %, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 56: PHASE HEXAGONAL_A8 % 1 1 !
 57: CONST HEXAGONAL_A8 : SE : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): HEXAGONAL_A8, type code %, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): HEXAGONAL_A8, type code %, sha256 `786c91341c5c9003…`
 
 ~~~~text
 57: PHASE HEXAGONAL_A8 % 1 1 !
 58: CONST HEXAGONAL_A8 : SE : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): HEXAGONAL_A8, type code %, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): HEXAGONAL_A8, type code %, sha256 `3896c882c74c8447…`
 
 ~~~~text
 57: PHASE HEXAGONAL_A8 % 1 1 !
 58: CONST HEXAGONAL_A8 : SE : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): HEXAGONAL_A8, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): HEXAGONAL_A8, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 56: PHASE HEXAGONAL_A8 % 1 1 !
@@ -152,28 +152,28 @@ _tdb: _tdb:BiSe-14Che.tdb:BCC_A2, tdb:BiSe-18Pet.tdb:BCC_A2, tdb:BiSe-20Che.tdb:
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): BCC_A2, type code %B, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): BCC_A2, type code %B, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
 42: CONST BCC_A2 : BI : VA : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): BCC_A2, type code %B, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): BCC_A2, type code %B, sha256 `786c91341c5c9003…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : BI : VA : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): BCC_A2, type code %B, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): BCC_A2, type code %B, sha256 `3896c882c74c8447…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : BI : VA : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BCC_A2, type code %B, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BCC_A2, type code %B, sha256 `145dfc0591be3927…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
@@ -204,28 +204,28 @@ _tdb: _tdb:BiSe-14Che.tdb:BI2SE3_C33, tdb:BiSe-18Pet.tdb:BI2SE3_C33, tdb:BiSe-20
 
 ### TDB models of BI2SE3_C33 (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): BI2SE3_C33, type code %, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): BI2SE3_C33, type code %, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 71: PHASE BI2SE3_C33 % 2 2 3 !
 72: CONST BI2SE3_C33 : BI : SE : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): BI2SE3_C33, type code %, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): BI2SE3_C33, type code %, sha256 `786c91341c5c9003…`
 
 ~~~~text
 72: PHASE BI2SE3_C33 % 2 2 3 !
 73: CONST BI2SE3_C33 : BI% SE : SE% VA : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): BI2SE3_C33, type code %, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): BI2SE3_C33, type code %, sha256 `3896c882c74c8447…`
 
 ~~~~text
 67: PHASE BI2SE3_C33 % 2 2 3 !
 68: CONST BI2SE3_C33 : BI : SE : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BI2SE3_C33, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BI2SE3_C33, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 91: PHASE BI2SE3_C33 % 2 2 3 !
@@ -261,21 +261,21 @@ _tdb: _tdb:BiSe-14Che.tdb:BI3SE2, tdb:BiSe-18Pet.tdb:BI3SE2, tdb:BiSe-24Zho.tdb:
 
 ### TDB models of BI3SE2 (3): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): BI3SE2, type code %, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): BI3SE2, type code %, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 61: PHASE BI3SE2 % 2 3 2 !
 62: CONST BI3SE2 : BI : SE : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): BI3SE2, type code %, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): BI3SE2, type code %, sha256 `786c91341c5c9003…`
 
 ~~~~text
 62: PHASE BI3SE2 % 2 3 2 !
 63: CONST BI3SE2 : BI : SE : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BI3SE2, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BI3SE2, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 61: PHASE BI3SE2 % 2 3 2 !
@@ -315,7 +315,7 @@ _tdb: _tdb:BiSe-24Zho.tdb:BI3SE4
 
 ### TDB models of BI3SE4 (1): PHASE and CONSTITUENT statements as written
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BI3SE4, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BI3SE4, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 86: PHASE BI3SE4 % 2 3 4 !
@@ -353,7 +353,7 @@ _tdb: _tdb:BiSe-24Zho.tdb:BI4SE3
 
 ### TDB models of BI4SE3 (1): PHASE and CONSTITUENT statements as written
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BI4SE3, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BI4SE3, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 66: PHASE BI4SE3 % 2 4 3 !
@@ -389,7 +389,7 @@ _tdb: _tdb:BiSe-18Pet.tdb:BI4SE5
 
 ### TDB models of BI4SE5 (1): PHASE and CONSTITUENT statements as written
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): BI4SE5, type code %, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): BI4SE5, type code %, sha256 `786c91341c5c9003…`
 
 ~~~~text
 67: PHASE BI4SE5 % 2 4 5 !
@@ -414,7 +414,7 @@ _tdb: _tdb:BiSe-24Zho.tdb:BI8SE7
 
 ### TDB models of BI8SE7 (1): PHASE and CONSTITUENT statements as written
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BI8SE7, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BI8SE7, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 71: PHASE BI8SE7 % 2 8 7 !
@@ -452,7 +452,7 @@ _tdb: _tdb:BiSe-24Zho.tdb:BI8SE9
 
 ### TDB models of BI8SE9 (1): PHASE and CONSTITUENT statements as written
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BI8SE9, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BI8SE9, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 81: PHASE BI8SE9 % 2 8 9 !
@@ -489,21 +489,21 @@ _tdb: _tdb:BiSe-14Che.tdb:BISE, tdb:BiSe-20Che.tdb:BISE, tdb:BiSe-24Zho.tdb:BISE
 
 ### TDB models of BISE (3): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): BISE, type code %, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): BISE, type code %, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 66: PHASE BISE % 3 2 1 2 !
 67: CONST BISE : BI : BI SE : SE : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): BISE, type code %, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): BISE, type code %, sha256 `3896c882c74c8447…`
 
 ~~~~text
 62: PHASE BISE % 3 2 1 2 !
 63: CONST BISE : BI : BI SE : SE : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): BISE, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): BISE, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 76: PHASE BISE % 2 1 1 !
@@ -542,28 +542,28 @@ _tdb: _tdb:BiSe-14Che.tdb:FCC_A1, tdb:BiSe-18Pet.tdb:FCC_A1, tdb:BiSe-20Che.tdb:
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): FCC_A1, type code %A, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): FCC_A1, type code %A, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 36: PHASE FCC_A1 %A 2 1 1 !
 37: CONST FCC_A1 : BI : VA : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): FCC_A1, type code %A, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): FCC_A1, type code %A, sha256 `786c91341c5c9003…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : BI : VA : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): FCC_A1, type code %A, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): FCC_A1, type code %A, sha256 `3896c882c74c8447…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : BI : VA : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): FCC_A1, type code %A, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): FCC_A1, type code %A, sha256 `145dfc0591be3927…`
 
 ~~~~text
 36: PHASE FCC_A1 %A 2 1 1 !
@@ -594,28 +594,28 @@ _tdb: _tdb:BiSe-14Che.tdb:HCP_A3, tdb:BiSe-18Pet.tdb:HCP_A3, tdb:BiSe-20Che.tdb:
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): HCP_A3, type code %A, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): HCP_A3, type code %A, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : BI : VA : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): HCP_A3, type code %A, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): HCP_A3, type code %A, sha256 `786c91341c5c9003…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : BI : VA : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): HCP_A3, type code %A, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): HCP_A3, type code %A, sha256 `3896c882c74c8447…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : BI : VA : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): HCP_A3, type code %A, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): HCP_A3, type code %A, sha256 `145dfc0591be3927…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
@@ -646,28 +646,28 @@ _tdb: _tdb:BiSe-14Che.tdb:LIQUID, tdb:BiSe-18Pet.tdb:LIQUID, tdb:BiSe-20Che.tdb:
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[BiSe-14Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-14Che.tdb): LIQUID, type code %, sha256 `0fcdd9b2c60c49ee…`
+[BiSe-14Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-14Che.tdb): LIQUID, type code %, sha256 `0fcdd9b2c60c49ee…`
 
 ~~~~text
 31: PHASE LIQUID:L % 1 1 !
 32: CONST LIQUID:L : BI BI2SE3 SE : !
 ~~~~
 
-[BiSe-18Pet.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-18Pet.tdb): LIQUID, type code %, sha256 `786c91341c5c9003…`
+[BiSe-18Pet.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-18Pet.tdb): LIQUID, type code %, sha256 `786c91341c5c9003…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : BI BI2SE3 SE : !
 ~~~~
 
-[BiSe-20Che.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-20Che.tdb): LIQUID, type code %, sha256 `3896c882c74c8447…`
+[BiSe-20Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-20Che.tdb): LIQUID, type code %, sha256 `3896c882c74c8447…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : BI BI2SE3 SE : !
 ~~~~
 
-[BiSe-24Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/BiSe-24Zho.tdb): LIQUID, type code %, sha256 `145dfc0591be3927…`
+[BiSe-24Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/BiSe-24Zho.tdb): LIQUID, type code %, sha256 `145dfc0591be3927…`
 
 ~~~~text
 31: PHASE LIQUID:L % 1 1 !
@@ -689,8 +689,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -700,22 +700,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

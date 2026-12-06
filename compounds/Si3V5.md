@@ -23,17 +23,17 @@ Table: Enthalpy of formation of Si3V5 reported in the literature (20)
 | -54.2 kJ/mol-atom ± 2 | V5Si3 | 298.15 | experimental | emf measurement | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [1] Zhang 2008; _cites Eremenko 1976_ | Table 2, p. 3, row 5; `ORC-QV6JF2J44N` |  |
 | -50.5 kJ/mol-atom ± 1 | V5Si3 | 298.15 | experimental |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Storms 1985_ | Table 2, p. 6, row 30; `ORC-N7SXCG3K4J.03a9c0` |  |
 | -50.48 kJ/mol-atom ± 1 | V5Si3 | 298.15 | experimental | Knudsen cell mass spectrometry | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [1] Zhang 2008; _cites Storms 1985_ | Table 2, p. 3, row 9; `ORC-INMUSS56OX` |  |
-| -55.4 kJ/mol-atom | V5Si3 | 0 | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 34; `ORC-BDUK6IC4KH.2f633d` |  |
-| -55.4 kJ/mol-atom | Si3V5 |  | model | Calphad | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-JGGCTCCSK2` |  |
-| -53.7 kJ/mol-atom | V5Si3 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 33; `ORC-W2FCAIZHFR.f2c9dc` |  |
-| -46 kJ/mol-atom | V5Si3 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 32; `ORC-2PYZXLH7DF.e64460` |  |
-| -45.95 kJ/mol-atom | V5Si3 | 298.15 | model | Miedema model | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 16; `ORC-ICJ34P5ZPO` |  |
-| -43.584 kJ/mol-atom | Si3V5 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018 | Table 3, p. 5, row 18; `ORC-TE5W2GWK2K` |  |
-| -17.465 kJ/mol-atom | Si3V5 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018 | Table 3, p. 5, row 19; `ORC-2EVC7CW2S4` |  |
-| -10.955 kJ/mol-atom | Si3V5 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018 | Table 3, p. 5, row 20; `ORC-DY7B3NTYOU` |  |
-| -57.6 kJ/mol-atom | Si3V5 | 0 | DFT | DFT | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-JHB4TPZQRJ` |  |
-| -53.73 kJ/mol-atom | V5Si3 | 298.15 | DFT | First-principles | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 20; `ORC-3SHN2OB64J` |  |
-| -57.6 kJ/mol-atom | V5Si3 | 0 | unspecified |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013 | Table 2, p. 6, row 27; `ORC-P5SMKPU56G.ace4e3` |  |
+| -55.4 kJ/mol-atom | V5Si3 | 0 | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 34; `ORC-BDUK6IC4KH.b8dcb0` |  |
+| -55.4 kJ/mol-atom | Si3V5 |  | model | Calphad | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-JGGCTCCSK2.c5fc9a` |  |
+| -53.7 kJ/mol-atom | V5Si3 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 33; `ORC-W2FCAIZHFR.f3cea7` |  |
+| -46 kJ/mol-atom | V5Si3 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 32; `ORC-2PYZXLH7DF.707abf` |  |
+| -45.95 kJ/mol-atom | V5Si3 | 298.15 | model | Miedema model | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 16; `ORC-ICJ34P5ZPO.bb7458` |  |
+| -43.584 kJ/mol-atom | Si3V5 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018 | Table 3, p. 5, row 18; `ORC-TE5W2GWK2K.3ec2a5` |  |
+| -17.465 kJ/mol-atom | Si3V5 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018 | Table 3, p. 5, row 19; `ORC-2EVC7CW2S4.73ae80` |  |
+| -10.955 kJ/mol-atom | Si3V5 |  | model |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018 | Table 3, p. 5, row 20; `ORC-DY7B3NTYOU.cf9464` |  |
+| -57.6 kJ/mol-atom | Si3V5 | 0 | DFT | DFT | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [3] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-JHB4TPZQRJ.0efae3` |  |
+| -53.73 kJ/mol-atom | V5Si3 | 298.15 | DFT | First-principles | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 20; `ORC-3SHN2OB64J.f7dbc7` |  |
+| -57.6 kJ/mol-atom | V5Si3 | 0 | unspecified |  | [Si–V](https://data.orchid-project.org/systems/SI-V.html) | [2] Broz 2013 | Table 2, p. 6, row 27; `ORC-P5SMKPU56G.08e7e2` |  |
 
 ### Uncertainty budget
 
@@ -85,9 +85,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -97,33 +97,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -421,33 +421,33 @@ Table: Enthalpies of formation, Al–Cr system (27)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.322 kJ/mol-atom | 1 | model |  | 10.793 (oqmd-1477065) | [6] Saunders 1986 | Table 4, p. 8, row 2; `ORC-SNXMEQBNRR.2f1eaf` |  |
-| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.32 kJ/mol-atom |  | model |  | 10.793 (oqmd-1477065) | [6] Saunders 1986 | Table 1, p. 4, row 4; `ORC-PTCEOWMDSK.a5ef8d` |  |
-| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.062 kJ/mol-atom | 298.15 | experimental |  | 10.793 (oqmd-1477065) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 2; `ORC-ZBKFVMQUIR.2ebec0` |  |
-| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.06 kJ/mol-atom | 298.15 | experimental |  | 10.793 (oqmd-1477065) | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 3; `ORC-RL4XI5ZJPE.0dfd61` |  |
-| Al13Cr2 |  | -13.9 kJ/mol-atom | 298.15 | experimental |  |  | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 1; `ORC-TPSEVCXJ6T.cda139` |  |
-| Al13Cr2 |  | -13.172 kJ/mol-atom | 1 | model |  |  | [6] Saunders 1986 | Table 4, p. 8, row 1; `ORC-COYC64LJ3H.1f3a18` |  |
-| Al13Cr2 |  | -13.17 kJ/mol-atom |  | model |  |  | [6] Saunders 1986 | Table 1, p. 4, row 2; `ORC-FKMZSHEWS6.5e597f` |  |
-| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.68 kJ/mol-atom | 1273.15 | model |  | -6.536 (oqmd-2163960) | [6] Saunders 1986 | Table 1, p. 4, row 6; `ORC-SUPC2RDQAU.ccc1a6` |  |
-| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.677 kJ/mol-atom | 1 | model |  | -6.536 (oqmd-2163960) | [6] Saunders 1986 | Table 4, p. 8, row 3; `ORC-O47QNOQB5W.0ad22c` |  |
-| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.154 kJ/mol-atom | 298.15 | experimental |  | -6.536 (oqmd-2163960) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 3; `ORC-BZXA3EXYCO.6ece87` |  |
-| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.15 kJ/mol-atom | 1273.15 | experimental |  | -6.536 (oqmd-2163960) | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 5; `ORC-LSLZ6CGKOQ.67d367` |  |
-| Al7Cr | [Al7Cr](https://data.orchid-project.org/compounds/Al7Cr.html) | -13.389 kJ/mol-atom | 298.15 | experimental |  | 2.914 (oqmd-2166350) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 1; `ORC-WL7W6TITLB.6f9a16` |  |
-| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.5 kJ/mol-atom | 1 | model | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [6] Saunders 1986 | Table 4, p. 8, row 6; `ORC-42O4ATN3C4.3d9fe5` |  |
-| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.5 kJ/mol-atom | 1273.15 | model | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [6] Saunders 1986 | Table 1, p. 4, row 10; `ORC-MCYZV6PQAD.6f0d5a` |  |
-| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.062 kJ/mol-atom | 298.15 | experimental | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 5; `ORC-R7DSJFZ6HP.0a70fb` |  |
-| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.06 kJ/mol-atom | 1273.15 | experimental | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 9; `ORC-4OC5YD5B5T.6e4510` |  |
-| Al9Cr4 | [Al9Cr4](https://data.orchid-project.org/compounds/Al9Cr4.html) | -15.9 kJ/mol-atom | 298.15 | experimental |  | 11.421 (oqmd-1477118) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 4; `ORC-R2GR6QLLKK.6b1758` |  |
-| Al9Cr4 (h) | [Al9Cr4](https://data.orchid-project.org/compounds/Al9Cr4.html) | -12.903 kJ/mol-atom | 1 | model |  | 11.421 (oqmd-1477118) | [6] Saunders 1986 | Table 4, p. 8, row 5; `ORC-IDJQ65H2VW.0cf5b6` |  |
-| Al9Cr4 (l) |  | -16.17 kJ/mol-atom | 1273.15 | model |  |  | [6] Saunders 1986 | Table 1, p. 4, row 8; `ORC-VXJZM6BOO7.dab2f9` |  |
-| Al9Cr4 (l) |  | -15.9 kJ/mol-atom | 1273.15 | experimental |  |  | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 7; `ORC-PDPECKEWAL.dcee83` |  |
-| AlCr2 | [AlCr2](https://data.orchid-project.org/compounds/AlCr2.html) | -12.954 kJ/mol-atom | 1 | model | -11.845 (mp-aaaaacnj) | -13.209 (oqmd-10426) | [6] Saunders 1986 | Table 4, p. 8, row 7; `ORC-NY6PFXQEED.3bc9c7` |  |
-| AlCr2 | [AlCr2](https://data.orchid-project.org/compounds/AlCr2.html) | -10.878 kJ/mol-atom | 298.15 | experimental | -11.845 (mp-aaaaacnj) | -13.209 (oqmd-10426) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 6; `ORC-EETNVIZ5K6.6a6052` |  |
-| B2-β |  | -7.96 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 5; `ORC-7JJCMHBLNU.f74d40` |  |
-| L12-γ’ |  | -19.04 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 4; `ORC-Z6W4NXL7QJ.2614d7` |  |
-| L12-γ’ |  | -12.94 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 6; `ORC-CJF25RA3S4.eb269c` |  |
-| γ' |  | -19.04 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 4; `ORC-Z6W4NXL7QJ.e093bd` |  |
-| γ' |  | -12.94 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 6; `ORC-CJF25RA3S4.641cc6` |  |
+| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.322 kJ/mol-atom | 1 | model |  | 10.793 (oqmd-1477065) | [6] Saunders 1986 | Table 4, p. 8, row 2; `ORC-SNXMEQBNRR.d43621` |  |
+| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.32 kJ/mol-atom |  | model |  | 10.793 (oqmd-1477065) | [6] Saunders 1986 | Table 1, p. 4, row 4; `ORC-PTCEOWMDSK.5870aa` |  |
+| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.062 kJ/mol-atom | 298.15 | experimental |  | 10.793 (oqmd-1477065) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 2; `ORC-ZBKFVMQUIR.0963ce` |  |
+| Al11Cr2 | [Al11Cr2](https://data.orchid-project.org/compounds/Al11Cr2.html) | -15.06 kJ/mol-atom | 298.15 | experimental |  | 10.793 (oqmd-1477065) | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 3; `ORC-RL4XI5ZJPE.f42c80` |  |
+| Al13Cr2 |  | -13.9 kJ/mol-atom | 298.15 | experimental |  |  | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 1; `ORC-TPSEVCXJ6T.ec9e97` |  |
+| Al13Cr2 |  | -13.172 kJ/mol-atom | 1 | model |  |  | [6] Saunders 1986 | Table 4, p. 8, row 1; `ORC-COYC64LJ3H.743cd3` |  |
+| Al13Cr2 |  | -13.17 kJ/mol-atom |  | model |  |  | [6] Saunders 1986 | Table 1, p. 4, row 2; `ORC-FKMZSHEWS6.5e463d` |  |
+| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.68 kJ/mol-atom | 1273.15 | model |  | -6.536 (oqmd-2163960) | [6] Saunders 1986 | Table 1, p. 4, row 6; `ORC-SUPC2RDQAU.ed5784` |  |
+| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.677 kJ/mol-atom | 1 | model |  | -6.536 (oqmd-2163960) | [6] Saunders 1986 | Table 4, p. 8, row 3; `ORC-O47QNOQB5W.22e057` |  |
+| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.154 kJ/mol-atom | 298.15 | experimental |  | -6.536 (oqmd-2163960) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 3; `ORC-BZXA3EXYCO.c719fa` |  |
+| Al4Cr | [Al4Cr](https://data.orchid-project.org/compounds/Al4Cr.html) | -17.15 kJ/mol-atom | 1273.15 | experimental |  | -6.536 (oqmd-2163960) | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 5; `ORC-LSLZ6CGKOQ.0ded49` |  |
+| Al7Cr | [Al7Cr](https://data.orchid-project.org/compounds/Al7Cr.html) | -13.389 kJ/mol-atom | 298.15 | experimental |  | 2.914 (oqmd-2166350) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 1; `ORC-WL7W6TITLB.a175bb` |  |
+| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.5 kJ/mol-atom | 1 | model | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [6] Saunders 1986 | Table 4, p. 8, row 6; `ORC-42O4ATN3C4.32d3cd` |  |
+| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.5 kJ/mol-atom | 1273.15 | model | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [6] Saunders 1986 | Table 1, p. 4, row 10; `ORC-MCYZV6PQAD.dc8e5e` |  |
+| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.062 kJ/mol-atom | 298.15 | experimental | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 5; `ORC-R7DSJFZ6HP.b7dd99` |  |
+| Al8Cr5 | [Al8Cr5](https://data.orchid-project.org/compounds/Al8Cr5.html) | -15.06 kJ/mol-atom | 1273.15 | experimental | -5.217 (mp-aaaabdnm) | -9.087 (oqmd-684913) | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 9; `ORC-4OC5YD5B5T.fbe5c0` |  |
+| Al9Cr4 | [Al9Cr4](https://data.orchid-project.org/compounds/Al9Cr4.html) | -15.9 kJ/mol-atom | 298.15 | experimental |  | 11.421 (oqmd-1477118) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 4; `ORC-R2GR6QLLKK.7d9f24` |  |
+| Al9Cr4 (h) | [Al9Cr4](https://data.orchid-project.org/compounds/Al9Cr4.html) | -12.903 kJ/mol-atom | 1 | model |  | 11.421 (oqmd-1477118) | [6] Saunders 1986 | Table 4, p. 8, row 5; `ORC-IDJQ65H2VW.558b2c` |  |
+| Al9Cr4 (l) |  | -16.17 kJ/mol-atom | 1273.15 | model |  |  | [6] Saunders 1986 | Table 1, p. 4, row 8; `ORC-VXJZM6BOO7.f37bb9` |  |
+| Al9Cr4 (l) |  | -15.9 kJ/mol-atom | 1273.15 | experimental |  |  | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 7; `ORC-PDPECKEWAL.6c2fad` |  |
+| AlCr2 | [AlCr2](https://data.orchid-project.org/compounds/AlCr2.html) | -12.954 kJ/mol-atom | 1 | model | -11.845 (mp-aaaaacnj) | -13.209 (oqmd-10426) | [6] Saunders 1986 | Table 4, p. 8, row 7; `ORC-NY6PFXQEED.27f057` |  |
+| AlCr2 | [AlCr2](https://data.orchid-project.org/compounds/AlCr2.html) | -10.878 kJ/mol-atom | 298.15 | experimental | -11.845 (mp-aaaaacnj) | -13.209 (oqmd-10426) | [7] Murray 1998; _cites ref. 60Kub_ | Table 4, p. 6, row 6; `ORC-EETNVIZ5K6.c03bfe` |  |
+| B2-β |  | -7.96 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 5; `ORC-7JJCMHBLNU.ef0c11` |  |
+| L12-γ’ |  | -19.04 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 4; `ORC-Z6W4NXL7QJ.336137` |  |
+| L12-γ’ |  | -12.94 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 6; `ORC-CJF25RA3S4.edd7ee` |  |
+| γ' |  | -19.04 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 4; `ORC-Z6W4NXL7QJ.1d2c4d` |  |
+| γ' |  | -12.94 kJ/mol-atom | 0 | DFT |  |  | [8] Liu 2016 | Table 7, p. 41, row 6; `ORC-CJF25RA3S4.c9b9f1` |  |
 
 ## Other properties
 
@@ -468,12 +468,12 @@ Table: Formation, Al–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -0.6 J/mol-atom/K | 1 | Al11Cr2; _alloy: Cr 0.154_ | model | [6] Saunders 1986 | Table 4, p. 8, row 2; `ORC-SNXMEQBNRR.383b6a` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.25 J/mol-atom/K | 1 | Al13Cr2; _alloy: Cr 0.133_ | model | [6] Saunders 1986 | Table 4, p. 8, row 1; `ORC-COYC64LJ3H.5e1c3f` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.1 J/mol-atom/K | 1 | Al4Cr; _alloy: Cr 0.2_ | model | [6] Saunders 1986 | Table 4, p. 8, row 3; `ORC-O47QNOQB5W.253f34` |  |
-| Entropy of formation; _printed: ΔSf_ | 6.83 J/mol-atom/K | 1 | Al8Cr5; _alloy: Cr 0.4_ | model | [6] Saunders 1986 | Table 4, p. 8, row 6; `ORC-42O4ATN3C4.bbd343` |  |
-| Entropy of formation; _printed: ΔSf_ | 7 J/mol-atom/K | 1 | Al9Cr4 (h); _alloy: Cr 0.308_ | model | [6] Saunders 1986 | Table 4, p. 8, row 5; `ORC-IDJQ65H2VW.190613` |  |
-| Entropy of formation; _printed: ΔSf_ | 5.53 J/mol-atom/K | 1 | AlCr2; _alloy: Cr 0.655_ | model | [6] Saunders 1986 | Table 4, p. 8, row 7; `ORC-NY6PFXQEED.8ed3a8` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.6 J/mol-atom/K | 1 | Al11Cr2; _alloy: Cr 0.154_ | model | [6] Saunders 1986 | Table 4, p. 8, row 2; `ORC-SNXMEQBNRR.9e5711` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.25 J/mol-atom/K | 1 | Al13Cr2; _alloy: Cr 0.133_ | model | [6] Saunders 1986 | Table 4, p. 8, row 1; `ORC-COYC64LJ3H.2ab039` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.1 J/mol-atom/K | 1 | Al4Cr; _alloy: Cr 0.2_ | model | [6] Saunders 1986 | Table 4, p. 8, row 3; `ORC-O47QNOQB5W.9a5ba5` |  |
+| Entropy of formation; _printed: ΔSf_ | 6.83 J/mol-atom/K | 1 | Al8Cr5; _alloy: Cr 0.4_ | model | [6] Saunders 1986 | Table 4, p. 8, row 6; `ORC-42O4ATN3C4.ff2b35` |  |
+| Entropy of formation; _printed: ΔSf_ | 7 J/mol-atom/K | 1 | Al9Cr4 (h); _alloy: Cr 0.308_ | model | [6] Saunders 1986 | Table 4, p. 8, row 5; `ORC-IDJQ65H2VW.e8241e` |  |
+| Entropy of formation; _printed: ΔSf_ | 5.53 J/mol-atom/K | 1 | AlCr2; _alloy: Cr 0.655_ | model | [6] Saunders 1986 | Table 4, p. 8, row 7; `ORC-NY6PFXQEED.559451` |  |
 
 ### Mixing / partial (16)
 
@@ -481,22 +481,22 @@ Table: Mixing / partial, Al–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | 0.93 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Cr 0.25_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 4; `ORC-3ROGOAB2RK` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 1.41 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Cr 0.5_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 5; `ORC-7JJCMHBLNU.a93889` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 1.44 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Cr 0.5_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 8; `ORC-7LWVQ5UDUI` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 1.01 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Cr 0.75_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 9; `ORC-IGTLLSONGK` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 1.42 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Cr 0.75_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 6; `ORC-NYDRMB3E5Y` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 2.45 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Cr 0.25_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 7; `ORC-Y4J4UL4PVK` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -7.96 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Cr 0.5_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 22; `ORC-A4YFGUJQFA` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -7.96 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Cr 0.5_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 8, p. 42, row 9; `ORC-TPG7WTJ2VA` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -7.08 kJ/mol-atom | 0 | γ; _alloy: Al 0.25, Cr 0.75_ | DFT | [8] Liu 2016 | Table 7, p. 41, row 6; `ORC-CJF25RA3S4.a678d8` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -6.86 kJ/mol-atom | 0 | γ; _alloy: Al 0.5, Cr 0.5_ | DFT | [8] Liu 2016 | Table 7, p. 41, row 5; `ORC-QL67TSGS6J` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -2.52 kJ/mol-atom | 0 | γ; _alloy: Al 0.75, Cr 0.25_ | DFT | [8] Liu 2016 | Table 7, p. 41, row 4; `ORC-Z6W4NXL7QJ.80139e` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -19.04 kJ/mol-atom | 0 | γ’; _alloy: Al 0.75, Cr 0.25_ | DFT | [8] Liu 2016 | Table 9, p. 43, row 7; `ORC-DDS6WWAX23` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -12.94 kJ/mol-atom | 0 | γ’; _alloy: Al 0.25, Cr 0.75_ | DFT | [8] Liu 2016 | Table 9, p. 43, row 3; `ORC-UWBYNJLERZ` |  |
-| Gibbs energy of mixing; _printed: ΔG^exp at 1000°C_ | -16.28 kJ/mol-atom | 1273.15 | Al4Cr; _alloy: Al 0.8, Cr 0.2_ | experimental | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 5; `ORC-LSLZ6CGKOQ.d77024` |  |
-| Gibbs energy of mixing; _printed: ΔGexp_ | -23.79 kJ/mol-atom | 1273.15 | Al8Cr5; _alloy: Al 0.6, Cr 0.4_ | experimental | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 9; `ORC-4OC5YD5B5T.19f05b` |  |
-| Gibbs energy of mixing; _printed: ΔG^exp at 1000°C_ | -21.51 kJ/mol-atom | 1273.15 | Al9Cr4 (l); _alloy: Al 0.69, Cr 0.31_ | experimental | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 7; `ORC-PDPECKEWAL.45b004` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 0.93 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Cr 0.25_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 4; `ORC-3ROGOAB2RK.4a1091` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 1.41 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Cr 0.5_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 5; `ORC-7JJCMHBLNU.da38ae` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 1.44 kJ/mol-atom | 0 | A2; _alloy: Al 0.5, Cr 0.5_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 8; `ORC-7LWVQ5UDUI.c67a2d` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 1.01 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Cr 0.75_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 9; `ORC-IGTLLSONGK.a2c413` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 1.42 kJ/mol-atom | 0 | A2; _alloy: Al 0.25, Cr 0.75_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 6, p. 40, row 6; `ORC-NYDRMB3E5Y.77b1f6` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 2.45 kJ/mol-atom | 0 | A2; _alloy: Al 0.75, Cr 0.25_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 7; `ORC-Y4J4UL4PVK.1f0fd3` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -7.96 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Cr 0.5_ | DFT | [9] Liu 2015 | Table 4, p. 13, row 22; `ORC-A4YFGUJQFA.f546b2` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -7.96 kJ/mol-atom | 0 | B2; _alloy: Al 0.5, Cr 0.5_ | DFT | [8] Liu 2016; _cites Al11Cr2_ | Table 8, p. 42, row 9; `ORC-TPG7WTJ2VA.b0e376` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -7.08 kJ/mol-atom | 0 | γ; _alloy: Al 0.25, Cr 0.75_ | DFT | [8] Liu 2016 | Table 7, p. 41, row 6; `ORC-CJF25RA3S4.1b75a8` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -6.86 kJ/mol-atom | 0 | γ; _alloy: Al 0.5, Cr 0.5_ | DFT | [8] Liu 2016 | Table 7, p. 41, row 5; `ORC-QL67TSGS6J.724b24` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -2.52 kJ/mol-atom | 0 | γ; _alloy: Al 0.75, Cr 0.25_ | DFT | [8] Liu 2016 | Table 7, p. 41, row 4; `ORC-Z6W4NXL7QJ.0d1df1` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -19.04 kJ/mol-atom | 0 | γ’; _alloy: Al 0.75, Cr 0.25_ | DFT | [8] Liu 2016 | Table 9, p. 43, row 7; `ORC-DDS6WWAX23.a12405` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -12.94 kJ/mol-atom | 0 | γ’; _alloy: Al 0.25, Cr 0.75_ | DFT | [8] Liu 2016 | Table 9, p. 43, row 3; `ORC-UWBYNJLERZ.df03fb` |  |
+| Gibbs energy of mixing; _printed: ΔG^exp at 1000°C_ | -16.28 kJ/mol-atom | 1273.15 | Al4Cr; _alloy: Al 0.8, Cr 0.2_ | experimental | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 5; `ORC-LSLZ6CGKOQ.41e702` |  |
+| Gibbs energy of mixing; _printed: ΔGexp_ | -23.79 kJ/mol-atom | 1273.15 | Al8Cr5; _alloy: Al 0.6, Cr 0.4_ | experimental | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 9; `ORC-4OC5YD5B5T.38a0a6` |  |
+| Gibbs energy of mixing; _printed: ΔG^exp at 1000°C_ | -21.51 kJ/mol-atom | 1273.15 | Al9Cr4 (l); _alloy: Al 0.69, Cr 0.31_ | experimental | [6] Saunders 1986; _cites ref. 35_ | Table 1, p. 4, row 7; `ORC-PDPECKEWAL.3aaaba` |  |
 
 ### Activity / EMF / Gibbs energy (5)
 
@@ -504,11 +504,11 @@ Table: Activity / EMF / Gibbs energy, Al–Cr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG^calc at 1000°C_ | -17.55 kJ mol−1 of atoms | 1273.15 | Al4Cr; _alloy: Al 0.8, Cr 0.2_ | model | [6] Saunders 1986 | Table 1, p. 4, row 6; `ORC-SUPC2RDQAU.517df5` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -17.55 kJ mol^-1 of atoms | 1273.15 | Al4Cr; _alloy: Al 0.8, Cr 0.2_ | model | [6] Saunders 1986 | Table 1, p. 4, row 6; `ORC-SUPC2RDQAU.72f137` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -24.19 kJ mol^-1 of atoms | 1273.15 | Al8Cr5; _alloy: Al 0.6, Cr 0.4_ | model | [6] Saunders 1986 | Table 1, p. 4, row 10; `ORC-MCYZV6PQAD.d4a7b1` |  |
-| Gibbs energy; _printed: ΔGcalc_ | -21.96 kJ mol^-1 of atoms | 1273.15 | Al9Cr4 (l); _alloy: Al 0.69, Cr 0.31_ | model | [6] Saunders 1986 | Table 1, p. 4, row 8; `ORC-VXJZM6BOO7.712320` |  |
-| Gibbs energy; _printed: ΔG^calc at 1000°C_ | -21.96 kJ mol−1 of atoms | 1273.15 | Al9Cr4 (l); _alloy: Al 0.69, Cr 0.31_ | model | [6] Saunders 1986 | Table 1, p. 4, row 8; `ORC-VXJZM6BOO7.a7b327` |  |
+| Gibbs energy; _printed: ΔG^calc at 1000°C_ | -17.55 kJ mol−1 of atoms | 1273.15 | Al4Cr; _alloy: Al 0.8, Cr 0.2_ | model | [6] Saunders 1986 | Table 1, p. 4, row 6; `ORC-SUPC2RDQAU.19dd59` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -17.55 kJ mol^-1 of atoms | 1273.15 | Al4Cr; _alloy: Al 0.8, Cr 0.2_ | model | [6] Saunders 1986 | Table 1, p. 4, row 6; `ORC-SUPC2RDQAU.a3161d` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -24.19 kJ mol^-1 of atoms | 1273.15 | Al8Cr5; _alloy: Al 0.6, Cr 0.4_ | model | [6] Saunders 1986 | Table 1, p. 4, row 10; `ORC-MCYZV6PQAD.1bb0a3` |  |
+| Gibbs energy; _printed: ΔG^calc at 1000°C_ | -21.96 kJ mol−1 of atoms | 1273.15 | Al9Cr4 (l); _alloy: Al 0.69, Cr 0.31_ | model | [6] Saunders 1986 | Table 1, p. 4, row 8; `ORC-VXJZM6BOO7.9e5dbe` |  |
+| Gibbs energy; _printed: ΔGcalc_ | -21.96 kJ mol^-1 of atoms | 1273.15 | Al9Cr4 (l); _alloy: Al 0.69, Cr 0.31_ | model | [6] Saunders 1986 | Table 1, p. 4, row 8; `ORC-VXJZM6BOO7.e43ac5` |  |
 
 ### Crystal structure (46)
 
@@ -552,9 +552,9 @@ Table: Crystal structure, Al–Cr system
 | Lattice c | 8.6477 Å | 298.15 | AlCr2; _AlCr2: Al 0.286, Cr 0.714_ | experimental | [7] Murray 1998; _cites Bradley 1937_ | Table 3, p. 5, row 7; `ORC-VTJC7SWEK6.7bd1aa` |  |
 | Lattice c | 8.6303 Å | 298.15 | AlCr2; _alloy: Cr 0.666667_ | experimental | [1] Cui 2017; _cites Bradley 1937_ | Table 2, p. 4, row 6; `ORC-YKN5Q3YCY3.5cade2` |  |
 | Lattice c | 7.936 Å | 298.15 | γ\_L | experimental | [1] Cui 2017; _cites Bradley 1937_ | Table 2, p. 4, row 5; `ORC-XYFI6LUCE3.62ba86` |  |
-| Molar volume; _printed: V0_ | 14.031 Å3/atom | 298.15 | B2 AlCr; _alloy: Cr 0.5_ | DFT | [8] Liu 2016 | Table 2, p. 36, row 4; `ORC-7Y4D54YP37` |  |
-| Molar volume; _printed: V0_ | 14.838 Å3/atom | 298.15 | γ'-L12 Al3Cr; _alloy: Cr 0.25_ | DFT | [8] Liu 2016 | Table 2, p. 36, row 20; `ORC-VYBLYJSIYP` |  |
-| Molar volume; _printed: V0_ | 12.431 Å3/atom | 298.15 | γ'-L12 Cr3Al; _alloy: Cr 0.75_ | DFT | [8] Liu 2016 | Table 2, p. 36, row 21; `ORC-DCQUWPWDXP` |  |
+| Molar volume; _printed: V0_ | 14.031 Å3/atom | 298.15 | B2 AlCr; _alloy: Cr 0.5_ | DFT | [8] Liu 2016 | Table 2, p. 36, row 4; `ORC-7Y4D54YP37.31f33f` |  |
+| Molar volume; _printed: V0_ | 14.838 Å3/atom | 298.15 | γ'-L12 Al3Cr; _alloy: Cr 0.25_ | DFT | [8] Liu 2016 | Table 2, p. 36, row 20; `ORC-VYBLYJSIYP.0480fe` |  |
+| Molar volume; _printed: V0_ | 12.431 Å3/atom | 298.15 | γ'-L12 Cr3Al; _alloy: Cr 0.75_ | DFT | [8] Liu 2016 | Table 2, p. 36, row 21; `ORC-DCQUWPWDXP.274f31` |  |
 | lattice beta | 128.41 ° | 298.15 | Al11Cr2; _alloy: Cr 0.153846_ | experimental | [1] Cui 2017; _cites Ohnishi 1975_ | Table 2, p. 4, row 2; `ORC-W5XKTSZBX6.9afe9f` |  |
 | lattice beta | 119.33 ° | 298.15 | Al4Cr; _alloy: Cr 0.2_ | experimental | [1] Cui 2017; _cites Audier 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906010-x) | Table 2, p. 4, row 3; `ORC-MR6N27HPJC.567ebf` |  |
 | lattice beta | 128.71 ° | 298.15 | Al7Cr; _alloy: Cr 0.125_ | experimental | [1] Cui 2017; _cites Cooper 1960_ [doi](https://doi.org/10.1107/s0365110x60000571) | Table 2, p. 4, row 1; `ORC-G53SGRJDPZ.29bf34` |  |
@@ -579,10 +579,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -592,42 +592,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

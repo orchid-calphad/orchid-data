@@ -42,21 +42,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:BCC_A2, tdb:GdNi-96Su-oldGd.tdb:BCC_A2, tdb:GdNi-96Su.
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): BCC_A2, type code %B, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): BCC_A2, type code %B, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : GD% NI : VA : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): BCC_A2, type code %B, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): BCC_A2, type code %B, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 44: PHASE BCC_A2 %B 2 1 3 !
 45: CONST BCC_A2 : GD% NI : VA : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): BCC_A2, type code %B, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): BCC_A2, type code %B, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
@@ -85,21 +85,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:FCC_A1, tdb:GdNi-96Su-oldGd.tdb:FCC_A1, tdb:GdNi-96Su.
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): FCC_A1, type code %A, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): FCC_A1, type code %A, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : GD NI% : VA : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): FCC_A1, type code %A, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): FCC_A1, type code %A, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 39: PHASE FCC_A1 %A 2 1 1 !
 40: CONST FCC_A1 : GD NI% : VA : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): FCC_A1, type code %A, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): FCC_A1, type code %A, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 36: PHASE FCC_A1 %A 2 1 1 !
@@ -133,21 +133,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GD2NI17, tdb:GdNi-96Su-oldGd.tdb:GD2NI17, tdb:GdNi-96S
 
 ### TDB models of GD2NI17 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GD2NI17, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GD2NI17, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 81: PHASE GD2NI17 % 2 2 17 !
 82: CONST GD2NI17 : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD2NI17, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD2NI17, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 94: PHASE GD2NI17 % 2 2 17 !
 95: CONST GD2NI17 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GD2NI17, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GD2NI17, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 91: PHASE GD2NI17 % 2 2 17 !
@@ -187,21 +187,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GD2NI7, tdb:GdNi-96Su-oldGd.tdb:GD2NI7, tdb:GdNi-96Su.
 
 ### TDB models of GD2NI7 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GD2NI7, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GD2NI7, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 71: PHASE GD2NI7 % 2 2 7 !
 72: CONST GD2NI7 : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD2NI7, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD2NI7, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 79: PHASE GD2NI7 % 2 2 7 !
 80: CONST GD2NI7 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GD2NI7, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GD2NI7, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 76: PHASE GD2NI7 % 2 2 7 !
@@ -236,7 +236,7 @@ _tdb: _tdb:GdNi-15Rah.tdb:GD3NI_HT
 
 ### TDB models of GD3NI_HT (1): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GD3NI_HT, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GD3NI_HT, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 51: PHASE GD3NI_HT % 2 3 1 !
@@ -268,21 +268,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GD3NI_D011, tdb:GdNi-96Su-oldGd.tdb:GD3NI_D011, tdb:Gd
 
 ### TDB models of GD3NI_D011 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GD3NI_D011, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GD3NI_D011, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 46: PHASE GD3NI_D011 % 2 3 1 !
 47: CONST GD3NI_D011 : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD3NI_D011, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD3NI_D011, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 54: PHASE GD3NI_D011 % 2 3 1 !
 55: CONST GD3NI_D011 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GD3NI_D011, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GD3NI_D011, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 51: PHASE GD3NI_D011 % 2 3 1 !
@@ -312,14 +312,14 @@ _tdb: _tdb:GdNi-96Su-oldGd.tdb:GD3NI2, tdb:GdNi-96Su.tdb:GD3NI2
 
 ### TDB models of GD3NI2 (2): PHASE and CONSTITUENT statements as written
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD3NI2, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GD3NI2, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 59: PHASE GD3NI2 % 2 3 2 !
 60: CONST GD3NI2 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GD3NI2, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GD3NI2, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 56: PHASE GD3NI2 % 2 3 2 !
@@ -345,21 +345,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GDNI_B33, tdb:GdNi-96Su-oldGd.tdb:GDNI_B33, tdb:GdNi-9
 
 ### TDB models of GDNI_B33 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GDNI_B33, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GDNI_B33, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 56: PHASE GDNI_B33 % 2 1 1 !
 57: CONST GDNI_B33 : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI_B33, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI_B33, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 64: PHASE GDNI_B33 % 2 1 1 !
 65: CONST GDNI_B33 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GDNI_B33, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GDNI_B33, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 61: PHASE GDNI_B33 % 2 1 1 !
@@ -394,21 +394,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GDNI2_C15, tdb:GdNi-96Su-oldGd.tdb:GDNI2_C15, tdb:GdNi
 
 ### TDB models of GDNI2_C15 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GDNI2_C15, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GDNI2_C15, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 61: PHASE GDNI2_C15 % 2 1 2 !
 62: CONST GDNI2_C15 : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI2_C15, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI2_C15, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 69: PHASE GDNI2_C15 % 2 1 2 !
 70: CONST GDNI2_C15 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GDNI2_C15, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GDNI2_C15, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 66: PHASE GDNI2_C15 % 2 1 2 !
@@ -442,21 +442,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GDNI3, tdb:GdNi-96Su-oldGd.tdb:GDNI3, tdb:GdNi-96Su.td
 
 ### TDB models of GDNI3 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GDNI3, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GDNI3, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 66: PHASE GDNI3 % 2 1 3 !
 67: CONST GDNI3 : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI3, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI3, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 74: PHASE GDNI3 % 2 1 3 !
 75: CONST GDNI3 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GDNI3, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GDNI3, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 71: PHASE GDNI3 % 2 1 3 !
@@ -489,14 +489,14 @@ _tdb: _tdb:GdNi-96Su-oldGd.tdb:GDNI4, tdb:GdNi-96Su.tdb:GDNI4
 
 ### TDB models of GDNI4 (2): PHASE and CONSTITUENT statements as written
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI4, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI4, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 84: PHASE GDNI4 % 2 1 4 !
 85: CONST GDNI4 : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GDNI4, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GDNI4, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 81: PHASE GDNI4 % 2 1 4 !
@@ -522,21 +522,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:GDNI5_D2D, tdb:GdNi-96Su-oldGd.tdb:GDNI5_D2D, tdb:GdNi
 
 ### TDB models of GDNI5_D2D (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): GDNI5_D2D, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): GDNI5_D2D, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 76: PHASE GDNI5_D2D % 2 1 5 !
 77: CONST GDNI5_D2D : GD : NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI5_D2D, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): GDNI5_D2D, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 89: PHASE GDNI5_D2D % 2 1 5 !
 90: CONST GDNI5_D2D : GD : NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): GDNI5_D2D, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): GDNI5_D2D, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 86: PHASE GDNI5_D2D % 2 1 5 !
@@ -567,21 +567,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:HCP_A3, tdb:GdNi-96Su-oldGd.tdb:HCP_A3, tdb:GdNi-96Su.
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): HCP_A3, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): HCP_A3, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 41: PHASE HCP_A3 % 2 1 0.5 !
 42: CONST HCP_A3 : GD% NI : VA : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): HCP_A3, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): HCP_A3, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 49: PHASE HCP_A3 % 2 1 0.5 !
 50: CONST HCP_A3 : GD% NI : VA : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): HCP_A3, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): HCP_A3, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 46: PHASE HCP_A3 % 2 1 0.5 !
@@ -612,21 +612,21 @@ _tdb: _tdb:GdNi-15Rah.tdb:LIQUID, tdb:GdNi-96Su-oldGd.tdb:LIQUID, tdb:GdNi-96Su.
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[GdNi-15Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-15Rah.tdb): LIQUID, type code %, sha256 `8a33fefaa05b5cf5…`
+[GdNi-15Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-15Rah.tdb): LIQUID, type code %, sha256 `8a33fefaa05b5cf5…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : GD NI : !
 ~~~~
 
-[GdNi-96Su-oldGd.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su-oldGd.tdb): LIQUID, type code %, sha256 `60b9fc181cb2901a…`
+[GdNi-96Su-oldGd.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su-oldGd.tdb): LIQUID, type code %, sha256 `60b9fc181cb2901a…`
 
 ~~~~text
 34: PHASE LIQUID:L % 1 1 !
 35: CONST LIQUID:L : GD NI : !
 ~~~~
 
-[GdNi-96Su.tdb](https://orchid-project.org/data/databases/sgte-binary/GdNi-96Su.tdb): LIQUID, type code %, sha256 `3dc05d2093b96cfd…`
+[GdNi-96Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GdNi-96Su.tdb): LIQUID, type code %, sha256 `3dc05d2093b96cfd…`
 
 ~~~~text
 31: PHASE LIQUID:L % 1 1 !
@@ -646,8 +646,8 @@ _reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -657,22 +657,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

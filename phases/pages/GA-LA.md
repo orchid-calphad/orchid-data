@@ -40,14 +40,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:ORTHORHOMBIC_A11, tdb:GaLa-22Bou.tdb:ORTHORHOMBIC_A11
 
 ### TDB models of ORTHORHOMBIC_A11 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): ORTHORHOMBIC_A11, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): ORTHORHOMBIC_A11, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 47: PHASE ORTHORHOMBIC_A11 % 1 1 !
 48: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): ORTHORHOMBIC_A11, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): ORTHORHOMBIC_A11, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 51: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -73,14 +73,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:BCC_A2, tdb:GaLa-22Bou.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): BCC_A2, type code %B, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): BCC_A2, type code %B, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : GA LA% : VA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): BCC_A2, type code %B, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): BCC_A2, type code %B, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -107,14 +107,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:DHCP, tdb:GaLa-22Bou.tdb:DHCP
 
 ### TDB models of DHCP (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): DHCP, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): DHCP, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 42: PHASE DHCP % 1 1 !
 43: CONST DHCP : LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): DHCP, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): DHCP, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 46: PHASE DHCP % 1 1 !
@@ -140,14 +140,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:FCC_A1, tdb:GaLa-22Bou.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): FCC_A1, type code %A, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): FCC_A1, type code %A, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : GA LA% : VA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): FCC_A1, type code %A, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): FCC_A1, type code %A, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -174,14 +174,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:GA2LA_C32, tdb:GaLa-22Bou.tdb:GA2LA_C32
 
 ### TDB models of GA2LA_C32 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): GA2LA_C32, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): GA2LA_C32, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 62: PHASE GA2LA_C32 % 2 2 1 !
 63: CONST GA2LA_C32 : GA : GA LA% : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): GA2LA_C32, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): GA2LA_C32, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 66: PHASE GA2LA_C32 % 2 2 1 !
@@ -210,14 +210,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:GA3LA5, tdb:GaLa-22Bou.tdb:GA3LA5
 
 ### TDB models of GA3LA5 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): GA3LA5, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): GA3LA5, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 72: PHASE GA3LA5 % 2 3 5 !
 73: CONST GA3LA5 : GA : LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): GA3LA5, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): GA3LA5, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 76: PHASE GA3LA5 % 2 3 5 !
@@ -246,14 +246,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:GA4LA, tdb:GaLa-22Bou.tdb:GA4LA
 
 ### TDB models of GA4LA (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): GA4LA, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): GA4LA, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 57: PHASE GA4LA % 2 4 1 !
 58: CONST GA4LA : GA : LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): GA4LA, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): GA4LA, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 61: PHASE GA4LA % 2 4 1 !
@@ -282,14 +282,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:GA6LA, tdb:GaLa-22Bou.tdb:GA6LA
 
 ### TDB models of GA6LA (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): GA6LA, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): GA6LA, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 52: PHASE GA6LA % 2 6 1 !
 53: CONST GA6LA : GA : LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): GA6LA, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): GA6LA, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 56: PHASE GA6LA % 2 6 1 !
@@ -319,14 +319,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:GALA_B33, tdb:GaLa-22Bou.tdb:GALA_B33
 
 ### TDB models of GALA_B33 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): GALA_B33, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): GALA_B33, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 67: PHASE GALA_B33 % 2 1 1 !
 68: CONST GALA_B33 : GA : LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): GALA_B33, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): GALA_B33, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 71: PHASE GALA_B33 % 2 1 1 !
@@ -353,14 +353,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:GALA3_L12, tdb:GaLa-22Bou.tdb:GALA3_L12
 
 ### TDB models of GALA3_L12 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): GALA3_L12, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): GALA3_L12, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 77: PHASE GALA3_L12 % 2 1 3 !
 78: CONST GALA3_L12 : GA : LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): GALA3_L12, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): GALA3_L12, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 81: PHASE GALA3_L12 % 2 1 3 !
@@ -387,14 +387,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:HCP_A3, tdb:GaLa-22Bou.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): HCP_A3, type code %A, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): HCP_A3, type code %A, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : GA : VA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): HCP_A3, type code %A, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): HCP_A3, type code %A, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
@@ -420,14 +420,14 @@ _tdb: _tdb:GaLa-11Idb.tdb:LIQUID, tdb:GaLa-22Bou.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[GaLa-11Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-11Idb.tdb): LIQUID, type code %, sha256 `89d52a239cf65db0…`
+[GaLa-11Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-11Idb.tdb): LIQUID, type code %, sha256 `89d52a239cf65db0…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : GA LA : !
 ~~~~
 
-[GaLa-22Bou.tdb](https://orchid-project.org/data/databases/sgte-binary/GaLa-22Bou.tdb): LIQUID, type code %, sha256 `68c1ebe6a570af2b…`
+[GaLa-22Bou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaLa-22Bou.tdb): LIQUID, type code %, sha256 `68c1ebe6a570af2b…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -441,8 +441,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -452,22 +452,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

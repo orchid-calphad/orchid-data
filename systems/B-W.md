@@ -66,27 +66,27 @@ Table: Enthalpies of formation, B–W system (21)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| W1-xB3 |  | -156.9 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 22; `ORC-7OSJ73THAT` |  |
-| W1-xB3 |  | -82.5 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 23; `ORC-SMVB5CCE7B.cb215a` |  |
-| W2B |  | -125.3 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 5; `ORC-VK3VIBHDOU` |  |
+| W1-xB3 |  | -156.9 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 22; `ORC-7OSJ73THAT.633c5b` |  |
+| W1-xB3 |  | -82.5 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 23; `ORC-SMVB5CCE7B.f28819` |  |
+| W2B |  | -125.3 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 5; `ORC-VK3VIBHDOU.427c59` |  |
 | W2B |  | -87 kJ/mol (basis unstated) ± 13.8 | 298.15 | experimental |  |  | [1] Duschanek 1995; _cites ED 1969_ | Table 6, p. 7, row 1; `ORC-BSEHJWS4E6` |  |
 | W2B |  | -87 kJ/mol (basis unstated) ± 16.7 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 74Glu_ | Table 6, p. 7, row 2; `ORC-ERAIOXZ5GI.c0441b` |  |
 | W2B |  | -68.2 kJ/mol (basis unstated) ± 9.2 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 76Leo1_ | Table 6, p. 7, row 3; `ORC-YK3WQ7UXV6` |  |
 | W2B |  | -66.9 kJ/mol (basis unstated) ± 9.2 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 6; `ORC-LVPJIABCSZ.6a934a` |  |
 | W2B |  | -66.3 kJ/mol (basis unstated) ± 9.2 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 76Leo1_ | Table 6, p. 7, row 4; `ORC-KZLW2KQJR2` |  |
-| W2B |  | -65.3 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 7; `ORC-N7KK4MYEWZ.ed5ac5` |  |
-| W2B5-x |  | -386.6 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 19; `ORC-72A2IZP56R` |  |
+| W2B |  | -65.3 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 7; `ORC-N7KK4MYEWZ.d56e44` |  |
+| W2B5-x |  | -386.6 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 19; `ORC-72A2IZP56R.7523df` |  |
 | W2B5-x |  | -199.6 kJ/mol (basis unstated) ± 18.8 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 78Leo_ | Table 6, p. 7, row 17; `ORC-CTZL3ARWCT` |  |
-| W2B5-x |  | -192.5 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 21; `ORC-RW4SKDGH67.4f59ba` |  |
+| W2B5-x |  | -192.5 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 21; `ORC-RW4SKDGH67.b92b97` |  |
 | W2B5-x |  | -186.6 kJ/mol (basis unstated) ± 17.6 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 78Leo_ | Table 6, p. 7, row 18; `ORC-7IYMPE7OGS` |  |
 | W2B5-x |  | -122.5 kJ/mol (basis unstated) ± 7.7 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 93Mes_ | Table 6, p. 7, row 20; `ORC-JUOYFUCXHK` |  |
-| αWB |  | -108.8 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 12; `ORC-YGSK326BFC` |  |
-| αWB |  | -66.9 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Duschanek 1995; _cites Miedema 1976_ [doi](https://doi.org/10.1016/0022-5088%2876%2990180-6) | Table 6, p. 7, row 11; `ORC-DLH72H6VO7` |  |
+| αWB |  | -108.8 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995; _cites Kaufman 1985_ | Table 6, p. 7, row 12; `ORC-YGSK326BFC.d1d3e5` |  |
+| αWB |  | -66.9 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Duschanek 1995; _cites Miedema 1976_ [doi](https://doi.org/10.1016/0022-5088%2876%2990180-6) | Table 6, p. 7, row 11; `ORC-DLH72H6VO7.2144dc` |  |
 | αWB |  | -66.5 kJ/mol (basis unstated) ± 4.2 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 76Leo2_ | Table 6, p. 7, row 9; `ORC-XW2UIZTSSY` |  |
-| αWB |  | -66.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 13; `ORC-MO6NH6UNNA.00f161` |  |
-| αWB |  | -63.7 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 14; `ORC-4JJETTQPMD.ff9baa` |  |
+| αWB |  | -66.1 kJ/mol (basis unstated) |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 13; `ORC-MO6NH6UNNA.cf7868` |  |
+| αWB |  | -63.7 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 14; `ORC-4JJETTQPMD.928900` |  |
 | αWB |  | -59.4 kJ/mol (basis unstated) ± 4.2 |  | unspecified |  |  | [1] Duschanek 1995; _cites ref. 76Leo2_ | Table 6, p. 7, row 10; `ORC-DXG2EEPVU2` |  |
-| βWB |  | -54.5 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 15; `ORC-7Y2PIFQBIJ.e64e8f` |  |
+| βWB |  | -54.5 kJ/mol (basis unstated) |  | model |  |  | [1] Duschanek 1995 | Table 6, p. 7, row 15; `ORC-7Y2PIFQBIJ.1a3c40` |  |
 
 ## Other properties
 
@@ -96,25 +96,25 @@ Table: Heat capacity / entropy / enthalpy, B–W system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S^0_ | 56.7 J/mol (basis unstated)/K |  | W1-xB3 | model | [1] Duschanek 1995 | Table 6, p. 7, row 23; `ORC-SMVB5CCE7B.9997ac` |  |
+| Entropy; _printed: S^0_ | 56.7 J/mol (basis unstated)/K |  | W1-xB3 | model | [1] Duschanek 1995 | Table 6, p. 7, row 23; `ORC-SMVB5CCE7B.e90326` |  |
 | Entropy; _printed: S^0_ | 118 J/mol (basis unstated)/K ± 8.4 |  | W2B; _alloy: W 0.666667_ | unspecified | [1] Duschanek 1995; _cites ref. 74Glu_ | Table 6, p. 7, row 2; `ORC-ERAIOXZ5GI.20f2f0` |  |
-| Entropy; _printed: S^0_ | 66.9 J/mol (basis unstated)/K |  | W2B; _alloy: W 0.666667_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 6; `ORC-LVPJIABCSZ.067c46` |  |
-| Entropy; _printed: S^0_ | 92.2 J/mol (basis unstated)/K |  | W2B; _alloy: W 0.666667_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 7; `ORC-N7KK4MYEWZ.127818` |  |
-| Entropy; _printed: S^0_ | 146.2 J/mol (basis unstated)/K |  | W2B5-x | model | [1] Duschanek 1995 | Table 6, p. 7, row 21; `ORC-RW4SKDGH67.40a8b4` |  |
-| Entropy; _printed: S^0_ | 54.6 J/mol (basis unstated)/K |  | αWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 14; `ORC-4JJETTQPMD.a0923f` |  |
+| Entropy; _printed: S^0_ | 66.9 J/mol (basis unstated)/K |  | W2B; _alloy: W 0.666667_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 6; `ORC-LVPJIABCSZ.9c7c79` |  |
+| Entropy; _printed: S^0_ | 92.2 J/mol (basis unstated)/K |  | W2B; _alloy: W 0.666667_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 7; `ORC-N7KK4MYEWZ.93e9c6` |  |
+| Entropy; _printed: S^0_ | 146.2 J/mol (basis unstated)/K |  | W2B5-x | model | [1] Duschanek 1995 | Table 6, p. 7, row 21; `ORC-RW4SKDGH67.d4e54f` |  |
+| Entropy; _printed: S^0_ | 54.6 J/mol (basis unstated)/K |  | αWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 14; `ORC-4JJETTQPMD.9f7b5d` |  |
 | Entropy; _printed: S^0_ | 55.2 J/mol (basis unstated)/K ± 4.2 |  | αWB; _alloy: W 0.5_ | unspecified | [1] Duschanek 1995; _cites ref. 74Glu_ | Table 6, p. 7, row 8; `ORC-6QRH73U4GE.a75f54` |  |
-| Entropy; _printed: S^0_ | 33.1 J/mol (basis unstated)/K |  | αWB; _alloy: W 0.5_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 13; `ORC-MO6NH6UNNA.24ffb9` |  |
-| Entropy; _printed: S^0_ | 58.3 J/mol (basis unstated)/K |  | βWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 15; `ORC-7Y2PIFQBIJ.8b0b3e` |  |
-| Heat capacity; _printed: C^0_p_ | 49.4 unknown |  | W1-xB3 | model | [1] Duschanek 1995 | Table 6, p. 7, row 23; `ORC-SMVB5CCE7B.f40c56` |  |
+| Entropy; _printed: S^0_ | 33.1 J/mol (basis unstated)/K |  | αWB; _alloy: W 0.5_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 13; `ORC-MO6NH6UNNA.14d1bc` |  |
+| Entropy; _printed: S^0_ | 58.3 J/mol (basis unstated)/K |  | βWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 15; `ORC-7Y2PIFQBIJ.61b67d` |  |
+| Heat capacity; _printed: C^0_p_ | 49.4 unknown |  | W1-xB3 | model | [1] Duschanek 1995 | Table 6, p. 7, row 23; `ORC-SMVB5CCE7B.975f5e` |  |
 | Heat capacity; _printed: C^0_p_ | 64.3 unknown ± 2.1 |  | W2B; _alloy: W 0.666667_ | unspecified | [1] Duschanek 1995; _cites ref. 74Glu_ | Table 6, p. 7, row 2; `ORC-ERAIOXZ5GI.c1dd69` |  |
-| Heat capacity; _printed: C^0_p_ | 64.3 unknown |  | W2B; _alloy: W 0.666667_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 6; `ORC-LVPJIABCSZ.2108c5` |  |
-| Heat capacity; _printed: C^0_p_ | 64.3 unknown |  | W2B; _alloy: W 0.666667_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 7; `ORC-N7KK4MYEWZ.8fcd24` |  |
-| Heat capacity; _printed: C^0_p_ | 106.9 unknown |  | W2B5-x | model | [1] Duschanek 1995 | Table 6, p. 7, row 21; `ORC-RW4SKDGH67.7d2cd7` |  |
+| Heat capacity; _printed: C^0_p_ | 64.3 unknown |  | W2B; _alloy: W 0.666667_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 6; `ORC-LVPJIABCSZ.18854e` |  |
+| Heat capacity; _printed: C^0_p_ | 64.3 unknown |  | W2B; _alloy: W 0.666667_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 7; `ORC-N7KK4MYEWZ.3a47bf` |  |
+| Heat capacity; _printed: C^0_p_ | 106.9 unknown |  | W2B5-x | model | [1] Duschanek 1995 | Table 6, p. 7, row 21; `ORC-RW4SKDGH67.e9596b` |  |
 | Heat capacity; _printed: C^0_p_ | 88.3 unknown ± 2.5 |  | W2B5-x | unspecified | [1] Duschanek 1995; _cites ref. 74Glu_ | Table 6, p. 7, row 16; `ORC-WEN2TUP4B4` |  |
-| Heat capacity; _printed: C^0_p_ | 36.4 unknown |  | αWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 14; `ORC-4JJETTQPMD.e1cb50` |  |
+| Heat capacity; _printed: C^0_p_ | 36.4 unknown |  | αWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 14; `ORC-4JJETTQPMD.7305bd` |  |
 | Heat capacity; _printed: C^0_p_ | 33.5 unknown ± 1 |  | αWB; _alloy: W 0.5_ | unspecified | [1] Duschanek 1995; _cites ref. 74Glu_ | Table 6, p. 7, row 8; `ORC-6QRH73U4GE.d5e314` |  |
-| Heat capacity; _printed: C^0_p_ | 33.7 unknown |  | αWB; _alloy: W 0.5_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 13; `ORC-MO6NH6UNNA.00d850` |  |
-| Heat capacity; _printed: C^0_p_ | 36.4 unknown |  | βWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 15; `ORC-7Y2PIFQBIJ.21f92b` |  |
+| Heat capacity; _printed: C^0_p_ | 33.7 unknown |  | αWB; _alloy: W 0.5_ | unspecified | [1] Duschanek 1995; _cites ref. 93Kub_ | Table 6, p. 7, row 13; `ORC-MO6NH6UNNA.209373` |  |
+| Heat capacity; _printed: C^0_p_ | 36.4 unknown |  | βWB; _alloy: W 0.5_ | model | [1] Duschanek 1995 | Table 6, p. 7, row 15; `ORC-7Y2PIFQBIJ.5ed144` |  |
 
 ### Crystal structure (120)
 
@@ -251,9 +251,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -263,32 +263,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

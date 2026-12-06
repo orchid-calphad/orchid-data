@@ -167,35 +167,35 @@ Table: Enthalpies of formation, Cr–Si system (29)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -34.7 kJ/mol-atom | 298.15 | experimental | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 1; `ORC-4VGP6KA6FZ.bea6ee` |  |
-| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -31.92 kJ/mol-atom |  | model | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994 | Table 6, p. 14, row 4; `ORC-OJMYUI3CGM.20f9de` |  |
-| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -31.59 kJ/mol-atom |  | model | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994 | Table 6, p. 14, row 2; `ORC-2TJSNZSCYI.7adcdc` |  |
-| Cr3Si |  | -31.59 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 3; `ORC-ICVZMG47GU.67e3a3` |  |
-| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -31.41 kJ/mol-atom |  | model | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994 | Table 6, p. 14, row 3; `ORC-5JQ4AA5JYJ.573dcf` |  |
-| Cr3Si |  | -28.749 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 2; `ORC-RPMR2KMO55.f4eb8f` |  |
+| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -34.7 kJ/mol-atom | 298.15 | experimental | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 1; `ORC-4VGP6KA6FZ.9ecd5c` |  |
+| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -31.92 kJ/mol-atom |  | model | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994 | Table 6, p. 14, row 4; `ORC-OJMYUI3CGM.2a1e94` |  |
+| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -31.59 kJ/mol-atom |  | model | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994 | Table 6, p. 14, row 2; `ORC-2TJSNZSCYI.f84fd0` |  |
+| Cr3Si |  | -31.59 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 3; `ORC-ICVZMG47GU.8cd6aa` |  |
+| Cr3Si | [Cr3Si](https://data.orchid-project.org/compounds/Cr3Si.html) | -31.41 kJ/mol-atom |  | model | -31.155 (mp-aaaaabcb) | -34.888 (oqmd-3600) | [4] Coughanowr 1994 | Table 6, p. 14, row 3; `ORC-5JQ4AA5JYJ.90a618` |  |
+| Cr3Si |  | -28.749 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 2; `ORC-RPMR2KMO55.323fdb` |  |
 | Cr3Si |  | -27.2 per mol-atom ± 1100 | 298.15 | experimental |  |  | [2] Du 2000; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 4, row 1; `ORC-5PUOEX2QZD.cd2c56` |  |
-| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -41 kJ/mol-atom | 298.15 | experimental | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 5; `ORC-GMA4XV7L4M.3cc978` |  |
-| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -32.9 kJ/mol-atom |  | model | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994 | Table 6, p. 14, row 8; `ORC-6DVBEI2V2B.8033a6` |  |
-| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -32.57 kJ/mol-atom |  | model | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994 | Table 6, p. 14, row 6; `ORC-I6VUO3QXGV.a545db` |  |
-| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -32.52 kJ/mol-atom |  | model | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994 | Table 6, p. 14, row 7; `ORC-M34I2LXSTR.dada96` |  |
-| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 9; `ORC-CW7FE3TCK7.9b0e0e` |  |
+| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -41 kJ/mol-atom | 298.15 | experimental | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 5; `ORC-GMA4XV7L4M.fd0086` |  |
+| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -32.9 kJ/mol-atom |  | model | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994 | Table 6, p. 14, row 8; `ORC-6DVBEI2V2B.74dcda` |  |
+| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -32.57 kJ/mol-atom |  | model | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994 | Table 6, p. 14, row 6; `ORC-I6VUO3QXGV.383dd1` |  |
+| Cr5Si3 | [Cr5Si3](https://data.orchid-project.org/compounds/Cr5Si3.html) | -32.52 kJ/mol-atom |  | model | -27.079 (mp-aaaaalcs) | -29.969 (oqmd-3178) | [4] Coughanowr 1994 | Table 6, p. 14, row 7; `ORC-M34I2LXSTR.0bd666` |  |
+| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 9; `ORC-CW7FE3TCK7.af373e` |  |
 | CrSi |  | -34.2 per mol-atom ± 1600 | 298.15 | experimental |  |  | [2] Du 2000; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 4, row 7; `ORC-RPGFZ7MWTU.5e2ba8` |  |
-| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -30.44 kJ/mol-atom |  | model | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994 | Table 6, p. 14, row 12; `ORC-SS2DIOXSC7.ec4661` |  |
-| CrSi |  | -30.429 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 8; `ORC-HYSJOTOIOU.c45b0b` |  |
-| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -30.18 kJ/mol-atom |  | model | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994 | Table 6, p. 14, row 11; `ORC-YFHPJPYFR2.4f9eed` |  |
-| CrSi |  | -30.16 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 9; `ORC-TC4BQJELU5.3402a9` |  |
-| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -30.16 kJ/mol-atom |  | model | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994 | Table 6, p. 14, row 10; `ORC-VI4QDH2XML.779674` |  |
-| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -40.2 kJ/mol-atom | 298.15 | experimental | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 13; `ORC-SFXQ74N26N.a559ce` |  |
-| CrSi2 |  | -27.296 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 11; `ORC-4I52HOG5PC.e4084e` |  |
-| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -26.1 kJ/mol-atom |  | model | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994 | Table 6, p. 14, row 16; `ORC-AJEDRVSVRA.a1949e` |  |
-| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -26.09 kJ/mol-atom |  | model | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994 | Table 6, p. 14, row 17; `ORC-EXZPL6NJGR.0afd82` |  |
-| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -26.08 kJ/mol-atom |  | model | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994 | Table 6, p. 14, row 15; `ORC-6PSZBSK6B4.3489ac` |  |
-| CrSi2 |  | -26.08 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 12; `ORC-WT5MIQADSB.06cb7a` |  |
-| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -25.8 kJ/mol-atom | 298.15 | experimental | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994; _cites ref. 87Top_ | Table 6, p. 14, row 14; `ORC-UAYIRY3KNJ.a55890` |  |
+| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -30.44 kJ/mol-atom |  | model | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994 | Table 6, p. 14, row 12; `ORC-SS2DIOXSC7.ef2bd1` |  |
+| CrSi |  | -30.429 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 8; `ORC-HYSJOTOIOU.00ceac` |  |
+| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -30.18 kJ/mol-atom |  | model | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994 | Table 6, p. 14, row 11; `ORC-YFHPJPYFR2.7c4b8f` |  |
+| CrSi |  | -30.16 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 9; `ORC-TC4BQJELU5.791a15` |  |
+| CrSi | [CrSi](https://data.orchid-project.org/compounds/CrSi.html) | -30.16 kJ/mol-atom |  | model | -24.637 (mp-aaaaalfk) | -27.832 (oqmd-3602) | [4] Coughanowr 1994 | Table 6, p. 14, row 10; `ORC-VI4QDH2XML.d54df6` |  |
+| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -40.2 kJ/mol-atom | 298.15 | experimental | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994; _cites ref. 61Gol2_ | Table 6, p. 14, row 13; `ORC-SFXQ74N26N.917352` |  |
+| CrSi2 |  | -27.296 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 11; `ORC-4I52HOG5PC.141059` |  |
+| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -26.1 kJ/mol-atom |  | model | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994 | Table 6, p. 14, row 16; `ORC-AJEDRVSVRA.738a33` |  |
+| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -26.09 kJ/mol-atom |  | model | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994 | Table 6, p. 14, row 17; `ORC-EXZPL6NJGR.15a38c` |  |
+| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -26.08 kJ/mol-atom |  | model | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994 | Table 6, p. 14, row 15; `ORC-6PSZBSK6B4.e20244` |  |
+| CrSi2 |  | -26.08 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 12; `ORC-WT5MIQADSB.b10b79` |  |
+| CrSi2 | [CrSi2](https://data.orchid-project.org/compounds/CrSi2.html) | -25.8 kJ/mol-atom | 298.15 | experimental | -31.349 (mp-aaaaanft) | -35.843 (oqmd-12787) | [4] Coughanowr 1994; _cites ref. 87Top_ | Table 6, p. 14, row 14; `ORC-UAYIRY3KNJ.6cadd3` |  |
 | CrSi2 |  | -25.8 per mol-atom ± 4400 | 298.15 | experimental |  |  | [2] Du 2000; _cites ref. 1987Top_ | Table 4, p. 4, row 10; `ORC-XNP6VSN2VU.b70f2b` |  |
 | αCr5Si3 |  | -33.6 per mol-atom ± 1000 | 298.15 | experimental |  |  | [2] Du 2000; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 4, row 4; `ORC-PXHGAHXP25.50c7e9` |  |
-| αCr5Si3 |  | -32.57 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 6; `ORC-JUQKCTZRZ6.f8318d` |  |
-| αCr5Si3 |  | -32.525 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 5; `ORC-DNJLNZGVNR.134cf5` |  |
+| αCr5Si3 |  | -32.57 per mol-atom | 298.15 | model |  |  | [2] Du 2000; _cites Coughanowr 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990023-x) | Table 4, p. 4, row 6; `ORC-JUQKCTZRZ6.9c7c5c` |  |
+| αCr5Si3 |  | -32.525 per mol-atom | 298.15 | model |  |  | [2] Du 2000 | Table 4, p. 4, row 5; `ORC-DNJLNZGVNR.952ac8` |  |
 
 ## Other properties
 
@@ -255,10 +255,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -268,42 +268,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

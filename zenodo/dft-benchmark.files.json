@@ -1,8 +1,8 @@
 {
  "record": "dft-benchmark",
  "title": "ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark",
- "version": "2026.10",
- "bundle": "orchid-dft-benchmark-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-dft-benchmark-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -22,12 +22,12 @@
  ],
  "exclude": [],
  "n_files": 15,
- "total_bytes": 20527598,
+ "total_bytes": 20529435,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -61,8 +61,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "literature/QUALITY_FIXES.md",
@@ -96,8 +96,8 @@
   },
   {
    "path": "zenodo/dft-benchmark.metadata.json",
-   "bytes": 14674,
-   "sha256": "f8d9e09857056074706d28951874f6a3626ba630346d8dca8208dd18c28c71ab"
+   "bytes": 15556,
+   "sha256": "9e90073f2f1f41d2062a143997381c4d8d9bbd7e4a72f200ad509871df101472"
   }
  ]
 }

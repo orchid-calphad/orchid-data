@@ -91,25 +91,25 @@ Table: Enthalpies of formation, Bi–Gd system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Gd4Bi3 | [Bi3Gd4](https://data.orchid-project.org/compounds/Bi3Gd4.html) | -92 kJ/mol-atom | 298.15 | experimental |  | -76.181 (oqmd-28723) | [1] Wang 2013; _cites Borzone 1980_ [doi](https://doi.org/10.1016/0040-6031%2880%2980062-1) | Table 5, p. 3, row 4; `ORC-DS66KTOFAF` |  |
-| Gd4Bi3 | [Bi3Gd4](https://data.orchid-project.org/compounds/Bi3Gd4.html) | -81 kJ/mol-atom | 0 | model |  | -76.181 (oqmd-28723) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 6; `ORC-J44AN6BTIE` |  |
-| Gd4Bi3 |  | -78.2101 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 5; `ORC-E3QKWSRJV5` |  |
-| Gd5Bi3 | [Bi3Gd5](https://data.orchid-project.org/compounds/Bi3Gd5.html) | -87.4 kJ/mol-atom | 298.15 | experimental |  | -72.034 (oqmd-10931) | [1] Wang 2013; _cites Borzone 1980_ [doi](https://doi.org/10.1016/0040-6031%2880%2980062-1) | Table 5, p. 3, row 1; `ORC-KVOQTFHOCH` |  |
-| Gd5Bi3 | [Bi3Gd5](https://data.orchid-project.org/compounds/Bi3Gd5.html) | -76 kJ/mol-atom | 0 | model |  | -72.034 (oqmd-10931) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 3; `ORC-7FMQMKKLCG` |  |
-| Gd5Bi3 |  | -74.2502 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 2; `ORC-7BXRUWLMOM` |  |
-| GdBi | [BiGd](https://data.orchid-project.org/compounds/BiGd.html) | -96.7 kJ/mol-atom | 298.15 | experimental | -87.324 (mp-aaabiyzx) | -88.653 (oqmd-1926131) | [1] Wang 2013; _cites Borzone 1980_ [doi](https://doi.org/10.1016/0040-6031%2880%2980062-1) | Table 5, p. 3, row 7; `ORC-5WC43YXLLM` |  |
-| GdBi |  | -90.4625 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 8; `ORC-VCZL7QR35E` |  |
-| GdBi | [BiGd](https://data.orchid-project.org/compounds/BiGd.html) | -83 kJ/mol-atom | 0 | model | -87.324 (mp-aaabiyzx) | -88.653 (oqmd-1926131) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 9; `ORC-EIHKMFYHQU` |  |
-| GdBi2(EuBi2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 11; `ORC-FLG6ZCXCHF` |  |
-| GdBi2(EuBi2) |  | -54.0316 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 10; `ORC-ZUKTOK7XUO` |  |
-| GdBi2(EuSb2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 13; `ORC-D4BESBOTIC` |  |
-| GdBi2(EuSb2) |  | -56.8759 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 12; `ORC-2UKA4LR3YO` |  |
-| GdBi2(GdSb2-1) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 15; `ORC-UKHN2CTBL6.498e04` |  |
-| GdBi2(GdSb2-2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 17; `ORC-5CI5YQMQ3S.580189` |  |
-| GdBi2(GdSb2-2) |  | -53.812 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 16; `ORC-4EHJXU6CDX.39905e` |  |
-| GdBi2(GdSb2–1) |  | -21.5319 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 14; `ORC-Y7UJRZEU5U.732740` |  |
-| GdBi2(YbSb2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 19; `ORC-NUYH2AMKI3` |  |
-| GdBi2(YbSb2) |  | -56.8396 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 18; `ORC-SYJBYZY7PN` |  |
+| Gd4Bi3 | [Bi3Gd4](https://data.orchid-project.org/compounds/Bi3Gd4.html) | -92 kJ/mol-atom | 298.15 | experimental |  | -76.181 (oqmd-28723) | [1] Wang 2013; _cites Borzone 1980_ [doi](https://doi.org/10.1016/0040-6031%2880%2980062-1) | Table 5, p. 3, row 4; `ORC-DS66KTOFAF.a5137f` |  |
+| Gd4Bi3 | [Bi3Gd4](https://data.orchid-project.org/compounds/Bi3Gd4.html) | -81 kJ/mol-atom | 0 | model |  | -76.181 (oqmd-28723) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 6; `ORC-J44AN6BTIE.ea6d88` |  |
+| Gd4Bi3 |  | -78.2101 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 5; `ORC-E3QKWSRJV5.7bb024` |  |
+| Gd5Bi3 | [Bi3Gd5](https://data.orchid-project.org/compounds/Bi3Gd5.html) | -87.4 kJ/mol-atom | 298.15 | experimental |  | -72.034 (oqmd-10931) | [1] Wang 2013; _cites Borzone 1980_ [doi](https://doi.org/10.1016/0040-6031%2880%2980062-1) | Table 5, p. 3, row 1; `ORC-KVOQTFHOCH.1b39a2` |  |
+| Gd5Bi3 | [Bi3Gd5](https://data.orchid-project.org/compounds/Bi3Gd5.html) | -76 kJ/mol-atom | 0 | model |  | -72.034 (oqmd-10931) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 3; `ORC-7FMQMKKLCG.bf401a` |  |
+| Gd5Bi3 |  | -74.2502 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 2; `ORC-7BXRUWLMOM.c8dcad` |  |
+| GdBi | [BiGd](https://data.orchid-project.org/compounds/BiGd.html) | -96.7 kJ/mol-atom | 298.15 | experimental | -87.324 (mp-aaabiyzx) | -88.653 (oqmd-1926131) | [1] Wang 2013; _cites Borzone 1980_ [doi](https://doi.org/10.1016/0040-6031%2880%2980062-1) | Table 5, p. 3, row 7; `ORC-5WC43YXLLM.a01bdd` |  |
+| GdBi |  | -90.4625 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 8; `ORC-VCZL7QR35E.68d61d` |  |
+| GdBi | [BiGd](https://data.orchid-project.org/compounds/BiGd.html) | -83 kJ/mol-atom | 0 | model | -87.324 (mp-aaabiyzx) | -88.653 (oqmd-1926131) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 9; `ORC-EIHKMFYHQU.f00d25` |  |
+| GdBi2(EuBi2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 11; `ORC-FLG6ZCXCHF.02f260` |  |
+| GdBi2(EuBi2) |  | -54.0316 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 10; `ORC-ZUKTOK7XUO.d3566a` |  |
+| GdBi2(EuSb2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 13; `ORC-D4BESBOTIC.986162` |  |
+| GdBi2(EuSb2) |  | -56.8759 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 12; `ORC-2UKA4LR3YO.87defa` |  |
+| GdBi2(GdSb2-1) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 15; `ORC-UKHN2CTBL6.3f7da6` |  |
+| GdBi2(GdSb2-2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 17; `ORC-5CI5YQMQ3S.5844cc` |  |
+| GdBi2(GdSb2-2) |  | -53.812 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 16; `ORC-4EHJXU6CDX.38b116` |  |
+| GdBi2(GdSb2–1) |  | -21.5319 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 14; `ORC-Y7UJRZEU5U.148047` |  |
+| GdBi2(YbSb2) | [Bi2Gd](https://data.orchid-project.org/compounds/Bi2Gd.html) | -67 kJ/mol-atom | 0 | model |  | -55.782 (oqmd-1800951) | [1] Wang 2013; _cites Colinet 1984_ [doi](https://doi.org/10.1016/0022-5088%2884%2990320-5) | Table 5, p. 3, row 19; `ORC-NUYH2AMKI3.3dd25f` |  |
+| GdBi2(YbSb2) |  | -56.8396 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2013 | Table 5, p. 3, row 18; `ORC-SYJBYZY7PN.30a95c` |  |
 
 ## Other properties
 
@@ -135,9 +135,9 @@ Table: Crystal structure, Bi–Gd system
 | Lattice a | 6.3108 Å | 298.15 | GdBi; _alloy: Gd 0.5_ | experimental | [1] Wang 2013; _cites Yoshihara 1975_ [doi](https://doi.org/10.1016/0022-5088%2875%2990038-7) | Table 3, p. 3, row 6; `ORC-4ZNIK2I3KL.0a2a10` |  |
 | Lattice c | 6.412 Å | 0 | Gd5Bi3; _alloy: Gd 0.625_ | DFT | [1] Wang 2013 | Table 3, p. 3, row 1; `ORC-NVLIMNYKWE.85de31` |  |
 | Lattice c | 6.426 Å | 298.15 | Gd5Bi3; _alloy: Gd 0.625_ | experimental | [1] Wang 2013; _cites Hohnke 1969_ [doi](https://doi.org/10.1016/0022-5088%2869%2990146-5) | Table 3, p. 3, row 2; `ORC-7FBGIVBULY.1e5d97` |  |
-| Molar volume; _printed: V0_ | 420.857 Å3 | 0 | Gd4Bi3; _alloy: Gd 0.571429_ | DFT | [1] Wang 2013 | Table 4, p. 3, row 2; `ORC-J2A53LNTHS` |  |
-| Molar volume; _printed: V0_ | 475.316 Å3 | 0 | Gd5Bi3; _alloy: Gd 0.625_ | DFT | [1] Wang 2013 | Table 4, p. 3, row 1; `ORC-UY5SGNXUHY` |  |
-| Molar volume; _printed: V0_ | 64.199 Å3 | 0 | GdBi; _alloy: Gd 0.5_ | DFT | [1] Wang 2013 | Table 4, p. 3, row 3; `ORC-763ZQIQ6QS` |  |
+| Molar volume; _printed: V0_ | 420.857 Å3 | 0 | Gd4Bi3; _alloy: Gd 0.571429_ | DFT | [1] Wang 2013 | Table 4, p. 3, row 2; `ORC-J2A53LNTHS.5b2352` |  |
+| Molar volume; _printed: V0_ | 475.316 Å3 | 0 | Gd5Bi3; _alloy: Gd 0.625_ | DFT | [1] Wang 2013 | Table 4, p. 3, row 1; `ORC-UY5SGNXUHY.f50a9e` |  |
+| Molar volume; _printed: V0_ | 64.199 Å3 | 0 | GdBi; _alloy: Gd 0.5_ | DFT | [1] Wang 2013 | Table 4, p. 3, row 3; `ORC-763ZQIQ6QS.af279a` |  |
 
 ## Sources
 
@@ -147,10 +147,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -160,42 +160,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

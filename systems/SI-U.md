@@ -111,28 +111,28 @@ Table: Enthalpies of formation, Si–U system (24)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | U3Si | [SiU3](https://data.orchid-project.org/compounds/SiU3.html) | -26.02 kJ/mol-atom ± 4.8 | 298.15 | experimental | -21.811 (mp-aaaaabku) | -23.444 (oqmd-1995) | [1] Berche 2009; _cites OHare 1975_ | Table 2, p. 2, row 22; `ORC-FSYVSAZKHR` |  |
-| U3Si | [SiU3](https://data.orchid-project.org/compounds/SiU3.html) | -24.93 kJ/mol-atom | 298.15 | model | -21.811 (mp-aaaaabku) | -23.444 (oqmd-1995) | [1] Berche 2009 | Table 2, p. 2, row 24; `ORC-IDDZOAXL6R` |  |
-| U3Si | [SiU3](https://data.orchid-project.org/compounds/SiU3.html) | -22.99 kJ/mol-atom | 298.15 | model | -21.811 (mp-aaaaabku) | -23.444 (oqmd-1995) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 23; `ORC-AJNPGYYVDF` |  |
+| U3Si | [SiU3](https://data.orchid-project.org/compounds/SiU3.html) | -24.93 kJ/mol-atom | 298.15 | model | -21.811 (mp-aaaaabku) | -23.444 (oqmd-1995) | [1] Berche 2009 | Table 2, p. 2, row 24; `ORC-IDDZOAXL6R.9288d4` |  |
+| U3Si | [SiU3](https://data.orchid-project.org/compounds/SiU3.html) | -22.99 kJ/mol-atom | 298.15 | model | -21.811 (mp-aaaaabku) | -23.444 (oqmd-1995) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 23; `ORC-AJNPGYYVDF.3dacd5` |  |
 | U3Si2 | [Si2U3](https://data.orchid-project.org/compounds/Si2U3.html) | -35.95 kJ/mol-atom ± 3.34 | 298.15 | experimental | -10.03 (mp-aaaabfpa) | -14.346 (oqmd-6055) | [1] Berche 2009; _cites Alcock 1962_ | Table 2, p. 2, row 19; `ORC-HMINOWDPIL` |  |
-| U3Si2 | [Si2U3](https://data.orchid-project.org/compounds/Si2U3.html) | -34.32 kJ/mol-atom | 298.15 | model | -10.03 (mp-aaaabfpa) | -14.346 (oqmd-6055) | [1] Berche 2009 | Table 2, p. 2, row 21; `ORC-NODDOBQXQW` |  |
-| U3Si2 | [Si2U3](https://data.orchid-project.org/compounds/Si2U3.html) | -34.11 kJ/mol-atom | 298.15 | model | -10.03 (mp-aaaabfpa) | -14.346 (oqmd-6055) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 20; `ORC-A2FTFREIFF` |  |
+| U3Si2 | [Si2U3](https://data.orchid-project.org/compounds/Si2U3.html) | -34.32 kJ/mol-atom | 298.15 | model | -10.03 (mp-aaaabfpa) | -14.346 (oqmd-6055) | [1] Berche 2009 | Table 2, p. 2, row 21; `ORC-NODDOBQXQW.fdd8b7` |  |
+| U3Si2 | [Si2U3](https://data.orchid-project.org/compounds/Si2U3.html) | -34.11 kJ/mol-atom | 298.15 | model | -10.03 (mp-aaaabfpa) | -14.346 (oqmd-6055) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 20; `ORC-A2FTFREIFF.02dab7` |  |
 | U3Si2 | [Si2U3](https://data.orchid-project.org/compounds/Si2U3.html) | -33.86 kJ/mol-atom ± 0.42 | 298.15 | experimental | -10.03 (mp-aaaabfpa) | -14.346 (oqmd-6055) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 18; `ORC-MQSX52RHW3` |  |
-| U3Si5 |  | -44.26 kJ/mol-atom | 298.15 | model |  |  | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 11; `ORC-5RQXPXXVVH` |  |
-| U3Si5 |  | -42.9 kJ/mol-atom | 298.15 | model |  |  | [1] Berche 2009 | Table 2, p. 2, row 12; `ORC-XRXEWUYYRK` |  |
+| U3Si5 |  | -44.26 kJ/mol-atom | 298.15 | model |  |  | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 11; `ORC-5RQXPXXVVH.456f28` |  |
+| U3Si5 |  | -42.9 kJ/mol-atom | 298.15 | model |  |  | [1] Berche 2009 | Table 2, p. 2, row 12; `ORC-XRXEWUYYRK.27012d` |  |
 | USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -43.47 kJ/mol-atom ± 1.67 | 298.15 | experimental | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 14; `ORC-CCGYQZRSVK` |  |
-| USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -42.22 kJ/mol-atom | 298.15 | model | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 16; `ORC-OZ4OM5KD7K` |  |
+| USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -42.22 kJ/mol-atom | 298.15 | model | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 16; `ORC-OZ4OM5KD7K.98b763` |  |
 | USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -41.8 kJ/mol-atom ± 4.18 | 298.15 | experimental | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009; _cites Alcock 1962_ | Table 2, p. 2, row 15; `ORC-AVCIAILA5H` |  |
-| USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -41.18 kJ/mol-atom | 298.15 | model | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009 | Table 2, p. 2, row 17; `ORC-Z7UJ3P2YL7` |  |
+| USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -41.18 kJ/mol-atom | 298.15 | model | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009 | Table 2, p. 2, row 17; `ORC-Z7UJ3P2YL7.c03558` |  |
 | USi | [SiU](https://data.orchid-project.org/compounds/SiU.html) | -40.13 kJ/mol-atom ± 0.84 | 298.15 | experimental | -16.795 (mp-aaaabdeh) | -19.948 (oqmd-6064) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 13; `ORC-MGA3VU6PIM` |  |
 | USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -43.89 kJ/mol-atom ± 4.18 | 298.15 | experimental | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009; _cites Alcock 1962_ | Table 2, p. 2, row 8; `ORC-ZBLVBWLP4M` |  |
 | USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -43.47 kJ/mol-atom ± 0.42 | 298.15 | experimental | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 6; `ORC-Q6OGIGUYRX` |  |
-| USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -43.33 kJ/mol-atom | 298.15 | model | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009 | Table 2, p. 2, row 10; `ORC-MOW2QYXAY7` |  |
-| USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -43.19 kJ/mol-atom | 298.15 | model | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 9; `ORC-M32IV77OLV` |  |
+| USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -43.33 kJ/mol-atom | 298.15 | model | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009 | Table 2, p. 2, row 10; `ORC-MOW2QYXAY7.3e991e` |  |
+| USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -43.19 kJ/mol-atom | 298.15 | model | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 9; `ORC-M32IV77OLV.a1288e` |  |
 | USi2 | [Si2U](https://data.orchid-project.org/compounds/Si2U.html) | -42.64 kJ/mol-atom ± 1.25 | 298.15 | experimental | -27.301 (mp-aaaaabls) | -31.404 (oqmd-670765) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 7; `ORC-PN7BWE5QAM` |  |
 | USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -35.53 kJ/mol-atom ± 4.18 | 298.15 | experimental | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009; _cites Alcock 1962_ | Table 2, p. 2, row 3; `ORC-CZVWY6OEUB` |  |
 | USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -33.02 kJ/mol-atom ± 0.13 | 298.15 | experimental | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 1; `ORC-Y2JG5BF3Z7` |  |
-| USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -32.9 kJ/mol-atom | 298.15 | model | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009 | Table 2, p. 2, row 5; `ORC-5ZZZ7YNFL3` |  |
-| USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -32.6 kJ/mol-atom | 298.15 | model | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 4; `ORC-FXUAQQHPCZ` |  |
+| USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -32.9 kJ/mol-atom | 298.15 | model | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009 | Table 2, p. 2, row 5; `ORC-5ZZZ7YNFL3.937fa1` |  |
+| USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -32.6 kJ/mol-atom | 298.15 | model | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009; _cites Rand 2009_ | Table 2, p. 2, row 4; `ORC-FXUAQQHPCZ.53bb4a` |  |
 | USi3 | [Si3U](https://data.orchid-project.org/compounds/Si3U.html) | -32.19 kJ/mol-atom ± 0.84 | 298.15 | experimental | -31.163 (mp-aaaaaeds) | -36.154 (oqmd-18109) | [1] Berche 2009; _cites Gross 1962_ | Table 2, p. 2, row 2; `ORC-XQ6ZJCHXQW` |  |
 
 ## Other properties
@@ -176,10 +176,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -189,42 +189,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

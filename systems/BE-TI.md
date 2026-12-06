@@ -69,39 +69,39 @@ Table: Enthalpies of formation, Be–Ti system (33)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ti3Be(D03) |  | 3.6 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 1; `ORC-S3AYA55WXC.5775a5` |  |
-| Ti3Be(D03) | [BeTi3](https://data.orchid-project.org/compounds/BeTi3.html) | 3.6 kJ/mol-atom | 0 | model | -0.057 (mp-aaacpoqd) | 7.452 (oqmd-314708) | [1] Tokunaga 2006 | Table 2, p. 2, row 1; `ORC-S3AYA55WXC.841996` |  |
-| TiBe(B2) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | -27 kJ/mol-atom |  | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006 | Table 2, p. 2, row 2; `ORC-KY43MB2D5X.0cae0d` |  |
-| TiBe(B2) |  | -23.6 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 2; `ORC-KY43MB2D5X.26b447` |  |
-| TiBe(B2) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | -23.6 kJ/mol-atom | 0 | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006 | Table 2, p. 2, row 2; `ORC-KY43MB2D5X.c2328a` |  |
-| TiBe(B2) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | -19.1 kJ/mol-atom |  | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 3; `ORC-YL5Q7YS4PB.417afe` |  |
-| TiBe(B32) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | 28.3 kJ/mol-atom | 0 | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006 | Table 2, p. 2, row 4; `ORC-IYGKUG52RR.7ea5a7` |  |
-| TiBe(B32) |  | 28.3 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 4; `ORC-IYGKUG52RR.b27a73` |  |
-| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -28.5 kJ/mol-atom |  | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 17; `ORC-3T6RRJ7N5B.470be6` |  |
-| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -23.8 kJ/mol-atom |  | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 18; `ORC-KYTDIIRHP7.28fe8c` |  |
-| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -22.8 kJ/mol-atom |  | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006 | Table 2, p. 2, row 16; `ORC-UD4PZZEC6C.4ad970` |  |
-| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -22.2 kJ/mol-atom | 0 | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006 | Table 2, p. 2, row 16; `ORC-UD4PZZEC6C.2262f9` |  |
-| TiBe12 |  | -22.2 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 16; `ORC-UD4PZZEC6C.b7f38b` |  |
-| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -29.7 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 10; `ORC-UMUT4EYFY5.912fc3` |  |
-| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -29.7 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006 | Table 2, p. 2, row 6; `ORC-ZDMV63AXRI.5c4dd8` |  |
-| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -26.5 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 7; `ORC-XB4DWYMKAX.090f2f` |  |
-| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -25.7 kJ/mol-atom | 0 | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006 | Table 2, p. 2, row 6; `ORC-ZDMV63AXRI.1666a6` |  |
-| TiBe2 |  | -25.7 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 6; `ORC-ZDMV63AXRI.d1b3d8` |  |
-| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -24.9 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 8; `ORC-OIJIIYQFYF.cf593b` |  |
-| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -29.7 kJ/mol-atom |  | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 10; `ORC-UMUT4EYFY5.43a00e` |  |
-| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -28 kJ/mol-atom |  | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006 | Table 2, p. 2, row 9; `ORC-XWTF427LW7.8a872d` |  |
-| TiBe3 |  | -27.9 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 9; `ORC-XWTF427LW7.54859a` |  |
-| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -27.9 kJ/mol-atom | 0 | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006 | Table 2, p. 2, row 9; `ORC-XWTF427LW7.62e239` |  |
-| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -26 kJ/mol-atom |  | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 11; `ORC-PGDWINWFAG.ae3662` |  |
-| TiBe3(D03) |  | -12.8 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 5; `ORC-MRO5QWSMU4.d830da` |  |
-| TiBe3(D03) | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -12.8 kJ/mol-atom | 0 | model | -19.76 (mp-aaackuiz) | -4.528 (oqmd-309789) | [1] Tokunaga 2006 | Table 2, p. 2, row 5; `ORC-MRO5QWSMU4.ef1a01` |  |
-| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -31.3 kJ/mol-atom |  | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 13; `ORC-UY3FPAGP3J.fca1e3` |  |
-| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -26.4 kJ/mol-atom |  | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 14; `ORC-76734UBVQV.8921ab` |  |
-| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -24.3 kJ/mol-atom |  | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006 | Table 2, p. 2, row 12; `ORC-2J6N3CRD3V.1ac2be` |  |
-| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -21.4 kJ/mol-atom | 0 | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006 | Table 2, p. 2, row 12; `ORC-2J6N3CRD3V.3bbd2c` |  |
-| αTi2Be17 |  | -21.4 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 12; `ORC-2J6N3CRD3V.c87c73` |  |
-| βTi2Be17 |  | -22 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 15; `ORC-3ZSN7KM54C.084f65` |  |
-| βTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -22 kJ/mol-atom | 0 | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006 | Table 2, p. 2, row 15; `ORC-3ZSN7KM54C.1a64a9` |  |
+| Ti3Be(D03) | [BeTi3](https://data.orchid-project.org/compounds/BeTi3.html) | 3.6 kJ/mol-atom | 0 | model | -0.057 (mp-aaacpoqd) | 7.452 (oqmd-314708) | [1] Tokunaga 2006 | Table 2, p. 2, row 1; `ORC-S3AYA55WXC.757934` |  |
+| Ti3Be(D03) |  | 3.6 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 1; `ORC-S3AYA55WXC.f610b8` |  |
+| TiBe(B2) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | -27 kJ/mol-atom |  | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006 | Table 2, p. 2, row 2; `ORC-KY43MB2D5X.8e680c` |  |
+| TiBe(B2) |  | -23.6 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 2; `ORC-KY43MB2D5X.303598` |  |
+| TiBe(B2) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | -23.6 kJ/mol-atom | 0 | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006 | Table 2, p. 2, row 2; `ORC-KY43MB2D5X.b29366` |  |
+| TiBe(B2) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | -19.1 kJ/mol-atom |  | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 3; `ORC-YL5Q7YS4PB.5b1734` |  |
+| TiBe(B32) | [BeTi](https://data.orchid-project.org/compounds/BeTi.html) | 28.3 kJ/mol-atom | 0 | model | -13.537 (mp-aaaaaqrv) | -15.798 (oqmd-10906) | [1] Tokunaga 2006 | Table 2, p. 2, row 4; `ORC-IYGKUG52RR.7d0cf2` |  |
+| TiBe(B32) |  | 28.3 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 4; `ORC-IYGKUG52RR.ee3976` |  |
+| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -28.5 kJ/mol-atom |  | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 17; `ORC-3T6RRJ7N5B.30ac75` |  |
+| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -23.8 kJ/mol-atom |  | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 18; `ORC-KYTDIIRHP7.7c2dab` |  |
+| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -22.8 kJ/mol-atom |  | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006 | Table 2, p. 2, row 16; `ORC-UD4PZZEC6C.554538` |  |
+| TiBe12 | [Be12Ti](https://data.orchid-project.org/compounds/Be12Ti.html) | -22.2 kJ/mol-atom | 0 | model | -14.252 (mp-aaackvgd) | -14.123 (oqmd-28706) | [1] Tokunaga 2006 | Table 2, p. 2, row 16; `ORC-UD4PZZEC6C.8f0992` |  |
+| TiBe12 |  | -22.2 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 16; `ORC-UD4PZZEC6C.ebd79e` |  |
+| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -29.7 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 10; `ORC-UMUT4EYFY5.337b26` |  |
+| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -29.7 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006 | Table 2, p. 2, row 6; `ORC-ZDMV63AXRI.ef72b5` |  |
+| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -26.5 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 7; `ORC-XB4DWYMKAX.6b68de` |  |
+| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -25.7 kJ/mol-atom | 0 | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006 | Table 2, p. 2, row 6; `ORC-ZDMV63AXRI.9dbe04` |  |
+| TiBe2 |  | -25.7 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 6; `ORC-ZDMV63AXRI.b8cb9d` |  |
+| TiBe2 | [Be2Ti](https://data.orchid-project.org/compounds/Be2Ti.html) | -24.9 kJ/mol-atom |  | model | -18.697 (mp-aaaaaebt) | -20.324 (oqmd-10907) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 8; `ORC-OIJIIYQFYF.50c7fd` |  |
+| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -29.7 kJ/mol-atom |  | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 10; `ORC-UMUT4EYFY5.c57082` |  |
+| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -28 kJ/mol-atom |  | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006 | Table 2, p. 2, row 9; `ORC-XWTF427LW7.66c543` |  |
+| TiBe3 |  | -27.9 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 9; `ORC-XWTF427LW7.1384e3` |  |
+| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -27.9 kJ/mol-atom | 0 | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006 | Table 2, p. 2, row 9; `ORC-XWTF427LW7.f9230f` |  |
+| TiBe3 | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -26 kJ/mol-atom |  | model | -19.76 (mp-aaackuiz) | -20.401 (oqmd-28705) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 11; `ORC-PGDWINWFAG.54ffb9` |  |
+| TiBe3(D03) | [Be3Ti](https://data.orchid-project.org/compounds/Be3Ti.html) | -12.8 kJ/mol-atom | 0 | model | -19.76 (mp-aaackuiz) | -4.528 (oqmd-309789) | [1] Tokunaga 2006 | Table 2, p. 2, row 5; `ORC-MRO5QWSMU4.2c61d9` |  |
+| TiBe3(D03) |  | -12.8 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 5; `ORC-MRO5QWSMU4.5454e4` |  |
+| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -31.3 kJ/mol-atom |  | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006; _cites Kaufman 1973_ | Table 2, p. 2, row 13; `ORC-UY3FPAGP3J.d0c4f7` |  |
+| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -26.4 kJ/mol-atom |  | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006; _cites Kaufman 1979_ [doi](https://doi.org/10.1016/0364-5916%2879%2990010-5) | Table 2, p. 2, row 14; `ORC-76734UBVQV.59de6e` |  |
+| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -24.3 kJ/mol-atom |  | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006 | Table 2, p. 2, row 12; `ORC-2J6N3CRD3V.051678` |  |
+| αTi2Be17 |  | -21.4 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 12; `ORC-2J6N3CRD3V.4fdf69` |  |
+| αTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -21.4 kJ/mol-atom | 0 | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006 | Table 2, p. 2, row 12; `ORC-2J6N3CRD3V.f4b939` |  |
+| βTi2Be17 | [Be17Ti2](https://data.orchid-project.org/compounds/Be17Ti2.html) | -22 kJ/mol-atom | 0 | model | -19.177 (mp-aaacqjph) | -19.201 (oqmd-19076) | [1] Tokunaga 2006 | Table 2, p. 2, row 15; `ORC-3ZSN7KM54C.44a1d8` |  |
+| βTi2Be17 |  | -22 kJ/mol-atom |  | DFT |  |  | [1] Tokunaga 2006 | Table 2, p. 2, row 15; `ORC-3ZSN7KM54C.790461` |  |
 
 ## Other properties
 
@@ -130,10 +130,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -143,42 +143,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

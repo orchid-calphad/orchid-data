@@ -38,28 +38,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:DIAMOND_A4, tdb:SiP-14Lia.tdb:DIAMOND_A4, tdb:SiP-21
 
 ### TDB models of DIAMOND_A4 (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): DIAMOND_A4, type code %, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): DIAMOND_A4, type code %, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 52: PHASE DIAMOND_A4 % 1 1 !
 53: CONST DIAMOND_A4 : P SI% : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): DIAMOND_A4, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): DIAMOND_A4, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 55: PHASE DIAMOND_A4 % 1 1 !
 56: CONST DIAMOND_A4 : P SI% : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): DIAMOND_A4, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): DIAMOND_A4, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 55: PHASE DIAMOND_A4 % 1 1 !
 56: CONST DIAMOND_A4 : P SI% : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): DIAMOND_A4, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): DIAMOND_A4, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 58: PHASE DIAMOND_A4 % 1 1 !
@@ -93,28 +93,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:BCC_A2, tdb:SiP-14Lia.tdb:BCC_A2, tdb:SiP-21Don.tdb:
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): BCC_A2, type code %B, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): BCC_A2, type code %B, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : P SI : VA : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): BCC_A2, type code %B, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): BCC_A2, type code %B, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 45: PHASE BCC_A2 %B 2 1 3 !
 46: CONST BCC_A2 : P SI : VA : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): BCC_A2, type code %B, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): BCC_A2, type code %B, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 45: PHASE BCC_A2 %B 2 1 3 !
 46: CONST BCC_A2 : P SI : VA : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): BCC_A2, type code %B, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): BCC_A2, type code %B, sha256 `b2cf26569758670d…`
 
 ~~~~text
 48: PHASE BCC_A2 %B 2 1 3 !
@@ -144,28 +144,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:FCC_A1, tdb:SiP-14Lia.tdb:FCC_A1, tdb:SiP-21Don.tdb:
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): FCC_A1, type code %A, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): FCC_A1, type code %A, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : P SI : VA : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): FCC_A1, type code %A, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): FCC_A1, type code %A, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 40: PHASE FCC_A1 %A 2 1 1 !
 41: CONST FCC_A1 : P SI : VA : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): FCC_A1, type code %A, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): FCC_A1, type code %A, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 40: PHASE FCC_A1 %A 2 1 1 !
 41: CONST FCC_A1 : P SI : VA : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): FCC_A1, type code %A, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): FCC_A1, type code %A, sha256 `b2cf26569758670d…`
 
 ~~~~text
 43: PHASE FCC_A1 %A 2 1 1 !
@@ -195,28 +195,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:GAS, tdb:SiP-14Lia.tdb:GAS, tdb:SiP-21Don.tdb:GAS, t
 
 ### TDB models of GAS (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): GAS, type code %, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): GAS, type code %, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 70: PHASE GAS:G % 1 1 !
 71: CONST GAS:G : SI SI2 SI3 P P2 P3 P4 SIP SIP2 SI2P SI2P2 : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): GAS, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): GAS, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 78: PHASE GAS:G % 1 1 !
 79: CONST GAS:G : SI SI2 SI3 P P2 P3 P4 SIP SIP2 SI2P SI2P2 : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): GAS, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): GAS, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 78: PHASE GAS:G % 1 1 !
 79: CONST GAS:G : SI SI2 SI3 P P2 P3 P4 SIP SIP2 SI2P SI2P2 : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): GAS, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): GAS, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 81: PHASE GAS:G % 1 1 !
@@ -246,28 +246,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:HCP_A3, tdb:SiP-14Lia.tdb:HCP_A3, tdb:SiP-21Don.tdb:
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): HCP_A3, type code %A, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): HCP_A3, type code %A, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : P SI : VA : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): HCP_A3, type code %A, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): HCP_A3, type code %A, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 50: PHASE HCP_A3 %A 2 1 0.5 !
 51: CONST HCP_A3 : P SI : VA : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): HCP_A3, type code %A, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): HCP_A3, type code %A, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 50: PHASE HCP_A3 %A 2 1 0.5 !
 51: CONST HCP_A3 : P SI : VA : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): HCP_A3, type code %A, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): HCP_A3, type code %A, sha256 `b2cf26569758670d…`
 
 ~~~~text
 53: PHASE HCP_A3 %A 2 1 0.5 !
@@ -298,28 +298,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:LIQUID, tdb:SiP-14Lia.tdb:LIQUID, tdb:SiP-21Don.tdb:
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): LIQUID, type code %, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): LIQUID, type code %, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : P SI : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): LIQUID, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): LIQUID, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 35: PHASE LIQUID:L % 1 1 !
 36: CONST LIQUID:L : P SI : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): LIQUID, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): LIQUID, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 35: PHASE LIQUID:L % 1 1 !
 36: CONST LIQUID:L : P SI : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): LIQUID, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): LIQUID, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 38: PHASE LIQUID:L % 1 1 !
@@ -355,28 +355,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:RED_P, tdb:SiP-14Lia.tdb:RED_P, tdb:SiP-21Don.tdb:RE
 
 ### TDB models of RED_P (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): RED_P, type code %, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): RED_P, type code %, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 62: PHASE RED_P % 1 1 !
 63: CONST RED_P : P : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): RED_P, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): RED_P, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 65: PHASE RED_P % 1 1 !
 66: CONST RED_P : P : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): RED_P, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): RED_P, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 65: PHASE RED_P % 1 1 !
 66: CONST RED_P : P : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): RED_P, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): RED_P, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 68: PHASE RED_P % 1 1 !
@@ -408,28 +408,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:WHITE_P, tdb:SiP-14Lia.tdb:WHITE_P, tdb:SiP-21Don.td
 
 ### TDB models of WHITE_P (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): WHITE_P, type code %, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): WHITE_P, type code %, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 57: PHASE WHITE_P % 1 1 !
 58: CONST WHITE_P : P : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): WHITE_P, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): WHITE_P, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 60: PHASE WHITE_P % 1 1 !
 61: CONST WHITE_P : P : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): WHITE_P, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): WHITE_P, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 60: PHASE WHITE_P % 1 1 !
 61: CONST WHITE_P : P : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): WHITE_P, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): WHITE_P, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 63: PHASE WHITE_P % 1 1 !
@@ -463,28 +463,28 @@ _tdb: _tdb:SiP-04Din-LB.tdb:SIP, tdb:SiP-14Lia.tdb:SIP, tdb:SiP-21Don.tdb:SIP, t
 
 ### TDB models of SIP (4): PHASE and CONSTITUENT statements as written
 
-[SiP-04Din-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-04Din-LB.tdb): SIP, type code %, sha256 `09f32a6a90905c36…`
+[SiP-04Din-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-04Din-LB.tdb): SIP, type code %, sha256 `09f32a6a90905c36…`
 
 ~~~~text
 67: PHASE SIP % 2 1 1 !
 68: CONST SIP : SI : P : !
 ~~~~
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): SIP, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): SIP, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 70: PHASE SIP % 2 1 1 !
 71: CONST SIP : SI : P : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): SIP, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): SIP, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 70: PHASE SIP % 2 1 1 !
 71: CONST SIP : SI : P : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): SIP, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): SIP, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 73: PHASE SIP % 2 1 1 !
@@ -532,21 +532,21 @@ _tdb: _tdb:SiP-14Lia.tdb:SIP2, tdb:SiP-21Don.tdb:SIP2, tdb:SiP-24Fav.tdb:SIP2
 
 ### TDB models of SIP2 (3): PHASE and CONSTITUENT statements as written
 
-[SiP-14Lia.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-14Lia.tdb): SIP2, type code %, sha256 `dbac9d0fa3273459…`
+[SiP-14Lia.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-14Lia.tdb): SIP2, type code %, sha256 `dbac9d0fa3273459…`
 
 ~~~~text
 75: PHASE SIP2 % 2 1 2 !
 76: CONST SIP2 : SI : P : !
 ~~~~
 
-[SiP-21Don.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-21Don.tdb): SIP2, type code %, sha256 `f90e7e27a7346c0a…`
+[SiP-21Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-21Don.tdb): SIP2, type code %, sha256 `f90e7e27a7346c0a…`
 
 ~~~~text
 75: PHASE SIP2 % 2 1 2 !
 76: CONST SIP2 : SI : P : !
 ~~~~
 
-[SiP-24Fav.tdb](https://orchid-project.org/data/databases/sgte-binary/SiP-24Fav.tdb): SIP2, type code %, sha256 `b2cf26569758670d…`
+[SiP-24Fav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiP-24Fav.tdb): SIP2, type code %, sha256 `b2cf26569758670d…`
 
 ~~~~text
 78: PHASE SIP2 % 2 1 2 !
@@ -570,8 +570,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -581,22 +581,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

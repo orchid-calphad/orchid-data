@@ -44,14 +44,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AU10TB7, tdb:AuTb-16Wan.tdb:AU10TB7
 
 ### TDB models of AU10TB7 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AU10TB7, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AU10TB7, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 71: PHASE AU10TB7 % 2 10 7 !
 72: CONST AU10TB7 : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AU10TB7, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AU10TB7, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 63: PHASE AU10TB7 % 2 10 7 !
@@ -83,14 +83,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AU2TB_C11B, tdb:AuTb-16Wan.tdb:AU2TB_C11B
 
 ### TDB models of AU2TB_C11B (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AU2TB_C11B, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AU2TB_C11B, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 66: PHASE AU2TB_C11B % 2 2 1 !
 67: CONST AU2TB_C11B : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AU2TB_C11B, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AU2TB_C11B, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 58: PHASE AU2TB_C11B % 2 2 1 !
@@ -125,14 +125,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AU3TB_D0A, tdb:AuTb-16Wan.tdb:AU3TB_D0A
 
 ### TDB models of AU3TB_D0A (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AU3TB_D0A, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AU3TB_D0A, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 61: PHASE AU3TB_D0A % 2 3 1 !
 62: CONST AU3TB_D0A : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AU3TB_D0A, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AU3TB_D0A, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 53: PHASE AU3TB_D0A % 2 3 1 !
@@ -166,14 +166,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AU4TB3, tdb:AuTb-16Wan.tdb:AU4TB3
 
 ### TDB models of AU4TB3 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AU4TB3, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AU4TB3, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 76: PHASE AU4TB3 % 2 4 3 !
 77: CONST AU4TB3 : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AU4TB3, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AU4TB3, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 68: PHASE AU4TB3 % 2 4 3 !
@@ -207,14 +207,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AU51TB14, tdb:AuTb-16Wan.tdb:AU51TB14
 
 ### TDB models of AU51TB14 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AU51TB14, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AU51TB14, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 56: PHASE AU51TB14 % 2 51 14 !
 57: CONST AU51TB14 : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AU51TB14, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AU51TB14, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 48: PHASE AU51TB14 % 2 51 14 !
@@ -248,14 +248,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AU6TB, tdb:AuTb-16Wan.tdb:AU6TB
 
 ### TDB models of AU6TB (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AU6TB, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AU6TB, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 51: PHASE AU6TB % 2 6 1 !
 52: CONST AU6TB : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AU6TB, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AU6TB, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 43: PHASE AU6TB % 2 6 1 !
@@ -287,14 +287,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AUTB_B2, tdb:AuTb-16Wan.tdb:AUTB_B2
 
 ### TDB models of AUTB_B2 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AUTB_B2, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AUTB_B2, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 86: PHASE AUTB_B2 % 2 1 1 !
 87: CONST AUTB_B2 : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AUTB_B2, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AUTB_B2, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 78: PHASE AUTB_B2 % 2 1 1 !
@@ -326,14 +326,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AUTB_B33, tdb:AuTb-16Wan.tdb:AUTB_B33
 
 ### TDB models of AUTB_B33 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AUTB_B33, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AUTB_B33, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 81: PHASE AUTB_B33 % 2 1 1 !
 82: CONST AUTB_B33 : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AUTB_B33, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AUTB_B33, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 73: PHASE AUTB_B33 % 2 1 1 !
@@ -365,14 +365,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:AUTB2_C37, tdb:AuTb-16Wan.tdb:AUTB2_C37
 
 ### TDB models of AUTB2_C37 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): AUTB2_C37, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): AUTB2_C37, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 91: PHASE AUTB2_C37 % 2 1 2 !
 92: CONST AUTB2_C37 : AU : TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): AUTB2_C37, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): AUTB2_C37, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 83: PHASE AUTB2_C37 % 2 1 2 !
@@ -403,14 +403,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:BCC_A2, tdb:AuTb-16Wan.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): BCC_A2, type code %B, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): BCC_A2, type code %B, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
 42: CONST BCC_A2 : AU TB% : VA : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): BCC_A2, type code %B, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): BCC_A2, type code %B, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -441,14 +441,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:FCC_A1, tdb:AuTb-16Wan.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): FCC_A1, type code %A, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): FCC_A1, type code %A, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 36: PHASE FCC_A1 %A 2 1 1 !
 37: CONST FCC_A1 : AU% TB : VA : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): FCC_A1, type code %A, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): FCC_A1, type code %A, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -479,14 +479,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:HCP_A3, tdb:AuTb-16Wan.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): HCP_A3, type code %A, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): HCP_A3, type code %A, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : AU TB% : VA : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): HCP_A3, type code %A, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): HCP_A3, type code %A, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
@@ -517,14 +517,14 @@ _tdb: _tdb:AuTb-16Otm.tdb:LIQUID, tdb:AuTb-16Wan.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[AuTb-16Otm.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Otm.tdb): LIQUID, type code %, sha256 `3d40e677f0e61d9c…`
+[AuTb-16Otm.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Otm.tdb): LIQUID, type code %, sha256 `3d40e677f0e61d9c…`
 
 ~~~~text
 31: PHASE LIQUID:L % 1 1 !
 32: CONST LIQUID:L : AU TB : !
 ~~~~
 
-[AuTb-16Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/AuTb-16Wan.tdb): LIQUID, type code %, sha256 `79c53dab2d6a949a…`
+[AuTb-16Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AuTb-16Wan.tdb): LIQUID, type code %, sha256 `79c53dab2d6a949a…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -542,8 +542,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -553,22 +553,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

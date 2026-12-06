@@ -60,11 +60,13 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | NiSm-16Rah.tdb | 1005.08 | LIQUID (x(Sm) 0.8103) + HCP_A3 (x(Sm) 0.99998) + RHOMB_C19 (x(Sm) 1) |
 | NiSm-16Rah.tdb | 950.07 | NISM3_D011 (x(Sm) 0.75) + LIQUID (x(Sm) 0.77907) + RHOMB_C19 (x(Sm) 1) |
 | NiSm-16Rah.tdb | 950.07 | NISM3_D011 (x(Sm) 0.75) + LIQUID (x(Sm) 0.77889) + RHOMB_C19 (x(Sm) 1) |
-| NiSm-16Rah.tdb | 950.07 | NISM3_D011 (x(Sm) 0.75) + LIQUID (x(Sm) 0.77923) + RHOMB_C19 (x(Sm) 1) |
+| NiSm-16Rah.tdb | 929.02 | LIQUID (x(Sm) 0.68163) + NI3SM7_D102 (x(Sm) 0.7) + NISM3_D011 (x(Sm) 0.75) |
+| NiSm-16Rah.tdb | 929.02 | LIQUID (x(Sm) 0.68172) + NI3SM7_D102 (x(Sm) 0.7) + NISM3_D011 (x(Sm) 0.75) |
 | NiSm-16Rah.tdb | 904.58 | NISM_B33 (x(Sm) 0.5) + NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64178) |
-| NiSm-16Rah.tdb | 904.58 | NISM_B33 (x(Sm) 0.5) + NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64164) |
-| NiSm-16Rah.tdb | 895.37 | NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64796) + NISM3_D011 (x(Sm) 0.75) |
-| NiSm-16Rah.tdb | 895.37 | NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64808) + NISM3_D011 (x(Sm) 0.75) |
+| NiSm-16Rah.tdb | 904.58 | NISM_B33 (x(Sm) 0.5) + NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64158) |
+| NiSm-16Rah.tdb | 897.45 | NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64663) + NI3SM7_D102 (x(Sm) 0.7) |
+| NiSm-16Rah.tdb | 897.45 | NI2SM3 (x(Sm) 0.6) + LIQUID (x(Sm) 0.64655) + NI3SM7_D102 (x(Sm) 0.7) |
+| NiSm-16Rah.tdb | 889.71 | NI2SM3 (x(Sm) 0.6) + NI3SM7_D102 (x(Sm) 0.7) + NISM3_D011 (x(Sm) 0.75) |
 | NiSm-16Rah.tdb | 872.7 | NISM_B33 (x(Sm) 0.5) + NI2SM3 (x(Sm) 0.6) + NISM3_D011 (x(Sm) 0.75) |
 | NiSm-98Su.tdb | 1564.56 | LIQUID (x(Sm) 0.0808) + NI17SM2 (x(Sm) 0.10526) + NI5SM_D2D (x(Sm) 0.16667) |
 | NiSm-98Su.tdb | 1564.55 | LIQUID (x(Sm) 0.08067) + NI17SM2 (x(Sm) 0.10526) + NI5SM_D2D (x(Sm) 0.16667) |
@@ -159,35 +161,35 @@ Table: Enthalpies of formation, Ni–Sm system (29)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Sm2Ni17 | [Ni17Sm2](https://data.orchid-project.org/compounds/Ni17Sm2.html) | -25.8 kJ/mol-atom | 300 | model | -17.194 (mp-aaacqmbe) | -17.719 (oqmd-669437) | [1] Rahou 2016 | Table 5, p. 6, row 26; `ORC-VMVXXM4H55.853698` |  |
-| Sm2Ni17 | [Ni17Sm2](https://data.orchid-project.org/compounds/Ni17Sm2.html) | -25.1 kJ/mol-atom |  | model | -17.194 (mp-aaacqmbe) | -17.719 (oqmd-669437) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 27; `ORC-ICZPKQVYAI.1958ef` |  |
-| Sm2Ni7 | [Ni7Sm2](https://data.orchid-project.org/compounds/Ni7Sm2.html) | -36.3 kJ/mol-atom |  | model | -32.768 (mp-aaacpqcs) | -33.233 (oqmd-669439) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 18; `ORC-DK55U25XCS.8ff5b6` |  |
-| Sm2Ni7 | [Ni7Sm2](https://data.orchid-project.org/compounds/Ni7Sm2.html) | -34.8 kJ/mol-atom |  | model | -32.768 (mp-aaacpqcs) | -33.233 (oqmd-669439) | [1] Rahou 2016 | Table 5, p. 6, row 17; `ORC-GY2PAMB4CO.8aea74` |  |
-| Sm2Ni7 | [Ni7Sm2](https://data.orchid-project.org/compounds/Ni7Sm2.html) | -34.3 kJ/mol-atom |  | model | -32.768 (mp-aaacpqcs) | -33.233 (oqmd-669439) | [1] Rahou 2016; _cites Shilov 1987_ | Table 5, p. 6, row 19; `ORC-VIRZJOMBGM.4f3a38` |  |
-| Sm3Ni | [NiSm3](https://data.orchid-project.org/compounds/NiSm3.html) | -22.6 kJ/mol-atom | 300 | model | -18.685 (mp-aaackyaj) | -19.412 (oqmd-30857) | [1] Rahou 2016 | Table 5, p. 6, row 1; `ORC-SWZVSHVRMM.76b452` |  |
+| Sm2Ni17 | [Ni17Sm2](https://data.orchid-project.org/compounds/Ni17Sm2.html) | -25.8 kJ/mol-atom | 300 | model | -17.194 (mp-aaacqmbe) | -17.719 (oqmd-669437) | [1] Rahou 2016 | Table 5, p. 6, row 26; `ORC-VMVXXM4H55.229be6` |  |
+| Sm2Ni17 | [Ni17Sm2](https://data.orchid-project.org/compounds/Ni17Sm2.html) | -25.1 kJ/mol-atom |  | model | -17.194 (mp-aaacqmbe) | -17.719 (oqmd-669437) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 27; `ORC-ICZPKQVYAI.22f954` |  |
+| Sm2Ni7 | [Ni7Sm2](https://data.orchid-project.org/compounds/Ni7Sm2.html) | -36.3 kJ/mol-atom |  | model | -32.768 (mp-aaacpqcs) | -33.233 (oqmd-669439) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 18; `ORC-DK55U25XCS.b159e6` |  |
+| Sm2Ni7 | [Ni7Sm2](https://data.orchid-project.org/compounds/Ni7Sm2.html) | -34.8 kJ/mol-atom |  | model | -32.768 (mp-aaacpqcs) | -33.233 (oqmd-669439) | [1] Rahou 2016 | Table 5, p. 6, row 17; `ORC-GY2PAMB4CO.e9f35b` |  |
+| Sm2Ni7 | [Ni7Sm2](https://data.orchid-project.org/compounds/Ni7Sm2.html) | -34.3 kJ/mol-atom |  | model | -32.768 (mp-aaacpqcs) | -33.233 (oqmd-669439) | [1] Rahou 2016; _cites Shilov 1987_ | Table 5, p. 6, row 19; `ORC-VIRZJOMBGM.dd4c9f` |  |
+| Sm3Ni | [NiSm3](https://data.orchid-project.org/compounds/NiSm3.html) | -22.6 kJ/mol-atom | 300 | model | -18.685 (mp-aaackyaj) | -19.412 (oqmd-30857) | [1] Rahou 2016 | Table 5, p. 6, row 1; `ORC-SWZVSHVRMM.f3e244` |  |
 | Sm3Ni | [NiSm3](https://data.orchid-project.org/compounds/NiSm3.html) | -21.5 kJ/mol-atom ± 2 | 300 | experimental | -18.685 (mp-aaackyaj) | -19.412 (oqmd-30857) | [1] Rahou 2016; _cites Borzone 2001_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901382-7) | Table 5, p. 6, row 2; `ORC-35KKCWXTVK.ce70bf` |  |
-| Sm3Ni | [NiSm3](https://data.orchid-project.org/compounds/NiSm3.html) | -18.7 kJ/mol-atom |  | model | -18.685 (mp-aaackyaj) | -19.412 (oqmd-30857) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 3; `ORC-LXOS52FRLJ.677f49` |  |
-| Sm3Ni2 | [Ni2Sm3](https://data.orchid-project.org/compounds/Ni2Sm3.html) | -26.6 kJ/mol-atom | 300 | model |  | -28.208 (oqmd-1792928) | [1] Rahou 2016 | Table 5, p. 6, row 5; `ORC-RLRA6HW3SA.9bf006` |  |
-| Sm5Ni19 |  | -36.5 kJ/mol-atom |  | model |  |  | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 21; `ORC-EBM4A4NZHC.d77e2c` |  |
-| Sm5Ni19 |  | -34.5 kJ/mol-atom | 300 | model |  |  | [1] Rahou 2016 | Table 5, p. 6, row 20; `ORC-3FTFHG62AG.c7649e` |  |
-| Sm7Ni3 | [Ni3Sm7](https://data.orchid-project.org/compounds/Ni3Sm7.html) | -19.4 kJ/mol-atom | 300 | model |  | -21.791 (oqmd-1785840) | [1] Rahou 2016 | Table 5, p. 6, row 4; `ORC-R3A2CLR433.ff7185` |  |
+| Sm3Ni | [NiSm3](https://data.orchid-project.org/compounds/NiSm3.html) | -18.7 kJ/mol-atom |  | model | -18.685 (mp-aaackyaj) | -19.412 (oqmd-30857) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 3; `ORC-LXOS52FRLJ.af0d99` |  |
+| Sm3Ni2 | [Ni2Sm3](https://data.orchid-project.org/compounds/Ni2Sm3.html) | -26.6 kJ/mol-atom | 300 | model |  | -28.208 (oqmd-1792928) | [1] Rahou 2016 | Table 5, p. 6, row 5; `ORC-RLRA6HW3SA.8aaa84` |  |
+| Sm5Ni19 |  | -36.5 kJ/mol-atom |  | model |  |  | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 21; `ORC-EBM4A4NZHC.56b535` |  |
+| Sm5Ni19 |  | -34.5 kJ/mol-atom | 300 | model |  |  | [1] Rahou 2016 | Table 5, p. 6, row 20; `ORC-3FTFHG62AG.d6f29a` |  |
+| Sm7Ni3 | [Ni3Sm7](https://data.orchid-project.org/compounds/Ni3Sm7.html) | -19.4 kJ/mol-atom | 300 | model |  | -21.791 (oqmd-1785840) | [1] Rahou 2016 | Table 5, p. 6, row 4; `ORC-R3A2CLR433.a5cc34` |  |
 | SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -36.4 kJ/mol-atom ± 0.7 | 298.15 | experimental | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 5, p. 6, row 8; `ORC-H5OATTV4YI.112d07` |  |
 | SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -36.4 kJ/mol-atom ± 0.7 | 1473 | experimental | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 5, p. 6, row 8; `ORC-H5OATTV4YI.99a5c9` |  |
-| SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -34.2 kJ/mol-atom | 300 | model | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016 | Table 5, p. 6, row 6; `ORC-UFNAP3LNTN.669eb3` |  |
+| SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -34.2 kJ/mol-atom | 300 | model | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016 | Table 5, p. 6, row 6; `ORC-UFNAP3LNTN.b21898` |  |
 | SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -33 kJ/mol-atom ± 1 | 300 | experimental | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016; _cites Borzone 2001_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901382-7) | Table 5, p. 6, row 7; `ORC-TQH35NFF7E.7f567c` |  |
-| SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -27.5 kJ/mol-atom |  | model | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 9; `ORC-4UJCYEEGLP.9f5282` |  |
-| SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -37.7 kJ/mol-atom |  | model | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016; _cites Shilov 1987_ | Table 5, p. 6, row 13; `ORC-QE5XMZRDHD.784cc6` |  |
+| SmNi | [NiSm](https://data.orchid-project.org/compounds/NiSm.html) | -27.5 kJ/mol-atom |  | model | -35.514 (mp-aaacewar) | -36.107 (oqmd-30859) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 9; `ORC-4UJCYEEGLP.f6660d` |  |
+| SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -37.7 kJ/mol-atom |  | model | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016; _cites Shilov 1987_ | Table 5, p. 6, row 13; `ORC-QE5XMZRDHD.24fedc` |  |
 | SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -36 kJ/mol-atom ± 1 | 300 | experimental | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016; _cites Borzone 2001_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901382-7) | Table 5, p. 6, row 11; `ORC-C6LZ36ISCC.714909` |  |
-| SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -35.9 kJ/mol-atom | 300 | model | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016 | Table 5, p. 6, row 10; `ORC-CDHN5CGC5W.de9062` |  |
-| SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -32.9 kJ/mol-atom |  | model | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 12; `ORC-TYZ43WDB2Q.287fea` |  |
-| SmNi3 | [Ni3Sm](https://data.orchid-project.org/compounds/Ni3Sm.html) | -35.9 kJ/mol-atom |  | model | -33.947 (mp-aaackitf) | -34.401 (oqmd-30858) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 15; `ORC-QSKELRWDH7.ac9538` |  |
-| SmNi3 | [Ni3Sm](https://data.orchid-project.org/compounds/Ni3Sm.html) | -35.7 kJ/mol-atom |  | model | -33.947 (mp-aaackitf) | -34.401 (oqmd-30858) | [1] Rahou 2016; _cites Shilov 1987_ | Table 5, p. 6, row 16; `ORC-EURRVGFVPM.39f156` |  |
-| SmNi3 | [Ni3Sm](https://data.orchid-project.org/compounds/Ni3Sm.html) | -35.4 kJ/mol-atom | 300 | model | -33.947 (mp-aaackitf) | -34.401 (oqmd-30858) | [1] Rahou 2016 | Table 5, p. 6, row 14; `ORC-43RPIOXQDY.0fa021` |  |
-| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -35.5 kJ/mol-atom |  | model | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 25; `ORC-5GMPTGCBUF.9876b0` |  |
-| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -31.6 kJ/mol-atom | 300 | model | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016 | Table 5, p. 6, row 22; `ORC-V44SXNOR6E.944019` |  |
-| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -30.3 kJ/mol-atom | 300 | experimental | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Pasturel 1984_ [doi](https://doi.org/10.1002/pssb.2221250110) | Table 5, p. 6, row 24; `ORC-UHMYIGYWKU.8cb74d` |  |
-| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -27.4 kJ/mol-atom | 298.15 | experimental | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 5, p. 6, row 23; `ORC-EENBV6JOTY.018b44` |  |
-| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -27.4 kJ/mol-atom | 1473 | experimental | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 5, p. 6, row 23; `ORC-EENBV6JOTY.a7d9ec` |  |
+| SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -35.9 kJ/mol-atom | 300 | model | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016 | Table 5, p. 6, row 10; `ORC-CDHN5CGC5W.b4452c` |  |
+| SmNi2 | [Ni2Sm](https://data.orchid-project.org/compounds/Ni2Sm.html) | -32.9 kJ/mol-atom |  | model | -35.037 (mp-aaaaacby) | -35.32 (oqmd-17805) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 12; `ORC-TYZ43WDB2Q.3657e0` |  |
+| SmNi3 | [Ni3Sm](https://data.orchid-project.org/compounds/Ni3Sm.html) | -35.9 kJ/mol-atom |  | model | -33.947 (mp-aaackitf) | -34.401 (oqmd-30858) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 15; `ORC-QSKELRWDH7.2f31c8` |  |
+| SmNi3 | [Ni3Sm](https://data.orchid-project.org/compounds/Ni3Sm.html) | -35.7 kJ/mol-atom |  | model | -33.947 (mp-aaackitf) | -34.401 (oqmd-30858) | [1] Rahou 2016; _cites Shilov 1987_ | Table 5, p. 6, row 16; `ORC-EURRVGFVPM.ec474e` |  |
+| SmNi3 | [Ni3Sm](https://data.orchid-project.org/compounds/Ni3Sm.html) | -35.4 kJ/mol-atom | 300 | model | -33.947 (mp-aaackitf) | -34.401 (oqmd-30858) | [1] Rahou 2016 | Table 5, p. 6, row 14; `ORC-43RPIOXQDY.a19589` |  |
+| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -35.5 kJ/mol-atom |  | model | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Su 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900560-x) | Table 5, p. 6, row 25; `ORC-5GMPTGCBUF.02659c` |  |
+| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -31.6 kJ/mol-atom | 300 | model | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016 | Table 5, p. 6, row 22; `ORC-V44SXNOR6E.45a3de` |  |
+| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -30.3 kJ/mol-atom | 300 | experimental | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Pasturel 1984_ [doi](https://doi.org/10.1002/pssb.2221250110) | Table 5, p. 6, row 24; `ORC-UHMYIGYWKU.cf9c80` |  |
+| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -27.4 kJ/mol-atom | 1473 | experimental | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 5, p. 6, row 23; `ORC-EENBV6JOTY.323775` |  |
+| SmNi5 | [Ni5Sm](https://data.orchid-project.org/compounds/Ni5Sm.html) | -27.4 kJ/mol-atom | 298.15 | experimental | -28.805 (mp-aaaaabpj) | -29.302 (oqmd-17806) | [1] Rahou 2016; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900509-x) | Table 5, p. 6, row 23; `ORC-EENBV6JOTY.caa0c7` |  |
 
 ## Other properties
 
@@ -224,10 +226,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -237,42 +239,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

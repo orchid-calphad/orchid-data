@@ -124,14 +124,14 @@ Table: Enthalpies of formation, Co–Hf system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Co2Hf | [Co2Hf](https://data.orchid-project.org/compounds/Co2Hf.html) | -48 kJ/mol-atom | 298.15 | model | -35.622 (mp-aaaaadlx) | -36.917 (oqmd-1795641) | [2] Bratberg 2006 | Table 6, p. 5, row 15; `ORC-JAO7SGVJIH` |  |
-| Co2Hf | [Co2Hf](https://data.orchid-project.org/compounds/Co2Hf.html) | -48 kJ/mol-atom | 298.15 | model | -35.622 (mp-aaaaadlx) | -36.917 (oqmd-1795641) | [2] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 14; `ORC-QJGQN6SFAQ` |  |
-| Co2Hf | [Co2Hf](https://data.orchid-project.org/compounds/Co2Hf.html) | -39.4 kJ/mol-atom | 298.15 | experimental | -35.622 (mp-aaaaadlx) | -36.917 (oqmd-1795641) | [2] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 13; `ORC-P3SQGPNU5N` |  |
-| CoHf | [CoHf](https://data.orchid-project.org/compounds/CoHf.html) | -52 kJ/mol-atom | 298.15 | model | -38.703 (mp-aaacipkv) | -41.963 (oqmd-1375082) | [2] Bratberg 2006 | Table 6, p. 5, row 12; `ORC-LSAZDS65MQ` |  |
-| CoHf | [CoHf](https://data.orchid-project.org/compounds/CoHf.html) | -51 kJ/mol-atom | 298.15 | model | -38.703 (mp-aaacipkv) | -41.963 (oqmd-1375082) | [2] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 11; `ORC-IJOXMXLLFY` |  |
-| CoHf | [CoHf](https://data.orchid-project.org/compounds/CoHf.html) | -42.8 kJ/mol-atom | 298.15 | experimental | -38.703 (mp-aaacipkv) | -41.963 (oqmd-1375082) | [2] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 10; `ORC-O6X5MU3NOA` |  |
-| CoHf2 | [CoHf2](https://data.orchid-project.org/compounds/CoHf2.html) | -43 kJ/mol-atom | 298.15 | model | -28.174 (mp-aaacptpp) | -30.133 (oqmd-1365971) | [2] Bratberg 2006 | Table 6, p. 5, row 17; `ORC-EEXA43TSPZ` |  |
-| CoHf2 | [CoHf2](https://data.orchid-project.org/compounds/CoHf2.html) | -38 kJ/mol-atom | 298.15 | model | -28.174 (mp-aaacptpp) | -30.133 (oqmd-1365971) | [2] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 16; `ORC-N5HZ3J43KZ` |  |
+| Co2Hf | [Co2Hf](https://data.orchid-project.org/compounds/Co2Hf.html) | -48 kJ/mol-atom | 298.15 | model | -35.622 (mp-aaaaadlx) | -36.917 (oqmd-1795641) | [2] Bratberg 2006 | Table 6, p. 5, row 15; `ORC-JAO7SGVJIH.caec8c` |  |
+| Co2Hf | [Co2Hf](https://data.orchid-project.org/compounds/Co2Hf.html) | -48 kJ/mol-atom | 298.15 | model | -35.622 (mp-aaaaadlx) | -36.917 (oqmd-1795641) | [2] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 14; `ORC-QJGQN6SFAQ.9046e8` |  |
+| Co2Hf | [Co2Hf](https://data.orchid-project.org/compounds/Co2Hf.html) | -39.4 kJ/mol-atom | 298.15 | experimental | -35.622 (mp-aaaaadlx) | -36.917 (oqmd-1795641) | [2] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 13; `ORC-P3SQGPNU5N.97d7eb` |  |
+| CoHf | [CoHf](https://data.orchid-project.org/compounds/CoHf.html) | -52 kJ/mol-atom | 298.15 | model | -38.703 (mp-aaacipkv) | -41.963 (oqmd-1375082) | [2] Bratberg 2006 | Table 6, p. 5, row 12; `ORC-LSAZDS65MQ.d54e8f` |  |
+| CoHf | [CoHf](https://data.orchid-project.org/compounds/CoHf.html) | -51 kJ/mol-atom | 298.15 | model | -38.703 (mp-aaacipkv) | -41.963 (oqmd-1375082) | [2] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 11; `ORC-IJOXMXLLFY.489eee` |  |
+| CoHf | [CoHf](https://data.orchid-project.org/compounds/CoHf.html) | -42.8 kJ/mol-atom | 298.15 | experimental | -38.703 (mp-aaacipkv) | -41.963 (oqmd-1375082) | [2] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 10; `ORC-O6X5MU3NOA.b7c9d8` |  |
+| CoHf2 | [CoHf2](https://data.orchid-project.org/compounds/CoHf2.html) | -43 kJ/mol-atom | 298.15 | model | -28.174 (mp-aaacptpp) | -30.133 (oqmd-1365971) | [2] Bratberg 2006 | Table 6, p. 5, row 17; `ORC-EEXA43TSPZ.36593d` |  |
+| CoHf2 | [CoHf2](https://data.orchid-project.org/compounds/CoHf2.html) | -38 kJ/mol-atom | 298.15 | model | -28.174 (mp-aaacptpp) | -30.133 (oqmd-1365971) | [2] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 16; `ORC-N5HZ3J43KZ.bfcb1d` |  |
 
 ## Other properties
 
@@ -179,10 +179,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -192,42 +192,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

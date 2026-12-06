@@ -102,31 +102,31 @@ Table: Enthalpies of formation, Mg–Ni system (26)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Mg2Ni |  | -66.99 kJ/mol (basis unstated) ± 9.2 | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 10_ | Table 4, p. 7, row 3; `ORC-WRHWA6GMI3.4b29e1` |  |
-| Mg2Ni |  | -60.29 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.6fb6f3` |  |
+| Mg2Ni |  | -60.29 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.00348a` |  |
 | Mg2Ni |  | -56.29 kJ/mol (basis unstated) ± 5.23 |  | model |  |  | [2] Jacobs 1998 | Table 4, p. 7, row 4; `ORC-QRH66KL2K7.55322d` |  |
-| Mg2Ni |  | -48.46 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.fb82e8` |  |
+| Mg2Ni |  | -48.46 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.f84555` |  |
 | Mg2Ni |  | -39.57 kJ/mol (basis unstated) ± 1.26 | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 11_ | Table 4, p. 7, row 5; `ORC-PMMJZUFYMJ.42c992` |  |
 | Mg2Ni |  | -36.36 kJ/mol (basis unstated) ± 6.24 | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 16_ | Table 4, p. 7, row 7; `ORC-3IFUULPCB5.d526c7` |  |
-| Mg2Ni |  | -35.555 kJ/mol (basis unstated) |  | model |  |  | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.e24fe3` |  |
-| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -20.06 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.4ac245` |  |
-| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -19.23 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.026af2` |  |
-| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -16.2 kJ/mol-atom |  | model | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.cc647d` |  |
-| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -16.13 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.ba10f5` |  |
-| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -14.2 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Feufel 1995_ [doi](https://doi.org/10.1016/0925-8388%2895%2901526-4) | Table 4, p. 7, row 7; `ORC-QVTPLSNWR4.05710d` |  |
-| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -13.59 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 4, p. 7, row 5; `ORC-5PCDUQPPMY.4cb693` |  |
-| MgNi2 |  | -77.87 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.2be89c` |  |
-| MgNi2 |  | -59.91 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.21ebbb` |  |
+| Mg2Ni |  | -35.555 kJ/mol (basis unstated) |  | model |  |  | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.88659b` |  |
+| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -20.06 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.c5619c` |  |
+| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -19.23 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.26feca` |  |
+| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -16.2 kJ/mol-atom |  | model | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.7c56b2` |  |
+| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -16.13 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.cb18e2` |  |
+| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -14.2 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites Feufel 1995_ [doi](https://doi.org/10.1016/0925-8388%2895%2901526-4) | Table 4, p. 7, row 7; `ORC-QVTPLSNWR4.11168d` |  |
+| Mg2Ni | [Mg2Ni](https://data.orchid-project.org/compounds/Mg2Ni.html) | -13.59 kJ/mol-atom | 298.15 | experimental | -16.707 (mp-aaaaadef) | -18.281 (oqmd-1791943) | [1] Islam 2005; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 4, p. 7, row 5; `ORC-5PCDUQPPMY.0fcfbe` |  |
+| MgNi2 |  | -77.87 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.8ce878` |  |
+| MgNi2 |  | -59.91 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.da1e7b` |  |
 | MgNi2 |  | -55.68 kJ/mol (basis unstated) ± 6.28 | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 10_ | Table 4, p. 7, row 3; `ORC-WRHWA6GMI3.9bfa2d` |  |
 | MgNi2 |  | -55.65 kJ/mol (basis unstated) ± 4.61 |  | model |  |  | [2] Jacobs 1998 | Table 4, p. 7, row 4; `ORC-QRH66KL2K7.750685` |  |
 | MgNi2 |  | -55.27 kJ/mol (basis unstated) ± 2.1 | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 11_ | Table 4, p. 7, row 5; `ORC-PMMJZUFYMJ.6995a1` |  |
 | MgNi2 |  | -53.22 kJ/mol (basis unstated) ± 10 | 298.15 | experimental |  |  | [2] Jacobs 1998; _cites ref. 16_ | Table 4, p. 7, row 7; `ORC-3IFUULPCB5.824c81` |  |
-| MgNi2 |  | -48.086 kJ/mol (basis unstated) |  | model |  |  | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.177028` |  |
-| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -25.92 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.17caf0` |  |
-| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -21.55 kJ/mol-atom |  | model | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.265df8` |  |
-| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -21.47 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.355647` |  |
-| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -21.073 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Feufel 1995_ [doi](https://doi.org/10.1016/0925-8388%2895%2901526-4) | Table 4, p. 7, row 7; `ORC-QVTPLSNWR4.43109e` |  |
-| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -20.62 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.4ad923` |  |
-| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -19.23 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 4, p. 7, row 5; `ORC-5PCDUQPPMY.171a4e` |  |
+| MgNi2 |  | -48.086 kJ/mol (basis unstated) |  | model |  |  | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.cc7b7f` |  |
+| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -25.92 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.29831d` |  |
+| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -21.55 kJ/mol-atom |  | model | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.ae43c9` |  |
+| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -21.47 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.b4b947` |  |
+| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -21.073 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Feufel 1995_ [doi](https://doi.org/10.1016/0925-8388%2895%2901526-4) | Table 4, p. 7, row 7; `ORC-QVTPLSNWR4.5be68b` |  |
+| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -20.62 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.c03e1e` |  |
+| MgNi2 | [MgNi2](https://data.orchid-project.org/compounds/MgNi2.html) | -19.23 kJ/mol-atom | 298.15 | experimental | -21.279 (mp-aaaaadyx) | -22.517 (oqmd-17634) | [1] Islam 2005; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 4, p. 7, row 5; `ORC-5PCDUQPPMY.544609` |  |
 
 ## Other properties
 
@@ -149,33 +149,33 @@ Table: Formation, Mg–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -2.323 J/mol (basis unstated)/K |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.23806a` |  |
+| Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -2.323 J/mol (basis unstated)/K |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.cc3fdb` |  |
 | Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -8.97 J/mol (basis unstated)/K ± 5.77 |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [2] Jacobs 1998 | Table 4, p. 7, row 4; `ORC-QRH66KL2K7.7153b7` |  |
-| Entropy of formation; _printed: ΔSf_ | -5.4 J/mol-atom/K |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.b90961` |  |
-| Entropy of formation; _printed: ΔfS(MgNi2)_ | -7.504 J/mol (basis unstated)/K |  | MgNi2; _alloy: Ni 0.666667_ | model | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.1b4afa` |  |
+| Entropy of formation; _printed: ΔSf_ | -5.4 J/mol-atom/K |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.9b701e` |  |
+| Entropy of formation; _printed: ΔfS(MgNi2)_ | -7.504 J/mol (basis unstated)/K |  | MgNi2; _alloy: Ni 0.666667_ | model | [2] Jacobs 1998 | Table 4, p. 7, row 1; `ORC-GPOK2SAIGV.851b9b` |  |
 | Entropy of formation; _printed: ΔfS(MgNi2)_ | -5.63 J/mol (basis unstated)/K ± 4.8 |  | MgNi2; _alloy: Ni 0.666667_ | model | [2] Jacobs 1998 | Table 4, p. 7, row 4; `ORC-QRH66KL2K7.307fef` |  |
-| Entropy of formation; _printed: ΔSf_ | -7.11 J/mol-atom/K |  | MgNi2; _alloy: Ni 0.666667_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.c41029` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.96 J/mol-atom/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.e2a598` |  |
-| Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -14.89 J/mol (basis unstated)/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.fcd313` |  |
-| Entropy of formation; _printed: ΔSf_ | -9.2 J/mol-atom/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.9997a1` |  |
-| Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -27.63 J/mol (basis unstated)/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.addcee` |  |
+| Entropy of formation; _printed: ΔSf_ | -7.11 J/mol-atom/K |  | MgNi2; _alloy: Ni 0.666667_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.272f1e` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.96 J/mol-atom/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.090899` |  |
+| Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -14.89 J/mol (basis unstated)/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.aa7ea6` |  |
+| Entropy of formation; _printed: ΔSf_ | -9.2 J/mol-atom/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.a460ca` |  |
+| Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -27.63 J/mol (basis unstated)/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.d4434e` |  |
 | Entropy of formation; _printed: ΔfS(Mg2Ni)_ | -25.12 J/mol (basis unstated)/K ± 12.14 | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [2] Jacobs 1998; _cites ref. 10_ | Table 4, p. 7, row 3; `ORC-WRHWA6GMI3.32a106` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.32 J/mol-atom/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.8cd579` |  |
-| Entropy of formation; _printed: ΔSf_ | -6.65 J/mol-atom/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.297b4c` |  |
-| Entropy of formation; _printed: ΔfS(MgNi2)_ | -11.68 J/mol (basis unstated)/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.0a86ed` |  |
-| Entropy of formation; _printed: ΔSf_ | -10.89 J/mol-atom/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.13e215` |  |
-| Entropy of formation; _printed: ΔfS(MgNi2)_ | -2.5 J/mol (basis unstated)/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 11_ | Table 4, p. 7, row 5; `ORC-PMMJZUFYMJ.0356f3` |  |
-| Entropy of formation; _printed: ΔfS(MgNi2)_ | -32.66 J/mol (basis unstated)/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.d06f53` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.32 J/mol-atom/K | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.fa1c5f` |  |
+| Entropy of formation; _printed: ΔSf_ | -6.65 J/mol-atom/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.9e3a66` |  |
+| Entropy of formation; _printed: ΔfS(MgNi2)_ | -11.68 J/mol (basis unstated)/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 12_ | Table 4, p. 7, row 6; `ORC-4RGH55XUQP.f9052e` |  |
+| Entropy of formation; _printed: ΔSf_ | -10.89 J/mol-atom/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.f8c0ec` |  |
+| Entropy of formation; _printed: ΔfS(MgNi2)_ | -2.5 J/mol (basis unstated)/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 11_ | Table 4, p. 7, row 5; `ORC-PMMJZUFYMJ.05fbd0` |  |
+| Entropy of formation; _printed: ΔfS(MgNi2)_ | -32.66 J/mol (basis unstated)/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 9_ | Table 4, p. 7, row 2; `ORC-RYAQ4LKL7J.665eb3` |  |
 | Entropy of formation; _printed: ΔfS(MgNi2)_ | -2.51 J/mol (basis unstated)/K ± 5.86 | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [2] Jacobs 1998; _cites ref. 10_ | Table 4, p. 7, row 3; `ORC-WRHWA6GMI3.5aba7c` |  |
-| Entropy of formation; _printed: ΔSf_ | -2.79 J/mol-atom/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.4459d4` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -14.73 kJ/mol-atom |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.bcb841` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -19.61 kJ/mol-atom |  | MgNi2; _alloy: Ni 0.666667_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.9b6d12` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -14.78 kJ/mol-atom | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.45dd63` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -17.54 kJ/mol-atom | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.4ecbac` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -18.05 kJ/mol-atom | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.58e75d` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -19.65 kJ/mol-atom | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.3a4fd2` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -22.95 kJ/mol-atom | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.224985` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -19.86 kJ/mol-atom | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.3ec3c2` |  |
+| Entropy of formation; _printed: ΔSf_ | -2.79 J/mol-atom/K | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.632800` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -14.73 kJ/mol-atom |  | Mg2Ni; _alloy: Ni 0.333333_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.9bf44e` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -19.61 kJ/mol-atom |  | MgNi2; _alloy: Ni 0.666667_ | model | [1] Islam 2005 | Table 4, p. 7, row 2; `ORC-WEVCNGEEW4.ca807f` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -14.78 kJ/mol-atom | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.2ef7ea` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -17.54 kJ/mol-atom | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.6ef654` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -18.05 kJ/mol-atom | 298.15 | Mg2Ni; _alloy: Ni 0.333333_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.490c42` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -19.65 kJ/mol-atom | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Lukashenko 1966_ | Table 4, p. 7, row 3; `ORC-4ID3VNUSY5.da0e59` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -22.95 kJ/mol-atom | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Schmahl 1958_ | Table 4, p. 7, row 4; `ORC-KARWEPEIDM.37afd9` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -19.86 kJ/mol-atom | 298.15 | MgNi2; _alloy: Ni 0.666667_ | experimental | [1] Islam 2005; _cites Smith 1960_ [doi](https://doi.org/10.1016/0001-6160%2860%2990188-7) | Table 4, p. 7, row 6; `ORC-ZUOAQ2M7RC.62864b` |  |
 
 ### Crystal structure (10)
 
@@ -204,10 +204,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -217,42 +217,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

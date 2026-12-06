@@ -161,18 +161,18 @@ Table: Enthalpies of formation, Fe–Zn system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Γ1 |  | -11.258 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 2; `ORC-WES64M5M4G` |  |
-| Γ1 |  | -11.125 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 3; `ORC-VE2BWNFY74` |  |
-| Γ1 |  | -10.884 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 1; `ORC-CRMYZIZ5JB` |  |
-| Γ2 |  | -11.872 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 8; `ORC-VIBOQTR3BR` |  |
-| Γ2 |  | -11.765 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 9; `ORC-LU6Y6VTEIR` |  |
-| Γ2 |  | -11.764 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 7; `ORC-LOO4LSLAEH` |  |
-| δ1 |  | -11.479 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 13; `ORC-DRYWQVUXFR` |  |
-| δ1 |  | -10.358 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 15; `ORC-FBWH3Z7CYZ` |  |
-| δ1 |  | -10.069 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 14; `ORC-QQR6M2A3LX` |  |
-| ζ |  | -11.672 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 19; `ORC-C2QHRH75GE` |  |
-| ζ |  | -9.031 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 21; `ORC-IRX4V2VHYQ` |  |
-| ζ |  | -9.008 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 20; `ORC-6H3DTKSVCF` |  |
+| Γ1 |  | -11.258 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 2; `ORC-WES64M5M4G.0f07c4` |  |
+| Γ1 |  | -11.125 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 3; `ORC-VE2BWNFY74.4f6848` |  |
+| Γ1 |  | -10.884 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 1; `ORC-CRMYZIZ5JB.4d336c` |  |
+| Γ2 |  | -11.872 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 8; `ORC-VIBOQTR3BR.f8348f` |  |
+| Γ2 |  | -11.765 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 9; `ORC-LU6Y6VTEIR.0cd23b` |  |
+| Γ2 |  | -11.764 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 7; `ORC-LOO4LSLAEH.91c990` |  |
+| δ1 |  | -11.479 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 13; `ORC-DRYWQVUXFR.cc5a0f` |  |
+| δ1 |  | -10.358 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 15; `ORC-FBWH3Z7CYZ.d48395` |  |
+| δ1 |  | -10.069 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 14; `ORC-QQR6M2A3LX.d6c6bd` |  |
+| ζ |  | -11.672 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 19; `ORC-C2QHRH75GE.699d07` |  |
+| ζ |  | -9.031 kJ/mol (basis unstated) | 773 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 21; `ORC-IRX4V2VHYQ.737908` |  |
+| ζ |  | -9.008 kJ/mol (basis unstated) | 298.15 | model |  |  | [4] Reumont 2000 | Table 1, p. 5, row 20; `ORC-6H3DTKSVCF.325531` |  |
 
 ## Other properties
 
@@ -182,36 +182,36 @@ Table: Formation, Fe–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS(Γ1)_ | -9.41 J/mol (basis unstated)/K | 298.15 | Γ1; _alloy: Fe 0.31, Zn 0.69_ | model | [4] Reumont 2000 | Table 1, p. 5, row 5; `ORC-GHQF6H6L3C` |  |
-| Entropy of formation; _printed: ΔfS(Γ1)_ | -9.166 J/mol (basis unstated)/K | 298.15 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 4; `ORC-NEWAWV5T3K` |  |
-| Entropy of formation; _printed: ΔfS(Γ2)_ | -10.634 J/mol (basis unstated)/K | 298.15 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 10; `ORC-EGARVS3KVJ` |  |
-| Entropy of formation; _printed: ΔfS(Γ2)_ | -10.47 J/mol (basis unstated)/K | 298.15 | Γ2; _alloy: Fe 0.21, Zn 0.79_ | model | [4] Reumont 2000 | Table 1, p. 5, row 11; `ORC-V2B6YS6QCW` |  |
-| Entropy of formation; _printed: ΔfS(δ1)_ | -9.24 J/mol (basis unstated)/K | 298.15 | δ1; _alloy: Fe 0.12, Zn 0.88_ | model | [4] Reumont 2000 | Table 1, p. 5, row 17; `ORC-EF3BMR2FRF` |  |
-| Entropy of formation; _printed: ΔfS(δ1)_ | -11.08 J/mol (basis unstated)/K | 298.15 | δ1; _alloy: Fe 0.1, Zn 0.9_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 16; `ORC-R65VCQULH2` |  |
-| Entropy of formation; _printed: ΔfS(ζ)_ | -9.19 J/mol (basis unstated)/K | 298.15 | ζ; _alloy: Fe 0.08, Zn 0.92_ | model | [4] Reumont 2000 | Table 1, p. 5, row 23; `ORC-A53AX4SJPH` |  |
-| Entropy of formation; _printed: ΔfS(ζ)_ | -12.22 J/mol (basis unstated)/K | 298.15 | ζ; _alloy: Fe 0.07, Zn 0.93_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 22; `ORC-XOQRZO5H2D` |  |
-| Entropy of formation; _printed: ΔfS(Γ1)_ | -9.3 J/mol (basis unstated)/K | 773 | Γ1; _alloy: Fe 0.3, Zn 0.7_ | model | [4] Reumont 2000 | Table 1, p. 5, row 6; `ORC-KPSHOXWE3N` |  |
-| Entropy of formation; _printed: ΔfS(Γ2)_ | -10.63 J/mol (basis unstated)/K | 773 | Γ2; _alloy: Fe 0.24, Zn 0.76_ | model | [4] Reumont 2000 | Table 1, p. 5, row 12; `ORC-2EQR7SJ6CL` |  |
-| Entropy of formation; _printed: ΔfS(δ1)_ | -9.65 J/mol (basis unstated)/K | 773 | δ1; _alloy: Fe 0.125, Zn 0.875_ | model | [4] Reumont 2000 | Table 1, p. 5, row 18; `ORC-AO5VLX3MK6` |  |
-| Entropy of formation; _printed: ΔfS(ζ)_ | -9.33 J/mol (basis unstated)/K | 773 | ζ; _alloy: Fe 0.07, Zn 0.93_ | model | [4] Reumont 2000 | Table 1, p. 5, row 24; `ORC-GFBN2QNRP6` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.8 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | model | [4] Reumont 2000; _cites Petersen 1988_ [doi](https://doi.org/10.1016/0040-6031%2888%2987199-5) | Table 2, p. 6, row 3; `ORC-6YFUHOTM24` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 2; `ORC-O6JSN6DZL3` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -5.9 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | unspecified | [4] Reumont 2000; _cites Costa 2000_ | Table 2, p. 6, row 4; `ORC-SLE4RWYA45` |  |
+| Entropy of formation; _printed: ΔfS(Γ1)_ | -9.41 J/mol (basis unstated)/K | 298.15 | Γ1; _alloy: Fe 0.31, Zn 0.69_ | model | [4] Reumont 2000 | Table 1, p. 5, row 5; `ORC-GHQF6H6L3C.c481fe` |  |
+| Entropy of formation; _printed: ΔfS(Γ1)_ | -9.166 J/mol (basis unstated)/K | 298.15 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 4; `ORC-NEWAWV5T3K.f38b56` |  |
+| Entropy of formation; _printed: ΔfS(Γ2)_ | -10.634 J/mol (basis unstated)/K | 298.15 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 10; `ORC-EGARVS3KVJ.cc84db` |  |
+| Entropy of formation; _printed: ΔfS(Γ2)_ | -10.47 J/mol (basis unstated)/K | 298.15 | Γ2; _alloy: Fe 0.21, Zn 0.79_ | model | [4] Reumont 2000 | Table 1, p. 5, row 11; `ORC-V2B6YS6QCW.633521` |  |
+| Entropy of formation; _printed: ΔfS(δ1)_ | -9.24 J/mol (basis unstated)/K | 298.15 | δ1; _alloy: Fe 0.12, Zn 0.88_ | model | [4] Reumont 2000 | Table 1, p. 5, row 17; `ORC-EF3BMR2FRF.515cac` |  |
+| Entropy of formation; _printed: ΔfS(δ1)_ | -11.08 J/mol (basis unstated)/K | 298.15 | δ1; _alloy: Fe 0.1, Zn 0.9_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 16; `ORC-R65VCQULH2.d23d89` |  |
+| Entropy of formation; _printed: ΔfS(ζ)_ | -9.19 J/mol (basis unstated)/K | 298.15 | ζ; _alloy: Fe 0.08, Zn 0.92_ | model | [4] Reumont 2000 | Table 1, p. 5, row 23; `ORC-A53AX4SJPH.ce47dd` |  |
+| Entropy of formation; _printed: ΔfS(ζ)_ | -12.22 J/mol (basis unstated)/K | 298.15 | ζ; _alloy: Fe 0.07, Zn 0.93_ | experimental | [4] Reumont 2000; _cites Reutner 1980_ [doi](https://doi.org/10.1002/srin.198004874) | Table 1, p. 5, row 22; `ORC-XOQRZO5H2D.766786` |  |
+| Entropy of formation; _printed: ΔfS(Γ1)_ | -9.3 J/mol (basis unstated)/K | 773 | Γ1; _alloy: Fe 0.3, Zn 0.7_ | model | [4] Reumont 2000 | Table 1, p. 5, row 6; `ORC-KPSHOXWE3N.648d8c` |  |
+| Entropy of formation; _printed: ΔfS(Γ2)_ | -10.63 J/mol (basis unstated)/K | 773 | Γ2; _alloy: Fe 0.24, Zn 0.76_ | model | [4] Reumont 2000 | Table 1, p. 5, row 12; `ORC-2EQR7SJ6CL.1d67ca` |  |
+| Entropy of formation; _printed: ΔfS(δ1)_ | -9.65 J/mol (basis unstated)/K | 773 | δ1; _alloy: Fe 0.125, Zn 0.875_ | model | [4] Reumont 2000 | Table 1, p. 5, row 18; `ORC-AO5VLX3MK6.d17b89` |  |
+| Entropy of formation; _printed: ΔfS(ζ)_ | -9.33 J/mol (basis unstated)/K | 773 | ζ; _alloy: Fe 0.07, Zn 0.93_ | model | [4] Reumont 2000 | Table 1, p. 5, row 24; `ORC-GFBN2QNRP6.5e2a91` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.8 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | model | [4] Reumont 2000; _cites Petersen 1988_ [doi](https://doi.org/10.1016/0040-6031%2888%2987199-5) | Table 2, p. 6, row 3; `ORC-6YFUHOTM24.ae82aa` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 2; `ORC-O6JSN6DZL3.e7bb7a` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -5.9 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | unspecified | [4] Reumont 2000; _cites Costa 2000_ | Table 2, p. 6, row 4; `ORC-SLE4RWYA45.012f5c` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) ± 2 | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | unspecified | [4] Reumont 2000; _cites Gellings 1980_ | Table 2, p. 6, row 1; `ORC-VXXVMCK5OI` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.9 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | model | [4] Reumont 2000 | Table 2, p. 6, row 5; `ORC-YBZ6OFA53O` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.9 kJ/mol (basis unstated) | 617 | Γ1; _alloy: Fe 0.25, Zn 0.75_ | model | [4] Reumont 2000 | Table 2, p. 6, row 5; `ORC-YBZ6OFA53O.6b72f7` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -5.5 kJ/mol (basis unstated) ± 2 | 617 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | unspecified | [4] Reumont 2000; _cites Gellings 1980_ | Table 2, p. 6, row 6; `ORC-666LL7JVBG` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.8 kJ/mol (basis unstated) | 617 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | model | [4] Reumont 2000 | Table 2, p. 6, row 8; `ORC-MZ64VHMIHX` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) | 617 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 7; `ORC-YOLKZFIYFO` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | model | [4] Reumont 2000; _cites Petersen 1988_ [doi](https://doi.org/10.1016/0040-6031%2888%2987199-5) | Table 2, p. 6, row 11; `ORC-32FRCMRARV` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.6 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 10; `ORC-4O7MASE752` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.8 kJ/mol (basis unstated) | 617 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | model | [4] Reumont 2000 | Table 2, p. 6, row 8; `ORC-MZ64VHMIHX.edf95e` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) | 617 | Γ2; _alloy: Fe 0.2, Zn 0.8_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 7; `ORC-YOLKZFIYFO.3413fa` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | model | [4] Reumont 2000; _cites Petersen 1988_ [doi](https://doi.org/10.1016/0040-6031%2888%2987199-5) | Table 2, p. 6, row 11; `ORC-32FRCMRARV.3dee6e` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.6 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 10; `ORC-4O7MASE752.ddf209` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -5.2 kJ/mol (basis unstated) ± 2 | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | unspecified | [4] Reumont 2000; _cites Gellings 1980_ | Table 2, p. 6, row 9; `ORC-BEJYVE74AA` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -5.7 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | unspecified | [4] Reumont 2000; _cites Costa 2000_ | Table 2, p. 6, row 12; `ORC-DOKN4IM6XW` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -3.6 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | model | [4] Reumont 2000 | Table 2, p. 6, row 13; `ORC-XUHBVLB4EN` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -5.7 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | unspecified | [4] Reumont 2000; _cites Costa 2000_ | Table 2, p. 6, row 12; `ORC-DOKN4IM6XW.b13677` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -3.6 kJ/mol (basis unstated) | 617 | δ1; _alloy: Fe 0.1, Zn 0.9_ | model | [4] Reumont 2000 | Table 2, p. 6, row 13; `ORC-XUHBVLB4EN.dab205` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -3.9 kJ/mol (basis unstated) ± 2 | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | unspecified | [4] Reumont 2000; _cites Gellings 1980_ | Table 2, p. 6, row 14; `ORC-2JKOXDNTLT` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -2.5 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | model | [4] Reumont 2000 | Table 2, p. 6, row 18; `ORC-5LHETXDLH3` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -2 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | model | [4] Reumont 2000; _cites Petersen 1988_ [doi](https://doi.org/10.1016/0040-6031%2888%2987199-5) | Table 2, p. 6, row 16; `ORC-G7IYISUJVS` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.1 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 15; `ORC-HEHK5XG4V7` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -4.3 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | unspecified | [4] Reumont 2000; _cites Costa 2000_ | Table 2, p. 6, row 17; `ORC-XLKKSAI66P` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -2.5 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | model | [4] Reumont 2000 | Table 2, p. 6, row 18; `ORC-5LHETXDLH3.6037d8` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -2 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | model | [4] Reumont 2000; _cites Petersen 1988_ [doi](https://doi.org/10.1016/0040-6031%2888%2987199-5) | Table 2, p. 6, row 16; `ORC-G7IYISUJVS.7a573d` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.1 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | unspecified | [4] Reumont 2000; _cites Dauphin 1987_ | Table 2, p. 6, row 15; `ORC-HEHK5XG4V7.8c5c71` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -4.3 kJ/mol (basis unstated) | 617 | ζ; _alloy: Fe 0.07, Zn 0.93_ | unspecified | [4] Reumont 2000; _cites Costa 2000_ | Table 2, p. 6, row 17; `ORC-XLKKSAI66P.a0c3cb` |  |
 
 ### Activity / EMF / Gibbs energy (1)
 
@@ -253,10 +253,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -266,42 +266,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

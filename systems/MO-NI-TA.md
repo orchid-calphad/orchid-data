@@ -31,14 +31,14 @@ Table: Enthalpies of formation, Mo–Ni–Ta system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni24Mo20Ta12 |  | -10.08 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 28; `ORC-5M4IIWUOLU.9625d4` |  |
-| Ni24Ni20Ta12 |  | -16.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 29; `ORC-ME5DDD4PKZ.f7fd65` |  |
-| Ni24Ta20Mo12 |  | -16.79 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 27; `ORC-BXVMCWKNHW.c08870` |  |
-| Ni24Ta20Ta12 |  | 0.62 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 30; `ORC-IPHSL3V4WR.fbef8f` |  |
-| δ |  | -16.79 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 27; `ORC-BXVMCWKNHW.0190e5` |  |
-| δ |  | -16.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 29; `ORC-ME5DDD4PKZ.06e479` |  |
-| δ |  | -10.08 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 28; `ORC-5M4IIWUOLU.45ae4a` |  |
-| δ |  | 0.62 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 30; `ORC-IPHSL3V4WR.9a6595` |  |
+| Ni24Mo20Ta12 |  | -10.08 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 28; `ORC-5M4IIWUOLU.dcebdd` |  |
+| Ni24Ni20Ta12 |  | -16.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 29; `ORC-ME5DDD4PKZ.568eea` |  |
+| Ni24Ta20Mo12 |  | -16.79 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 27; `ORC-BXVMCWKNHW.d873db` |  |
+| Ni24Ta20Ta12 |  | 0.62 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 30; `ORC-IPHSL3V4WR.9bd846` |  |
+| δ |  | -16.79 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 27; `ORC-BXVMCWKNHW.4474af` |  |
+| δ |  | -16.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 29; `ORC-ME5DDD4PKZ.341f0c` |  |
+| δ |  | -10.08 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 28; `ORC-5M4IIWUOLU.8d0e94` |  |
+| δ |  | 0.62 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 30; `ORC-IPHSL3V4WR.86e8a4` |  |
 
 ## Other properties
 
@@ -97,12 +97,12 @@ Table: Mixing / partial, Mo–Ni–Ta system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | -12.16 kJ/mol-atom |  | A1 fcc-SQS16; _alloy: Ni 0.25, Ta 0.75_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 10; `ORC-PWA3LQEL5W.29c3e8` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -7.54 kJ/mol-atom |  | A1 fcc-SQS16; _alloy: Ni 0.5, Ta 0.5_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 11; `ORC-SNHTHVBNJK.b9cf61` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -9.28 kJ/mol-atom |  | A1 fcc-SQS16; _alloy: Ni 0.75, Ta 0.25_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 12; `ORC-ZKP74A6U74.90f5da` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0.588 kJ/mol-atom |  | A2 bcc-SQS16; _alloy: Ni 0.25, Ta 0.75_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 7; `ORC-7MOF5GIUPK.7e3c09` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -5.17 kJ/mol-atom |  | A2 bcc-SQS16; _alloy: Ni 0.75, Ta 0.25_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 9; `ORC-D75UF7LI6N.a33e7f` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.23 kJ/mol-atom |  | A2 bcc-SQS16; _alloy: Ni 0.5, Ta 0.5_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 8; `ORC-USKVNRI2HR.51e03c` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -12.16 kJ/mol-atom |  | A1 fcc-SQS16; _alloy: Ni 0.25, Ta 0.75_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 10; `ORC-PWA3LQEL5W.c3e46e` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -7.54 kJ/mol-atom |  | A1 fcc-SQS16; _alloy: Ni 0.5, Ta 0.5_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 11; `ORC-SNHTHVBNJK.df0906` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -9.28 kJ/mol-atom |  | A1 fcc-SQS16; _alloy: Ni 0.75, Ta 0.25_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 12; `ORC-ZKP74A6U74.b9afb3` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0.588 kJ/mol-atom |  | A2 bcc-SQS16; _alloy: Ni 0.25, Ta 0.75_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 7; `ORC-7MOF5GIUPK.f881cb` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -5.17 kJ/mol-atom |  | A2 bcc-SQS16; _alloy: Ni 0.75, Ta 0.25_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 9; `ORC-D75UF7LI6N.de0a06` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.23 kJ/mol-atom |  | A2 bcc-SQS16; _alloy: Ni 0.5, Ta 0.5_ | DFT | [1] Zhou 2009 | Table 6, p. 7, row 8; `ORC-USKVNRI2HR.72011f` |  |
 
 ## Sources
 
@@ -113,8 +113,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -124,22 +124,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

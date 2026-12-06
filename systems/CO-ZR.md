@@ -76,21 +76,25 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | CoZr-09Liu.tdb | 694.94 | HCP_A3 (x(Zr) 0) + FCC_A1 (x(Zr) 1.000e-5) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-10Dur.tdb | 1603.84 | LIQUID (x(Zr) 0.16225) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.25905) |
 | CoZr-10Dur.tdb | 1603.84 | LIQUID (x(Zr) 0.16219) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.25903) |
+| CoZr-10Dur.tdb | 1603.84 | LIQUID (x(Zr) 0.16221) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.25904) |
 | CoZr-10Dur.tdb | 1588.25 | C15_LAVES (x(Zr) 0.33426) + LIQUID (x(Zr) 0.44866) + B2_BCC (x(Zr) 0.49883) |
-| CoZr-10Dur.tdb | 1588.25 | C15_LAVES (x(Zr) 0.33426) + LIQUID (x(Zr) 0.44866) + B2_BCC (x(Zr) 0.49883) |
+| CoZr-10Dur.tdb | 1587.78 | C15_LAVES (x(Zr) 0.33427) + LIQUID (x(Zr) 0.44879) + B2_BCC (x(Zr) 0.49884) |
 | CoZr-10Dur.tdb | 1545.48 | LIQUID (x(Zr) 0.12604) + CO11ZR2 (x(Zr) 0.15385) + CO23ZR6_D8A (x(Zr) 0.2069) |
 | CoZr-10Dur.tdb | 1545.48 | LIQUID (x(Zr) 0.12641) + CO11ZR2 (x(Zr) 0.15385) + CO23ZR6_D8A (x(Zr) 0.2069) |
 | CoZr-10Dur.tdb | 1545.48 | LIQUID (x(Zr) 0.12594) + CO11ZR2 (x(Zr) 0.15385) + CO23ZR6_D8A (x(Zr) 0.2069) |
 | CoZr-10Dur.tdb | 1526.63 | FCC_A1 (x(Zr) 0.00318) + LIQUID (x(Zr) 0.1058) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-10Dur.tdb | 1526.63 | FCC_A1 (x(Zr) 0.00317) + LIQUID (x(Zr) 0.10576) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-10Dur.tdb | 1321.52 | B2_BCC (x(Zr) 0.50159) + LIQUID (x(Zr) 0.65589) + COZR2_C16 (x(Zr) 0.66692) |
-| CoZr-10Dur.tdb | 1321.52 | B2_BCC (x(Zr) 0.50159) + LIQUID (x(Zr) 0.65589) + COZR2_C16 (x(Zr) 0.66692) |
+| CoZr-10Dur.tdb | 1321.42 | B2_BCC (x(Zr) 0.5016) + LIQUID (x(Zr) 0.65555) + COZR2_C16 (x(Zr) 0.66692) |
 | CoZr-10Dur.tdb | 1258.78 | COZR2_C16 (x(Zr) 0.66845) + LIQUID (x(Zr) 0.74022) + B2_BCC (x(Zr) 0.96803) |
 | CoZr-10Dur.tdb | 1258.78 | COZR2_C16 (x(Zr) 0.66845) + LIQUID (x(Zr) 0.74022) + BCC_A2 (x(Zr) 0.96803) |
 | CoZr-10Dur.tdb | 1252.55 | COZR2_C16 (x(Zr) 0.66842) + COZR3 (x(Zr) 0.7482) + BCC_A2 (x(Zr) 0.96856) |
 | CoZr-10Dur.tdb | 1252.55 | COZR2_C16 (x(Zr) 0.66842) + COZR3 (x(Zr) 0.7482) + B2_BCC (x(Zr) 0.96856) |
+| CoZr-10Dur.tdb | 1252.55 | COZR2_C16 (x(Zr) 0.66842) + COZR3 (x(Zr) 0.7482) + B2_BCC (x(Zr) 0.96856) |
+| CoZr-10Dur.tdb | 1139 | HCP_A3 (x(Zr) 1) + BCC_A2 (x(Zr) 1) + B2_BCC (x(Zr) 1) |
 | CoZr-10Dur.tdb | 1101.52 | COZR3 (x(Zr) 0.75551) + B2_BCC (x(Zr) 0.98284) + HCP_A3 (x(Zr) 0.99584) |
 | CoZr-10Dur.tdb | 1101.52 | COZR3 (x(Zr) 0.75551) + BCC_A2 (x(Zr) 0.98284) + HCP_A3 (x(Zr) 0.99584) |
+| CoZr-10Dur.tdb | 1101.52 | COZR3 (x(Zr) 0.75551) + B2_BCC (x(Zr) 0.98284) + HCP_A3 (x(Zr) 0.99584) |
 | CoZr-10Dur.tdb | 694.97 | FCC_A1 (x(Zr) 0) + HCP_A3 (x(Zr) 0) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-20Agr.tdb | 1615.28 | LIQUID (x(Zr) 0.1631) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.25579) |
 | CoZr-20Agr.tdb | 1615.28 | LIQUID (x(Zr) 0.163) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.25573) |
@@ -152,13 +156,18 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | CoZr-22Zho.tdb | 694.99 | FCC_A1 (x(Zr) 0) + HCP_A3 (x(Zr) 0) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-23Sun.tdb | 1607.76 | LIQUID (x(Zr) 0.16573) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.27072) |
 | CoZr-23Sun.tdb | 1607.76 | LIQUID (x(Zr) 0.16572) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.27072) |
+| CoZr-23Sun.tdb | 1607.76 | LIQUID (x(Zr) 0.16564) + CO23ZR6_D8A (x(Zr) 0.2069) + C15_LAVES (x(Zr) 0.2707) |
 | CoZr-23Sun.tdb | 1588.46 | C15_LAVES (x(Zr) 0.33367) + LIQUID (x(Zr) 0.44881) + B2_BCC (x(Zr) 0.49883) |
+| CoZr-23Sun.tdb | 1587.99 | C15_LAVES (x(Zr) 0.33368) + LIQUID (x(Zr) 0.44894) + B2_BCC (x(Zr) 0.49885) |
+| CoZr-23Sun.tdb | 1587.99 | C15_LAVES (x(Zr) 0.33368) + LIQUID (x(Zr) 0.44894) + B2_BCC (x(Zr) 0.49885) |
 | CoZr-23Sun.tdb | 1545.48 | LIQUID (x(Zr) 0.12604) + CO11ZR2 (x(Zr) 0.15385) + CO23ZR6_D8A (x(Zr) 0.2069) |
 | CoZr-23Sun.tdb | 1545.48 | LIQUID (x(Zr) 0.12641) + CO11ZR2 (x(Zr) 0.15385) + CO23ZR6_D8A (x(Zr) 0.2069) |
 | CoZr-23Sun.tdb | 1545.48 | LIQUID (x(Zr) 0.126) + CO11ZR2 (x(Zr) 0.15385) + CO23ZR6_D8A (x(Zr) 0.2069) |
 | CoZr-23Sun.tdb | 1526.63 | FCC_A1 (x(Zr) 0.00318) + LIQUID (x(Zr) 0.1058) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-23Sun.tdb | 1526.63 | FCC_A1 (x(Zr) 0.00317) + LIQUID (x(Zr) 0.10576) + CO11ZR2 (x(Zr) 0.15385) |
 | CoZr-23Sun.tdb | 1321.52 | B2_BCC (x(Zr) 0.50159) + LIQUID (x(Zr) 0.65589) + COZR2_C16 (x(Zr) 0.66692) |
+| CoZr-23Sun.tdb | 1321.42 | B2_BCC (x(Zr) 0.5016) + LIQUID (x(Zr) 0.65555) + COZR2_C16 (x(Zr) 0.66692) |
+| CoZr-23Sun.tdb | 1321.42 | B2_BCC (x(Zr) 0.5016) + LIQUID (x(Zr) 0.65555) + COZR2_C16 (x(Zr) 0.66692) |
 | CoZr-23Sun.tdb | 1258.78 | COZR2_C16 (x(Zr) 0.66845) + LIQUID (x(Zr) 0.74022) + B2_BCC (x(Zr) 0.96803) |
 | CoZr-23Sun.tdb | 1258.78 | COZR2_C16 (x(Zr) 0.66845) + LIQUID (x(Zr) 0.74022) + BCC_A2 (x(Zr) 0.96803) |
 | CoZr-23Sun.tdb | 1252.55 | COZR2_C16 (x(Zr) 0.66842) + COZR3 (x(Zr) 0.7482) + BCC_A2 (x(Zr) 0.96856) |
@@ -346,57 +355,57 @@ Table: Enthalpies of formation, Co–Zr system (51)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| BCC_B2 |  | -43.79 kJ/mol-atom | 1512 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 25; `ORC-VWDLIDFCIC` |  |
+| BCC_B2 |  | -43.79 kJ/mol-atom | 1512 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 25; `ORC-VWDLIDFCIC.893e2b` |  |
 | BCC_B2 |  | -43.05 kJ/mol-atom ± 3.9 | 1030 | experimental |  |  | [2] Durga 2010; _cites Gomozov 1986_ | Table 5, p. 5, row 22; `ORC-PE2NH2ADO3` |  |
 | BCC_B2 |  | -42.2 kJ/mol-atom ± 1 | 1512 | experimental |  |  | [2] Durga 2010; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 5, p. 5, row 24; `ORC-7GLCZE6BL2` |  |
-| BCC_B2 |  | -41.144 kJ/mol-atom | 1030 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 23; `ORC-P5URYXK43S` |  |
-| BCC_B2 |  | -36.502 kJ/mol-atom | 298.15 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 54; `ORC-VAUZ5MGIS6` |  |
-| Co11Zr2 |  | -23.944 kJ/mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 1; `ORC-O6HCCKAIMY` |  |
-| Co11Zr2 |  | -15.846 kJ/mol-atom | 298.15 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 44; `ORC-OWXWCBQU7T` |  |
+| BCC_B2 |  | -41.144 kJ/mol-atom | 1030 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 23; `ORC-P5URYXK43S.5103f4` |  |
+| BCC_B2 |  | -36.502 kJ/mol-atom | 298.15 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 54; `ORC-VAUZ5MGIS6.5653ff` |  |
+| Co11Zr2 |  | -23.944 kJ/mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 1; `ORC-O6HCCKAIMY.7266b5` |  |
+| Co11Zr2 |  | -15.846 kJ/mol-atom | 298.15 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 44; `ORC-OWXWCBQU7T.0325f9` |  |
 | Co23Zr6 | [Co23Zr6](https://data.orchid-project.org/compounds/Co23Zr6.html) | -29.8 kJ/mol-atom ± 1.5 | 1596 | experimental | -21.687 (mp-aaaabtft) | -13.87 (oqmd-29538) | [2] Durga 2010; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 5, p. 5, row 7; `ORC-AVBXHNT6ZI` |  |
 | Co23Zr6 |  | -29.8 per mol-atom ± 1500 | 1596 | experimental |  |  | [4] Zhou 2021; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 3, p. 5, row 2; `ORC-WROLSYFUZP` |  |
-| Co23Zr6 | [Co23Zr6](https://data.orchid-project.org/compounds/Co23Zr6.html) | -27.909 kJ/mol-atom | 1596 | model | -21.687 (mp-aaaabtft) | -13.87 (oqmd-29538) | [2] Durga 2010 | Table 5, p. 5, row 8; `ORC-PTZ7BFER3A` |  |
-| Co23Zr6 | [Co23Zr6](https://data.orchid-project.org/compounds/Co23Zr6.html) | -21.641 kJ/mol-atom | 298.15 | model | -21.687 (mp-aaaabtft) | -13.87 (oqmd-29538) | [2] Durga 2010 | Table 5, p. 5, row 46; `ORC-4OMZ3V2FQ6` |  |
-| Co2Zr | [Co2Zr](https://data.orchid-project.org/compounds/Co2Zr.html) | -57 kJ/mol-atom | 298.15 | model | -30.045 (mp-aaaaabjt) | -31 (oqmd-31202) | [6] Bratberg 2006 | Table 6, p. 5, row 6; `ORC-WWSYP44PDE` |  |
-| Co2Zr | [Co2Zr](https://data.orchid-project.org/compounds/Co2Zr.html) | -56 kJ/mol-atom | 298.15 | model | -30.045 (mp-aaaaabjt) | -31 (oqmd-31202) | [6] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 5; `ORC-BJ5BS45JTA` |  |
-| Co2Zr | [Co2Zr](https://data.orchid-project.org/compounds/Co2Zr.html) | -35.8 kJ/mol-atom | 298.15 | experimental | -30.045 (mp-aaaaabjt) | -31 (oqmd-31202) | [6] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 4; `ORC-7MULQTH7UO` |  |
-| CoZr | [CoZr](https://data.orchid-project.org/compounds/CoZr.html) | -60 kJ/mol-atom | 298.15 | model | -28.143 (mp-aaaaadjv) | -32.068 (oqmd-1926887) | [6] Bratberg 2006 | Table 6, p. 5, row 3; `ORC-Q6F4A7IPCH` |  |
-| CoZr | [CoZr](https://data.orchid-project.org/compounds/CoZr.html) | -60 kJ/mol-atom | 298.15 | model | -28.143 (mp-aaaaadjv) | -32.068 (oqmd-1926887) | [6] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 2; `ORC-Y4AFF6RAM7` |  |
+| Co23Zr6 | [Co23Zr6](https://data.orchid-project.org/compounds/Co23Zr6.html) | -27.909 kJ/mol-atom | 1596 | model | -21.687 (mp-aaaabtft) | -13.87 (oqmd-29538) | [2] Durga 2010 | Table 5, p. 5, row 8; `ORC-PTZ7BFER3A.c2423f` |  |
+| Co23Zr6 | [Co23Zr6](https://data.orchid-project.org/compounds/Co23Zr6.html) | -21.641 kJ/mol-atom | 298.15 | model | -21.687 (mp-aaaabtft) | -13.87 (oqmd-29538) | [2] Durga 2010 | Table 5, p. 5, row 46; `ORC-4OMZ3V2FQ6.dd96d6` |  |
+| Co2Zr | [Co2Zr](https://data.orchid-project.org/compounds/Co2Zr.html) | -57 kJ/mol-atom | 298.15 | model | -30.045 (mp-aaaaabjt) | -31 (oqmd-31202) | [6] Bratberg 2006 | Table 6, p. 5, row 6; `ORC-WWSYP44PDE.6ddf72` |  |
+| Co2Zr | [Co2Zr](https://data.orchid-project.org/compounds/Co2Zr.html) | -56 kJ/mol-atom | 298.15 | model | -30.045 (mp-aaaaabjt) | -31 (oqmd-31202) | [6] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 5; `ORC-BJ5BS45JTA.aa1d3b` |  |
+| Co2Zr | [Co2Zr](https://data.orchid-project.org/compounds/Co2Zr.html) | -35.8 kJ/mol-atom | 298.15 | experimental | -30.045 (mp-aaaaabjt) | -31 (oqmd-31202) | [6] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 4; `ORC-7MULQTH7UO.93776f` |  |
+| CoZr | [CoZr](https://data.orchid-project.org/compounds/CoZr.html) | -60 kJ/mol-atom | 298.15 | model | -28.143 (mp-aaaaadjv) | -32.068 (oqmd-1926887) | [6] Bratberg 2006 | Table 6, p. 5, row 3; `ORC-Q6F4A7IPCH.443e7f` |  |
+| CoZr | [CoZr](https://data.orchid-project.org/compounds/CoZr.html) | -60 kJ/mol-atom | 298.15 | model | -28.143 (mp-aaaaadjv) | -32.068 (oqmd-1926887) | [6] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 2; `ORC-Y4AFF6RAM7.dd1b26` |  |
 | CoZr |  | -43.05 per mol-atom ± 3900 | 1030 | experimental |  |  | [4] Zhou 2021; _cites Gomozov 1986_ | Table 3, p. 5, row 13; `ORC-Z32ZDTPGPH` |  |
 | CoZr |  | -42.2 per mol-atom ± 1000 | 1512 | experimental |  |  | [4] Zhou 2021; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 3, p. 5, row 12; `ORC-ZIVNZIKCRD` |  |
-| CoZr |  | -40.267 per mol-atom | 1512 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 17; `ORC-AGTHT6SYHF` |  |
+| CoZr |  | -40.267 per mol-atom | 1512 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 17; `ORC-AGTHT6SYHF.ae911f` |  |
 | CoZr |  | -35.8 per mol-atom ± 700 | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 3, p. 5, row 14; `ORC-36MPP26I4C` |  |
-| CoZr | [CoZr](https://data.orchid-project.org/compounds/CoZr.html) | -35.8 kJ/mol-atom | 298.15 | experimental | -28.143 (mp-aaaaadjv) | -32.068 (oqmd-1926887) | [6] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 1; `ORC-POCTZFCZBS` |  |
-| CoZr |  | -35.694 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 18; `ORC-7D2ZQXQLML` |  |
-| CoZr |  | -35.326 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021; _cites Agraval 2020_ [doi](https://doi.org/10.1007/s11669-020-00805-5) | Table 3, p. 5, row 16; `ORC-XQASXHXF42` |  |
-| CoZr |  | -28.83 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 15; `ORC-A4VB6KHLAS` |  |
-| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -44 kJ/mol-atom | 298.15 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [6] Bratberg 2006 | Table 6, p. 5, row 9; `ORC-EQUGODDSGW` |  |
-| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -44 kJ/mol-atom | 298.15 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [6] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 8; `ORC-Y2CGAEPXKG` |  |
+| CoZr | [CoZr](https://data.orchid-project.org/compounds/CoZr.html) | -35.8 kJ/mol-atom | 298.15 | experimental | -28.143 (mp-aaaaadjv) | -32.068 (oqmd-1926887) | [6] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 1; `ORC-POCTZFCZBS.8d3d74` |  |
+| CoZr |  | -35.694 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 18; `ORC-7D2ZQXQLML.a5f126` |  |
+| CoZr |  | -35.326 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021; _cites Agraval 2020_ [doi](https://doi.org/10.1007/s11669-020-00805-5) | Table 3, p. 5, row 16; `ORC-XQASXHXF42.e10e20` |  |
+| CoZr |  | -28.83 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 15; `ORC-A4VB6KHLAS.76cdfe` |  |
+| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -44 kJ/mol-atom | 298.15 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [6] Bratberg 2006 | Table 6, p. 5, row 9; `ORC-EQUGODDSGW.292280` |  |
+| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -44 kJ/mol-atom | 298.15 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [6] Bratberg 2006; _cites Miedema 1998_ | Table 6, p. 5, row 8; `ORC-Y2CGAEPXKG.433db7` |  |
 | CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -33 kJ/mol-atom ± 2 | 1290 | experimental | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [2] Durga 2010; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 5, p. 5, row 33; `ORC-MVSB6SX2V7` |  |
 | CoZr2 |  | -33 per mol-atom ± 2000 | 1290 | experimental |  |  | [4] Zhou 2021; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 3, p. 5, row 19; `ORC-YFLVCCB43G` |  |
-| CoZr2 |  | -32.547 per mol-atom | 1290 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 23; `ORC-AATVX7VDFM` |  |
-| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -31.166 kJ/mol-atom | 1290 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [2] Durga 2010 | Table 5, p. 5, row 34; `ORC-E7LLKP5ECM` |  |
-| CoZr2 |  | -30.745 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021; _cites Agraval 2020_ [doi](https://doi.org/10.1007/s11669-020-00805-5) | Table 3, p. 5, row 22; `ORC-A5CCDQTW52` |  |
-| CoZr2 |  | -28.946 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 24; `ORC-63UZV65L23` |  |
-| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -27.564 kJ/mol-atom | 298.15 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [2] Durga 2010 | Table 5, p. 5, row 59; `ORC-6DNW4CO4AB` |  |
+| CoZr2 |  | -32.547 per mol-atom | 1290 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 23; `ORC-AATVX7VDFM.a825ca` |  |
+| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -31.166 kJ/mol-atom | 1290 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [2] Durga 2010 | Table 5, p. 5, row 34; `ORC-E7LLKP5ECM.35c0d1` |  |
+| CoZr2 |  | -30.745 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021; _cites Agraval 2020_ [doi](https://doi.org/10.1007/s11669-020-00805-5) | Table 3, p. 5, row 22; `ORC-A5CCDQTW52.bf4f62` |  |
+| CoZr2 |  | -28.946 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 24; `ORC-63UZV65L23.f9f35e` |  |
+| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -27.564 kJ/mol-atom | 298.15 | model | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [2] Durga 2010 | Table 5, p. 5, row 59; `ORC-6DNW4CO4AB.bb6623` |  |
 | CoZr2 |  | -26.4 per mol-atom ± 1000 | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 3, p. 5, row 20; `ORC-IYC4PGUJTW` |  |
-| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -26.4 kJ/mol-atom | 298.15 | experimental | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [6] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 7; `ORC-JNEHYRHA5S` |  |
-| CoZr2 |  | -26.3 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 21; `ORC-NC3WQHQ7DK` |  |
-| CoZr3 | [CoZr3](https://data.orchid-project.org/compounds/CoZr3.html) | -23.01 kJ/mol-atom | 298.15 | model | -20.331 (mp-aaaabthr) | -20.793 (oqmd-29536) | [4] Zhou 2021 | Table 3, p. 5, row 26; `ORC-T355V4UROO` |  |
-| CoZr3 |  | -22.44 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 25; `ORC-LWASPT3OQI` |  |
-| CoZr3 | [CoZr3](https://data.orchid-project.org/compounds/CoZr3.html) | -18.899 kJ/mol-atom | 298.15 | model | -20.331 (mp-aaaabthr) | -20.793 (oqmd-29536) | [2] Durga 2010 | Table 5, p. 5, row 64; `ORC-ZVIFS5W5GT` |  |
+| CoZr2 | [CoZr2](https://data.orchid-project.org/compounds/CoZr2.html) | -26.4 kJ/mol-atom | 298.15 | experimental | -24.825 (mp-aaaaaaye) | -25.161 (oqmd-29534) | [6] Bratberg 2006; _cites Binary 1986_ | Table 6, p. 5, row 7; `ORC-JNEHYRHA5S.c5922b` |  |
+| CoZr2 |  | -26.3 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 21; `ORC-NC3WQHQ7DK.9c151b` |  |
+| CoZr3 | [CoZr3](https://data.orchid-project.org/compounds/CoZr3.html) | -23.01 kJ/mol-atom | 298.15 | model | -20.331 (mp-aaaabthr) | -20.793 (oqmd-29536) | [4] Zhou 2021 | Table 3, p. 5, row 26; `ORC-T355V4UROO.1fde94` |  |
+| CoZr3 |  | -22.44 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 25; `ORC-LWASPT3OQI.658af1` |  |
+| CoZr3 | [CoZr3](https://data.orchid-project.org/compounds/CoZr3.html) | -18.899 kJ/mol-atom | 298.15 | model | -20.331 (mp-aaaabthr) | -20.793 (oqmd-29536) | [2] Durga 2010 | Table 5, p. 5, row 64; `ORC-ZVIFS5W5GT.0d0fef` |  |
 | Laves_C15 |  | -41 kJ/mol-atom ± 1.6 | 1708 | experimental |  |  | [2] Durga 2010; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 5, p. 5, row 13; `ORC-FB3RIC2HEE` |  |
-| Laves_C15 |  | -38.866 kJ/mol-atom | 1708 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 14; `ORC-FK2RS2YLTE` |  |
-| Laves_C15 |  | -33.794 kJ/mol-atom | 298.15 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 50; `ORC-JJZREDKW6X` |  |
+| Laves_C15 |  | -38.866 kJ/mol-atom | 1708 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 14; `ORC-FK2RS2YLTE.2b5baa` |  |
+| Laves_C15 |  | -33.794 kJ/mol-atom | 298.15 | model |  |  | [2] Durga 2010 | Table 5, p. 5, row 50; `ORC-JJZREDKW6X.2f0d2f` |  |
 | λ2 |  | -41 per mol-atom ± 1600 | 1708 | experimental |  |  | [4] Zhou 2021; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 3, p. 5, row 5; `ORC-6H5ME6J4UL` |  |
 | λ2 |  | -37.667 per mol-atom ± 3667 | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Klein 1997_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900226-0) | Table 3, p. 5, row 6; `ORC-HZPK6OYDCM` |  |
-| λ2 |  | -37.261 per mol-atom | 1708 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 10; `ORC-B2NOB7HKNW` |  |
+| λ2 |  | -37.261 per mol-atom | 1708 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 10; `ORC-B2NOB7HKNW.ab87cd` |  |
 | λ2 |  | -35.8 per mol-atom ± 600 | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 3, p. 5, row 7; `ORC-NZLIJZO5D6` |  |
-| λ2 |  | -31.92 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021; _cites Agraval 2020_ [doi](https://doi.org/10.1007/s11669-020-00805-5) | Table 3, p. 5, row 9; `ORC-IIFYHY76CD` |  |
-| λ2 |  | -31.775 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 11; `ORC-D3I25L3I6J` |  |
-| λ2 |  | -31.68 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 8; `ORC-7PRPWQORCK` |  |
-| λ2 |  | -28.642 kJ/mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 4; `ORC-WNLMQ5Z6LR` |  |
-| λ2 |  | -21.9 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 3; `ORC-6J7A4JXWOQ` |  |
+| λ2 |  | -31.92 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021; _cites Agraval 2020_ [doi](https://doi.org/10.1007/s11669-020-00805-5) | Table 3, p. 5, row 9; `ORC-IIFYHY76CD.582dd3` |  |
+| λ2 |  | -31.775 per mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 11; `ORC-D3I25L3I6J.e88314` |  |
+| λ2 |  | -31.68 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 8; `ORC-7PRPWQORCK.ada6d7` |  |
+| λ2 |  | -28.642 kJ/mol-atom | 298.15 | model |  |  | [4] Zhou 2021 | Table 3, p. 5, row 4; `ORC-WNLMQ5Z6LR.f1140a` |  |
+| λ2 |  | -21.9 per mol-atom | 298.15 | experimental |  |  | [4] Zhou 2021; _cites Ohodnicki 2008_ [doi](https://doi.org/10.1103/physrevb.78.144414) | Table 3, p. 5, row 3; `ORC-6J7A4JXWOQ.332f82` |  |
 
 ## Other properties
 
@@ -496,10 +505,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -509,42 +518,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

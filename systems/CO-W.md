@@ -169,73 +169,73 @@ Table: Enthalpies of formation, Co–W system (67)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Co3W |  | -7.94 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 21; `ORC-V4KTMIW5AF` |  |
-| Co3W |  | -7.81 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 20; `ORC-YWWPWQ6XO5` |  |
-| Co3W |  | -7.72 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 19; `ORC-GMIYN6WQUP` |  |
-| μ 11111 |  | 11.322 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 1; `ORC-OI7TLXXHTB.0f7dd6` |  |
-| μ 11111 |  | 42.638 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 1; `ORC-OI7TLXXHTB.3099c8` |  |
-| μ 11112 |  | 49.921 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 2; `ORC-G4V3A5K2RN.220550` |  |
-| μ 11112 |  | 51.575 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 2; `ORC-G4V3A5K2RN.8449d9` |  |
-| μ 11121 |  | 15.029 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 3; `ORC-JC7ZBSKK37.bea8d8` |  |
-| μ 11121 |  | 25.112 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 3; `ORC-JC7ZBSKK37.8a0d42` |  |
-| μ 11122 |  | 58.706 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 4; `ORC-U7LZ2AOYXH.97af49` |  |
-| μ 11122 |  | 62.598 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 4; `ORC-U7LZ2AOYXH.27c7f4` |  |
-| μ 11211 |  | 8.307 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 5; `ORC-J7KUVEJOXD.5f4ec7` |  |
-| μ 11211 |  | 22.257 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 5; `ORC-J7KUVEJOXD.512f7c` |  |
-| μ 11212 |  | 37.562 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 6; `ORC-52B347X27R.c51bd2` |  |
-| μ 11212 |  | 38.804 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 6; `ORC-52B347X27R.4a31fe` |  |
-| μ 11221 |  | 8.801 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 7; `ORC-S7ZH7V5336.6e70e0` |  |
-| μ 11221 |  | 10.632 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 7; `ORC-S7ZH7V5336.a4a37d` |  |
-| μ 11222 |  | 44.291 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 8; `ORC-NLSM2FRNK3.72beb8` |  |
-| μ 11222 |  | 46.082 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 8; `ORC-NLSM2FRNK3.3b6381` |  |
-| μ 12111 |  | 12.118 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 9; `ORC-F6JQGABFQR.8b4c79` |  |
-| μ 12111 |  | 30.262 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 9; `ORC-F6JQGABFQR.43f381` |  |
-| μ 12112 |  | 45.561 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 10; `ORC-KX5JS6OXNE.f7697e` |  |
-| μ 12112 |  | 46.225 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 10; `ORC-KX5JS6OXNE.0f56fa` |  |
-| μ 12121 |  | 7.663 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 11; `ORC-HPXFKJQW5K.1baee8` |  |
-| μ 12121 |  | 12.825 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 11; `ORC-HPXFKJQW5K.32d969` |  |
-| μ 12122 |  | 41.064 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 12; `ORC-Q272UZ7JBZ.737459` |  |
-| μ 12122 |  | 41.351 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 12; `ORC-Q272UZ7JBZ.70b06e` |  |
-| μ 12211 |  | 1.853 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 13; `ORC-ONZIYU47JE.5309b3` |  |
-| μ 12211 |  | 6.608 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 13; `ORC-ONZIYU47JE.c6322b` |  |
-| μ 12212 |  | 35.134 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 14; `ORC-XMKNLIL3KB.a512cb` |  |
-| μ 12212 |  | 36.811 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 14; `ORC-XMKNLIL3KB.4381ad` |  |
-| μ 12221 |  | -3.927 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 15; `ORC-ZKLP43DQSS.c6f69b` |  |
-| μ 12221 |  | -3.512 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 15; `ORC-ZKLP43DQSS.a2e1c1` |  |
-| μ 12222 |  | 27.98 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 16; `ORC-57A5NYXB7H.4145ba` |  |
-| μ 12222 |  | 27.989 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 16; `ORC-57A5NYXB7H.f68e7b` |  |
-| μ 21111 |  | 16.878 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 17; `ORC-VSNZGVFS36.2b4a0f` |  |
-| μ 21111 |  | 37.159 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 17; `ORC-VSNZGVFS36.8346fa` |  |
-| μ 21112 |  | 58.319 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 18; `ORC-WNTBZWHR4Q.1696d3` |  |
-| μ 21112 |  | 59.114 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 18; `ORC-WNTBZWHR4Q.d48b05` |  |
-| μ 21121 |  | 14.252 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 19; `ORC-XGB24AMSZF.521470` |  |
-| μ 21121 |  | 18.619 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 19; `ORC-XGB24AMSZF.d153e9` |  |
-| μ 21122 |  | 68.081 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 20; `ORC-YXZY2QLFTD.520a9c` |  |
-| μ 21122 |  | 69.959 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 20; `ORC-YXZY2QLFTD.19e6be` |  |
-| μ 21211 |  | 13.709 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 21; `ORC-CKPGZ5GMAQ.8b9a5d` |  |
-| μ 21211 |  | 27.967 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 21; `ORC-CKPGZ5GMAQ.3411bd` |  |
-| μ 21212 |  | 41.007 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 22; `ORC-UORWE4SGAZ.3b3f9d` |  |
-| μ 21212 |  | 41.959 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 22; `ORC-UORWE4SGAZ.33934a` |  |
-| μ 21221 |  | 10.545 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 23; `ORC-XR4OUTJNSM.96c4b2` |  |
-| μ 21221 |  | 13.694 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 23; `ORC-XR4OUTJNSM.639024` |  |
-| μ 21222 |  | 47.544 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 24; `ORC-VOVE3ABK6C.d842ca` |  |
-| μ 21222 |  | 48.877 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 24; `ORC-VOVE3ABK6C.3c7992` |  |
-| μ 22111 |  | 15.081 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 25; `ORC-FEDZUDBDHE.7762f5` |  |
-| μ 22111 |  | 24.043 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 25; `ORC-FEDZUDBDHE.0250de` |  |
-| μ 22112 |  | 55.198 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 26; `ORC-FNMIFZJRGM.3f4a8f` |  |
-| μ 22112 |  | 55.637 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 26; `ORC-FNMIFZJRGM.d0888d` |  |
-| μ 22121 |  | 4.816 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 27; `ORC-I6FYC5QA25.7b5f68` |  |
-| μ 22121 |  | 5.102 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 27; `ORC-I6FYC5QA25.c00715` |  |
-| μ 22122 |  | 50.411 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 28; `ORC-YNROLK5PQ2.efa31b` |  |
-| μ 22122 |  | 50.421 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 28; `ORC-YNROLK5PQ2.0a20a4` |  |
-| μ 22211 |  | 5.866 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 29; `ORC-HI5HKMROH7.0d3d95` |  |
-| μ 22211 |  | 9.684 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 29; `ORC-HI5HKMROH7.503a30` |  |
-| μ 22212 |  | 37.736 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 30; `ORC-5EFOI7RDRC.e954f4` |  |
-| μ 22212 |  | 39.653 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 30; `ORC-5EFOI7RDRC.40f2e5` |  |
-| μ 22221 |  | -4.446 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 31; `ORC-2567QM6TTN.42e5e1` |  |
-| μ 22221 |  | -4.415 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 31; `ORC-2567QM6TTN.2fd01e` |  |
-| μ 22222 |  | 33.344 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 32; `ORC-3TCTD4GDHH.04603d` |  |
-| μ 22222 |  | 33.353 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 32; `ORC-3TCTD4GDHH.7a01a2` |  |
+| Co3W |  | -7.94 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2017; _cites ref. 22_ | Table 1, p. 36, row 21; `ORC-V4KTMIW5AF.5e7b30` |  |
+| Co3W |  | -7.81 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2017; _cites ref. 23_ | Table 1, p. 36, row 20; `ORC-YWWPWQ6XO5.aa0fa8` |  |
+| Co3W |  | -7.72 kJ/mol-atom | 0 | DFT |  |  | [1] Wang 2017; _cites ref. 21_ | Table 1, p. 36, row 19; `ORC-GMIYN6WQUP.78cfc5` |  |
+| μ 11111 |  | 11.322 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 1; `ORC-OI7TLXXHTB.29f7e8` |  |
+| μ 11111 |  | 42.638 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 1; `ORC-OI7TLXXHTB.2b0187` |  |
+| μ 11112 |  | 49.921 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 2; `ORC-G4V3A5K2RN.1032d0` |  |
+| μ 11112 |  | 51.575 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 2; `ORC-G4V3A5K2RN.86153e` |  |
+| μ 11121 |  | 15.029 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 3; `ORC-JC7ZBSKK37.7705d8` |  |
+| μ 11121 |  | 25.112 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 3; `ORC-JC7ZBSKK37.c5b037` |  |
+| μ 11122 |  | 58.706 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 4; `ORC-U7LZ2AOYXH.41ca80` |  |
+| μ 11122 |  | 62.598 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 4; `ORC-U7LZ2AOYXH.e61150` |  |
+| μ 11211 |  | 8.307 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 5; `ORC-J7KUVEJOXD.30bc05` |  |
+| μ 11211 |  | 22.257 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 5; `ORC-J7KUVEJOXD.7aa5ff` |  |
+| μ 11212 |  | 37.562 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 6; `ORC-52B347X27R.94a177` |  |
+| μ 11212 |  | 38.804 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 6; `ORC-52B347X27R.720d3e` |  |
+| μ 11221 |  | 8.801 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 7; `ORC-S7ZH7V5336.30ab69` |  |
+| μ 11221 |  | 10.632 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 7; `ORC-S7ZH7V5336.d5ee40` |  |
+| μ 11222 |  | 44.291 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 8; `ORC-NLSM2FRNK3.775911` |  |
+| μ 11222 |  | 46.082 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 8; `ORC-NLSM2FRNK3.cc2eb3` |  |
+| μ 12111 |  | 12.118 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 9; `ORC-F6JQGABFQR.f40cc8` |  |
+| μ 12111 |  | 30.262 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 9; `ORC-F6JQGABFQR.bc9097` |  |
+| μ 12112 |  | 45.561 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 10; `ORC-KX5JS6OXNE.4e80d7` |  |
+| μ 12112 |  | 46.225 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 10; `ORC-KX5JS6OXNE.9379df` |  |
+| μ 12121 |  | 7.663 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 11; `ORC-HPXFKJQW5K.a62910` |  |
+| μ 12121 |  | 12.825 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 11; `ORC-HPXFKJQW5K.da4ca3` |  |
+| μ 12122 |  | 41.064 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 12; `ORC-Q272UZ7JBZ.9106db` |  |
+| μ 12122 |  | 41.351 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 12; `ORC-Q272UZ7JBZ.92edba` |  |
+| μ 12211 |  | 1.853 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 13; `ORC-ONZIYU47JE.a1a801` |  |
+| μ 12211 |  | 6.608 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 13; `ORC-ONZIYU47JE.a761a6` |  |
+| μ 12212 |  | 35.134 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 14; `ORC-XMKNLIL3KB.d71672` |  |
+| μ 12212 |  | 36.811 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 14; `ORC-XMKNLIL3KB.58f272` |  |
+| μ 12221 |  | -3.927 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 15; `ORC-ZKLP43DQSS.00be53` |  |
+| μ 12221 |  | -3.512 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 15; `ORC-ZKLP43DQSS.a1b9ae` |  |
+| μ 12222 |  | 27.98 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 16; `ORC-57A5NYXB7H.5c5d80` |  |
+| μ 12222 |  | 27.989 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 16; `ORC-57A5NYXB7H.fff414` |  |
+| μ 21111 |  | 16.878 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 17; `ORC-VSNZGVFS36.2ff34e` |  |
+| μ 21111 |  | 37.159 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 17; `ORC-VSNZGVFS36.d81f37` |  |
+| μ 21112 |  | 58.319 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 18; `ORC-WNTBZWHR4Q.314f7b` |  |
+| μ 21112 |  | 59.114 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 18; `ORC-WNTBZWHR4Q.a15f12` |  |
+| μ 21121 |  | 14.252 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 19; `ORC-XGB24AMSZF.fed4a0` |  |
+| μ 21121 |  | 18.619 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 19; `ORC-XGB24AMSZF.784298` |  |
+| μ 21122 |  | 68.081 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 20; `ORC-YXZY2QLFTD.1bf885` |  |
+| μ 21122 |  | 69.959 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 20; `ORC-YXZY2QLFTD.f6b567` |  |
+| μ 21211 |  | 13.709 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 21; `ORC-CKPGZ5GMAQ.d31926` |  |
+| μ 21211 |  | 27.967 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 21; `ORC-CKPGZ5GMAQ.5255cf` |  |
+| μ 21212 |  | 41.007 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 22; `ORC-UORWE4SGAZ.5a4896` |  |
+| μ 21212 |  | 41.959 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 22; `ORC-UORWE4SGAZ.942576` |  |
+| μ 21221 |  | 10.545 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 23; `ORC-XR4OUTJNSM.924c0b` |  |
+| μ 21221 |  | 13.694 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 23; `ORC-XR4OUTJNSM.5e2c05` |  |
+| μ 21222 |  | 47.544 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 24; `ORC-VOVE3ABK6C.9ac1a8` |  |
+| μ 21222 |  | 48.877 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 24; `ORC-VOVE3ABK6C.6901fd` |  |
+| μ 22111 |  | 15.081 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 25; `ORC-FEDZUDBDHE.cc2f90` |  |
+| μ 22111 |  | 24.043 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 25; `ORC-FEDZUDBDHE.9de0a1` |  |
+| μ 22112 |  | 55.198 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 26; `ORC-FNMIFZJRGM.874856` |  |
+| μ 22112 |  | 55.637 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 26; `ORC-FNMIFZJRGM.ab7749` |  |
+| μ 22121 |  | 4.816 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 27; `ORC-I6FYC5QA25.05077c` |  |
+| μ 22121 |  | 5.102 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 27; `ORC-I6FYC5QA25.6d89e0` |  |
+| μ 22122 |  | 50.411 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 28; `ORC-YNROLK5PQ2.99060a` |  |
+| μ 22122 |  | 50.421 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 28; `ORC-YNROLK5PQ2.ebe646` |  |
+| μ 22211 |  | 5.866 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 29; `ORC-HI5HKMROH7.5997bf` |  |
+| μ 22211 |  | 9.684 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 29; `ORC-HI5HKMROH7.64997d` |  |
+| μ 22212 |  | 37.736 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 30; `ORC-5EFOI7RDRC.3e1384` |  |
+| μ 22212 |  | 39.653 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 30; `ORC-5EFOI7RDRC.121554` |  |
+| μ 22221 |  | -4.446 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 31; `ORC-2567QM6TTN.5b9bba` |  |
+| μ 22221 |  | -4.415 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 31; `ORC-2567QM6TTN.0a1be9` |  |
+| μ 22222 |  | 33.344 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 32; `ORC-3TCTD4GDHH.8a09e0` |  |
+| μ 22222 |  | 33.353 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Wang 2019 | Table 2, p. 5, row 32; `ORC-3TCTD4GDHH.7e7397` |  |
 
 ## Other properties
 
@@ -277,15 +277,15 @@ Table: Mixing / partial, Co–W system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: ΔG^M_ | -0.869 kJ/mol (basis unstated) | 1200 | fcc; _alloy: Co 0.95, W 0.05_ | model | [3] Guillermet 1989 | Table III, p. 11, row 6; `ORC-A3ZATKRCKM.119668` |  |
+| Gibbs energy of mixing; _printed: ΔG^M_ | -0.869 kJ/mol (basis unstated) | 1200 | fcc; _alloy: Co 0.95, W 0.05_ | model | [3] Guillermet 1989 | Table III, p. 11, row 6; `ORC-A3ZATKRCKM.16c7ea` |  |
 | Gibbs energy of mixing; _printed: ΔG^M_ | -1.178 kJ/mol (basis unstated) ± 0.318 | 1200 | fcc; _alloy: Co 0.95, W 0.05_ | experimental | [3] Guillermet 1989; _cites Rezukhina 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990023-9) | Table III, p. 11, row 5; `ORC-OI5GVURH5M.3b2a92` |  |
 | Gibbs energy of mixing; _printed: ΔG^M_ | -0.866 kJ/mol (basis unstated) ± 0.226 | 1200 | fcc; _alloy: Co 0.97, W 0.03_ | experimental | [3] Guillermet 1989; _cites Rezukhina 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990023-9) | Table III, p. 11, row 1; `ORC-OY7HXVDK3P.5b9aeb` |  |
-| Gibbs energy of mixing; _printed: ΔG^M_ | -0.597 kJ/mol (basis unstated) | 1200 | fcc; _alloy: Co 0.97, W 0.03_ | model | [3] Guillermet 1989 | Table III, p. 11, row 2; `ORC-V7KVUMRFK4.2ea7f8` |  |
+| Gibbs energy of mixing; _printed: ΔG^M_ | -0.597 kJ/mol (basis unstated) | 1200 | fcc; _alloy: Co 0.97, W 0.03_ | model | [3] Guillermet 1989 | Table III, p. 11, row 2; `ORC-V7KVUMRFK4.a87992` |  |
 | Gibbs energy of mixing; _printed: ΔG^M_ | -1.459 kJ/mol (basis unstated) ± 0.427 | 1300 | fcc; _alloy: Co 0.93, W 0.07_ | experimental | [3] Guillermet 1989; _cites Rezukhina 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990023-9) | Table III, p. 11, row 9; `ORC-CWF5BOVOXI.ac2741` |  |
-| Gibbs energy of mixing; _printed: ΔG^M_ | -1.605 kJ/mol (basis unstated) | 1300 | fcc; _alloy: Co 0.93, W 0.07_ | model | [3] Guillermet 1989 | Table III, p. 11, row 10; `ORC-HVQS6N5QVA.69e222` |  |
-| Gibbs energy of mixing; _printed: ΔG^M_ | -1.034 kJ/mol (basis unstated) | 1350 | fcc; _alloy: Co 0.97, W 0.03_ | model | [3] Guillermet 1989 | Table III, p. 11, row 4; `ORC-4CWRGDCFIY.308057` |  |
-| Gibbs energy of mixing; _printed: ΔG^M_ | -1.819 kJ/mol (basis unstated) | 1350 | fcc; _alloy: Co 0.93, W 0.07_ | model | [3] Guillermet 1989 | Table III, p. 11, row 12; `ORC-MWUVFPVS4B.0c313c` |  |
-| Gibbs energy of mixing; _printed: ΔG^M_ | -1.472 kJ/mol (basis unstated) | 1350 | fcc; _alloy: Co 0.95, W 0.05_ | model | [3] Guillermet 1989 | Table III, p. 11, row 8; `ORC-QUEZV7PMKL.4fd1bf` |  |
+| Gibbs energy of mixing; _printed: ΔG^M_ | -1.605 kJ/mol (basis unstated) | 1300 | fcc; _alloy: Co 0.93, W 0.07_ | model | [3] Guillermet 1989 | Table III, p. 11, row 10; `ORC-HVQS6N5QVA.544db0` |  |
+| Gibbs energy of mixing; _printed: ΔG^M_ | -1.034 kJ/mol (basis unstated) | 1350 | fcc; _alloy: Co 0.97, W 0.03_ | model | [3] Guillermet 1989 | Table III, p. 11, row 4; `ORC-4CWRGDCFIY.f5092d` |  |
+| Gibbs energy of mixing; _printed: ΔG^M_ | -1.819 kJ/mol (basis unstated) | 1350 | fcc; _alloy: Co 0.93, W 0.07_ | model | [3] Guillermet 1989 | Table III, p. 11, row 12; `ORC-MWUVFPVS4B.5be43c` |  |
+| Gibbs energy of mixing; _printed: ΔG^M_ | -1.472 kJ/mol (basis unstated) | 1350 | fcc; _alloy: Co 0.95, W 0.05_ | model | [3] Guillermet 1989 | Table III, p. 11, row 8; `ORC-QUEZV7PMKL.bdbc32` |  |
 | Gibbs energy of mixing; _printed: ΔG^M_ | -1.28 kJ/mol (basis unstated) ± 0.337 | 1350 | fcc; _alloy: Co 0.95, W 0.05_ | experimental | [3] Guillermet 1989; _cites Rezukhina 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990023-9) | Table III, p. 11, row 7; `ORC-VHX6GMMSGM.10fb72` |  |
 | Gibbs energy of mixing; _printed: ΔG^M_ | -1.498 kJ/mol (basis unstated) ± 0.435 | 1350 | fcc; _alloy: Co 0.93, W 0.07_ | experimental | [3] Guillermet 1989; _cites Rezukhina 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990023-9) | Table III, p. 11, row 11; `ORC-YOJB4D7DY3.a30c8d` |  |
 | Gibbs energy of mixing; _printed: ΔG^M_ | -0.941 kJ/mol (basis unstated) ± 0.238 | 1350 | fcc; _alloy: Co 0.97, W 0.03_ | experimental | [3] Guillermet 1989; _cites Rezukhina 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990023-9) | Table III, p. 11, row 3; `ORC-ZW4FB7HMVM.00a81f` |  |
@@ -301,10 +301,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -314,42 +314,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

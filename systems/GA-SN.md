@@ -1,10 +1,10 @@
 # Ga–Sn system
 
-> Ga–Sn system: 154 accepted literature values (phase equilibrium 124, mixing / partial 18, phase transition 8, crystal structure 3) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ga–Sn system: 152 accepted literature values (phase equilibrium 124, mixing / partial 16, phase transition 8, crystal structure 3) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/GA-SN.html · Markdown: https://data.orchid-project.org/systems/GA-SN.md
 
-154 accepted literature values from 1 paper(s) (experimental 146, unspecified 8); 2 calculated phase diagram(s). 10 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+152 accepted literature values from 1 paper(s) (experimental 145, unspecified 7); 2 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/GA-SN.json) · [CSV](https://data.orchid-project.org/systems/GA-SN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#GA-SN) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#GA-SN/GaSn-79Ans.json) · [phases (7)](https://data.orchid-project.org/phases/pages/GA-SN.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/GA-SN.html) · [Markdown](https://data.orchid-project.org/systems/GA-SN.md)
 
@@ -12,8 +12,8 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 146 |
-| unspecified | 8 |
+| experimental | 145 |
+| unspecified | 7 |
 
 Table: Accepted values by property group
 
@@ -22,7 +22,7 @@ Table: Accepted values by property group
 | invariant reaction | 1 |
 | phase transition | 8 |
 | phase equilibrium | 124 |
-| mixing / partial | 18 |
+| mixing / partial | 16 |
 | crystal structure | 3 |
 
 ## Calculated phase diagrams
@@ -194,29 +194,27 @@ Table: Phase equilibrium, Ga–Sn system
 | Phase composition |  | 499.15 | other: L + (Sn); _L: Ga 0.025, Sn 0.975_ | experimental | [1] Anderson 1992; _cites ref. 64Pre_ | Table 2, p. 3, row 57; `ORC-BSAYTE35YJ` |  |
 | Phase composition |  | 503.15 | other: L + (Sn); _L: Ga 0.01, Sn 0.99_ | experimental | [1] Anderson 1992; _cites ref. 64Pre_ | Table 2, p. 3, row 58; `ORC-NANKLSOI3Q` |  |
 
-### Mixing / partial (18)
+### Mixing / partial (16)
 
 Table: Mixing / partial, Ga–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.03 kJ/mol (basis unstated) ± 0.125 | 513.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 1; `ORC-7OUJQD3HNE.c72870` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.03 kJ/mol (basis unstated) ± 0.125 | 513.15 | liquid | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 1; `ORC-7OUJQD3HNE.31db61` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 2.03 kJ/mol (basis unstated) ± 0.125 | 513.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 1; `ORC-7OUJQD3HNE.f8058a` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.97 kJ/mol (basis unstated) ± 0.125 | 573.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 2; `ORC-KY3OMHICDW.57fbb7` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.97 kJ/mol (basis unstated) ± 0.125 | 573.15 | liquid | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 2; `ORC-KY3OMHICDW.f9b1b2` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 2.97 kJ/mol (basis unstated) ± 0.125 | 573.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 2; `ORC-KY3OMHICDW.b97f1f` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.815 kJ/mol (basis unstated) ± 0.08 | 598.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Boom 1974_ [doi](https://doi.org/10.1016/0036-9748%2874%2990345-7) | Table 5, p. 6, row 8; `ORC-22QFF5AOGW.b2b28f` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.815 kJ/mol (basis unstated) ± 0.08 | 598.15 | liquid | experimental | [1] Anderson 1992; _cites Boom 1974_ [doi](https://doi.org/10.1016/0036-9748%2874%2990345-7) | Table 5, p. 6, row 8; `ORC-22QFF5AOGW.ef5e60` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 2.815 kJ/mol (basis unstated) ± 0.08 | 598.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Boom 1974_ [doi](https://doi.org/10.1016/0036-9748%2874%2990345-7) | Table 5, p. 6, row 8; `ORC-22QFF5AOGW.094984` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.93 kJ/mol (basis unstated) ± 0.21 | 623.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 3; `ORC-5HQZNZJUCR.bd43a4` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.22 kJ/mol (basis unstated) ± 0.125 | 623.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Kleppa 1962_ [doi](https://doi.org/10.1016/0001-6160%2862%2990171-2) | Table 5, p. 6, row 4; `ORC-5NM32MZETK.6282e4` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.13 kJ/mol (basis unstated) | 623.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Kleppa 1962_ [doi](https://doi.org/10.1016/0001-6160%2862%2990171-2) | Table 5, p. 6, row 5; `ORC-FPKTV2BDWO.6fc332` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 2.93 kJ/mol (basis unstated) ± 0.21 | 623.15 | liquid | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 3; `ORC-5HQZNZJUCR.8450e9` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.22 kJ/mol (basis unstated) ± 0.125 | 623.15 | liquid | experimental | [1] Anderson 1992; _cites Kleppa 1962_ [doi](https://doi.org/10.1016/0001-6160%2862%2990171-2) | Table 5, p. 6, row 4; `ORC-5NM32MZETK.03610f` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 2.93 kJ/mol (basis unstated) ± 0.21 | 623.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Cohen 1961_ | Table 5, p. 6, row 3; `ORC-5HQZNZJUCR.c09e11` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 3.22 kJ/mol (basis unstated) ± 0.125 | 623.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Kleppa 1962_ [doi](https://doi.org/10.1016/0001-6160%2862%2990171-2) | Table 5, p. 6, row 4; `ORC-5NM32MZETK.419462` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.13 kJ/mol (basis unstated) | 623.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Kleppa 1962_ [doi](https://doi.org/10.1016/0001-6160%2862%2990171-2) | Table 5, p. 6, row 5; `ORC-FPKTV2BDWO.a3b8d8` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.01 kJ/mol (basis unstated) ± 0.375 | 700.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Vecher 1977_ | Table 5, p. 6, row 7; `ORC-IWBKYBOYJE.2c1b83` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.13 kJ/mol (basis unstated) | 623.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Kleppa 1962_ [doi](https://doi.org/10.1016/0001-6160%2862%2990171-2) | Table 5, p. 6, row 5; `ORC-FPKTV2BDWO.7713d5` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.01 kJ/mol (basis unstated) ± 0.375 | 700.15 | liquid | experimental | [1] Anderson 1992; _cites Vecher 1977_ | Table 5, p. 6, row 7; `ORC-IWBKYBOYJE.c30a93` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 3.01 kJ/mol (basis unstated) ± 0.375 | 700.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Vecher 1977_ | Table 5, p. 6, row 7; `ORC-IWBKYBOYJE.451804` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.148 kJ/mol (basis unstated) | 743.15 | UNKNOWN | unspecified | [1] Anderson 1992 | Table 5, p. 6, row 9; `ORC-6FS2QX6U5T.54c89e` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.148 kJ/mol (basis unstated) | 743.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | unspecified | [1] Anderson 1992 | Table 5, p. 6, row 9; `ORC-6FS2QX6U5T.2ac465` |  |
-| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.2 kJ/mol (basis unstated) ± 0.17 | 750.15 | UNKNOWN | experimental | [1] Anderson 1992; _cites Pool 1964_ | Table 5, p. 6, row 6; `ORC-U4QECKRKRN.76a210` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.148 kJ/mol (basis unstated) | 743.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | unspecified | [1] Anderson 1992 | Table 5, p. 6, row 9; `ORC-6FS2QX6U5T.2bc3da` |  |
+| Partial enthalpy; _printed: Partial molar heat of solution_ | 3.2 kJ/mol (basis unstated) ± 0.17 | 750.15 | liquid | experimental | [1] Anderson 1992; _cites Pool 1964_ | Table 5, p. 6, row 6; `ORC-U4QECKRKRN.4d31fc` |  |
 | Partial enthalpy; _printed: Partial molar heat of solution_ | 3.2 kJ/mol (basis unstated) ± 0.17 | 750.15 | liquid Sn (infinite dilution); _alloy: Sn 1_ | experimental | [1] Anderson 1992; _cites Pool 1964_ | Table 5, p. 6, row 6; `ORC-U4QECKRKRN.dfcea5` |  |
 
 ### Crystal structure (3)
@@ -237,10 +235,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -250,42 +248,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

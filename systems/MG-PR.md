@@ -1,10 +1,10 @@
 # Mg–Pr system
 
-> Mg–Pr system: 103 accepted literature values (invariant reaction 78, crystal structure 11, phase transition 9, formation 5) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Mg–Pr system: 93 accepted literature values (invariant reaction 68, crystal structure 11, phase transition 9, formation 5) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/MG-PR.html · Markdown: https://data.orchid-project.org/systems/MG-PR.md
 
-103 accepted literature values from 4 paper(s) (experimental 45, model 47, unspecified 11); 3 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+93 accepted literature values from 4 paper(s) (experimental 35, model 47, unspecified 11); 3 calculated phase diagram(s). 17 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/MG-PR.json) · [CSV](https://data.orchid-project.org/systems/MG-PR.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#MG-PR) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#MG-PR/MgPr-05Guo.json) · [phases (11)](https://data.orchid-project.org/phases/pages/MG-PR.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/MG-PR.html) · [Markdown](https://data.orchid-project.org/systems/MG-PR.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 45 |
+| experimental | 35 |
 | model | 47 |
 | unspecified | 11 |
 
@@ -20,7 +20,7 @@ Table: Accepted values by property group
 
 | Property group | Values |
 |---|---:|
-| invariant reaction | 78 |
+| invariant reaction | 68 |
 | phase transition | 9 |
 | formation | 5 |
 | crystal structure | 11 |
@@ -85,20 +85,16 @@ Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls
 
 ## Invariant reactions (literature)
 
-Table: Invariant reactions reported in the literature for the Mg–Pr system (78)
+Table: Invariant reactions reported in the literature for the Mg–Pr system (68)
 
 | T (K) | Reaction / phases | Compositions (mole fraction) | Class | Source | Location | Quote |
 |---:|---|---|---|---|---|---|
-| 1093.15 | congruent melting: Liquid = PrMg3 | Liquid: Mg 0.75, Pr 0.25; PrMg3: Mg 0.75, Pr 0.25 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 15; `ORC-633HMZSPJZ` |  |
 | 1063.15 | congruent melting: Liquid = PrMg3 | Liquid: Mg 0.75, Pr 0.25; PrMg3: Mg 0.75, Pr 0.25 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 16; `ORC-DRCHUJERFS` |  |
 | 1063.15 | congruent melting: Liquid = PrMg3 | Liquid: Mg 0.75, Pr 0.25; PrMg3: Mg 0.75, Pr 0.25 | model | [1] Wang 2015 | Table 3, p. 4, row 18; `ORC-WBR2NTPIY2` |  |
 | 1062.75 | congruent melting: Liquid = PrMg3 | Liquid: Mg 0.75, Pr 0.25; PrMg3: Mg 0.75, Pr 0.25 | model | [1] Wang 2015; _cites Guo 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.05.007) | Table 3, p. 4, row 17; `ORC-AM2NK3HNNR` |  |
-| 1043.15 | congruent melting: Liquid = PrMg | Liquid: Mg 0.5, Pr 0.5; PrMg: Mg 0.5, Pr 0.5 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 33; `ORC-ERNH72RJGY` |  |
 | 1038.15 | congruent melting: Liquid = PrMg | Liquid: Mg 0.5, Pr 0.5; PrMg: Mg 0.5, Pr 0.5 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 34; `ORC-U6UI4KVCAB` |  |
 | 1038.05 | congruent melting: Liquid = PrMg | Liquid: Mg 0.5, Pr 0.5; PrMg: Mg 0.5, Pr 0.5 | model | [1] Wang 2015; _cites Guo 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.05.007) | Table 3, p. 4, row 35; `ORC-HF7LN6XVAX` |  |
 | 1035.85 | congruent melting: Liquid = PrMg | Liquid: Mg 0.5, Pr 0.5; PrMg: Mg 0.5, Pr 0.5 | model | [1] Wang 2015 | Table 3, p. 4, row 36; `ORC-MQZ65RBABL` |  |
-| 1023.15 | Liquid + PrMg3 = PrMg2 | PrMg3: Mg 0.75, Pr 0.25; PrMg2: Mg 0.666667, Pr 0.333333 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 19; `ORC-XQ7V7UXGOU` |  |
-| 1018.15 | Liquid = PrMg + βPr | PrMg: Mg 0.5, Pr 0.5 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 37; `ORC-WTLQ63DOVD` |  |
 | 1013.15 | Liquid + PrMg3 = PrMg2 | PrMg3: Mg 0.75, Pr 0.25; PrMg2: Mg 0.666667, Pr 0.333333 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 20; `ORC-CRXHDWJAAH` |  |
 | 1013 | liq. + Mg3Pr -> Mg2Pr | liq.: Pr 0.3464; Mg3Pr: Pr 0.2495; Mg2Pr: Pr 0.333333 | model | [2] Guo 2005 | Table 2, p. 5, row 9; `ORC-BETMPRBMYF` |  |
 | 1013 | liq. + Mg3Pr -> Mg2Pr | liq.: Pr 0.391; Mg3Pr: Pr 0.25; Mg2Pr: Pr 0.333333 | experimental | [2] Guo 2005; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 2, p. 5, row 10; `ORC-EIC4M5SE6A` |  |
@@ -115,7 +111,6 @@ Table: Invariant reactions reported in the literature for the Mg–Pr system (78
 | 1008 | eutectic: liq. -> bcc(Pr) + MgPr | liq.: Pr 0.601; bcc(Pr): Pr 0.6418; MgPr: Pr 0.5136 | model | [2] Guo 2005 | Table 2, p. 5, row 17; `ORC-V2OW6TLBQD` |  |
 | 1007.85 | Liquid = PrMg + βPr | PrMg: Mg 0.5, Pr 0.5 | model | [1] Wang 2015; _cites Guo 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.05.007) | Table 3, p. 4, row 39; `ORC-ESUOOXI4NA` |  |
 | 1006.15 | Liquid = PrMg + βPr | PrMg: Mg 0.5, Pr 0.5 | model | [1] Wang 2015; _cites Kang 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.05.005) | Table 3, p. 4, row 40; `ORC-INY7KKCXVU` |  |
-| 1003.15 | Liquid = PrMg + PrMg2 | PrMg: Mg 0.5, Pr 0.5; PrMg2: Mg 0.666667, Pr 0.333333 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 24; `ORC-LCVN4YE7Z7` |  |
 | 998.45 | Liquid = PrMg + PrMg2 | PrMg: Mg 0.5, Pr 0.5; PrMg2: Mg 0.666667, Pr 0.333333 | model | [1] Wang 2015 | Table 3, p. 4, row 27; `ORC-J23WOZG722` |  |
 | 998.25 | Liquid = PrMg + PrMg2 | PrMg: Mg 0.5, Pr 0.5; PrMg2: Mg 0.666667, Pr 0.333333 | model | [1] Wang 2015; _cites Guo 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.05.007) | Table 3, p. 4, row 26; `ORC-JW3X33FQI4` |  |
 | 998.15 | Liquid = PrMg + PrMg2 | PrMg: Mg 0.5, Pr 0.5; PrMg2: Mg 0.666667, Pr 0.333333 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 25; `ORC-664XMG7IAN` |  |
@@ -123,7 +118,6 @@ Table: Invariant reactions reported in the literature for the Mg–Pr system (78
 | 998 | eutectic: liq -> MgPr + Mg2Pr | liq: Pr 0.3822; MgPr: Pr 0.4734; Mg2Pr: Pr 0.333333 | model | [2] Guo 2005 | Table 2, p. 5, row 13; `ORC-PILMGMAXOG` |  |
 | 998 | eutectic: liq -> MgPr + Mg2Pr | L: Pr 0.405; MgPr: Pr 0.46; Mg2Pr: Pr 0.333333 | experimental | [3] Guo 2008; _cites Saccone 2001_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901377-3) | Table 2, p. 5, row 8; `ORC-RAJ7KGK6DN` |  |
 | 998 | eutectic: liq -> MgPr + Mg2Pr | L: Pr 0.3828; MgPr: Pr 0.4618; Mg2Pr: Pr 0.333333 | model | [3] Guo 2008 | Table 2, p. 5, row 7; `ORC-TBQHFDU4FD` |  |
-| 953.15 | Mg2Pr = PrMg + PrMg3 | Mg2Pr: Mg 0.666667, Pr 0.333333; PrMg: Mg 0.5, Pr 0.5; PrMg3: Mg 0.75, Pr 0.25 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 28; `ORC-DBEUGDS56C` |  |
 | 943.15 | Mg2Pr = PrMg + PrMg3 | Mg2Pr: Mg 0.666667, Pr 0.333333; PrMg: Mg 0.5, Pr 0.5; PrMg3: Mg 0.75, Pr 0.25 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 29; `ORC-SMONBKR3E4` |  |
 | 943.15 | Mg2Pr = PrMg + PrMg3 | Mg2Pr: Mg 0.666667, Pr 0.333333; PrMg: Mg 0.5, Pr 0.5; PrMg3: Mg 0.75, Pr 0.25 | model | [1] Wang 2015; _cites Guo 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.05.007) | Table 3, p. 4, row 30; `ORC-VRLFTJZCI7` |  |
 | 943 | Mg2Pr -> Mg3Pr + MgPr | Mg2Pr: Pr 0.333333; Mg3Pr: Pr 0.25; MgPr: Pr 0.475 | experimental | [2] Guo 2005; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 2, p. 5, row 12; `ORC-23JJIPMELC` |  |
@@ -133,7 +127,6 @@ Table: Invariant reactions reported in the literature for the Mg–Pr system (78
 | 942.75 | Mg2Pr = PrMg + PrMg3 | Mg2Pr: Mg 0.666667, Pr 0.333333; PrMg: Mg 0.5, Pr 0.5; PrMg3: Mg 0.75, Pr 0.25 | model | [1] Wang 2015 | Table 3, p. 4, row 32; `ORC-QTFELY4M3R` |  |
 | 939.15 | Mg2Pr = PrMg + PrMg3 | Mg2Pr: Mg 0.666667, Pr 0.333333; PrMg: Mg 0.5, Pr 0.5; PrMg3: Mg 0.75, Pr 0.25 | model | [1] Wang 2015; _cites Kang 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.05.005) | Table 3, p. 4, row 31; `ORC-6H5SOEQLGG` |  |
 | 866.15 | Liquid + PrMg3 = Pr5Mg41 | PrMg3: Mg 0.75, Pr 0.25; Pr5Mg41: Mg 0.891304, Pr 0.108696 | model | [1] Wang 2015; _cites Kang 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.05.005) | Table 3, p. 4, row 13; `ORC-QKAVQPHRW3` |  |
-| 865.15 | Liquid + PrMg3 = Pr5Mg41 | PrMg3: Mg 0.75, Pr 0.25; Pr5Mg41: Mg 0.891304, Pr 0.108696 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 10; `ORC-2ITE5JPES3` |  |
 | 863.15 | Liquid + PrMg3 = Pr5Mg41 | PrMg3: Mg 0.75, Pr 0.25; Pr5Mg41: Mg 0.891304, Pr 0.108696 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 11; `ORC-UBCXLGI7OY` |  |
 | 862.95 | Liquid + PrMg3 = Pr5Mg41 | PrMg3: Mg 0.75, Pr 0.25; Pr5Mg41: Mg 0.891304, Pr 0.108696 | model | [1] Wang 2015 | Table 3, p. 4, row 14; `ORC-IOIXHHYEVN` |  |
 | 853.15 | Liquid + Pr5Mg41 = PrMg12 | Pr5Mg41: Mg 0.891304, Pr 0.108696; PrMg12: Mg 0.923077, Pr 0.076923 | experimental | [1] Wang 2015; _cites Rokhlin 2003_ | Table 3, p. 4, row 7; `ORC-GUVL6D3ZAL` |  |
@@ -146,10 +139,8 @@ Table: Invariant reactions reported in the literature for the Mg–Pr system (78
 | 847.15 | Liquid = (Mg) + PrMg12 | PrMg12: Mg 0.923077, Pr 0.076923 | model | [1] Wang 2015; _cites Kang 2012_ [doi](https://doi.org/10.1016/j.calphad.2012.05.005) | Table 3, p. 4, row 4; `ORC-WRVZNEIX6I` |  |
 | 844 | liq. + Mg3Pr -> Mg41Pr5 | liq.: Pr 0.084; Mg3Pr: Pr 0.18; Mg41Pr5: Pr 0.111 | experimental | [2] Guo 2005; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 2, p. 5, row 6; `ORC-DUVJZFPTS5` |  |
 | 844 | liq. + Mg3Pr -> Mg41Pr5 | liq.: Pr 0.0825; Mg3Pr: Pr 0.1799; Mg41Pr5: Pr 0.1075 | model | [2] Guo 2005 | Table 2, p. 5, row 5; `ORC-OP76CU4NL4` |  |
-| 843.15 | Liquid + Pr5Mg41 = PrMg12 | Pr5Mg41: Mg 0.891304, Pr 0.108696; PrMg12: Mg 0.923077, Pr 0.076923 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 6; `ORC-H23CRMUAGR` |  |
 | 840 | liq. + Mg41Pr5 -> Mg12Pr | liq.: Pr 0.074; Mg41Pr5: Pr 0.102; Mg12Pr: Pr 0.0769231 | experimental | [2] Guo 2005; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 2, p. 5, row 4; `ORC-SXO5GVSI3H` |  |
 | 840 | liq. + Mg41Pr5 -> Mg12Pr | liq.: Pr 0.0764; Mg41Pr5: Pr 0.1072; Mg12Pr: Pr 0.0769231 | model | [2] Guo 2005 | Table 2, p. 5, row 3; `ORC-XFJ6HL2GF7` |  |
-| 838.15 | Liquid = (Mg) + PrMg12 | PrMg12: Mg 0.923077, Pr 0.076923 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 1; `ORC-PX3B6GCJBZ` |  |
 | 838 | liq. + Mg41Pr5 -> Mg12Pr | L: Pr 0.0676; Mg41Pr5: Pr 0.108696; Mg12Pr: Pr 0.0769231 | model | [3] Guo 2008 | Table 2, p. 5, row 17; `ORC-5DG3X3XS4I` |  |
 | 838 | eutectic: liq. -> hcp(Mg) + Mg12Pr | liq.: Pr 0.0654; hcp(Mg): Pr 0.0014; Mg12Pr: Pr 0.0769231 | model | [2] Guo 2005 | Table 2, p. 5, row 1; `ORC-OASZ63UPHU` |  |
 | 838 | liq. + Mg41Pr5 -> Mg12Pr | L: Pr 0.074; Mg41Pr5: Pr 0.108696; Mg12Pr: Pr 0.0769231 | experimental | [3] Guo 2008; _cites Saccone 2001_ [doi](https://doi.org/10.1016/s0925-8388%2800%2901377-3) | Table 2, p. 5, row 18; `ORC-R6QKGEOFKP` |  |
@@ -166,7 +157,6 @@ Table: Invariant reactions reported in the literature for the Mg–Pr system (78
 | 783 | bcc(Pr) -> MgPr + dhcp(Pr) | bcc(Pr): Pr 0.805; MgPr: Pr 0.508; dhcp(Pr): Pr 0.895 | experimental | [2] Guo 2005; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 2, p. 5, row 20; `ORC-LEXJE2Y2H3` |  |
 | 783 | bcc(Pr) -> MgPr + dhcp(Pr) | bcc(Pr): Pr 0.8065; MgPr: Pr 0.5226; dhcp(Pr): Pr 0.9135 | model | [2] Guo 2005 | Table 2, p. 5, row 19; `ORC-LGT6B43KGE` |  |
 | 782.65 | βPr = PrMg + αPr | PrMg: Mg 0.5, Pr 0.5 | model | [1] Wang 2015 | Table 3, p. 4, row 46; `ORC-PCX5D47WSY` |  |
-| 773.15 | βPr = PrMg + αPr | PrMg: Mg 0.5, Pr 0.5 | experimental | [1] Wang 2015; _cites Saccone 1993_ [doi](https://doi.org/10.1016/0966-9795%2893%2990010-s) | Table 3, p. 4, row 42; `ORC-ZBYV5GVHVC` |  |
 
 ## Formation enthalpies
 
@@ -176,11 +166,11 @@ Table: Enthalpies of formation, Mg–Pr system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| PrMg | [MgPr](https://data.orchid-project.org/compounds/MgPr.html) | -12.7 kJ/mol-atom | 298.15 | experimental | -10.891 (mp-aaaaacho) | -11.519 (oqmd-17640) | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 10; `ORC-42GLYI5YXY.01504e` |  |
-| PrMg3 | [Mg3Pr](https://data.orchid-project.org/compounds/Mg3Pr.html) | -11.5 kJ/mol-atom | 298.15 | experimental | -12.164 (mp-aaaaaaqm) | -12.509 (oqmd-17642) | [4] Hampl 2013; _cites ref. 1933Can_ | Table 6, p. 10, row 9; `ORC-5464M6CAS7.1eba46` |  |
-| RMg |  | -17.2 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1933Can_ | Table 6, p. 10, row 9; `ORC-5464M6CAS7.14e105` |  |
-| RMg |  | -12.7 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 10; `ORC-42GLYI5YXY.9bbd1b` |  |
-| RMg3 |  | -11.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1933Can_ | Table 6, p. 10, row 9; `ORC-5464M6CAS7.547889` |  |
+| PrMg | [MgPr](https://data.orchid-project.org/compounds/MgPr.html) | -12.7 kJ/mol-atom | 298.15 | experimental | -10.891 (mp-aaaaacho) | -11.519 (oqmd-17640) | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 10; `ORC-42GLYI5YXY.ce09bb` |  |
+| PrMg3 | [Mg3Pr](https://data.orchid-project.org/compounds/Mg3Pr.html) | -11.5 kJ/mol-atom | 298.15 | experimental | -12.164 (mp-aaaaaaqm) | -12.509 (oqmd-17642) | [4] Hampl 2013; _cites ref. 1933Can_ | Table 6, p. 10, row 9; `ORC-5464M6CAS7.e3e575` |  |
+| RMg |  | -17.2 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1933Can_ | Table 6, p. 10, row 9; `ORC-5464M6CAS7.bb0454` |  |
+| RMg |  | -12.7 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 10; `ORC-42GLYI5YXY.b8763c` |  |
+| RMg3 |  | -11.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1933Can_ | Table 6, p. 10, row 9; `ORC-5464M6CAS7.17921b` |  |
 
 ## Other properties
 
@@ -229,10 +219,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -242,42 +232,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

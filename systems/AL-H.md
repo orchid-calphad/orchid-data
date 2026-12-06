@@ -50,19 +50,19 @@ Table: Mixing / partial, Al–H system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Partial enthalpy; _printed: ΔH_ | 63.18 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Eichenauer 1968_ | Table 1, p. 2, row 5; `ORC-5TYL7FUONG` |  |
-| Partial enthalpy; _printed: ΔH_ | 96.49 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Hashimoto 1983_ | Table 1, p. 2, row 7; `ORC-CUQQ6O3PRW` |  |
-| Partial enthalpy; _printed: ΔH_ | 58.24 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Eichenauer 1961_ | Table 1, p. 2, row 3; `ORC-ISP3UMEKHY.956d22` |  |
-| Partial enthalpy; _printed: ΔH_ | 39.82 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Ransley 1948_ | Table 1, p. 2, row 1; `ORC-O4XWALGAVE.8b77a5` |  |
-| Partial enthalpy; _printed: ΔH_ | 63.94 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Ichimura 1979_ | Table 1, p. 2, row 6; `ORC-UPENTKSIIJ` |  |
-| Partial enthalpy; _printed: ΔH_ | 51.94 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Grigorenko 1967_ | Table 1, p. 2, row 4; `ORC-ASECFJVLJC` |  |
-| Partial enthalpy; _printed: ΔH_ | 51.69 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Talbot 1988_ | Table 1, p. 2, row 9; `ORC-HMPCTP2OKG` |  |
-| Partial enthalpy; _printed: ΔH_ | 59.08 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Eichenauer 1961_ | Table 1, p. 2, row 3; `ORC-ISP3UMEKHY.6e77f4` |  |
-| Partial enthalpy; _printed: ΔH_ | 52.84 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Ransley 1948_ | Table 1, p. 2, row 1; `ORC-O4XWALGAVE.1a2f7b` |  |
-| Partial enthalpy; _printed: ΔH_ | 45.8 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Imabayashi 1995_ | Table 1, p. 2, row 11; `ORC-Q3LA22WQC7` |  |
-| Partial enthalpy; _printed: ΔH_ | 48.82 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Opie 1950_ | Table 1, p. 2, row 2; `ORC-T7JB6PJW7S` |  |
-| Partial enthalpy; _printed: ΔH_ | 57.05 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Liu 1995_ | Table 1, p. 2, row 10; `ORC-U3LZ34S7X4` |  |
-| Partial enthalpy; _printed: ΔH_ | 56.86 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Feichtinger 1987_ | Table 1, p. 2, row 8; `ORC-ZPS42HHDWQ` |  |
+| Partial enthalpy; _printed: ΔH_ | 63.18 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Eichenauer 1968_ | Table 1, p. 2, row 5; `ORC-5TYL7FUONG.9bfe91` |  |
+| Partial enthalpy; _printed: ΔH_ | 96.49 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Hashimoto 1983_ | Table 1, p. 2, row 7; `ORC-CUQQ6O3PRW.0196f1` |  |
+| Partial enthalpy; _printed: ΔH_ | 58.24 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Eichenauer 1961_ | Table 1, p. 2, row 3; `ORC-ISP3UMEKHY.bc71a6` |  |
+| Partial enthalpy; _printed: ΔH_ | 39.82 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Ransley 1948_ | Table 1, p. 2, row 1; `ORC-O4XWALGAVE.89f255` |  |
+| Partial enthalpy; _printed: ΔH_ | 63.94 kJ/mol (basis unstated) |  | fcc Al; _alloy: H 0_ | experimental | [1] Qiu 2004; _cites Ichimura 1979_ | Table 1, p. 2, row 6; `ORC-UPENTKSIIJ.044674` |  |
+| Partial enthalpy; _printed: ΔH_ | 51.94 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Grigorenko 1967_ | Table 1, p. 2, row 4; `ORC-ASECFJVLJC.abb054` |  |
+| Partial enthalpy; _printed: ΔH_ | 51.69 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Talbot 1988_ | Table 1, p. 2, row 9; `ORC-HMPCTP2OKG.93be54` |  |
+| Partial enthalpy; _printed: ΔH_ | 59.08 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Eichenauer 1961_ | Table 1, p. 2, row 3; `ORC-ISP3UMEKHY.c9ffbb` |  |
+| Partial enthalpy; _printed: ΔH_ | 52.84 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Ransley 1948_ | Table 1, p. 2, row 1; `ORC-O4XWALGAVE.d6d8d9` |  |
+| Partial enthalpy; _printed: ΔH_ | 45.8 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Imabayashi 1995_ | Table 1, p. 2, row 11; `ORC-Q3LA22WQC7.862f04` |  |
+| Partial enthalpy; _printed: ΔH_ | 48.82 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Opie 1950_ | Table 1, p. 2, row 2; `ORC-T7JB6PJW7S.e303ab` |  |
+| Partial enthalpy; _printed: ΔH_ | 57.05 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Liu 1995_ | Table 1, p. 2, row 10; `ORC-U3LZ34S7X4.c926ad` |  |
+| Partial enthalpy; _printed: ΔH_ | 56.86 kJ/mol (basis unstated) |  | liquid | experimental | [1] Qiu 2004; _cites Feichtinger 1987_ | Table 1, p. 2, row 8; `ORC-ZPS42HHDWQ.529a48` |  |
 | Partial enthalpy; _printed: ⌬H_ | 57.505 kJ/mol-atom | 933.15 |  | model | [1] Qiu 2004 | p. 6; `ORC-BWXF2YJUCC` | “It is seen that the calculated ⌬H for liquid has a value of 57.505 kJ/mol atom at 660 °C and decreases slightly with increasing temperature.” |
 
 ## Sources
@@ -73,10 +73,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -86,42 +86,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

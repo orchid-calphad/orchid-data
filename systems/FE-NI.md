@@ -74,16 +74,30 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | FeNi-03Dup-mod.tdb | 448.18 | BCC_A2 (x(Ni) 0.0074) + FCC_4SL (x(Ni) 0.64988) + B2_BCC (x(Ni) 1) |
 | FeNi-03Dup-mod.tdb | 448.18 | BCC_A2 (x(Ni) 0.0074) + FCC_4SL (x(Ni) 0.64988) + B2_BCC (x(Ni) 1) |
 | FeNi-10Cac.tdb | 1786.78 | B2_BCC (x(Ni) 0.05185) + FCC_4SL (x(Ni) 0.0571) + LIQUID (x(Ni) 0.06419) |
+| FeNi-10Cac.tdb | 1786.78 | B2_BCC (x(Ni) 0.05185) + FCC_A1 (x(Ni) 0.0571) + LIQUID (x(Ni) 0.06419) |
+| FeNi-10Cac.tdb | 1184.81 | BCC_4SL (x(Ni) 0) + FCC_A1 (x(Ni) 0) + FCC_4SL (x(Ni) 0) |
+| FeNi-10Cac.tdb | 1184.81 | BCC_A2 (x(Ni) 0) + FCC_4SL (x(Ni) 0) + FCC_A1 (x(Ni) 0) |
 | FeNi-10Cac.tdb | 701.22 | B2_BCC (x(Ni) 0.06396) + FCC_4SL#2 (x(Ni) 0.44397) + FCC_4SL (x(Ni) 0.47441) |
-| FeNi-10Cac.tdb | 568.81 | BCC_A2 (x(Ni) 0.0486) + FCC_4SL (x(Ni) 0.5373) + FCC_4SL#2 (x(Ni) 0.55838) |
-| FeNi-10Cac.tdb | 568.81 | BCC_4SL (x(Ni) 0.0486) + FCC_4SL (x(Ni) 0.5373) + FCC_4SL#2 (x(Ni) 0.55838) |
-| FeNi-10Cac.tdb | 568.81 | BCC_4SL (x(Ni) 0.0486) + FCC_4SL (x(Ni) 0.5373) + FCC_4SL#2 (x(Ni) 0.55838) |
-| FeNi-10Cac.tdb | 568.81 | B2_BCC (x(Ni) 0.0486) + FCC_4SL#2 (x(Ni) 0.5373) + FCC_4SL (x(Ni) 0.55838) |
+| FeNi-10Cac.tdb | 625.74 | BCC_A2 (x(Ni) 0.05566) + FCC_A1 (x(Ni) 0.52415) + FCC_4SL (x(Ni) 0.55426) |
+| FeNi-10Cac.tdb | 625.74 | B2_BCC (x(Ni) 0.05566) + FCC_A1 (x(Ni) 0.52415) + FCC_4SL (x(Ni) 0.55426) |
+| FeNi-10Cac.tdb | 625.74 | BCC_4SL (x(Ni) 0.05566) + FCC_A1 (x(Ni) 0.52415) + FCC_4SL (x(Ni) 0.55426) |
+| FeNi-10Cac.tdb | 625.74 | BCC_4SL (x(Ni) 0.05566) + FCC_A1 (x(Ni) 0.52415) + FCC_4SL (x(Ni) 0.55426) |
+| FeNi-10Cac.tdb | 625.74 | B2_BCC (x(Ni) 0.05566) + FCC_4SL#2 (x(Ni) 0.52415) + FCC_4SL (x(Ni) 0.55426) |
+| FeNi-10Cac.tdb | 625.74 | BCC_4SL (x(Ni) 0.05566) + FCC_A1 (x(Ni) 0.52415) + FCC_4SL (x(Ni) 0.55426) |
+| FeNi-10Cac.tdb | 625.74 | BCC_A2 (x(Ni) 0.05566) + FCC_4SL (x(Ni) 0.52415) + FCC_4SL#2 (x(Ni) 0.55426) |
 | FeNi-11Xio.tdb | 1809.86 | BCC_A2 (x(Ni) 0.00231) + LIQUID (x(Ni) 0.00288) + FCC_A1 (x(Ni) 0.00763) |
 | FeNi-19Ohn.tdb | 1789.66 | BCC_A2 (x(Ni) 0.03708) + FCC_4SL (x(Ni) 0.04252) + LIQUID (x(Ni) 0.04865) |
 | FeNi-19Ohn.tdb | 1789.66 | BCC_A2 (x(Ni) 0.03708) + FCC_A1 (x(Ni) 0.04252) + LIQUID (x(Ni) 0.04865) |
 | FeNi-19Ohn.tdb | 1667.47 | BCC_A2 (x(Ni) 0) + FCC_4SL (x(Ni) 0) + FCC_A1 (x(Ni) 0) |
-| FeNi-19Ohn.tdb | 319.5 | BCC_A2 (x(Ni) 0.04198) + FCC_4SL#2 (x(Ni) 0.52518) + FCC_4SL (x(Ni) 0.55491) |
+| FeNi-19Ohn.tdb | 1184.81 | BCC_A2 (x(Ni) 0) + FCC_4SL (x(Ni) 0) + FCC_A1 (x(Ni) 0) |
+| FeNi-19Ohn.tdb | 694.98 | BCC_A2 (x(Ni) 0.09124) + FCC_A1 (x(Ni) 0.42522) + FCC_A1#2 (x(Ni) 0.45177) |
+| FeNi-19Ohn.tdb | 601.49 | BCC_A2 (x(Ni) 0.0815) + FCC_A1 (x(Ni) 0.49955) + FCC_4SL (x(Ni) 0.53078) |
+| FeNi-19Ohn.tdb | 601.49 | BCC_A2 (x(Ni) 0.0815) + FCC_A1 (x(Ni) 0.49955) + FCC_4SL (x(Ni) 0.53078) |
+| FeNi-19Ohn.tdb | 601.49 | BCC_A2 (x(Ni) 0.0815) + FCC_4SL (x(Ni) 0.49955) + FCC_4SL#2 (x(Ni) 0.53078) |
+| FeNi-19Ohn.tdb | 601.49 | BCC_A2 (x(Ni) 0.0815) + FCC_A1 (x(Ni) 0.49955) + FCC_4SL (x(Ni) 0.53078) |
+| FeNi-19Ohn.tdb | 601.49 | BCC_A2 (x(Ni) 0.0815) + FCC_4SL (x(Ni) 0.49955) + FCC_4SL#2 (x(Ni) 0.53078) |
+| FeNi-19Ohn.tdb | 554.99 | BCC_A2 (x(Ni) 0.07287) + FCC_4SL (x(Ni) 0.53573) + FCC_4SL#2 (x(Ni) 0.54358) |
+| FeNi-19Ohn.tdb | 554.99 | BCC_A2 (x(Ni) 0.07287) + FCC_4SL (x(Ni) 0.53573) + FCC_4SL#2 (x(Ni) 0.54358) |
 | FeNi-23Jac.tdb | 1814.99 | LIQUID (x(Ni) 0.03105) + BCC_A2 (x(Ni) 0.03223) + FCC_A1 (x(Ni) 0.03786) |
 | FeNi-23Jac.tdb | 700.65 | BCC_A2 (x(Ni) 0.07252) + FCC_A1#2 (x(Ni) 0.42989) + FCC_A1 (x(Ni) 0.44958) |
 | FeNi-23Wit.tdb | 1786.79 | BCC_A2 (x(Ni) 0.05184) + FCC_A1 (x(Ni) 0.05709) + LIQUID (x(Ni) 0.06418) |
@@ -123,15 +137,15 @@ Table: Enthalpies of formation, Fe–Ni system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe2Ni C11f |  | -0.6 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 6; `ORC-R3VD3ZHXVK` |  |
-| Fe3Ni D03 |  | 4.3 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 5; `ORC-3Q6NMA327L` |  |
-| Fe3Ni L12 |  | 5.2 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 4; `ORC-IDNJTWI7MU` |  |
-| FeNi B2 |  | 8.9 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 8; `ORC-ZR7LF4EWDG` |  |
-| FeNi B32 |  | 2.9 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 9; `ORC-EHDGWAGB6C` |  |
-| FeNi L10 |  | -5.5 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 7; `ORC-RLTG4RPETH` |  |
-| FeNi2 C11f |  | -4.6 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 10; `ORC-KJ5MG5SCG3` |  |
-| FeNi3 D03 |  | 2.8 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 12; `ORC-Y5A4YUKO2Y` |  |
-| FeNi3 L12 |  | -7.7 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 11; `ORC-DETVRTFPJ6` |  |
+| Fe2Ni C11f |  | -0.6 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 6; `ORC-R3VD3ZHXVK.a30d04` |  |
+| Fe3Ni D03 |  | 4.3 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 5; `ORC-3Q6NMA327L.9df922` |  |
+| Fe3Ni L12 |  | 5.2 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 4; `ORC-IDNJTWI7MU.db6010` |  |
+| FeNi B2 |  | 8.9 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 8; `ORC-ZR7LF4EWDG.7c735e` |  |
+| FeNi B32 |  | 2.9 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 9; `ORC-EHDGWAGB6C.a3041f` |  |
+| FeNi L10 |  | -5.5 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 7; `ORC-RLTG4RPETH.165abc` |  |
+| FeNi2 C11f |  | -4.6 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 10; `ORC-KJ5MG5SCG3.4ba98d` |  |
+| FeNi3 D03 |  | 2.8 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 12; `ORC-Y5A4YUKO2Y.e87caf` |  |
+| FeNi3 L12 |  | -7.7 kJ/mol-atom | 0 | DFT |  |  | [1] Cacciamani 2010 | Table 3, p. 7, row 11; `ORC-DETVRTFPJ6.24c38d` |  |
 
 ## Other properties
 
@@ -160,7 +174,7 @@ Table: Mixing / partial, Fe–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -6.517 kJ/mol-atom |  | fcc; _alloy: Fe 0.5, Ni 0.5_ | DFT | [3] Bracq 2021 | Table 1, p. 4, row 9; `ORC-3AW5Y6MGSQ.4dfdfd` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -6.517 kJ/mol-atom |  | fcc; _alloy: Fe 0.5, Ni 0.5_ | DFT | [3] Bracq 2021 | Table 1, p. 4, row 9; `ORC-3AW5Y6MGSQ.8b31b6` |  |
 
 ### Crystal structure (30)
 
@@ -189,15 +203,15 @@ Table: Crystal structure, Fe–Ni system
 | Lattice a | 3.524 Å | 298.15 | γ-(Fe,Ni); _alloy: Ni 0.5_ | model | [1] Cacciamani 2010; _cites Kuznetsov 2003_ | Table 1, p. 4, row 1; `ORC-UPKWABTBSE.72ea00` |  |
 | Lattice a | 3.575 Å | 298.15 | γ-(Fe,Ni); _alloy: Ni 0.5_ | model | [1] Cacciamani 2010; _cites Kuznetsov 2003_ | Table 1, p. 4, row 1; `ORC-UPKWABTBSE.eb608f` |  |
 | Lattice a | 3.5523 Å | 790.15 (\<) | FeNi3 | model | [5] Keyzer 2009 | Table 1, p. 3, row 4; `ORC-PHYN2WVVT6` |  |
-| lattice unspecified axis; _printed: a0_ | 3.504 Å | 0 | Fe2Ni C11f; _alloy: Fe 0.667, Ni 0.333_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 6; `ORC-Q2KNNO6P4L` |  |
-| lattice unspecified axis; _printed: a0_ | 5.705 Å | 0 | Fe3Ni D03; _alloy: Fe 0.75, Ni 0.25_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 5; `ORC-2MDFDY3CDH` |  |
-| lattice unspecified axis; _printed: a0_ | 3.56 Å | 0 | Fe3Ni L12; _alloy: Fe 1, Ni 0_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 4; `ORC-DIV3352BXK` |  |
-| lattice unspecified axis; _printed: a0_ | 2.844 Å | 0 | FeNi B2; _alloy: Fe 0.5, Ni 0.5_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 8; `ORC-VAW3RNLAT6` |  |
-| lattice unspecified axis; _printed: a0_ | 5.668 Å | 0 | FeNi B32; _alloy: Fe 0.5, Ni 0.5_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 9; `ORC-Z2G42IUFZB` |  |
-| lattice unspecified axis; _printed: a0_ | 3.547 Å | 0 | FeNi L10; _alloy: Fe 0.5, Ni 0.5_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 7; `ORC-WR7LI4HSJS` |  |
-| lattice unspecified axis; _printed: a0_ | 3.55 Å | 0 | FeNi2 C11f; _alloy: Fe 0.333, Ni 0.667_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 10; `ORC-MIFUE3ZVUF` |  |
-| lattice unspecified axis; _printed: a0_ | 5.6 Å | 0 | FeNi3 D03; _alloy: Fe 0.25, Ni 0.75_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 12; `ORC-DFZEWATM5J` |  |
-| lattice unspecified axis; _printed: a0_ | 3.5 Å | 0 | FeNi3 L12; _alloy: Fe 0.25, Ni 0.75_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 11; `ORC-B2PYHAMZ5Z` |  |
+| lattice unspecified axis; _printed: a0_ | 3.504 Å | 0 | Fe2Ni C11f; _alloy: Fe 0.667, Ni 0.333_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 6; `ORC-Q2KNNO6P4L.199fa3` |  |
+| lattice unspecified axis; _printed: a0_ | 5.705 Å | 0 | Fe3Ni D03; _alloy: Fe 0.75, Ni 0.25_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 5; `ORC-2MDFDY3CDH.80bddb` |  |
+| lattice unspecified axis; _printed: a0_ | 3.56 Å | 0 | Fe3Ni L12; _alloy: Fe 1, Ni 0_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 4; `ORC-DIV3352BXK.dc4c13` |  |
+| lattice unspecified axis; _printed: a0_ | 2.844 Å | 0 | FeNi B2; _alloy: Fe 0.5, Ni 0.5_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 8; `ORC-VAW3RNLAT6.15d3b4` |  |
+| lattice unspecified axis; _printed: a0_ | 5.668 Å | 0 | FeNi B32; _alloy: Fe 0.5, Ni 0.5_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 9; `ORC-Z2G42IUFZB.7730bf` |  |
+| lattice unspecified axis; _printed: a0_ | 3.547 Å | 0 | FeNi L10; _alloy: Fe 0.5, Ni 0.5_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 7; `ORC-WR7LI4HSJS.d51275` |  |
+| lattice unspecified axis; _printed: a0_ | 3.55 Å | 0 | FeNi2 C11f; _alloy: Fe 0.333, Ni 0.667_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 10; `ORC-MIFUE3ZVUF.dfeab3` |  |
+| lattice unspecified axis; _printed: a0_ | 5.6 Å | 0 | FeNi3 D03; _alloy: Fe 0.25, Ni 0.75_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 12; `ORC-DFZEWATM5J.b3f1c9` |  |
+| lattice unspecified axis; _printed: a0_ | 3.5 Å | 0 | FeNi3 L12; _alloy: Fe 0.25, Ni 0.75_ | DFT | [1] Cacciamani 2010 | Table 3, p. 7, row 11; `ORC-B2PYHAMZ5Z.c2e488` |  |
 
 ## Sources
 
@@ -211,10 +225,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -224,42 +238,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

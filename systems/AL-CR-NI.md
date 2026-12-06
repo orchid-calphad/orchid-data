@@ -43,15 +43,15 @@ Table: Enthalpies of formation, Al–Cr–Ni system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| γ' |  | -36.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 1; `ORC-F2EFBMHPVX.9f141e` |  |
-| γ' |  | -34.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 5; `ORC-26FQMKOPPW.c16168` |  |
-| γ' |  | -32.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 9; `ORC-CELWG3WBAM.3ce1ff` |  |
-| γ' + γ |  | -36.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 2; `ORC-ZGXB3J2NFA.ae40d0` |  |
-| γ' + γ |  | -35 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 6; `ORC-4G2W7G3T4U.d5f2ee` |  |
-| γ' + γ |  | -32.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 10; `ORC-XKDTU6TUQM.cc29af` |  |
-| γ' + γ + α |  | -36.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 3; `ORC-GTPCYHFBYT.ee2d87` |  |
-| γ' + γ + α |  | -35.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 7; `ORC-IKQ4CM6YNS.886d19` |  |
-| γ' + γ + α |  | -34 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 11; `ORC-NJ3EK2GTRP.df8252` |  |
+| γ' |  | -36.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 1; `ORC-F2EFBMHPVX.3d2d25` |  |
+| γ' |  | -34.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 5; `ORC-26FQMKOPPW.1819d3` |  |
+| γ' |  | -32.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 9; `ORC-CELWG3WBAM.b3b667` |  |
+| γ' + γ |  | -36.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 2; `ORC-ZGXB3J2NFA.7da31b` |  |
+| γ' + γ |  | -35 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 6; `ORC-4G2W7G3T4U.7eb5c7` |  |
+| γ' + γ |  | -32.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 10; `ORC-XKDTU6TUQM.a7d19b` |  |
+| γ' + γ + α |  | -36.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 3; `ORC-GTPCYHFBYT.d8dc86` |  |
+| γ' + γ + α |  | -35.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 7; `ORC-IKQ4CM6YNS.2304d0` |  |
+| γ' + γ + α |  | -34 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dupin 2001 | Table 4, p. 17, row 11; `ORC-NJ3EK2GTRP.ca4b8d` |  |
 
 ## Other properties
 
@@ -61,18 +61,18 @@ Table: Activity / EMF / Gibbs energy, Al–Cr–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: ΔG^φ_ | -9.2 kJ | 1423 | α | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 12; `ORC-6MO2U67NH2` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -2.9 kJ | 1423 | α | model | [1] Dupin 2001 | Table 3, p. 17, row 11; `ORC-KLRPPTDMXG` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -34.7 kJ | 1423 | β | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 6; `ORC-6JDMUTKQ5E` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -38.3 kJ | 1423 | β | model | [1] Dupin 2001 | Table 3, p. 17, row 9; `ORC-DKPE2JPCY3` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -37.8 kJ | 1423 | β | model | [1] Dupin 2001 | Table 3, p. 17, row 5; `ORC-DLAARA3TX6` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -37.9 kJ | 1423 | β | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 10; `ORC-VXEMNHFSVC` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -20.7 kJ | 1423 | γ | model | [1] Dupin 2001 | Table 3, p. 17, row 7; `ORC-2WCYVJFQWZ` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -25.3 kJ | 1423 | γ | model | [1] Dupin 2001 | Table 3, p. 17, row 1; `ORC-BY56XTJWWA` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -24.9 kJ | 1423 | γ | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 2; `ORC-GLPAC3TG3F` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -23.6 kJ | 1423 | γ | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 8; `ORC-PWPILIANWO` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -30.3 kJ | 1423 | γ' | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 4; `ORC-62QEBJE37C` |  |
-| Gibbs energy; _printed: ΔG^φ_ | -31.1 kJ | 1423 | γ' | model | [1] Dupin 2001 | Table 3, p. 17, row 3; `ORC-SACEICABJO` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -9.2 kJ | 1423 | α | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 12; `ORC-6MO2U67NH2.b55bcd` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -2.9 kJ | 1423 | α | model | [1] Dupin 2001 | Table 3, p. 17, row 11; `ORC-KLRPPTDMXG.9c3c08` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -34.7 kJ | 1423 | β | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 6; `ORC-6JDMUTKQ5E.c4f4c9` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -38.3 kJ | 1423 | β | model | [1] Dupin 2001 | Table 3, p. 17, row 9; `ORC-DKPE2JPCY3.022f94` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -37.8 kJ | 1423 | β | model | [1] Dupin 2001 | Table 3, p. 17, row 5; `ORC-DLAARA3TX6.cfe62a` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -37.9 kJ | 1423 | β | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 10; `ORC-VXEMNHFSVC.3192d9` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -20.7 kJ | 1423 | γ | model | [1] Dupin 2001 | Table 3, p. 17, row 7; `ORC-2WCYVJFQWZ.443189` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -25.3 kJ | 1423 | γ | model | [1] Dupin 2001 | Table 3, p. 17, row 1; `ORC-BY56XTJWWA.deffa8` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -24.9 kJ | 1423 | γ | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 2; `ORC-GLPAC3TG3F.bd6c77` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -23.6 kJ | 1423 | γ | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 8; `ORC-PWPILIANWO.5b932a` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -30.3 kJ | 1423 | γ' | experimental | [1] Dupin 2001; _cites ref. 85Ofo_ | Table 3, p. 17, row 4; `ORC-62QEBJE37C.49224d` |  |
+| Gibbs energy; _printed: ΔG^φ_ | -31.1 kJ | 1423 | γ' | model | [1] Dupin 2001 | Table 3, p. 17, row 3; `ORC-SACEICABJO.186258` |  |
 
 ## Sources
 
@@ -82,8 +82,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -93,22 +93,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

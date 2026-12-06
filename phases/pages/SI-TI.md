@@ -38,42 +38,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:DIAMOND_A4, tdb:SiTi-16Li.tdb:DIAMOND_A4, tdb:SiTi-89V
 
 ### TDB models of DIAMOND_A4 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): DIAMOND_A4, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): DIAMOND_A4, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): DIAMOND_A4, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): DIAMOND_A4, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 48: PHASE DIAMOND_A4 % 1 1 !
 49: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): DIAMOND_A4, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): DIAMOND_A4, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 46: PHASE DIAMOND_A4 % 1 1 !
 47: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): DIAMOND_A4, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): DIAMOND_A4, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 44: PHASE DIAMOND_A4 % 1 1 !
 45: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): DIAMOND_A4, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): DIAMOND_A4, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 42: PHASE DIAMOND_A4 % 1 1 !
 43: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): DIAMOND_A4, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): DIAMOND_A4, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 40: PHASE DIAMOND_A4 % 1 1 !
@@ -105,42 +105,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:BCC_A2, tdb:SiTi-16Li.tdb:BCC_A2, tdb:SiTi-89Vah.tdb:B
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): BCC_A2, type code %B, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): BCC_A2, type code %B, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : SI TI% : VA : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): BCC_A2, type code %B, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): BCC_A2, type code %B, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : SI TI% : VA : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): BCC_A2, type code %B, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): BCC_A2, type code %B, sha256 `340b3dde954d928f…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : SI TI% : VA : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): BCC_A2, type code %B, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): BCC_A2, type code %B, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : SI TI% : VA : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): BCC_A2, type code %B, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): BCC_A2, type code %B, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : SI TI% : VA : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): BCC_A2, type code %B, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): BCC_A2, type code %B, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
@@ -172,42 +172,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:FCC_A1, tdb:SiTi-16Li.tdb:FCC_A1, tdb:SiTi-89Vah.tdb:F
 
 ### TDB models of FCC_A1 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): FCC_A1, type code %A, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): FCC_A1, type code %A, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : SI TI : VA : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): FCC_A1, type code %A, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): FCC_A1, type code %A, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : SI TI : VA : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): FCC_A1, type code %A, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): FCC_A1, type code %A, sha256 `340b3dde954d928f…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : SI TI : VA : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): FCC_A1, type code %A, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): FCC_A1, type code %A, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : SI TI : VA : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): FCC_A1, type code %A, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): FCC_A1, type code %A, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : SI TI : VA : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): FCC_A1, type code %A, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): FCC_A1, type code %A, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
@@ -239,42 +239,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:HCP_A3, tdb:SiTi-16Li.tdb:HCP_A3, tdb:SiTi-89Vah.tdb:H
 
 ### TDB models of HCP_A3 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): HCP_A3, type code %A, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): HCP_A3, type code %A, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : SI TI% : VA : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): HCP_A3, type code %A, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): HCP_A3, type code %A, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : SI TI% : VA : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): HCP_A3, type code %A, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): HCP_A3, type code %A, sha256 `340b3dde954d928f…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : SI TI% : VA : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): HCP_A3, type code %A, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): HCP_A3, type code %A, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : SI TI% : VA : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): HCP_A3, type code %A, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): HCP_A3, type code %A, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : SI TI% : VA : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): HCP_A3, type code %A, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): HCP_A3, type code %A, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
@@ -307,42 +307,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:LIQUID, tdb:SiTi-16Li.tdb:LIQUID, tdb:SiTi-89Vah.tdb:L
 
 ### TDB models of LIQUID (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): LIQUID, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): LIQUID, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : SI TI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): LIQUID, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): LIQUID, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : SI TI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): LIQUID, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): LIQUID, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : SI TI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): LIQUID, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): LIQUID, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : SI TI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): LIQUID, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): LIQUID, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : SI TI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): LIQUID, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): LIQUID, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
@@ -383,42 +383,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:SI2TI_C54, tdb:SiTi-16Li.tdb:SI2TI_C54, tdb:SiTi-89Vah
 
 ### TDB models of SI2TI_C54 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): SI2TI_C54, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): SI2TI_C54, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 47: PHASE SI2TI_C54 % 2 2 1 !
 48: CONST SI2TI_C54 : SI : TI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): SI2TI_C54, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): SI2TI_C54, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 53: PHASE SI2TI_C54 % 2 2 1 !
 54: CONST SI2TI_C54 : SI : TI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): SI2TI_C54, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): SI2TI_C54, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 51: PHASE SI2TI_C54 % 2 2 1 !
 52: CONST SI2TI_C54 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): SI2TI_C54, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): SI2TI_C54, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 49: PHASE SI2TI_C54 % 2 2 1 !
 50: CONST SI2TI_C54 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): SI2TI_C54, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): SI2TI_C54, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 47: PHASE SI2TI_C54 % 2 2 1 !
 48: CONST SI2TI_C54 : SI : TI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): SI2TI_C54, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): SI2TI_C54, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 45: PHASE SI2TI_C54 % 2 2 1 !
@@ -453,42 +453,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:SI3TI5_D88, tdb:SiTi-16Li.tdb:SI3TI5_D88, tdb:SiTi-89V
 
 ### TDB models of SI3TI5_D88 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): SI3TI5_D88, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): SI3TI5_D88, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 62: PHASE SI3TI5_D88 %  3 2 3 3 !
 63: CONST SI3TI5_D88 : SI TI : SI TI : TI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): SI3TI5_D88, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): SI3TI5_D88, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 68: PHASE SI3TI5_D88 %  2 3 5 !
 69: CONST SI3TI5_D88 : SI : TI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): SI3TI5_D88, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): SI3TI5_D88, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 66: PHASE SI3TI5_D88 %  2 3 5 !
 67: CONST SI3TI5_D88 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): SI3TI5_D88, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): SI3TI5_D88, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 64: PHASE SI3TI5_D88 %  3 2 3 3 !
 65: CONST SI3TI5_D88 : SI TI : SI TI : TI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): SI3TI5_D88, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): SI3TI5_D88, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 62: PHASE SI3TI5_D88 %  2 3 5 !
 63: CONST SI3TI5_D88 : SI : TI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): SI3TI5_D88, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): SI3TI5_D88, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 60: PHASE SI3TI5_D88 %  3 2 3 3 !
@@ -524,42 +524,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:SI4TI5, tdb:SiTi-16Li.tdb:SI4TI5, tdb:SiTi-89Vah.tdb:S
 
 ### TDB models of SI4TI5 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): SI4TI5, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): SI4TI5, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 57: PHASE SI4TI5 %  2 4 5 !
 58: CONST SI4TI5 : SI : TI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): SI4TI5, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): SI4TI5, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 63: PHASE SI4TI5 %  2 4 5 !
 64: CONST SI4TI5 : SI : TI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): SI4TI5, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): SI4TI5, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 61: PHASE SI4TI5 %  2 4 5 !
 62: CONST SI4TI5 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): SI4TI5, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): SI4TI5, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 59: PHASE SI4TI5 %  2 4 5 !
 60: CONST SI4TI5 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): SI4TI5, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): SI4TI5, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 57: PHASE SI4TI5 %  2 4 5 !
 58: CONST SI4TI5 : SI : TI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): SI4TI5, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): SI4TI5, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 55: PHASE SI4TI5 %  2 4 5 !
@@ -595,42 +595,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:SITI_B27, tdb:SiTi-16Li.tdb:SITI_B27, tdb:SiTi-89Vah.t
 
 ### TDB models of SITI_B27 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): SITI_B27, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): SITI_B27, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 52: PHASE SITI_B27 %  2 1 1 !
 53: CONST SITI_B27 : SI : TI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): SITI_B27, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): SITI_B27, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 58: PHASE SITI_B27 %  2 1 1 !
 59: CONST SITI_B27 : SI : TI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): SITI_B27, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): SITI_B27, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 56: PHASE SITI_B27 %  2 1 1 !
 57: CONST SITI_B27 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): SITI_B27, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): SITI_B27, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 54: PHASE SITI_B27 %  2 1 1 !
 55: CONST SITI_B27 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): SITI_B27, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): SITI_B27, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 52: PHASE SITI_B27 %  2 1 1 !
 53: CONST SITI_B27 : SI : TI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): SITI_B27, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): SITI_B27, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 50: PHASE SITI_B27 %  2 1 1 !
@@ -666,42 +666,42 @@ _tdb: _tdb:SiTi-04Tok.tdb:SITI3, tdb:SiTi-16Li.tdb:SITI3, tdb:SiTi-89Vah.tdb:SIT
 
 ### TDB models of SITI3 (6): PHASE and CONSTITUENT statements as written
 
-[SiTi-04Tok.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-04Tok.tdb): SITI3, type code %, sha256 `914a8080a08e0d08…`
+[SiTi-04Tok.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-04Tok.tdb): SITI3, type code %, sha256 `914a8080a08e0d08…`
 
 ~~~~text
 67: PHASE SITI3 %  2 1 3 !
 68: CONST SITI3 : SI : TI : !
 ~~~~
 
-[SiTi-16Li.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-16Li.tdb): SITI3, type code %, sha256 `249f99828de0d9f7…`
+[SiTi-16Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-16Li.tdb): SITI3, type code %, sha256 `249f99828de0d9f7…`
 
 ~~~~text
 73: PHASE SITI3 %  2 1 3 !
 74: CONST SITI3 : SI : TI : !
 ~~~~
 
-[SiTi-89Vah.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-89Vah.tdb): SITI3, type code %, sha256 `340b3dde954d928f…`
+[SiTi-89Vah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-89Vah.tdb): SITI3, type code %, sha256 `340b3dde954d928f…`
 
 ~~~~text
 71: PHASE SITI3 %  2 1 3 !
 72: CONST SITI3 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-LB.tdb): SITI3, type code %, sha256 `04320d8e6f0d87cc…`
+[SiTi-96Sei-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-LB.tdb): SITI3, type code %, sha256 `04320d8e6f0d87cc…`
 
 ~~~~text
 69: PHASE SITI3 %  2 1 3 !
 70: CONST SITI3 : SI : TI : !
 ~~~~
 
-[SiTi-96Sei-alt.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-96Sei-alt.tdb): SITI3, type code %, sha256 `173d79550eb4e8d4…`
+[SiTi-96Sei-alt.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-96Sei-alt.tdb): SITI3, type code %, sha256 `173d79550eb4e8d4…`
 
 ~~~~text
 67: PHASE SITI3 %  2 1 3 !
 68: CONST SITI3 : SI : TI : !
 ~~~~
 
-[SiTi-98Sei.tdb](https://orchid-project.org/data/databases/sgte-binary/SiTi-98Sei.tdb): SITI3, type code %, sha256 `da63bd3cc5dd4072…`
+[SiTi-98Sei.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiTi-98Sei.tdb): SITI3, type code %, sha256 `da63bd3cc5dd4072…`
 
 ~~~~text
 65: PHASE SITI3 %  2 1 3 !
@@ -721,8 +721,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -732,22 +732,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -43,14 +43,14 @@ Table: Enthalpies of formation, Co–Ni system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B2 |  | 5.66 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 10; `ORC-74DQWYXZZF.fef30f` |  |
-| B2-β |  | 5.66 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 6, p. 40, row 14; `ORC-R4JVCNQOUL.88a673` |  |
-| L12-γ’ |  | -0.94 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 13; `ORC-LOZBGVYVAU.895373` |  |
-| L12-γ’ |  | 0.9 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 15; `ORC-UDK532NRBY.7eb3d3` |  |
-| γ' |  | -0.94 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 13; `ORC-LOZBGVYVAU.2e0361` |  |
-| γ' |  | 0.9 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 15; `ORC-UDK532NRBY.adad6e` |  |
-| γ'-L12 |  | 0.39 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 29; `ORC-3KCYVZHOUW.3336d4` |  |
-| γ'-L12 |  | 1.321 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 30; `ORC-NPNIYN4TG5.1c973a` |  |
+| B2 |  | 5.66 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 10; `ORC-74DQWYXZZF.0f2230` |  |
+| B2-β |  | 5.66 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 6, p. 40, row 14; `ORC-R4JVCNQOUL.4fa3a0` |  |
+| L12-γ’ |  | -0.94 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 13; `ORC-LOZBGVYVAU.20e357` |  |
+| L12-γ’ |  | 0.9 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 15; `ORC-UDK532NRBY.31e59d` |  |
+| γ' |  | -0.94 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 13; `ORC-LOZBGVYVAU.ba2f9e` |  |
+| γ' |  | 0.9 kJ/mol-atom | 0 | DFT |  |  | [1] Liu 2016 | Table 7, p. 41, row 15; `ORC-UDK532NRBY.588e9c` |  |
+| γ'-L12 |  | 0.39 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 29; `ORC-3KCYVZHOUW.34e18a` |  |
+| γ'-L12 |  | 1.321 kJ/mol-atom | 298.15 | DFT |  |  | [1] Liu 2016 | Table 4, p. 38, row 30; `ORC-NPNIYN4TG5.cf0f32` |  |
 
 ## Other properties
 
@@ -60,10 +60,10 @@ Table: Formation, Co–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS298_ | -0.303 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 29; `ORC-3KCYVZHOUW.b55ecc` |  |
-| Entropy of formation; _printed: ΔfS298_ | -0.192 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 30; `ORC-NPNIYN4TG5.a77f23` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 0.48 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 29; `ORC-3KCYVZHOUW.57e86f` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 1.378 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 30; `ORC-NPNIYN4TG5.ff991f` |  |
+| Entropy of formation; _printed: ΔfS298_ | -0.303 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 29; `ORC-3KCYVZHOUW.df6860` |  |
+| Entropy of formation; _printed: ΔfS298_ | -0.192 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 30; `ORC-NPNIYN4TG5.9784d2` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 0.48 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 29; `ORC-3KCYVZHOUW.c3f63f` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 1.378 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 4, p. 38, row 30; `ORC-NPNIYN4TG5.a60060` |  |
 
 ### Mixing / partial (10)
 
@@ -71,16 +71,16 @@ Table: Mixing / partial, Co–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.81 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 14; `ORC-R4JVCNQOUL.d14830` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.37 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 15; `ORC-TLQAOJDQI2` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 0.2 kJ/mol-atom | 0 | A2; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 13; `ORC-VUZ7SP4VUX` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 5.66 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 27; `ORC-HJBML33MP4` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -0.991 kJ/mol-atom |  | fcc; _alloy: Co 0.5, Ni 0.5_ | DFT | [2] Bracq 2021 | Table 1, p. 4, row 4; `ORC-SDRGPM2NZL.fd28aa` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.48 kJ/mol-atom | 0 | γ; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 13; `ORC-LOZBGVYVAU.4ec080` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.77 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 15; `ORC-UDK532NRBY.74c81e` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.67 kJ/mol-atom | 0 | γ; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 14; `ORC-UHOV5ETA3J` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 0.9 kJ/mol-atom | 0 | γ’; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 15; `ORC-5WMXIEWM4J` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -0.94 kJ/mol-atom | 0 | γ’; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 18; `ORC-NLD4Z6JLS6` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.81 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 14; `ORC-R4JVCNQOUL.368634` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.37 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 15; `ORC-TLQAOJDQI2.ea5273` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 0.2 kJ/mol-atom | 0 | A2; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 13; `ORC-VUZ7SP4VUX.bffdb2` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 5.66 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 27; `ORC-HJBML33MP4.6a7de6` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -0.991 kJ/mol-atom |  | fcc; _alloy: Co 0.5, Ni 0.5_ | DFT | [2] Bracq 2021 | Table 1, p. 4, row 4; `ORC-SDRGPM2NZL.f976d6` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.48 kJ/mol-atom | 0 | γ; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 13; `ORC-LOZBGVYVAU.fd55e0` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.77 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 15; `ORC-UDK532NRBY.7b9872` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.67 kJ/mol-atom | 0 | γ; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 14; `ORC-UHOV5ETA3J.f8598b` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 0.9 kJ/mol-atom | 0 | γ’; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 15; `ORC-5WMXIEWM4J.2f37d4` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -0.94 kJ/mol-atom | 0 | γ’; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 18; `ORC-NLD4Z6JLS6.1f3381` |  |
 
 ### Crystal structure (3)
 
@@ -88,9 +88,9 @@ Table: Crystal structure, Co–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Molar volume; _printed: V0_ | 11.107 Å3/atom | 298.15 | B2 CoNi; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 14; `ORC-S7OJ2ZZUBL` |  |
-| Molar volume; _printed: V0_ | 10.927 Å3/atom | 298.15 | γ'-L12 Co3Ni; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 31; `ORC-I663ACNLL3` |  |
-| Molar volume; _printed: V0_ | 10.947 Å3/atom | 298.15 | γ'-L12 Ni3Co; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 32; `ORC-FTHVE47E6D` |  |
+| Molar volume; _printed: V0_ | 11.107 Å3/atom | 298.15 | B2 CoNi; _alloy: Co 0.5, Ni 0.5_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 14; `ORC-S7OJ2ZZUBL.6205fe` |  |
+| Molar volume; _printed: V0_ | 10.927 Å3/atom | 298.15 | γ'-L12 Co3Ni; _alloy: Co 0.75, Ni 0.25_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 31; `ORC-I663ACNLL3.a051aa` |  |
+| Molar volume; _printed: V0_ | 10.947 Å3/atom | 298.15 | γ'-L12 Ni3Co; _alloy: Co 0.25, Ni 0.75_ | DFT | [1] Liu 2016 | Table 2, p. 36, row 32; `ORC-FTHVE47E6D.76f66e` |  |
 
 ## Sources
 
@@ -101,10 +101,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -114,42 +114,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

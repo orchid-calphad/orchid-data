@@ -110,9 +110,9 @@ Table: Enthalpies of formation, Al–U system (3)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| UAl2 |  | -86.1 kJ/mol (basis unstated) |  | DFT |  |  | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.bc1b6b` |  |
-| UAl3 |  | -87 kJ/mol (basis unstated) |  | DFT |  |  | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.9be73b` |  |
-| UAl4 |  | -91.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.244cc8` |  |
+| UAl2 |  | -86.1 kJ/mol (basis unstated) |  | DFT |  |  | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.0ffb10` |  |
+| UAl3 |  | -87 kJ/mol (basis unstated) |  | DFT |  |  | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.e0a98a` |  |
+| UAl4 |  | -91.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.cdfab6` |  |
 
 ## Other properties
 
@@ -122,8 +122,8 @@ Table: Formation, Al–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS°298_ | -1.1 J/mol (basis unstated)/K | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.2f4240` |  |
-| Entropy of formation; _printed: ΔfS°298_ | -13.1 J/mol (basis unstated)/K | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.95d6c3` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -1.1 J/mol (basis unstated)/K | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.aacb45` |  |
+| Entropy of formation; _printed: ΔfS°298_ | -13.1 J/mol (basis unstated)/K | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.4cae99` |  |
 
 ### Heat capacity / entropy / enthalpy (11)
 
@@ -131,17 +131,17 @@ Table: Heat capacity / entropy / enthalpy, Al–U system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.67 kJ mol^-1 | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.1460d1` |  |
-| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 24.2 kJ mol^-1 | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.99d0f9` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.65 kJ mol^-1 | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.ea4941` |  |
-| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 32.3 kJ mol^-1 | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.f45e55` |  |
-| heat content contribution; _printed: H°298 − H°0 (el.)_ | 1 kJ mol−1 | 298.15 | UAl4; _alloy: U 0.2_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.2fefc5` |  |
-| heat content contribution; _printed: H°298 - H°0 (el.)_ | 1 kJ mol^-1 | 298.15 | UAl4; _alloy: U 0.2_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.bab04f` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 101.2 J/mol (basis unstated)/K | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.d5528a` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.5 J/mol (basis unstated)/K | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.e33b02` |  |
-| sm contribution; _printed: S°298 (ph.)_ | 117.5 J/mol (basis unstated)/K | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.613532` |  |
-| sm contribution; _printed: S°298 (el.)_ | 4.4 J/mol (basis unstated)/K | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.aa8542` |  |
-| sm contribution; _printed: S°298 (el.)_ | 5.7 J/mol (basis unstated)/K | 298.15 | UAl4; _alloy: U 0.2_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.22d1ca` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.67 kJ mol^-1 | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.a3a448` |  |
+| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 24.2 kJ mol^-1 | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.fc4cb1` |  |
+| heat content contribution; _printed: H°298 - H°0 (ph.)_ | 32.3 kJ mol^-1 | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.1055cd` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 0.65 kJ mol^-1 | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.b0c9d9` |  |
+| heat content contribution; _printed: H°298 - H°0 (el.)_ | 1 kJ mol^-1 | 298.15 | UAl4; _alloy: U 0.2_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.3d1666` |  |
+| heat content contribution; _printed: H°298 − H°0 (el.)_ | 1 kJ mol−1 | 298.15 | UAl4; _alloy: U 0.2_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.d21853` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 101.2 J/mol (basis unstated)/K | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.196e7c` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.5 J/mol (basis unstated)/K | 298.15 | UAl2; _alloy: U 0.333333_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 1; `ORC-MZ2XRS7TQV.d7d457` |  |
+| sm contribution; _printed: S°298 (ph.)_ | 117.5 J/mol (basis unstated)/K | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.27c99f` |  |
+| sm contribution; _printed: S°298 (el.)_ | 4.4 J/mol (basis unstated)/K | 298.15 | UAl3; _alloy: U 0.25_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 4; `ORC-OZIZ5AB43L.986735` |  |
+| sm contribution; _printed: S°298 (el.)_ | 5.7 J/mol (basis unstated)/K | 298.15 | UAl4; _alloy: U 0.2_ | DFT | [2] Sedmidubský 2010 | Table 2, p. 3, row 9; `ORC-Q4GJG6AOOD.ce3de0` |  |
 
 ### Crystal structure (21)
 
@@ -181,10 +181,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -194,42 +194,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

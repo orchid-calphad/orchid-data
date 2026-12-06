@@ -50,84 +50,84 @@ _tdb: _tdb:CuZr-06Abe.tdb:BCC_A2, tdb:CuZr-06He.tdb:BCC_A2, tdb:CuZr-06Wan.tdb:B
 
 ### TDB models of BCC_A2 (12): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): BCC_A2, type code %B, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): BCC_A2, type code %B, sha256 `e2697dff02826d36…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
 47: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): BCC_A2, type code %B, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): BCC_A2, type code %B, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): BCC_A2, type code %B, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): BCC_A2, type code %B, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): BCC_A2, type code %B, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): BCC_A2, type code %B, sha256 `799997b40952ad16…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
 47: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): BCC_A2, type code %B, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): BCC_A2, type code %B, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 50: PHASE BCC_A2 %B 2 1 3 !
 51: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): BCC_A2, type code %B, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): BCC_A2, type code %B, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
 43: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): BCC_A2, type code %B, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): BCC_A2, type code %B, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): BCC_A2, type code %B, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): BCC_A2, type code %B, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): A2_BCC, type code %B, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): A2_BCC, type code %B, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 37: PHASE A2_BCC %B 2 1 3 !
 38: CONST A2_BCC : CU ZR : VA : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): BCC_A2, type code %B, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): BCC_A2, type code %B, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): BCC_A2, type code %B, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): BCC_A2, type code %B, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): BCC_A2, type code %B, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): BCC_A2, type code %B, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
@@ -173,7 +173,7 @@ _tdb: _tdb:CuZr-22Zho.tdb:B2_BCC
 
 ### TDB models of B2_BCC (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): B2_BCC, type code %BO, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): B2_BCC, type code %BO, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 42: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -203,77 +203,77 @@ _tdb: _tdb:CuZr-06Abe.tdb:CU10ZR7, tdb:CuZr-06He.tdb:CU10ZR7, tdb:CuZr-06Wan.tdb
 
 ### TDB models of CU10ZR7 (11): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CU10ZR7, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CU10ZR7, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 76: PHASE CU10ZR7 % 2 10 7 !
 77: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): CU10ZR7, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): CU10ZR7, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 57: PHASE CU10ZR7 % 2 10 7 !
 58: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU10ZR7, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU10ZR7, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 73: PHASE CU10ZR7 % 2 10 7 !
 74: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): CU10ZR7, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): CU10ZR7, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 71: PHASE CU10ZR7 % 2 10 7 !
 72: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CU10ZR7, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CU10ZR7, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 85: PHASE CU10ZR7 % 2 10 7 !
 86: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CU10ZR7, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CU10ZR7, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 72: PHASE CU10ZR7 % 2 10 7 !
 73: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): CU10ZR7, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): CU10ZR7, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 62: PHASE CU10ZR7 % 2 10 7 !
 63: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): CU10ZR7, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): CU10ZR7, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 59: PHASE CU10ZR7 % 2 10 7 !
 60: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): CU10ZR7, type code %, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): CU10ZR7, type code %, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 67: PHASE CU10ZR7 % 2 10 7 !
 68: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): CU10ZR7, type code %, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): CU10ZR7, type code %, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 51: PHASE CU10ZR7 % 2 10 7 !
 52: CONST CU10ZR7 : CU : ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU10ZR7, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU10ZR7, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 55: PHASE CU10ZR7 % 2 10 7 !
@@ -320,14 +320,14 @@ _tdb: _tdb:CuZr-06Wan.tdb:CU24ZR13, tdb:CuZr-10Zho.tdb:CU24ZR13
 
 ### TDB models of CU24ZR13 (2): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU24ZR13, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU24ZR13, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 68: PHASE CU24ZR13 % 2 0.65 0.35 !
 69: CONST CU24ZR13 : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CU24ZR13, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CU24ZR13, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 80: PHASE CU24ZR13 % 2 24 13 !
@@ -361,28 +361,28 @@ _tdb: _tdb:CuZr-06Abe.tdb:CU2ZR, tdb:CuZr-06Wan.tdb:CU2ZR, tdb:CuZr-10Zho.tdb:CU
 
 ### TDB models of CU2ZR (4): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CU2ZR, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CU2ZR, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 71: PHASE CU2ZR % 2 2 1 !
 72: CONST CU2ZR : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU2ZR, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU2ZR, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 63: PHASE CU2ZR % 2 2 1 !
 64: CONST CU2ZR : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CU2ZR, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CU2ZR, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 75: PHASE CU2ZR % 2 2 1 !
 76: CONST CU2ZR : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CU2ZR, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CU2ZR, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 67: PHASE CU2ZR % 2 2 1 !
@@ -422,7 +422,7 @@ _tdb: _tdb:CuZr-85Sau.tdb:CU4ZR
 
 ### TDB models of CU4ZR (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): CU4ZR, type code %, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): CU4ZR, type code %, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 41: PHASE CU4ZR % 2 4 1 !
@@ -452,70 +452,70 @@ _tdb: _tdb:CuZr-06Abe.tdb:CU51ZR14, tdb:CuZr-06He.tdb:CU51ZR14, tdb:CuZr-06Wan.t
 
 ### TDB models of CU51ZR14 (10): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CU51ZR14, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CU51ZR14, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 61: PHASE CU51ZR14 % 2 51 14 !
 62: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): CU51ZR14, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): CU51ZR14, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 47: PHASE CU51ZR14 % 2 51 14 !
 48: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU51ZR14, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU51ZR14, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 53: PHASE CU51ZR14 % 2 51 14 !
 54: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): CU51ZR14, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): CU51ZR14, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 61: PHASE CU51ZR14 % 2 51 14 !
 62: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CU51ZR14, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CU51ZR14, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 65: PHASE CU51ZR14 % 2 51 14 !
 66: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CU51ZR14, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CU51ZR14, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 57: PHASE CU51ZR14 % 2 51 14 !
 58: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): CU51ZR14, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): CU51ZR14, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 52: PHASE CU51ZR14 % 2 51 14 !
 53: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): CU51ZR14, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): CU51ZR14, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 49: PHASE CU51ZR14 % 2 51 14 !
 50: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): CU51ZR14, type code %, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): CU51ZR14, type code %, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 57: PHASE CU51ZR14 % 2 51 14 !
 58: CONST CU51ZR14 : CU : ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU51ZR14, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU51ZR14, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 45: PHASE CU51ZR14 % 2 51 14 !
@@ -561,42 +561,42 @@ _tdb: _tdb:CuZr-06He.tdb:CU5ZR_C15B, tdb:CuZr-08Tur.tdb:CU5ZR_C15B, tdb:CuZr-10Z
 
 ### TDB models of CU5ZR_C15B (6): PHASE and CONSTITUENT statements as written
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): CU5ZR_C15B, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): CU5ZR_C15B, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 42: PHASE CU5ZR_C15B % 2 5 1 !
 43: CONST CU5ZR_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): CU5ZR_C15B, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): CU5ZR_C15B, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 56: PHASE CU5ZR_C15B % 2 5 1 !
 57: CONST CU5ZR_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CU5ZR_C15B, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CU5ZR_C15B, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 60: PHASE CU5ZR_C15B % 2 5 1 !
 61: CONST CU5ZR_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): CU5ZR_C15B, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): CU5ZR_C15B, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 44: PHASE CU5ZR_C15B % 2 5 1 !
 45: CONST CU5ZR_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): CU5ZR_C15B, type code %, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): CU5ZR_C15B, type code %, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 52: PHASE CU5ZR_C15B % 2 5 1 !
 53: CONST CU5ZR_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU5ZR_C15B, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU5ZR_C15B, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 40: PHASE CU5ZR_C15B % 2 5 1 !
@@ -642,7 +642,7 @@ _tdb: _tdb:CuZr-85Sau.tdb:CU5ZR2
 
 ### TDB models of CU5ZR2 (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): CU5ZR2, type code %, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): CU5ZR2, type code %, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 46: PHASE CU5ZR2 % 2 5 2 !
@@ -670,7 +670,7 @@ _tdb: _tdb:CuZr-11Gie.tdb:CU5ZR7
 
 ### TDB models of CU5ZR7 (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CU5ZR7, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CU5ZR7, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 82: PHASE CU5ZR7 % 2 5 7 !
@@ -708,14 +708,14 @@ _tdb: _tdb:CuZr-06Abe.tdb:CU5ZR8, tdb:CuZr-06Wan.tdb:CU5ZR8
 
 ### TDB models of CU5ZR8 (2): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CU5ZR8, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CU5ZR8, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 86: PHASE CU5ZR8 % 2 5 8 !
 87: CONST CU5ZR8 : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU5ZR8, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU5ZR8, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 83: PHASE CU5ZR8 % 2 5 8 !
@@ -753,70 +753,70 @@ _tdb: _tdb:CuZr-06Abe.tdb:CU8ZR3, tdb:CuZr-06He.tdb:CU8ZR3, tdb:CuZr-06Wan.tdb:C
 
 ### TDB models of CU8ZR3 (10): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CU8ZR3, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CU8ZR3, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 66: PHASE CU8ZR3 % 2 8 3 !
 67: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): CU8ZR3, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): CU8ZR3, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 52: PHASE CU8ZR3 % 2 8 3 !
 53: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU8ZR3, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU8ZR3, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 58: PHASE CU8ZR3 % 2 8 3 !
 59: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): CU8ZR3, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): CU8ZR3, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 66: PHASE CU8ZR3 % 2 8 3 !
 67: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CU8ZR3, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CU8ZR3, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 70: PHASE CU8ZR3 % 2 8 3 !
 71: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CU8ZR3, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CU8ZR3, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 62: PHASE CU8ZR3 % 2 8 3 !
 63: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): CU8ZR3, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): CU8ZR3, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 57: PHASE CU8ZR3 % 2 8 3 !
 58: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): CU8ZR3, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): CU8ZR3, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 54: PHASE CU8ZR3 % 2 8 3 !
 55: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): CU8ZR3, type code %, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): CU8ZR3, type code %, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 62: PHASE CU8ZR3 % 2 8 3 !
 63: CONST CU8ZR3 : CU : ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU8ZR3, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): CU8ZR3, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 50: PHASE CU8ZR3 % 2 8 3 !
@@ -869,28 +869,28 @@ _tdb: _tdb:CuZr-06Abe.tdb:CU9ZR2_C15B, tdb:CuZr-06Wan.tdb:CU9ZR2_C15B, tdb:CuZr-
 
 ### TDB models of CU9ZR2_C15B (4): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CU9ZR2_C15B, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CU9ZR2_C15B, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 56: PHASE CU9ZR2_C15B % 2 9 2 !
 57: CONST CU9ZR2_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CU9ZR2_C15B, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CU9ZR2_C15B, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 48: PHASE CU9ZR2_C15B % 2 9 2 !
 49: CONST CU9ZR2_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CU9ZR2_C15B, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CU9ZR2_C15B, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 52: PHASE CU9ZR2_C15B % 2 9 2 !
 53: CONST CU9ZR2_C15B : CU : ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): CU9ZR2_C15B, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): CU9ZR2_C15B, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 47: PHASE CU9ZR2_C15B % 2 9 2 !
@@ -938,7 +938,7 @@ _tdb: _tdb:CuZr-10Zho.tdb:CUZR_B19
 
 ### TDB models of CUZR_B19 (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CUZR_B19, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CUZR_B19, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 100: PHASE CUZR_B19 % 2 1 1 !
@@ -968,70 +968,70 @@ _tdb: _tdb:CuZr-06Abe.tdb:CUZR_B2, tdb:CuZr-06He.tdb:CUZR_B2, tdb:CuZr-06Wan.tdb
 
 ### TDB models of CUZR_B2 (10): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CUZR_B2, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CUZR_B2, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 81: PHASE CUZR_B2 % 2 1 1 !
 82: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): CUZR_B2, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): CUZR_B2, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 62: PHASE CUZR_B2 % 2 1 1 !
 63: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CUZR_B2, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CUZR_B2, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 78: PHASE CUZR_B2 % 2 1 1 !
 79: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): CUZR_B2, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): CUZR_B2, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 76: PHASE CUZR_B2 % 2 1 1 !
 77: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CUZR_B2, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CUZR_B2, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 90: PHASE CUZR_B2 % 2 1 1 !
 91: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CUZR_B2, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CUZR_B2, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 77: PHASE CUZR_B2 % 2 1 1 !
 78: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): CUZR_B2, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): CUZR_B2, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 67: PHASE CUZR_B2 % 2 1 1 !
 68: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): CUZR_B2, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): CUZR_B2, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 64: PHASE CUZR_B2 % 2 1 1 !
 65: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): CUZR_B2, type code %, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): CUZR_B2, type code %, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 56: PHASE CUZR_B2 % 2 1 1 !
 57: CONST CUZR_B2 : CU : ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): CUZR_B2, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): CUZR_B2, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 60: PHASE CUZR_B2 % 2 1 1 !
@@ -1077,7 +1077,7 @@ _tdb: _tdb:CuZr-10Zho.tdb:CUZR_B33
 
 ### TDB models of CUZR_B33 (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CUZR_B33, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CUZR_B33, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 95: PHASE CUZR_B33 % 2 1 1 !
@@ -1109,70 +1109,70 @@ _tdb: _tdb:CuZr-06Abe.tdb:CUZR2, tdb:CuZr-06He.tdb:CUZR2, tdb:CuZr-08Tur.tdb:CUZ
 
 ### TDB models of CUZR2 (10): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): CUZR2, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): CUZR2, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 91: PHASE CUZR2 % 2 1 2 !
 92: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): CUZR2, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): CUZR2, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 67: PHASE CUZR2 % 2 1 2 !
 68: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): CUZR2, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): CUZR2, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 81: PHASE CUZR2 % 2 1 2 !
 82: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): CUZR2, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): CUZR2, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 105: PHASE CUZR2 % 2 1 2 !
 106: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): CUZR2, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): CUZR2, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 87: PHASE CUZR2 % 2 1 2 !
 88: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): CUZR2, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): CUZR2, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 72: PHASE CUZR2 % 2 1 2 !
 73: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): CUZR2, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): CUZR2, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 69: PHASE CUZR2 % 2 1 2 !
 70: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): CUZR2, type code %, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): CUZR2, type code %, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 72: PHASE CUZR2 % 2 1 2 !
 73: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): CUZR2, type code %, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): CUZR2, type code %, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 61: PHASE CUZR2 % 2 1 2 !
 62: CONST CUZR2 : CU : ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): CUZR2, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): CUZR2, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 65: PHASE CUZR2 % 2 1 2 !
@@ -1220,7 +1220,7 @@ _tdb: _tdb:CuZr-06Wan.tdb:CUZR2_HT
 
 ### TDB models of CUZR2_HT (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CUZR2_HT, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CUZR2_HT, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 88: PHASE CUZR2_HT % 2 1 2 !
@@ -1257,7 +1257,7 @@ _tdb: _tdb:CuZr-06Wan.tdb:CUZR2_LT
 
 ### TDB models of CUZR2_LT (1): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): CUZR2_LT, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): CUZR2_LT, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 93: PHASE CUZR2_LT % 2 1 2 !
@@ -1290,77 +1290,77 @@ _tdb: _tdb:CuZr-06Abe.tdb:FCC_A1, tdb:CuZr-06He.tdb:FCC_A1, tdb:CuZr-06Wan.tdb:F
 
 ### TDB models of FCC_A1 (11): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): FCC_A1, type code %A, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): FCC_A1, type code %A, sha256 `e2697dff02826d36…`
 
 ~~~~text
 41: PHASE FCC_A1 %A 2 1 1 !
 42: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): FCC_A1, type code %A, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): FCC_A1, type code %A, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): FCC_A1, type code %A, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): FCC_A1, type code %A, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): FCC_A1, type code %A, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): FCC_A1, type code %A, sha256 `799997b40952ad16…`
 
 ~~~~text
 41: PHASE FCC_A1 %A 2 1 1 !
 42: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): FCC_A1, type code %A, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): FCC_A1, type code %A, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 45: PHASE FCC_A1 %A 2 1 1 !
 46: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): FCC_A1, type code %A, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): FCC_A1, type code %A, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
 38: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): FCC_A1, type code %A, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): FCC_A1, type code %A, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): FCC_A1, type code %A, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): FCC_A1, type code %A, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): FCC_A1, type code %A, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): FCC_A1, type code %A, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): FCC_A1, type code %A, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): FCC_A1, type code %A, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CU% ZR : VA : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): FCC_A1, type code %A, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): FCC_A1, type code %A, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
@@ -1405,77 +1405,77 @@ _tdb: _tdb:CuZr-06Abe.tdb:HCP_A3, tdb:CuZr-06He.tdb:HCP_A3, tdb:CuZr-06Wan.tdb:H
 
 ### TDB models of HCP_A3 (11): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): HCP_A3, type code %A, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): HCP_A3, type code %A, sha256 `e2697dff02826d36…`
 
 ~~~~text
 51: PHASE HCP_A3 %A 2 1 0.5 !
 52: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): HCP_A3, type code %A, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): HCP_A3, type code %A, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): HCP_A3, type code %A, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): HCP_A3, type code %A, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): HCP_A3, type code %A, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): HCP_A3, type code %A, sha256 `799997b40952ad16…`
 
 ~~~~text
 51: PHASE HCP_A3 %A 2 1 0.5 !
 52: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): HCP_A3, type code %A, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): HCP_A3, type code %A, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 55: PHASE HCP_A3 %A 2 1 0.5 !
 56: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): HCP_A3, type code %A, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): HCP_A3, type code %A, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): HCP_A3, type code %A, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): HCP_A3, type code %A, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): HCP_A3, type code %A, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): HCP_A3, type code %A, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): HCP_A3, type code %A, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): HCP_A3, type code %A, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
 48: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): HCP_A3, type code %A, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): HCP_A3, type code %A, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : CU ZR% : VA : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): HCP_A3, type code %A, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): HCP_A3, type code %A, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
@@ -1520,77 +1520,77 @@ _tdb: _tdb:CuZr-06Abe.tdb:LIQUID, tdb:CuZr-06He.tdb:LIQUID, tdb:CuZr-06Wan.tdb:L
 
 ### TDB models of LIQUID (11): PHASE and CONSTITUENT statements as written
 
-[CuZr-06Abe.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Abe.tdb): LIQUID, type code %, sha256 `e2697dff02826d36…`
+[CuZr-06Abe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Abe.tdb): LIQUID, type code %, sha256 `e2697dff02826d36…`
 
 ~~~~text
 36: PHASE LIQUID:L % 1 1 !
 37: CONST LIQUID:L : CU CU2ZR ZR : !
 ~~~~
 
-[CuZr-06He.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06He.tdb): LIQUID, type code %, sha256 `bd6094ea31a9fc31…`
+[CuZr-06He.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06He.tdb): LIQUID, type code %, sha256 `bd6094ea31a9fc31…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-06Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-06Wan.tdb): LIQUID, type code %, sha256 `0b76f1913f8d39fa…`
+[CuZr-06Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-06Wan.tdb): LIQUID, type code %, sha256 `0b76f1913f8d39fa…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-08Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-08Tur.tdb): LIQUID, type code %, sha256 `799997b40952ad16…`
+[CuZr-08Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-08Tur.tdb): LIQUID, type code %, sha256 `799997b40952ad16…`
 
 ~~~~text
 36: PHASE LIQUID:L % 1 1 !
 37: CONST LIQUID:L : CU CU2ZR CUZR CUZR2 ZR : !
 ~~~~
 
-[CuZr-10Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-10Zho.tdb): LIQUID, type code %, sha256 `7409ad2b74dca4d8…`
+[CuZr-10Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-10Zho.tdb): LIQUID, type code %, sha256 `7409ad2b74dca4d8…`
 
 ~~~~text
 40: PHASE LIQUID:L % 1 1 !
 41: CONST LIQUID:L : CU CU2ZR ZR : !
 ~~~~
 
-[CuZr-11Gie.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-11Gie.tdb): LIQUID, type code %, sha256 `01a7f13067505d6c…`
+[CuZr-11Gie.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-11Gie.tdb): LIQUID, type code %, sha256 `01a7f13067505d6c…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-16Hsi.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-16Hsi.tdb): LIQUID, type code %, sha256 `51c8fe3ff316bda5…`
+[CuZr-16Hsi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-16Hsi.tdb): LIQUID, type code %, sha256 `51c8fe3ff316bda5…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-17Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb): LIQUID, type code %, sha256 `a20ea8e5cf71f458…`
+[CuZr-17Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-17Liu.tdb): LIQUID, type code %, sha256 `a20ea8e5cf71f458…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-22Zho.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-22Zho.tdb): LIQUID, type code %, sha256 `7239bcd57a75ba47…`
+[CuZr-22Zho.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-22Zho.tdb): LIQUID, type code %, sha256 `7239bcd57a75ba47…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-85Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-85Sau.tdb): LIQUID, type code %, sha256 `0777f6451f7bea94…`
+[CuZr-85Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-85Sau.tdb): LIQUID, type code %, sha256 `0777f6451f7bea94…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CU ZR : !
 ~~~~
 
-[CuZr-94Zen-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuZr-94Zen-LB.tdb): LIQUID, type code %, sha256 `4cce85fd056a6fce…`
+[CuZr-94Zen-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuZr-94Zen-LB.tdb): LIQUID, type code %, sha256 `4cce85fd056a6fce…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
@@ -1622,8 +1622,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -1633,22 +1633,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

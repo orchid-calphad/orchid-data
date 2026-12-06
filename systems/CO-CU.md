@@ -97,35 +97,35 @@ Table: Mixing / partial, Co–Cu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH^E_ | 5.575 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.5eca3d` |  |
-| Enthalpy of mixing; _printed: ΔHE_ | 7.828 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.1883b3` |  |
-| Enthalpy of mixing; _printed: ΔHE_ | 6.733 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.e8c717` |  |
-| Enthalpy of mixing; _printed: ΔH^E_ | 3.186 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.5bb55e` |  |
-| Enthalpy of mixing; _printed: HE_ | 8.294 kJ/mol (basis unstated) | 1810.15 | liquid | model | [2] Kubišta 2000 | p. 3; `ORC-ILEYL6ODWZ.3b8ee0` | “Liquid Co-Cu alloys are characterized by positive values of the molar excess Gibbs energies GE at 1537 °C (Fig. 2, Table 4), positive values of the molar excess entropies SE (Table 4), and endothermic molar heat of mixing HE (Fig. 3, Table 4). At that temperature, the maximum HE value is 8294 J·mol-1 at 50at.%Cu, the maximum SE value is 1.00 J·mol-1·K-1 at 40at.%Cu, and the maximum GE value is 65…” |
-| Enthalpy of mixing; _printed: ΔHE_ | 2.785 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.97dc89` |  |
-| Enthalpy of mixing; _printed: ΔHE_ | 8.294 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.2edb73` |  |
-| Enthalpy of mixing; _printed: ΔHE_ | 7.201 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.90d29e` |  |
-| Enthalpy of mixing; _printed: ΔHE_ | 5.04 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.1e0ce8` |  |
-| Enthalpy of mixing; _printed: ΔH^E_ | 8.096 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.dc0890` |  |
+| Enthalpy of mixing; _printed: ΔH^E_ | 5.575 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.4e829d` |  |
+| Enthalpy of mixing; _printed: ΔHE_ | 7.828 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.d88d6d` |  |
+| Enthalpy of mixing; _printed: ΔHE_ | 6.733 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.6633b5` |  |
+| Enthalpy of mixing; _printed: ΔH^E_ | 3.186 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.0d1098` |  |
+| Enthalpy of mixing; _printed: HE_ | 8.294 kJ/mol (basis unstated) | 1810.15 | liquid | model | [2] Kubišta 2000 | p. 3; `ORC-ILEYL6ODWZ.a12027` | “Liquid Co-Cu alloys are characterized by positive values of the molar excess Gibbs energies GE at 1537 °C (Fig. 2, Table 4), positive values of the molar excess entropies SE (Table 4), and endothermic molar heat of mixing HE (Fig. 3, Table 4). At that temperature, the maximum HE value is 8294 J·mol-1 at 50at.%Cu, the maximum SE value is 1.00 J·mol-1·K-1 at 40at.%Cu, and the maximum GE value is 65…” |
+| Enthalpy of mixing; _printed: ΔHE_ | 2.785 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.ebcceb` |  |
+| Enthalpy of mixing; _printed: ΔHE_ | 8.294 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.5f8e77` |  |
+| Enthalpy of mixing; _printed: ΔHE_ | 7.201 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.2ff797` |  |
+| Enthalpy of mixing; _printed: ΔHE_ | 5.04 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.505681` |  |
+| Enthalpy of mixing; _printed: ΔH^E_ | 8.096 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.a06fbd` |  |
 | Enthalpy of mixing; _printed: mixing enthalpy_ | 9.7 kJ/mol (basis unstated) | 1834 |  | experimental | [1] Turchanin 2007; _cites ref. 17_ | p. 2; `ORC-TWNJLLQJYM` | “The integral mixing enthalpies were determined in \[17\] for 10 alloys of xCo = 0.092-0.931 by mixing metals heated to an experimental temperature of 1834 K in an isothermal calorimeter. It is established that the mixing enthalpy of the system is endothermic and is maximum (9.7 kJ/mole) near the equiatomic composition (Fig. 2).” |
-| Entropy of mixing; _printed: ΔS^E_ | 0.779 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.98de70` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0.847 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.6ba597` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0.671 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.9c030b` |  |
-| Entropy of mixing; _printed: ΔS^E_ | 0.468 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.fad00f` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0.227 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.57885c` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0.966 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.4df24f` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0.952 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.d75a32` |  |
-| Entropy of mixing; _printed: ΔSE_ | 0.457 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.ac5ff8` |  |
-| Entropy of mixing; _printed: ΔS^E_ | 1.008 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.a374af` |  |
-| Gibbs energy of mixing; _printed: ΔG^E_ | 4.165 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.d05f14` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 6.295 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.e21fee` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 5.519 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.910498` |  |
-| Gibbs energy of mixing; _printed: ΔG^E_ | 2.339 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.8a5ede` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 2.374 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.c8644e` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 6.545 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.6e079f` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 5.477 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.6e6fca` |  |
-| Gibbs energy of mixing; _printed: ΔGE_ | 4.213 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.e0c90c` |  |
-| Gibbs energy of mixing; _printed: ΔG^E_ | 6.272 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.0249b3` |  |
+| Entropy of mixing; _printed: ΔS^E_ | 0.779 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.b3dd42` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0.847 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.abdaec` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0.671 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.8a1524` |  |
+| Entropy of mixing; _printed: ΔS^E_ | 0.468 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.846b3a` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0.227 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.63dac7` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0.966 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.e2cb76` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0.952 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.37bcfc` |  |
+| Entropy of mixing; _printed: ΔSE_ | 0.457 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.6efb03` |  |
+| Entropy of mixing; _printed: ΔS^E_ | 1.008 J/mol (basis unstated)/K | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.87f1e3` |  |
+| Gibbs energy of mixing; _printed: ΔG^E_ | 4.165 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.1d0067` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 6.295 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.903623` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 5.519 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.012e00` |  |
+| Gibbs energy of mixing; _printed: ΔG^E_ | 2.339 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.e0c163` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 2.374 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.ed963a` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 6.545 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.b198a9` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 5.477 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.67f18e` |  |
+| Gibbs energy of mixing; _printed: ΔGE_ | 4.213 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.a12933` |  |
+| Gibbs energy of mixing; _printed: ΔG^E_ | 6.272 kJ/mol (basis unstated) | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.9c07db` |  |
 
 ### Heat capacity / entropy / enthalpy (1)
 
@@ -133,7 +133,7 @@ Table: Heat capacity / entropy / enthalpy, Co–Cu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| sm excess; _printed: SE_ | 1 J·mol-1·K-1 | 1810.15 | liquid | model | [2] Kubišta 2000 | p. 3; `ORC-ILEYL6ODWZ.2d38c5` | “Liquid Co-Cu alloys are characterized by positive values of the molar excess Gibbs energies GE at 1537 °C (Fig. 2, Table 4), positive values of the molar excess entropies SE (Table 4), and endothermic molar heat of mixing HE (Fig. 3, Table 4). At that temperature, the maximum HE value is 8294 J·mol-1 at 50at.%Cu, the maximum SE value is 1.00 J·mol-1·K-1 at 40at.%Cu, and the maximum GE value is 65…” |
+| sm excess; _printed: SE_ | 1 J·mol-1·K-1 | 1810.15 | liquid | model | [2] Kubišta 2000 | p. 3; `ORC-ILEYL6ODWZ.8c55de` | “Liquid Co-Cu alloys are characterized by positive values of the molar excess Gibbs energies GE at 1537 °C (Fig. 2, Table 4), positive values of the molar excess entropies SE (Table 4), and endothermic molar heat of mixing HE (Fig. 3, Table 4). At that temperature, the maximum HE value is 8294 J·mol-1 at 50at.%Cu, the maximum SE value is 1.00 J·mol-1·K-1 at 40at.%Cu, and the maximum GE value is 65…” |
 
 ### Activity / EMF / Gibbs energy (23)
 
@@ -141,29 +141,29 @@ Table: Activity / EMF / Gibbs energy, Co–Cu system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Co; _printed: a_Co_ | 0.856 1 | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.853002` |  |
-| Activity Co; _printed: aCo_ | 0.746 1 | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.5ad3c2` |  |
-| Activity Co; _printed: aCo_ | 0.703 1 | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.923eda` |  |
-| Activity Co; _printed: a_Co_ | 0.915 1 | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.8134fe` |  |
-| Activity Co; _printed: aCo_ | 0.413 1 | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.b551bf` |  |
-| Activity Co; _printed: aCo_ | 0.769 1 | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.eca613` |  |
-| Activity Co; _printed: aCo_ | 0.816 1 | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.6961aa` |  |
-| Activity Co; _printed: aCo_ | 0.61 1 | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.b85ce4` |  |
-| Activity Co; _printed: a_Co_ | 1 1 | 1810.15 | liquid; _alloy: Co 1, Cu 0_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.4dbe74` |  |
-| Activity Co; _printed: a_Co_ | 0.79 1 | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.5d4d1c` |  |
-| Activity Co; _printed: aCo_ | 0 1 | 1810.15 | liquid; _alloy: Co 0, Cu 1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.f42952` |  |
-| Activity Cu; _printed: a_Cu_ | 0.608 1 | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.34b1f4` |  |
-| Activity Cu; _printed: aCu_ | 0.796 1 | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.883689` |  |
-| Activity Cu; _printed: aCu_ | 0.821 1 | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.c521c6` |  |
-| Activity Cu; _printed: a_Cu_ | 0.406 1 | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.086175` |  |
-| Activity Cu; _printed: aCu_ | 0.916 1 | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.c7f577` |  |
-| Activity Cu; _printed: aCu_ | 0.776 1 | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.6e41b8` |  |
-| Activity Cu; _printed: aCu_ | 0.705 1 | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.62ae41` |  |
-| Activity Cu; _printed: aCu_ | 0.859 1 | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.f54536` |  |
-| Activity Cu; _printed: a_Cu_ | 0 1 | 1810.15 | liquid; _alloy: Co 1, Cu 0_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.3d2e76` |  |
-| Activity Cu; _printed: a_Cu_ | 0.751 1 | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.091f08` |  |
-| Activity Cu; _printed: aCu_ | 1 1 | 1810.15 | liquid; _alloy: Co 0, Cu 1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.c49e11` |  |
-| Gibbs energy; _printed: GE_ | 6545 J·mol-1 | 1810.15 | liquid | model | [2] Kubišta 2000 | p. 3; `ORC-ILEYL6ODWZ.65d744` | “Liquid Co-Cu alloys are characterized by positive values of the molar excess Gibbs energies GE at 1537 °C (Fig. 2, Table 4), positive values of the molar excess entropies SE (Table 4), and endothermic molar heat of mixing HE (Fig. 3, Table 4). At that temperature, the maximum HE value is 8294 J·mol-1 at 50at.%Cu, the maximum SE value is 1.00 J·mol-1·K-1 at 40at.%Cu, and the maximum GE value is 65…” |
+| Activity Co; _printed: a_Co_ | 0.856 1 | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.2fe30d` |  |
+| Activity Co; _printed: aCo_ | 0.746 1 | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.6c588e` |  |
+| Activity Co; _printed: aCo_ | 0.703 1 | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.fdd5f1` |  |
+| Activity Co; _printed: a_Co_ | 0.915 1 | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.f88269` |  |
+| Activity Co; _printed: aCo_ | 0.413 1 | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.d31b75` |  |
+| Activity Co; _printed: aCo_ | 0.769 1 | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.9ffa93` |  |
+| Activity Co; _printed: aCo_ | 0.816 1 | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.daeb39` |  |
+| Activity Co; _printed: aCo_ | 0.61 1 | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.8e633a` |  |
+| Activity Co; _printed: a_Co_ | 1 1 | 1810.15 | liquid; _alloy: Co 1, Cu 0_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.f7fda1` |  |
+| Activity Co; _printed: a_Co_ | 0.79 1 | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.710d9d` |  |
+| Activity Co; _printed: aCo_ | 0 1 | 1810.15 | liquid; _alloy: Co 0, Cu 1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.ed658b` |  |
+| Activity Cu; _printed: a_Cu_ | 0.608 1 | 1810.15 | liquid; _alloy: Co 0.8, Cu 0.2_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 3; `ORC-3RZGRHX4QP.46e387` |  |
+| Activity Cu; _printed: aCu_ | 0.796 1 | 1810.15 | liquid; _alloy: Co 0.4, Cu 0.6_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 7; `ORC-3X4RSXHHJB.aa1f48` |  |
+| Activity Cu; _printed: aCu_ | 0.821 1 | 1810.15 | liquid; _alloy: Co 0.3, Cu 0.7_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 8; `ORC-66G22ACQWU.e2453b` |  |
+| Activity Cu; _printed: a_Cu_ | 0.406 1 | 1810.15 | liquid; _alloy: Co 0.9, Cu 0.1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 2; `ORC-7Q6GTFL6KA.02f8c4` |  |
+| Activity Cu; _printed: aCu_ | 0.916 1 | 1810.15 | liquid; _alloy: Co 0.1, Cu 0.9_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 10; `ORC-KO7WAXW372.18349c` |  |
+| Activity Cu; _printed: aCu_ | 0.776 1 | 1810.15 | liquid; _alloy: Co 0.5, Cu 0.5_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 6; `ORC-PTBBESK7CF.e9a822` |  |
+| Activity Cu; _printed: aCu_ | 0.705 1 | 1810.15 | liquid; _alloy: Co 0.7, Cu 0.3_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 4; `ORC-ROR6FAZ425.a2fa75` |  |
+| Activity Cu; _printed: aCu_ | 0.859 1 | 1810.15 | liquid; _alloy: Co 0.2, Cu 0.8_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 9; `ORC-S3GQ53FH2A.96eaaf` |  |
+| Activity Cu; _printed: a_Cu_ | 0 1 | 1810.15 | liquid; _alloy: Co 1, Cu 0_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 1; `ORC-TR6KLBVTSD.272bbb` |  |
+| Activity Cu; _printed: a_Cu_ | 0.751 1 | 1810.15 | liquid; _alloy: Co 0.6, Cu 0.4_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 5; `ORC-VBBQTFHUJL.abae68` |  |
+| Activity Cu; _printed: aCu_ | 1 1 | 1810.15 | liquid; _alloy: Co 0, Cu 1_ | experimental | [2] Kubišta 2000 | Table 4, p. 4, row 11; `ORC-XFCMBPD5UQ.31da56` |  |
+| Gibbs energy; _printed: GE_ | 6545 J·mol-1 | 1810.15 | liquid | model | [2] Kubišta 2000 | p. 3; `ORC-ILEYL6ODWZ.ffa3a9` | “Liquid Co-Cu alloys are characterized by positive values of the molar excess Gibbs energies GE at 1537 °C (Fig. 2, Table 4), positive values of the molar excess entropies SE (Table 4), and endothermic molar heat of mixing HE (Fig. 3, Table 4). At that temperature, the maximum HE value is 8294 J·mol-1 at 50at.%Cu, the maximum SE value is 1.00 J·mol-1·K-1 at 40at.%Cu, and the maximum GE value is 65…” |
 
 ## Sources
 
@@ -174,10 +174,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -187,42 +187,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

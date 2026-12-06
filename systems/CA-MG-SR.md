@@ -42,7 +42,7 @@ Table: Enthalpies of formation, Ca–Mg–Sr system (1)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ca2Ca-C14 |  | 8.1768 kJ/mol-atom | 0 | unspecified |  |  | [1] Zhong 2006 | Table 2, p. 4, row 17; `ORC-LC4IA5W53Y.07bd23` |  |
+| Ca2Ca-C14 |  | 8.1768 kJ/mol-atom | 0 | unspecified |  |  | [1] Zhong 2006 | Table 2, p. 4, row 17; `ORC-LC4IA5W53Y.3205bb` |  |
 
 ## Other properties
 
@@ -52,8 +52,8 @@ Table: Crystal structure, Ca–Mg–Sr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a (=b)_ | 7.141 Å | 0 | Ca2Ca-C14; _alloy: Mg 0, Sr 0_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 17; `ORC-NB2GTHKNSF.a1f0b8` |  |
-| Lattice c; _printed: c_ | 11.699 Å | 0 | Ca2Ca-C14; _alloy: Mg 0, Sr 0_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 17; `ORC-NB2GTHKNSF.3d858f` |  |
+| Lattice a; _printed: a (=b)_ | 7.141 Å | 0 | Ca2Ca-C14; _alloy: Mg 0, Sr 0_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 17; `ORC-NB2GTHKNSF.c8d87a` |  |
+| Lattice c; _printed: c_ | 11.699 Å | 0 | Ca2Ca-C14; _alloy: Mg 0, Sr 0_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 17; `ORC-NB2GTHKNSF.4dc56b` |  |
 
 ## Sources
 
@@ -63,8 +63,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -74,22 +74,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -32,32 +32,32 @@ Table: Enthalpies of formation, Ce–Ru–Sm system (26)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ln3Ru |  | -25.143 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.2bfa56` |  |
-| Ln3Ru |  | -23.5314 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 6; `ORC-HOYJMDYKZU.408e0d` |  |
-| Ln3Ru |  | -20.3527 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 12; `ORC-4UEDHEHS4J.53bbc7` |  |
-| Ln3Ru |  | -20.0124 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 7; `ORC-3HHMRXOKHN.322165` |  |
-| Ln3Ru |  | -20.0093 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 8; `ORC-Q53U57HH3F.2a2731` |  |
-| Ln3Ru |  | -19.693 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.ed1da2` |  |
-| Ln3Ru |  | -19.3496 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.f9b01b` |  |
-| Ln3Ru |  | -19.28 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 9; `ORC-OIQEMJBNWZ.36904a` |  |
-| Ln3Ru |  | -19.264 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Oses 2018_ [doi](https://doi.org/10.1021/acs.jcim.8b00393) | Table 3, p. 9, row 11; `ORC-GGPUDRKAVZ.f81cf6` |  |
-| Ln3Ru |  | -17.801 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.24182a` |  |
-| Ln3Ru |  | -14.8361 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.75e2b6` |  |
-| Ln3Ru |  | -12.9176 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 10; `ORC-K3SFZ3O4KW.0b4d99` |  |
-| LnRu2 |  | -41.9778 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 61; `ORC-DTS5P7SSTW.eeb202` |  |
-| LnRu2 |  | -32.2203 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 68; `ORC-RY67VPLQVK.04fcd4` |  |
-| LnRu2 |  | -30.848 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 65; `ORC-YCWDPGSSKB.747e4b` |  |
-| LnRu2 |  | -29.721 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.8aea30` |  |
-| LnRu2 |  | -29.72 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.817b2f` |  |
-| LnRu2 |  | -28.0524 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Choudhary 2020_ [doi](https://doi.org/10.1038/s41524-020-00440-1) | Table 3, p. 9, row 66; `ORC-XKYDVKSDWB.903761` |  |
+| Ln3Ru |  | -25.143 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.fa1db6` |  |
+| Ln3Ru |  | -23.5314 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 6; `ORC-HOYJMDYKZU.b845e0` |  |
+| Ln3Ru |  | -20.3527 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 12; `ORC-4UEDHEHS4J.e30900` |  |
+| Ln3Ru |  | -20.0124 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 7; `ORC-3HHMRXOKHN.4fc311` |  |
+| Ln3Ru |  | -20.0093 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 8; `ORC-Q53U57HH3F.5836fa` |  |
+| Ln3Ru |  | -19.693 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.dab240` |  |
+| Ln3Ru |  | -19.3496 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.f55d0c` |  |
+| Ln3Ru |  | -19.28 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 9; `ORC-OIQEMJBNWZ.e8d69a` |  |
+| Ln3Ru |  | -19.264 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Oses 2018_ [doi](https://doi.org/10.1021/acs.jcim.8b00393) | Table 3, p. 9, row 11; `ORC-GGPUDRKAVZ.25c900` |  |
+| Ln3Ru |  | -17.801 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.2f3003` |  |
+| Ln3Ru |  | -14.8361 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.9d674d` |  |
+| Ln3Ru |  | -12.9176 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 10; `ORC-K3SFZ3O4KW.384ca4` |  |
+| LnRu2 |  | -41.9778 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 61; `ORC-DTS5P7SSTW.287cf2` |  |
+| LnRu2 |  | -32.2203 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 68; `ORC-RY67VPLQVK.cc7113` |  |
+| LnRu2 |  | -30.848 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 65; `ORC-YCWDPGSSKB.0c8884` |  |
+| LnRu2 |  | -29.721 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.44794f` |  |
+| LnRu2 |  | -29.72 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.fef780` |  |
+| LnRu2 |  | -28.0524 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Choudhary 2020_ [doi](https://doi.org/10.1038/s41524-020-00440-1) | Table 3, p. 9, row 66; `ORC-XKYDVKSDWB.f5c433` |  |
 | LnRu2 |  | -27.9 kJ/mol-atom ± 1.5 | 298.15 | experimental |  |  | [1] Kardellass 2023; _cites Selhaoui 1993_ [doi](https://doi.org/10.1515/ijmr-1993-841103) | Table 3, p. 9, row 57; `ORC-W5KLNF6CIZ.0d1a40` |  |
-| LnRu2 |  | -27.281 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 64; `ORC-7GUKHO3CKW.9a9739` |  |
-| LnRu2 |  | -27.2586 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 67; `ORC-LGWTRKSQ2T.a34fe1` |  |
-| LnRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 62; `ORC-26O4L7E3P4.08c42e` |  |
-| LnRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 63; `ORC-E7PQROTPL6.336aa0` |  |
-| LnRu2 |  | -22.5988 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.961569` |  |
-| LnRu2 |  | -18.9068 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.d7e760` |  |
-| LnRu2 |  | -14.6208 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.6023de` |  |
+| LnRu2 |  | -27.281 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 64; `ORC-7GUKHO3CKW.de529b` |  |
+| LnRu2 |  | -27.2586 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 67; `ORC-LGWTRKSQ2T.beca9d` |  |
+| LnRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 62; `ORC-26O4L7E3P4.cbace6` |  |
+| LnRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 63; `ORC-E7PQROTPL6.a687c3` |  |
+| LnRu2 |  | -22.5988 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.5dc919` |  |
+| LnRu2 |  | -18.9068 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.75f077` |  |
+| LnRu2 |  | -14.6208 kJ/mol-atom |  | model |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.353891` |  |
 
 ## Other properties
 
@@ -67,27 +67,27 @@ Table: Formation, Ce–Ru–Sm system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -8.81 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.b66726` |  |
-| Entropy of formation; _printed: ΔSf_ | -6.4063 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.f2499e` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.97241 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.e79e5d` |  |
-| Entropy of formation; _printed: ΔSf_ | -16.58 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.a56498` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.50766 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.e6eee0` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.29661 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.910bab` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.98435 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.641503` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.50954 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.a3d4bb` |  |
-| Entropy of formation; _printed: ΔSf_ | -11.34 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.ea94d7` |  |
-| Entropy of formation; _printed: ΔSf_ | -15 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 60; `ORC-F5YP2I6EUK.81af13` |  |
-| Entropy of formation; _printed: ΔSf_ | -14.8 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.2d7d8c` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -10.883 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.dc7a5d` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -12.9433 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.542d60` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -12.8285 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.69a844` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -8.563 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.d26110` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -10.3284 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.492dfc` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -14.3242 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.a9555d` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -17.9224 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.b1690c` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -18.0893 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.e4b71b` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -18.38 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.3df7de` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -14.921 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.a93536` |  |
+| Entropy of formation; _printed: ΔSf_ | -8.81 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.cb37bf` |  |
+| Entropy of formation; _printed: ΔSf_ | -6.4063 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.5e4ef0` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.97241 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.a35fd5` |  |
+| Entropy of formation; _printed: ΔSf_ | -16.58 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.b29b3f` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.50766 J/mol-atom/K |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.7d2a66` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.29661 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.ddf9e8` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.98435 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.89b04e` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.50954 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.f2665c` |  |
+| Entropy of formation; _printed: ΔSf_ | -11.34 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.87f98b` |  |
+| Entropy of formation; _printed: ΔSf_ | -15 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 60; `ORC-F5YP2I6EUK.591159` |  |
+| Entropy of formation; _printed: ΔSf_ | -14.8 J/mol-atom/K |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.000011` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -10.883 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.d0a113` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -12.9433 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.5087c0` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -12.8285 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.556783` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -8.563 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.180939` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -10.3284 kJ/mol-atom |  | Ln3Ru; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.e5b73b` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -14.3242 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.b661ef` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -17.9224 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.349112` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -18.0893 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.b8b1cb` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -18.38 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.54dc88` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -14.921 kJ/mol-atom |  | LnRu2; _alloy: Ru 0, Sm 0_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.7637f7` |  |
 
 ### Crystal structure (6)
 
@@ -110,8 +110,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -121,22 +121,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

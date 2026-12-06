@@ -88,7 +88,7 @@ Table: Phase transition, Hg–Sn system
 | Phase transition | 238.7 K | 238.7 | other: HgSn4: Formation temperature: 238.7 K (10-85 at.% Sn) (a); _alloy: Hg 0.15, Sn 0.85_ | experimental | [1] Yen 2003; _cites Yan-Sho-Syan 1969_ | Table 2, p. 4, row 66; `ORC-G3TOQZEPXR` |  |
 | Phase transition | 238.8 K | 238.8 | other: HgSn4: Formation temperature: 238.8 K (8.7-14.4 at.% Sn) (a); _alloy: Hg 0.913, Sn 0.087_ | experimental | [1] Yen 2003; _cites Gayler 1937_ | Table 2, p. 4, row 64; `ORC-TL6TA7ALM5` |  |
 | Phase transition | 261.1 K | 261.1 | other | model | [1] Yen 2003 | p. 13; `ORC-ZELJTSD3JE.5fbef2` | “This shows up in Fig. 10 by a very similar decomposition temperature of ␦ (261.1 K) and ␥ (262.2 K).” |
-| Phase transition | 262.2 K | 262.2 | other | model | [1] Yen 2003 | p. 13; `ORC-RPDJVCSP7E` | “In fact, recalculating Fig. 10 with the ␦ phase suspended results in a metatectic decomposition of ␥ at 262.2 K, and also the liquidus line is virtually unchanged.” |
+| Phase transition | 262.2 K | 262.2 | other | model | [1] Yen 2003 | p. 13; `ORC-RPDJVCSP7E.38c855` | “In fact, recalculating Fig. 10 with the ␦ phase suspended results in a metatectic decomposition of ␥ at 262.2 K, and also the liquidus line is virtually unchanged.” |
 | Phase transition | 262.2 K | 262.2 | other | model | [1] Yen 2003 | p. 13; `ORC-ZELJTSD3JE.fa3462` | “This shows up in Fig. 10 by a very similar decomposition temperature of ␦ (261.1 K) and ␥ (262.2 K).” |
 | Phase transition | 265 K | 265 | other: γ: Decomposition temperature: 265.00 K (91.4-94.8 at.% Sn) (a); _alloy: Hg 0.086, Sn 0.914_ | experimental | [1] Yen 2003; _cites Smith 1969_ [doi](https://doi.org/10.1179/cmq.1969.8.2.127) | Table 2, p. 4, row 53; `ORC-Q5GXDQI2NX` |  |
 | Phase transition | 298.15 K | 298.15 | γ: Solubility range: 88-92 at.% Sn (298 K) (b) | experimental | [1] Yen 2003; _cites Che 1991_ [doi](https://doi.org/10.1007/bf01130189) | Table 2, p. 4, row 45; `ORC-KTVBZHMUWC` |  |
@@ -127,7 +127,7 @@ Table: Activity / EMF / Gibbs energy, Hg–Sn system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Activity; _printed: aSn_ | 0.927 unspecified | 298.15 |  | model | [1] Yen 2003 | p. 10; `ORC-CTPDLZQNXV` | “At 298 K for instance, aSn rises to 0.927 and then remains constant from xSn⳱ 0.027-0.923.” |
-| Vapour pressure; _printed: vapor pressure_ | 7.502e-4 bar | 344 | ␥ | experimental | [1] Yen 2003; _cites Reynolds 1974_ [doi](https://doi.org/10.1002/jbm.820080604) | p. 4; `ORC-L3J64VNA4A` | “Reynolds also determined the vapor pressure of ␥ phase from weight loss data and gave this value as 7.502 × 10-4 bar at 344 K \[1974Rey\].” |
+| Vapour pressure; _printed: vapor pressure_ | 7.502e-4 bar | 344 | ␥ | experimental | [1] Yen 2003; _cites Reynolds 1974_ [doi](https://doi.org/10.1002/jbm.820080604) | p. 4; `ORC-L3J64VNA4A.603f9a` | “Reynolds also determined the vapor pressure of ␥ phase from weight loss data and gave this value as 7.502 × 10-4 bar at 344 K \[1974Rey\].” |
 
 ### Crystal structure (11)
 
@@ -163,10 +163,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -176,42 +176,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

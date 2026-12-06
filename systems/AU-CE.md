@@ -221,55 +221,55 @@ Table: Enthalpies of formation, Au–Ce system (49)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Au2Ce |  | -71.46 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 10; `ORC-XFUVQWJIG7.eb4a61` |  |
-| Au2Ce | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -70 kJ/mol-atom | 289 | model | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [1] Dong 2013 | Table 4, p. 4, row 12; `ORC-2HJYOYK5WO.66ff00` |  |
+| Au2Ce |  | -71.46 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 10; `ORC-XFUVQWJIG7.acb1f9` |  |
+| Au2Ce | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -70 kJ/mol-atom | 289 | model | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [1] Dong 2013 | Table 4, p. 4, row 12; `ORC-2HJYOYK5WO.415920` |  |
 | Au2Ce | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -57.5 kJ/mol-atom ± 4.7 | 298.15 | experimental | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [1] Dong 2013; _cites Fitzner 1993_ | Table 4, p. 4, row 11; `ORC-FOOEYBCXYF.b7ce88` |  |
-| Au4Ce3 |  | -74.32 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 8; `ORC-H4DX5OGIUJ.72c369` |  |
-| Au4Ce3 | [Au4Ce3](https://data.orchid-project.org/compounds/Au4Ce3.html) | -73.82 kJ/mol-atom | 289 | model |  | -75.24 (oqmd-1484238) | [1] Dong 2013 | Table 4, p. 4, row 9; `ORC-QQ5NW3PT6L.a744f4` |  |
-| Au51Ce14 |  | -57.71 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 14; `ORC-HB4FDN2SJV.7027a3` |  |
+| Au4Ce3 |  | -74.32 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 8; `ORC-H4DX5OGIUJ.72daba` |  |
+| Au4Ce3 | [Au4Ce3](https://data.orchid-project.org/compounds/Au4Ce3.html) | -73.82 kJ/mol-atom | 289 | model |  | -75.24 (oqmd-1484238) | [1] Dong 2013 | Table 4, p. 4, row 9; `ORC-QQ5NW3PT6L.cca316` |  |
+| Au51Ce14 |  | -57.71 kJ/mol-atom | 289 | model |  |  | [1] Dong 2013 | Table 4, p. 4, row 14; `ORC-HB4FDN2SJV.be3685` |  |
 | Au51Ce14 |  | -49.5 kJ/mol-atom ± 2.2 | 298.15 | experimental |  |  | [1] Dong 2013; _cites Fitzner 1993_ | Table 4, p. 4, row 13; `ORC-XMEGCVQUVQ.0e8da6` |  |
-| Au6Ce | [Au6Ce](https://data.orchid-project.org/compounds/Au6Ce.html) | -41.59 kJ/mol-atom | 289 | model | -36.558 (mp-aaackuug) | -40.358 (oqmd-1821063) | [1] Dong 2013 | Table 4, p. 4, row 16; `ORC-3BDCDKS3FG.705d97` |  |
-| Au6Ce |  | -39.76 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 15; `ORC-HCS5Y5VHPZ.ad39d3` |  |
-| AuCe2 | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -59.39 kJ/mol-atom | 289 | model | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [1] Dong 2013 | Table 4, p. 4, row 3; `ORC-O66LPME357.dce0e3` |  |
+| Au6Ce | [Au6Ce](https://data.orchid-project.org/compounds/Au6Ce.html) | -41.59 kJ/mol-atom | 289 | model | -36.558 (mp-aaackuug) | -40.358 (oqmd-1821063) | [1] Dong 2013 | Table 4, p. 4, row 16; `ORC-3BDCDKS3FG.6510e4` |  |
+| Au6Ce |  | -39.76 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 15; `ORC-HCS5Y5VHPZ.628eb2` |  |
+| AuCe2 | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -59.39 kJ/mol-atom | 289 | model | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [1] Dong 2013 | Table 4, p. 4, row 3; `ORC-O66LPME357.73e4fd` |  |
 | AuCe2 | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -55 kJ/mol-atom ± 1 | 300 | experimental | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [1] Dong 2013; _cites Ferro 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900969-0) | Table 4, p. 4, row 2; `ORC-LC36P5ST3G.22d965` |  |
-| AuCe2 |  | -50.99 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 1; `ORC-G3N4GWDCFE.3a17a5` |  |
-| Ce2Au | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -61 kJ/mol-atom | 298.15 | model | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [2] Moustaine 2016 | Table 2, p. 3, row 4; `ORC-I6GM274ODM.33b7f7` |  |
-| Ce2Au | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -59.39 kJ/mol-atom | 298.15 | model | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 3; `ORC-KDL6FTJ5DC.6fc601` |  |
+| AuCe2 |  | -50.99 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 1; `ORC-G3N4GWDCFE.aa5dfa` |  |
+| Ce2Au | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -61 kJ/mol-atom | 298.15 | model | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [2] Moustaine 2016 | Table 2, p. 3, row 4; `ORC-I6GM274ODM.a64683` |  |
+| Ce2Au | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -59.39 kJ/mol-atom | 298.15 | model | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 3; `ORC-KDL6FTJ5DC.791dc3` |  |
 | Ce2Au | [AuCe2](https://data.orchid-project.org/compounds/AuCe2.html) | -55 kJ/mol-atom ± 1 | 298.15 | experimental | -33.544 (mp-aaacksso) | -50.205 (oqmd-1520580) | [2] Moustaine 2016; _cites Ferro 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900969-0) | Table 2, p. 3, row 1; `ORC-YG5VZSJBNB` |  |
-| Ce2Au |  | -50.99 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 2; `ORC-I5RYCRWVMX` |  |
-| Ce9Au11 |  | -75.9 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016 | Table 2, p. 3, row 30; `ORC-RUU4NLPF7U.8fa97c` |  |
-| Ce9Au11 |  | -73.82 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 29; `ORC-GTUK2PV6HH.3435df` |  |
-| CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -73 kJ/mol-atom | 1123 | experimental | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites LomelloeTafin 2006_ | Table 2, p. 3, row 16; `ORC-DHKTM2TLJO` |  |
+| Ce2Au |  | -50.99 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 2; `ORC-I5RYCRWVMX.adc128` |  |
+| Ce9Au11 |  | -75.9 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016 | Table 2, p. 3, row 30; `ORC-RUU4NLPF7U.1089a7` |  |
+| Ce9Au11 |  | -73.82 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 29; `ORC-GTUK2PV6HH.a562a6` |  |
+| CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -73 kJ/mol-atom | 1123 | experimental | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites LomelloeTafin 2006_ | Table 2, p. 3, row 16; `ORC-DHKTM2TLJO.a43040` |  |
 | CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -71.5 kJ/mol-atom ± 2 | 1123 | experimental | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites Janghorban 1994_ | Table 2, p. 3, row 15; `ORC-XLRYQNPQ34` |  |
-| CeAu2 |  | -71.46 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 18; `ORC-PJWX7ZZH5C` |  |
+| CeAu2 |  | -71.46 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 18; `ORC-PJWX7ZZH5C.bce22f` |  |
 | CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -70.6 kJ/mol-atom ± 2 | 298.15 | experimental | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites Janghorban 1994_ | Table 2, p. 3, row 19; `ORC-PWC4XQVDFG` |  |
-| CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -70 kJ/mol-atom | 298.15 | model | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 20; `ORC-2T46IJA7OZ.610779` |  |
-| CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -66 kJ/mol-atom | 298.15 | model | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016 | Table 2, p. 3, row 21; `ORC-HO7VS3YBUU.90e875` |  |
+| CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -70 kJ/mol-atom | 298.15 | model | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 20; `ORC-2T46IJA7OZ.caa827` |  |
+| CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -66 kJ/mol-atom | 298.15 | model | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016 | Table 2, p. 3, row 21; `ORC-HO7VS3YBUU.9d75ca` |  |
 | CeAu2 | [Au2Ce](https://data.orchid-project.org/compounds/Au2Ce.html) | -57.5 kJ/mol-atom ± 4.7 | 298.15 | experimental | -65.398 (mp-aaacjhwc) | -73.098 (oqmd-2025792) | [2] Moustaine 2016; _cites Fitzner 1993_ [doi](https://doi.org/10.1007/bf02657857) | Table 2, p. 3, row 17; `ORC-MDDDPLJSRA` |  |
-| CeAu6 | [Au6Ce](https://data.orchid-project.org/compounds/Au6Ce.html) | -45.8 kJ/mol-atom | 298.15 | model | -36.558 (mp-aaackuug) | -40.358 (oqmd-1821063) | [2] Moustaine 2016 | Table 2, p. 3, row 33; `ORC-5XMJOX66DF.deabbb` |  |
-| CeAu6 | [Au6Ce](https://data.orchid-project.org/compounds/Au6Ce.html) | -41.59 kJ/mol-atom | 298.15 | model | -36.558 (mp-aaackuug) | -40.358 (oqmd-1821063) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 32; `ORC-3SLITIVUXT.a94151` |  |
-| CeAu6 |  | -39.76 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 31; `ORC-Y4KGJYHW7Y` |  |
-| αAuCe | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -76.02 kJ/mol-atom | 289 | model | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [1] Dong 2013 | Table 4, p. 4, row 7; `ORC-JIP2AIABXI.caab2e` |  |
-| αAuCe |  | -75.36 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 5; `ORC-JTTISQ65F3.427862` |  |
+| CeAu6 | [Au6Ce](https://data.orchid-project.org/compounds/Au6Ce.html) | -45.8 kJ/mol-atom | 298.15 | model | -36.558 (mp-aaackuug) | -40.358 (oqmd-1821063) | [2] Moustaine 2016 | Table 2, p. 3, row 33; `ORC-5XMJOX66DF.434682` |  |
+| CeAu6 | [Au6Ce](https://data.orchid-project.org/compounds/Au6Ce.html) | -41.59 kJ/mol-atom | 298.15 | model | -36.558 (mp-aaackuug) | -40.358 (oqmd-1821063) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 32; `ORC-3SLITIVUXT.21ba8f` |  |
+| CeAu6 |  | -39.76 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 31; `ORC-Y4KGJYHW7Y.78f2f3` |  |
+| αAuCe | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -76.02 kJ/mol-atom | 289 | model | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [1] Dong 2013 | Table 4, p. 4, row 7; `ORC-JIP2AIABXI.fcdb02` |  |
+| αAuCe |  | -75.36 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 5; `ORC-JTTISQ65F3.f8abdc` |  |
 | αAuCe | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -62.8 kJ/mol-atom ± 4.2 | 298.15 | experimental | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [1] Dong 2013; _cites Fitzner 1993_ | Table 4, p. 4, row 6; `ORC-NI6RI3T7HM.c26ff9` |  |
-| αCe14Au51 |  | -57.71 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 26; `ORC-623GB6EO3D.fc5d45` |  |
-| αCe14Au51 |  | -55.99 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016 | Table 2, p. 3, row 27; `ORC-GTQ3UJBWPM.418ac2` |  |
+| αCe14Au51 |  | -57.71 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 26; `ORC-623GB6EO3D.c579b9` |  |
+| αCe14Au51 |  | -55.99 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016 | Table 2, p. 3, row 27; `ORC-GTQ3UJBWPM.e2a9bf` |  |
 | αCe14Au51 |  | -55 kJ/mol-atom ± 1.7 | 1123 | experimental |  |  | [2] Moustaine 2016; _cites Janghorban 1994_ | Table 2, p. 3, row 22; `ORC-QJDXXXFN2P` |  |
 | αCe14Au51 |  | -53.2 kJ/mol-atom ± 1.9 | 298.15 | experimental |  |  | [2] Moustaine 2016; _cites Janghorban 1994_ | Table 2, p. 3, row 24; `ORC-3EJL3XSNS3` |  |
 | αCe14Au51 |  | -49.5 kJ/mol-atom ± 2.2 | 298.15 | experimental |  |  | [2] Moustaine 2016; _cites Fitzner 1993_ [doi](https://doi.org/10.1007/bf02657857) | Table 2, p. 3, row 25; `ORC-YWV2PVBMJG` |  |
 | αCe14Au51 |  | -44 kJ/mol-atom ± 5 | 1223 | experimental |  |  | [2] Moustaine 2016; _cites LomelloeTafin 2006_ | Table 2, p. 3, row 23; `ORC-BTF2MJDJVD` |  |
-| αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -78.6 kJ/mol-atom | 298.15 | model | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016 | Table 2, p. 3, row 11; `ORC-XXBF3XDCEJ.b4c708` |  |
+| αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -78.6 kJ/mol-atom | 298.15 | model | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016 | Table 2, p. 3, row 11; `ORC-XXBF3XDCEJ.434537` |  |
 | αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -76.2 kJ/mol-atom ± 1.9 | 298.15 | experimental | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Janghorban 1994_ | Table 2, p. 3, row 8; `ORC-FAAZ6UT4FO` |  |
-| αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -76.02 kJ/mol-atom | 298.15 | model | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 10; `ORC-WDARYK2CEP.109899` |  |
-| αCeAu |  | -75.36 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 6; `ORC-KI6DB4ZQSO` |  |
+| αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -76.02 kJ/mol-atom | 298.15 | model | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 10; `ORC-WDARYK2CEP.1253bd` |  |
+| αCeAu |  | -75.36 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 6; `ORC-KI6DB4ZQSO.aa7af1` |  |
 | αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -75.2 kJ/mol-atom ± 1.4 | 1123 | experimental | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Janghorban 1994_ | Table 2, p. 3, row 7; `ORC-EYZKHB5PF6` |  |
 | αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -74 kJ/mol-atom ± 1 | 1123 | experimental | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites LomelloeTafin 2006_ | Table 2, p. 3, row 5; `ORC-S6R7TXL4GL` |  |
 | αCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -62.8 kJ/mol-atom ± 4.2 | 298.15 | experimental | -61.504 (mp-aaacgizc) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Fitzner 1993_ [doi](https://doi.org/10.1007/bf02657857) | Table 2, p. 3, row 9; `ORC-C37C5PYFBB` |  |
-| βAuCe |  | -74.71 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 4; `ORC-LRZ7JGSTYI.f7e67c` |  |
-| βCe14Au51 |  | -53.1 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016 | Table 2, p. 3, row 28; `ORC-LWJM5JSKV7.8b5cfd` |  |
-| βCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -79 kJ/mol-atom | 298.15 | model | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [2] Moustaine 2016 | Table 2, p. 3, row 14; `ORC-BGNX57I5U5.4fc311` |  |
-| βCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -75.7 kJ/mol-atom | 298.15 | model | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 13; `ORC-Q2DAWAVRHE.05cf25` |  |
-| βCeAu |  | -74.71 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 12; `ORC-VDSEVXOHKO` |  |
+| βAuCe |  | -74.71 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2013 | Table 4, p. 4, row 4; `ORC-LRZ7JGSTYI.4e6894` |  |
+| βCe14Au51 |  | -53.1 kJ/mol-atom | 298.15 | model |  |  | [2] Moustaine 2016 | Table 2, p. 3, row 28; `ORC-LWJM5JSKV7.44c7cc` |  |
+| βCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -79 kJ/mol-atom | 298.15 | model | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [2] Moustaine 2016 | Table 2, p. 3, row 14; `ORC-BGNX57I5U5.c64456` |  |
+| βCeAu | [AuCe](https://data.orchid-project.org/compounds/AuCe.html) | -75.7 kJ/mol-atom | 298.15 | model | -61.985 (mp-aaacfybf) | -75.308 (oqmd-28133) | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 13; `ORC-Q2DAWAVRHE.d11625` |  |
+| βCeAu |  | -74.71 kJ/mol-atom | 298.15 | DFT |  |  | [2] Moustaine 2016; _cites Blo_ | Table 2, p. 3, row 12; `ORC-VDSEVXOHKO.b31818` |  |
 
 ## Other properties
 
@@ -279,21 +279,21 @@ Table: Formation, Au–Ce system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf°_ | -4.6 J/mol-atom/K | 298.15 | Ce2Au; _alloy: Ce 0.666667_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 4; `ORC-I6GM274ODM.6eb9a8` |  |
-| Entropy of formation; _printed: ΔSf°_ | -7.3464 J/mol-atom/K | 298.15 | Ce2Au; _alloy: Ce 0.666667_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 3; `ORC-KDL6FTJ5DC.06f64c` |  |
-| Entropy of formation; _printed: ΔSf°_ | -1.145 J/mol-atom/K | 298.15 | Ce9Au11; _alloy: Ce 0.45_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 29; `ORC-GTUK2PV6HH.099070` |  |
-| Entropy of formation; _printed: ΔSf°_ | -2.07 J/mol-atom/K | 298.15 | Ce9Au11; _alloy: Ce 0.45_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 30; `ORC-RUU4NLPF7U.8c754c` |  |
-| Entropy of formation; _printed: ΔSf°_ | -0.28 J/mol-atom/K | 298.15 | CeAu2; _alloy: Ce 0.333333_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 20; `ORC-2T46IJA7OZ.8adbd8` |  |
-| Entropy of formation; _printed: ΔSf°_ | -0.97 J/mol-atom/K | 298.15 | CeAu2; _alloy: Ce 0.333333_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 21; `ORC-HO7VS3YBUU.f1c0f6` |  |
-| Entropy of formation; _printed: ΔSf°_ | -2.65 J/mol-atom/K | 298.15 | CeAu6; _alloy: Ce 0.142857_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 32; `ORC-3SLITIVUXT.2164a6` |  |
-| Entropy of formation; _printed: ΔSf°_ | -11.6 J/mol-atom/K | 298.15 | CeAu6; _alloy: Ce 0.142857_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 33; `ORC-5XMJOX66DF.d927b7` |  |
-| Entropy of formation; _printed: ΔSf°_ | -0.66 J/mol-atom/K | 298.15 | αCe14Au51; _alloy: Ce 0.215385_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 26; `ORC-623GB6EO3D.f374a5` |  |
-| Entropy of formation; _printed: ΔSf°_ | -3.1 J/mol-atom/K | 298.15 | αCe14Au51; _alloy: Ce 0.215385_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 27; `ORC-GTQ3UJBWPM.83bb67` |  |
-| Entropy of formation; _printed: ΔSf°_ | -1.23 J/mol-atom/K | 298.15 | αCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 10; `ORC-WDARYK2CEP.0c94ac` |  |
-| Entropy of formation; _printed: ΔSf°_ | -1.98 J/mol-atom/K | 298.15 | αCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 11; `ORC-XXBF3XDCEJ.7f7c17` |  |
-| Entropy of formation; _printed: ΔSf°_ | -5.4 J/mol-atom/K | 298.15 | βCe14Au51; _alloy: Ce 0.215385_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 28; `ORC-LWJM5JSKV7.67bf6f` |  |
-| Entropy of formation; _printed: ΔSf°_ | -2.43 J/mol-atom/K | 298.15 | βCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 14; `ORC-BGNX57I5U5.8812e1` |  |
-| Entropy of formation; _printed: ΔSf°_ | -0.81 J/mol-atom/K | 298.15 | βCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 13; `ORC-Q2DAWAVRHE.6b7d00` |  |
+| Entropy of formation; _printed: ΔSf°_ | -4.6 J/mol-atom/K | 298.15 | Ce2Au; _alloy: Ce 0.666667_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 4; `ORC-I6GM274ODM.64a3e3` |  |
+| Entropy of formation; _printed: ΔSf°_ | -7.3464 J/mol-atom/K | 298.15 | Ce2Au; _alloy: Ce 0.666667_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 3; `ORC-KDL6FTJ5DC.bf6a24` |  |
+| Entropy of formation; _printed: ΔSf°_ | -1.145 J/mol-atom/K | 298.15 | Ce9Au11; _alloy: Ce 0.45_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 29; `ORC-GTUK2PV6HH.2d12f2` |  |
+| Entropy of formation; _printed: ΔSf°_ | -2.07 J/mol-atom/K | 298.15 | Ce9Au11; _alloy: Ce 0.45_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 30; `ORC-RUU4NLPF7U.e6bad2` |  |
+| Entropy of formation; _printed: ΔSf°_ | -0.28 J/mol-atom/K | 298.15 | CeAu2; _alloy: Ce 0.333333_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 20; `ORC-2T46IJA7OZ.c6d2d2` |  |
+| Entropy of formation; _printed: ΔSf°_ | -0.97 J/mol-atom/K | 298.15 | CeAu2; _alloy: Ce 0.333333_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 21; `ORC-HO7VS3YBUU.7a398c` |  |
+| Entropy of formation; _printed: ΔSf°_ | -2.65 J/mol-atom/K | 298.15 | CeAu6; _alloy: Ce 0.142857_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 32; `ORC-3SLITIVUXT.f289c8` |  |
+| Entropy of formation; _printed: ΔSf°_ | -11.6 J/mol-atom/K | 298.15 | CeAu6; _alloy: Ce 0.142857_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 33; `ORC-5XMJOX66DF.48ff6b` |  |
+| Entropy of formation; _printed: ΔSf°_ | -0.66 J/mol-atom/K | 298.15 | αCe14Au51; _alloy: Ce 0.215385_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 26; `ORC-623GB6EO3D.cf3652` |  |
+| Entropy of formation; _printed: ΔSf°_ | -3.1 J/mol-atom/K | 298.15 | αCe14Au51; _alloy: Ce 0.215385_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 27; `ORC-GTQ3UJBWPM.a800f1` |  |
+| Entropy of formation; _printed: ΔSf°_ | -1.23 J/mol-atom/K | 298.15 | αCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 10; `ORC-WDARYK2CEP.4ac0a0` |  |
+| Entropy of formation; _printed: ΔSf°_ | -1.98 J/mol-atom/K | 298.15 | αCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 11; `ORC-XXBF3XDCEJ.37bb61` |  |
+| Entropy of formation; _printed: ΔSf°_ | -5.4 J/mol-atom/K | 298.15 | βCe14Au51; _alloy: Ce 0.215385_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 28; `ORC-LWJM5JSKV7.1faa92` |  |
+| Entropy of formation; _printed: ΔSf°_ | -2.43 J/mol-atom/K | 298.15 | βCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016 | Table 2, p. 3, row 14; `ORC-BGNX57I5U5.f424e1` |  |
+| Entropy of formation; _printed: ΔSf°_ | -0.81 J/mol-atom/K | 298.15 | βCeAu; _alloy: Ce 0.5_ | model | [2] Moustaine 2016; _cites Dong 2013_ [doi](https://doi.org/10.1016/j.calphad.2013.07.013) | Table 2, p. 3, row 13; `ORC-Q2DAWAVRHE.fbf219` |  |
 
 ### Crystal structure (42)
 
@@ -353,10 +353,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -366,42 +366,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

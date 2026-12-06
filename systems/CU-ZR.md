@@ -704,75 +704,75 @@ Table: Enthalpies of formation, Cu–Zr system (69)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -22.9 kJ/mol-atom | 298.15 | experimental | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 14; `ORC-RAJMF2XBSQ` |  |
-| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -21.226 kJ/mol-atom |  | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 10; `ORC-Z7SKX53DNV` |  |
-| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -20.466 kJ/mol-atom | 1123 | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [2] Turchanin 2008 | Table 3, p. 10, row 15; `ORC-KN5WKWI7ZZ.ebe791` |  |
+| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -22.9 kJ/mol-atom | 298.15 | experimental | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 14; `ORC-RAJMF2XBSQ.bb6a52` |  |
+| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -21.226 kJ/mol-atom |  | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 10; `ORC-Z7SKX53DNV.915fde` |  |
+| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -20.466 kJ/mol-atom | 1123 | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [2] Turchanin 2008 | Table 3, p. 10, row 15; `ORC-KN5WKWI7ZZ.df1557` |  |
 | Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -20.272 kJ/mol-atom ± 0.259 | 1123 | experimental | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 13; `ORC-BGGPICFMTF.a7b5c8` |  |
-| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -14.2206 kJ/mol-atom |  | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994 | Table 1, p. 1, row 12; `ORC-GZRTU6R3RN` |  |
+| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -14.2206 kJ/mol-atom |  | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994 | Table 1, p. 1, row 12; `ORC-GZRTU6R3RN.7cafbb` |  |
 | Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -12.31 kJ/mol-atom ± 0.24 | 298.15 | experimental | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [2] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 10, row 12; `ORC-HY37OYY4XL` |  |
-| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -12.31 kJ/mol-atom | 298.15 | experimental | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 13; `ORC-RS5VZK3PGA` |  |
-| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -6.73512 kJ/mol-atom |  | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 11; `ORC-Q24FOEHKDS` |  |
-| Cu10Zr7-φ |  | -18.75 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 12; `ORC-DKIOATWOOJ.efb051` |  |
-| Cu10Zr7-φ |  | -16.13 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 11; `ORC-QRSRH2YRHU.4f9566` |  |
-| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -25.2 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 7; `ORC-FRYS46X5X3` |  |
+| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -12.31 kJ/mol-atom | 298.15 | experimental | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 13; `ORC-RS5VZK3PGA.fb625d` |  |
+| Cu10Zr7 | [Cu10Zr7](https://data.orchid-project.org/compounds/Cu10Zr7.html) | -6.73512 kJ/mol-atom |  | model | -15.275 (mp-aaacppnh) | -15.415 (oqmd-20874) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 11; `ORC-Q24FOEHKDS.d480d6` |  |
+| Cu10Zr7-φ |  | -18.75 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 12; `ORC-DKIOATWOOJ.9f3fa4` |  |
+| Cu10Zr7-φ |  | -16.13 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 11; `ORC-QRSRH2YRHU.07c300` |  |
+| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -25.2 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 7; `ORC-FRYS46X5X3.92b9bf` |  |
 | Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -14.07 kJ/mol-atom ± 1.24 | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [2] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 10, row 5; `ORC-24JPYAVIYR` |  |
-| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -14.07 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 6; `ORC-IB2ZSUZN3N` |  |
-| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -12.9756 kJ/mol-atom |  | model | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994 | Table 1, p. 1, row 5; `ORC-24ROGJUP23` |  |
-| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -12.601 kJ/mol-atom | 1123 | model | -15.74 (mp-aaacrfmf) |  | [2] Turchanin 2008 | Table 3, p. 10, row 8; `ORC-OD7NOTHSXW.888658` |  |
-| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -11.23 kJ/mol-atom |  | model | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 3; `ORC-P6A5YOWTSB` |  |
+| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -14.07 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 6; `ORC-IB2ZSUZN3N.e0878e` |  |
+| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -12.9756 kJ/mol-atom |  | model | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994 | Table 1, p. 1, row 5; `ORC-24ROGJUP23.4010c3` |  |
+| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -12.601 kJ/mol-atom | 1123 | model | -15.74 (mp-aaacrfmf) |  | [2] Turchanin 2008 | Table 3, p. 10, row 8; `ORC-OD7NOTHSXW.e1cd8f` |  |
+| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -11.23 kJ/mol-atom |  | model | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 3; `ORC-P6A5YOWTSB.265b6b` |  |
 | Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -10.335 kJ/mol-atom ± 0.076 | 1123 | experimental | -15.74 (mp-aaacrfmf) |  | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 6; `ORC-JTZAQ5DB2I.28d5ac` |  |
-| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -2.90594 kJ/mol-atom |  | model | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 4; `ORC-E2UP7S54J4` |  |
-| Cu51Zr14-β | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -24.3 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [6] Zhou 2010; _cites Meschel 2003_ | Table 2, p. 3, row 9; `ORC-QFC2QRP2ZY.17b92e` |  |
-| Cu51Zr14-β |  | -20.24 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 6; `ORC-ZYBCWXTAZ2.31885f` |  |
-| Cu51Zr14-β | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -14.38 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [6] Zhou 2010; _cites Weihs 1996_ | Table 2, p. 3, row 8; `ORC-Z7KH7YPIS3.2fcf39` |  |
-| Cu51Zr14-β |  | -8.64 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 7; `ORC-MBMFFV7IRO.466d24` |  |
-| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -23.8 kJ/mol-atom | 298.15 | experimental | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 3; `ORC-NPAODKR3OM` |  |
-| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -10.299 kJ/mol-atom |  | model | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [7] Zeng 1994 | Table 1, p. 1, row 2; `ORC-B3EXWSWTHB` |  |
-| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -10.286 kJ/mol-atom | 1123 | model | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [2] Turchanin 2008 | Table 3, p. 10, row 4; `ORC-3GZRZLZSDT.3f5ff6` |  |
+| Cu51Zr14 | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -2.90594 kJ/mol-atom |  | model | -15.74 (mp-aaacrfmf) |  | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 4; `ORC-E2UP7S54J4.e31828` |  |
+| Cu51Zr14-β | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -24.3 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [6] Zhou 2010; _cites Meschel 2003_ | Table 2, p. 3, row 9; `ORC-QFC2QRP2ZY.7d8a23` |  |
+| Cu51Zr14-β |  | -20.24 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 6; `ORC-ZYBCWXTAZ2.f916f4` |  |
+| Cu51Zr14-β | [Cu51Zr14](https://data.orchid-project.org/compounds/Cu51Zr14.html) | -14.38 kJ/mol-atom | 298.15 | experimental | -15.74 (mp-aaacrfmf) |  | [6] Zhou 2010; _cites Weihs 1996_ | Table 2, p. 3, row 8; `ORC-Z7KH7YPIS3.24886d` |  |
+| Cu51Zr14-β |  | -8.64 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 7; `ORC-MBMFFV7IRO.39f864` |  |
+| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -23.8 kJ/mol-atom | 298.15 | experimental | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 3; `ORC-NPAODKR3OM.d0351d` |  |
+| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -10.299 kJ/mol-atom |  | model | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [7] Zeng 1994 | Table 1, p. 1, row 2; `ORC-B3EXWSWTHB.8abd59` |  |
+| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -10.286 kJ/mol-atom | 1123 | model | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [2] Turchanin 2008 | Table 3, p. 10, row 4; `ORC-3GZRZLZSDT.063184` |  |
 | Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -9.624 kJ/mol-atom ± 0.077 | 1123 | experimental | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 2; `ORC-NZAYQW3LOM.274579` |  |
 | Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -8.7 kJ/mol-atom ± 1.9 | 298.15 | experimental | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [2] Turchanin 2008; _cites Sommer 1989_ [doi](https://doi.org/10.1515/ijmr-1989-800410) | Table 3, p. 10, row 1; `ORC-56OXWXS2EA` |  |
-| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -2.20724 kJ/mol-atom |  | model | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 1; `ORC-TNYB3K5EAW` |  |
-| Cu5Zr-C15b |  | -12.52 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 5; `ORC-5TCG7OWJVA.7c6741` |  |
-| Cu5Zr-C15b |  | -11.37 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 3; `ORC-X6K44ARSYL.86934d` |  |
-| Cu5Zr-C15b |  | -11.25 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 4; `ORC-GVSSGX6BPD.90d914` |  |
-| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -16.2 kJ/mol-atom | 298.15 | experimental | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 10; `ORC-BAK334PAP7` |  |
-| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -15.816 kJ/mol-atom |  | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 7; `ORC-DAASBEB5UU` |  |
-| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -14.788 kJ/mol-atom | 1123 | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [2] Turchanin 2008 | Table 3, p. 10, row 11; `ORC-Q6PF2OXFB4.b799a0` |  |
-| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -13.4603 kJ/mol-atom |  | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [7] Zeng 1994 | Table 1, p. 1, row 9; `ORC-WGO2E6UO7R` |  |
+| Cu5Zr | [Cu5Zr](https://data.orchid-project.org/compounds/Cu5Zr.html) | -2.20724 kJ/mol-atom |  | model | -11.236 (mp-aaaabthb) | -11.305 (oqmd-17177) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 1; `ORC-TNYB3K5EAW.07efe3` |  |
+| Cu5Zr-C15b |  | -12.52 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 5; `ORC-5TCG7OWJVA.2c5075` |  |
+| Cu5Zr-C15b |  | -11.37 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 3; `ORC-X6K44ARSYL.156b13` |  |
+| Cu5Zr-C15b |  | -11.25 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 4; `ORC-GVSSGX6BPD.6a1422` |  |
+| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -16.2 kJ/mol-atom | 298.15 | experimental | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 10; `ORC-BAK334PAP7.184441` |  |
+| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -15.816 kJ/mol-atom |  | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 7; `ORC-DAASBEB5UU.0a1b86` |  |
+| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -14.788 kJ/mol-atom | 1123 | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [2] Turchanin 2008 | Table 3, p. 10, row 11; `ORC-Q6PF2OXFB4.24efe0` |  |
+| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -13.4603 kJ/mol-atom |  | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [7] Zeng 1994 | Table 1, p. 1, row 9; `ORC-WGO2E6UO7R.a7a725` |  |
 | Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -11.982 kJ/mol-atom ± 0.083 | 1123 | experimental | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 9; `ORC-UGI6UJCAPF.4d8255` |  |
-| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -3.24593 kJ/mol-atom |  | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 8; `ORC-2G7QGK43YE` |  |
-| Cu8Zr3-δ |  | -18.21 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 10; `ORC-OMXVCGIYSU.54bd14` |  |
+| Cu8Zr3 | [Cu8Zr3](https://data.orchid-project.org/compounds/Cu8Zr3.html) | -3.24593 kJ/mol-atom |  | model | -16.12 (mp-aaacqazd) | -15.764 (oqmd-2052365) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 8; `ORC-2G7QGK43YE.f00d1e` |  |
+| Cu8Zr3-δ |  | -18.21 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 10; `ORC-OMXVCGIYSU.7f961c` |  |
 | CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.4 kJ/mol-atom ± 0.96 | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [2] Turchanin 2008; _cites Ansara 1982_ [doi](https://doi.org/10.1002/pssa.2210690203) | Table 3, p. 10, row 16; `ORC-CARTMZD2NZ` |  |
-| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.4 kJ/mol-atom | 298.15 | experimental | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Ansara 1982_ [doi](https://doi.org/10.1002/pssa.2210690203) | Table 1, p. 1, row 18; `ORC-ZY5COVKYWI` |  |
-| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.012 kJ/mol-atom |  | model | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 14; `ORC-YOF6JZDQ7B` |  |
+| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.4 kJ/mol-atom | 298.15 | experimental | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Ansara 1982_ [doi](https://doi.org/10.1002/pssa.2210690203) | Table 1, p. 1, row 18; `ORC-ZY5COVKYWI.d07a19` |  |
+| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.012 kJ/mol-atom |  | model | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 14; `ORC-YOF6JZDQ7B.68d51f` |  |
 | CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24 kJ/mol-atom ± 2 | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [2] Turchanin 2008; _cites Sidorov 1989_ | Table 3, p. 10, row 17; `ORC-KHVTE32LGI` |  |
-| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -17.014 kJ/mol-atom | 1123 | model | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [2] Turchanin 2008 | Table 3, p. 10, row 20; `ORC-7NMBB4OMJ5.091190` |  |
+| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -17.014 kJ/mol-atom | 1123 | model | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [2] Turchanin 2008 | Table 3, p. 10, row 20; `ORC-7NMBB4OMJ5.870329` |  |
 | CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -15.179 kJ/mol-atom ± 0.309 | 1123 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 19; `ORC-BOQ5VV67YX.8db5c2` |  |
-| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -10.0521 kJ/mol-atom |  | model | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994 | Table 1, p. 1, row 16; `ORC-EEUTGR2YN4` |  |
+| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -10.0521 kJ/mol-atom |  | model | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994 | Table 1, p. 1, row 16; `ORC-EEUTGR2YN4.9db634` |  |
 | CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -9.05 kJ/mol-atom ± 1.18 | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [2] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 10, row 18; `ORC-DQ35XUMV5X` |  |
-| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -9.05 kJ/mol-atom | 298.15 | experimental | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 17; `ORC-RPTAM6KOJB` |  |
-| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -7.33717 kJ/mol-atom |  | model | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 15; `ORC-W5UO7VRS4Z` |  |
-| CuZr-B19' |  | -11.97 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Zhou 2008_ | Table 2, p. 3, row 19; `ORC-H2AUWNHPMC.c45936` |  |
-| CuZr-B2 | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.4 kJ/mol-atom | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [6] Zhou 2010; _cites Ansara 1982_ | Table 2, p. 3, row 16; `ORC-6KVB57WVNQ.3bf3a8` |  |
-| CuZr-B2 |  | -12.71 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 15; `ORC-5TEI2DLH4X.4f5a7d` |  |
-| CuZr-B2 |  | -10.58 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 13; `ORC-ZWFODO6HRM.35f0e8` |  |
-| CuZr-B2 |  | -10.53 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 14; `ORC-KGNQKQQYYY.788a48` |  |
-| CuZr-B2 | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -9.05 kJ/mol-atom | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [6] Zhou 2010; _cites Kleppa 1982_ | Table 2, p. 3, row 17; `ORC-OXE64SWUWN.758ad3` |  |
-| CuZr-B33 |  | -12.13 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Zhou 2008_ | Table 2, p. 3, row 18; `ORC-FIF2IA5T56.d73b1e` |  |
-| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -23.635 kJ/mol-atom | 1123 | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [2] Turchanin 2008 | Table 3, p. 10, row 25; `ORC-Q7QRSAFCGF.d6fd74` |  |
+| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -9.05 kJ/mol-atom | 298.15 | experimental | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 17; `ORC-RPTAM6KOJB.273d66` |  |
+| CuZr | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -7.33717 kJ/mol-atom |  | model | -12.296 (mp-aaacjlri) | -12.626 (oqmd-756640) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 15; `ORC-W5UO7VRS4Z.aec6bd` |  |
+| CuZr-B19' |  | -11.97 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Zhou 2008_ | Table 2, p. 3, row 19; `ORC-H2AUWNHPMC.7ae5a7` |  |
+| CuZr-B2 | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -24.4 kJ/mol-atom | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [6] Zhou 2010; _cites Ansara 1982_ | Table 2, p. 3, row 16; `ORC-6KVB57WVNQ.5aca29` |  |
+| CuZr-B2 |  | -12.71 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 15; `ORC-5TEI2DLH4X.207acf` |  |
+| CuZr-B2 |  | -10.58 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 13; `ORC-ZWFODO6HRM.03ab39` |  |
+| CuZr-B2 |  | -10.53 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 14; `ORC-KGNQKQQYYY.f0e465` |  |
+| CuZr-B2 | [CuZr](https://data.orchid-project.org/compounds/CuZr.html) | -9.05 kJ/mol-atom | 298.15 | experimental | -10.392 (mp-aaaaadha) | -10.297 (oqmd-116222) | [6] Zhou 2010; _cites Kleppa 1982_ | Table 2, p. 3, row 17; `ORC-OXE64SWUWN.6b1f97` |  |
+| CuZr-B33 |  | -12.13 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Zhou 2008_ | Table 2, p. 3, row 18; `ORC-FIF2IA5T56.3f257c` |  |
+| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -23.635 kJ/mol-atom | 1123 | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [2] Turchanin 2008 | Table 3, p. 10, row 25; `ORC-Q7QRSAFCGF.f5fad4` |  |
 | CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.3 kJ/mol-atom ± 0.84 | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [2] Turchanin 2008; _cites Ansara 1982_ [doi](https://doi.org/10.1002/pssa.2210690203) | Table 3, p. 10, row 21; `ORC-VHAJF2JPU7` |  |
-| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.3 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Ansara 1982_ [doi](https://doi.org/10.1002/pssa.2210690203) | Table 1, p. 1, row 23; `ORC-WTCXIG4YL5` |  |
-| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.167 kJ/mol-atom |  | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 19; `ORC-4O63PEMO7L` |  |
+| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.3 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Ansara 1982_ [doi](https://doi.org/10.1002/pssa.2210690203) | Table 1, p. 1, row 23; `ORC-WTCXIG4YL5.86914c` |  |
+| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.167 kJ/mol-atom |  | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Saunders 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990001-x) | Table 1, p. 1, row 19; `ORC-4O63PEMO7L.596d1b` |  |
 | CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -16.992 kJ/mol-atom ± 0.357 | 1123 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 23; `ORC-OEHV7BOUW4.30a770` |  |
 | CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -16.6 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 24; `ORC-CTPZLFUS73` |  |
-| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -14.6347 kJ/mol-atom |  | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994 | Table 1, p. 1, row 21; `ORC-R6D4YFJKFC` |  |
-| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -12.7269 kJ/mol-atom |  | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 20; `ORC-DOPI6CHTBR` |  |
+| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -14.6347 kJ/mol-atom |  | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994 | Table 1, p. 1, row 21; `ORC-R6D4YFJKFC.eb4304` |  |
+| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -12.7269 kJ/mol-atom |  | model | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Luoma 1991_ | Table 1, p. 1, row 20; `ORC-DOPI6CHTBR.a31975` |  |
 | CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -10.95 kJ/mol-atom ± 0.69 | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [2] Turchanin 2008; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 3, p. 10, row 22; `ORC-5G57U47LYS` |  |
-| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -10.95 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 22; `ORC-QMSX4XOHF5` |  |
-| CuZr2-C11b | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.3 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.184 (oqmd-19518) | [6] Zhou 2010; _cites Ansara 1982_ | Table 2, p. 3, row 22; `ORC-4S2JJAUX2T.845100` |  |
-| CuZr2-C11b |  | -14.52 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 21; `ORC-VQSIWOBCK4.3a80eb` |  |
-| CuZr2-C11b |  | -13.84 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 20; `ORC-3ZQFHDEH6W.183131` |  |
-| CuZr2-C11b | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -10.95 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.184 (oqmd-19518) | [6] Zhou 2010; _cites Kleppa 1982_ | Table 2, p. 3, row 23; `ORC-Z7HLPTB6RW.a245e9` |  |
+| CuZr2 | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -10.95 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.274 (oqmd-1895393) | [7] Zeng 1994; _cites Kleppa 1982_ [doi](https://doi.org/10.1007/bf02667755) | Table 1, p. 1, row 22; `ORC-QMSX4XOHF5.d448b2` |  |
+| CuZr2-C11b | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -17.3 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.184 (oqmd-19518) | [6] Zhou 2010; _cites Ansara 1982_ | Table 2, p. 3, row 22; `ORC-4S2JJAUX2T.1202b8` |  |
+| CuZr2-C11b |  | -14.52 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010; _cites Ghosh 2007_ | Table 2, p. 3, row 21; `ORC-VQSIWOBCK4.13772c` |  |
+| CuZr2-C11b |  | -13.84 kJ/mol-atom | 0 | DFT |  |  | [6] Zhou 2010 | Table 2, p. 3, row 20; `ORC-3ZQFHDEH6W.a68797` |  |
+| CuZr2-C11b | [CuZr2](https://data.orchid-project.org/compounds/CuZr2.html) | -10.95 kJ/mol-atom | 298.15 | experimental | -12.941 (mp-aaaaaahl) | -13.184 (oqmd-19518) | [6] Zhou 2010; _cites Kleppa 1982_ | Table 2, p. 3, row 23; `ORC-Z7HLPTB6RW.c524a0` |  |
 
 ## Other properties
 
@@ -869,17 +869,17 @@ Table: Formation, Cu–Zr system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Entropy of formation; _printed: ΔfS_ | -7.28 J/mol-atom/K ± 0.27 | 1123 | Cu10Zr7; _alloy: Zr 0.411765_ | experimental | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 13; `ORC-BGGPICFMTF.cba5c2` |  |
-| Entropy of formation; _printed: ΔfS_ | -4.28 J/mol-atom/K | 1123 | Cu10Zr7; _alloy: Zr 0.411765_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 15; `ORC-KN5WKWI7ZZ.8ac1e2` |  |
+| Entropy of formation; _printed: ΔfS_ | -4.28 J/mol-atom/K | 1123 | Cu10Zr7; _alloy: Zr 0.411765_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 15; `ORC-KN5WKWI7ZZ.85ac26` |  |
 | Entropy of formation; _printed: ΔfS_ | 0 J/mol-atom/K ± 0.08 | 1123 | Cu51Zr14; _alloy: Zr 0.215385_ | experimental | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 6; `ORC-JTZAQ5DB2I.b6337f` |  |
-| Entropy of formation; _printed: ΔfS_ | 0 J/mol-atom/K | 1123 | Cu51Zr14; _alloy: Zr 0.215385_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 8; `ORC-OD7NOTHSXW.e7509a` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.3 J/mol-atom/K | 1123 | Cu5Zr; _alloy: Zr 0.166667_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 4; `ORC-3GZRZLZSDT.e768f5` |  |
+| Entropy of formation; _printed: ΔfS_ | 0 J/mol-atom/K | 1123 | Cu51Zr14; _alloy: Zr 0.215385_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 8; `ORC-OD7NOTHSXW.d58863` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.3 J/mol-atom/K | 1123 | Cu5Zr; _alloy: Zr 0.166667_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 4; `ORC-3GZRZLZSDT.6e7476` |  |
 | Entropy of formation; _printed: ΔfS_ | -0.6 J/mol-atom/K ± 0.08 | 1123 | Cu5Zr; _alloy: Zr 0.166667_ | experimental | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 2; `ORC-NZAYQW3LOM.2b8fd0` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.88 J/mol-atom/K | 1123 | Cu8Zr3; _alloy: Zr 0.272727_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 11; `ORC-Q6PF2OXFB4.091004` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.88 J/mol-atom/K | 1123 | Cu8Zr3; _alloy: Zr 0.272727_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 11; `ORC-Q6PF2OXFB4.327b72` |  |
 | Entropy of formation; _printed: ΔfS_ | -0.71 J/mol-atom/K ± 0.09 | 1123 | Cu8Zr3; _alloy: Zr 0.272727_ | experimental | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 9; `ORC-UGI6UJCAPF.169818` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.87 J/mol-atom/K | 1123 | CuZr; _alloy: Zr 0.5_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 20; `ORC-7NMBB4OMJ5.13ca95` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.87 J/mol-atom/K | 1123 | CuZr; _alloy: Zr 0.5_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 20; `ORC-7NMBB4OMJ5.e8465f` |  |
 | Entropy of formation; _printed: ΔfS_ | -3.05 J/mol-atom/K ± 0.31 | 1123 | CuZr; _alloy: Zr 0.5_ | experimental | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 19; `ORC-BOQ5VV67YX.662a8a` |  |
 | Entropy of formation; _printed: ΔfS_ | -6.68 J/mol-atom/K ± 0.34 | 1123 | CuZr2; _alloy: Zr 0.666667_ | experimental | [2] Turchanin 2008; _cites Zaitsev 2003_ [doi](https://doi.org/10.1023/a:1022372503921) | Table 3, p. 10, row 23; `ORC-OEHV7BOUW4.59f320` |  |
-| Entropy of formation; _printed: ΔfS_ | -7.76 J/mol-atom/K | 1123 | CuZr2; _alloy: Zr 0.666667_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 25; `ORC-Q7QRSAFCGF.c1ccc4` |  |
+| Entropy of formation; _printed: ΔfS_ | -7.76 J/mol-atom/K | 1123 | CuZr2; _alloy: Zr 0.666667_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 25; `ORC-Q7QRSAFCGF.2c72a9` |  |
 
 ### Heat capacity / entropy / enthalpy (6)
 
@@ -887,12 +887,12 @@ Table: Heat capacity / entropy / enthalpy, Cu–Zr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| sm fusion; _printed: ΔmS_ | 9.95 J/(mole · K) | 1165 | Cu10Zr7; _alloy: Zr 0.411765_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 29; `ORC-AN7GQ6TVEM` |  |
-| sm fusion; _printed: ΔmS_ | 12.61 J/(mole · K) | 1185 | Cu10Zr7; _alloy: Zr 0.411765_ | experimental | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 28; `ORC-POKEJ7RFPP` |  |
-| sm fusion; _printed: ΔmS_ | 8.6 J/(mole · K) | 1279 | CuZr2; _alloy: Zr 0.666667_ | experimental | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 30; `ORC-JFMWP2V2IT` |  |
-| sm fusion; _printed: ΔmS_ | 15.65 J/(mole · K) | 1282 | CuZr2; _alloy: Zr 0.666667_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 31; `ORC-OHSMMALPQH` |  |
-| sm fusion; _printed: ΔmS_ | 9.69 J/(mole · K) | 1382 | Cu51Zr14; _alloy: Zr 0.215385_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 27; `ORC-OKHKCBTCNE` |  |
-| sm fusion; _printed: ΔmS_ | 12.82 J/(mole · K) | 1393 | Cu51Zr14; _alloy: Zr 0.215385_ | experimental | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 26; `ORC-QS2YFGEQ3S` |  |
+| sm fusion; _printed: ΔmS_ | 9.95 J/(mole · K) | 1165 | Cu10Zr7; _alloy: Zr 0.411765_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 29; `ORC-AN7GQ6TVEM.658a29` |  |
+| sm fusion; _printed: ΔmS_ | 12.61 J/(mole · K) | 1185 | Cu10Zr7; _alloy: Zr 0.411765_ | experimental | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 28; `ORC-POKEJ7RFPP.f13a53` |  |
+| sm fusion; _printed: ΔmS_ | 8.6 J/(mole · K) | 1279 | CuZr2; _alloy: Zr 0.666667_ | experimental | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 30; `ORC-JFMWP2V2IT.f23fef` |  |
+| sm fusion; _printed: ΔmS_ | 15.65 J/(mole · K) | 1282 | CuZr2; _alloy: Zr 0.666667_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 31; `ORC-OHSMMALPQH.d97fd1` |  |
+| sm fusion; _printed: ΔmS_ | 9.69 J/(mole · K) | 1382 | Cu51Zr14; _alloy: Zr 0.215385_ | model | [2] Turchanin 2008 | Table 3, p. 10, row 27; `ORC-OKHKCBTCNE.0c41f3` |  |
+| sm fusion; _printed: ΔmS_ | 12.82 J/(mole · K) | 1393 | Cu51Zr14; _alloy: Zr 0.215385_ | experimental | [2] Turchanin 2008; _cites Yamaguchi 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.01.173) | Table 3, p. 10, row 26; `ORC-QS2YFGEQ3S.994087` |  |
 
 ### Activity / EMF / Gibbs energy (84)
 
@@ -900,90 +900,90 @@ Table: Activity / EMF / Gibbs energy, Cu–Zr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Cu; _printed: a(Cu)_ | 0.17 1 | 1191 | liquid; _alloy: Cu 0.553, Zr 0.447_ | model | [3] Wang 2006 | Table 3, p. 7, row 24; `ORC-AQ7AOTMQZL.4cc006` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.215 1 | 1191 | melt; _alloy: Cu 0.553, Zr 0.447_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 23; `ORC-SJAFM2LLZF.98e9e1` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.249 1 | 1223 | liquid; _alloy: Cu 0.595, Zr 0.405_ | model | [3] Wang 2006 | Table 3, p. 7, row 22; `ORC-D7AU7J2EIB.9d5eee` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.293 1 | 1223 | liquid; _alloy: Cu 0.595, Zr 0.405_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 21; `ORC-UQTPQTQMAW.85d3b6` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.149 1 | 1273 | liquid; _alloy: Cu 0.462, Zr 0.538_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 27; `ORC-TZNGIKQ7VA.130c7e` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0807 1 | 1273 | melt; _alloy: Cu 0.462, Zr 0.538_ | model | [3] Wang 2006 | Table 3, p. 7, row 28; `ORC-LD7CL5LFCB.271d5f` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0236 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | model | [3] Wang 2006 | Table 3, p. 7, row 34; `ORC-Q77DLAE7GB.bd0781` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0672 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 33; `ORC-QBFSLHIM2Y.002bdb` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.472 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 17; `ORC-3KYMCK7EM4.a56b41` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.44 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | model | [3] Wang 2006 | Table 3, p. 7, row 18; `ORC-EH6IAUO2NG.384837` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.838 1 | 1373 | liquid; _alloy: Cu 0.85, Zr 0.15_ | model | [3] Wang 2006 | Table 3, p. 7, row 6; `ORC-OVWFFZU6IF.5b83a0` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.811 1 | 1373 | liquid; _alloy: Cu 0.85, Zr 0.15_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 5; `ORC-SQISU6VSCV.19ac6f` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.154 1 | 1423 | liquid; _alloy: Cu 0.511, Zr 0.489_ | model | [3] Wang 2006 | Table 3, p. 7, row 26; `ORC-AMDFCACSBH.7d4893` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.874 1 | 1423 | liquid; _alloy: Cu 0.897, Zr 0.103_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 3; `ORC-KO7RM2QBTG.0610cc` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.244 1 | 1423 | liquid; _alloy: Cu 0.511, Zr 0.489_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 25; `ORC-LC3RLTZB2A.0411d0` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.641 1 | 1423 | liquid; _alloy: Cu 0.755, Zr 0.245_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 11; `ORC-NCKZ3PREPK.55e8b5` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.902 1 | 1423 | melt; _alloy: Cu 0.897, Zr 0.103_ | model | [3] Wang 2006 | Table 3, p. 7, row 4; `ORC-DIDX6VFZX5.9ae6db` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.661 1 | 1423 | melt; _alloy: Cu 0.755, Zr 0.245_ | model | [3] Wang 2006 | Table 3, p. 7, row 12; `ORC-VGZITPKLA5.9db2f8` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.111 1 | 1453 | liquid; _alloy: Cu 0.371, Zr 0.629_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 31; `ORC-X4IWZFAVSX.e02cc2` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0432 1 | 1453 | melt; _alloy: Cu 0.371, Zr 0.629_ | model | [3] Wang 2006 | Table 3, p. 7, row 32; `ORC-KZD6YH2VDP.83169c` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.785 1 | 1523 | liquid; _alloy: Cu 0.801, Zr 0.199_ | model | [3] Wang 2006 | Table 3, p. 7, row 8; `ORC-PRO2KGSCGH.4b298d` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.746 1 | 1523 | melt; _alloy: Cu 0.801, Zr 0.199_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 7; `ORC-JN3BU3V3UQ.41bcb0` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.57 1 | 1550 | liquid; _alloy: Cu 0.692, Zr 0.308_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 15; `ORC-LMNMH76YJK.4b0091` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.535 1 | 1550 | melt; _alloy: Cu 0.692, Zr 0.308_ | model | [3] Wang 2006 | Table 3, p. 7, row 16; `ORC-2WMVT745V6.6baea4` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.733 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 9; `ORC-5OZGTSNZVA.3a2b7e` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.751 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | model | [3] Wang 2006 | Table 3, p. 7, row 10; `ORC-X6Y4FTGPAN.3fbf8a` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0746 1 | 1573 | liquid; _alloy: Cu 0.41, Zr 0.59_ | model | [3] Wang 2006 | Table 3, p. 7, row 30; `ORC-XEDXRMDT4P.8cd2ff` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.173 1 | 1573 | melt; _alloy: Cu 0.41, Zr 0.59_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 29; `ORC-S3UQLI7BPF.05e5cd` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.633 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | model | [3] Wang 2006 | Table 3, p. 7, row 14; `ORC-H2OOKTUZCC.3bcfb3` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0178 1 | 1623 | liquid; _alloy: Cu 0.251, Zr 0.749_ | model | [3] Wang 2006 | Table 3, p. 7, row 38; `ORC-IEVSXBE66O.62a9bd` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0573 1 | 1623 | liquid; _alloy: Cu 0.251, Zr 0.749_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 37; `ORC-TY3NGMQR4C.03f1ba` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.634 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 13; `ORC-ZROKVQJL2B.9a73df` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.954 1 | 1673 | liquid; _alloy: Cu 0.949, Zr 0.051_ | model | [3] Wang 2006 | Table 3, p. 7, row 2; `ORC-3SOWKONKY4.a8425d` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0292 1 | 1673 | liquid; _alloy: Cu 0.295, Zr 0.705_ | model | [3] Wang 2006 | Table 3, p. 7, row 36; `ORC-GEL6SZZHLI.83f50a` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.949 1 | 1673 | melt; _alloy: Cu 0.949, Zr 0.051_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 1; `ORC-5MP57ADSXW.538c92` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0885 1 | 1673 | melt; _alloy: Cu 0.295, Zr 0.705_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 35; `ORC-FU36JJPD4E.072b4c` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.501 1 | 1723 | liquid; _alloy: Cu 0.63, Zr 0.37_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 19; `ORC-CZKA3JE6K5.8b5cce` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.423 1 | 1723 | melt; _alloy: Cu 0.63, Zr 0.37_ | model | [3] Wang 2006 | Table 3, p. 7, row 20; `ORC-R4DMMVGBF5.06debc` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0449 1 | 1773 | liquid; _alloy: Cu 0.203, Zr 0.797_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 39; `ORC-7LBBMU2S24.d13dc2` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0147 1 | 1773 | liquid; _alloy: Cu 0.203, Zr 0.797_ | model | [3] Wang 2006 | Table 3, p. 7, row 40; `ORC-HK3UZCOV44.911141` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.0278 1 | 1823 | liquid; _alloy: Cu 0.15, Zr 0.85_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 41; `ORC-2KRHGPYFBW.5f228b` |  |
-| Activity Cu; _printed: a(Cu)_ | 0.00996 1 | 1823 | liquid; _alloy: Cu 0.15, Zr 0.85_ | model | [3] Wang 2006 | Table 3, p. 7, row 42; `ORC-53NFUIBR57.855fcc` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0675 1 | 1191 | liquid; _alloy: Cu 0.553, Zr 0.447_ | model | [3] Wang 2006 | Table 3, p. 7, row 24; `ORC-AQ7AOTMQZL.4d7b93` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.112 1 | 1191 | liquid; _alloy: Cu 0.553, Zr 0.447_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 23; `ORC-SJAFM2LLZF.c6fe55` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0869 1 | 1223 | liquid; _alloy: Cu 0.595, Zr 0.405_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 21; `ORC-UQTPQTQMAW.574bb4` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0445 1 | 1223 | melt; _alloy: Cu 0.595, Zr 0.405_ | model | [3] Wang 2006 | Table 3, p. 7, row 22; `ORC-D7AU7J2EIB.14d891` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.222 1 | 1273 | liquid; _alloy: Cu 0.462, Zr 0.538_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 27; `ORC-TZNGIKQ7VA.816fb1` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.18 1 | 1273 | melt; _alloy: Cu 0.462, Zr 0.538_ | model | [3] Wang 2006 | Table 3, p. 7, row 28; `ORC-LD7CL5LFCB.2bb348` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.437 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | model | [3] Wang 2006 | Table 3, p. 7, row 34; `ORC-Q77DLAE7GB.2ea175` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.408 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 33; `ORC-QBFSLHIM2Y.2f907e` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0624 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 17; `ORC-3KYMCK7EM4.74e5cc` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.024 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | model | [3] Wang 2006 | Table 3, p. 7, row 18; `ORC-EH6IAUO2NG.2a190d` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0127 1 | 1373 | liquid; _alloy: Cu 0.85, Zr 0.15_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 5; `ORC-SQISU6VSCV.2d7227` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0037 1 | 1373 | melt; _alloy: Cu 0.85, Zr 0.15_ | model | [3] Wang 2006 | Table 3, p. 7, row 6; `ORC-OVWFFZU6IF.21957a` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.133 1 | 1423 | liquid; _alloy: Cu 0.511, Zr 0.489_ | model | [3] Wang 2006 | Table 3, p. 7, row 26; `ORC-AMDFCACSBH.654289` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.00265 1 | 1423 | liquid; _alloy: Cu 0.897, Zr 0.103_ | model | [3] Wang 2006 | Table 3, p. 7, row 4; `ORC-DIDX6VFZX5.798c63` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0372 1 | 1423 | liquid; _alloy: Cu 0.755, Zr 0.245_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 11; `ORC-NCKZ3PREPK.a50b1d` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.00858 1 | 1423 | melt; _alloy: Cu 0.897, Zr 0.103_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 3; `ORC-KO7RM2QBTG.0341a1` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.197 1 | 1423 | melt; _alloy: Cu 0.511, Zr 0.489_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 25; `ORC-LC3RLTZB2A.cc350b` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0113 1 | 1423 | melt; _alloy: Cu 0.755, Zr 0.245_ | model | [3] Wang 2006 | Table 3, p. 7, row 12; `ORC-VGZITPKLA5.6329f8` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.38 1 | 1453 | liquid; _alloy: Cu 0.371, Zr 0.629_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 31; `ORC-X4IWZFAVSX.4c1922` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.382 1 | 1453 | melt; _alloy: Cu 0.371, Zr 0.629_ | model | [3] Wang 2006 | Table 3, p. 7, row 32; `ORC-KZD6YH2VDP.54cb32` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0287 1 | 1523 | liquid; _alloy: Cu 0.801, Zr 0.199_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 7; `ORC-JN3BU3V3UQ.11fa96` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.00813 1 | 1523 | liquid; _alloy: Cu 0.801, Zr 0.199_ | model | [3] Wang 2006 | Table 3, p. 7, row 8; `ORC-PRO2KGSCGH.694ff1` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0273 1 | 1550 | liquid; _alloy: Cu 0.692, Zr 0.308_ | model | [3] Wang 2006 | Table 3, p. 7, row 16; `ORC-2WMVT745V6.0fb0a5` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0755 1 | 1550 | liquid; _alloy: Cu 0.692, Zr 0.308_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 15; `ORC-LMNMH76YJK.9d5bcf` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0375 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 9; `ORC-5OZGTSNZVA.32d0af` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.349 1 | 1573 | liquid; _alloy: Cu 0.41, Zr 0.59_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 29; `ORC-S3UQLI7BPF.3499ee` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0111 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | model | [3] Wang 2006 | Table 3, p. 7, row 10; `ORC-X6Y4FTGPAN.1fb007` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.313 1 | 1573 | liquid; _alloy: Cu 0.41, Zr 0.59_ | model | [3] Wang 2006 | Table 3, p. 7, row 30; `ORC-XEDXRMDT4P.549211` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0213 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | model | [3] Wang 2006 | Table 3, p. 7, row 14; `ORC-H2OOKTUZCC.b55997` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0643 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 13; `ORC-ZROKVQJL2B.7ed026` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.672 1 | 1623 | melt; _alloy: Cu 0.251, Zr 0.749_ | model | [3] Wang 2006 | Table 3, p. 7, row 38; `ORC-IEVSXBE66O.1a01ab` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.601 1 | 1623 | melt; _alloy: Cu 0.251, Zr 0.749_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 37; `ORC-TY3NGMQR4C.3c0536` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.00277 1 | 1673 | melt; _alloy: Cu 0.949, Zr 0.051_ | model | [3] Wang 2006 | Table 3, p. 7, row 2; `ORC-3SOWKONKY4.3002f1` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.00716 1 | 1673 | melt; _alloy: Cu 0.949, Zr 0.051_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 1; `ORC-5MP57ADSXW.93bc01` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.541 1 | 1673 | melt; _alloy: Cu 0.295, Zr 0.705_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 35; `ORC-FU36JJPD4E.bbfc1c` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.578 1 | 1673 | melt; _alloy: Cu 0.295, Zr 0.705_ | model | [3] Wang 2006 | Table 3, p. 7, row 36; `ORC-GEL6SZZHLI.22cb54` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.134 1 | 1723 | liquid; _alloy: Cu 0.63, Zr 0.37_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 19; `ORC-CZKA3JE6K5.129b2c` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.0608 1 | 1723 | melt; _alloy: Cu 0.63, Zr 0.37_ | model | [3] Wang 2006 | Table 3, p. 7, row 20; `ORC-R4DMMVGBF5.95bc4d` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.769 1 | 1773 | liquid; _alloy: Cu 0.203, Zr 0.797_ | model | [3] Wang 2006 | Table 3, p. 7, row 40; `ORC-HK3UZCOV44.557d70` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.705 1 | 1773 | melt; _alloy: Cu 0.203, Zr 0.797_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 39; `ORC-7LBBMU2S24.508a38` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.786 1 | 1823 | liquid; _alloy: Cu 0.15, Zr 0.85_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 41; `ORC-2KRHGPYFBW.8277c4` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.85 1 | 1823 | melt; _alloy: Cu 0.15, Zr 0.85_ | model | [3] Wang 2006 | Table 3, p. 7, row 42; `ORC-53NFUIBR57.c4014e` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.17 1 | 1191 | liquid; _alloy: Cu 0.553, Zr 0.447_ | model | [3] Wang 2006 | Table 3, p. 7, row 24; `ORC-AQ7AOTMQZL.7edb62` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.215 1 | 1191 | melt; _alloy: Cu 0.553, Zr 0.447_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 23; `ORC-SJAFM2LLZF.9a37ab` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.249 1 | 1223 | liquid; _alloy: Cu 0.595, Zr 0.405_ | model | [3] Wang 2006 | Table 3, p. 7, row 22; `ORC-D7AU7J2EIB.f2c5a4` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.293 1 | 1223 | liquid; _alloy: Cu 0.595, Zr 0.405_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 21; `ORC-UQTPQTQMAW.a20f13` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.149 1 | 1273 | liquid; _alloy: Cu 0.462, Zr 0.538_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 27; `ORC-TZNGIKQ7VA.83ff88` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0807 1 | 1273 | melt; _alloy: Cu 0.462, Zr 0.538_ | model | [3] Wang 2006 | Table 3, p. 7, row 28; `ORC-LD7CL5LFCB.1a8231` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0236 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | model | [3] Wang 2006 | Table 3, p. 7, row 34; `ORC-Q77DLAE7GB.c2f11b` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0672 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 33; `ORC-QBFSLHIM2Y.77cd93` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.472 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 17; `ORC-3KYMCK7EM4.ab0bcc` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.44 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | model | [3] Wang 2006 | Table 3, p. 7, row 18; `ORC-EH6IAUO2NG.e26a75` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.838 1 | 1373 | liquid; _alloy: Cu 0.85, Zr 0.15_ | model | [3] Wang 2006 | Table 3, p. 7, row 6; `ORC-OVWFFZU6IF.671899` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.811 1 | 1373 | liquid; _alloy: Cu 0.85, Zr 0.15_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 5; `ORC-SQISU6VSCV.c04940` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.154 1 | 1423 | liquid; _alloy: Cu 0.511, Zr 0.489_ | model | [3] Wang 2006 | Table 3, p. 7, row 26; `ORC-AMDFCACSBH.7f7b01` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.874 1 | 1423 | liquid; _alloy: Cu 0.897, Zr 0.103_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 3; `ORC-KO7RM2QBTG.7bb4a1` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.244 1 | 1423 | liquid; _alloy: Cu 0.511, Zr 0.489_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 25; `ORC-LC3RLTZB2A.24594a` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.641 1 | 1423 | liquid; _alloy: Cu 0.755, Zr 0.245_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 11; `ORC-NCKZ3PREPK.3a52a5` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.902 1 | 1423 | melt; _alloy: Cu 0.897, Zr 0.103_ | model | [3] Wang 2006 | Table 3, p. 7, row 4; `ORC-DIDX6VFZX5.1ab03a` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.661 1 | 1423 | melt; _alloy: Cu 0.755, Zr 0.245_ | model | [3] Wang 2006 | Table 3, p. 7, row 12; `ORC-VGZITPKLA5.7b2d53` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.111 1 | 1453 | liquid; _alloy: Cu 0.371, Zr 0.629_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 31; `ORC-X4IWZFAVSX.c13789` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0432 1 | 1453 | melt; _alloy: Cu 0.371, Zr 0.629_ | model | [3] Wang 2006 | Table 3, p. 7, row 32; `ORC-KZD6YH2VDP.1e881b` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.785 1 | 1523 | liquid; _alloy: Cu 0.801, Zr 0.199_ | model | [3] Wang 2006 | Table 3, p. 7, row 8; `ORC-PRO2KGSCGH.42821a` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.746 1 | 1523 | melt; _alloy: Cu 0.801, Zr 0.199_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 7; `ORC-JN3BU3V3UQ.fda6de` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.57 1 | 1550 | liquid; _alloy: Cu 0.692, Zr 0.308_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 15; `ORC-LMNMH76YJK.f75c47` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.535 1 | 1550 | melt; _alloy: Cu 0.692, Zr 0.308_ | model | [3] Wang 2006 | Table 3, p. 7, row 16; `ORC-2WMVT745V6.31afc4` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.733 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 9; `ORC-5OZGTSNZVA.348bf4` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.751 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | model | [3] Wang 2006 | Table 3, p. 7, row 10; `ORC-X6Y4FTGPAN.6dae44` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0746 1 | 1573 | liquid; _alloy: Cu 0.41, Zr 0.59_ | model | [3] Wang 2006 | Table 3, p. 7, row 30; `ORC-XEDXRMDT4P.406c84` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.173 1 | 1573 | melt; _alloy: Cu 0.41, Zr 0.59_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 29; `ORC-S3UQLI7BPF.e15460` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.633 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | model | [3] Wang 2006 | Table 3, p. 7, row 14; `ORC-H2OOKTUZCC.b7bf84` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0178 1 | 1623 | liquid; _alloy: Cu 0.251, Zr 0.749_ | model | [3] Wang 2006 | Table 3, p. 7, row 38; `ORC-IEVSXBE66O.2ecb7c` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0573 1 | 1623 | liquid; _alloy: Cu 0.251, Zr 0.749_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 37; `ORC-TY3NGMQR4C.add208` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.634 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 13; `ORC-ZROKVQJL2B.7e268e` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.954 1 | 1673 | liquid; _alloy: Cu 0.949, Zr 0.051_ | model | [3] Wang 2006 | Table 3, p. 7, row 2; `ORC-3SOWKONKY4.6b392c` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0292 1 | 1673 | liquid; _alloy: Cu 0.295, Zr 0.705_ | model | [3] Wang 2006 | Table 3, p. 7, row 36; `ORC-GEL6SZZHLI.8b7555` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.949 1 | 1673 | melt; _alloy: Cu 0.949, Zr 0.051_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 1; `ORC-5MP57ADSXW.426e4b` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0885 1 | 1673 | melt; _alloy: Cu 0.295, Zr 0.705_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 35; `ORC-FU36JJPD4E.0f03fd` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.501 1 | 1723 | liquid; _alloy: Cu 0.63, Zr 0.37_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 19; `ORC-CZKA3JE6K5.f3a557` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.423 1 | 1723 | melt; _alloy: Cu 0.63, Zr 0.37_ | model | [3] Wang 2006 | Table 3, p. 7, row 20; `ORC-R4DMMVGBF5.033f72` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0449 1 | 1773 | liquid; _alloy: Cu 0.203, Zr 0.797_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 39; `ORC-7LBBMU2S24.60e327` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0147 1 | 1773 | liquid; _alloy: Cu 0.203, Zr 0.797_ | model | [3] Wang 2006 | Table 3, p. 7, row 40; `ORC-HK3UZCOV44.82b449` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.0278 1 | 1823 | liquid; _alloy: Cu 0.15, Zr 0.85_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 41; `ORC-2KRHGPYFBW.3b4bbe` |  |
+| Activity Cu; _printed: a(Cu)_ | 0.00996 1 | 1823 | liquid; _alloy: Cu 0.15, Zr 0.85_ | model | [3] Wang 2006 | Table 3, p. 7, row 42; `ORC-53NFUIBR57.5088ca` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0675 1 | 1191 | liquid; _alloy: Cu 0.553, Zr 0.447_ | model | [3] Wang 2006 | Table 3, p. 7, row 24; `ORC-AQ7AOTMQZL.ffb390` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.112 1 | 1191 | liquid; _alloy: Cu 0.553, Zr 0.447_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 23; `ORC-SJAFM2LLZF.acfc38` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0869 1 | 1223 | liquid; _alloy: Cu 0.595, Zr 0.405_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 21; `ORC-UQTPQTQMAW.378101` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0445 1 | 1223 | melt; _alloy: Cu 0.595, Zr 0.405_ | model | [3] Wang 2006 | Table 3, p. 7, row 22; `ORC-D7AU7J2EIB.f724cf` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.222 1 | 1273 | liquid; _alloy: Cu 0.462, Zr 0.538_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 27; `ORC-TZNGIKQ7VA.68441b` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.18 1 | 1273 | melt; _alloy: Cu 0.462, Zr 0.538_ | model | [3] Wang 2006 | Table 3, p. 7, row 28; `ORC-LD7CL5LFCB.b53cc4` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.437 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | model | [3] Wang 2006 | Table 3, p. 7, row 34; `ORC-Q77DLAE7GB.c9ddd3` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.408 1 | 1304 | liquid; _alloy: Cu 0.34, Zr 0.66_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 33; `ORC-QBFSLHIM2Y.ee4033` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0624 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 17; `ORC-3KYMCK7EM4.5f6f1a` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.024 1 | 1338 | liquid; _alloy: Cu 0.669, Zr 0.331_ | model | [3] Wang 2006 | Table 3, p. 7, row 18; `ORC-EH6IAUO2NG.1408ba` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0127 1 | 1373 | liquid; _alloy: Cu 0.85, Zr 0.15_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 5; `ORC-SQISU6VSCV.92cead` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0037 1 | 1373 | melt; _alloy: Cu 0.85, Zr 0.15_ | model | [3] Wang 2006 | Table 3, p. 7, row 6; `ORC-OVWFFZU6IF.2af3cf` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.133 1 | 1423 | liquid; _alloy: Cu 0.511, Zr 0.489_ | model | [3] Wang 2006 | Table 3, p. 7, row 26; `ORC-AMDFCACSBH.646783` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.00265 1 | 1423 | liquid; _alloy: Cu 0.897, Zr 0.103_ | model | [3] Wang 2006 | Table 3, p. 7, row 4; `ORC-DIDX6VFZX5.1c3bf5` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0372 1 | 1423 | liquid; _alloy: Cu 0.755, Zr 0.245_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 11; `ORC-NCKZ3PREPK.635a8f` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.00858 1 | 1423 | melt; _alloy: Cu 0.897, Zr 0.103_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 3; `ORC-KO7RM2QBTG.51cf68` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.197 1 | 1423 | melt; _alloy: Cu 0.511, Zr 0.489_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 25; `ORC-LC3RLTZB2A.d1e4c3` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0113 1 | 1423 | melt; _alloy: Cu 0.755, Zr 0.245_ | model | [3] Wang 2006 | Table 3, p. 7, row 12; `ORC-VGZITPKLA5.9d6f94` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.38 1 | 1453 | liquid; _alloy: Cu 0.371, Zr 0.629_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 31; `ORC-X4IWZFAVSX.5e0515` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.382 1 | 1453 | melt; _alloy: Cu 0.371, Zr 0.629_ | model | [3] Wang 2006 | Table 3, p. 7, row 32; `ORC-KZD6YH2VDP.a43bd4` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0287 1 | 1523 | liquid; _alloy: Cu 0.801, Zr 0.199_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 7; `ORC-JN3BU3V3UQ.f9a081` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.00813 1 | 1523 | liquid; _alloy: Cu 0.801, Zr 0.199_ | model | [3] Wang 2006 | Table 3, p. 7, row 8; `ORC-PRO2KGSCGH.d87471` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0273 1 | 1550 | liquid; _alloy: Cu 0.692, Zr 0.308_ | model | [3] Wang 2006 | Table 3, p. 7, row 16; `ORC-2WMVT745V6.017bc2` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0755 1 | 1550 | liquid; _alloy: Cu 0.692, Zr 0.308_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 15; `ORC-LMNMH76YJK.9957a9` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0375 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 9; `ORC-5OZGTSNZVA.206dd5` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.349 1 | 1573 | liquid; _alloy: Cu 0.41, Zr 0.59_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 29; `ORC-S3UQLI7BPF.a45641` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0111 1 | 1573 | liquid; _alloy: Cu 0.79, Zr 0.21_ | model | [3] Wang 2006 | Table 3, p. 7, row 10; `ORC-X6Y4FTGPAN.6f39de` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.313 1 | 1573 | liquid; _alloy: Cu 0.41, Zr 0.59_ | model | [3] Wang 2006 | Table 3, p. 7, row 30; `ORC-XEDXRMDT4P.b62f6e` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0213 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | model | [3] Wang 2006 | Table 3, p. 7, row 14; `ORC-H2OOKTUZCC.e076e9` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0643 1 | 1623 | liquid; _alloy: Cu 0.73, Zr 0.27_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 13; `ORC-ZROKVQJL2B.1a11e8` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.672 1 | 1623 | melt; _alloy: Cu 0.251, Zr 0.749_ | model | [3] Wang 2006 | Table 3, p. 7, row 38; `ORC-IEVSXBE66O.89cc33` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.601 1 | 1623 | melt; _alloy: Cu 0.251, Zr 0.749_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 37; `ORC-TY3NGMQR4C.00a6a4` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.00277 1 | 1673 | melt; _alloy: Cu 0.949, Zr 0.051_ | model | [3] Wang 2006 | Table 3, p. 7, row 2; `ORC-3SOWKONKY4.0b2d33` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.00716 1 | 1673 | melt; _alloy: Cu 0.949, Zr 0.051_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 1; `ORC-5MP57ADSXW.8bc7cc` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.541 1 | 1673 | melt; _alloy: Cu 0.295, Zr 0.705_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 35; `ORC-FU36JJPD4E.4d418f` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.578 1 | 1673 | melt; _alloy: Cu 0.295, Zr 0.705_ | model | [3] Wang 2006 | Table 3, p. 7, row 36; `ORC-GEL6SZZHLI.ccb949` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.134 1 | 1723 | liquid; _alloy: Cu 0.63, Zr 0.37_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 19; `ORC-CZKA3JE6K5.9d31a0` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.0608 1 | 1723 | melt; _alloy: Cu 0.63, Zr 0.37_ | model | [3] Wang 2006 | Table 3, p. 7, row 20; `ORC-R4DMMVGBF5.c62c24` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.769 1 | 1773 | liquid; _alloy: Cu 0.203, Zr 0.797_ | model | [3] Wang 2006 | Table 3, p. 7, row 40; `ORC-HK3UZCOV44.c024ca` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.705 1 | 1773 | melt; _alloy: Cu 0.203, Zr 0.797_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 39; `ORC-7LBBMU2S24.2883d2` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.786 1 | 1823 | liquid; _alloy: Cu 0.15, Zr 0.85_ | experimental | [3] Wang 2006; _cites Zaitsev 2003_ [doi](https://doi.org/10.1039/b305089k) | Table 3, p. 7, row 41; `ORC-2KRHGPYFBW.b7dd2b` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.85 1 | 1823 | melt; _alloy: Cu 0.15, Zr 0.85_ | model | [3] Wang 2006 | Table 3, p. 7, row 42; `ORC-53NFUIBR57.4ff686` |  |
 
 ### Crystal structure (13)
 
@@ -1019,10 +1019,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -1032,42 +1032,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

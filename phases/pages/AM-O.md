@@ -37,14 +37,14 @@ _tdb: _tdb:AmO-11Got.tdb:AM2O3_D52, tdb:AmO-17Epi.tdb:AM2O3_D52
 
 ### TDB models of AM2O3_D52 (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): AM2O3_D52, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): AM2O3_D52, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 65: PHASE AM2O3_D52:I % 2 2 3 !
 66: CONST AM2O3_D52:I : AM+3 : O-2 : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): AM2O3_D52, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): AM2O3_D52, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 64: PHASE AM2O3_D52:I % 2 2 3 !
@@ -76,14 +76,14 @@ _tdb: _tdb:AmO-11Got.tdb:AMO1_62_D53, tdb:AmO-17Epi.tdb:AMO1_62_D53
 
 ### TDB models of AMO1_62_D53 (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): AMO1_62_D53, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): AMO1_62_D53, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 70: PHASE AMO1_62_D53 % 2 1 1.62 !
 71: CONST AMO1_62_D53 : AM : O : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): AMO1_62_D53, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): AMO1_62_D53, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 69: PHASE AMO1_62_D53:I % 3 2 3 1 !
@@ -111,14 +111,14 @@ _tdb: _tdb:AmO-11Got.tdb:AMO2_C1, tdb:AmO-17Epi.tdb:AMO2_C1
 
 ### TDB models of AMO2_C1 (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): AMO2_C1, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): AMO2_C1, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 60: PHASE AMO2_C1:I % 3 1 2 1 !
 61: CONST AMO2_C1:I : AM+3 AM+4 : O-2 VA : O-2 VA : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): AMO2_C1, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): AMO2_C1, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 59: PHASE AMO2_C1:I % 3 1 2 1 !
@@ -147,14 +147,14 @@ _tdb: _tdb:AmO-11Got.tdb:BCC_A2, tdb:AmO-17Epi.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): BCC_A2, type code %B, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): BCC_A2, type code %B, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 50: PHASE BCC_A2 %B 2 1 3 !
 51: CONST BCC_A2 : AM : VA : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): BCC_A2, type code %B, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): BCC_A2, type code %B, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
@@ -183,14 +183,14 @@ _tdb: _tdb:AmO-11Got.tdb:DHCP, tdb:AmO-17Epi.tdb:DHCP
 
 ### TDB models of DHCP (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): DHCP, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): DHCP, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 55: PHASE DHCP % 1 1 !
 56: CONST DHCP : AM : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): DHCP, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): DHCP, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 54: PHASE DHCP % 1 1 !
@@ -219,14 +219,14 @@ _tdb: _tdb:AmO-11Got.tdb:FCC_A1, tdb:AmO-17Epi.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): FCC_A1, type code %A, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): FCC_A1, type code %A, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 45: PHASE FCC_A1 %A 2 1 1 !
 46: CONST FCC_A1 : AM : VA : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): FCC_A1, type code %A, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): FCC_A1, type code %A, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 44: PHASE FCC_A1 %A 2 1 1 !
@@ -254,14 +254,14 @@ _tdb: _tdb:AmO-11Got.tdb:GAS, tdb:AmO-17Epi.tdb:GAS
 
 ### TDB models of GAS (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): GAS, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): GAS, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 76: PHASE GAS:G % 1 1 !
 77: CONST GAS:G : AM AMO AMO2 O O2 O3 : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): GAS, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): GAS, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 75: PHASE GAS:G % 1 1 !
@@ -289,14 +289,14 @@ _tdb: _tdb:AmO-11Got.tdb:ION, tdb:AmO-17Epi.tdb:ION
 
 ### TDB models of ION (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): ION, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): ION, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 40: PHASE ION:Y % 2 1 1 !
 41: CONST ION:Y : AM+3 : O-2 VA O : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): ION, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): ION, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 39: PHASE ION:Y % 2 1 1 !
@@ -326,14 +326,14 @@ _tdb: _tdb:AmO-11Got.tdb:LIQUID, tdb:AmO-17Epi.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): LIQUID, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): LIQUID, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 37: PHASE LIQUID:L % 1 1 !
 38: CONST LIQUID:L : AM : !
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): LIQUID, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): LIQUID, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 36: PHASE LIQUID:L % 1 1 !
@@ -361,14 +361,14 @@ _tdb: _tdb:AmO-11Got.tdb:O2GAS, tdb:AmO-17Epi.tdb:O2GAS
 
 ### TDB models of O2GAS (2): PHASE and CONSTITUENT statements as written
 
-[AmO-11Got.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-11Got.tdb): O2GAS, type code %, sha256 `1d255c8beb1f09b8…`
+[AmO-11Got.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-11Got.tdb): O2GAS, type code %, sha256 `1d255c8beb1f09b8…`
 
 ~~~~text
 73: PHASE O2GAS % 1 1 !
 74: CONST O2GAS : O2 :!
 ~~~~
 
-[AmO-17Epi.tdb](https://orchid-project.org/data/databases/sgte-binary/AmO-17Epi.tdb): O2GAS, type code %, sha256 `ca6b8ebfc913b566…`
+[AmO-17Epi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AmO-17Epi.tdb): O2GAS, type code %, sha256 `ca6b8ebfc913b566…`
 
 ~~~~text
 72: PHASE O2GAS % 1 1 !
@@ -384,8 +384,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -395,22 +395,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

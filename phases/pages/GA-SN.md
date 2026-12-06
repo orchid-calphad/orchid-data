@@ -18,7 +18,7 @@ Table: Phases of the Ga–Sn system (7)
 | [BCC_A2](#phase-ga-sn-bcc-a2); _phase:ga-sn:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
 | [FCC_A1](#phase-ga-sn-fcc-a1); _phase:ga-sn:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
 | [HCP_A3](#phase-ga-sn-hcp-a3); _phase:ga-sn:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
-| [LIQUID](#phase-ga-sn-liquid); _phase:ga-sn:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 292.91–2500 K, x(Sn) 0–1 | 127 | 2 |
+| [LIQUID](#phase-ga-sn-liquid); _phase:ga-sn:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 292.91–2500 K, x(Sn) 0–1 | 134 | 2 |
 
 ## ORTHORHOMBIC_A11 (Ga–Sn)
 
@@ -36,14 +36,14 @@ _tdb: _tdb:GaSn-79Ans.tdb:ORTHORHOMBIC_A11, tdb:GaSn-92And-LB.tdb:ORTHORHOMBIC_A
 
 ### TDB models of ORTHORHOMBIC_A11 (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): ORTHORHOMBIC_A11, type code %, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): ORTHORHOMBIC_A11, type code %, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 51: PHASE ORTHORHOMBIC_A11 % 1 1 !
 52: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): ORTHORHOMBIC_A11, type code %, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): ORTHORHOMBIC_A11, type code %, sha256 `413924784ba24e5f…`
 
 ~~~~text
 50: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -72,14 +72,14 @@ _tdb: _tdb:GaSn-79Ans.tdb:DIAMOND_A4, tdb:GaSn-92And-LB.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): DIAMOND_A4, type code %, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): DIAMOND_A4, type code %, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
 42: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): DIAMOND_A4, type code %, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): DIAMOND_A4, type code %, sha256 `413924784ba24e5f…`
 
 ~~~~text
 40: PHASE DIAMOND_A4 % 1 1 !
@@ -108,14 +108,14 @@ _tdb: _tdb:GaSn-79Ans.tdb:BCT_A5, tdb:GaSn-92And-LB.tdb:BCT_A5
 
 ### TDB models of BCT_A5 (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): BCT_A5, type code %, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): BCT_A5, type code %, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 46: PHASE BCT_A5 % 1 1 !
 47: CONST BCT_A5 : GA SN% : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): BCT_A5, type code %, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): BCT_A5, type code %, sha256 `413924784ba24e5f…`
 
 ~~~~text
 45: PHASE BCT_A5 % 1 1 !
@@ -143,14 +143,14 @@ _tdb: _tdb:GaSn-79Ans.tdb:BCC_A2, tdb:GaSn-92And-LB.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): BCC_A2, type code %B, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): BCC_A2, type code %B, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : GA SN : VA : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): BCC_A2, type code %B, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): BCC_A2, type code %B, sha256 `413924784ba24e5f…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
@@ -178,14 +178,14 @@ _tdb: _tdb:GaSn-79Ans.tdb:FCC_A1, tdb:GaSn-92And-LB.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): FCC_A1, type code %A, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): FCC_A1, type code %A, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : GA SN : VA : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): FCC_A1, type code %A, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): FCC_A1, type code %A, sha256 `413924784ba24e5f…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
@@ -213,14 +213,14 @@ _tdb: _tdb:GaSn-79Ans.tdb:HCP_A3, tdb:GaSn-92And-LB.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): HCP_A3, type code %A, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): HCP_A3, type code %A, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
 37: CONST HCP_A3 : GA SN : VA : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): HCP_A3, type code %A, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): HCP_A3, type code %A, sha256 `413924784ba24e5f…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
@@ -239,31 +239,31 @@ _assessment that models this phase_
 - Id: `phase:ga-sn:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
 - Stability: stable in 2 of 2 calculated diagram(s): 292.91–2500 K, x(Sn) 0–1
-- Literature: 127 values (127 accepted) from 1 papers
+- Literature: 134 values (134 accepted) from 1 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ga-sn:liquid)
 
-Names (4): _corpus: _corpus:phase:ga-sn:liquid  
-_paper: _paper:10.1007/bf02667485:L  
+Names (5): _corpus: _corpus:phase:ga-sn:liquid  
+_paper: _paper:10.1007/bf02667485:L, paper:10.1007/bf02667485:liquid  
 _tdb: _tdb:GaSn-79Ans.tdb:LIQUID, tdb:GaSn-92And-LB.tdb:LIQUID  
 
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[GaSn-79Ans.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-79Ans.tdb): LIQUID, type code %, sha256 `cd1d7e50ae47e45a…`
+[GaSn-79Ans.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-79Ans.tdb): LIQUID, type code %, sha256 `cd1d7e50ae47e45a…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : GA SN : !
 ~~~~
 
-[GaSn-92And-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaSn-92And-LB.tdb): LIQUID, type code %, sha256 `413924784ba24e5f…`
+[GaSn-92And-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaSn-92And-LB.tdb): LIQUID, type code %, sha256 `413924784ba24e5f…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : GA SN : !
 ~~~~
 
-Example references (3 of 3; assessments first): 
+Example references (5 of 5; assessments first): 
 
 - [doi:10.1007/BF02667485](https://doi.org/10.1007/BF02667485) T. Anderson, I. Ansara, J. Phase Equilib., 13, 181-89(1992).  
 _assessment that models this phase; reports values for this phase_
@@ -271,11 +271,15 @@ _assessment that models this phase; reports values for this phase_
 _assessment that models this phase_
 - [doi:10.1051/jphysrad:0196300240101700](https://doi.org/10.1051/jphysrad:0196300240101700) S. Delcroix, A. Defrain, I. Epelboin, Sur les diagrammes d'alliages du gallium I ou II avec l'étain, le zinc ou l'indium, J. Phys. Radium 24, 17-20 (1963).  
 _cited as the source of values for this phase_
+- [doi:10.1016/0001-6160(62)90171-2](https://doi.org/10.1016/0001-6160%2862%2990171-2) O.J Kleppa, R.C King, Heat of formation of the solid solutions of zinc, gallium and germanium in copper, Acta Metallurgica 10, 1183-1186 (1962).  
+_cited as the source of values for this phase_
+- [doi:10.1016/0036-9748(74)90345-7](https://doi.org/10.1016/0036-9748%2874%2990345-7) R Boom, Heat of solution of metals in liquid tin, Scripta Metallurgica 8, 1277-1281 (1974).  
+_cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -285,22 +289,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -138,36 +138,36 @@ Table: Enthalpies of formation, Si–Zr system (30)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -56.2933 kJ/mol-atom | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994 | Table II, p. 4, row 5; `ORC-4SZCPQN4JC` |  |
+| Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -56.2933 kJ/mol-atom | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994 | Table II, p. 4, row 5; `ORC-4SZCPQN4JC.568fab` |  |
 | Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -53.086 kJ/mol-atom ± 12.54 | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 3; `ORC-Q6H6ZGY4Z7` |  |
 | Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -51.308 kJ/mol-atom ± 0.973333 | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994; _cites ref. 78Mas_ | Table II, p. 4, row 4; `ORC-KBZYVZIGJ5` |  |
-| Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -50.2993 kJ/mol-atom | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994; _cites ref. 73Bol_ | Table II, p. 4, row 2; `ORC-DYBQKKPZFN` |  |
-| Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -49.8813 kJ/mol-atom | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 1; `ORC-EMLXCFAGAA` |  |
-| Si2Zr3 | [Si2Zr3](https://data.orchid-project.org/compounds/Si2Zr3.html) | -88.812 kJ/mol-atom | 298.15 | model | -82.475 (mp-aaacqroa) | -85.385 (oqmd-1364772) | [3] Gueneau 1994 | Table II, p. 4, row 14; `ORC-RBKTVS44MN` |  |
-| Si2Zr3 | [Si2Zr3](https://data.orchid-project.org/compounds/Si2Zr3.html) | -76.912 kJ/mol-atom | 298.15 | model | -82.475 (mp-aaacqroa) | -85.385 (oqmd-1364772) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 13; `ORC-LHD7U5ENN2` |  |
+| Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -50.2993 kJ/mol-atom | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994; _cites ref. 73Bol_ | Table II, p. 4, row 2; `ORC-DYBQKKPZFN.7f74b0` |  |
+| Si2Zr | [Si2Zr](https://data.orchid-project.org/compounds/Si2Zr.html) | -49.8813 kJ/mol-atom | 298.15 | model | -57.935 (mp-aaaaacgh) | -63.036 (oqmd-3570) | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 1; `ORC-EMLXCFAGAA.fd844a` |  |
+| Si2Zr3 | [Si2Zr3](https://data.orchid-project.org/compounds/Si2Zr3.html) | -88.812 kJ/mol-atom | 298.15 | model | -82.475 (mp-aaacqroa) | -85.385 (oqmd-1364772) | [3] Gueneau 1994 | Table II, p. 4, row 14; `ORC-RBKTVS44MN.61e5d3` |  |
+| Si2Zr3 | [Si2Zr3](https://data.orchid-project.org/compounds/Si2Zr3.html) | -76.912 kJ/mol-atom | 298.15 | model | -82.475 (mp-aaacqroa) | -85.385 (oqmd-1364772) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 13; `ORC-LHD7U5ENN2.62fd9a` |  |
 | Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -112.968 kJ/mol-atom ± 4.1875 | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994; _cites ref. 65Gol_ | Table II, p. 4, row 16; `ORC-VY4D5YQWWN` |  |
-| Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -78.175 kJ/mol-atom | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994 | Table II, p. 4, row 19; `ORC-LOBM2PW4U7` |  |
-| Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -76.494 kJ/mol-atom | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 15; `ORC-SFBYMDVRPG` |  |
+| Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -78.175 kJ/mol-atom | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994 | Table II, p. 4, row 19; `ORC-LOBM2PW4U7.c4717f` |  |
+| Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -76.494 kJ/mol-atom | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 15; `ORC-SFBYMDVRPG.feedba` |  |
 | Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -71.896 kJ/mol-atom ± 12.54 | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 17; `ORC-CC2RN3DMWO` |  |
 | Si3Zr5 | [Si3Zr5](https://data.orchid-project.org/compounds/Si3Zr5.html) | -71.65 kJ/mol-atom ± 4.79 | 298.15 | model | -76.551 (mp-aaabgikp) | -79.039 (oqmd-31218) | [3] Gueneau 1994; _cites ref. 90Top_ | Table II, p. 4, row 18; `ORC-JIWNSTG2A6` |  |
-| Si4Zr5 | [Si4Zr5](https://data.orchid-project.org/compounds/Si4Zr5.html) | -88.3 kJ/mol-atom | 298.15 | model | -84.244 (mp-aaaaabye) | -87.268 (oqmd-3883) | [3] Gueneau 1994 | Table II, p. 4, row 12; `ORC-LLA2RPJKR6` |  |
+| Si4Zr5 | [Si4Zr5](https://data.orchid-project.org/compounds/Si4Zr5.html) | -88.3 kJ/mol-atom | 298.15 | model | -84.244 (mp-aaaaabye) | -87.268 (oqmd-3883) | [3] Gueneau 1994 | Table II, p. 4, row 12; `ORC-LLA2RPJKR6.627e00` |  |
 | Si5Zr6 |  | -96.2273 kJ/mol-atom ± 3.88182 | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 65Gol_ | Table II, p. 4, row 26; `ORC-JODQ4D356L.5e0493` |  |
-| Si5Zr6 |  | -77.748 kJ/mol-atom | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 27; `ORC-ITIO6JJ2G2.9deb27` |  |
-| Si5Zr6 |  | -77.33 kJ/mol-atom | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 25; `ORC-3H3AANOBO6.ba94fb` |  |
+| Si5Zr6 |  | -77.748 kJ/mol-atom | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 27; `ORC-ITIO6JJ2G2.c6aaa1` |  |
+| Si5Zr6 |  | -77.33 kJ/mol-atom | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 25; `ORC-3H3AANOBO6.9bc700` |  |
 | Si5Zr6# |  | -1058.5 kJ/mol (basis unstated) ± 42.7 | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 65Gol_ | Table II, p. 4, row 26; `ORC-JODQ4D356L.a0ab5f` |  |
-| Si5Zr6# |  | -855.228 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 27; `ORC-ITIO6JJ2G2.97c1df` |  |
-| Si5Zr6# |  | -850.63 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 25; `ORC-3H3AANOBO6.73be0a` |  |
+| Si5Zr6# |  | -855.228 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 27; `ORC-ITIO6JJ2G2.951611` |  |
+| Si5Zr6# |  | -850.63 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 25; `ORC-3H3AANOBO6.fa58d8` |  |
 | SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -129.7 kJ/mol-atom ± 4.2 | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 65Gol_ | Table II, p. 4, row 7; `ORC-FNYEBTT7ZX` |  |
-| SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -83.67 kJ/mol-atom | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994 | Table II, p. 4, row 11; `ORC-65NX6YTYQD` |  |
+| SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -83.67 kJ/mol-atom | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994 | Table II, p. 4, row 11; `ORC-65NX6YTYQD.89415c` |  |
 | SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -77.33 kJ/mol-atom ± 12.54 | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 9; `ORC-2FHZST6JU7` |  |
 | SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -74.822 kJ/mol-atom ± 1.46 | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 78Mas_ | Table II, p. 4, row 10; `ORC-TQ6V7GKOYA` |  |
-| SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -73.777 kJ/mol-atom | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 73Bol_ | Table II, p. 4, row 8; `ORC-HUI5ME6OVB` |  |
-| SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -73.772 kJ/mol-atom | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 6; `ORC-X653RKZLTP` |  |
+| SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -73.777 kJ/mol-atom | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 73Bol_ | Table II, p. 4, row 8; `ORC-HUI5ME6OVB.c49ac8` |  |
+| SiZr | [SiZr](https://data.orchid-project.org/compounds/SiZr.html) | -73.772 kJ/mol-atom | 298.15 | model | -86.746 (mp-aaaaaqtm) | -90.225 (oqmd-31074) | [3] Gueneau 1994; _cites ref. 55Rob_ | Table II, p. 4, row 6; `ORC-X653RKZLTP.47cf11` |  |
 | SiZr2 | [SiZr2](https://data.orchid-project.org/compounds/SiZr2.html) | -112.967 kJ/mol-atom ± 4.18333 | 298.15 | model | -72.863 (mp-aaaaabxe) | -75.334 (oqmd-7792) | [3] Gueneau 1994; _cites ref. 65Gol_ | Table II, p. 4, row 20; `ORC-RGD6JUBTWH` |  |
-| SiZr2 | [SiZr2](https://data.orchid-project.org/compounds/SiZr2.html) | -77.06 kJ/mol-atom | 298.15 | model | -72.863 (mp-aaaaabxe) | -75.334 (oqmd-7792) | [3] Gueneau 1994 | Table II, p. 4, row 22; `ORC-WJK3FRN4WI` |  |
-| SiZr2 | [SiZr2](https://data.orchid-project.org/compounds/SiZr2.html) | -69.388 kJ/mol-atom | 298.15 | model | -72.863 (mp-aaaaabxe) | -75.334 (oqmd-7792) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 21; `ORC-P3L4EKB3JU` |  |
-| SiZr3 | [SiZr3](https://data.orchid-project.org/compounds/SiZr3.html) | -60.82 kJ/mol-atom | 298.15 | model | -52.992 (mp-aaacqimy) | -54.922 (oqmd-2053245) | [3] Gueneau 1994 | Table II, p. 4, row 24; `ORC-2WHZGSAEBD` |  |
-| SiZr3 | [SiZr3](https://data.orchid-project.org/compounds/SiZr3.html) | -54.34 kJ/mol-atom | 298.15 | model | -52.992 (mp-aaacqimy) | -54.922 (oqmd-2053245) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 23; `ORC-GAXVKC4VIH` |  |
+| SiZr2 | [SiZr2](https://data.orchid-project.org/compounds/SiZr2.html) | -77.06 kJ/mol-atom | 298.15 | model | -72.863 (mp-aaaaabxe) | -75.334 (oqmd-7792) | [3] Gueneau 1994 | Table II, p. 4, row 22; `ORC-WJK3FRN4WI.df00bd` |  |
+| SiZr2 | [SiZr2](https://data.orchid-project.org/compounds/SiZr2.html) | -69.388 kJ/mol-atom | 298.15 | model | -72.863 (mp-aaaaabxe) | -75.334 (oqmd-7792) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 21; `ORC-P3L4EKB3JU.fce1e3` |  |
+| SiZr3 | [SiZr3](https://data.orchid-project.org/compounds/SiZr3.html) | -60.82 kJ/mol-atom | 298.15 | model | -52.992 (mp-aaacqimy) | -54.922 (oqmd-2053245) | [3] Gueneau 1994 | Table II, p. 4, row 24; `ORC-2WHZGSAEBD.a9e5b6` |  |
+| SiZr3 | [SiZr3](https://data.orchid-project.org/compounds/SiZr3.html) | -54.34 kJ/mol-atom | 298.15 | model | -52.992 (mp-aaacqimy) | -54.922 (oqmd-2053245) | [3] Gueneau 1994; _cites ref. 73Hul_ | Table II, p. 4, row 23; `ORC-GAXVKC4VIH.137348` |  |
 
 ## Other properties
 
@@ -195,10 +195,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -208,42 +208,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

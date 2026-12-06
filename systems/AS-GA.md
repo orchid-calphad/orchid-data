@@ -46,11 +46,11 @@ Table: Enthalpies of formation, As–Ga system (17)
 | Ga0.5As0.5(c) |  | -39.75 kJ/mol (basis unstated) ± 1.7 | 298.15 | experimental |  |  | [1] Ansara 1984; _cites ref. 17_ | Table II, p. 4, row 4; `ORC-JQ76SMQPC4.41fe71` |  |
 | Ga0.5As0.5(c) |  | -39.68 kJ/mol (basis unstated) ± 0.6 | 298.15 | experimental |  |  | [1] Ansara 1984; _cites ref. 14_ | Table II, p. 4, row 1; `ORC-F6B7KIYO2E` |  |
 | Ga0.5As0.5(c) |  | -39.32 kJ/mol (basis unstated) ± 4 | 298.15 | experimental |  |  | [1] Ansara 1984; _cites ref. 15_ | Table II, p. 4, row 2; `ORC-7ROZH4CVVC.c6af34` |  |
-| Ga0.5As0.5(s) |  | -44.4256 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Chatillon 1990 | Table 4, p. 11, row 4; `ORC-SIHQXKIML2.3e3181` |  |
-| GaAs |  | -105.3 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Onderka 2002; _cites Yamaguchi 1996_ | Table AI, p. 18, row 52; `ORC-OBO3SQIZDH` |  |
-| GaAs |  | -88.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.95146a` |  |
-| GaAs |  | -86.3 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 50; `ORC-7XWIFRQNEB.b8a4c7` |  |
-| GaAs |  | -71.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [3] Onderka 2002; _cites Wagman 1968_ | Table AI, p. 18, row 53; `ORC-VSQ5MV3EZG` |  |
+| Ga0.5As0.5(s) |  | -44.4256 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Chatillon 1990 | Table 4, p. 11, row 4; `ORC-SIHQXKIML2.7931dc` |  |
+| GaAs |  | -105.3 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Onderka 2002; _cites Yamaguchi 1996_ | Table AI, p. 18, row 52; `ORC-OBO3SQIZDH.cfd4a0` |  |
+| GaAs |  | -88.8 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.eb01ce` |  |
+| GaAs |  | -86.3 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 50; `ORC-7XWIFRQNEB.effb39` |  |
+| GaAs |  | -71.1 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [3] Onderka 2002; _cites Wagman 1968_ | Table AI, p. 18, row 53; `ORC-VSQ5MV3EZG.562936` |  |
 
 ## Other properties
 
@@ -114,12 +114,12 @@ Table: Heat capacity / entropy / enthalpy, As–Ga system
 | Entropy; _printed: ΔS°298_ | 9.62 kJ/mol°K ± 5 | 298.15 | Ga0.5As0.5(c) | experimental | [1] Ansara 1984; _cites ref. 15_ | Table II, p. 4, row 2; `ORC-7ROZH4CVVC.8185d8` |  |
 | Entropy; _printed: ΔS°298_ | -19.5 kJ/mol°K ± 4 | 298.15 | Ga0.5As0.5(c) | experimental | [1] Ansara 1984; _cites ref. 16_ | Table II, p. 4, row 3; `ORC-DOJYKZWLEJ.6dc132` |  |
 | Entropy; _printed: ΔS°298_ | -14.31 kJ/mol°K ± 1.7 | 298.15 | Ga0.5As0.5(c) | experimental | [1] Ansara 1984; _cites ref. 17_ | Table II, p. 4, row 4; `ORC-JQ76SMQPC4.a56fb6` |  |
-| Entropy; _printed: S°(298.15K)_ | 31.442 J/mol (basis unstated)/K | 298.15 | Ga0.5As0.5(s); _alloy: Ga 0.5_ | model | [2] Chatillon 1990 | Table 4, p. 11, row 4; `ORC-SIHQXKIML2.b7130d` |  |
-| Entropy; _printed: S°298_ | 62.91 J/mol-formula K | 298.15 | GaAs | model | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.8e7351` |  |
-| Entropy; _printed: ΔmS_ | 70.41 J/mol-formula K | 1510 | GaAs | model | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.df01fe` |  |
-| Entropy; _printed: ΔmS_ | 70.11 J/mol-formula K | 1512 | GaAs | model | [3] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 50; `ORC-7XWIFRQNEB.387f80` |  |
-| Entropy; _printed: °S^L - °S^f.c.c._ | 34.68 J/mol (basis unstated)/K | 1513 | Ga0.5As0.5; _alloy: As 0.5, Ga 0.5_ | unspecified | [1] Ansara 1984 | Table VI, p. 13, row 4; `ORC-TXRDRG5FEA.fc9fa2` |  |
-| Heat capacity; _printed: Cp,298_ | 46.85 J/mol (basis unstated)/K | 298.15 | GaAs | model | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.e6c39a` |  |
+| Entropy; _printed: S°(298.15K)_ | 31.442 J/mol (basis unstated)/K | 298.15 | Ga0.5As0.5(s); _alloy: Ga 0.5_ | model | [2] Chatillon 1990 | Table 4, p. 11, row 4; `ORC-SIHQXKIML2.76653f` |  |
+| Entropy; _printed: S°298_ | 62.91 J/mol-formula K | 298.15 | GaAs | model | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.9a361e` |  |
+| Entropy; _printed: ΔmS_ | 70.41 J/mol-formula K | 1510 | GaAs | model | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.bc76a2` |  |
+| Entropy; _printed: ΔmS_ | 70.11 J/mol-formula K | 1512 | GaAs | model | [3] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 50; `ORC-7XWIFRQNEB.fbeaba` |  |
+| Entropy; _printed: °S^L - °S^f.c.c._ | 34.68 J/mol (basis unstated)/K | 1513 | Ga0.5As0.5; _alloy: As 0.5, Ga 0.5_ | unspecified | [1] Ansara 1984 | Table VI, p. 13, row 4; `ORC-TXRDRG5FEA.d08ed7` |  |
+| Heat capacity; _printed: Cp,298_ | 46.85 J/mol (basis unstated)/K | 298.15 | GaAs | model | [3] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 51; `ORC-YCZWXEBPI6.354ac3` |  |
 
 ## Sources
 
@@ -132,9 +132,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -144,32 +144,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

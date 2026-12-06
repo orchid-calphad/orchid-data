@@ -137,12 +137,12 @@ Table: Enthalpies of formation, Al–Au system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al2Au | [Al2Au](https://data.orchid-project.org/compounds/Al2Au.html) | -41.422 kJ/mol-atom | 298.15 | experimental | -40.818 (mp-aaaaadxv) | -40.918 (oqmd-10384) | [1] Murray 1987; _cites Ferro 1966_ | Table 4, p. 8, row 1; `ORC-4NXX6U7ZZX` |  |
-| Al2Au | [Al2Au](https://data.orchid-project.org/compounds/Al2Au.html) | -39.162 kJ/mol-atom | 298.15 | experimental | -40.818 (mp-aaaaadxv) | -40.918 (oqmd-10384) | [1] Murray 1987; _cites Predel 1970_ [doi](https://doi.org/10.1016/0025-5416%2870%2990083-2) | Table 4, p. 8, row 2; `ORC-S3VTYR3XEU` |  |
-| AlAu | [AlAu](https://data.orchid-project.org/compounds/AlAu.html) | -36.4 kJ/mol-atom | 298.15 | experimental | -38.163 (mp-aaaaacbv) | -38.17 (oqmd-17555) | [1] Murray 1987; _cites Ferro 1966_ | Table 4, p. 8, row 4; `ORC-IY7ZWTUGAW` |  |
-| AlAu | [AlAu](https://data.orchid-project.org/compounds/AlAu.html) | -32.551 kJ/mol-atom | 298.15 | experimental | -38.163 (mp-aaaaacbv) | -38.17 (oqmd-17555) | [1] Murray 1987; _cites Predel 1970_ [doi](https://doi.org/10.1016/0025-5416%2870%2990083-2) | Table 4, p. 8, row 3; `ORC-D5DEW77YPC` |  |
-| AlAu2 | [AlAu2](https://data.orchid-project.org/compounds/AlAu2.html) | -35.355 kJ/mol-atom | 298.15 | experimental | -30.551 (mp-aaabgkoc) | -31.366 (oqmd-1783805) | [1] Murray 1987; _cites Ferro 1966_ | Table 4, p. 8, row 5; `ORC-RDZWHGJRR2` |  |
-| AlAu2 | [AlAu2](https://data.orchid-project.org/compounds/AlAu2.html) | -27.614 kJ/mol-atom | 298.15 | experimental | -30.551 (mp-aaabgkoc) | -31.366 (oqmd-1783805) | [1] Murray 1987; _cites Predel 1970_ [doi](https://doi.org/10.1016/0025-5416%2870%2990083-2) | Table 4, p. 8, row 6; `ORC-ZYK446NOD4` |  |
+| Al2Au | [Al2Au](https://data.orchid-project.org/compounds/Al2Au.html) | -41.422 kJ/mol-atom | 298.15 | experimental | -40.818 (mp-aaaaadxv) | -40.918 (oqmd-10384) | [1] Murray 1987; _cites Ferro 1966_ | Table 4, p. 8, row 1; `ORC-4NXX6U7ZZX.048278` |  |
+| Al2Au | [Al2Au](https://data.orchid-project.org/compounds/Al2Au.html) | -39.162 kJ/mol-atom | 298.15 | experimental | -40.818 (mp-aaaaadxv) | -40.918 (oqmd-10384) | [1] Murray 1987; _cites Predel 1970_ [doi](https://doi.org/10.1016/0025-5416%2870%2990083-2) | Table 4, p. 8, row 2; `ORC-S3VTYR3XEU.f127f8` |  |
+| AlAu | [AlAu](https://data.orchid-project.org/compounds/AlAu.html) | -36.4 kJ/mol-atom | 298.15 | experimental | -38.163 (mp-aaaaacbv) | -38.17 (oqmd-17555) | [1] Murray 1987; _cites Ferro 1966_ | Table 4, p. 8, row 4; `ORC-IY7ZWTUGAW.33de4f` |  |
+| AlAu | [AlAu](https://data.orchid-project.org/compounds/AlAu.html) | -32.551 kJ/mol-atom | 298.15 | experimental | -38.163 (mp-aaaaacbv) | -38.17 (oqmd-17555) | [1] Murray 1987; _cites Predel 1970_ [doi](https://doi.org/10.1016/0025-5416%2870%2990083-2) | Table 4, p. 8, row 3; `ORC-D5DEW77YPC.32b265` |  |
+| AlAu2 | [AlAu2](https://data.orchid-project.org/compounds/AlAu2.html) | -35.355 kJ/mol-atom | 298.15 | experimental | -30.551 (mp-aaabgkoc) | -31.366 (oqmd-1783805) | [1] Murray 1987; _cites Ferro 1966_ | Table 4, p. 8, row 5; `ORC-RDZWHGJRR2.f68d71` |  |
+| AlAu2 | [AlAu2](https://data.orchid-project.org/compounds/AlAu2.html) | -27.614 kJ/mol-atom | 298.15 | experimental | -30.551 (mp-aaabgkoc) | -31.366 (oqmd-1783805) | [1] Murray 1987; _cites Predel 1970_ [doi](https://doi.org/10.1016/0025-5416%2870%2990083-2) | Table 4, p. 8, row 6; `ORC-ZYK446NOD4.0cab7e` |  |
 
 ## Other properties
 
@@ -169,15 +169,15 @@ Table: Mixing / partial, Al–Au system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -17.794 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 14; `ORC-2M45SF2IUD` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -8.473 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 19; `ORC-CH6GUU6LR4` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -5.854 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 11; `ORC-DDFD5RXTAH` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -14.796 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 18; `ORC-DF7GQPXDTJ` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -18.676 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 17; `ORC-DYAJBRFNT7` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -10.952 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 12; `ORC-JUBE2EL3BG` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -20.209 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 16; `ORC-TNFNZ4SD7F` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -19.186 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 15; `ORC-WYW6PMZTIF` |  |
-| Enthalpy of mixing; _printed: Δmix H(L)_ | -15.013 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 13; `ORC-XAJQJPOGQR` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -17.794 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 14; `ORC-2M45SF2IUD.f8420e` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -8.473 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 19; `ORC-CH6GUU6LR4.6e0392` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -5.854 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 11; `ORC-DDFD5RXTAH.4a041c` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -14.796 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 18; `ORC-DF7GQPXDTJ.81a2a7` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -18.676 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 17; `ORC-DYAJBRFNT7.10a0bd` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -10.952 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 12; `ORC-JUBE2EL3BG.2f0900` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -20.209 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 16; `ORC-TNFNZ4SD7F.4f5c71` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -19.186 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 15; `ORC-WYW6PMZTIF.764aa3` |  |
+| Enthalpy of mixing; _printed: Δmix H(L)_ | -15.013 kJ/mol (basis unstated) |  | L | experimental | [1] Murray 1987; _cites Itagaki 1971_ [doi](https://doi.org/10.2320/jinstmet1952.35.4_389) | Table 4, p. 8, row 13; `ORC-XAJQJPOGQR.603b08` |  |
 
 ### Crystal structure (61)
 
@@ -256,10 +256,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -269,42 +269,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

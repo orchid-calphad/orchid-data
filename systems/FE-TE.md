@@ -76,14 +76,14 @@ Table: Enthalpies of formation, Fe–Te system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| β |  | -27.8 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 4; `ORC-JR3RDFX225.c2de3c` |  |
-| β |  | -23.46 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Arvhult 2018; _cites Shukla 1990_ [doi](https://doi.org/10.1016/0021-9614%2890%2990178-s) | Table 5, p. 9, row 6; `ORC-P6BGIJXFRP` |  |
-| β |  | -20.2 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 3; `ORC-BNKCAB6TIU.24c11e` |  |
-| β |  | -19.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 5; `ORC-2HVLUPQM56` |  |
-| β |  | -17.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 1; `ORC-5WGGRXCUPI.6af422` |  |
-| β |  | -17.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 2; `ORC-OV5IPF3BPX.d59c29` |  |
-| ε |  | -65.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Arvhult 2018; _cites Sai 1996_ | Table 5, p. 9, row 10; `ORC-Z7FIXIDJBG.1dcd0e` |  |
-| ε |  | -51.9 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 9; `ORC-JMOZI5YT4C.54c31b` |  |
+| β |  | -27.8 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 4; `ORC-JR3RDFX225.9c9a02` |  |
+| β |  | -23.46 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Arvhult 2018; _cites Shukla 1990_ [doi](https://doi.org/10.1016/0021-9614%2890%2990178-s) | Table 5, p. 9, row 6; `ORC-P6BGIJXFRP.357840` |  |
+| β |  | -20.2 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 3; `ORC-BNKCAB6TIU.97be7b` |  |
+| β |  | -19.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 5; `ORC-2HVLUPQM56.b952d9` |  |
+| β |  | -17.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 1; `ORC-5WGGRXCUPI.bca361` |  |
+| β |  | -17.2 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 2; `ORC-OV5IPF3BPX.23c215` |  |
+| ε |  | -65.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Arvhult 2018; _cites Sai 1996_ | Table 5, p. 9, row 10; `ORC-Z7FIXIDJBG.44c52b` |  |
+| ε |  | -51.9 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Arvhult 2018 | Table 5, p. 9, row 9; `ORC-JMOZI5YT4C.f328af` |  |
 
 ## Other properties
 
@@ -101,14 +101,14 @@ Table: Formation, Fe–Te system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Δf°Gm_ | -21.2 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5525, Te 0.4475_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 1; `ORC-5WGGRXCUPI.9e3b0f` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -24 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5155, Te 0.4845_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 3; `ORC-BNKCAB6TIU.d912d7` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -29.7 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5155, Te 0.4845_ | unspecified | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 4; `ORC-JR3RDFX225.4f9739` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -21.1 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5525, Te 0.4475_ | unspecified | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 2; `ORC-OV5IPF3BPX.337aae` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -51.1 kJ/mol (basis unstated) | 298.15 | ε; _alloy: Fe 0.3344, Te 0.6656_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 9; `ORC-JMOZI5YT4C.0b3de5` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -58.3 kJ/mol (basis unstated) | 298.15 | ε; _alloy: Fe 0.3344, Te 0.6656_ | experimental | [1] Arvhult 2018; _cites Sai 1996_ | Table 5, p. 9, row 10; `ORC-Z7FIXIDJBG.ca4089` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -15.86 kJ/mol (basis unstated) | 800 | β; _alloy: Fe 0.54, Te 0.46_ | experimental | [1] Arvhult 2018; _cites Prasad 1988_ [doi](https://doi.org/10.1016/0021-9614%2888%2990182-6) | Table 5, p. 9, row 8; `ORC-4JYI6C3WAH` |  |
-| Gibbs energy of formation; _printed: Δf°Gm_ | -15.6 kJ/mol (basis unstated) | 800 | β; _alloy: Fe 0.54, Te 0.46_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 7; `ORC-JVMU6KMHOU` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -21.2 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5525, Te 0.4475_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 1; `ORC-5WGGRXCUPI.6d6526` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -24 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5155, Te 0.4845_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 3; `ORC-BNKCAB6TIU.10557c` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -29.7 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5155, Te 0.4845_ | unspecified | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 4; `ORC-JR3RDFX225.1eabfd` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -21.1 kJ/mol (basis unstated) | 298.15 | β; _alloy: Fe 0.5525, Te 0.4475_ | unspecified | [1] Arvhult 2018; _cites Mathews 1993_ [doi](https://doi.org/10.1016/0022-3115%2893%2990163-s) | Table 5, p. 9, row 2; `ORC-OV5IPF3BPX.ab049d` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -51.1 kJ/mol (basis unstated) | 298.15 | ε; _alloy: Fe 0.3344, Te 0.6656_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 9; `ORC-JMOZI5YT4C.9101f5` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -58.3 kJ/mol (basis unstated) | 298.15 | ε; _alloy: Fe 0.3344, Te 0.6656_ | experimental | [1] Arvhult 2018; _cites Sai 1996_ | Table 5, p. 9, row 10; `ORC-Z7FIXIDJBG.90b06f` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -15.86 kJ/mol (basis unstated) | 800 | β; _alloy: Fe 0.54, Te 0.46_ | experimental | [1] Arvhult 2018; _cites Prasad 1988_ [doi](https://doi.org/10.1016/0021-9614%2888%2990182-6) | Table 5, p. 9, row 8; `ORC-4JYI6C3WAH.6e570a` |  |
+| Gibbs energy of formation; _printed: Δf°Gm_ | -15.6 kJ/mol (basis unstated) | 800 | β; _alloy: Fe 0.54, Te 0.46_ | model | [1] Arvhult 2018 | Table 5, p. 9, row 7; `ORC-JVMU6KMHOU.5f7d66` |  |
 
 ### Crystal structure (39)
 
@@ -164,10 +164,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -177,42 +177,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

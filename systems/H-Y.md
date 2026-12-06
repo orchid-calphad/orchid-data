@@ -52,18 +52,18 @@ Table: Enthalpies of formation, H–Y system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Trigonal |  | -245.507 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-4VBRV6KZ36.4345d8` |  |
-| YH (fcc) |  | -36.5367 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 1; `ORC-2KWJV5YDF5.85b3b1` |  |
-| YH (hcp) |  | -36.5158 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-PQOEQ4ND75.7f7e07` |  |
-| YH2 (fcc) | [YH2](https://data.orchid-project.org/compounds/YH2.html) | -70.8858 kJ/mol-atom | 0 | unspecified | -78.756 (mp-aaaabkmc) | -67.808 (oqmd-8288) | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-XNALG2CERS.e8c502` |  |
-| YH2 (hcp) |  | -43.8682 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-52T2VWXNW4.5dd0ad` |  |
-| YH3 (Trigonal) | [YH3](https://data.orchid-project.org/compounds/YH3.html) | -61.3768 kJ/mol-atom | 0 | unspecified | -70.443 (mp-aaacpbpu) | -58.085 (oqmd-23267) | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-4VBRV6KZ36.7f1222` |  |
-| YH3 (fcc) |  | -54.601 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 3; `ORC-DHKQPBP5VJ.ade59e` |  |
-| fcc |  | -218.404 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 3; `ORC-DHKQPBP5VJ.e2c249` |  |
-| fcc |  | -212.657 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-XNALG2CERS.cc83a2` |  |
-| fcc |  | -73.0734 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 1; `ORC-2KWJV5YDF5.42d15d` |  |
-| hcp |  | -131.605 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-52T2VWXNW4.682707` |  |
-| hcp |  | -73.0316 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-PQOEQ4ND75.8413c0` |  |
+| Trigonal |  | -245.507 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-4VBRV6KZ36.ee78cb` |  |
+| YH (fcc) |  | -36.5367 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 1; `ORC-2KWJV5YDF5.bbb262` |  |
+| YH (hcp) |  | -36.5158 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-PQOEQ4ND75.020b9c` |  |
+| YH2 (fcc) | [YH2](https://data.orchid-project.org/compounds/YH2.html) | -70.8858 kJ/mol-atom | 0 | unspecified | -78.756 (mp-aaaabkmc) | -67.808 (oqmd-8288) | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-XNALG2CERS.0a05a6` |  |
+| YH2 (hcp) |  | -43.8682 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-52T2VWXNW4.c3006a` |  |
+| YH3 (Trigonal) | [YH3](https://data.orchid-project.org/compounds/YH3.html) | -61.3768 kJ/mol-atom | 0 | unspecified | -70.443 (mp-aaacpbpu) | -58.085 (oqmd-23267) | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-4VBRV6KZ36.81cf3e` |  |
+| YH3 (fcc) |  | -54.601 kJ/mol-atom | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 3; `ORC-DHKQPBP5VJ.5ce620` |  |
+| fcc |  | -218.404 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 3; `ORC-DHKQPBP5VJ.717ffc` |  |
+| fcc |  | -212.657 kJ/mol (basis unstated) | 0 | unspecified |  |  | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-XNALG2CERS.63ba02` |  |
+| fcc |  | -73.0734 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 1; `ORC-2KWJV5YDF5.cd95be` |  |
+| hcp |  | -131.605 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-52T2VWXNW4.2d5565` |  |
+| hcp |  | -73.0316 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-PQOEQ4ND75.f3dc07` |  |
 
 ## Other properties
 
@@ -73,28 +73,28 @@ Table: Crystal structure, H–Y system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 6.36 Å | 0 | Trigonal; _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.3f586c` |  |
-| Lattice a; _printed: a_ | 6.33391 Å | 0 | YH3 (Trigonal); _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.ef6083` |  |
-| Lattice a; _printed: a_ | 5.20697 Å | 0 | fcc; _alloy: Y 0.333333_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-JHBE62SPX7.4f5c00` |  |
-| Lattice a; _printed: a_ | 5.20701 Å | 0 | fcc; _alloy: Y 0.333333_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-JHBE62SPX7.990438` |  |
-| Lattice a; _printed: a_ | 4.95037 Å | 0 | fcc; _alloy: Y 0.5_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 1; `ORC-UFADDJVA2E.f3ff3a` |  |
-| Lattice a; _printed: a_ | 5.16199 Å | 0 | fcc; _alloy: Y 0.25_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 3; `ORC-VQ67QKCFND.1ba9e2` |  |
-| Lattice a; _printed: a_ | 3.64125 Å | 0 | hcp; _alloy: Y 0.5_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-3XG5F7YJE5.a96195` |  |
-| Lattice a; _printed: a_ | 3.59237 Å | 0 | hcp; _alloy: Y 0.333333_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-CEYMGAHVRG.992f71` |  |
+| Lattice a; _printed: a_ | 6.36 Å | 0 | Trigonal; _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.02f364` |  |
+| Lattice a; _printed: a_ | 6.33391 Å | 0 | YH3 (Trigonal); _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.0bf7d7` |  |
+| Lattice a; _printed: a_ | 5.20697 Å | 0 | fcc; _alloy: Y 0.333333_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-JHBE62SPX7.208c39` |  |
+| Lattice a; _printed: a_ | 5.20701 Å | 0 | fcc; _alloy: Y 0.333333_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 2; `ORC-JHBE62SPX7.d08561` |  |
+| Lattice a; _printed: a_ | 4.95037 Å | 0 | fcc; _alloy: Y 0.5_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 1; `ORC-UFADDJVA2E.7539a3` |  |
+| Lattice a; _printed: a_ | 5.16199 Å | 0 | fcc; _alloy: Y 0.25_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 3; `ORC-VQ67QKCFND.be1d06` |  |
+| Lattice a; _printed: a_ | 3.64125 Å | 0 | hcp; _alloy: Y 0.5_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-3XG5F7YJE5.7f5f3e` |  |
+| Lattice a; _printed: a_ | 3.59237 Å | 0 | hcp; _alloy: Y 0.333333_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-CEYMGAHVRG.d70a4e` |  |
 | Lattice a | 5.207 not_printed | 298.15 | δ-YH2; _alloy: Y 0.333333_ | experimental | [1] Peng 2020; _cites Weaver 1980_ | Table 1, p. 3, row 2; `ORC-IIOMZFXG7S` |  |
 | Lattice a | 5.207 not_printed | 298.15 | δ-YH2; _alloy: Y 0.333333_ | unspecified | [1] Peng 2020; _cites Weaver 1980_ | Table 1, p. 3, row 4; `ORC-UKKQMY467Y` |  |
 | Lattice a | 6.36 not_printed | 298.15 | ε-YH3; _alloy: Y 0.25_ | experimental | [1] Peng 2020; _cites Mansmann 1964_ | Table 1, p. 3, row 3; `ORC-3NSZ6X7RQJ.f33232` |  |
-| Lattice c; _printed: c_ | 6.659 Å | 0 | Trigonal; _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.372021` |  |
-| Lattice c; _printed: c_ | 6.59997 Å | 0 | YH3 (Trigonal); _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.dba45f` |  |
-| Lattice c; _printed: c_ | 5.50043 Å | 0 | hcp; _alloy: Y 0.5_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-3XG5F7YJE5.ae8225` |  |
-| Lattice c; _printed: c_ | 6.39469 Å | 0 | hcp; _alloy: Y 0.333333_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-CEYMGAHVRG.38d8b2` |  |
+| Lattice c; _printed: c_ | 6.659 Å | 0 | Trigonal; _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.85c01f` |  |
+| Lattice c; _printed: c_ | 6.59997 Å | 0 | YH3 (Trigonal); _alloy: Y 0.25_ | unspecified | [1] Peng 2020 | Table 4, p. 5, row 7; `ORC-6LYCUGIYUT.910554` |  |
+| Lattice c; _printed: c_ | 5.50043 Å | 0 | hcp; _alloy: Y 0.5_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 5; `ORC-3XG5F7YJE5.e5d4dd` |  |
+| Lattice c; _printed: c_ | 6.39469 Å | 0 | hcp; _alloy: Y 0.333333_ | DFT | [1] Peng 2020 | Table 4, p. 5, row 6; `ORC-CEYMGAHVRG.b429c9` |  |
 | Lattice c | 6.659 not_printed | 298.15 | ε-YH3; _alloy: Y 0.25_ | experimental | [1] Peng 2020; _cites Mansmann 1964_ | Table 1, p. 3, row 3; `ORC-3NSZ6X7RQJ.48fbd2` |  |
-| Molar volume; _printed: V0_ | 231.711 Å3 |  | Trigonal; _alloy: Y 0.25_ | model | [1] Peng 2020 | Table 4, p. 4, row 7; `ORC-GM62Z5N3EF` |  |
-| Molar volume; _printed: V0_ | 142.101 Å3 |  | fcc; _alloy: Y 0.333333_ | model | [1] Peng 2020 | Table 4, p. 4, row 2; `ORC-24TYZKAMHJ` |  |
-| Molar volume; _printed: V0_ | 121.727 Å3 |  | fcc; _alloy: Y 0.5_ | model | [1] Peng 2020 | Table 4, p. 4, row 1; `ORC-BPCTROK5AR` |  |
-| Molar volume; _printed: V0_ | 138.605 Å3 |  | fcc; _alloy: Y 0.25_ | model | [1] Peng 2020 | Table 4, p. 4, row 3; `ORC-XAD74CEXDR` |  |
-| Molar volume; _printed: V0_ | 72.8017 Å3 |  | hcp; _alloy: Y 0.333333_ | model | [1] Peng 2020 | Table 4, p. 4, row 6; `ORC-KDGKAIVGBZ` |  |
-| Molar volume; _printed: V0_ | 63.6316 Å3 |  | hcp; _alloy: Y 0.5_ | model | [1] Peng 2020 | Table 4, p. 4, row 5; `ORC-PZFZ2ZGZ5I` |  |
+| Molar volume; _printed: V0_ | 231.711 Å3 |  | Trigonal; _alloy: Y 0.25_ | model | [1] Peng 2020 | Table 4, p. 4, row 7; `ORC-GM62Z5N3EF.729532` |  |
+| Molar volume; _printed: V0_ | 142.101 Å3 |  | fcc; _alloy: Y 0.333333_ | model | [1] Peng 2020 | Table 4, p. 4, row 2; `ORC-24TYZKAMHJ.88b27f` |  |
+| Molar volume; _printed: V0_ | 121.727 Å3 |  | fcc; _alloy: Y 0.5_ | model | [1] Peng 2020 | Table 4, p. 4, row 1; `ORC-BPCTROK5AR.901018` |  |
+| Molar volume; _printed: V0_ | 138.605 Å3 |  | fcc; _alloy: Y 0.25_ | model | [1] Peng 2020 | Table 4, p. 4, row 3; `ORC-XAD74CEXDR.5dce5b` |  |
+| Molar volume; _printed: V0_ | 72.8017 Å3 |  | hcp; _alloy: Y 0.333333_ | model | [1] Peng 2020 | Table 4, p. 4, row 6; `ORC-KDGKAIVGBZ.55126c` |  |
+| Molar volume; _printed: V0_ | 63.6316 Å3 |  | hcp; _alloy: Y 0.5_ | model | [1] Peng 2020 | Table 4, p. 4, row 5; `ORC-PZFZ2ZGZ5I.42e574` |  |
 
 ## Sources
 
@@ -105,9 +105,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -117,32 +117,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -37,28 +37,28 @@ _tdb: _tdb:InSn-03Moe.tdb:DIAMOND_A4, tdb:InSn-04Dav.tdb:DIAMOND_A4, tdb:InSn-96
 
 ### TDB models of DIAMOND_A4 (4): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): DIAMOND_A4, type code %, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): DIAMOND_A4, type code %, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 44: PHASE DIAMOND_A4 % 1 1 !
 45: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): DIAMOND_A4, type code %, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): DIAMOND_A4, type code %, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 48: PHASE DIAMOND_A4 % 1 1 !
 49: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): DIAMOND_A4, type code %, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): DIAMOND_A4, type code %, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 39: PHASE DIAMOND_A4 % 1 1 !
 40: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): DIAMOND_A4, type code %, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): DIAMOND_A4, type code %, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 41: PHASE DIAMOND_A4 % 1 1 !
@@ -89,35 +89,35 @@ _tdb: _tdb:InSn-03Moe.tdb:BCT_A5, tdb:InSn-04Dav.tdb:BCT_A5, tdb:InSn-96Lee.tdb:
 
 ### TDB models of BCT_A5 (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): BCT_A5, type code %, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): BCT_A5, type code %, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 49: PHASE BCT_A5 % 1 1 !
 50: CONST BCT_A5 : IN SN% : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): BCT_A5, type code %, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): BCT_A5, type code %, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 53: PHASE BCT_A5 % 1 1 !
 54: CONST BCT_A5 : IN SN% : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): BCT_A5, type code %, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): BCT_A5, type code %, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 44: PHASE BCT_A5 % 1 1 !
 45: CONST BCT_A5 : IN SN% : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): BCT_A5, type code %, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): BCT_A5, type code %, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 42: PHASE BCT_A5 % 1 1 !
 43: CONST BCT_A5 : IN SN% : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): BCT_A5, type code %, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): BCT_A5, type code %, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 46: PHASE BCT_A5 % 1 1 !
@@ -150,35 +150,35 @@ _tdb: _tdb:InSn-03Moe.tdb:TETRAGONAL_A6, tdb:InSn-04Dav.tdb:TETRAGONAL_A6, tdb:I
 
 ### TDB models of TETRAGONAL_A6 (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): TETRAGONAL_A6, type code %, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): TETRAGONAL_A6, type code %, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 54: PHASE TETRAGONAL_A6 % 1 1 !
 55: CONST TETRAGONAL_A6 : IN% SN : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): TETRAGONAL_A6, type code %, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): TETRAGONAL_A6, type code %, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 58: PHASE TETRAGONAL_A6 % 1 1 !
 59: CONST TETRAGONAL_A6 : IN% SN : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): TETRAGONAL_A6, type code %, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): TETRAGONAL_A6, type code %, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 49: PHASE TETRAGONAL_A6 % 1 1 !
 50: CONST TETRAGONAL_A6 : IN% SN : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): TETRAGONAL_A6, type code %, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): TETRAGONAL_A6, type code %, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 47: PHASE TETRAGONAL_A6 % 1 1 !
 48: CONST TETRAGONAL_A6 : IN% SN : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): TETRAGONAL_A6, type code %, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): TETRAGONAL_A6, type code %, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 51: PHASE TETRAGONAL_A6 % 1 1 !
@@ -210,35 +210,35 @@ _tdb: _tdb:InSn-03Moe.tdb:BCC_A2, tdb:InSn-04Dav.tdb:BCC_A2, tdb:InSn-96Lee.tdb:
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): BCC_A2, type code %B, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): BCC_A2, type code %B, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : IN SN : VA : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): BCC_A2, type code %B, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): BCC_A2, type code %B, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : IN SN : VA : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): BCC_A2, type code %B, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): BCC_A2, type code %B, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 29: PHASE BCC_A2 %B 2 1 3 !
 30: CONST BCC_A2 : IN SN : VA : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): BCC_A2, type code %B, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): BCC_A2, type code %B, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
 33: CONST BCC_A2 : IN SN : VA : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): BCC_A2, type code %B, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): BCC_A2, type code %B, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
@@ -270,35 +270,35 @@ _tdb: _tdb:InSn-03Moe.tdb:FCC_A1, tdb:InSn-04Dav.tdb:FCC_A1, tdb:InSn-96Lee.tdb:
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): FCC_A1, type code %A, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): FCC_A1, type code %A, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : IN SN : VA : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): FCC_A1, type code %A, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): FCC_A1, type code %A, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : IN SN : VA : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): FCC_A1, type code %A, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): FCC_A1, type code %A, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 24: PHASE FCC_A1 %A 2 1 1 !
 25: CONST FCC_A1 : IN SN : VA : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): FCC_A1, type code %A, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): FCC_A1, type code %A, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
 28: CONST FCC_A1 : IN SN : VA : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): FCC_A1, type code %A, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): FCC_A1, type code %A, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
@@ -330,35 +330,35 @@ _tdb: _tdb:InSn-03Moe.tdb:HCP_A3, tdb:InSn-04Dav.tdb:HCP_A3, tdb:InSn-96Lee.tdb:
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): HCP_A3, type code %A, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): HCP_A3, type code %A, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : IN SN : VA: !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): HCP_A3, type code %A, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): HCP_A3, type code %A, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : IN SN : VA: !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): HCP_A3, type code %A, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): HCP_A3, type code %A, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 34: PHASE HCP_A3 %A 2 1 0.5 !
 35: CONST HCP_A3 : IN SN : VA: !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): HCP_A3, type code %A, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): HCP_A3, type code %A, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
 38: CONST HCP_A3 : IN SN : VA: !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): HCP_A3, type code %A, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): HCP_A3, type code %A, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 36: PHASE HCP_A3 %A 2 1 0.5 !
@@ -391,35 +391,35 @@ _tdb: _tdb:InSn-03Moe.tdb:INSN_AF, tdb:InSn-04Dav.tdb:INSN_AF, tdb:InSn-96Lee.td
 
 ### TDB models of INSN_AF (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): INSN_AF, type code %, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): INSN_AF, type code %, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 64: PHASE INSN_AF % 1 1 !
 65: CONST INSN_AF : IN SN : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): INSN_AF, type code %, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): INSN_AF, type code %, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 68: PHASE INSN_AF % 1 1 !
 69: CONST INSN_AF : IN SN : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): INSN_AF, type code %, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): INSN_AF, type code %, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 59: PHASE INSN_AF % 1 1 !
 60: CONST INSN_AF : IN SN : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): INSN_AF, type code %, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): INSN_AF, type code %, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 57: PHASE INSN_AF % 1 1 !
 58: CONST INSN_AF : IN SN : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): INSN_AF, type code %, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): INSN_AF, type code %, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 61: PHASE INSN_AF % 1 1 !
@@ -452,35 +452,35 @@ _tdb: _tdb:InSn-03Moe.tdb:LIQUID, tdb:InSn-04Dav.tdb:LIQUID, tdb:InSn-96Lee.tdb:
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): LIQUID, type code %, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): LIQUID, type code %, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : IN SN : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): LIQUID, type code %, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): LIQUID, type code %, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : IN SN : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): LIQUID, type code %, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): LIQUID, type code %, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 19: PHASE LIQUID:L % 1 1 !
 20: CONST LIQUID:L : IN SN : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): LIQUID, type code %, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): LIQUID, type code %, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
 23: CONST LIQUID:L : IN SN : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): LIQUID, type code %, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): LIQUID, type code %, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
@@ -515,35 +515,35 @@ _tdb: _tdb:InSn-03Moe.tdb:TET_ALPHA1_A6, tdb:InSn-04Dav.tdb:TET_ALPHA1_A6, tdb:I
 
 ### TDB models of TET_ALPHA1_A6 (5): PHASE and CONSTITUENT statements as written
 
-[InSn-03Moe.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-03Moe.tdb): TET_ALPHA1_A6, type code %, sha256 `abc7f5fc726c8aa0…`
+[InSn-03Moe.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-03Moe.tdb): TET_ALPHA1_A6, type code %, sha256 `abc7f5fc726c8aa0…`
 
 ~~~~text
 59: PHASE TET_ALPHA1_A6 % 1 1 !
 60: CONST TET_ALPHA1_A6 : IN SN : !
 ~~~~
 
-[InSn-04Dav.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-04Dav.tdb): TET_ALPHA1_A6, type code %, sha256 `1f3503fa95e0ad09…`
+[InSn-04Dav.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-04Dav.tdb): TET_ALPHA1_A6, type code %, sha256 `1f3503fa95e0ad09…`
 
 ~~~~text
 63: PHASE TET_ALPHA1_A6 % 1 1 !
 64: CONST TET_ALPHA1_A6 : IN SN : !
 ~~~~
 
-[InSn-96Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-96Lee.tdb): TET_ALPHA1_A6, type code %, sha256 `eee2852c48eaf14e…`
+[InSn-96Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-96Lee.tdb): TET_ALPHA1_A6, type code %, sha256 `eee2852c48eaf14e…`
 
 ~~~~text
 54: PHASE TET_ALPHA1_A6 % 1 1 !
 55: CONST TET_ALPHA1_A6 : IN SN : !
 ~~~~
 
-[InSn-98Kor.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-98Kor.tdb): TET_ALPHA1_A6, type code %, sha256 `bb53889282aa9f06…`
+[InSn-98Kor.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-98Kor.tdb): TET_ALPHA1_A6, type code %, sha256 `bb53889282aa9f06…`
 
 ~~~~text
 52: PHASE TET_ALPHA1_A6 % 1 1 !
 53: CONST TET_ALPHA1_A6 : IN SN : !
 ~~~~
 
-[InSn-99Ans-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/InSn-99Ans-LB.tdb): TET_ALPHA1_A6, type code %, sha256 `0680f4def3b7ba99…`
+[InSn-99Ans-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/InSn-99Ans-LB.tdb): TET_ALPHA1_A6, type code %, sha256 `0680f4def3b7ba99…`
 
 ~~~~text
 56: PHASE TET_ALPHA1_A6 % 1 1 !
@@ -563,8 +563,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -574,22 +574,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

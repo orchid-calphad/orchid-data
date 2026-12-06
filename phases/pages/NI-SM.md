@@ -1,10 +1,10 @@
 # Ni–Sm phases
 
-> Ni–Sm system: 15 phases (tier A 9, tier C 2, liquid 1, needs_review 3); 14 stable in a calculated diagram in the ORCHID phase registry, with names, structure type when the stored evidence supports an assignment under the stated tier rules, calculated stability, verbatim TDB PHASE/CONSTITUENT statements and example references.
+> Ni–Sm system: 15 phases (tier A 9, tier C 2, liquid 1, needs_review 3); 15 stable in a calculated diagram in the ORCHID phase registry, with names, structure type when the stored evidence supports an assignment under the stated tier rules, calculated stability, verbatim TDB PHASE/CONSTITUENT statements and example references.
 
 HTML: https://data.orchid-project.org/phases/pages/NI-SM.html · Markdown: https://data.orchid-project.org/phases/pages/NI-SM.md
 
-15 phases (tier A 9, tier C 2, liquid 1, needs_review 3); 14 stable in a calculated diagram. Structure types are assigned only when the stored evidence supports an assignment under the stated tier rules (tier A: standard phase name; tier B: unique Materials Project + OQMD on-hull match, DFT-supported; tier C: one structure stated by the assessment's crystallographic table, assessor-stated); other phases list candidates and are marked needs_review. Stability is from phase diagrams calculated with pycalphad from the SGTE binary collection (evidence class: model).
+15 phases (tier A 9, tier C 2, liquid 1, needs_review 3); 15 stable in a calculated diagram. Structure types are assigned only when the stored evidence supports an assignment under the stated tier rules (tier A: standard phase name; tier B: unique Materials Project + OQMD on-hull match, DFT-supported; tier C: one structure stated by the assessment's crystallographic table, assessor-stated); other phases list candidates and are marked needs_review. Stability is from phase diagrams calculated with pycalphad from the SGTE binary collection (evidence class: model).
 
 Data: [interactive registry](https://orchid-project.org/phases/?q=NI-SM) · [full JSON](https://data.orchid-project.org/phases/systems/NI-SM.json) · [Ni–Sm system page](https://data.orchid-project.org/systems/NI-SM.html) · [Markdown](https://data.orchid-project.org/phases/pages/NI-SM.md) · [field reference](https://data.orchid-project.org/phases/SCHEMA.md)
 
@@ -21,7 +21,7 @@ Table: Phases of the Ni–Sm system (15)
 | [NI2SM_C15](#phase-ni-sm-ni2sm-c15); _phase:ni-sm:ni2sm-c15_ | Cu2Mg · C15 · cF24 · Fd-3m (227) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–1301.37 K, x(Sm) 0.33333–0.33333 | 10 | 2 |
 | [NI2SM3](#phase-ni-sm-ni2sm3); _phase:ni-sm:ni2sm3_ |  | needs_review | stable in 1 of 1 calculated diagram(s): 872.7–904.58 K, x(Sm) 0.6–0.6 | 8 | 1 |
 | [NI3SM](#phase-ni-sm-ni3sm); _phase:ni-sm:ni3sm_ | Ni3Pu · hR12 · R-3m (166) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–1408.94 K, x(Sm) 0.25–0.25 | 11 | 2 |
-| [NI3SM7_D102](#phase-ni-sm-ni3sm7-d102); _phase:ni-sm:ni3sm7-d102_ | Fe3Th7 · D10_2 · hP20 · P6_3mc (186) | tier A: standard phase name | not stable in 1 calculated diagram(s) | 6 | 1 |
+| [NI3SM7_D102](#phase-ni-sm-ni3sm7-d102); _phase:ni-sm:ni3sm7-d102_ | Fe3Th7 · D10_2 · hP20 · P6_3mc (186) | tier A: standard phase name | stable in 1 of 1 calculated diagram(s): 889.71–929.02 K, x(Sm) 0.7–0.7 | 6 | 1 |
 | [NI5SM_D2D](#phase-ni-sm-ni5sm-d2d); _phase:ni-sm:ni5sm-d2d_ | CaCu5 · D2_d · hP6 · P6/mmm (191) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–1749.26 K, x(Sm) 0.16667–0.16667 | 16 | 2 |
 | [NI7SM2](#phase-ni-sm-ni7sm2); _phase:ni-sm:ni7sm2_ |  | needs_review | stable in 1 of 2 calculated diagram(s): 300–1493.3 K, x(Sm) 0.22222–0.22222 | 10 | 2 |
 | [NISM_B33](#phase-ni-sm-nism-b33); _phase:ni-sm:nism-b33_ | CrB · B33 · oC8 · Cmcm (63) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–1349.44 K, x(Sm) 0.5–0.5 | 16 | 2 |
@@ -42,14 +42,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:BCC_A2, tdb:NiSm-98Su.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): BCC_A2, type code %B, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): BCC_A2, type code %B, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
 41: CONST BCC_A2 : NI SM% : VA : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): BCC_A2, type code %B, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): BCC_A2, type code %B, sha256 `159dfa627118a14c…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
@@ -79,14 +79,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:FCC_A1, tdb:NiSm-98Su.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): FCC_A1, type code %A, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): FCC_A1, type code %A, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
 36: CONST FCC_A1 : NI : VA : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): FCC_A1, type code %A, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): FCC_A1, type code %A, sha256 `159dfa627118a14c…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
@@ -115,14 +115,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:HCP_A3, tdb:NiSm-98Su.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): HCP_A3, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): HCP_A3, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 45: PHASE HCP_A3 % 2 1 0.5 !
 46: CONST HCP_A3 : NI SM% : VA : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): HCP_A3, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): HCP_A3, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
@@ -153,14 +153,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:LIQUID, tdb:NiSm-98Su.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): LIQUID, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): LIQUID, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
 31: CONST LIQUID:L : NI SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): LIQUID, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): LIQUID, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
@@ -194,14 +194,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI17SM2, tdb:NiSm-98Su.tdb:NI17SM2
 
 ### TDB models of NI17SM2 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI17SM2, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI17SM2, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 55: PHASE NI17SM2 % 2 17 2 !
 56: CONST NI17SM2 : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NI17SM2, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NI17SM2, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 52: PHASE NI17SM2 % 2 17 2 !
@@ -234,14 +234,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI19SM5, tdb:NiSm-98Su.tdb:NI19SM5
 
 ### TDB models of NI19SM5 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI19SM5, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI19SM5, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 65: PHASE NI19SM5 % 2 19 5 !
 66: CONST NI19SM5 : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NI19SM5, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NI19SM5, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 62: PHASE NI19SM5 % 2 19 5 !
@@ -274,14 +274,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI2SM_C15, tdb:NiSm-98Su.tdb:NI2SM_C15
 
 ### TDB models of NI2SM_C15 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI2SM_C15, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI2SM_C15, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 80: PHASE NI2SM_C15 % 2 2 1 !
 81: CONST NI2SM_C15 : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NI2SM_C15, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NI2SM_C15, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 77: PHASE NI2SM_C15 % 2 2 1 !
@@ -313,7 +313,7 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI2SM3
 
 ### TDB models of NI2SM3 (1): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI2SM3, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI2SM3, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 90: PHASE NI2SM3 % 2 2 3 !
@@ -345,14 +345,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI3SM, tdb:NiSm-98Su.tdb:NI3SM
 
 ### TDB models of NI3SM (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI3SM, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI3SM, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 75: PHASE NI3SM % 2 3 1 !
 76: CONST NI3SM : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NI3SM, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NI3SM, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 72: PHASE NI3SM % 2 3 1 !
@@ -371,7 +371,7 @@ _assessment that models this phase; cited as the source of values for this phase
 - Id: `phase:ni-sm:ni3sm7-d102`; status `assigned`
 - Structure: Fe3Th7 · D10_2 · hP20 · P6_3mc (186); type `st:d10-2-fe3th7-hp20`; tier A: standard phase name; confidence high
 - Stoichiometry: Ni 0.3000, Sm 0.7000
-- Stability: not stable in 1 calculated diagram(s)
+- Stability: stable in 1 of 1 calculated diagram(s): 889.71–929.02 K, x(Sm) 0.7–0.7
 - Literature: 6 values (6 accepted) from 1 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ni-sm:ni3sm7-d102)
 
@@ -382,7 +382,7 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI3SM7_D102
 
 ### TDB models of NI3SM7_D102 (1): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI3SM7_D102, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI3SM7_D102, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 95: PHASE NI3SM7_D102 % 2 3 7 !
@@ -415,14 +415,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI5SM_D2D, tdb:NiSm-98Su.tdb:NI5SM_D2D
 
 ### TDB models of NI5SM_D2D (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI5SM_D2D, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI5SM_D2D, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 60: PHASE NI5SM_D2D % 2 5 1 !
 61: CONST NI5SM_D2D : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NI5SM_D2D, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NI5SM_D2D, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 57: PHASE NI5SM_D2D % 2 5 1 !
@@ -459,14 +459,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NI7SM2, tdb:NiSm-98Su.tdb:NI7SM2
 
 ### TDB models of NI7SM2 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NI7SM2, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NI7SM2, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 70: PHASE NI7SM2 % 2 7 2 !
 71: CONST NI7SM2 : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NI7SM2, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NI7SM2, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 67: PHASE NI7SM2 % 2 7 2 !
@@ -499,14 +499,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NISM_B33, tdb:NiSm-98Su.tdb:NISM_B33
 
 ### TDB models of NISM_B33 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NISM_B33, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NISM_B33, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 85: PHASE NISM_B33 % 2 1 1 !
 86: CONST NISM_B33 : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NISM_B33, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NISM_B33, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 82: PHASE NISM_B33 % 2 1 1 !
@@ -541,14 +541,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:NISM3_D011, tdb:NiSm-98Su.tdb:NISM3_D011
 
 ### TDB models of NISM3_D011 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): NISM3_D011, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): NISM3_D011, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 100: PHASE NISM3_D011 % 2 1 3 !
 101: CONST NISM3_D011 : NI : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): NISM3_D011, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): NISM3_D011, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 87: PHASE NISM3_D011 % 2 1 3 !
@@ -580,14 +580,14 @@ _tdb: _tdb:NiSm-16Rah.tdb:RHOMB_C19, tdb:NiSm-98Su.tdb:RHOMB_C19
 
 ### TDB models of RHOMB_C19 (2): PHASE and CONSTITUENT statements as written
 
-[NiSm-16Rah.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-16Rah.tdb): RHOMB_C19, type code %, sha256 `b2c17f14c2f7462c…`
+[NiSm-16Rah.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-16Rah.tdb): RHOMB_C19, type code %, sha256 `b2c17f14c2f7462c…`
 
 ~~~~text
 50: PHASE RHOMB_C19 % 1 1 !
 51: CONST RHOMB_C19 : SM : !
 ~~~~
 
-[NiSm-98Su.tdb](https://orchid-project.org/data/databases/sgte-binary/NiSm-98Su.tdb): RHOMB_C19, type code %, sha256 `159dfa627118a14c…`
+[NiSm-98Su.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiSm-98Su.tdb): RHOMB_C19, type code %, sha256 `159dfa627118a14c…`
 
 ~~~~text
 47: PHASE RHOMB_C19 % 1 1 !
@@ -603,8 +603,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -614,22 +614,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

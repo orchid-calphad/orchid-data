@@ -42,42 +42,42 @@ _tdb: _tdb:CeMg-08Guo.tdb:A2_BCC, tdb:CeMg-08Guo.tdb:BCC_A2, tdb:CeMg-08Zha.tdb:
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): A2_BCC, type code %B, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): A2_BCC, type code %B, sha256 `0775d62211d407e6…`
 
 ~~~~text
 36: PHASE A2_BCC %B 2 1 3 !
 37: CONST A2_BCC : CE% MG : VA% : !
 ~~~~
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): BCC_A2, type code %B, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): BCC_A2, type code %B, sha256 `0775d62211d407e6…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : CE% MG : VA% : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): BCC_A2, type code %B, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): BCC_A2, type code %B, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : CE% MG : VA% : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): A2_BCC, type code %B, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): A2_BCC, type code %B, sha256 `537656992ebe3a73…`
 
 ~~~~text
 36: PHASE A2_BCC %B 2 1 3 !
 37: CONST A2_BCC : CE% MG : VA% : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): BCC_A2, type code %B, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): BCC_A2, type code %B, sha256 `537656992ebe3a73…`
 
 ~~~~text
 31: PHASE BCC_A2 %B 2 1 3 !
 32: CONST BCC_A2 : CE% MG : VA% : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): BCC_A2, type code %B, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): BCC_A2, type code %B, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
@@ -113,14 +113,14 @@ _tdb: _tdb:CeMg-08Guo.tdb:B2_BCC, tdb:CeMg-10Guo.tdb:B2_BCC
 
 ### TDB models of B2_BCC (2): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): B2_BCC, type code %BO, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): B2_BCC, type code %BO, sha256 `0775d62211d407e6…`
 
 ~~~~text
 41: PHASE B2_BCC %BO 3 0.5 0.5 3 !
 42: CONST B2_BCC : CE MG% : CE% MG : VA : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): B2_BCC, type code %BO, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): B2_BCC, type code %BO, sha256 `537656992ebe3a73…`
 
 ~~~~text
 41: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -151,14 +151,14 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG2Y_C14, tdb:CeMg-10Guo.tdb:MG2Y_C14
 
 ### TDB models of MG2Y_C14 (2): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG2Y_C14, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG2Y_C14, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 86: PHASE MG2Y_C14 % 2 2 1 !
 87: CONST MG2Y_C14 : MG% : CE MG : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG2Y_C14, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG2Y_C14, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 86: PHASE MG2Y_C14 % 2 2 1 !
@@ -190,28 +190,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG2M_C15, tdb:CeMg-08Zha.tdb:MG2M_C15, tdb:CeMg-10Guo.
 
 ### TDB models of MG2M_C15 (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG2M_C15, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG2M_C15, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 56: PHASE MG2M_C15 % 2 2 1 !
 57: CONST MG2M_C15 : MG : CE : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): MG2M_C15, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): MG2M_C15, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 54: PHASE MG2M_C15 % 2 2 1 !
 55: CONST MG2M_C15 : MG : CE : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG2M_C15, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG2M_C15, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 56: PHASE MG2M_C15 % 2 2 1 !
 57: CONST MG2M_C15 : MG : CE : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG2M_C15, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG2M_C15, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 54: PHASE MG2M_C15 % 2 2 1 !
@@ -245,14 +245,14 @@ _tdb: _tdb:CeMg-08Zha.tdb:CEMG_B2, tdb:CeMg-98Cac-LB.tdb:CEMG_B2
 
 ### TDB models of CEMG_B2 (2): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): CEMG_B2, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): CEMG_B2, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 49: PHASE CEMG_B2 % 2 1 1 !
 50: CONST CEMG_B2 : MG : CE : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): CEMG_B2, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): CEMG_B2, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 49: PHASE CEMG_B2 % 2 1 1 !
@@ -283,28 +283,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG3M_D03, tdb:CeMg-08Zha.tdb:MG3M_D03, tdb:CeMg-10Guo.
 
 ### TDB models of MG3M_D03 (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG3M_D03, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG3M_D03, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 61: PHASE MG3M_D03 % 2 3 1 !
 62: CONST MG3M_D03 : MG : CE% MG : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): MG3M_D03, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): MG3M_D03, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 59: PHASE MG3M_D03 % 2 3 1 !
 60: CONST MG3M_D03 : MG : CE : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG3M_D03, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG3M_D03, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 61: PHASE MG3M_D03 % 2 3 1 !
 62: CONST MG3M_D03 : MG : CE% MG : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG3M_D03, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG3M_D03, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 59: PHASE MG3M_D03 % 2 3 1 !
@@ -342,28 +342,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG12R_D2B, tdb:CeMg-08Zha.tdb:MG12R_D2B, tdb:CeMg-10Gu
 
 ### TDB models of MG12R_D2B (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG12R_D2B, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG12R_D2B, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 76: PHASE MG12R_D2B % 2 12 1 !
 77: CONST MG12R_D2B : MG : CE : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): MG12R_D2B, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): MG12R_D2B, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 74: PHASE MG12R_D2B % 2 12 1 !
 75: CONST MG12R_D2B : MG : CE : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG12R_D2B, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG12R_D2B, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 76: PHASE MG12R_D2B % 2 12 1 !
 77: CONST MG12R_D2B : MG : CE : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG12R_D2B, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG12R_D2B, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 69: PHASE MG12R_D2B % 2 12 1 !
@@ -393,28 +393,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:DHCP, tdb:CeMg-08Zha.tdb:DHCP, tdb:CeMg-10Guo.tdb:DHCP
 
 ### TDB models of DHCP (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): DHCP, type code %A, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): DHCP, type code %A, sha256 `0775d62211d407e6…`
 
 ~~~~text
 51: PHASE DHCP %A 2 1 0.5 !
 52: CONST DHCP : CE% MG : VA% : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): DHCP, type code %A, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): DHCP, type code %A, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 44: PHASE DHCP %A 2 1 0.5 !
 45: CONST DHCP : CE% MG : VA% : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): DHCP, type code %A, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): DHCP, type code %A, sha256 `537656992ebe3a73…`
 
 ~~~~text
 51: PHASE DHCP %A 2 1 0.5 !
 52: CONST DHCP : CE% MG : VA% : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): DHCP, type code %A, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): DHCP, type code %A, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 44: PHASE DHCP %A 2 1 0.5 !
@@ -445,28 +445,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:FCC_A1, tdb:CeMg-08Zha.tdb:FCC_A1, tdb:CeMg-10Guo.tdb:
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): FCC_A1, type code %A, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): FCC_A1, type code %A, sha256 `0775d62211d407e6…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CE% MG : VA% : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): FCC_A1, type code %A, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): FCC_A1, type code %A, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : CE% MG : VA% : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): FCC_A1, type code %A, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): FCC_A1, type code %A, sha256 `537656992ebe3a73…`
 
 ~~~~text
 26: PHASE FCC_A1 %A 2 1 1 !
 27: CONST FCC_A1 : CE% MG : VA% : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): FCC_A1, type code %A, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): FCC_A1, type code %A, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
@@ -497,28 +497,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:HCP_A3, tdb:CeMg-08Zha.tdb:HCP_A3, tdb:CeMg-10Guo.tdb:
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): HCP_A3, type code %A, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): HCP_A3, type code %A, sha256 `0775d62211d407e6…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : CE MG% : VA% : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): HCP_A3, type code %A, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): HCP_A3, type code %A, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : CE MG% : VA% : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): HCP_A3, type code %A, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): HCP_A3, type code %A, sha256 `537656992ebe3a73…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : CE MG% : VA% : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): HCP_A3, type code %A, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): HCP_A3, type code %A, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
@@ -549,28 +549,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:LIQUID, tdb:CeMg-08Zha.tdb:LIQUID, tdb:CeMg-10Guo.tdb:
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): LIQUID, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): LIQUID, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CE MG : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): LIQUID, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): LIQUID, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : CE MG : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): LIQUID, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): LIQUID, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 21: PHASE LIQUID:L % 1 1 !
 22: CONST LIQUID:L : CE MG : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): LIQUID, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): LIQUID, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
@@ -608,28 +608,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG17R2, tdb:CeMg-08Zha.tdb:MG17R2, tdb:CeMg-10Guo.tdb:
 
 ### TDB models of MG17R2 (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG17R2, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG17R2, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 81: PHASE MG17R2 % 2 17 2 !
 82: CONST MG17R2 : MG : CE : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): MG17R2, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): MG17R2, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 69: PHASE MG17R2 % 2 17 2 !
 70: CONST MG17R2 : MG : CE : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG17R2, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG17R2, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 81: PHASE MG17R2 % 2 17 2 !
 82: CONST MG17R2 : MG : CE : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG17R2, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG17R2, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 74: PHASE MG17R2 % 2 17 2 !
@@ -665,28 +665,28 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG41M5, tdb:CeMg-08Zha.tdb:MG41M5, tdb:CeMg-10Guo.tdb:
 
 ### TDB models of MG41M5 (4): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG41M5, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG41M5, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 71: PHASE MG41M5 % 2 41 5 !
 72: CONST MG41M5 : MG : CE : !
 ~~~~
 
-[CeMg-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Zha.tdb): MG41M5, type code %, sha256 `ba049b71bcb3e9d4…`
+[CeMg-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Zha.tdb): MG41M5, type code %, sha256 `ba049b71bcb3e9d4…`
 
 ~~~~text
 64: PHASE MG41M5 % 2 41 5 !
 65: CONST MG41M5 : MG : CE : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG41M5, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG41M5, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 71: PHASE MG41M5 % 2 41 5 !
 72: CONST MG41M5 : MG : CE : !
 ~~~~
 
-[CeMg-98Cac-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG41M5, type code %, sha256 `80e109b42da8d78a…`
+[CeMg-98Cac-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-98Cac-LB.tdb): MG41M5, type code %, sha256 `80e109b42da8d78a…`
 
 ~~~~text
 64: PHASE MG41M5 % 2 41 5 !
@@ -722,14 +722,14 @@ _tdb: _tdb:CeMg-08Guo.tdb:MG5M, tdb:CeMg-10Guo.tdb:MG5M
 
 ### TDB models of MG5M (2): PHASE and CONSTITUENT statements as written
 
-[CeMg-08Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-08Guo.tdb): MG5M, type code %, sha256 `0775d62211d407e6…`
+[CeMg-08Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-08Guo.tdb): MG5M, type code %, sha256 `0775d62211d407e6…`
 
 ~~~~text
 66: PHASE MG5M % 2 5 1 !
 67: CONST MG5M : MG : CE : !
 ~~~~
 
-[CeMg-10Guo.tdb](https://orchid-project.org/data/databases/sgte-binary/CeMg-10Guo.tdb): MG5M, type code %, sha256 `537656992ebe3a73…`
+[CeMg-10Guo.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeMg-10Guo.tdb): MG5M, type code %, sha256 `537656992ebe3a73…`
 
 ~~~~text
 66: PHASE MG5M % 2 5 1 !
@@ -745,8 +745,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -756,22 +756,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

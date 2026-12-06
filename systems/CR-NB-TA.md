@@ -32,27 +32,27 @@ Table: Enthalpies of formation, Cr–Nb–Ta system (21)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C14 |  | -32.453 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 4; `ORC-5OECTYJJRX` |  |
-| C14 |  | -31.113 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 3; `ORC-X6OU7EMCTI` |  |
-| C14 |  | -26.02 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 2; `ORC-KQ6TIKCKX2` |  |
-| C14 |  | -24.86 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 1; `ORC-NVKSWQXP5S` |  |
-| C14 |  | -10.25 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 8; `ORC-H6LURFPPQT` |  |
-| C14 |  | -8.928 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 7; `ORC-JAOCIVIOXU` |  |
-| C14 |  | -1.81 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 6; `ORC-2AMHRLAK4H` |  |
-| C14 |  | -0.65 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 5; `ORC-DYNOR5SMUM` |  |
-| C14 |  | 27.8 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 3, p. 3, row 2; `ORC-XPFVHPS323` |  |
-| C14 |  | 28.63 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 3, p. 3, row 1; `ORC-ES7WBWG5LT` |  |
-| C15 |  | -33.13 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 12; `ORC-IMF2VHCCK4` |  |
-| C15 |  | -31.646 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 11; `ORC-J5KII3K3PC` |  |
-| C15 |  | -26.903 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 10; `ORC-4BULNUDTKK` |  |
-| C15 |  | -25.649 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 9; `ORC-5DJS2FBL5I` |  |
-| C15 |  | -11.29 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 16; `ORC-NJLLH663ZH` |  |
-| C15 |  | -9.824 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 15; `ORC-LYVRUB3WRI` |  |
-| C15 |  | -3.31 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 14; `ORC-QVZWW3JK5Y` |  |
-| C15 |  | -2.055 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 13; `ORC-EXPKZ2NPD5` |  |
-| C15 |  | 26.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 3, p. 3, row 8; `ORC-SYCF5BGIYI` |  |
-| C15 |  | 27.29 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 3, p. 3, row 7; `ORC-H5NIFIADAU` |  |
-| C36 |  | 27.75 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 3, p. 3, row 13; `ORC-JKJTHW7WHH` |  |
+| C14 |  | -32.453 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 4; `ORC-5OECTYJJRX.4f9b94` |  |
+| C14 |  | -31.113 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 3; `ORC-X6OU7EMCTI.5b7754` |  |
+| C14 |  | -26.02 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 2; `ORC-KQ6TIKCKX2.e1ede1` |  |
+| C14 |  | -24.86 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 1; `ORC-NVKSWQXP5S.761efa` |  |
+| C14 |  | -10.25 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 8; `ORC-H6LURFPPQT.1554ab` |  |
+| C14 |  | -8.928 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 7; `ORC-JAOCIVIOXU.17e786` |  |
+| C14 |  | -1.81 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 6; `ORC-2AMHRLAK4H.412252` |  |
+| C14 |  | -0.65 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 5; `ORC-DYNOR5SMUM.c3d0bb` |  |
+| C14 |  | 27.8 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 3, p. 3, row 2; `ORC-XPFVHPS323.054c22` |  |
+| C14 |  | 28.63 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 3, p. 3, row 1; `ORC-ES7WBWG5LT.351702` |  |
+| C15 |  | -33.13 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 12; `ORC-IMF2VHCCK4.f00c3a` |  |
+| C15 |  | -31.646 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 11; `ORC-J5KII3K3PC.c8f399` |  |
+| C15 |  | -26.903 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 10; `ORC-4BULNUDTKK.befd3c` |  |
+| C15 |  | -25.649 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 9; `ORC-5DJS2FBL5I.e86691` |  |
+| C15 |  | -11.29 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 16; `ORC-NJLLH663ZH.2e01c8` |  |
+| C15 |  | -9.824 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 15; `ORC-LYVRUB3WRI.57a539` |  |
+| C15 |  | -3.31 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 14; `ORC-QVZWW3JK5Y.d99dcb` |  |
+| C15 |  | -2.055 kJ/mol (basis unstated) | 2000 | model |  |  | [1] Pavlů 2009 | Table 9, p. 6, row 13; `ORC-EXPKZ2NPD5.455848` |  |
+| C15 |  | 26.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 3, p. 3, row 8; `ORC-SYCF5BGIYI.39df4e` |  |
+| C15 |  | 27.29 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 3, p. 3, row 7; `ORC-H5NIFIADAU.396fa5` |  |
+| C36 |  | 27.75 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Pavlů 2009 | Table 3, p. 3, row 13; `ORC-JKJTHW7WHH.7afa6a` |  |
 
 ## Other properties
 
@@ -123,8 +123,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -134,22 +134,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -115,14 +115,14 @@ Table: Mixing / partial, Mg–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH_ | -9.479 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 4; `ORC-F57JQLZSI2` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -6.692 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 1; `ORC-JTKSV2EAQ7` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -12.338 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 5; `ORC-JVV53OHXMC` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 2.96 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 6; `ORC-Y7ZRGWKSSB` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -6.95 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 8; `ORC-6M4KJ3VHBV` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -4.908 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 7; `ORC-AEX7PEUHPD` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -8.736 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 11; `ORC-BHH5GB4T53` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | 9.347 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 12; `ORC-SCDBTIGRZK` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -9.479 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 4; `ORC-F57JQLZSI2.a55f49` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -6.692 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 1; `ORC-JTKSV2EAQ7.16f229` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -12.338 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 5; `ORC-JVV53OHXMC.0a2e6c` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 2.96 kJ/mol (basis unstated) | 1100.15 | Liquid | model | [3] Morioka 1999 | Table 5, p. 7, row 6; `ORC-Y7ZRGWKSSB.e1d5b9` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -6.95 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 8; `ORC-6M4KJ3VHBV.3daaa9` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -4.908 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 7; `ORC-AEX7PEUHPD.538b81` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -8.736 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 11; `ORC-BHH5GB4T53.777e84` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | 9.347 kJ/mol (basis unstated) | 1100.15 | cph | model | [3] Morioka 1999 | Table 5, p. 7, row 12; `ORC-SCDBTIGRZK.e19b80` |  |
 
 ### Crystal structure (2)
 
@@ -143,10 +143,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -156,42 +156,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

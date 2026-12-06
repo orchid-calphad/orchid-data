@@ -102,25 +102,25 @@ Table: Enthalpies of formation, Ge–Hf system (20)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Hf2Ge | [GeHf2](https://data.orchid-project.org/compounds/GeHf2.html) | -98.47 kJ/mol-atom ± 10.8 | 298.15 | experimental | -63.356 (mp-aaaaaosh) | -63.208 (oqmd-7794) | [1] Tang 2014; _cites Golutvin 1979_ | Table 2, p. 3, row 4; `ORC-UMF5FHBZ2R.3ee0b5` |  |
-| Hf2Ge |  | -63.009 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 5; `ORC-3LN5K7OCWU.535a47` |  |
-| Hf2Ge | [GeHf2](https://data.orchid-project.org/compounds/GeHf2.html) | -62.62 kJ/mol-atom | 298.15 | model | -63.356 (mp-aaaaaosh) | -63.208 (oqmd-7794) | [1] Tang 2014 | Table 2, p. 3, row 6; `ORC-IHCDRGMAUK.16a6c2` |  |
-| Hf3Ge | [GeHf3](https://data.orchid-project.org/compounds/GeHf3.html) | -56.392 kJ/mol-atom | 298.15 | model | -45.349 (mp-aaacqlam) | -45.623 (oqmd-2052547) | [1] Tang 2014 | Table 2, p. 3, row 3; `ORC-YCQA2XH3VF.0b8846` |  |
-| Hf3Ge |  | -45.435 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 2; `ORC-KL7IRCD7WF.750af7` |  |
+| Hf2Ge |  | -63.009 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 5; `ORC-3LN5K7OCWU.5da90d` |  |
+| Hf2Ge | [GeHf2](https://data.orchid-project.org/compounds/GeHf2.html) | -62.62 kJ/mol-atom | 298.15 | model | -63.356 (mp-aaaaaosh) | -63.208 (oqmd-7794) | [1] Tang 2014 | Table 2, p. 3, row 6; `ORC-IHCDRGMAUK.e5861f` |  |
+| Hf3Ge | [GeHf3](https://data.orchid-project.org/compounds/GeHf3.html) | -56.392 kJ/mol-atom | 298.15 | model | -45.349 (mp-aaacqlam) | -45.623 (oqmd-2052547) | [1] Tang 2014 | Table 2, p. 3, row 3; `ORC-YCQA2XH3VF.2994bd` |  |
+| Hf3Ge |  | -45.435 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 2; `ORC-KL7IRCD7WF.ee7445` |  |
 | Hf3Ge | [GeHf3](https://data.orchid-project.org/compounds/GeHf3.html) | -28.4 kJ/mol-atom ± 8.2 | 298.15 | experimental | -45.349 (mp-aaacqlam) | -45.623 (oqmd-2052547) | [1] Tang 2014; _cites Golutvin 1979_ | Table 2, p. 3, row 1; `ORC-MH3ZIMSBFC.118cdf` |  |
 | Hf3Ge2 | [Ge2Hf3](https://data.orchid-project.org/compounds/Ge2Hf3.html) | -74.6 kJ/mol-atom ± 7.9 | 1473 | unspecified | -67.002 (mp-aaacdoez) | -67.277 (oqmd-30438) | [1] Tang 2014; _cites Jung 1991_ [doi](https://doi.org/10.1016/0925-8388%2891%2990038-w) | Table 2, p. 3, row 11; `ORC-5UWL7RPJAX.61392b` |  |
-| Hf3Ge2 |  | -67.105 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 12; `ORC-ZO7V5BPXHS.235c2a` |  |
+| Hf3Ge2 |  | -67.105 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 12; `ORC-ZO7V5BPXHS.adcc0b` |  |
 | Hf3Ge2 | [Ge2Hf3](https://data.orchid-project.org/compounds/Ge2Hf3.html) | -30.16 kJ/mol-atom ± 6.4 | 298.15 | experimental | -67.002 (mp-aaacdoez) | -67.277 (oqmd-30438) | [1] Tang 2014; _cites Golutvin 1979_ | Table 2, p. 3, row 10; `ORC-RD3CLV2FOT.cf6f65` |  |
-| Hf5Ge3 |  | -65.588 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 8; `ORC-EJJIXFDHZY.0f719a` |  |
-| Hf5Ge3 | [Ge3Hf5](https://data.orchid-project.org/compounds/Ge3Hf5.html) | -64.448 kJ/mol-atom | 298.15 | model | -65.411 (mp-aaaaacox) | -65.437 (oqmd-1340141) | [1] Tang 2014 | Table 2, p. 3, row 9; `ORC-5F6DUYARCB.428cef` |  |
+| Hf5Ge3 |  | -65.588 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 8; `ORC-EJJIXFDHZY.64f216` |  |
+| Hf5Ge3 | [Ge3Hf5](https://data.orchid-project.org/compounds/Ge3Hf5.html) | -64.448 kJ/mol-atom | 298.15 | model | -65.411 (mp-aaaaacox) | -65.437 (oqmd-1340141) | [1] Tang 2014 | Table 2, p. 3, row 9; `ORC-5F6DUYARCB.5548a9` |  |
 | Hf5Ge3 | [Ge3Hf5](https://data.orchid-project.org/compounds/Ge3Hf5.html) | -42.31 kJ/mol-atom ± 4.1 | 298.15 | experimental | -65.411 (mp-aaaaacox) | -65.437 (oqmd-1340141) | [1] Tang 2014; _cites Golutvin 1979_ | Table 2, p. 3, row 7; `ORC-PBO5HTNEEN.056889` |  |
-| Hf5Ge4 | [Ge4Hf5](https://data.orchid-project.org/compounds/Ge4Hf5.html) | -67.927 kJ/mol-atom | 298.15 | model | -68.037 (mp-aaaaabcj) | -68.008 (oqmd-13721) | [1] Tang 2014 | Table 2, p. 3, row 15; `ORC-QZMDBDZN7S.5d444d` |  |
-| Hf5Ge4 |  | -67.91 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014; _cites Ponweiser 2009_ [doi](https://doi.org/10.1016/j.solidstatesciences.2008.09.001) | Table 2, p. 3, row 13; `ORC-ZZRQTLUSYG.458698` |  |
-| Hf5Ge4 |  | -67.87 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 14; `ORC-RZGNU7RZXQ.9cd0a9` |  |
-| HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -69.666 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014; _cites Smith 1957_ [doi](https://doi.org/10.1107/s0365110x57000985) | Table 2, p. 3, row 16; `ORC-RP7XSD2Y6J.57d217` |  |
+| Hf5Ge4 | [Ge4Hf5](https://data.orchid-project.org/compounds/Ge4Hf5.html) | -67.927 kJ/mol-atom | 298.15 | model | -68.037 (mp-aaaaabcj) | -68.008 (oqmd-13721) | [1] Tang 2014 | Table 2, p. 3, row 15; `ORC-QZMDBDZN7S.bf9b97` |  |
+| Hf5Ge4 |  | -67.91 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014; _cites Ponweiser 2009_ [doi](https://doi.org/10.1016/j.solidstatesciences.2008.09.001) | Table 2, p. 3, row 13; `ORC-ZZRQTLUSYG.f65f35` |  |
+| Hf5Ge4 |  | -67.87 kJ/mol-atom | 0 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 14; `ORC-RZGNU7RZXQ.dff8b1` |  |
+| HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -69.666 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014; _cites Smith 1957_ [doi](https://doi.org/10.1107/s0365110x57000985) | Table 2, p. 3, row 16; `ORC-RP7XSD2Y6J.06afca` |  |
 | HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -67.069 kJ/mol-atom ± 3.37 | 298.15 | experimental | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014 | Table 2, p. 3, row 17; `ORC-F6U6L6LQZN.ed040b` |  |
-| HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -64.907 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014 | Table 2, p. 3, row 19; `ORC-KGWYF63JYC.da16bd` |  |
-| HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -55.666 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014; _cites Smith 1957_ [doi](https://doi.org/10.1107/s0365110x57000985) | Table 2, p. 3, row 16; `ORC-RP7XSD2Y6J.dcadef` |  |
-| HfGe2 |  | -46.03 kJ/mol-atom | 298.15 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 18; `ORC-Y7MO2KTGBD.966072` |  |
+| HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -64.907 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014 | Table 2, p. 3, row 19; `ORC-KGWYF63JYC.b9dad2` |  |
+| HfGe2 | [Ge2Hf](https://data.orchid-project.org/compounds/Ge2Hf.html) | -55.666 kJ/mol-atom | 298.15 | model | -45.563 (mp-aaaaaugh) | -45.659 (oqmd-3543) | [1] Tang 2014; _cites Smith 1957_ [doi](https://doi.org/10.1107/s0365110x57000985) | Table 2, p. 3, row 16; `ORC-RP7XSD2Y6J.c77fff` |  |
+| HfGe2 |  | -46.03 kJ/mol-atom | 298.15 | DFT |  |  | [1] Tang 2014 | Table 2, p. 3, row 18; `ORC-Y7MO2KTGBD.924b5b` |  |
 
 ## Other properties
 
@@ -212,10 +212,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -225,42 +225,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

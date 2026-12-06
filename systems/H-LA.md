@@ -31,14 +31,14 @@ Table: Heat capacity / entropy / enthalpy, H–La system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Entropy of formation_ | 45 J/mol-atom/K | 298.15 | LaH2; _alloy: La 0.333333_ | experimental | [1] Palumbo 2009; _cites Bieganski 1971_ | Table 1, p. 2, row 4; `ORC-7I5G2TFZFJ.67b5ad` |  |
-| Entropy; _printed: Entropy of formation_ | 45 unknown | 298.15 | LaH2; _alloy: La 0.333333_ | experimental | [1] Palumbo 2009; _cites Bieganski 1971_ | Table 1, p. 2, row 4; `ORC-7I5G2TFZFJ.903950` |  |
-| Entropy; _printed: Entropy of formation_ | 44.1 unknown | 298.15 | LaH2; _alloy: La 0.333333_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 3; `ORC-WRJGTS357I.1b51a1` |  |
-| Entropy; _printed: Entropy of formation_ | 44.1 J/mol-atom/K | 298.15 | LaH2; _alloy: La 0.333333_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 3; `ORC-WRJGTS357I.de6aef` |  |
-| Entropy; _printed: Entropy of formation_ | 49.3 unknown | 298.15 | LaH3; _alloy: La 0.25_ | experimental | [1] Palumbo 2009; _cites Ito 1983_ [doi](https://doi.org/10.1103/physrevb.27.2830) | Table 1, p. 2, row 6; `ORC-XZPL4NP7EK.37b638` |  |
-| Entropy; _printed: Entropy of formation_ | 49.3 J/mol-atom/K | 298.15 | LaH3; _alloy: La 0.25_ | experimental | [1] Palumbo 2009; _cites Ito 1983_ [doi](https://doi.org/10.1103/physrevb.27.2830) | Table 1, p. 2, row 6; `ORC-XZPL4NP7EK.48f74c` |  |
-| Entropy; _printed: Entropy of formation_ | 49.3 unknown | 298.15 | LaH3; _alloy: La 0.25_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 5; `ORC-Y35WWA7QIC.e7cfb9` |  |
-| Entropy; _printed: Entropy of formation_ | 49.3 J/mol-atom/K | 298.15 | LaH3; _alloy: La 0.25_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 5; `ORC-Y35WWA7QIC.ff90ca` |  |
+| Entropy; _printed: Entropy of formation_ | 45 J/mol-atom/K | 298.15 | LaH2; _alloy: La 0.333333_ | experimental | [1] Palumbo 2009; _cites Bieganski 1971_ | Table 1, p. 2, row 4; `ORC-7I5G2TFZFJ.0f5ca5` |  |
+| Entropy; _printed: Entropy of formation_ | 45 unknown | 298.15 | LaH2; _alloy: La 0.333333_ | experimental | [1] Palumbo 2009; _cites Bieganski 1971_ | Table 1, p. 2, row 4; `ORC-7I5G2TFZFJ.c9903d` |  |
+| Entropy; _printed: Entropy of formation_ | 44.1 J/mol-atom/K | 298.15 | LaH2; _alloy: La 0.333333_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 3; `ORC-WRJGTS357I.239a72` |  |
+| Entropy; _printed: Entropy of formation_ | 44.1 unknown | 298.15 | LaH2; _alloy: La 0.333333_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 3; `ORC-WRJGTS357I.a9948a` |  |
+| Entropy; _printed: Entropy of formation_ | 49.3 unknown | 298.15 | LaH3; _alloy: La 0.25_ | experimental | [1] Palumbo 2009; _cites Ito 1983_ [doi](https://doi.org/10.1103/physrevb.27.2830) | Table 1, p. 2, row 6; `ORC-XZPL4NP7EK.6c13c8` |  |
+| Entropy; _printed: Entropy of formation_ | 49.3 J/mol-atom/K | 298.15 | LaH3; _alloy: La 0.25_ | experimental | [1] Palumbo 2009; _cites Ito 1983_ [doi](https://doi.org/10.1103/physrevb.27.2830) | Table 1, p. 2, row 6; `ORC-XZPL4NP7EK.9c4d99` |  |
+| Entropy; _printed: Entropy of formation_ | 49.3 J/mol-atom/K | 298.15 | LaH3; _alloy: La 0.25_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 5; `ORC-Y35WWA7QIC.273cd3` |  |
+| Entropy; _printed: Entropy of formation_ | 49.3 unknown | 298.15 | LaH3; _alloy: La 0.25_ | model | [1] Palumbo 2009 | Table 1, p. 2, row 5; `ORC-Y35WWA7QIC.9dc6e0` |  |
 
 ## Sources
 
@@ -48,9 +48,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -60,32 +60,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

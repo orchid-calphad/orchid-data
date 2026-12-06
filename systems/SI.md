@@ -45,14 +45,14 @@ Table: Enthalpies of formation, Si system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Si2Si-γ |  | 148.1 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 23; `ORC-FN4HDWT3OU.018c64` |  |
-| Si2Si-γ |  | 148.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 23; `ORC-FN4HDWT3OU.72dfac` |  |
-| Si3Si-β |  | 1.88 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 17; `ORC-OCH3VASLIK.8a23e6` |  |
-| Si3Si-β |  | 1.88 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 17; `ORC-OCH3VASLIK.f4b274` |  |
-| Si5Si-μ |  | 66.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 6; `ORC-23YDUZX7V5.187576` |  |
-| Si5Si-μ |  | 66.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 6; `ORC-23YDUZX7V5.9db5e8` |  |
-| Si9Si2-α |  | 62.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 11; `ORC-EXSHOKKW6H.ac193a` |  |
-| Si9Si2-α |  | 62.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 11; `ORC-EXSHOKKW6H.f43fac` |  |
+| Si2Si-γ |  | 148.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 23; `ORC-FN4HDWT3OU.374b1d` |  |
+| Si2Si-γ |  | 148.1 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 23; `ORC-FN4HDWT3OU.5eaac1` |  |
+| Si3Si-β |  | 1.88 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 17; `ORC-OCH3VASLIK.0da831` |  |
+| Si3Si-β |  | 1.88 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 17; `ORC-OCH3VASLIK.7657c2` |  |
+| Si5Si-μ |  | 66.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 6; `ORC-23YDUZX7V5.20e65d` |  |
+| Si5Si-μ |  | 66.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 6; `ORC-23YDUZX7V5.f1b698` |  |
+| Si9Si2-α |  | 62.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 11; `ORC-EXSHOKKW6H.828fbf` |  |
+| Si9Si2-α |  | 62.4 kJ/mol (basis unstated) |  | DFT |  |  | [2] Zhou 2016 | Table I, p. 3, row 11; `ORC-EXSHOKKW6H.930f38` |  |
 
 ## Other properties
 
@@ -72,9 +72,9 @@ Table: Mixing / partial, Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1890.15 | liquid; _alloy: Si 1_ | experimental | [4] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 48; `ORC-OFEZUCTYHP.41ee07` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Si 1_ | model | [4] Gröbner 2004 | Table VIII, p. 11, row 49; `ORC-FGPT7OEDVL.b86bab` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Si 1_ | experimental | [4] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 47; `ORC-KHVJHSHEFF.3579d9` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1890.15 | liquid; _alloy: Si 1_ | experimental | [4] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 48; `ORC-OFEZUCTYHP.b8e0fc` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Si 1_ | model | [4] Gröbner 2004 | Table VIII, p. 11, row 49; `ORC-FGPT7OEDVL.5aa8c9` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol-atom | 1923.15 | liquid; _alloy: Si 1_ | experimental | [4] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 47; `ORC-KHVJHSHEFF.176cfd` |  |
 
 ### Activity / EMF / Gibbs energy (1)
 
@@ -82,7 +82,7 @@ Table: Activity / EMF / Gibbs energy, Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: G^ex_ | 0 kJ/mol | 1723 | liquid; _alloy: Si 1_ | experimental | [5] Bergman 1992 | Table 3, p. 3, row 11; `ORC-QAZ74ROOA4.4076aa` |  |
+| Gibbs energy; _printed: G^ex_ | 0 kJ/mol | 1723 | liquid; _alloy: Si 1_ | experimental | [5] Bergman 1992 | Table 3, p. 3, row 11; `ORC-QAZ74ROOA4.64891e` |  |
 
 ### Crystal structure (19)
 
@@ -100,15 +100,15 @@ Table: Crystal structure, Si system
 | Lattice a | 5.4311 Å | 298.15 | (Si); _alloy: Si 1_ | experimental | [8] Olesinski 1985; _cites Teague 1971_ [doi](https://doi.org/10.1016/0038-1098%2871%2990343-7) | Table 3, p. 3, row 2; `ORC-S53HDBKRHK` |  |
 | Lattice a | 5.4306 Å | 298.15 | (Si); _(Si): Si 1_ | unspecified | [12] Olesinski 1985; _cites ref. 1_ | Table 1, p. 2, row 1; `ORC-SDLS6MZF6E` |  |
 | Lattice a | 5.4306 Å | 298.15 | (Si); _alloy: Si 1_ | experimental | [13] Qin 2015; _cites King 1981_ | Table 1, p. 2, row 1; `ORC-SNA7IV5XWS` |  |
-| Lattice a | 5.43 Å | 298.15 | Si; _alloy: Si 1_ | model | [14] Li 2013; _cites Daams 1991_ | Table 1, p. 2, row 2; `ORC-DFKFZI6PJ6` |  |
-| Lattice a | 5.4309 Å | 298.15 | Si; _alloy: Si 1_ | model | [15] Shao 2004; _cites Villars 1991_ | Table 1, p. 2, row 3; `ORC-FKQM3EA6UH` |  |
+| Lattice a | 5.431 Å | 298.15 | A4; _alloy: Si 1_ | unspecified | [14] Olesinski 1984 | Table 2, p. 3, row 21; `ORC-U2YKY4VD3X.9de43a` |  |
+| Lattice a | 5.43 Å | 298.15 | Si; _alloy: Si 1_ | model | [15] Li 2013; _cites Daams 1991_ | Table 1, p. 2, row 2; `ORC-DFKFZI6PJ6` |  |
+| Lattice a | 5.4309 Å | 298.15 | Si; _alloy: Si 1_ | model | [16] Shao 2004; _cites Villars 1991_ | Table 1, p. 2, row 3; `ORC-FKQM3EA6UH` |  |
 | Lattice a | 5.431 Å | 298.15 | Si; _alloy: Si 1_ | unspecified | [7] Hao 2012; _cites ref. 28_ | Table 1, p. 5, row 3; `ORC-VBNEWR3QAK` |  |
-| Lattice a | 4.686 Å | 298.15 | Si; _alloy: Si 1_ | unspecified | [16] Olesinski 1984 | Table 1, p. 3, row 4; `ORC-ZJSOT32DDW.72f3e6` |  |
-| Lattice a | 5.431 Å | 298.15 | UNKNOWN; _alloy: Si 1_ | unspecified | [16] Olesinski 1984 | Table 2, p. 3, row 21; `ORC-U2YKY4VD3X.cdaa61` |  |
+| Lattice a | 4.686 Å | 298.15 | Si; _alloy: Si 1_ | unspecified | [14] Olesinski 1984 | Table 1, p. 3, row 4; `ORC-ZJSOT32DDW.72f3e6` |  |
 | Lattice b | 5.468 Å | 0 | Diamond_A4 (Si); _alloy: Si 1_ | DFT | [6] Shin 2006 | Table 1, p. 3, row 2; `ORC-H3NBXSM7OX.0790a7` |  |
 | Lattice c | 5.468 Å | 0 | Diamond_A4 (Si); _alloy: Si 1_ | DFT | [6] Shin 2006 | Table 1, p. 3, row 2; `ORC-H3NBXSM7OX.ac626f` |  |
-| Lattice c | 2.585 Å | 298.15 | Si; _alloy: Si 1_ | unspecified | [16] Olesinski 1984 | Table 1, p. 3, row 4; `ORC-ZJSOT32DDW.02769f` |  |
-| lattice unspecified axis | 5.431 Å | 298.15 | UNKNOWN; _alloy: Si 1_ | unspecified | [16] Olesinski 1984 | Table 2, p. 3, row 21; `ORC-U2YKY4VD3X.569221` |  |
+| Lattice c | 2.585 Å | 298.15 | Si; _alloy: Si 1_ | unspecified | [14] Olesinski 1984 | Table 1, p. 3, row 4; `ORC-ZJSOT32DDW.02769f` |  |
+| lattice unspecified axis | 5.431 Å | 298.15 | A4; _alloy: Si 1_ | unspecified | [14] Olesinski 1984 | Table 2, p. 3, row 21; `ORC-U2YKY4VD3X.0a4a73` |  |
 
 ## Sources
 
@@ -127,14 +127,14 @@ Reporting papers the values were read from (a value cited from another work name
 11. Biao Hu, Wei-Wei Zhang, Yingbiao Peng, Yong Du, Shuhong Liu, Yuelan Zhang, Thermodynamic reassessment of the Al–Cr–Si system with the refined description of the Al–Cr system, Thermochimica Acta 561, 77-90 (2013). [doi:10.1016/j.tca.2013.03.033](https://doi.org/10.1016/j.tca.2013.03.033)
 12. R. W. Olesinski, N. Kanani, G. J. Abbaschian, The In−Si (Indium-Silicon) system, Bulletin of Alloy Phase Diagrams 6, 128-130 (1985). [doi:10.1007/bf02869223](https://doi.org/10.1007/bf02869223)
 13. Aning Qin, Dandan Liu, Chong Chen, Shuhong Liu, Yong Du, Man Wang et al., Heat contents of Sc5Si3 and ScSi intermetallics and thermodynamic modeling of the Sc–Si system, J Therm Anal Calorim 119, 1315-1321 (2015). [doi:10.1007/s10973-014-4216-2](https://doi.org/10.1007/s10973-014-4216-2)
-14. Yan Li, Changrong Li, Zhenmin Du, Cuiping Guo, Thermodynamic optimization of the Nb–Si–W ternary system, Calphad 43, 112-123 (2013). [doi:10.1016/j.calphad.2013.04.004](https://doi.org/10.1016/j.calphad.2013.04.004)
-15. G. Shao, Thermodynamic assessment of the Nb–Si–Al system, Intermetallics 12, 655-664 (2004). [doi:10.1016/j.intermet.2004.03.011](https://doi.org/10.1016/j.intermet.2004.03.011)
-16. R. W. Olesinski, G. J. Abbaschian, The Ge−Si (Germanium-Silicon) system, Bulletin of Alloy Phase Diagrams 5, 180-183 (1984). [doi:10.1007/bf02868957](https://doi.org/10.1007/bf02868957)
+14. R. W. Olesinski, G. J. Abbaschian, The Ge−Si (Germanium-Silicon) system, Bulletin of Alloy Phase Diagrams 5, 180-183 (1984). [doi:10.1007/bf02868957](https://doi.org/10.1007/bf02868957)
+15. Yan Li, Changrong Li, Zhenmin Du, Cuiping Guo, Thermodynamic optimization of the Nb–Si–W ternary system, Calphad 43, 112-123 (2013). [doi:10.1016/j.calphad.2013.04.004](https://doi.org/10.1016/j.calphad.2013.04.004)
+16. G. Shao, Thermodynamic assessment of the Nb–Si–Al system, Intermetallics 12, 655-664 (2004). [doi:10.1016/j.intermet.2004.03.011](https://doi.org/10.1016/j.intermet.2004.03.011)
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -144,22 +144,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

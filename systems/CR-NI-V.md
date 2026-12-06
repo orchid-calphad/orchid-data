@@ -28,31 +28,31 @@ Table: Enthalpies of formation, Cr–Ni–V system (25)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| sigma |  | -16.217 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 18; `ORC-TM2MLDJOI5` |  |
-| sigma |  | -10.582 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 15; `ORC-34NQIQOAAN` |  |
-| sigma |  | -9.811 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 12; `ORC-5GJB7VMSP3` |  |
-| sigma |  | -7.469 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 26; `ORC-JDNG3BJEQQ` |  |
-| sigma |  | -5.147 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 23; `ORC-GYYKYS5KIK` |  |
-| sigma |  | -3.164 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 17; `ORC-HA44ONS6UD` |  |
-| sigma |  | -1.635 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 20; `ORC-PO7MQ4HJ3G` |  |
-| sigma |  | -0.347 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 16; `ORC-ZRDMM3QZLA` |  |
-| sigma |  | 0.89 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 9; `ORC-OMZXPAVPRT` |  |
-| sigma |  | 4.072 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 10; `ORC-WXUAGSUNJJ` |  |
-| sigma |  | 4.503 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 8; `ORC-INYPUZDKVX` |  |
-| sigma |  | 5.085 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 3; `ORC-ITCTTJ6FHC` |  |
-| sigma |  | 6.437 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 2; `ORC-UYUSLQRDQX` |  |
-| sigma |  | 6.775 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 21; `ORC-TGF5OQ67ZW` |  |
-| sigma |  | 7.876 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 7; `ORC-5QGTRQK6FG` |  |
-| sigma |  | 8.54 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 24; `ORC-5E7CT6M66B` |  |
-| sigma |  | 9.299 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 25; `ORC-LSPBUNGXY4` |  |
-| sigma |  | 9.394 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 6; `ORC-RNEXRU3FAA` |  |
-| sigma |  | 10.175 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 11; `ORC-VGJKOQQ5O3` |  |
-| sigma |  | 10.516 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 5; `ORC-53VL4ZXHDA` |  |
-| sigma |  | 11.912 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 13; `ORC-HAGYDSSLET` |  |
-| sigma |  | 13.67 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 1; `ORC-HWWRNVS3YE` |  |
-| sigma |  | 13.863 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 19; `ORC-H5HFFEJGVY` |  |
-| sigma |  | 19.448 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 4; `ORC-MDB5MNUBUL` |  |
-| sigma |  | 19.817 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 22; `ORC-GPZVARZ3QV` |  |
+| sigma |  | -16.217 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 18; `ORC-TM2MLDJOI5.c626ab` |  |
+| sigma |  | -10.582 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 15; `ORC-34NQIQOAAN.10e6e1` |  |
+| sigma |  | -9.811 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 12; `ORC-5GJB7VMSP3.881cd2` |  |
+| sigma |  | -7.469 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 26; `ORC-JDNG3BJEQQ.88674e` |  |
+| sigma |  | -5.147 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 23; `ORC-GYYKYS5KIK.0e168f` |  |
+| sigma |  | -3.164 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 17; `ORC-HA44ONS6UD.00a03a` |  |
+| sigma |  | -1.635 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 20; `ORC-PO7MQ4HJ3G.84bbee` |  |
+| sigma |  | -0.347 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 16; `ORC-ZRDMM3QZLA.d04ed6` |  |
+| sigma |  | 0.89 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 9; `ORC-OMZXPAVPRT.a293f2` |  |
+| sigma |  | 4.072 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 10; `ORC-WXUAGSUNJJ.6d9243` |  |
+| sigma |  | 4.503 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 8; `ORC-INYPUZDKVX.62219b` |  |
+| sigma |  | 5.085 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 3; `ORC-ITCTTJ6FHC.bc666f` |  |
+| sigma |  | 6.437 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 2; `ORC-UYUSLQRDQX.bae5e1` |  |
+| sigma |  | 6.775 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 21; `ORC-TGF5OQ67ZW.5d71a3` |  |
+| sigma |  | 7.876 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 7; `ORC-5QGTRQK6FG.c91d13` |  |
+| sigma |  | 8.54 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 24; `ORC-5E7CT6M66B.92b2d7` |  |
+| sigma |  | 9.299 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 25; `ORC-LSPBUNGXY4.d2d327` |  |
+| sigma |  | 9.394 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 6; `ORC-RNEXRU3FAA.e524e6` |  |
+| sigma |  | 10.175 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 11; `ORC-VGJKOQQ5O3.c2146a` |  |
+| sigma |  | 10.516 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 5; `ORC-53VL4ZXHDA.3b8923` |  |
+| sigma |  | 11.912 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 13; `ORC-HAGYDSSLET.49f390` |  |
+| sigma |  | 13.67 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 1; `ORC-HWWRNVS3YE.692af4` |  |
+| sigma |  | 13.863 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 19; `ORC-H5HFFEJGVY.f66a65` |  |
+| sigma |  | 19.448 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 4; `ORC-MDB5MNUBUL.c96faf` |  |
+| sigma |  | 19.817 kJ/mol-atom | 0 | DFT |  |  | [1] Tonyali 2024 | Table 4, p. 5, row 22; `ORC-GPZVARZ3QV.53683a` |  |
 
 ## Sources
 
@@ -62,8 +62,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -73,22 +73,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

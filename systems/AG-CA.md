@@ -1,10 +1,10 @@
 # Ag–Ca system
 
-> Ag–Ca system: 59 accepted literature values (invariant reaction 46, formation 7, activity / EMF / Gibbs energy 4, phase transition 2) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ag–Ca system: 87 accepted literature values (invariant reaction 46, phase transition 30, formation 7, activity / EMF / Gibbs energy 4) and 3 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AG-CA.html · Markdown: https://data.orchid-project.org/systems/AG-CA.md
 
-59 accepted literature values from 2 paper(s) (experimental 31, model 20, unspecified 8); 3 calculated phase diagram(s). 40 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+87 accepted literature values from 2 paper(s) (experimental 59, model 20, unspecified 8); 3 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AG-CA.json) · [CSV](https://data.orchid-project.org/systems/AG-CA.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AG-CA) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AG-CA/AgCa-08Hua.json) · [phases (10)](https://data.orchid-project.org/phases/pages/AG-CA.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AG-CA.html) · [Markdown](https://data.orchid-project.org/systems/AG-CA.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 31 |
+| experimental | 59 |
 | model | 20 |
 | unspecified | 8 |
 
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 46 |
-| phase transition | 2 |
+| phase transition | 30 |
 | formation | 7 |
 | activity / EMF / Gibbs energy | 4 |
 
@@ -162,24 +162,52 @@ Table: Enthalpies of formation, Ag–Ca system (7)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ag9Ca2 |  | -15.2 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 2; `ORC-SLPLKWLDDS` |  |
-| Ag9Ca2 |  | -15.1 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 5; `ORC-K5URMPICWT` |  |
-| Ag9Ca2 |  | -14.6 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 3; `ORC-TR56TPVKUH` |  |
-| Ag9Ca2 |  | -14.5 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 4; `ORC-NGJRNJDINQ` |  |
-| AgCa3 | [AgCa3](https://data.orchid-project.org/compounds/AgCa3.html) | -12.5 kJ/mol-atom | 298.15 | experimental | -5.282 (mp-aaacpirk) | -20.024 (oqmd-1787095) | [1] Braga 2014 | Table 1, p. 2, row 8; `ORC-2VNCCCYMWG` |  |
-| AgCa3 | [AgCa3](https://data.orchid-project.org/compounds/AgCa3.html) | -11.6 kJ/mol-atom | 298.15 | experimental | -5.282 (mp-aaacpirk) | -20.024 (oqmd-1787095) | [1] Braga 2014 | Table 1, p. 2, row 10; `ORC-BBFV5NQPZQ` |  |
-| AgCa3 | [AgCa3](https://data.orchid-project.org/compounds/AgCa3.html) | -11.3 kJ/mol-atom | 298.15 | experimental | -5.282 (mp-aaacpirk) | -20.024 (oqmd-1787095) | [1] Braga 2014 | Table 1, p. 2, row 9; `ORC-IWL4BI4Y4N` |  |
+| Ag9Ca2 |  | -15.2 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 2; `ORC-SLPLKWLDDS.f22941` |  |
+| Ag9Ca2 |  | -15.1 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 5; `ORC-K5URMPICWT.124951` |  |
+| Ag9Ca2 |  | -14.6 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 3; `ORC-TR56TPVKUH.4ea863` |  |
+| Ag9Ca2 |  | -14.5 kJ/mol-atom | 298.15 | experimental |  |  | [1] Braga 2014 | Table 1, p. 2, row 4; `ORC-NGJRNJDINQ.837445` |  |
+| AgCa3 | [AgCa3](https://data.orchid-project.org/compounds/AgCa3.html) | -12.5 kJ/mol-atom | 298.15 | experimental | -5.282 (mp-aaacpirk) | -20.024 (oqmd-1787095) | [1] Braga 2014 | Table 1, p. 2, row 8; `ORC-2VNCCCYMWG.9e31cd` |  |
+| AgCa3 | [AgCa3](https://data.orchid-project.org/compounds/AgCa3.html) | -11.6 kJ/mol-atom | 298.15 | experimental | -5.282 (mp-aaacpirk) | -20.024 (oqmd-1787095) | [1] Braga 2014 | Table 1, p. 2, row 10; `ORC-BBFV5NQPZQ.de8d2a` |  |
+| AgCa3 | [AgCa3](https://data.orchid-project.org/compounds/AgCa3.html) | -11.3 kJ/mol-atom | 298.15 | experimental | -5.282 (mp-aaacpirk) | -20.024 (oqmd-1787095) | [1] Braga 2014 | Table 1, p. 2, row 9; `ORC-IWL4BI4Y4N.f5c7c5` |  |
 
 ## Other properties
 
-### Phase transition (2)
+### Phase transition (30)
 
 Table: Phase transition, Ag–Ca system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
+| Phase transition | 730 K | 730 | eutectic: Liquid ↔ AgCa3 + Ca (bcc A2); _alloy: Ag 0.2, Ca 0.8_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 30; `ORC-UVITXPPYED.dbeec5` |  |
+| Phase transition | 731 K | 731 | eutectic: Liquid ↔ AgCa3 + Ca (bcc A2); _alloy: Ag 0.2, Ca 0.8_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 29; `ORC-OS6FOPOR7U.4f1af4` |  |
+| Phase transition | 735 K | 735 | eutectic: Liquid ↔ AgCa3 + Ca (bcc A2); _alloy: Ag 0.1, Ca 0.9_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 33; `ORC-6VW7AHHBJQ.345c47` |  |
+| Phase transition | 735 K | 735 | eutectic: Liquid ↔ AgCa3 + Ca (bcc A2); _alloy: Ag 0.1, Ca 0.9_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 32; `ORC-EQ4MZ4JA43.8294f2` |  |
+| Phase transition | 756 K | 756 | congruent: Liquid ↔ AgCa3; _alloy: Ag 0.25, Ca 0.75_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 27; `ORC-HHJ7BN32Z4.db774e` |  |
+| Phase transition | 790 K | 790 | Heating; _alloy: Ag 0.2, Ca 0.8_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 31; `ORC-F2CRBF2JJ7.492275` |  |
+| Phase transition | 806 K | 806 | eutectic: Liquid ↔ AgCa + Ag3Ca5; _alloy: Ag 0.4, Ca 0.6_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 23; `ORC-PDFPV5OD2G.228d00` |  |
+| Phase transition | 807 K | 807 | eutectic: Liquid ↔ Ag2Ca + AgCa; _alloy: Ag 0.6, Ca 0.4_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 14; `ORC-TE2PLEWYHB.26cfae` |  |
+| Phase transition | 810 K | 810 | eutectic: Liquid ↔ AgCa + Ag3Ca5; _alloy: Ag 0.45, Ca 0.55_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 19; `ORC-6YMNAEPHPI.8b913d` |  |
+| Phase transition | 818 K | 818 | eutectic: Liquid ↔ AgCa + Ag3Ca5; _alloy: Ag 0.45, Ca 0.55_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 18; `ORC-RXXC4WZS5Y.e6fad2` |  |
+| Phase transition | 821 K | 821 | eutectic: Liquid ↔ AgCa + Ag3Ca5; _alloy: Ag 0.4, Ca 0.6_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 22; `ORC-NT7UBUFXZY.1c6d36` |  |
+| Phase transition | 831 K | 831 | congruent: Liquid ↔ Ag3Ca5; _alloy: Ag 0.375, Ca 0.625_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 25; `ORC-KMGAX3524Y.b694fb` |  |
+| Phase transition | 870 K | 870 | peritectic: Liquid + Ag7Ca2 ↔ Ag2Ca; _alloy: Ag 0.667, Ca 0.333_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 13; `ORC-IRGEIFABLX.0dd78b` |  |
+| Phase transition | 871 K | 871 | peritectic: Liquid + Ag7Ca2 ↔ Ag2Ca; _alloy: Ag 0.667, Ca 0.333_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 12; `ORC-NCW23374ZO.e98c72` |  |
+| Phase transition | 902 K | 902 | Cooling; _alloy: Ag 0.45, Ca 0.55_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 21; `ORC-4FYCGYDYEO.56e631` |  |
+| Phase transition | 912 K | 912 | Heating; _alloy: Ag 0.45, Ca 0.55_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 20; `ORC-6XV22JPU5J.5890a5` |  |
+| Phase transition | 915 K | 915 | eutectic: Liquid ↔ Ag (fcc A1) + Ag9Ca2; _alloy: Ag 0.9, Ca 0.1_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 2; `ORC-FTVCEREM5F.7f687c` |  |
+| Phase transition | 915 K | 915 | eutectic: Liquid ↔ Ag (fcc A1) + Ag9Ca2; _alloy: Ag 0.9, Ca 0.1_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 1; `ORC-KFENFUH2LT.b0afe3` |  |
+| Phase transition | 918 K | 918 | congruent: Liquid ↔ AgCa; _alloy: Ag 0.5, Ca 0.5_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 17; `ORC-65BZRYUF54.34f2b1` |  |
+| Phase transition | 918 K | 918 | eutectic: Liquid ↔ Ag (fcc A1) + Ag9Ca2; _alloy: Ag 0.818, Ca 0.182_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 5; `ORC-TL6LSXMFB2.771a47` |  |
+| Phase transition | 918 K | 918 | eutectic: Liquid ↔ Ag (fcc A1) + Ag9Ca2; _alloy: Ag 0.818, Ca 0.182_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 4; `ORC-VCEIZZVDUL.7920df` |  |
 | Phase transition | 938 K | 938 | congruent melting: L -> CaAg; _L: Ca 0.5; CaAg: Ca 0.5_ | model | [2] Huang 2008 | Table 3, p. 3, row 11; `ORC-2TWQVDKUUV` |  |
+| Phase transition | 938 K | 938 | congruent: Liquid ↔ AgCa; _alloy: Ag 0.5, Ca 0.5_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 16; `ORC-SZDRSSKSXX.9fc783` |  |
 | Phase transition | 939 K | 939 | congruent melting: L -> CaAg; _L: Ca 0.5; CaAg: Ca 0.5_ | unspecified | [2] Huang 2008; _cites Baren 1988_ [doi](https://doi.org/10.1007/bf02881269) | Table 3, p. 3, row 12; `ORC-DHEUXOALRE` |  |
+| Phase transition | 949 K | 949 | peritectic: Liquid + Ag7Ca2 ↔ Ag9Ca2; _alloy: Ag 0.818, Ca 0.182_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 7; `ORC-6S5OPPNVIM.28fa81` |  |
+| Phase transition | 950 K | 950 | peritectic: Liquid + Ag7Ca2 ↔ Ag9Ca2; _alloy: Ag 0.778, Ca 0.222_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 9; `ORC-Z7JT5UKQFH.824b55` |  |
+| Phase transition | 957 K | 957 | peritectic: Liquid + Ag7Ca2 ↔ Ag9Ca2; _alloy: Ag 0.778, Ca 0.222_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 8; `ORC-W66WTTQGMX.10dba3` |  |
+| Phase transition | 961 K | 961 | peritectic: Liquid + Ag7Ca2 ↔ Ag9Ca2; _alloy: Ag 0.818, Ca 0.182_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 6; `ORC-4EDEZLZU7J.6188c9` |  |
+| Phase transition | 987 K | 987 | congruent: Liquid ↔ Ag7Ca2; _alloy: Ag 0.778, Ca 0.222_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 11; `ORC-XPTR63VHMA.69ef93` |  |
+| Phase transition | 997 K | 997 | congruent: Liquid ↔ Ag7Ca2; _alloy: Ag 0.778, Ca 0.222_ | experimental | [1] Braga 2014 | Table 2, p. 2, row 10; `ORC-JIU5WLWBNE.55ec12` |  |
 
 ### Activity / EMF / Gibbs energy (4)
 
@@ -201,10 +229,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -214,42 +242,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

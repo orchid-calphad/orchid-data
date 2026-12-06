@@ -76,12 +76,12 @@ Table: Enthalpies of formation, B–Hf system (9)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | HfB | [HfB](https://data.orchid-project.org/compounds/HfB.html) | -98.95 kJ/mol-atom ± 6.3 | 298.15 | experimental | -39.896 (mp-aaaaaanh) | -40.239 (oqmd-13677) | [1] Bittermann 1997; _cites ref. 64_ | Table 3, p. 4, row 21; `ORC-JDJTGHPS4K` |  |
-| HfB | [HfB](https://data.orchid-project.org/compounds/HfB.html) | -79.905 kJ/mol-atom |  | model | -39.896 (mp-aaaaaanh) | -40.239 (oqmd-13677) | [1] Bittermann 1997 | Table 3, p. 4, row 22; `ORC-27USVZHC55.dd8998` |  |
-| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -117.633 kJ/mol-atom | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites Krupka 1962_ | Table 3, p. 4, row 13; `ORC-FADPQLHUF3` |  |
+| HfB | [HfB](https://data.orchid-project.org/compounds/HfB.html) | -79.905 kJ/mol-atom |  | model | -39.896 (mp-aaaaaanh) | -40.239 (oqmd-13677) | [1] Bittermann 1997 | Table 3, p. 4, row 22; `ORC-27USVZHC55.428d34` |  |
+| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -117.633 kJ/mol-atom | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites Krupka 1962_ | Table 3, p. 4, row 13; `ORC-FADPQLHUF3.0e79a0` |  |
 | HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -109.633 kJ/mol-atom ± 2.93333 | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites ref. 67Joh_ | Table 3, p. 4, row 15; `ORC-3TNKPI5YQB` |  |
-| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -106.567 kJ/mol-atom | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites ref. 64_ | Table 3, p. 4, row 14; `ORC-2GT3C3X6RR` |  |
-| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -106.567 kJ/mol-atom |  | model | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997 | Table 3, p. 4, row 20; `ORC-Q4AADJ4HWS.16a4bc` |  |
-| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -105.033 kJ/mol-atom | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites Paderno 1959_ | Table 3, p. 4, row 12; `ORC-HF5NC5ZLMW` |  |
+| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -106.567 kJ/mol-atom | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites ref. 64_ | Table 3, p. 4, row 14; `ORC-2GT3C3X6RR.a93a0f` |  |
+| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -106.567 kJ/mol-atom |  | model | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997 | Table 3, p. 4, row 20; `ORC-Q4AADJ4HWS.4f535a` |  |
+| HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -105.033 kJ/mol-atom | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites Paderno 1959_ | Table 3, p. 4, row 12; `ORC-HF5NC5ZLMW.b60c82` |  |
 | HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -87.3 kJ/mol-atom ± 1.66667 | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites Maslov 1978_ | Table 3, p. 4, row 17; `ORC-BN32W6A2PJ` |  |
 | HfB2 | [HfB2](https://data.orchid-project.org/compounds/HfB2.html) | -83.1333 kJ/mol-atom ± 1.96667 | 298.15 | experimental | -98.211 (mp-aaaaacys) | -98.749 (oqmd-5848) | [1] Bittermann 1997; _cites Kitpichev 1979_ | Table 3, p. 4, row 18; `ORC-JH2JYKWPWY` |  |
 
@@ -103,14 +103,14 @@ Table: Heat capacity / entropy / enthalpy, B–Hf system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0_ | 22.235 J/mol-atom/K |  | HfB; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 22; `ORC-27USVZHC55.2f4fb9` |  |
+| Entropy; _printed: S0_ | 22.235 J/mol-atom/K |  | HfB; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 22; `ORC-27USVZHC55.9a4e8e` |  |
 | Entropy; _printed: S0_ | 14.3667 J/mol-atom/K ± 0.133333 |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites ref. 89Bol_ | Table 3, p. 4, row 19; `ORC-JMERQDLV4S.100fe1` |  |
-| Entropy; _printed: S0_ | 14.2967 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 20; `ORC-Q4AADJ4HWS.bd8efe` |  |
-| Entropy; _printed: S0_ | 14.2967 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites Westrum 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990048-9) | Table 3, p. 4, row 16; `ORC-WPRAM3S7DW.bd216a` |  |
-| Heat capacity; _printed: Cp0_ | 18.385 J/mol-atom/K |  | HfB; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 22; `ORC-27USVZHC55.e1e7ad` |  |
-| Heat capacity; _printed: Cp0_ | 16.49 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites ref. 89Bol_ | Table 3, p. 4, row 19; `ORC-JMERQDLV4S.2d454a` |  |
-| Heat capacity; _printed: Cp0_ | 16.6033 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 20; `ORC-Q4AADJ4HWS.010e8d` |  |
-| Heat capacity; _printed: Cp0_ | 16.5967 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites Westrum 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990048-9) | Table 3, p. 4, row 16; `ORC-WPRAM3S7DW.806079` |  |
+| Entropy; _printed: S0_ | 14.2967 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 20; `ORC-Q4AADJ4HWS.873193` |  |
+| Entropy; _printed: S0_ | 14.2967 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites Westrum 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990048-9) | Table 3, p. 4, row 16; `ORC-WPRAM3S7DW.a28ea7` |  |
+| Heat capacity; _printed: Cp0_ | 18.385 J/mol-atom/K |  | HfB; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 22; `ORC-27USVZHC55.f62ac0` |  |
+| Heat capacity; _printed: Cp0_ | 16.49 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites ref. 89Bol_ | Table 3, p. 4, row 19; `ORC-JMERQDLV4S.88646f` |  |
+| Heat capacity; _printed: Cp0_ | 16.6033 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | model | [1] Bittermann 1997 | Table 3, p. 4, row 20; `ORC-Q4AADJ4HWS.f81ee6` |  |
+| Heat capacity; _printed: Cp0_ | 16.5967 J/mol-atom/K |  | HfB2; _alloy: Hf 0.333333_ | experimental | [1] Bittermann 1997; _cites Westrum 1977_ [doi](https://doi.org/10.1016/0021-9614%2877%2990048-9) | Table 3, p. 4, row 16; `ORC-WPRAM3S7DW.21609c` |  |
 
 ### Crystal structure (5)
 
@@ -135,9 +135,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -147,32 +147,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

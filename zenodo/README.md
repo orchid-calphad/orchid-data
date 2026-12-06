@@ -1,5 +1,7 @@
 # Zenodo release metadata (v2026.10)
 
+For v2026.10.1, create new versions of the umbrella and eight data records; retain the published orchid-examples record unchanged. Publication date: 2026-12-07. Reserve the nine new DOIs before writeback and archive finalization. The instructions below document the original v2026.10 release; its existing DOIs remain valid.
+
 ORCHID data release v2026.10 (Version 1, machine-extracted) is published on Zenodo as **ten records**: eight
 citable datasets, each with its own DOI, an umbrella record that links them with DataCite relations (`hasPart` on the
 umbrella, `isPartOf` on each dataset), and a software record for the runnable examples (`orchid-examples`, a git archive

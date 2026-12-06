@@ -44,14 +44,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:B1_OXIDE, tdb:MnO-10Kje.tdb:B1_OXIDE
 
 ### TDB models of B1_OXIDE (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): B1_OXIDE, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): B1_OXIDE, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 84: PHASE B1_OXIDE:I % 2 1 1 !
 85: CONST B1_OXIDE:I : MN+2% MN+3 VA : O-2 : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): B1_OXIDE, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): B1_OXIDE, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 78: PHASE B1_OXIDE:I % 2 1 1 !
@@ -96,14 +96,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:BCC_A2, tdb:MnO-10Kje.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): BCC_A2, type code %B, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): BCC_A2, type code %B, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 64: PHASE BCC_A2 %B 2 1 3 !
 65: CONST BCC_A2 : MN : O VA : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): BCC_A2, type code %B, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): BCC_A2, type code %B, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 57: PHASE BCC_A2 %B 2 1 3 !
@@ -133,14 +133,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:CBCC_A12, tdb:MnO-10Kje.tdb:CBCC_A12
 
 ### TDB models of CBCC_A12 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): CBCC_A12, type code %A, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): CBCC_A12, type code %A, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 74: PHASE CBCC_A12 %A 2 1 1 !
 75: CONST CBCC_A12 : MN : VA : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): CBCC_A12, type code %A, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): CBCC_A12, type code %A, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 67: PHASE CBCC_A12 %A 2 1 1 !
@@ -172,14 +172,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:CUB_A13, tdb:MnO-10Kje.tdb:CUB_A13
 
 ### TDB models of CUB_A13 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): CUB_A13, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): CUB_A13, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 79: PHASE CUB_A13 % 2 1 1 !
 80: CONST CUB_A13 : MN : VA : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): CUB_A13, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): CUB_A13, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 72: PHASE CUB_A13 % 2 1 1 !
@@ -211,14 +211,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:FCC_A1, tdb:MnO-10Kje.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): FCC_A1, type code %A, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): FCC_A1, type code %A, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 59: PHASE FCC_A1 %A 2 1 1 !
 60: CONST FCC_A1 : MN : VA : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): FCC_A1, type code %A, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): FCC_A1, type code %A, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 52: PHASE FCC_A1 %A 2 1 1 !
@@ -246,14 +246,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:GAS, tdb:MnO-10Kje.tdb:GAS
 
 ### TDB models of GAS (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): GAS, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): GAS, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 111: PHASE GAS:G % 1 1 !
 112: CONST GAS:G : MN MNO MNO2 O O2 O3 : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): GAS, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): GAS, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 110: PHASE GAS:G % 1 1 !
@@ -283,7 +283,7 @@ _tdb: _tdb:MnO-10Kje.tdb:SPINEL_H11
 
 ### TDB models of SPINEL_H11 (1): PHASE and CONSTITUENT statements as written
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): SPINEL_H11, type code %A, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): SPINEL_H11, type code %A, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 104: PHASE SPINEL_H11:I %A 4 1 2 2 4 !
@@ -310,14 +310,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:HCP_A3, tdb:MnO-10Kje.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): HCP_A3, type code %A, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): HCP_A3, type code %A, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 69: PHASE HCP_A3 %A 2 1 0.5 !
 70: CONST HCP_A3 : MN : VA : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): HCP_A3, type code %A, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): HCP_A3, type code %A, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 62: PHASE HCP_A3 %A 2 1 0.5 !
@@ -345,14 +345,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:ION, tdb:MnO-10Kje.tdb:ION
 
 ### TDB models of ION (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): ION, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): ION, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 54: PHASE ION:Y % 2 1 1 !
 55: CONST ION:Y : MN+2 MN+3 : O-2 VA : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): ION, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): ION, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 47: PHASE ION:Y % 2 1 1 !
@@ -382,14 +382,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:LIQUID, tdb:MnO-10Kje.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): LIQUID, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): LIQUID, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 51: PHASE LIQUID:L % 1 1 !
 52: CONST LIQUID:L : MN : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): LIQUID, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): LIQUID, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 44: PHASE LIQUID:L % 1 1 !
@@ -434,14 +434,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:MN2O3_D53, tdb:MnO-10Kje.tdb:MN2O3_D53
 
 ### TDB models of MN2O3_D53 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): MN2O3_D53, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): MN2O3_D53, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 100: PHASE MN2O3_D53:I % 2 2 3 !
 101: CONST MN2O3_D53:I : MN+3 : O-2 : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): MN2O3_D53, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): MN2O3_D53, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 92: PHASE MN2O3_D53:I % 2 2 3 !
@@ -488,7 +488,7 @@ _tdb: _tdb:MnO-10Kje.tdb:MN3O4_A
 
 ### TDB models of MN3O4_A (1): PHASE and CONSTITUENT statements as written
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): MN3O4_A, type code %A, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): MN3O4_A, type code %A, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 86: PHASE MN3O4_A:I %A 4 1 2 2 4 !
@@ -517,7 +517,7 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:MN3O4_ALPHA
 
 ### TDB models of MN3O4_ALPHA (1): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): MN3O4_ALPHA, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): MN3O4_ALPHA, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 90: PHASE MN3O4_ALPHA:I % 3 1 2 4 !
@@ -562,7 +562,7 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:MN3O4_H11
 
 ### TDB models of MN3O4_H11 (1): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): MN3O4_H11, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): MN3O4_H11, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 95: PHASE MN3O4_H11:I % 3 1 2 4 !
@@ -607,14 +607,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:MNO2_C4, tdb:MnO-10Kje.tdb:MNO2_C4
 
 ### TDB models of MNO2_C4 (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): MNO2_C4, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): MNO2_C4, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 105: PHASE MNO2_C4:I % 2 1 2 !
 106: CONST MNO2_C4:I : MN+4 : O-2 : !
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): MNO2_C4, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): MNO2_C4, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 98: PHASE MNO2_C4:I % 2 1 2 !
@@ -658,14 +658,14 @@ _tdb: _tdb:MnO-03Gru-LB.tdb:O2GAS, tdb:MnO-10Kje.tdb:O2GAS
 
 ### TDB models of O2GAS (2): PHASE and CONSTITUENT statements as written
 
-[MnO-03Gru-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-03Gru-LB.tdb): O2GAS, type code %, sha256 `2f59cdf668abb9e9…`
+[MnO-03Gru-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-03Gru-LB.tdb): O2GAS, type code %, sha256 `2f59cdf668abb9e9…`
 
 ~~~~text
 108: PHASE O2GAS % 1 1 !
 109: CONST O2GAS : O2 :!
 ~~~~
 
-[MnO-10Kje.tdb](https://orchid-project.org/data/databases/sgte-binary/MnO-10Kje.tdb): O2GAS, type code %, sha256 `bd1f5b2a6c1bd76e…`
+[MnO-10Kje.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/MnO-10Kje.tdb): O2GAS, type code %, sha256 `bd1f5b2a6c1bd76e…`
 
 ~~~~text
 107: PHASE O2GAS % 1 1 !
@@ -681,8 +681,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -692,22 +692,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

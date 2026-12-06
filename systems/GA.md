@@ -34,9 +34,9 @@ Table: Enthalpies of formation, Ga system (3)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| β (Ga:Va) |  | 7.25 kJ/mol-atom | 298.15 | model |  |  | [1] Chari 2010 | Table 2, p. 4, row 6; `ORC-RKKVB6OIJH` |  |
-| β (Ga:Va) |  | 7.7 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 4; `ORC-US4PWIESSU` |  |
-| β (Ga:Va) |  | 8.6 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 5; `ORC-6VWRWHKAZJ` |  |
+| β (Ga:Va) |  | 7.25 kJ/mol-atom | 298.15 | model |  |  | [1] Chari 2010 | Table 2, p. 4, row 6; `ORC-RKKVB6OIJH.0b2a27` |  |
+| β (Ga:Va) |  | 7.7 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 4; `ORC-US4PWIESSU.cb0864` |  |
+| β (Ga:Va) |  | 8.6 kJ/mol-atom | 298.15 | DFT |  |  | [1] Chari 2010 | Table 2, p. 4, row 5; `ORC-6VWRWHKAZJ.8082da` |  |
 
 ## Other properties
 
@@ -54,20 +54,20 @@ Table: Heat capacity / entropy / enthalpy, Ga system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S_Ga^ortho(298)_ | 40.83 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 3; `ORC-LAMB5HTLG7.4bb893` |  |
-| Entropy; _printed: S_Ga^ortho(298)_ | 40.83 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 3; `ORC-LAMB5HTLG7.a4bb89` |  |
-| Entropy; _printed: S_Ga^ortho(298)_ | 40.97 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 4; `ORC-P2OVONLABI.2823c7` |  |
-| Entropy; _printed: S_Ga^ortho(298)_ | 40.97 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 4; `ORC-P2OVONLABI.5b2881` |  |
-| Entropy; _printed: S_Ga^liquid(T_m) - S_Ga^ortho(T_m)_ | 18.23 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024 | Table 4, p. 12, row 12; `ORC-KWQPEFDR7E` |  |
-| Entropy; _printed: S_Ga^liquid(T_m) - S_Ga^ortho(T_m)_ | 18.47 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 11; `ORC-W7IHWMFBOI` |  |
-| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024 | Table 4, p. 12, row 14; `ORC-HDW3MOFLAW.1473c4` |  |
-| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024 | Table 4, p. 12, row 14; `ORC-HDW3MOFLAW.2e8cfa` |  |
-| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 13; `ORC-RXEAUAYRQ7.10abdb` |  |
-| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 13; `ORC-RXEAUAYRQ7.8b8a62` |  |
-| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.133 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 5; `ORC-AME2LSTFLB.ed5939` |  |
-| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.133 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 5; `ORC-AME2LSTFLB.f8dfa2` |  |
-| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.26 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 6; `ORC-Y2UMMEMATZ.0d226e` |  |
-| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.26 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 6; `ORC-Y2UMMEMATZ.eb92ea` |  |
+| Entropy; _printed: S_Ga^ortho(298)_ | 40.83 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 3; `ORC-LAMB5HTLG7.32abd8` |  |
+| Entropy; _printed: S_Ga^ortho(298)_ | 40.83 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 3; `ORC-LAMB5HTLG7.d7eea1` |  |
+| Entropy; _printed: S_Ga^ortho(298)_ | 40.97 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 4; `ORC-P2OVONLABI.6b28d3` |  |
+| Entropy; _printed: S_Ga^ortho(298)_ | 40.97 J/mol (basis unstated)/K | 298.15 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 4; `ORC-P2OVONLABI.790fcf` |  |
+| Entropy; _printed: S_Ga^liquid(T_m) - S_Ga^ortho(T_m)_ | 18.23 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024 | Table 4, p. 12, row 12; `ORC-KWQPEFDR7E.e327b8` |  |
+| Entropy; _printed: S_Ga^liquid(T_m) - S_Ga^ortho(T_m)_ | 18.47 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 11; `ORC-W7IHWMFBOI.6f54f2` |  |
+| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024 | Table 4, p. 12, row 14; `ORC-HDW3MOFLAW.a48076` |  |
+| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024 | Table 4, p. 12, row 14; `ORC-HDW3MOFLAW.af9e96` |  |
+| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 13; `ORC-RXEAUAYRQ7.831b12` |  |
+| Heat capacity; _printed: C_P^liquid(T_m)_ | 28.24 J/mol (basis unstated)/K | 302.915 | Liquid Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 13; `ORC-RXEAUAYRQ7.d1af5e` |  |
+| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.133 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 5; `ORC-AME2LSTFLB.a13277` |  |
+| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.133 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024; _cites Hultgren 1973_ | Table 4, p. 12, row 5; `ORC-AME2LSTFLB.ee431a` |  |
+| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.26 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 6; `ORC-Y2UMMEMATZ.3bec5e` |  |
+| Heat capacity; _printed: C_P^ortho(T_m)_ | 26.26 J/mol (basis unstated)/K | 302.915 | Orthorhombic Ga | experimental | [3] He 2024 | Table 4, p. 12, row 6; `ORC-Y2UMMEMATZ.9ab52f` |  |
 
 ### Crystal structure (44)
 
@@ -139,8 +139,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -150,22 +150,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

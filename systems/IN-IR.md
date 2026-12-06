@@ -4,7 +4,7 @@
 
 HTML: https://data.orchid-project.org/systems/IN-IR.html · Markdown: https://data.orchid-project.org/systems/IN-IR.md
 
-27 accepted literature values from 1 paper(s) (experimental 10, model 9, unspecified 8); 1 calculated phase diagram(s). 18 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+27 accepted literature values from 1 paper(s) (experimental 11, model 9, unspecified 7); 1 calculated phase diagram(s). 18 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/IN-IR.json) · [CSV](https://data.orchid-project.org/systems/IN-IR.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#IN-IR) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#IN-IR/InIr-11Ser.json) · [phases (8)](https://data.orchid-project.org/phases/pages/IN-IR.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/IN-IR.html) · [Markdown](https://data.orchid-project.org/systems/IN-IR.md)
 
@@ -12,9 +12,9 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 10 |
+| experimental | 11 |
 | model | 9 |
-| unspecified | 8 |
+| unspecified | 7 |
 
 Table: Accepted values by property group
 
@@ -68,7 +68,7 @@ Table: Invariant reactions reported in the literature for the In–Ir system (26
 | 1254.15 | Liq + In2Ir ⇔ In3Ir_HT | Liq: Ir 0.1012; In2Ir: Ir 0.308; In3Ir_HT: Ir 0.2452 | model | [1] Servant 2011 | Table 5, p. 6, row 10; `ORC-ZURDXOXEIT` |  |
 | 894.25 | eutectic: Liq -> In2 Ir + (Ir) | Liq: Ir 0.5984; In2 Ir: Ir 0.3414; (Ir): Ir 0.9752; In2Ir: Ir 0.3414 | model | [1] Servant 2011 | Table 3, p. 5, row 15; `ORC-GTSHCEZ7LI` |  |
 | 636.15 | In2 Ir + In3 Ir-HT -> In3 Ir-LT | In2 Ir: In 0.666667, Ir 0.333333; In3 Ir-HT: In 0.75, Ir 0.25; In3 Ir-LT: In 0.75, Ir 0.25 | experimental | [1] Servant 2011; _cites Flandorfer 2002_ [doi](https://doi.org/10.1016/s0925-8388%2802%2900287-6) | Table 3, p. 5, row 7; `ORC-46ZUNGFXIP` |  |
-| 636.15 | In2Ir + In3Ir_HT ⇔ In3Ir_LT | In2Ir: In 0.666667, Ir 0.333333; In3Ir_HT: In 0.75, Ir 0.25; In3Ir_LT: In 0.75, Ir 0.25 | unspecified | [1] Servant 2011; _cites Flandorfer 2002_ [doi](https://doi.org/10.1016/s0925-8388%2802%2900287-6) | Table 5, p. 6, row 6; `ORC-U2UUZ4UEW7` |  |
+| 636.15 | peritectoid: In2Ir + In3Ir_HT ⇔ In3Ir_LT | In2Ir: In 0.666667, Ir 0.333333; In3Ir_HT: In 0.75, Ir 0.25; In3Ir_LT: In 0.75, Ir 0.25 | experimental | [1] Servant 2011; _cites Flandorfer 2002_ [doi](https://doi.org/10.1016/s0925-8388%2802%2900287-6) | Table 5, p. 6, row 6; `ORC-U2UUZ4UEW7.b02560` |  |
 | 634.85 | In2 Ir + In3 Ir-HT -> In3 Ir-LT | In2 Ir: Ir 0.3278; In3 Ir-HT: In 0.75, Ir 0.25; In3 Ir-LT: In 0.75, Ir 0.25; In3 Ir_HT: Ir 0.25; In3 Ir_LT: Ir 0.25; In2Ir: Ir 0.3278; In3Ir_HT: Ir 0.25; In3Ir_LT: Ir 0.25 | model | [1] Servant 2011 | Table 3, p. 5, row 8; `ORC-5KOVDUGDNI` |  |
 | 634.15 | In2Ir + In3Ir_HT ⇔ In3Ir_LT | In2Ir: Ir 0.3208; In3Ir_HT: Ir 0.25; In3Ir_LT: Ir 0.25 | model | [1] Servant 2011 | Table 5, p. 6, row 7; `ORC-K2G3O6C4X4` |  |
 | 625.15 | In3 Ir-HT -> Liq + In3 Ir-LT | In3 Ir-HT: In 0.75, Ir 0.25; In3 Ir-LT: In 0.75, Ir 0.25 | experimental | [1] Servant 2011; _cites Anres 2000_ [doi](https://doi.org/10.1016/s0925-8388%2899%2900507-1) | Table 3, p. 5, row 5; `ORC-UKBSAXWTXU` |  |
@@ -99,10 +99,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -112,42 +112,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

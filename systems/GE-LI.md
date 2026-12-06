@@ -1,10 +1,10 @@
 # Ge–Li system
 
-> Ge–Li system: 311 accepted literature values (activity / EMF / Gibbs energy 209, invariant reaction 71, formation 29, phase transition 2) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ge–Li system: 299 accepted literature values (activity / EMF / Gibbs energy 197, invariant reaction 71, formation 29, phase transition 2) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/GE-LI.html · Markdown: https://data.orchid-project.org/systems/GE-LI.md
 
-311 accepted literature values from 2 paper(s) (experimental 236, model 60, DFT 8, unspecified 7); 2 calculated phase diagram(s). 36 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+299 accepted literature values from 2 paper(s) (experimental 224, model 60, DFT 8, unspecified 7); 2 calculated phase diagram(s). 48 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/GE-LI.json) · [CSV](https://data.orchid-project.org/systems/GE-LI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#GE-LI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#GE-LI/GeLi-18Wan.json) · [phases (16)](https://data.orchid-project.org/phases/pages/GE-LI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/GE-LI.html) · [Markdown](https://data.orchid-project.org/systems/GE-LI.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 236 |
+| experimental | 224 |
 | model | 60 |
 | DFT | 8 |
 | unspecified | 7 |
@@ -24,7 +24,7 @@ Table: Accepted values by property group
 | invariant reaction | 71 |
 | phase transition | 2 |
 | formation | 29 |
-| activity / EMF / Gibbs energy | 209 |
+| activity / EMF / Gibbs energy | 197 |
 
 ## Calculated phase diagrams
 
@@ -172,34 +172,34 @@ Table: Enthalpies of formation, Ge–Li system (29)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ge12Li7 |  | -26.664 kJ/mol-atom | 0 | model |  |  | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 4; `ORC-3SSP3VXDJV` |  |
-| Ge12Li7 |  | -22.4 kJ/mol-atom | 298.15 | experimental |  |  | [1] Gierlotka 2022 | Table 4, p. 4, row 2; `ORC-RDQIWWBLWT` |  |
+| Ge12Li7 |  | -26.664 kJ/mol-atom | 0 | model |  |  | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 4; `ORC-3SSP3VXDJV.da3403` |  |
+| Ge12Li7 |  | -22.4 kJ/mol-atom | 298.15 | experimental |  |  | [1] Gierlotka 2022 | Table 4, p. 4, row 2; `ORC-RDQIWWBLWT.626bab` |  |
 | Ge12Li7 |  | -22.4 kJ/mol-atom ± 1.3 | 298.15 | experimental |  |  | [1] Gierlotka 2022 | Table 4, p. 4, row 16; `ORC-VNQ4N44K42` |  |
 | Ge12Li7 |  | -21.9 kJ/mol-atom ± 1.3 | 298.15 | experimental |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 2; `ORC-PSEXKKFKOW.e13e42` |  |
-| Ge12Li7 |  | -20.819 kJ/mol-atom | 0 | model |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 3; `ORC-K43C3FDXV5` |  |
-| Ge12Li7 |  | -20.006 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 1; `ORC-EHQYV3NZOV` |  |
-| Ge2Li7 | [Ge2Li7](https://data.orchid-project.org/compounds/Ge2Li7.html) | -37.531 kJ/mol-atom | 0 | model | -30.764 (mp-aaaabrvq) | -32.508 (oqmd-1908167) | [1] Gierlotka 2022 | Table 10, p. 8, row 19; `ORC-UK7XHLGT5V` |  |
-| Ge2Li7 |  | -31.164 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 18; `ORC-2TIGOND4RG` |  |
-| Ge3Li7 | [Ge3Li7](https://data.orchid-project.org/compounds/Ge3Li7.html) | -35.913 kJ/mol-atom | 0 | model |  | -34.859 (oqmd-1797094) | [1] Gierlotka 2022 | Table 10, p. 8, row 17; `ORC-PWHHIDLAMZ` |  |
-| Ge3Li7 |  | -34.957 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 16; `ORC-H5GZE6LSUB` |  |
-| Ge4Li15 | [Ge4Li15](https://data.orchid-project.org/compounds/Ge4Li15.html) | -37.954 kJ/mol-atom | 0 | model | -31.616 (mp-aaaaacqj) | -32.315 (oqmd-8013) | [1] Gierlotka 2022 | Table 10, p. 8, row 21; `ORC-D7UYWDOYBK` |  |
-| Ge4Li15 |  | -32.024 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 20; `ORC-NCPHCG4PGG` |  |
-| Ge4Li17 | [Ge4Li17](https://data.orchid-project.org/compounds/Ge4Li17.html) | -33.465 kJ/mol-atom | 0 | model |  | -30.291 (oqmd-686163) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 24; `ORC-OYGMB237BY` |  |
-| Ge4Li17 | [Ge4Li17](https://data.orchid-project.org/compounds/Ge4Li17.html) | -29.878 kJ/mol-atom | 0 | model |  | -30.291 (oqmd-686163) | [1] Gierlotka 2022 | Table 10, p. 8, row 23; `ORC-4OZOZTE7IB` |  |
-| Ge4Li17 |  | -29.858 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 22; `ORC-WN6AU66ISA` |  |
-| Ge4Li9 | [Ge4Li9](https://data.orchid-project.org/compounds/Ge4Li9.html) | -37.789 kJ/mol-atom | 0 | model | -33.572 (mp-aaafekwf) | -34.257 (oqmd-4751) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 15; `ORC-K22H7EXC5M` |  |
-| Ge4Li9 | [Ge4Li9](https://data.orchid-project.org/compounds/Ge4Li9.html) | -35.845 kJ/mol-atom | 0 | model | -33.572 (mp-aaafekwf) | -34.257 (oqmd-4751) | [1] Gierlotka 2022 | Table 10, p. 8, row 14; `ORC-YCELDI2N2J` |  |
-| Ge4Li9 |  | -33.919 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 13; `ORC-SZPIDA4HZG` |  |
-| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -36.407 kJ/mol-atom | 0 | model | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 12; `ORC-5QDKXML7TZ` |  |
-| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -33.782 kJ/mol-atom | 0 | model | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 10, p. 8, row 11; `ORC-OP52P5KE4T` |  |
-| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -33.4 kJ/mol-atom | 298.15 | experimental | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 4, p. 4, row 10; `ORC-2YJCXCGONJ` |  |
+| Ge12Li7 |  | -20.819 kJ/mol-atom | 0 | model |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 3; `ORC-K43C3FDXV5.ce8ce8` |  |
+| Ge12Li7 |  | -20.006 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 1; `ORC-EHQYV3NZOV.bb9340` |  |
+| Ge2Li7 | [Ge2Li7](https://data.orchid-project.org/compounds/Ge2Li7.html) | -37.531 kJ/mol-atom | 0 | model | -30.764 (mp-aaaabrvq) | -32.508 (oqmd-1908167) | [1] Gierlotka 2022 | Table 10, p. 8, row 19; `ORC-UK7XHLGT5V.16ce9d` |  |
+| Ge2Li7 |  | -31.164 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 18; `ORC-2TIGOND4RG.d8ba04` |  |
+| Ge3Li7 | [Ge3Li7](https://data.orchid-project.org/compounds/Ge3Li7.html) | -35.913 kJ/mol-atom | 0 | model |  | -34.859 (oqmd-1797094) | [1] Gierlotka 2022 | Table 10, p. 8, row 17; `ORC-PWHHIDLAMZ.33fa89` |  |
+| Ge3Li7 |  | -34.957 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 16; `ORC-H5GZE6LSUB.e7d0c1` |  |
+| Ge4Li15 | [Ge4Li15](https://data.orchid-project.org/compounds/Ge4Li15.html) | -37.954 kJ/mol-atom | 0 | model | -31.616 (mp-aaaaacqj) | -32.315 (oqmd-8013) | [1] Gierlotka 2022 | Table 10, p. 8, row 21; `ORC-D7UYWDOYBK.3426eb` |  |
+| Ge4Li15 |  | -32.024 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 20; `ORC-NCPHCG4PGG.df7c01` |  |
+| Ge4Li17 | [Ge4Li17](https://data.orchid-project.org/compounds/Ge4Li17.html) | -33.465 kJ/mol-atom | 0 | model |  | -30.291 (oqmd-686163) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 24; `ORC-OYGMB237BY.909bda` |  |
+| Ge4Li17 | [Ge4Li17](https://data.orchid-project.org/compounds/Ge4Li17.html) | -29.878 kJ/mol-atom | 0 | model |  | -30.291 (oqmd-686163) | [1] Gierlotka 2022 | Table 10, p. 8, row 23; `ORC-4OZOZTE7IB.686270` |  |
+| Ge4Li17 |  | -29.858 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 22; `ORC-WN6AU66ISA.eb555a` |  |
+| Ge4Li9 | [Ge4Li9](https://data.orchid-project.org/compounds/Ge4Li9.html) | -37.789 kJ/mol-atom | 0 | model | -33.572 (mp-aaafekwf) | -34.257 (oqmd-4751) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 15; `ORC-K22H7EXC5M.a70b34` |  |
+| Ge4Li9 | [Ge4Li9](https://data.orchid-project.org/compounds/Ge4Li9.html) | -35.845 kJ/mol-atom | 0 | model | -33.572 (mp-aaafekwf) | -34.257 (oqmd-4751) | [1] Gierlotka 2022 | Table 10, p. 8, row 14; `ORC-YCELDI2N2J.53ade0` |  |
+| Ge4Li9 |  | -33.919 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 13; `ORC-SZPIDA4HZG.7f266c` |  |
+| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -36.407 kJ/mol-atom | 0 | model | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 12; `ORC-5QDKXML7TZ.c022b8` |  |
+| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -33.782 kJ/mol-atom | 0 | model | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 10, p. 8, row 11; `ORC-OP52P5KE4T.6a65b2` |  |
+| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -33.4 kJ/mol-atom | 298.15 | experimental | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 4, p. 4, row 10; `ORC-2YJCXCGONJ.ed1c01` |  |
 | Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -33.4 kJ/mol-atom ± 1.9 | 298.15 | experimental | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 4, p. 4, row 20; `ORC-JPAL3RXMNJ` |  |
-| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -32.6 kJ/mol-atom | 298.15 | experimental | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 4, p. 4, row 11; `ORC-WDHJHBOBOJ` |  |
+| Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -32.6 kJ/mol-atom | 298.15 | experimental | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 4, p. 4, row 11; `ORC-WDHJHBOBOJ.cd3f1c` |  |
 | Ge7Li12 | [Ge7Li12](https://data.orchid-project.org/compounds/Ge7Li12.html) | -32.2 kJ/mol-atom ± 1.9 | 298.15 | experimental | -30.866 (mp-aaacqzll) |  | [1] Gierlotka 2022 | Table 10, p. 8, row 10; `ORC-WZQAODEBEC.5de7d8` |  |
-| Ge7Li12 |  | -32.131 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 9; `ORC-FLYJ7UHGWF` |  |
-| GeLi | [GeLi](https://data.orchid-project.org/compounds/GeLi.html) | -33.637 kJ/mol-atom | 0 | model | -27.093 (mp-aaaaaorm) | -27.619 (oqmd-7668) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 8; `ORC-J26CZAOXZU` |  |
-| GeLi | [GeLi](https://data.orchid-project.org/compounds/GeLi.html) | -28.25 kJ/mol-atom | 0 | model | -27.093 (mp-aaaaaorm) | -27.619 (oqmd-7668) | [1] Gierlotka 2022 | Table 10, p. 8, row 7; `ORC-5CJNTA576J` |  |
-| GeLi |  | -27.542 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 5; `ORC-OU5WZP5TF4` |  |
+| Ge7Li12 |  | -32.131 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 9; `ORC-FLYJ7UHGWF.7131bb` |  |
+| GeLi | [GeLi](https://data.orchid-project.org/compounds/GeLi.html) | -33.637 kJ/mol-atom | 0 | model | -27.093 (mp-aaaaaorm) | -27.619 (oqmd-7668) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 8; `ORC-J26CZAOXZU.6f11af` |  |
+| GeLi | [GeLi](https://data.orchid-project.org/compounds/GeLi.html) | -28.25 kJ/mol-atom | 0 | model | -27.093 (mp-aaaaaorm) | -27.619 (oqmd-7668) | [1] Gierlotka 2022 | Table 10, p. 8, row 7; `ORC-5CJNTA576J.f73761` |  |
+| GeLi |  | -27.542 kJ/mol-atom | 0 | DFT |  |  | [1] Gierlotka 2022 | Table 10, p. 8, row 5; `ORC-OU5WZP5TF4.0ef54a` |  |
 | GeLi | [GeLi](https://data.orchid-project.org/compounds/GeLi.html) | -25.5 kJ/mol-atom ± 1.6 | 298.15 | experimental | -27.093 (mp-aaaaaorm) | -27.619 (oqmd-7668) | [1] Gierlotka 2022 | Table 10, p. 8, row 6; `ORC-BITKOMNVUS.d4a7d1` |  |
 
 ## Other properties
@@ -213,7 +213,7 @@ Table: Phase transition, Ge–Li system
 | Phase transition | 803.15 K | 803.15 | Li4Ge(ht) = Li4Ge(rt); _Li4Ge(ht): Li 0.8; Li4Ge(rt): Li 0.8_ | experimental | [2] Wang 2018; _cites Gruttner 1982_ | Table 4, p. 7, row 21; `ORC-NDBF2NXQBK` |  |
 | Phase transition | 993.15 K | 993.15 | L = Li15Ge4; _L: Li 0.789474; Li15Ge4: Li 0.789474_ | experimental | [2] Wang 2018; _cites Gruttner 1982_ | Table 4, p. 7, row 9; `ORC-BKDGFJBWZW` |  |
 
-### Activity / EMF / Gibbs energy (209)
+### Activity / EMF / Gibbs energy (197)
 
 Table: Activity / EMF / Gibbs energy, Ge–Li system
 
@@ -357,25 +357,13 @@ Table: Activity / EMF / Gibbs energy, Ge–Li system
 | EMF | 392.4 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.41, Li 0.59_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 30; `ORC-5L2OT5ZSNT` |  |
 | EMF | 393.9 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.46, Li 0.54_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 25; `ORC-5MQGISUX6Q` |  |
 | EMF | 393.4 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.44, Li 0.56_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 27; `ORC-BVXTBMXJTJ` |  |
+| EMF | 389.9 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.39, Li 0.61_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 32; `ORC-DEF3JK7FY5.990e90` |  |
 | EMF | 393.2 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.43, Li 0.57_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 28; `ORC-HKSZUOG7EI` |  |
 | EMF | 394.2 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.48, Li 0.52_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 23; `ORC-JO5XYJ2CWR` |  |
 | EMF | 391.6 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.4, Li 0.6_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 31; `ORC-QD5K52IOSS` |  |
 | EMF | 394 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.47, Li 0.53_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 24; `ORC-RFXI3RGDUX` |  |
 | EMF | 393.7 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.45, Li 0.55_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 26; `ORC-STBT5CVIIA` |  |
 | EMF | 392.9 mV ± 0.1 | 807 | L + Ge7Li12; _alloy: Ge 0.42, Li 0.58_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 29; `ORC-W3LN45OBMC` |  |
-| EMF | 73.7 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.225, Li 0.775_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 54; `ORC-3SKBANI3PL` |  |
-| EMF | 177.2 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.305, Li 0.695_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 43; `ORC-6X2T57ABD5` |  |
-| EMF | 21.4 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.173, Li 0.827_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 66; `ORC-AMOWFSKGPY` |  |
-| EMF | 389.9 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.39, Li 0.61_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 32; `ORC-DEF3JK7FY5` |  |
-| EMF | 347.7 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.38, Li 0.62_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 33; `ORC-I4R2LLVWCY` |  |
-| EMF | 28.6 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.18, Li 0.82_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 65; `ORC-J4IWOUA6T7` |  |
-| EMF | 32.7 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.195, Li 0.805_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 62; `ORC-KIA33GLBOF` |  |
-| EMF | 32 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.186, Li 0.814_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 64; `ORC-MBTZKRVUVL` |  |
-| EMF | 48.2 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.21, Li 0.79_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 58; `ORC-MOTGESBRGW` |  |
-| EMF | 19.3 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.166, Li 0.834_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 67; `ORC-MTJWLHI4HE` |  |
-| EMF | 243.6 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.37, Li 0.63_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 34; `ORC-MXLVURD2U5` |  |
-| EMF | 33.2 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.192, Li 0.808_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 63; `ORC-RAFBGIO4VI` |  |
-| EMF | 48.1 mV ± 0.1 | 807 | UNKNOWN; _alloy: Ge 0.215, Li 0.785_ | experimental | [1] Gierlotka 2022 | Table 6, p. 6, row 56; `ORC-TLCSICEDLP` |  |
 | EMF | 781.7 mV ± 0.1 | 841 | (Ge); _alloy: Ge 0.989, Li 0.011_ | experimental | [1] Gierlotka 2022 | Table 7, p. 6, row 7; `ORC-3CEFHH5FL4` |  |
 | EMF | 535.5 mV ± 0.1 | 841 | (Ge); _alloy: Ge 0.968, Li 0.032_ | experimental | [1] Gierlotka 2022 | Table 7, p. 6, row 19; `ORC-4NZF3CZ4VA` |  |
 | EMF | 828.8 mV ± 0.1 | 841 | (Ge); _alloy: Ge 0.993, Li 0.007_ | experimental | [1] Gierlotka 2022 | Table 7, p. 6, row 5; `ORC-5EXQOW2APT` |  |
@@ -438,10 +426,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -451,42 +439,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -43,24 +43,24 @@ Table: Enthalpies of formation, Mo–Nb–Re system (18)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -376.477 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 4; `ORC-LIQWT2SII7` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -164.966 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 2; `ORC-5XM4NLNI3G` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -145.417 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 9; `ORC-O7QAWFXP5K` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -27.535 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 3; `ORC-AI2NGMECCA` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 76 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 7; `ORC-E2MMDFONJT` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 132.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 8; `ORC-5E5D4E2C5Q` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 179.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 5; `ORC-Y7IGSRY6TA` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 197.848 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 6; `ORC-OCCIHXOGVV` |  |
-| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 296.3 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 1; `ORC-LLFPJ4TVP2` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -738.19 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 11; `ORC-VKDHVDDH43` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -519.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 10; `ORC-WA2NJCMZ32` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -417.159 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 14; `ORC-UMHIOXMJUB` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -43.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 17; `ORC-LN4UVOHDSE` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 9.0625 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 18; `ORC-Q45D2IC2KR` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 14.5517 kJ/mol-atom | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 16; `ORC-ADMBLDBHCM` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 318 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 13; `ORC-MPTYW5ZX7J` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 529.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 12; `ORC-JE3UORMPIC` |  |
-| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 1100.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 15; `ORC-KED4HUKTRJ` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -376.477 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 4; `ORC-LIQWT2SII7.38bb7a` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -164.966 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 2; `ORC-5XM4NLNI3G.373945` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -145.417 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 9; `ORC-O7QAWFXP5K.fd50e4` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | -27.535 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 3; `ORC-AI2NGMECCA.675ae0` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 76 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 7; `ORC-E2MMDFONJT.4427c1` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 132.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 8; `ORC-5E5D4E2C5Q.84e111` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 179.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 5; `ORC-Y7IGSRY6TA.4e9a43` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 197.848 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 6; `ORC-OCCIHXOGVV.ba80f1` |  |
+| σ-(Re)10(Nb,Mo,Re)4(Nb,Mo,Re)16 |  | 296.3 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 1; `ORC-LLFPJ4TVP2.940c65` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -738.19 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 11; `ORC-VKDHVDDH43.1291af` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -519.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 10; `ORC-WA2NJCMZ32.f42e2b` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -417.159 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 14; `ORC-UMHIOXMJUB.efcd92` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | -43.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 17; `ORC-LN4UVOHDSE.f2a65f` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 9.0625 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 18; `ORC-Q45D2IC2KR.ce03f1` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 14.5517 kJ/mol-atom | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 16; `ORC-ADMBLDBHCM.364b14` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 318 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 13; `ORC-MPTYW5ZX7J.ae2f94` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 529.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020 | Table IV, p. 38, row 12; `ORC-JE3UORMPIC.fbf6bc` |  |
+| χ-(Nb,Mo,Re)10(Nb,Mo,Re)24(Re)24 |  | 1100.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Yen 2020; _cites Yang 2010_ | Table IV, p. 38, row 15; `ORC-KED4HUKTRJ.0bf41d` |  |
 
 ## Other properties
 
@@ -85,8 +85,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -96,22 +96,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

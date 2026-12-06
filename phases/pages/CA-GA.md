@@ -43,21 +43,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:ORTHORHOMBIC_A11, tdb:CaGa-13Li-1.tdb:ORTHORHOMBIC_A11
 
 ### TDB models of ORTHORHOMBIC_A11 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): ORTHORHOMBIC_A11, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): ORTHORHOMBIC_A11, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 46: PHASE ORTHORHOMBIC_A11 % 1 1 !
 47: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): ORTHORHOMBIC_A11, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): ORTHORHOMBIC_A11, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 45: PHASE ORTHORHOMBIC_A11 % 1 1 !
 46: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): ORTHORHOMBIC_A11, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): ORTHORHOMBIC_A11, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 45: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -88,21 +88,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:BCC_A2, tdb:CaGa-13Li-1.tdb:BCC_A2, tdb:CaGa-13Li-2.td
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): BCC_A2, type code %B, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): BCC_A2, type code %B, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : CA% GA : VA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): BCC_A2, type code %B, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): BCC_A2, type code %B, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : CA% GA : VA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): BCC_A2, type code %B, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): BCC_A2, type code %B, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -134,21 +134,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CA11GA7, tdb:CaGa-13Li-1.tdb:CA11GA7, tdb:CaGa-13Li-2.
 
 ### TDB models of CA11GA7 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CA11GA7, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CA11GA7, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 61: PHASE CA11GA7 % 2 11 7 !
 62: CONST CA11GA7 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CA11GA7, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CA11GA7, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 60: PHASE CA11GA7 % 2 11 7 !
 61: CONST CA11GA7 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CA11GA7, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CA11GA7, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 60: PHASE CA11GA7 % 2 11 7 !
@@ -182,21 +182,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CA25GA59, tdb:CaGa-13Li-1.tdb:CA25GA59, tdb:CaGa-13Li-
 
 ### TDB models of CA25GA59 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CA25GA59, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CA25GA59, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 83: PHASE CA25GA59 % 2 25 59 !
 84: CONST CA25GA59 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CA25GA59, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CA25GA59, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 80: PHASE CA25GA59 % 2 25 59 !
 81: CONST CA25GA59 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CA25GA59, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CA25GA59, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 80: PHASE CA25GA59 % 2 25 59 !
@@ -230,21 +230,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CA28GA11, tdb:CaGa-13Li-1.tdb:CA28GA11, tdb:CaGa-13Li-
 
 ### TDB models of CA28GA11 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CA28GA11, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CA28GA11, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 51: PHASE CA28GA11 % 2 28 11 !
 52: CONST CA28GA11 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CA28GA11, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CA28GA11, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 50: PHASE CA28GA11 % 2 28 11 !
 51: CONST CA28GA11 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CA28GA11, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CA28GA11, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 50: PHASE CA28GA11 % 2 28 11 !
@@ -276,21 +276,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CA3GA5, tdb:CaGa-13Li-1.tdb:CA3GA5, tdb:CaGa-13Li-2.td
 
 ### TDB models of CA3GA5 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CA3GA5, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CA3GA5, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 72: PHASE CA3GA5 % 2 3 5 !
 73: CONST CA3GA5 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CA3GA5, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CA3GA5, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 70: PHASE CA3GA5 % 2 3 5 !
 71: CONST CA3GA5 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CA3GA5, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CA3GA5, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 70: PHASE CA3GA5 % 2 3 5 !
@@ -324,21 +324,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CA3GA8, tdb:CaGa-13Li-1.tdb:CA3GA8, tdb:CaGa-13Li-2.td
 
 ### TDB models of CA3GA8 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CA3GA8, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CA3GA8, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 88: PHASE CA3GA8 % 2 3 8 !
 89: CONST CA3GA8 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CA3GA8, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CA3GA8, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 85: PHASE CA3GA8 % 2 3 8 !
 86: CONST CA3GA8 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CA3GA8, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CA3GA8, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 85: PHASE CA3GA8 % 2 3 8 !
@@ -375,21 +375,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CA5GA3_D8L, tdb:CaGa-13Li-1.tdb:CA5GA3_D8L, tdb:CaGa-1
 
 ### TDB models of CA5GA3_D8L (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CA5GA3_D8L, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CA5GA3_D8L, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 56: PHASE CA5GA3_D8L % 2 5 3 !
 57: CONST CA5GA3_D8L : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CA5GA3_D8L, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CA5GA3_D8L, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 55: PHASE CA5GA3_D8L % 2 5 3 !
 56: CONST CA5GA3_D8L : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CA5GA3_D8L, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CA5GA3_D8L, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 55: PHASE CA5GA3_D8L % 2 5 3 !
@@ -419,21 +419,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CAGA_B33, tdb:CaGa-13Li-1.tdb:CAGA_B33, tdb:CaGa-13Li-
 
 ### TDB models of CAGA_B33 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CAGA_B33, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CAGA_B33, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 66: PHASE CAGA_B33 % 2 1 1 !
 67: CONST CAGA_B33 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CAGA_B33, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CAGA_B33, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 65: PHASE CAGA_B33 % 2 1 1 !
 66: CONST CAGA_B33 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CAGA_B33, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CAGA_B33, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 65: PHASE CAGA_B33 % 2 1 1 !
@@ -465,21 +465,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CAGA2, tdb:CaGa-13Li-1.tdb:CAGA2, tdb:CaGa-13Li-2.tdb:
 
 ### TDB models of CAGA2 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CAGA2, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CAGA2, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 77: PHASE CAGA2 % 2 1 2 !
 78: CONST CAGA2 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CAGA2, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CAGA2, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 75: PHASE CAGA2 % 2 1 2 !
 76: CONST CAGA2 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CAGA2, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CAGA2, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 75: PHASE CAGA2 % 2 1 2 !
@@ -513,21 +513,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:CAGA4, tdb:CaGa-13Li-1.tdb:CAGA4, tdb:CaGa-13Li-2.tdb:
 
 ### TDB models of CAGA4 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): CAGA4, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): CAGA4, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 93: PHASE CAGA4 % 2 1 4 !
 94: CONST CAGA4 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): CAGA4, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): CAGA4, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 90: PHASE CAGA4 % 2 1 4 !
 91: CONST CAGA4 : CA : GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): CAGA4, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): CAGA4, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 90: PHASE CAGA4 % 2 1 4 !
@@ -559,21 +559,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:FCC_A1, tdb:CaGa-13Li-1.tdb:FCC_A1, tdb:CaGa-13Li-2.td
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): FCC_A1, type code %A, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): FCC_A1, type code %A, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : CA% GA : VA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): FCC_A1, type code %A, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): FCC_A1, type code %A, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : CA% GA : VA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): FCC_A1, type code %A, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): FCC_A1, type code %A, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -601,21 +601,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:HCP_A3, tdb:CaGa-13Li-1.tdb:HCP_A3, tdb:CaGa-13Li-2.td
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): HCP_A3, type code %A, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): HCP_A3, type code %A, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : CA GA : VA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): HCP_A3, type code %A, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): HCP_A3, type code %A, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : CA GA : VA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): HCP_A3, type code %A, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): HCP_A3, type code %A, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
@@ -644,21 +644,21 @@ _tdb: _tdb:CaGa-07Wan.tdb:LIQUID, tdb:CaGa-13Li-1.tdb:LIQUID, tdb:CaGa-13Li-2.td
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[CaGa-07Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-07Wan.tdb): LIQUID, type code %, sha256 `c18186f6a4b0008b…`
+[CaGa-07Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-07Wan.tdb): LIQUID, type code %, sha256 `c18186f6a4b0008b…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : CA GA : !
 ~~~~
 
-[CaGa-13Li-1.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-1.tdb): LIQUID, type code %, sha256 `cc3c61d183edd309…`
+[CaGa-13Li-1.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-1.tdb): LIQUID, type code %, sha256 `cc3c61d183edd309…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : CA GA : !
 ~~~~
 
-[CaGa-13Li-2.tdb](https://orchid-project.org/data/databases/sgte-binary/CaGa-13Li-2.tdb): LIQUID, type code %, sha256 `3fce55b3480fdf7c…`
+[CaGa-13Li-2.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CaGa-13Li-2.tdb): LIQUID, type code %, sha256 `3fce55b3480fdf7c…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -676,8 +676,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -687,22 +687,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

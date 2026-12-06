@@ -245,37 +245,37 @@ Table: Enthalpies of formation, Fe–Gd system (32)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Fe17Gd2 | [Fe17Gd2](https://data.orchid-project.org/compounds/Fe17Gd2.html) | -2.3 kJ/mol-atom ± 1.6 | 298.15 | experimental | -0.552 (mp-aaacqckz) | -0.034 (oqmd-89232) | [3] Zinkevich 2000; _cites Colinet 1987_ [doi](https://doi.org/10.1007/bf02646931) | Table 2, p. 3, row 4; `ORC-L4LH5UJX5O` |  |
-| Fe17Gd2(R) |  | -4.34 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 3; `ORC-ST7FDFMX44.193b7b` |  |
-| Fe17Gd2(R) | [Fe17Gd2](https://data.orchid-project.org/compounds/Fe17Gd2.html) | -4.34 kJ/mol-atom | 298.15 | model | -0.552 (mp-aaacqckz) | -0.034 (oqmd-89232) | [2] Zinkevich 2002 | Table 12, p. 13, row 3; `ORC-ST7FDFMX44.9b8b16` |  |
-| Fe17Gd2(R) |  | -3.65 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 2; `ORC-BWDWD4QDIT.1e01c7` |  |
-| Fe17Gd2(R) | [Fe17Gd2](https://data.orchid-project.org/compounds/Fe17Gd2.html) | -3.65 kJ/mol-atom | 298.15 | model | -0.552 (mp-aaacqckz) | -0.034 (oqmd-89232) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 2; `ORC-BWDWD4QDIT.89c066` |  |
+| Fe17Gd2(R) | [Fe17Gd2](https://data.orchid-project.org/compounds/Fe17Gd2.html) | -4.34 kJ/mol-atom | 298.15 | model | -0.552 (mp-aaacqckz) | -0.034 (oqmd-89232) | [2] Zinkevich 2002 | Table 12, p. 13, row 3; `ORC-ST7FDFMX44.b36560` |  |
+| Fe17Gd2(R) |  | -4.34 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 3; `ORC-ST7FDFMX44.c26782` |  |
+| Fe17Gd2(R) |  | -3.65 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 2; `ORC-BWDWD4QDIT.10649d` |  |
+| Fe17Gd2(R) | [Fe17Gd2](https://data.orchid-project.org/compounds/Fe17Gd2.html) | -3.65 kJ/mol-atom | 298.15 | model | -0.552 (mp-aaacqckz) | -0.034 (oqmd-89232) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 2; `ORC-BWDWD4QDIT.83ff77` |  |
 | Fe17Gd2(R) |  | -2.3 per mol-atom ± 1.6 | 298.15 | experimental |  |  | [2] Zinkevich 2002; _cites Colinet 1987_ | Table 12, p. 13, row 1; `ORC-GULMEPWYY2.12959b` |  |
 | Fe17Gd2(R) | [Fe17Gd2](https://data.orchid-project.org/compounds/Fe17Gd2.html) | -2.3 kJ/mol-atom ± 1.6 | 298.15 | experimental | -0.552 (mp-aaacqckz) | -0.034 (oqmd-89232) | [2] Zinkevich 2002; _cites Colinet 1987_ | Table 12, p. 13, row 1; `ORC-GULMEPWYY2.b2cb0e` |  |
-| Fe23Gd6 |  | -6.44 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 5; `ORC-GFLCDMFT2S.afccbd` |  |
-| Fe23Gd6 | [Fe23Gd6](https://data.orchid-project.org/compounds/Fe23Gd6.html) | -6.44 kJ/mol-atom | 298.15 | model | 119.903 (mp-aaacpzco) | -1.306 (oqmd-30181) | [2] Zinkevich 2002 | Table 12, p. 13, row 5; `ORC-GFLCDMFT2S.df124f` |  |
-| Fe23Gd6 |  | -4.74 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 4; `ORC-QHUFQDX7VW.43496f` |  |
-| Fe23Gd6 | [Fe23Gd6](https://data.orchid-project.org/compounds/Fe23Gd6.html) | -4.74 kJ/mol-atom | 298.15 | model | 119.903 (mp-aaacpzco) | -1.306 (oqmd-30181) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 4; `ORC-QHUFQDX7VW.d21cdf` |  |
+| Fe23Gd6 | [Fe23Gd6](https://data.orchid-project.org/compounds/Fe23Gd6.html) | -6.44 kJ/mol-atom | 298.15 | model | 119.903 (mp-aaacpzco) | -1.306 (oqmd-30181) | [2] Zinkevich 2002 | Table 12, p. 13, row 5; `ORC-GFLCDMFT2S.050b34` |  |
+| Fe23Gd6 |  | -6.44 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 5; `ORC-GFLCDMFT2S.8c7560` |  |
+| Fe23Gd6 |  | -4.74 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 4; `ORC-QHUFQDX7VW.019138` |  |
+| Fe23Gd6 | [Fe23Gd6](https://data.orchid-project.org/compounds/Fe23Gd6.html) | -4.74 kJ/mol-atom | 298.15 | model | 119.903 (mp-aaacpzco) | -1.306 (oqmd-30181) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 4; `ORC-QHUFQDX7VW.8818a9` |  |
 | Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -11.6 kJ/mol-atom ± 2 | 298.15 | experimental | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002; _cites Colinet 1987_ | Table 12, p. 13, row 9; `ORC-FGKIBVFKMX.551bc0` |  |
 | Fe2Gd |  | -11.6 per mol-atom ± 2 | 298.15 | experimental |  |  | [2] Zinkevich 2002; _cites Colinet 1987_ | Table 12, p. 13, row 9; `ORC-FGKIBVFKMX.ce0b6f` |  |
 | Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -11.6 kJ/mol-atom ± 2 | 298.15 | experimental | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [3] Zinkevich 2000; _cites Colinet 1987_ [doi](https://doi.org/10.1007/bf02646931) | Table 2, p. 3, row 2; `ORC-XVCLD777MT` |  |
-| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -6.81 kJ/mol-atom | 1078 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002 | Table 12, p. 13, row 14; `ORC-HXPBIXMIXD.3ba26f` |  |
-| Fe2Gd |  | -6.81 per mol-atom | 1078 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 14; `ORC-HXPBIXMIXD.8deb2a` |  |
-| Fe2Gd |  | -5.94 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 11; `ORC-GXB5PU32U5.707e28` |  |
-| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -5.94 kJ/mol-atom | 298.15 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002 | Table 12, p. 13, row 11; `ORC-GXB5PU32U5.b8ac0f` |  |
-| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -4.59 kJ/mol-atom | 298.15 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 10; `ORC-DWSOOBGST7.2379bf` |  |
-| Fe2Gd |  | -4.59 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 10; `ORC-DWSOOBGST7.2e5ba1` |  |
-| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -4.38 kJ/mol-atom | 1078 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 13; `ORC-HN34UL6CGG.36704a` |  |
-| Fe2Gd |  | -4.38 per mol-atom | 1078 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 13; `ORC-HN34UL6CGG.cc7c65` |  |
+| Fe2Gd |  | -6.81 per mol-atom | 1078 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 14; `ORC-HXPBIXMIXD.5060a7` |  |
+| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -6.81 kJ/mol-atom | 1078 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002 | Table 12, p. 13, row 14; `ORC-HXPBIXMIXD.6ce101` |  |
+| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -5.94 kJ/mol-atom | 298.15 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002 | Table 12, p. 13, row 11; `ORC-GXB5PU32U5.1d9b05` |  |
+| Fe2Gd |  | -5.94 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 11; `ORC-GXB5PU32U5.70292d` |  |
+| Fe2Gd |  | -4.59 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 10; `ORC-DWSOOBGST7.3f9789` |  |
+| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -4.59 kJ/mol-atom | 298.15 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 10; `ORC-DWSOOBGST7.dc67eb` |  |
+| Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -4.38 kJ/mol-atom | 1078 | model | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 13; `ORC-HN34UL6CGG.051396` |  |
+| Fe2Gd |  | -4.38 per mol-atom | 1078 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 13; `ORC-HN34UL6CGG.376f10` |  |
 | Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -3.5 kJ/mol-atom ± 1.5 | 1078 | experimental | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [2] Zinkevich 2002; _cites Deodhar 1975_ | Table 12, p. 13, row 12; `ORC-HMWXYNWIGB.6907f1` |  |
 | Fe2Gd |  | -3.5 per mol-atom ± 1.5 | 1078 | experimental |  |  | [2] Zinkevich 2002; _cites Deodhar 1975_ | Table 12, p. 13, row 12; `ORC-HMWXYNWIGB.dda405` |  |
 | Fe2Gd | [Fe2Gd](https://data.orchid-project.org/compounds/Fe2Gd.html) | -3.5 kJ/mol-atom ± 1.5 | 1078 | experimental | 1.566 (mp-aaaabdsr) | -3.181 (oqmd-18836) | [3] Zinkevich 2000; _cites Deodhar 1975_ | Table 2, p. 3, row 1; `ORC-RPGFJXHR3N` |  |
 | Fe3Gd | [Fe3Gd](https://data.orchid-project.org/compounds/Fe3Gd.html) | -9.3 kJ/mol-atom ± 1.9 | 298.15 | experimental |  | -3.613 (oqmd-30182) | [3] Zinkevich 2000; _cites Colinet 1987_ [doi](https://doi.org/10.1007/bf02646931) | Table 2, p. 3, row 3; `ORC-C4OO3X3NOB` |  |
 | Fe3Gd |  | -9.3 per mol-atom ± 1.9 | 298.15 | experimental |  |  | [2] Zinkevich 2002; _cites Colinet 1987_ | Table 12, p. 13, row 6; `ORC-WP5O6SRVVR.306964` |  |
 | Fe3Gd | [Fe3Gd](https://data.orchid-project.org/compounds/Fe3Gd.html) | -9.3 kJ/mol-atom ± 1.9 | 298.15 | experimental |  | -3.613 (oqmd-30182) | [2] Zinkevich 2002; _cites Colinet 1987_ | Table 12, p. 13, row 6; `ORC-WP5O6SRVVR.5cb599` |  |
-| Fe3Gd |  | -7.78 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 8; `ORC-U66H6KLTTF.51c215` |  |
-| Fe3Gd | [Fe3Gd](https://data.orchid-project.org/compounds/Fe3Gd.html) | -7.78 kJ/mol-atom | 298.15 | model |  | -3.613 (oqmd-30182) | [2] Zinkevich 2002 | Table 12, p. 13, row 8; `ORC-U66H6KLTTF.65806e` |  |
-| Fe3Gd | [Fe3Gd](https://data.orchid-project.org/compounds/Fe3Gd.html) | -4.93 kJ/mol-atom | 298.15 | model |  | -3.613 (oqmd-30182) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 7; `ORC-JJOX6EABNX.62c265` |  |
-| Fe3Gd |  | -4.93 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 7; `ORC-JJOX6EABNX.663286` |  |
+| Fe3Gd | [Fe3Gd](https://data.orchid-project.org/compounds/Fe3Gd.html) | -7.78 kJ/mol-atom | 298.15 | model |  | -3.613 (oqmd-30182) | [2] Zinkevich 2002 | Table 12, p. 13, row 8; `ORC-U66H6KLTTF.0318ae` |  |
+| Fe3Gd |  | -7.78 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002 | Table 12, p. 13, row 8; `ORC-U66H6KLTTF.a35c57` |  |
+| Fe3Gd | [Fe3Gd](https://data.orchid-project.org/compounds/Fe3Gd.html) | -4.93 kJ/mol-atom | 298.15 | model |  | -3.613 (oqmd-30182) | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 7; `ORC-JJOX6EABNX.09d003` |  |
+| Fe3Gd |  | -4.93 per mol-atom | 298.15 | model |  |  | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 7; `ORC-JJOX6EABNX.bf1c8f` |  |
 
 ## Other properties
 
@@ -326,14 +326,14 @@ Table: Heat capacity / entropy / enthalpy, Fe–Gd system
 | Entropy; _printed: °ST_ | 38.6 per mol-atom ± 0.5 | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | experimental | [2] Zinkevich 2002; _cites Germano 1981_ | Table 12, p. 13, row 15; `ORC-3CGZJZTPCB.80b343` |  |
 | Entropy; _printed: °ST_ | 38.6 J/mol-atom/K ± 0.5 | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | experimental | [2] Zinkevich 2002; _cites Germano 1981_ | Table 12, p. 13, row 15; `ORC-3CGZJZTPCB.875a26` |  |
 | Entropy; _printed: S°_ | 38.63 J/mol-atom/K ± 0.5 | 298.15 | Fe2Gd; _alloy: Fe 0.667, Gd 0.333_ | experimental | [3] Zinkevich 2000; _cites Germano 1981_ [doi](https://doi.org/10.1016/0022-4596%2881%2990500-4) | Table 2, p. 3, row 6; `ORC-7XTBZMJVLP` |  |
-| Entropy; _printed: °ST_ | 38.58 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 17; `ORC-OGXJFQYTNN.0dd00b` |  |
-| Entropy; _printed: °ST_ | 38.58 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 17; `ORC-OGXJFQYTNN.b80c81` |  |
-| Entropy; _printed: °ST_ | 38.62 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 16; `ORC-YQBNZ6JUFR.e9af3a` |  |
-| Entropy; _printed: °ST_ | 38.62 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 16; `ORC-YQBNZ6JUFR.fe43f0` |  |
-| Heat capacity; _printed: CP_ | 29.18 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 20; `ORC-BPMLEIWQZ5.621102` |  |
-| Heat capacity; _printed: CP_ | 29.18 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 20; `ORC-BPMLEIWQZ5.d8269d` |  |
-| Heat capacity; _printed: CP_ | 27.8 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 19; `ORC-NTQCLN4CPW.5e6805` |  |
-| Heat capacity; _printed: CP_ | 27.8 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 19; `ORC-NTQCLN4CPW.b9ffa9` |  |
+| Entropy; _printed: °ST_ | 38.58 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 17; `ORC-OGXJFQYTNN.0693a7` |  |
+| Entropy; _printed: °ST_ | 38.58 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 17; `ORC-OGXJFQYTNN.5a2871` |  |
+| Entropy; _printed: °ST_ | 38.62 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 16; `ORC-YQBNZ6JUFR.4fb2a6` |  |
+| Entropy; _printed: °ST_ | 38.62 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 16; `ORC-YQBNZ6JUFR.c41833` |  |
+| Heat capacity; _printed: CP_ | 29.18 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 20; `ORC-BPMLEIWQZ5.3b4596` |  |
+| Heat capacity; _printed: CP_ | 29.18 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002 | Table 12, p. 13, row 20; `ORC-BPMLEIWQZ5.b0cb01` |  |
+| Heat capacity; _printed: CP_ | 27.8 per mol-atom | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 19; `ORC-NTQCLN4CPW.01b0df` |  |
+| Heat capacity; _printed: CP_ | 27.8 J/mol-atom/K | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | model | [2] Zinkevich 2002; _cites Zinkevich 2000_ | Table 12, p. 13, row 19; `ORC-NTQCLN4CPW.6ee91a` |  |
 | Heat capacity; _printed: CP_ | 29.2 J/mol-atom/K ± 0.5 | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | experimental | [2] Zinkevich 2002; _cites Germano 1981_ | Table 12, p. 13, row 18; `ORC-XV3BI7QYUX.1323e3` |  |
 | Heat capacity; _printed: CP_ | 29.2 per mol-atom ± 0.5 | 298.15 | Fe2Gd; _alloy: Gd 0.333333_ | experimental | [2] Zinkevich 2002; _cites Germano 1981_ | Table 12, p. 13, row 18; `ORC-XV3BI7QYUX.3c44ad` |  |
 
@@ -347,10 +347,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -360,42 +360,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

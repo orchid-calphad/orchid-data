@@ -1,13 +1,17 @@
 # Changelog
 
-## v2026.10 corrected (December 2026)
+## v2026.10.1 (2026-12-07)
+
+ORCHID v2026.10.1 is a corrected version of v2026.10 with the same reporting papers. It contains 73,543 literature observations: 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified. The ESPEI bundle contains 8,790 datasets and 29,206 values; likelihood evaluation of all 8,790 datasets is finite. Every change is listed in CHANGES_v2026.10-corrected.csv. The published v2026.10 remains available at its original DOIs.
+
+F1–F18 are change identifiers used in the fix column of CHANGES_v2026.10-corrected.csv and in the descriptions below.
 
 F17 marks the 14 remaining accepted observations with an UNKNOWN phase placeholder as not accepted until the phases are identified. The existing phase-identity gate is retained or added, and explicit supersessions preserve the previous records. All values, phases, quotations, uncertainties and earlier histories remain unchanged. None was ESPEI-ready, so the fitting bundle is unchanged. The two previously conflicting phase-list corrections remain unresolved.
 
 Tracing the 2,908 published UNKNOWN observations through recorded aliases gives 1,467 identified and accepted (224 ESPEI-ready), 168 identified but not accepted, 1,273 with a placeholder and not accepted, and 0 with a placeholder and accepted. Identified here means the phase list no longer contains UNKNOWN; this count is not a new source audit. The separate mixed-case Unknown observation remains not accepted.
 
 
-This local review package applies the established corrections to the October observations, with the two conflicting phase-list deltas retained at their original October content; F17 changes their acceptance status and aliases below. No new papers were added. F16 separates the calculated and experimental columns of one existing source row, adding one observation as described below. The October calibration files are retained byte for byte.
+This corrected release applies the established corrections to the October observations, with the two conflicting phase-list deltas retained at their original October content; F17 changes their acceptance status and aliases below. No new papers were added. F16 separates the calculated and experimental columns of one existing source row, adding one observation as described below. The October calibration files are retained byte for byte.
 
 The package contains 73,543 literature observations from 1,321 reporting papers (4,882 papers in the literature inventory): 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified by the existing screening rules. These flags are screening results, not a claim of correctness. The full ESPEI index contains 8,790 datasets and 29,206 values, including optional phase constraints. Its thermochemical summary contains 6,655 datasets and 12,678 values. Seven La–Pt values, ten nonaccepted La–Mg/Mg–Pr points and 9 dependent constraints were retired. Retained numerical measurements, weights and calibration artifacts are preserved; scoped phase/reference corrections are described below. The additional F2 fitting products use the existing October selection, phase-assignment, likelihood and uncertainty rules, with the stored budgets; the native gates determine which phase-resolved observations can be fitted.
 
@@ -99,7 +103,7 @@ The remaining fixes listed above, and the first results of the figure-reading pi
 
 ## Pre-release development — ESPEI datasets, bibliography, literature re-export (2026-10-23)
 
-**Audit round 2 fixes A1-A4 (2026-10-24, PI "fix all").** Ledger: `~/projects/ORCHID_AUDIT_2026-10-24/FIXES_R2.md`
+**Audit round 2 fixes A1-A4 (2026-10-24, PI "fix all").** Ledger: `[internal path redacted]`
 (finding, fix, evidence, test). Page checks 1,251 -> 1,534 in `tools/literature_visual_checks.json` (rendered pages
 viewed by AI agents; hashes only). (A1, compositions and systems) fractions printed under an at.% header and divided
 by 100 twice, corrected per page-checked table (20 tables plus 26 stray cells; ZPF values were 100x too small);

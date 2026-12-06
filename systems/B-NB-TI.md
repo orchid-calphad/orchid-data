@@ -53,43 +53,43 @@ Table: Enthalpies of formation, B–Nb–Ti system (37)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| (Nb,Ti)3B2 |  | -74.5 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 2; `ORC-DSFCINVKPW.629e4b` |  |
-| (Nb,Ti)3B2 |  | -66.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 5; `ORC-RPPVIRWXU6.869c80` |  |
-| (Nb,Ti)3B2 |  | -66.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 6; `ORC-HJHUXQMHC7.0f15cf` |  |
-| (Nb,Ti)3B2 |  | -66.6 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 4; `ORC-X4U2HRLVOS.7b3b11` |  |
-| (Nb,Ti)3B2 |  | -65.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 3; `ORC-Z447W4XU6L.b78498` |  |
-| (Nb,Ti)3B2 |  | -65.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 7; `ORC-2O7E6OWO3G.173307` |  |
-| (Nb,Ti)3B2 |  | -64.5 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 8; `ORC-J7JBW4XPFN.6f247c` |  |
-| (Nb,Ti)3B2 |  | -64.4 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 1; `ORC-BUW6VD527B.86c0ef` |  |
-| (Nb,Ti)3B2 |  | -62.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 9; `ORC-PKPU7373DK.3ccb4a` |  |
-| (Nb,Ti)3B2 |  | -60 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 11; `ORC-5ANBFPTCVW.36d856` |  |
-| (Nb,Ti)3B2 |  | -57.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 10; `ORC-4GKHEYTU6M.7bc5cd` |  |
-| (Nb,Ti)3B4 |  | -94.3 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 47; `ORC-TGSD2WGOLE.06d04c` |  |
-| (Nb,Ti)3B4 |  | -92.5 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 45; `ORC-FTCOLQLJ6Y.58c314` |  |
-| (Nb,Ti)3B4 |  | -90.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 44; `ORC-BAY2GYCCEQ.1406bf` |  |
-| (Nb,Ti)3B4 |  | -90.6 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 43; `ORC-VU3KRAWCTA.2115e1` |  |
-| (Nb,Ti)3B4 |  | -88.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 42; `ORC-W7R4YXPN7L.76d3b8` |  |
-| (Nb,Ti)3B4 |  | -85.5 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 46; `ORC-CB73KT2VMU.7e2be5` |  |
-| (Nb,Ti)3B4 |  | -81.7 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 40; `ORC-S64SROE2AD.af91cf` |  |
-| (Nb,Ti)3B4 |  | -78.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 39; `ORC-VR4XPJ3LJ7.94874a` |  |
-| (Nb,Ti)5B6 |  | -89 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 37; `ORC-OYPYVLNJEO.735709` |  |
-| (Nb,Ti)5B6 |  | -88.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 36; `ORC-7C2P6ZZOKI.e94ecc` |  |
-| (Nb,Ti)5B6 |  | -88.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 35; `ORC-3H6V6Y6ESG.834ccd` |  |
-| (Nb,Ti)5B6 |  | -86.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 34; `ORC-TGKG2YD5RZ.17a857` |  |
-| (Nb,Ti)5B6 |  | -84.9 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 33; `ORC-RCM5YOLD2Q.2cc6c5` |  |
-| (Nb,Ti)5B6 |  | -82.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 32; `ORC-56GZ4HGJBB.b706bc` |  |
-| (Nb,Ti)5B6 |  | -80.6 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 31; `ORC-AOHCOLNXVA.272ce3` |  |
-| (Nb,Ti)5B6 |  | -78.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 30; `ORC-2UCL4XFUNV.0574f7` |  |
-| (Nb,Ti)5B6 |  | 2.3 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 38; `ORC-3VC3HNBMR2.274d6d` |  |
-| (Nb,Ti)B2 |  | -109.7 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 56; `ORC-IR3WZYOAHU.1be0a7` |  |
-| (Nb,Ti)B2 |  | -105.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 55; `ORC-UPWMQVL7YR.15c369` |  |
-| (Nb,Ti)B2 |  | -101.1 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 54; `ORC-SFUSAJQIG3.09150f` |  |
-| (Nb,Ti)B2 |  | -96.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 53; `ORC-N6ITU7TQAN.08f778` |  |
-| (Nb,Ti)B2 |  | -90.9 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 52; `ORC-7ECPEJTTFN.a903b1` |  |
-| (Nb,Ti)B2 |  | -85.3 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 51; `ORC-ZJW7WVVIH4.32cf7b` |  |
-| (Nb,Ti)B2 |  | -84.4 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 49; `ORC-54WGOYGEZO.768e9c` |  |
-| (Nb,Ti)B2 |  | -80.1 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 50; `ORC-G2PAE33JW5.8b42be` |  |
-| (Nb,Ti)B2 |  | -72.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 48; `ORC-E2ZCTUHWWH.0cbab3` |  |
+| (Nb,Ti)3B2 |  | -74.5 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 2; `ORC-DSFCINVKPW.66569c` |  |
+| (Nb,Ti)3B2 |  | -66.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 5; `ORC-RPPVIRWXU6.ed297f` |  |
+| (Nb,Ti)3B2 |  | -66.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 6; `ORC-HJHUXQMHC7.b23795` |  |
+| (Nb,Ti)3B2 |  | -66.6 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 4; `ORC-X4U2HRLVOS.af36be` |  |
+| (Nb,Ti)3B2 |  | -65.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 3; `ORC-Z447W4XU6L.b7abf6` |  |
+| (Nb,Ti)3B2 |  | -65.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 7; `ORC-2O7E6OWO3G.6eda03` |  |
+| (Nb,Ti)3B2 |  | -64.5 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 8; `ORC-J7JBW4XPFN.0d9289` |  |
+| (Nb,Ti)3B2 |  | -64.4 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 1; `ORC-BUW6VD527B.fcb63e` |  |
+| (Nb,Ti)3B2 |  | -62.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 9; `ORC-PKPU7373DK.8e0591` |  |
+| (Nb,Ti)3B2 |  | -60 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 11; `ORC-5ANBFPTCVW.d313a7` |  |
+| (Nb,Ti)3B2 |  | -57.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 10; `ORC-4GKHEYTU6M.421131` |  |
+| (Nb,Ti)3B4 |  | -94.3 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 47; `ORC-TGSD2WGOLE.f93895` |  |
+| (Nb,Ti)3B4 |  | -92.5 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 45; `ORC-FTCOLQLJ6Y.3a670b` |  |
+| (Nb,Ti)3B4 |  | -90.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 44; `ORC-BAY2GYCCEQ.d106ba` |  |
+| (Nb,Ti)3B4 |  | -90.6 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 43; `ORC-VU3KRAWCTA.a826b1` |  |
+| (Nb,Ti)3B4 |  | -88.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 42; `ORC-W7R4YXPN7L.8b2dd9` |  |
+| (Nb,Ti)3B4 |  | -85.5 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 46; `ORC-CB73KT2VMU.e20fef` |  |
+| (Nb,Ti)3B4 |  | -81.7 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 40; `ORC-S64SROE2AD.6b69d8` |  |
+| (Nb,Ti)3B4 |  | -78.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 39; `ORC-VR4XPJ3LJ7.5b4487` |  |
+| (Nb,Ti)5B6 |  | -89 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 37; `ORC-OYPYVLNJEO.f31ea4` |  |
+| (Nb,Ti)5B6 |  | -88.8 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 36; `ORC-7C2P6ZZOKI.ff356f` |  |
+| (Nb,Ti)5B6 |  | -88.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 35; `ORC-3H6V6Y6ESG.a169d6` |  |
+| (Nb,Ti)5B6 |  | -86.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 34; `ORC-TGKG2YD5RZ.58d156` |  |
+| (Nb,Ti)5B6 |  | -84.9 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 33; `ORC-RCM5YOLD2Q.a6d0e0` |  |
+| (Nb,Ti)5B6 |  | -82.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 32; `ORC-56GZ4HGJBB.7bddb3` |  |
+| (Nb,Ti)5B6 |  | -80.6 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 31; `ORC-AOHCOLNXVA.2a0ed5` |  |
+| (Nb,Ti)5B6 |  | -78.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 30; `ORC-2UCL4XFUNV.552f65` |  |
+| (Nb,Ti)5B6 |  | 2.3 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 38; `ORC-3VC3HNBMR2.a53a6d` |  |
+| (Nb,Ti)B2 |  | -109.7 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 56; `ORC-IR3WZYOAHU.62ba4c` |  |
+| (Nb,Ti)B2 |  | -105.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 55; `ORC-UPWMQVL7YR.3d1053` |  |
+| (Nb,Ti)B2 |  | -101.1 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 54; `ORC-SFUSAJQIG3.b4580d` |  |
+| (Nb,Ti)B2 |  | -96.2 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 53; `ORC-N6ITU7TQAN.2714dc` |  |
+| (Nb,Ti)B2 |  | -90.9 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 52; `ORC-7ECPEJTTFN.40f337` |  |
+| (Nb,Ti)B2 |  | -85.3 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 51; `ORC-ZJW7WVVIH4.3e3ae0` |  |
+| (Nb,Ti)B2 |  | -84.4 kJ/mol-atom |  | model |  |  | [1] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 49; `ORC-54WGOYGEZO.d6b538` |  |
+| (Nb,Ti)B2 |  | -80.1 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 50; `ORC-G2PAE33JW5.fb9db0` |  |
+| (Nb,Ti)B2 |  | -72.7 kJ/mol-atom | 0 | DFT |  |  | [1] Nakama 2009 | Table 4, p. 7, row 48; `ORC-E2ZCTUHWWH.410e9d` |  |
 
 ## Sources
 
@@ -99,8 +99,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -110,22 +110,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

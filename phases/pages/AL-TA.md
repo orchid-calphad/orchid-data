@@ -42,7 +42,7 @@ _tdb: _tdb:AlTa-90Kat.tdb:AL2TA
 
 ### TDB models of AL2TA (1): PHASE and CONSTITUENT statements as written
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): AL2TA, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): AL2TA, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 47: PHASE AL2TA %  2 0.35 0.65 !
@@ -66,7 +66,7 @@ _tdb: _tdb:AlTa-10Wit.tdb:AL38TA48
 
 ### TDB models of AL38TA48 (1): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): AL38TA48, type code %, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): AL38TA48, type code %, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 58: PHASE AL38TA48 % 2 38 48 !
@@ -94,28 +94,28 @@ _tdb: _tdb:AlTa-10Wit.tdb:AL3TA_D022, tdb:AlTa-90Kat.tdb:AL3TA_D022, tdb:AlTa-96
 
 ### TDB models of AL3TA_D022 (4): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): AL3TA_D022, type code %, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): AL3TA_D022, type code %, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 48: PHASE AL3TA_D022 % 2 3 1 !
 49: CONST AL3TA_D022 : AL : AL TA% : !
 ~~~~
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): AL3TA_D022, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): AL3TA_D022, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 52: PHASE AL3TA_D022 %  2 0.25 0.75 !
 53: CONST AL3TA_D022 : TA : AL : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): AL3TA_D022, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): AL3TA_D022, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 67: PHASE AL3TA_D022 % 2 0.75 0.25 !
 68: CONST AL3TA_D022 : AL : TA : !
 ~~~~
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): AL3TA_D022, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): AL3TA_D022, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 46: PHASE AL3TA_D022 %  2 0.25 0.75 !
@@ -147,7 +147,7 @@ _tdb: _tdb:AlTa-96Du-LB.tdb:AL3TA2
 
 ### TDB models of AL3TA2 (1): PHASE and CONSTITUENT statements as written
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): AL3TA2, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): AL3TA2, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 47: PHASE AL3TA2 %  2 0.6 0.4 !
@@ -175,7 +175,7 @@ _tdb: _tdb:AlTa-98Sau.tdb:AL3TA2_H
 
 ### TDB models of AL3TA2_H (1): PHASE and CONSTITUENT statements as written
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): AL3TA2_H, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): AL3TA2_H, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 51: PHASE AL3TA2_H % 2 3 2 !
@@ -197,7 +197,7 @@ _tdb: _tdb:AlTa-98Sau.tdb:AL3TA2_L
 
 ### TDB models of AL3TA2_L (1): PHASE and CONSTITUENT statements as written
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): AL3TA2_L, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): AL3TA2_L, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 56: PHASE AL3TA2_L % 2 3 2 !
@@ -221,14 +221,14 @@ _tdb: _tdb:AlTa-10Wit.tdb:AL69TA39, tdb:AlTa-96Du-LB.tdb:AL69TA39
 
 ### TDB models of AL69TA39 (2): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): AL69TA39, type code %, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): AL69TA39, type code %, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 53: PHASE AL69TA39 % 2 69 39 !
 54: CONST AL69TA39 : AL% TA : AL TA% : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): AL69TA39, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): AL69TA39, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 52: PHASE AL69TA39 % 2 0.638889 0.361111 !
@@ -260,7 +260,7 @@ _tdb: _tdb:AlTa-96Du-LB.tdb:AL7TA5
 
 ### TDB models of AL7TA5 (1): PHASE and CONSTITUENT statements as written
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): AL7TA5, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): AL7TA5, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 57: PHASE AL7TA5 %  2 0.583333 0.416667 !
@@ -289,14 +289,14 @@ _tdb: _tdb:AlTa-90Kat.tdb:ALTA, tdb:AlTa-96Du-LB.tdb:ALTA
 
 ### TDB models of ALTA (2): PHASE and CONSTITUENT statements as written
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): ALTA, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): ALTA, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 57: PHASE ALTA %  2 0.51515 0.48485 !
 58: CONST ALTA : TA : AL : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): ALTA, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): ALTA, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 62: PHASE ALTA % 2 0.5 0.5 !
@@ -323,28 +323,28 @@ _tdb: _tdb:AlTa-10Wit.tdb:BCC_A2, tdb:AlTa-90Kat.tdb:BCC_A2, tdb:AlTa-96Du-LB.td
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): BCC_A2, type code %B, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): BCC_A2, type code %B, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : AL TA : VA : !
 ~~~~
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): BCC_A2, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): BCC_A2, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 37: PHASE BCC_A2 % 2 1 3 !
 38: CONST BCC_A2 : AL TA% : VA : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): BCC_A2, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): BCC_A2, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 37: PHASE BCC_A2 % 2 1 3 !
 38: CONST BCC_A2 : AL TA : VA : !
 ~~~~
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): BCC_A2, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): BCC_A2, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 36: PHASE BCC_A2 % 2 1 3 !
@@ -376,28 +376,28 @@ _tdb: _tdb:AlTa-10Wit.tdb:SIGMA_D8B, tdb:AlTa-90Kat.tdb:SIGMA_D8B, tdb:AlTa-96Du
 
 ### TDB models of SIGMA_D8B (4): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): SIGMA_D8B, type code %, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): SIGMA_D8B, type code %, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 63: PHASE SIGMA_D8B % 3 10 4 16 !
 64: CONST SIGMA_D8B : AL% TA : TA : AL TA : !
 ~~~~
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): SIGMA_D8B, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): SIGMA_D8B, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 62: PHASE SIGMA_D8B %  3 10 4 16 !
 63: CONST SIGMA_D8B : AL TA : TA : AL TA : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): SIGMA_D8B, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): SIGMA_D8B, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 72: PHASE SIGMA_D8B % 3 10 4 16 !
 73: CONST SIGMA_D8B : AL% TA : TA : AL TA : !
 ~~~~
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): SIGMA_D8B, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): SIGMA_D8B, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 61: PHASE SIGMA_D8B % 3 8 4 18 !
@@ -426,28 +426,28 @@ _tdb: _tdb:AlTa-10Wit.tdb:FCC_A1, tdb:AlTa-90Kat.tdb:FCC_A1, tdb:AlTa-96Du-LB.td
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): FCC_A1, type code %A, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): FCC_A1, type code %A, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : AL TA : VA : !
 ~~~~
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): FCC_A1, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): FCC_A1, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 32: PHASE FCC_A1 % 2 1 1 !
 33: CONST FCC_A1 : AL% TA : VA : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): FCC_A1, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): FCC_A1, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 32: PHASE FCC_A1 % 2 1 1 !
 33: CONST FCC_A1 : AL TA : VA : !
 ~~~~
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): FCC_A1, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): FCC_A1, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 31: PHASE FCC_A1 % 2 1 1 !
@@ -475,28 +475,28 @@ _tdb: _tdb:AlTa-10Wit.tdb:HCP_A3, tdb:AlTa-90Kat.tdb:HCP_A3, tdb:AlTa-96Du-LB.td
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): HCP_A3, type code %A, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): HCP_A3, type code %A, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : AL TA : VA : !
 ~~~~
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): HCP_A3, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): HCP_A3, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
 43: CONST HCP_A3 : AL TA : VA : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): HCP_A3, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): HCP_A3, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
 43: CONST HCP_A3 : AL TA : VA : !
 ~~~~
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): HCP_A3, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): HCP_A3, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 41: PHASE HCP_A3 % 2 1 0.5 !
@@ -525,28 +525,28 @@ _tdb: _tdb:AlTa-10Wit.tdb:LIQUID, tdb:AlTa-90Kat.tdb:LIQUID, tdb:AlTa-96Du-LB.td
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[AlTa-10Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-10Wit.tdb): LIQUID, type code %, sha256 `667ded9a7ea8878f…`
+[AlTa-10Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-10Wit.tdb): LIQUID, type code %, sha256 `667ded9a7ea8878f…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : AL TA : !
 ~~~~
 
-[AlTa-90Kat.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-90Kat.tdb): LIQUID, type code %, sha256 `a4157073c1d594d6…`
+[AlTa-90Kat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-90Kat.tdb): LIQUID, type code %, sha256 `a4157073c1d594d6…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : AL TA : !
 ~~~~
 
-[AlTa-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-96Du-LB.tdb): LIQUID, type code %, sha256 `db1782b402270c14…`
+[AlTa-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-96Du-LB.tdb): LIQUID, type code %, sha256 `db1782b402270c14…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : AL TA : !
 ~~~~
 
-[AlTa-98Sau.tdb](https://orchid-project.org/data/databases/sgte-binary/AlTa-98Sau.tdb): LIQUID, type code %, sha256 `790811d9dcc140fc…`
+[AlTa-98Sau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AlTa-98Sau.tdb): LIQUID, type code %, sha256 `790811d9dcc140fc…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -562,8 +562,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -573,22 +573,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

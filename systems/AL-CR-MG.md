@@ -33,8 +33,8 @@ Table: Enthalpies of formation, Al–Cr–Mg system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| T (Al18Mg3Cr2) |  | -246.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Cui 2017 | Table 3, p. 4, row 4; `ORC-PTJ4YGQP3K.29d759` |  |
-| T (Al18Mg3Cr2) |  | -238.5 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [1] Cui 2017 | Table 3, p. 4, row 3; `ORC-BO7Z7LUP7R.c042ff` |  |
+| T (Al18Mg3Cr2) |  | -246.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Cui 2017 | Table 3, p. 4, row 4; `ORC-PTJ4YGQP3K.8059d6` |  |
+| T (Al18Mg3Cr2) |  | -238.5 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [1] Cui 2017 | Table 3, p. 4, row 3; `ORC-BO7Z7LUP7R.a7ae47` |  |
 
 ## Other properties
 
@@ -67,9 +67,9 @@ Table: Crystal structure, Al–Cr–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| lattice unspecified axis; _printed: Lattice parameters_ | 14.5 Å | 298.15 | T (Al18Mg3Cr2); _alloy: Cr 0.086957, Mg 0.130435_ | model | [1] Cui 2017; _cites Kerimov 1987_ [doi](https://doi.org/10.1016/0022-5088%2887%2990240-2) | Table 3, p. 4, row 2; `ORC-KFJBR663DK.02ec86` |  |
-| lattice unspecified axis; _printed: Lattice parameters_ | 14.5 Å | 298.15 | T (Al18Mg3Cr2); _alloy: Cr 0.086957, Mg 0.130435_ | unspecified | [1] Cui 2017; _cites Ohnishi 2017_ | Table 3, p. 4, row 1; `ORC-LFKSQXQNN7.b2083e` |  |
-| lattice unspecified axis; _printed: Lattice parameters_ | 14.5 Å | 298.15 | T (Al18Mg3Cr2); _alloy: Cr 0.086957, Mg 0.130435_ | DFT | [1] Cui 2017 | Table 3, p. 4, row 3; `ORC-YMF32PK6ZS.ddc9b1` |  |
+| lattice unspecified axis; _printed: Lattice parameters_ | 14.5 Å | 298.15 | T (Al18Mg3Cr2); _alloy: Cr 0.086957, Mg 0.130435_ | model | [1] Cui 2017; _cites Kerimov 1987_ [doi](https://doi.org/10.1016/0022-5088%2887%2990240-2) | Table 3, p. 4, row 2; `ORC-KFJBR663DK.c2c66a` |  |
+| lattice unspecified axis; _printed: Lattice parameters_ | 14.5 Å | 298.15 | T (Al18Mg3Cr2); _alloy: Cr 0.086957, Mg 0.130435_ | unspecified | [1] Cui 2017; _cites Ohnishi 2017_ | Table 3, p. 4, row 1; `ORC-LFKSQXQNN7.055e38` |  |
+| lattice unspecified axis; _printed: Lattice parameters_ | 14.5 Å | 298.15 | T (Al18Mg3Cr2); _alloy: Cr 0.086957, Mg 0.130435_ | DFT | [1] Cui 2017 | Table 3, p. 4, row 3; `ORC-YMF32PK6ZS.f4ab20` |  |
 
 ## Sources
 
@@ -79,8 +79,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -90,22 +90,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

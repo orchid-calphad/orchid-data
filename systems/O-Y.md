@@ -1,10 +1,10 @@
 # O–Y system
 
-> O–Y system: 40 accepted literature values (phase transition 17, invariant reaction 10, heat capacity / entropy / enthalpy 7, crystal structure 3) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> O–Y system: 37 accepted literature values (phase transition 17, invariant reaction 10, heat capacity / entropy / enthalpy 4, crystal structure 3) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/O-Y.html · Markdown: https://data.orchid-project.org/systems/O-Y.md
 
-40 accepted literature values from 3 paper(s) (experimental 24, model 14, unspecified 2); 0 calculated phase diagram(s). 9 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+37 accepted literature values from 3 paper(s) (experimental 21, model 14, unspecified 2); 0 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/O-Y.json) · [CSV](https://data.orchid-project.org/systems/O-Y.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#O-Y) · [phases (10)](https://data.orchid-project.org/phases/pages/O-Y.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/O-Y.html) · [Markdown](https://data.orchid-project.org/systems/O-Y.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 24 |
+| experimental | 21 |
 | model | 14 |
 | unspecified | 2 |
 
@@ -23,7 +23,7 @@ Table: Accepted values by property group
 | invariant reaction | 10 |
 | phase transition | 17 |
 | formation | 1 |
-| heat capacity / entropy / enthalpy | 7 |
+| heat capacity / entropy / enthalpy | 4 |
 | crystal structure | 3 |
 | other property | 2 |
 
@@ -54,7 +54,7 @@ Table: Enthalpies of formation, O–Y system (1)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C-Y2O3 | [Y2O3](https://data.orchid-project.org/compounds/Y2O3.html) | -386.56 kJ/mol-atom | 298.15 | model | -383.134 (mp-aaaaadya) | -367.434 (oqmd-3427) | [2] ZINKEVICH 2007 | Table 6.1, p. 24, row 7; `ORC-ZSQUMYSJBZ.0f301d` |  |
+| C-Y2O3 | [Y2O3](https://data.orchid-project.org/compounds/Y2O3.html) | -386.56 kJ/mol-atom | 298.15 | model | -383.134 (mp-aaaaadya) | -367.434 (oqmd-3427) | [2] ZINKEVICH 2007 | Table 6.1, p. 24, row 7; `ORC-ZSQUMYSJBZ.4ed4d3` |  |
 
 ## Other properties
 
@@ -82,19 +82,16 @@ Table: Phase transition, O–Y system
 | Phase transition | 2623 K | 2623 | polymorphic: C ⟺ H; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Tresvyatkii 1971_ | Table 2.1, p. 6, row 3; `ORC-EOXIXWMGYI` |  |
 | Phase transition | 2663 K | 2663 | polymorphic: C ⟺ H; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Shevtchenko 1985_ | Table 2.1, p. 6, row 4; `ORC-SAKLIIWPQP` |  |
 
-### Heat capacity / entropy / enthalpy (7)
+### Heat capacity / entropy / enthalpy (4)
 
 Table: Heat capacity / entropy / enthalpy, O–Y system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔS_ | 4.08 J mol^-1 K^-1 |  | UNKNOWN; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 2; `ORC-MGNLR57VUY.e5876c` |  |
-| Entropy; _printed: ΔS_ | 4.08 J mol−1 K−1 |  | Y2O3; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 2; `ORC-MGNLR57VUY.200bc8` |  |
-| Entropy; _printed: °S_ | 98.96 unknown | 298.15 | C-Y2O3; _alloy: O 0.6, Y 0.4_ | model | [2] ZINKEVICH 2007 | Table 6.1, p. 24, row 7; `ORC-ZSQUMYSJBZ.1e0924` |  |
-| Entropy; _printed: ΔS_ | 18.5 J mol^-1 K^-1 | 2581 | UNKNOWN; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Navrotsky 2005_ | Table 5.1, p. 18, row 4; `ORC-CGSTJXPOW5.ba0a69` |  |
-| Entropy; _printed: ΔS_ | 18.5 J mol−1 K−1 | 2581 | Y2O3; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Navrotsky 2005_ | Table 5.1, p. 18, row 4; `ORC-CGSTJXPOW5.b64de2` |  |
-| Entropy; _printed: ΔS_ | 9.654 J mol^-1 K^-1 | 2600 | UNKNOWN; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Shpilrain 1976_ | Table 5.1, p. 18, row 3; `ORC-HRI6SIPIVS.b1ecf4` |  |
-| Entropy; _printed: ΔS_ | 9.654 J mol−1 K−1 | 2600 | Y2O3; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Shpilrain 1976_ | Table 5.1, p. 18, row 3; `ORC-HRI6SIPIVS.a5b718` |  |
+| Entropy; _printed: ΔS_ | 4.08 J mol−1 K−1 |  | Y2O3; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 2; `ORC-MGNLR57VUY.fb69c0` |  |
+| Entropy; _printed: °S_ | 98.96 unknown | 298.15 | C-Y2O3; _alloy: O 0.6, Y 0.4_ | model | [2] ZINKEVICH 2007 | Table 6.1, p. 24, row 7; `ORC-ZSQUMYSJBZ.f9337a` |  |
+| Entropy; _printed: ΔS_ | 18.5 J mol−1 K−1 | 2581 | Y2O3; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Navrotsky 2005_ | Table 5.1, p. 18, row 4; `ORC-CGSTJXPOW5.ec613e` |  |
+| Entropy; _printed: ΔS_ | 9.654 J mol−1 K−1 | 2600 | Y2O3; _alloy: O 0.6, Y 0.4_ | experimental | [2] ZINKEVICH 2007; _cites Shpilrain 1976_ | Table 5.1, p. 18, row 3; `ORC-HRI6SIPIVS.cd997a` |  |
 
 ### Crystal structure (3)
 
@@ -112,7 +109,7 @@ Table: Other property, O–Y system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Other; _printed: transition enthalpy_ | 19 kJ mol 21 | 2600 | a-Y2O3 | model | [3] Swamy 1998 | p. 3; `ORC-MEWYU5NTOW` | “This corresponds to a transition enthalpy of 19 kJ mol 21 at → b2600 K, the transition temperature taken here for a ← Y 2 O 3 .” |
+| Other; _printed: transition enthalpy_ | 19 kJ mol 21 | 2600 | a-Y2O3 | model | [3] Swamy 1998 | p. 3; `ORC-MEWYU5NTOW.21473f` | “This corresponds to a transition enthalpy of 19 kJ mol 21 at → b2600 K, the transition temperature taken here for a ← Y 2 O 3 .” |
 | Other; _printed: enthalpy_ | 68 kJ mol 21 | 2712 |  | model | [3] Swamy 1998 | p. 3; `ORC-PPZ4BO726P` | “For a melting temperature of 2712 K taken here for yttria, the Wu and Pelton entropy would translate to an enthalpy value of about 68 kJ mol 21 .” |
 
 ## Sources
@@ -125,9 +122,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -137,32 +134,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

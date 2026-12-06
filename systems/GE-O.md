@@ -64,7 +64,7 @@ Table: Enthalpies of formation, Ge–O system (14)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| GeO2 hexagonal |  | -574 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Katayama 1975_ | Table 4, p. 4, row 10; `ORC-K3J25RITDO.965b00` |  |
+| GeO2 hexagonal |  | -574 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Katayama 1975_ | Table 4, p. 4, row 10; `ORC-K3J25RITDO.cbfbfc` |  |
 | GeO2 hexagonal |  | -556.5 kJ/mol (basis unstated) ± 2 | 298.15 | model |  |  | [1] Dinsdale 2015; _cites Faktor 1965_ [doi](https://doi.org/10.1149/1.2423702) | Table 4, p. 4, row 8; `ORC-3JBOBH5KCF` |  |
 | GeO2 hexagonal |  | -556.1 kJ/mol (basis unstated) ± 2 | 298.15 | model |  |  | [1] Dinsdale 2015 | Table 4, p. 4, row 14; `ORC-TKE4BRTWCG` |  |
 | GeO2 hexagonal |  | -556 kJ/mol (basis unstated) ± 8 | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Jolly 1952_ [doi](https://doi.org/10.1021/ja01142a056) | Table 4, p. 4, row 3; `ORC-2DQC5PPW4J` |  |
@@ -73,11 +73,11 @@ Table: Enthalpies of formation, Ge–O system (14)
 | GeO2 hexagonal |  | -554.7 kJ/mol (basis unstated) ± 1 | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Gross 1966_ [doi](https://doi.org/10.1039/tf9666202388) | Table 4, p. 4, row 9; `ORC-23NHBNQJKD` |  |
 | GeO2 hexagonal |  | -554.7 kJ/mol (basis unstated) ± 1 | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Katayama 1975_ | Table 4, p. 4, row 11; `ORC-65NC2C3TQ2` |  |
 | GeO2 hexagonal |  | -554.7 kJ/mol (basis unstated) ± 1 | 298.15 | model |  |  | [1] Dinsdale 2015; _cites Gurvich 1990_ | Table 4, p. 4, row 12; `ORC-WQ2XBV4SWA` |  |
-| GeO2 hexagonal |  | -553.82 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dinsdale 2015; _cites Richet 1990_ [doi](https://doi.org/10.1007/bf00209228) | Table 4, p. 4, row 13; `ORC-TZURBNFNPE.a7e5a7` |  |
+| GeO2 hexagonal |  | -553.82 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Dinsdale 2015; _cites Richet 1990_ [doi](https://doi.org/10.1007/bf00209228) | Table 4, p. 4, row 13; `ORC-TZURBNFNPE.d47fa8` |  |
 | GeO2 hexagonal |  | -553 kJ/mol (basis unstated) ± 5 | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Bills 1964_ [doi](https://doi.org/10.1021/j100786a016) | Table 4, p. 4, row 7; `ORC-2P2GNLY7DI` |  |
-| GeO2 hexagonal |  | -540.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Mah 1962_ | Table 4, p. 4, row 6; `ORC-HLGTCQNHJY.6898fe` |  |
-| GeO2 hexagonal |  | -538 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Hahn 1940_ [doi](https://doi.org/10.1002/zaac.19402440203) | Table 4, p. 4, row 2; `ORC-AVC7326QWT.7158f1` |  |
-| GeO2 hexagonal |  | -536 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Becker 1932_ [doi](https://doi.org/10.1515/zpch-1932-16107) | Table 4, p. 4, row 1; `ORC-KPAQ7GA6CF.98dc8d` |  |
+| GeO2 hexagonal |  | -540.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Mah 1962_ | Table 4, p. 4, row 6; `ORC-HLGTCQNHJY.dafe4a` |  |
+| GeO2 hexagonal |  | -538 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Hahn 1940_ [doi](https://doi.org/10.1002/zaac.19402440203) | Table 4, p. 4, row 2; `ORC-AVC7326QWT.f53622` |  |
+| GeO2 hexagonal |  | -536 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Dinsdale 2015; _cites Becker 1932_ [doi](https://doi.org/10.1515/zpch-1932-16107) | Table 4, p. 4, row 1; `ORC-KPAQ7GA6CF.a0bed6` |  |
 
 ## Other properties
 
@@ -98,7 +98,7 @@ Table: Heat capacity / entropy / enthalpy, Ge–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S298.15 (3rd law)_ | 57.279 J/mol (basis unstated)/K | 298.15 | hexagonal GeO2; _alloy: O 0.666667_ | model | [1] Dinsdale 2015 | Table 5, p. 4, row 2; `ORC-NCC4T6UT7P` |  |
+| Entropy; _printed: S298.15 (3rd law)_ | 57.279 J/mol (basis unstated)/K | 298.15 | hexagonal GeO2; _alloy: O 0.666667_ | model | [1] Dinsdale 2015 | Table 5, p. 4, row 2; `ORC-NCC4T6UT7P.396d6f` |  |
 | Entropy; _printed: S298.15 (3rd law)_ | 55.27 J/mol (basis unstated)/K ± 0.4 | 298.15 | hexagonal GeO2; _alloy: O 0.666667_ | experimental | [1] Dinsdale 2015; _cites King 1958_ [doi](https://doi.org/10.1021/ja01541a005) | Table 5, p. 4, row 1; `ORC-PP3LTVC7GN` |  |
 | Entropy; _printed: S298.15_ | 40.58 unknown ± 2.9 | 298.15 | tetragonal GeO2; _alloy: O 0.666667_ | model | [1] Dinsdale 2015; _cites Gurvich 1990_ | Table 2, p. 3, row 5; `ORC-EA3WTSAHXD` |  |
 | Entropy; _printed: S298.15 (3rd law)_ | 32.4 unknown ± 1.6 | 298.15 | tetragonal GeO2; _alloy: O 0.666667_ | experimental | [1] Dinsdale 2015; _cites Counsell 1967_ | Table 2, p. 3, row 4; `ORC-MR3VZIJUMN` |  |
@@ -124,10 +124,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -137,42 +137,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

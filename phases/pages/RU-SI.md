@@ -38,28 +38,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:DIAMOND_A4, tdb:RuSi-01Liu.tdb:DIAMOND_A4, tdb:RuSi-
 
 ### TDB models of DIAMOND_A4 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): DIAMOND_A4, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): DIAMOND_A4, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
 44: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): DIAMOND_A4, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): DIAMOND_A4, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 46: PHASE DIAMOND_A4 % 1 1 !
 47: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): DIAMOND_A4, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): DIAMOND_A4, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 47: PHASE DIAMOND_A4 % 1 1 !
 48: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): DIAMOND_A4, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): DIAMOND_A4, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 49: PHASE DIAMOND_A4 % 1 1 !
@@ -91,28 +91,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:BCC_A2, tdb:RuSi-01Liu.tdb:BCC_A2, tdb:RuSi-09Lon.td
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): BCC_A2, type code %B, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): BCC_A2, type code %B, sha256 `52402724aa676957…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : RU SI : VA : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): BCC_A2, type code %B, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): BCC_A2, type code %B, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : RU SI : VA : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): BCC_A2, type code %B, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): BCC_A2, type code %B, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : RU SI : VA : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): BCC_A2, type code %B, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): BCC_A2, type code %B, sha256 `fac3db235d64c253…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
@@ -142,28 +142,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:FCC_A1, tdb:RuSi-01Liu.tdb:FCC_A1, tdb:RuSi-09Lon.td
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): FCC_A1, type code %A, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): FCC_A1, type code %A, sha256 `52402724aa676957…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : RU SI : VA : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): FCC_A1, type code %A, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): FCC_A1, type code %A, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : RU SI : VA : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): FCC_A1, type code %A, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): FCC_A1, type code %A, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : RU SI : VA : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): FCC_A1, type code %A, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): FCC_A1, type code %A, sha256 `fac3db235d64c253…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
@@ -194,28 +194,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:HCP_A3, tdb:RuSi-01Liu.tdb:HCP_A3, tdb:RuSi-09Lon.td
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): HCP_A3, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): HCP_A3, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 38: PHASE HCP_A3 % 2 1 0.5 !
 39: CONST HCP_A3 : RU% SI : VA : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): HCP_A3, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): HCP_A3, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 41: PHASE HCP_A3 % 2 1 0.5 !
 42: CONST HCP_A3 : RU% SI : VA : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): HCP_A3, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): HCP_A3, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
 43: CONST HCP_A3 : RU% SI : VA : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): HCP_A3, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): HCP_A3, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 44: PHASE HCP_A3 % 2 1 0.5 !
@@ -248,28 +248,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:LIQUID, tdb:RuSi-01Liu.tdb:LIQUID, tdb:RuSi-09Lon.td
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): LIQUID, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): LIQUID, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : RU SI : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): LIQUID, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): LIQUID, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : RU SI : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): LIQUID, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): LIQUID, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : RU SI : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): LIQUID, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): LIQUID, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
@@ -303,28 +303,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:RU2SI_C37, tdb:RuSi-01Liu.tdb:RU2SI_C37, tdb:RuSi-09
 
 ### TDB models of RU2SI_C37 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): RU2SI_C37, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): RU2SI_C37, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 48: PHASE RU2SI_C37 % 2 2 1 !
 49: CONST RU2SI_C37 : RU : SI : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): RU2SI_C37, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): RU2SI_C37, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 51: PHASE RU2SI_C37 % 2 2 1 !
 52: CONST RU2SI_C37 : RU : SI : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): RU2SI_C37, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): RU2SI_C37, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 52: PHASE RU2SI_C37 % 2 2 1 !
 53: CONST RU2SI_C37 : RU : SI : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): RU2SI_C37, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): RU2SI_C37, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 54: PHASE RU2SI_C37 % 2 2 1 !
@@ -366,28 +366,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:RU2SI3, tdb:RuSi-01Liu.tdb:RU2SI3, tdb:RuSi-09Lon.td
 
 ### TDB models of RU2SI3 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): RU2SI3, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): RU2SI3, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 65: PHASE RU2SI3 % 2 2 3 !
 66: CONST RU2SI3 : RU : SI : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): RU2SI3, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): RU2SI3, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 68: PHASE RU2SI3 % 2 2 3 !
 69: CONST RU2SI3 : RU : SI : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): RU2SI3, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): RU2SI3, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 69: PHASE RU2SI3 % 2 2 3 !
 70: CONST RU2SI3 : RU : SI : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): RU2SI3, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): RU2SI3, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 76: PHASE RU2SI3 % 2 2 3 !
@@ -433,28 +433,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:RU4SI3, tdb:RuSi-01Liu.tdb:RU4SI3, tdb:RuSi-09Lon.td
 
 ### TDB models of RU4SI3 (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): RU4SI3, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): RU4SI3, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 53: PHASE RU4SI3 % 2 4 3 !
 54: CONST RU4SI3 : RU : SI : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): RU4SI3, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): RU4SI3, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 56: PHASE RU4SI3 % 2 4 3 !
 57: CONST RU4SI3 : RU : SI : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): RU4SI3, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): RU4SI3, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 57: PHASE RU4SI3 % 2 4 3 !
 58: CONST RU4SI3 : RU : SI : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): RU4SI3, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): RU4SI3, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 64: PHASE RU4SI3 % 2 4 3 !
@@ -489,7 +489,7 @@ _tdb: _tdb:RuSi-95Che.tdb:RU5SI3
 
 ### TDB models of RU5SI3 (1): PHASE and CONSTITUENT statements as written
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): RU5SI3, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): RU5SI3, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 59: PHASE RU5SI3 % 2 5 3 !
@@ -520,28 +520,28 @@ _tdb: _tdb:RuSi-01Du-LB.tdb:RUSI, tdb:RuSi-01Liu.tdb:RUSI, tdb:RuSi-09Lon.tdb:RU
 
 ### TDB models of RUSI (4): PHASE and CONSTITUENT statements as written
 
-[RuSi-01Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Du-LB.tdb): RUSI, type code %, sha256 `52402724aa676957…`
+[RuSi-01Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Du-LB.tdb): RUSI, type code %, sha256 `52402724aa676957…`
 
 ~~~~text
 59: PHASE RUSI % 2 1 1 !
 60: CONST RUSI : RU : SI : !
 ~~~~
 
-[RuSi-01Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-01Liu.tdb): RUSI, type code %, sha256 `a229255af0c2e5ae…`
+[RuSi-01Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-01Liu.tdb): RUSI, type code %, sha256 `a229255af0c2e5ae…`
 
 ~~~~text
 62: PHASE RUSI % 2 1 1 !
 63: CONST RUSI : RU : SI : !
 ~~~~
 
-[RuSi-09Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-09Lon.tdb): RUSI, type code %, sha256 `6b726c2f0814471a…`
+[RuSi-09Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-09Lon.tdb): RUSI, type code %, sha256 `6b726c2f0814471a…`
 
 ~~~~text
 63: PHASE RUSI % 2 1 1 !
 64: CONST RUSI : RU : SI : !
 ~~~~
 
-[RuSi-95Che.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSi-95Che.tdb): RUSI, type code %, sha256 `fac3db235d64c253…`
+[RuSi-95Che.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSi-95Che.tdb): RUSI, type code %, sha256 `fac3db235d64c253…`
 
 ~~~~text
 70: PHASE RUSI % 2 1 1 !
@@ -573,8 +573,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -584,22 +584,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

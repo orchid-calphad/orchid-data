@@ -14,14 +14,14 @@ Table: Enthalpy of formation of AlFe3 reported in the literature (8)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -19.4 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites OQMD_ | Table 3, p. 3, row 5; `ORC-7QQKA7EOC5` |  |
-| -19.21 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 7; `ORC-SYS3MN5SZC` |  |
-| -19.11 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 6; `ORC-J4TDABFUUL` |  |
-| -18.87 kJ/mol (basis unstated) | Fe3Al D03 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 1; `ORC-NR7JYKBFG3.baa788` |  |
-| -18.73 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 4; `ORC-NQRQLJPSFJ` |  |
-| -14.9 kJ/mol (basis unstated) | Fe3Al A15 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 3; `ORC-IO4D7RD3W3.75b2df` |  |
-| -14.69 kJ/mol (basis unstated) | Fe3Al A2 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 2; `ORC-CJODILRPFH.e4aed4` |  |
-| 4.09 kJ/mol (basis unstated) | Fe3Al D03 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 4; `ORC-7SRB73HNCM.2d3f1c` |  |
+| -19.4 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites OQMD_ | Table 3, p. 3, row 5; `ORC-7QQKA7EOC5.24e85d` |  |
+| -19.21 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 7; `ORC-SYS3MN5SZC.9a692e` |  |
+| -19.11 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 6; `ORC-J4TDABFUUL.e61a27` |  |
+| -18.87 kJ/mol (basis unstated) | Fe3Al D03 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 1; `ORC-NR7JYKBFG3.4d0b5d` |  |
+| -18.73 kJ/mol (basis unstated) | Fe3Al |  | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [1] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 4; `ORC-NQRQLJPSFJ.e2e47c` |  |
+| -14.9 kJ/mol (basis unstated) | Fe3Al A15 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 3; `ORC-IO4D7RD3W3.80d21f` |  |
+| -14.69 kJ/mol (basis unstated) | Fe3Al A2 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 2; `ORC-CJODILRPFH.d50846` |  |
+| 4.09 kJ/mol (basis unstated) | Fe3Al D03 | 0 | DFT | DFT | [Al–Fe](https://data.orchid-project.org/systems/AL-FE.html) | [2] Berche 2018 | Table 1, p. 4, row 4; `ORC-7SRB73HNCM.03ec84` |  |
 
 ### Uncertainty budget
 
@@ -47,9 +47,9 @@ Table: Uncertainty budget of the literature values of AlFe3
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -59,33 +59,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

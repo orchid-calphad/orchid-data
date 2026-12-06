@@ -58,25 +58,25 @@ Table: Enthalpies of formation, Ge–Se system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ge3Se7 |  | -23.92 kJ/mol-atom | 0 | model |  |  | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 28; `ORC-YUAOJ6JUDU.402c1d` |  |
-| Ge3Se7 |  | -22.065 kJ/mol-atom | 298.15 | model |  |  | [1] Chen 2022 | Table II, p. 3, row 29; `ORC-V5WEVXENH6.bd6348` |  |
-| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -25.95 kJ/mol-atom | 298.15 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites ref. 48_ | Table II, p. 3, row 11; `ORC-42O4HANJMU.e92808` |  |
+| Ge3Se7 |  | -23.92 kJ/mol-atom | 0 | model |  |  | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 28; `ORC-YUAOJ6JUDU.ccef23` |  |
+| Ge3Se7 |  | -22.065 kJ/mol-atom | 298.15 | model |  |  | [1] Chen 2022 | Table II, p. 3, row 29; `ORC-V5WEVXENH6.a234af` |  |
+| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -25.95 kJ/mol-atom | 298.15 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites ref. 48_ | Table II, p. 3, row 11; `ORC-42O4HANJMU.0a54ed` |  |
 | αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -25.7 kJ/mol-atom ± 0.5 | 298.15 | experimental | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites ref. 47_ | Table II, p. 3, row 12; `ORC-JQHMKGWXCJ.aaac41` |  |
-| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -23.979 kJ/mol-atom | 298.15 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022 | Table II, p. 3, row 16; `ORC-Z5UVFFHRMB.083ab6` |  |
-| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -21.54 kJ/mol-atom | 0 | unspecified | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022 | Table II, p. 3, row 15; `ORC-AKBFU4UXZZ.4c8fa7` |  |
-| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -21.5 kJ/mol-atom | 0 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 13; `ORC-QC7UF7GRLP.32fc35` |  |
-| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -19.15 kJ/mol-atom | 0 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 14; `ORC-O3IMWO3O3P.44d200` |  |
+| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -23.979 kJ/mol-atom | 298.15 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022 | Table II, p. 3, row 16; `ORC-Z5UVFFHRMB.c4a7b9` |  |
+| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -21.54 kJ/mol-atom | 0 | unspecified | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022 | Table II, p. 3, row 15; `ORC-AKBFU4UXZZ.471ae0` |  |
+| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -21.5 kJ/mol-atom | 0 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 13; `ORC-QC7UF7GRLP.c9362f` |  |
+| αGeSe | [GeSe](https://data.orchid-project.org/compounds/GeSe.html) | -19.15 kJ/mol-atom | 0 | model | -43.583 (mp-aaaaabay) | -24.153 (oqmd-1694091) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 14; `ORC-O3IMWO3O3P.8be050` |  |
 | αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -38 kJ/mol-atom ± 5.7 | 298.15 | experimental | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 52_ | Table II, p. 3, row 21; `ORC-PXPFOAZ35U.576687` |  |
-| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -34.4 kJ/mol-atom | 298.15 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 48_ | Table II, p. 3, row 20; `ORC-T2US6YJT5E.2e4667` |  |
+| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -34.4 kJ/mol-atom | 298.15 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 48_ | Table II, p. 3, row 20; `ORC-T2US6YJT5E.e08cea` |  |
 | αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -34.3 kJ/mol-atom ± 0.6 | 298.15 | experimental | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 53_ | Table II, p. 3, row 19; `ORC-Q3HE3MVOKA.63033f` |  |
 | αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -30.3 kJ/mol-atom ± 2.8 | 298.15 | experimental | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 49_ | Table II, p. 3, row 22; `ORC-TPO2BAR2LI.dfe21d` |  |
 | αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -28.13 kJ/mol-atom ± 0.6 | 298.15 | experimental | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 54_ | Table II, p. 3, row 18; `ORC-6WBSLIA4HF.bcc9cd` |  |
-| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -25.8 kJ/mol-atom | 0 | unspecified | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022 | Table II, p. 3, row 26; `ORC-YXGI5R22BT.b8c0cc` |  |
-| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -24.9 kJ/mol-atom | 0 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 24; `ORC-ZNLBDQHISX.359afd` |  |
+| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -25.8 kJ/mol-atom | 0 | unspecified | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022 | Table II, p. 3, row 26; `ORC-YXGI5R22BT.707b4c` |  |
+| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -24.9 kJ/mol-atom | 0 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites Saal 2013_ | Table II, p. 3, row 24; `ORC-ZNLBDQHISX.b101a4` |  |
 | αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -24.7 kJ/mol-atom ± 9.1 | 298.15 | experimental | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 55_ | Table II, p. 3, row 17; `ORC-M6NSW2QH2K.eaaaa0` |  |
-| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -23.28 kJ/mol-atom | 0 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 25; `ORC-RPCKA4ZWRK.873b2f` |  |
-| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -22.957 kJ/mol-atom | 298.15 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022 | Table II, p. 3, row 27; `ORC-KHQHYOG3HB.de9183` |  |
-| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -15.07 kJ/mol-atom | 298.15 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 50_ | Table II, p. 3, row 23; `ORC-6J4CERAXQQ.6afc23` |  |
+| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -23.28 kJ/mol-atom | 0 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 36_ | Table II, p. 3, row 25; `ORC-RPCKA4ZWRK.b818b1` |  |
+| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -22.957 kJ/mol-atom | 298.15 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022 | Table II, p. 3, row 27; `ORC-KHQHYOG3HB.4ca338` |  |
+| αGeSe2 | [GeSe2](https://data.orchid-project.org/compounds/GeSe2.html) | -15.07 kJ/mol-atom | 298.15 | model | -55.896 (mp-aaabetth) | -25.539 (oqmd-1737214) | [1] Chen 2022; _cites ref. 50_ | Table II, p. 3, row 23; `ORC-6J4CERAXQQ.9c20f6` |  |
 
 ## Other properties
 
@@ -113,10 +113,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -126,42 +126,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

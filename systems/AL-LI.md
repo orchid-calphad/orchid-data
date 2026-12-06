@@ -164,53 +164,53 @@ Table: Enthalpies of formation, Al–Li system (47)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al2Li3 |  | -21.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 145; `ORC-WV7L2XRBME.03f062` |  |
-| Al2Li3 | [Al2Li3](https://data.orchid-project.org/compounds/Al2Li3.html) | -19.1 kJ/mol-atom | 298.15 | experimental | -17.867 (mp-aaaaaykw) | -18.525 (oqmd-10488) | [2] Long 2020; _cites Ga 2013_ | Table 4, p. 7, row 146; `ORC-EMYKU7Q3MI.71dbb1` |  |
-| Al2Li3 |  | -19 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 144; `ORC-WGEKYGWHWE.0c2bd4` |  |
-| Al2Li3 | [Al2Li3](https://data.orchid-project.org/compounds/Al2Li3.html) | -18.8 kJ/mol-atom |  | model | -17.867 (mp-aaaaaykw) | -18.525 (oqmd-10488) | [2] Long 2020 | Table 4, p. 7, row 143; `ORC-IKJSPHN5ZV.0e34f1` |  |
-| Al2Li3 | [Al2Li3](https://data.orchid-project.org/compounds/Al2Li3.html) | -18.8 kJ/mol-atom |  | model | -17.867 (mp-aaaaaykw) | -18.525 (oqmd-10488) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 147; `ORC-JDDH6NIMNW.560966` |  |
-| Al3Li(D03) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -5 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | 0.112 (oqmd-314565) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 162; `ORC-CAMTNXCQZ2.207856` |  |
-| Al3Li(D03) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -5 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | 0.112 (oqmd-314565) | [2] Long 2020 | Table 4, p. 7, row 159; `ORC-O5JSQF2ZNS.f6ccad` |  |
-| Al3Li(D03) |  | -3.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 161; `ORC-4ICN4HYMND.56650a` |  |
-| Al3Li(D03) |  | 1.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 160; `ORC-NCROKQZ52N.ea618c` |  |
-| Al3Li(L12) |  | -11.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 155; `ORC-YJ2JJHVBTF.f187cd` |  |
-| Al3Li(L12) |  | -10.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 156; `ORC-FCQXJFOIGF.58e44a` |  |
-| Al3Li(L12) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -8.1 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | -9.616 (oqmd-10489) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 158; `ORC-2ZGXQO6JL6.eba9bf` |  |
-| Al3Li(L12) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -8.1 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | -9.616 (oqmd-10489) | [2] Long 2020 | Table 4, p. 7, row 154; `ORC-ECT3WOEE5J.f50fda` |  |
-| Al3Li(L12) |  | -7.5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 157; `ORC-R5N5JMVBWF.399b02` |  |
-| Al4Li9 |  | -16.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 151; `ORC-DLZOZS4YTD.3deae1` |  |
-| Al4Li9 | [Al4Li9](https://data.orchid-project.org/compounds/Al4Li9.html) | -15.1 kJ/mol-atom |  | model | -13.974 (mp-aaabgivs) | -15.411 (oqmd-654950) | [2] Long 2020 | Table 4, p. 7, row 149; `ORC-BDWPCDCWCQ.422f71` |  |
-| Al4Li9 | [Al4Li9](https://data.orchid-project.org/compounds/Al4Li9.html) | -15.1 kJ/mol-atom | 298.15 | experimental | -13.974 (mp-aaabgivs) | -15.411 (oqmd-654950) | [2] Long 2020; _cites Ga 2013_ | Table 4, p. 7, row 152; `ORC-OZJIYXWG3C.b8074a` |  |
-| Al4Li9 |  | -14.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 150; `ORC-UJNWOK6PNN.9ec994` |  |
-| Al4Li9 | [Al4Li9](https://data.orchid-project.org/compounds/Al4Li9.html) | -14.9 kJ/mol-atom |  | model | -13.974 (mp-aaabgivs) | -15.411 (oqmd-654950) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 153; `ORC-XBOXNWGXLL.54004d` |  |
-| AlLi (B2) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -14 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -10.059 (oqmd-307710) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 137; `ORC-CU34JPNHL4.e41ca2` |  |
-| AlLi (B2) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -14 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -10.059 (oqmd-307710) | [2] Long 2020 | Table 4, p. 7, row 133; `ORC-PBOIMMCRW4.d579c1` |  |
-| AlLi (B2) |  | -13.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 136; `ORC-Y25LT7RFCH.e6e4f0` |  |
-| AlLi (B2) |  | -13.7 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 135; `ORC-BVIPM22DTA.f12f07` |  |
-| AlLi (B2) |  | 6.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Christensen 1985_ [doi](https://doi.org/10.1103/physrevb.32.207) | Table 4, p. 7, row 134; `ORC-5CCJXCXDVG.4cfeb2` |  |
-| AlLi (B32) |  | -23.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 129; `ORC-HBLKHWAMBH.c95cc7` |  |
-| AlLi (B32) |  | -21.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 128; `ORC-RTFTIK56P4.4ce17d` |  |
-| AlLi (B32) |  | -21.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Yao 1971_ [doi](https://doi.org/10.1149/1.2408242) | Table 4, p. 7, row 126; `ORC-EXFDUPW5V4.808d8e` |  |
-| AlLi (B32) |  | -20.7 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 130; `ORC-X22E4KDUDC.80ee67` |  |
-| AlLi (B32) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -20.7 kJ/mol-atom | 298.15 | experimental | -17.139 (mp-aaaaabpb) | -17.958 (oqmd-2012) | [2] Long 2020; _cites Ga 2013_ | Table 4, p. 7, row 131; `ORC-YQCPH2UMXQ.eaa1b2` |  |
-| AlLi (B32) |  | -20.3 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Christensen 1985_ [doi](https://doi.org/10.1103/physrevb.32.207) | Table 4, p. 7, row 127; `ORC-2VDV3OES3L.73426f` |  |
-| AlLi (B32) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -20 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -17.958 (oqmd-2012) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 132; `ORC-LTISH4VV3X.e898af` |  |
-| AlLi (B32) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -20 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -17.958 (oqmd-2012) | [2] Long 2020 | Table 4, p. 7, row 125; `ORC-TVPAVRDRI7.474546` |  |
-| AlLi(L10) |  | -13.7 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 139; `ORC-HAFPGASCAW.f7c8b7` |  |
-| AlLi(L10) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -13.1 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -8.258 (oqmd-339252) | [2] Long 2020 | Table 4, p. 7, row 138; `ORC-2UCYLD3PRV.f15774` |  |
-| AlLi(L10) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -13.1 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -8.258 (oqmd-339252) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 142; `ORC-PTXRD7ZUNW.3161eb` |  |
-| AlLi(L10) |  | -11.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 140; `ORC-SKUTHOCACS.5ea5a7` |  |
-| AlLi(L10) |  | -9.5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 141; `ORC-KPI2O4T3PW.726ee6` |  |
-| AlLi2 | [AlLi2](https://data.orchid-project.org/compounds/AlLi2.html) | -17.2 kJ/mol-atom |  | model | -15.719 (mp-aaacqxbl) | -16.17 (oqmd-1795039) | [2] Long 2020 | Table 4, p. 7, row 148; `ORC-L4IAMI7OLB.f7db48` |  |
-| AlLi3(D03) |  | -10.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 169; `ORC-NMYMDA337N.f4e697` |  |
-| AlLi3(D03) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -10.5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -8.815 (oqmd-309145) | [2] Long 2020 | Table 4, p. 7, row 168; `ORC-LDJLE4M2UK.c134d4` |  |
-| AlLi3(D03) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -10.5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -8.815 (oqmd-309145) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 171; `ORC-S4TDZMCDYP.b3800e` |  |
-| AlLi3(D03) |  | -10.2 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 170; `ORC-7MFUNDJ7HW.01b7f0` |  |
-| AlLi3(L12) |  | -6.5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 164; `ORC-N62ATWI4NE.1ff2fb` |  |
-| AlLi3(L12) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -4.548 (oqmd-349593) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 167; `ORC-CAMTE2JJTT.e5208b` |  |
-| AlLi3(L12) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -4.548 (oqmd-349593) | [2] Long 2020 | Table 4, p. 7, row 163; `ORC-FJ2HAIFXHU.b2ce18` |  |
-| AlLi3(L12) |  | -5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 165; `ORC-UC6DXOOHZW.23c988` |  |
-| AlLi3(L12) |  | -2.3 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 166; `ORC-73YU4NVCO3.6b4117` |  |
+| Al2Li3 |  | -21.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 145; `ORC-WV7L2XRBME.9975e6` |  |
+| Al2Li3 | [Al2Li3](https://data.orchid-project.org/compounds/Al2Li3.html) | -19.1 kJ/mol-atom | 298.15 | experimental | -17.867 (mp-aaaaaykw) | -18.525 (oqmd-10488) | [2] Long 2020; _cites Ga 2013_ | Table 4, p. 7, row 146; `ORC-EMYKU7Q3MI.062851` |  |
+| Al2Li3 |  | -19 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 144; `ORC-WGEKYGWHWE.cbf176` |  |
+| Al2Li3 | [Al2Li3](https://data.orchid-project.org/compounds/Al2Li3.html) | -18.8 kJ/mol-atom |  | model | -17.867 (mp-aaaaaykw) | -18.525 (oqmd-10488) | [2] Long 2020 | Table 4, p. 7, row 143; `ORC-IKJSPHN5ZV.471ec7` |  |
+| Al2Li3 | [Al2Li3](https://data.orchid-project.org/compounds/Al2Li3.html) | -18.8 kJ/mol-atom |  | model | -17.867 (mp-aaaaaykw) | -18.525 (oqmd-10488) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 147; `ORC-JDDH6NIMNW.6bda35` |  |
+| Al3Li(D03) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -5 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | 0.112 (oqmd-314565) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 162; `ORC-CAMTNXCQZ2.c05352` |  |
+| Al3Li(D03) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -5 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | 0.112 (oqmd-314565) | [2] Long 2020 | Table 4, p. 7, row 159; `ORC-O5JSQF2ZNS.9e33ef` |  |
+| Al3Li(D03) |  | -3.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 161; `ORC-4ICN4HYMND.56c796` |  |
+| Al3Li(D03) |  | 1.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 160; `ORC-NCROKQZ52N.79f4d5` |  |
+| Al3Li(L12) |  | -11.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 155; `ORC-YJ2JJHVBTF.f10a8a` |  |
+| Al3Li(L12) |  | -10.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 156; `ORC-FCQXJFOIGF.f04198` |  |
+| Al3Li(L12) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -8.1 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | -9.616 (oqmd-10489) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 158; `ORC-2ZGXQO6JL6.6e5df3` |  |
+| Al3Li(L12) | [Al3Li](https://data.orchid-project.org/compounds/Al3Li.html) | -8.1 kJ/mol-atom |  | model | -9.552 (mp-aaaaaqcw) | -9.616 (oqmd-10489) | [2] Long 2020 | Table 4, p. 7, row 154; `ORC-ECT3WOEE5J.13562f` |  |
+| Al3Li(L12) |  | -7.5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 157; `ORC-R5N5JMVBWF.5a0ff7` |  |
+| Al4Li9 |  | -16.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 151; `ORC-DLZOZS4YTD.5f12ba` |  |
+| Al4Li9 | [Al4Li9](https://data.orchid-project.org/compounds/Al4Li9.html) | -15.1 kJ/mol-atom |  | model | -13.974 (mp-aaabgivs) | -15.411 (oqmd-654950) | [2] Long 2020 | Table 4, p. 7, row 149; `ORC-BDWPCDCWCQ.ee59c5` |  |
+| Al4Li9 | [Al4Li9](https://data.orchid-project.org/compounds/Al4Li9.html) | -15.1 kJ/mol-atom | 298.15 | experimental | -13.974 (mp-aaabgivs) | -15.411 (oqmd-654950) | [2] Long 2020; _cites Ga 2013_ | Table 4, p. 7, row 152; `ORC-OZJIYXWG3C.a5627c` |  |
+| Al4Li9 |  | -14.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 150; `ORC-UJNWOK6PNN.85eedb` |  |
+| Al4Li9 | [Al4Li9](https://data.orchid-project.org/compounds/Al4Li9.html) | -14.9 kJ/mol-atom |  | model | -13.974 (mp-aaabgivs) | -15.411 (oqmd-654950) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 153; `ORC-XBOXNWGXLL.935b0f` |  |
+| AlLi (B2) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -14 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -10.059 (oqmd-307710) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 137; `ORC-CU34JPNHL4.b8f319` |  |
+| AlLi (B2) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -14 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -10.059 (oqmd-307710) | [2] Long 2020 | Table 4, p. 7, row 133; `ORC-PBOIMMCRW4.13f33a` |  |
+| AlLi (B2) |  | -13.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 136; `ORC-Y25LT7RFCH.737e20` |  |
+| AlLi (B2) |  | -13.7 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 135; `ORC-BVIPM22DTA.db05e4` |  |
+| AlLi (B2) |  | 6.1 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Christensen 1985_ [doi](https://doi.org/10.1103/physrevb.32.207) | Table 4, p. 7, row 134; `ORC-5CCJXCXDVG.508016` |  |
+| AlLi (B32) |  | -23.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 129; `ORC-HBLKHWAMBH.d1ba23` |  |
+| AlLi (B32) |  | -21.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 128; `ORC-RTFTIK56P4.b712ec` |  |
+| AlLi (B32) |  | -21.8 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Yao 1971_ [doi](https://doi.org/10.1149/1.2408242) | Table 4, p. 7, row 126; `ORC-EXFDUPW5V4.d0227d` |  |
+| AlLi (B32) |  | -20.7 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 130; `ORC-X22E4KDUDC.58a544` |  |
+| AlLi (B32) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -20.7 kJ/mol-atom | 298.15 | experimental | -17.139 (mp-aaaaabpb) | -17.958 (oqmd-2012) | [2] Long 2020; _cites Ga 2013_ | Table 4, p. 7, row 131; `ORC-YQCPH2UMXQ.8e7f8e` |  |
+| AlLi (B32) |  | -20.3 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Christensen 1985_ [doi](https://doi.org/10.1103/physrevb.32.207) | Table 4, p. 7, row 127; `ORC-2VDV3OES3L.ab6bfd` |  |
+| AlLi (B32) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -20 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -17.958 (oqmd-2012) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 132; `ORC-LTISH4VV3X.9a9fee` |  |
+| AlLi (B32) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -20 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -17.958 (oqmd-2012) | [2] Long 2020 | Table 4, p. 7, row 125; `ORC-TVPAVRDRI7.579841` |  |
+| AlLi(L10) |  | -13.7 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 139; `ORC-HAFPGASCAW.ca4a93` |  |
+| AlLi(L10) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -13.1 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -8.258 (oqmd-339252) | [2] Long 2020 | Table 4, p. 7, row 138; `ORC-2UCYLD3PRV.52172c` |  |
+| AlLi(L10) | [AlLi](https://data.orchid-project.org/compounds/AlLi.html) | -13.1 kJ/mol-atom |  | model | -17.139 (mp-aaaaabpb) | -8.258 (oqmd-339252) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 142; `ORC-PTXRD7ZUNW.ae700e` |  |
+| AlLi(L10) |  | -11.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 140; `ORC-SKUTHOCACS.16c570` |  |
+| AlLi(L10) |  | -9.5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 141; `ORC-KPI2O4T3PW.e64111` |  |
+| AlLi2 | [AlLi2](https://data.orchid-project.org/compounds/AlLi2.html) | -17.2 kJ/mol-atom |  | model | -15.719 (mp-aaacqxbl) | -16.17 (oqmd-1795039) | [2] Long 2020 | Table 4, p. 7, row 148; `ORC-L4IAMI7OLB.a63044` |  |
+| AlLi3(D03) |  | -10.9 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 169; `ORC-NMYMDA337N.b8bac3` |  |
+| AlLi3(D03) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -10.5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -8.815 (oqmd-309145) | [2] Long 2020 | Table 4, p. 7, row 168; `ORC-LDJLE4M2UK.2292e9` |  |
+| AlLi3(D03) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -10.5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -8.815 (oqmd-309145) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 171; `ORC-S4TDZMCDYP.1c7023` |  |
+| AlLi3(D03) |  | -10.2 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 170; `ORC-7MFUNDJ7HW.c04538` |  |
+| AlLi3(L12) |  | -6.5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Guo 1990_ [doi](https://doi.org/10.1103/physrevb.42.10912) | Table 4, p. 7, row 164; `ORC-N62ATWI4NE.944ed6` |  |
+| AlLi3(L12) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -4.548 (oqmd-349593) | [2] Long 2020; _cites Hallstedt 2007_ [doi](https://doi.org/10.3139/146.101553) | Table 4, p. 7, row 167; `ORC-CAMTE2JJTT.b2576a` |  |
+| AlLi3(L12) | [AlLi3](https://data.orchid-project.org/compounds/AlLi3.html) | -5 kJ/mol-atom |  | model | -7.688 (mp-aaacdnpk) | -4.548 (oqmd-349593) | [2] Long 2020 | Table 4, p. 7, row 163; `ORC-FJ2HAIFXHU.db9074` |  |
+| AlLi3(L12) |  | -5 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Arya 1994_ [doi](https://doi.org/10.1088/0953-8984/6/18/015) | Table 4, p. 7, row 165; `ORC-UC6DXOOHZW.625b96` |  |
+| AlLi3(L12) |  | -2.3 kJ/mol-atom |  | DFT |  |  | [2] Long 2020; _cites Sluiter 1996_ [doi](https://doi.org/10.1103/physrevb.53.6137) | Table 4, p. 7, row 166; `ORC-73YU4NVCO3.7510a7` |  |
 
 ## Other properties
 
@@ -257,10 +257,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -270,42 +270,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

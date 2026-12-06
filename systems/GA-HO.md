@@ -97,29 +97,29 @@ Table: Enthalpies of formation, Ga–Ho system (23)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -62.21 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020 | Table 1, p. 3, row 3; `ORC-Q7TVNFFWS7.013ed4` |  |
-| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -61.2 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020 | Table 1, p. 3, row 4; `ORC-3WQJ6YOBOV.8a5430` |  |
-| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -61.02 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 1; `ORC-NABD7JBWJG.c30331` |  |
-| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -56.45 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020 | Table 1, p. 3, row 2; `ORC-G2X6TZWPV3.594112` |  |
-| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -71.34 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 5; `ORC-546HQUMMC3.86410f` |  |
-| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -71 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020 | Table 1, p. 3, row 6; `ORC-3SUM5ZPBIZ.67d1cf` |  |
-| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -70 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020 | Table 1, p. 3, row 7; `ORC-SY5E5O2KBQ.de37cb` |  |
-| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -67.6 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020 | Table 1, p. 3, row 8; `ORC-HZOEXL73WS.90b546` |  |
-| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -72 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020 | Table 1, p. 3, row 10; `ORC-P3CDM2JKRO.68d6de` |  |
-| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -71 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020 | Table 1, p. 3, row 11; `ORC-MWINCMIK2B.093f41` |  |
-| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -69.04 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020 | Table 1, p. 3, row 12; `ORC-Z3LF4MV5BH.66ad1b` |  |
-| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -62.92 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 9; `ORC-X5J7YJZYSE.f4cc07` |  |
-| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -57.8 kJ/mol-atom | 681.575 | experimental | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020; _cites Colinet 1994_ [doi](https://doi.org/10.1016/s0168-1273%2805%2980063-7) | Table 1, p. 3, row 14; `ORC-Y5TEVW6D4C.f1203e` |  |
-| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020 | Table 1, p. 3, row 16; `ORC-EGVRANT5II.202074` |  |
-| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | experimental | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020; _cites Meschel 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900913-6) | Table 1, p. 3, row 15; `ORC-QHNKBTS4T7.9189eb` |  |
-| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020 | Table 1, p. 3, row 18; `ORC-RKQCKUZDV6.21b549` |  |
-| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020 | Table 1, p. 3, row 17; `ORC-WSVQZN3HU4.d5afe1` |  |
-| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -50 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 13; `ORC-BQUNGQX2EN.cb803e` |  |
-| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -35 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020 | Table 1, p. 3, row 21; `ORC-EN3EGWJZUG.74ef41` |  |
-| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -33.1 kJ/mol-atom | 681.575 | experimental | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020; _cites Colinet 1994_ [doi](https://doi.org/10.1016/s0168-1273%2805%2980063-7) | Table 1, p. 3, row 20; `ORC-2UHOWSMDDM.36e676` |  |
-| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -33.1 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020 | Table 1, p. 3, row 23; `ORC-3GNRLTY6ED.334ce8` |  |
-| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -33 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020 | Table 1, p. 3, row 22; `ORC-2V5BXCODMG.a026e9` |  |
-| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -28.95 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 19; `ORC-WSEREDH3XH.21a5db` |  |
+| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -62.21 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020 | Table 1, p. 3, row 3; `ORC-Q7TVNFFWS7.cefbe3` |  |
+| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -61.2 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020 | Table 1, p. 3, row 4; `ORC-3WQJ6YOBOV.c1a7a2` |  |
+| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -61.02 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 1; `ORC-NABD7JBWJG.faf8fd` |  |
+| Ho5Ga3 | [Ga3Ho5](https://data.orchid-project.org/compounds/Ga3Ho5.html) | -56.45 kJ/mol-atom | 298.15 | model | -47.396 (mp-aaacqcoc) | -47.889 (oqmd-2053345) | [1] Boukideur 2020 | Table 1, p. 3, row 2; `ORC-G2X6TZWPV3.4be160` |  |
+| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -71.34 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 5; `ORC-546HQUMMC3.88f027` |  |
+| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -71 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020 | Table 1, p. 3, row 6; `ORC-3SUM5ZPBIZ.0c3141` |  |
+| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -70 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020 | Table 1, p. 3, row 7; `ORC-SY5E5O2KBQ.c81d47` |  |
+| HoGa | [GaHo](https://data.orchid-project.org/compounds/GaHo.html) | -67.6 kJ/mol-atom | 298.15 | model | -60.627 (mp-aaacfyar) | -60.703 (oqmd-30286) | [1] Boukideur 2020 | Table 1, p. 3, row 8; `ORC-HZOEXL73WS.b34242` |  |
+| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -72 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020 | Table 1, p. 3, row 10; `ORC-P3CDM2JKRO.2dc917` |  |
+| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -71 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020 | Table 1, p. 3, row 11; `ORC-MWINCMIK2B.597864` |  |
+| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -69.04 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020 | Table 1, p. 3, row 12; `ORC-Z3LF4MV5BH.122bb3` |  |
+| HoGa2 | [Ga2Ho](https://data.orchid-project.org/compounds/Ga2Ho.html) | -62.92 kJ/mol-atom | 298.15 | model | -60.477 (mp-aaaaabwi) | -60.418 (oqmd-19196) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 9; `ORC-X5J7YJZYSE.030363` |  |
+| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -57.8 kJ/mol-atom | 681.575 | experimental | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020; _cites Colinet 1994_ [doi](https://doi.org/10.1016/s0168-1273%2805%2980063-7) | Table 1, p. 3, row 14; `ORC-Y5TEVW6D4C.f2d0bd` |  |
+| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020 | Table 1, p. 3, row 16; `ORC-EGVRANT5II.c15605` |  |
+| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | experimental | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020; _cites Meschel 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900913-6) | Table 1, p. 3, row 15; `ORC-QHNKBTS4T7.46af57` |  |
+| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020 | Table 1, p. 3, row 18; `ORC-RKQCKUZDV6.be51f4` |  |
+| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -56.8 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020 | Table 1, p. 3, row 17; `ORC-WSVQZN3HU4.2e1098` |  |
+| HoGa3 | [Ga3Ho](https://data.orchid-project.org/compounds/Ga3Ho.html) | -50 kJ/mol-atom | 298.15 | model | -51.381 (mp-aaaaadzk) | -50.392 (oqmd-27370) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 13; `ORC-BQUNGQX2EN.4d501f` |  |
+| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -35 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020 | Table 1, p. 3, row 21; `ORC-EN3EGWJZUG.6bc81d` |  |
+| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -33.1 kJ/mol-atom | 681.575 | experimental | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020; _cites Colinet 1994_ [doi](https://doi.org/10.1016/s0168-1273%2805%2980063-7) | Table 1, p. 3, row 20; `ORC-2UHOWSMDDM.a9b203` |  |
+| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -33.1 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020 | Table 1, p. 3, row 23; `ORC-3GNRLTY6ED.d3d5ba` |  |
+| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -33 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020 | Table 1, p. 3, row 22; `ORC-2V5BXCODMG.06fd71` |  |
+| HoGa6 | [Ga6Ho](https://data.orchid-project.org/compounds/Ga6Ho.html) | -28.95 kJ/mol-atom | 298.15 | model | -28.329 (mp-aaackuyq) | -29.467 (oqmd-1484087) | [1] Boukideur 2020; _cites De 2014_ | Table 1, p. 3, row 19; `ORC-WSEREDH3XH.7b465f` |  |
 
 ## Other properties
 
@@ -129,21 +129,21 @@ Table: Formation, Ga–Ho system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation | 9 J/mol-atom/K | 298.15 | Ho5Ga3; _alloy: Ho 0.625_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 4; `ORC-3WQJ6YOBOV.616ee9` |  |
-| Entropy of formation | 1.3493 J/mol-atom/K | 298.15 | Ho5Ga3; _alloy: Ho 0.625_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 2; `ORC-G2X6TZWPV3.a00705` |  |
-| Entropy of formation | 1.3238 J/mol-atom/K | 298.15 | Ho5Ga3; _alloy: Ho 0.625_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 3; `ORC-Q7TVNFFWS7.2a0d54` |  |
-| Entropy of formation | 4.7116 J/mol-atom/K | 298.15 | HoGa; _alloy: Ho 0.5_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 6; `ORC-3SUM5ZPBIZ.54ab5f` |  |
-| Entropy of formation | 7.33 J/mol-atom/K | 298.15 | HoGa; _alloy: Ho 0.5_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 8; `ORC-HZOEXL73WS.ba155e` |  |
-| Entropy of formation | 0.8896 J/mol-atom/K | 298.15 | HoGa; _alloy: Ho 0.5_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 7; `ORC-SY5E5O2KBQ.125d1d` |  |
-| Entropy of formation | 1.8299 J/mol-atom/K | 298.15 | HoGa2; _alloy: Ho 0.333333_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 11; `ORC-MWINCMIK2B.84d9c0` |  |
-| Entropy of formation | 3.5907 J/mol-atom/K | 298.15 | HoGa2; _alloy: Ho 0.333333_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 10; `ORC-P3CDM2JKRO.43baef` |  |
-| Entropy of formation | 3.801 J/mol-atom/K | 298.15 | HoGa2; _alloy: Ho 0.333333_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 12; `ORC-Z3LF4MV5BH.ce2749` |  |
-| Entropy of formation | 0.1403 J/mol-atom/K | 298.15 | HoGa3; _alloy: Ho 0.25_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 16; `ORC-EGVRANT5II.0454bb` |  |
-| Entropy of formation | 2.6898 J/mol-atom/K | 298.15 | HoGa3; _alloy: Ho 0.25_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 18; `ORC-RKQCKUZDV6.e38611` |  |
-| Entropy of formation | -0.0523 J/mol-atom/K | 298.15 | HoGa3; _alloy: Ho 0.25_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 17; `ORC-WSVQZN3HU4.2f8981` |  |
-| Entropy of formation | -2.6685 J/mol-atom/K | 298.15 | HoGa6; _alloy: Ho 0.142857_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 22; `ORC-2V5BXCODMG.b8583c` |  |
-| Entropy of formation | -1.2683 J/mol-atom/K | 298.15 | HoGa6; _alloy: Ho 0.142857_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 23; `ORC-3GNRLTY6ED.48b4f3` |  |
-| Entropy of formation | 0.8342 J/mol-atom/K | 298.15 | HoGa6; _alloy: Ho 0.142857_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 21; `ORC-EN3EGWJZUG.b93ff3` |  |
+| Entropy of formation | 9 J/mol-atom/K | 298.15 | Ho5Ga3; _alloy: Ho 0.625_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 4; `ORC-3WQJ6YOBOV.39ca2e` |  |
+| Entropy of formation | 1.3493 J/mol-atom/K | 298.15 | Ho5Ga3; _alloy: Ho 0.625_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 2; `ORC-G2X6TZWPV3.dde021` |  |
+| Entropy of formation | 1.3238 J/mol-atom/K | 298.15 | Ho5Ga3; _alloy: Ho 0.625_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 3; `ORC-Q7TVNFFWS7.23270d` |  |
+| Entropy of formation | 4.7116 J/mol-atom/K | 298.15 | HoGa; _alloy: Ho 0.5_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 6; `ORC-3SUM5ZPBIZ.86af4f` |  |
+| Entropy of formation | 7.33 J/mol-atom/K | 298.15 | HoGa; _alloy: Ho 0.5_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 8; `ORC-HZOEXL73WS.06f882` |  |
+| Entropy of formation | 0.8896 J/mol-atom/K | 298.15 | HoGa; _alloy: Ho 0.5_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 7; `ORC-SY5E5O2KBQ.b4a8cf` |  |
+| Entropy of formation | 1.8299 J/mol-atom/K | 298.15 | HoGa2; _alloy: Ho 0.333333_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 11; `ORC-MWINCMIK2B.b2124e` |  |
+| Entropy of formation | 3.5907 J/mol-atom/K | 298.15 | HoGa2; _alloy: Ho 0.333333_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 10; `ORC-P3CDM2JKRO.0d3514` |  |
+| Entropy of formation | 3.801 J/mol-atom/K | 298.15 | HoGa2; _alloy: Ho 0.333333_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 12; `ORC-Z3LF4MV5BH.684635` |  |
+| Entropy of formation | 0.1403 J/mol-atom/K | 298.15 | HoGa3; _alloy: Ho 0.25_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 16; `ORC-EGVRANT5II.9f6927` |  |
+| Entropy of formation | 2.6898 J/mol-atom/K | 298.15 | HoGa3; _alloy: Ho 0.25_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 18; `ORC-RKQCKUZDV6.8f4468` |  |
+| Entropy of formation | -0.0523 J/mol-atom/K | 298.15 | HoGa3; _alloy: Ho 0.25_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 17; `ORC-WSVQZN3HU4.b8ad87` |  |
+| Entropy of formation | -2.6685 J/mol-atom/K | 298.15 | HoGa6; _alloy: Ho 0.142857_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 22; `ORC-2V5BXCODMG.5e4038` |  |
+| Entropy of formation | -1.2683 J/mol-atom/K | 298.15 | HoGa6; _alloy: Ho 0.142857_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 23; `ORC-3GNRLTY6ED.7bd56c` |  |
+| Entropy of formation | 0.8342 J/mol-atom/K | 298.15 | HoGa6; _alloy: Ho 0.142857_ | model | [1] Boukideur 2020 | Table 1, p. 3, row 21; `ORC-EN3EGWJZUG.f4b812` |  |
 
 ## Sources
 
@@ -153,10 +153,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -166,42 +166,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

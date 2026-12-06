@@ -1,8 +1,8 @@
 {
  "record": "assessed-phase-assemblages",
  "title": "ORCHID-Assemblages: assessed phase assemblages of binary systems",
- "version": "2026.10",
- "bundle": "orchid-assessed-phase-assemblages-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-assessed-phase-assemblages-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -17,12 +17,12 @@
  ],
  "exclude": [],
  "n_files": 2162,
- "total_bytes": 54865213,
+ "total_bytes": 54867035,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -56,8 +56,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "assessed-phase-assemblages/CITATION.cff",
@@ -10826,8 +10826,8 @@
   },
   {
    "path": "zenodo/assessed-phase-assemblages.metadata.json",
-   "bytes": 9674,
-   "sha256": "33e038ddcb9a349fda6c66b0d57bcff05d5a9fcf421039b847a4701934446f53"
+   "bytes": 10541,
+   "sha256": "3302001b519a514d494b8ba3bb7a8d1d32d991e48bd72cb3e0c92d00e88a7154"
   }
  ]
 }

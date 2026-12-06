@@ -46,49 +46,49 @@ _tdb: _tdb:TiB-04Ma.tdb:BETA_RHOMBO_B, tdb:TiB-08Wit.tdb:BETA_RHOMBO_B, tdb:TiB-
 
 ### TDB models of BETA_RHOMBO_B (7): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): BETA_RHOMBO_B, type code %, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): BETA_RHOMBO_B, type code %, sha256 `1bea624752196864…`
 
 ~~~~text
 46: PHASE BETA_RHOMBO_B % 1 1 !
 47: CONST BETA_RHOMBO_B : B : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): BETA_RHOMBO_B, type code %, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): BETA_RHOMBO_B, type code %, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 44: PHASE BETA_RHOMBO_B % 1 1 !
 45: CONST BETA_RHOMBO_B : B% TI : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): BETA_RHOMBO_B, type code %, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): BETA_RHOMBO_B, type code %, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 45: PHASE BETA_RHOMBO_B % 1 1 !
 46: CONST BETA_RHOMBO_B : B : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): BETA_RHOMBO_B, type code %, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): BETA_RHOMBO_B, type code %, sha256 `4e632683d15fe800…`
 
 ~~~~text
 46: PHASE BETA_RHOMBO_B % 1 1 !
 47: CONST BETA_RHOMBO_B : B : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): BETA_RHOMBO_B, type code %, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): BETA_RHOMBO_B, type code %, sha256 `f17559a1695b8573…`
 
 ~~~~text
 44: PHASE BETA_RHOMBO_B % 1 1 !
 45: CONST BETA_RHOMBO_B : B% TI : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): BETA_RHOMBO_B, type code %, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): BETA_RHOMBO_B, type code %, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 44: PHASE BETA_RHOMBO_B % 1 1 !
 45: CONST BETA_RHOMBO_B : B% TI : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): BETA_RHOMBO_B, type code %, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): BETA_RHOMBO_B, type code %, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 42: PHASE BETA_RHOMBO_B % 2 93 12 !
@@ -128,14 +128,14 @@ _tdb: _tdb:TiB-11Cac.tdb:MB_B27, tdb:TiB-94Bat-LB.tdb:MB_B27
 
 ### TDB models of MB_B27 (2): PHASE and CONSTITUENT statements as written
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): MB_B27, type code %, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): MB_B27, type code %, sha256 `4e632683d15fe800…`
 
 ~~~~text
 51: PHASE MB_B27 % 2 1 1 !
 52: CONST MB_B27 : TI : B : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): MB_B27, type code %, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): MB_B27, type code %, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 47: PHASE MB_B27 % 2 1 1 !
@@ -162,49 +162,49 @@ _tdb: _tdb:TiB-04Ma.tdb:BCC_A2, tdb:TiB-08Wit.tdb:BCC_A2, tdb:TiB-09Nak.tdb:BCC_
 
 ### TDB models of BCC_A2 (7): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): BCC_A2, type code %B, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): BCC_A2, type code %B, sha256 `1bea624752196864…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : TI% : B VA% : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): BCC_A2, type code %B, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): BCC_A2, type code %B, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : TI% : B VA% : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): BCC_A2, type code %B, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): BCC_A2, type code %B, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : B TI% : VA : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): BCC_A2, type code %B, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): BCC_A2, type code %B, sha256 `4e632683d15fe800…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : TI% : B VA% : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): BCC_A2, type code %B, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): BCC_A2, type code %B, sha256 `f17559a1695b8573…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : TI% : B VA% : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): BCC_A2, type code %B, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): BCC_A2, type code %B, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : TI% : B VA% : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): BCC_A2, type code %B, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): BCC_A2, type code %B, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 32: PHASE BCC_A2 %B 2 1 3 !
@@ -248,7 +248,7 @@ _tdb: _tdb:TiB-94Bat-LB.tdb:MB2_C32
 
 ### TDB models of MB2_C32 (1): PHASE and CONSTITUENT statements as written
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): MB2_C32, type code %, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): MB2_C32, type code %, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 57: PHASE MB2_C32 % 2 1 2 !
@@ -269,49 +269,49 @@ _tdb: _tdb:TiB-04Ma.tdb:FCC_A1, tdb:TiB-08Wit.tdb:FCC_A1, tdb:TiB-09Nak.tdb:FCC_
 
 ### TDB models of FCC_A1 (7): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): FCC_A1, type code %A, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): FCC_A1, type code %A, sha256 `1bea624752196864…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : TI : B VA% : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): FCC_A1, type code %A, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): FCC_A1, type code %A, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : TI : B VA% : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): FCC_A1, type code %A, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): FCC_A1, type code %A, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : B TI : VA : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): FCC_A1, type code %A, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): FCC_A1, type code %A, sha256 `4e632683d15fe800…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : TI : B VA% : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): FCC_A1, type code %A, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): FCC_A1, type code %A, sha256 `f17559a1695b8573…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : TI : B VA% : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): FCC_A1, type code %A, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): FCC_A1, type code %A, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : TI : B VA% : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): FCC_A1, type code %A, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): FCC_A1, type code %A, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 27: PHASE FCC_A1 %A 2 1 1 !
@@ -348,49 +348,49 @@ _tdb: _tdb:TiB-04Ma.tdb:HCP_A3, tdb:TiB-08Wit.tdb:HCP_A3, tdb:TiB-09Nak.tdb:HCP_
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): HCP_A3, type code %A, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): HCP_A3, type code %A, sha256 `1bea624752196864…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : TI% : B VA% : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): HCP_A3, type code %A, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): HCP_A3, type code %A, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : TI% : B VA% : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): HCP_A3, type code %A, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): HCP_A3, type code %A, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : B TI% : VA : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): HCP_A3, type code %A, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): HCP_A3, type code %A, sha256 `4e632683d15fe800…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : TI% : B VA% : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): HCP_A3, type code %A, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): HCP_A3, type code %A, sha256 `f17559a1695b8573…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : TI% : B VA% : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): HCP_A3, type code %A, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): HCP_A3, type code %A, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : TI% : B VA% : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): HCP_A3, type code %A, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): HCP_A3, type code %A, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 37: PHASE HCP_A3 %A 2 1 0.5 !
@@ -427,49 +427,49 @@ _tdb: _tdb:TiB-04Ma.tdb:LIQUID, tdb:TiB-08Wit.tdb:LIQUID, tdb:TiB-09Nak.tdb:LIQU
 
 ### TDB models of LIQUID (7): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): LIQUID, type code %, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): LIQUID, type code %, sha256 `1bea624752196864…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : B TI : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): LIQUID, type code %, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): LIQUID, type code %, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : B TI : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): LIQUID, type code %, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): LIQUID, type code %, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : B TI : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): LIQUID, type code %, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): LIQUID, type code %, sha256 `4e632683d15fe800…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : B TI : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): LIQUID, type code %, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): LIQUID, type code %, sha256 `f17559a1695b8573…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : B TI : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): LIQUID, type code %, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): LIQUID, type code %, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : B TI : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): LIQUID, type code %, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): LIQUID, type code %, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 22: PHASE LIQUID:L % 1 1 !
@@ -518,49 +518,49 @@ _tdb: _tdb:TiB-04Ma.tdb:TI3B4_D7B, tdb:TiB-08Wit.tdb:TI3B4_D7B, tdb:TiB-09Nak.td
 
 ### TDB models of TI3B4_D7B (7): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): TI3B4_D7B, type code %, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): TI3B4_D7B, type code %, sha256 `1bea624752196864…`
 
 ~~~~text
 56: PHASE TI3B4_D7B % 2 3 4 !
 57: CONST TI3B4_D7B : TI : B : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): TI3B4_D7B, type code %, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): TI3B4_D7B, type code %, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 54: PHASE TI3B4_D7B % 2 3 4 !
 55: CONST TI3B4_D7B : TI : B : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): TI3B4_D7B, type code %, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): TI3B4_D7B, type code %, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 55: PHASE TI3B4_D7B % 2 3 4 !
 56: CONST TI3B4_D7B : TI : B : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): TI3B4_D7B, type code %, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): TI3B4_D7B, type code %, sha256 `4e632683d15fe800…`
 
 ~~~~text
 56: PHASE TI3B4_D7B % 2 3 4 !
 57: CONST TI3B4_D7B : TI : B : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): TI3B4_D7B, type code %, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): TI3B4_D7B, type code %, sha256 `f17559a1695b8573…`
 
 ~~~~text
 54: PHASE TI3B4_D7B % 2 3 4 !
 55: CONST TI3B4_D7B : TI : B : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): TI3B4_D7B, type code %, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): TI3B4_D7B, type code %, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 54: PHASE TI3B4_D7B % 2 3 4 !
 55: CONST TI3B4_D7B : TI : B : !
 ~~~~
 
-[TiB-94Bat-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-94Bat-LB.tdb): TI3B4_D7B, type code %, sha256 `0fb6180a65bd872e…`
+[TiB-94Bat-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-94Bat-LB.tdb): TI3B4_D7B, type code %, sha256 `0fb6180a65bd872e…`
 
 ~~~~text
 52: PHASE TI3B4_D7B % 2 3 4 !
@@ -601,35 +601,35 @@ _tdb: _tdb:TiB-04Ma.tdb:TIB_B27, tdb:TiB-08Wit.tdb:TIB_B27, tdb:TiB-09Nak.tdb:TI
 
 ### TDB models of TIB_B27 (5): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): TIB_B27, type code %, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): TIB_B27, type code %, sha256 `1bea624752196864…`
 
 ~~~~text
 51: PHASE TIB_B27 % 2 1 1 !
 52: CONST TIB_B27 : TI : B% TI : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): TIB_B27, type code %, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): TIB_B27, type code %, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 49: PHASE TIB_B27 % 2 1 1 !
 50: CONST TIB_B27 : TI : B% TI : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): TIB_B27, type code %, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): TIB_B27, type code %, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 50: PHASE TIB_B27 % 2 1 1 !
 51: CONST TIB_B27 : TI : B : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): TIB_B27, type code %, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): TIB_B27, type code %, sha256 `f17559a1695b8573…`
 
 ~~~~text
 49: PHASE TIB_B27 % 2 1 1 !
 50: CONST TIB_B27 : TI : B% TI : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): TIB_B27, type code %, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): TIB_B27, type code %, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 49: PHASE TIB_B27 % 2 1 1 !
@@ -672,42 +672,42 @@ _tdb: _tdb:TiB-04Ma.tdb:TIB2_C32, tdb:TiB-08Wit.tdb:TIB2_C32, tdb:TiB-09Nak.tdb:
 
 ### TDB models of TIB2_C32 (6): PHASE and CONSTITUENT statements as written
 
-[TiB-04Ma.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-04Ma.tdb): TIB2_C32, type code %, sha256 `1bea624752196864…`
+[TiB-04Ma.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-04Ma.tdb): TIB2_C32, type code %, sha256 `1bea624752196864…`
 
 ~~~~text
 61: PHASE TIB2_C32 % 2 1 2 !
 62: CONST TIB2_C32 : B TI% : B% TI : !
 ~~~~
 
-[TiB-08Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-08Wit.tdb): TIB2_C32, type code %, sha256 `1d8367fa30ef15c2…`
+[TiB-08Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-08Wit.tdb): TIB2_C32, type code %, sha256 `1d8367fa30ef15c2…`
 
 ~~~~text
 59: PHASE TIB2_C32 % 2 1 2 !
 60: CONST TIB2_C32 : B TI% : B% TI : !
 ~~~~
 
-[TiB-09Nak.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-09Nak.tdb): TIB2_C32, type code %, sha256 `1b4af84d09dba0c7…`
+[TiB-09Nak.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-09Nak.tdb): TIB2_C32, type code %, sha256 `1b4af84d09dba0c7…`
 
 ~~~~text
 60: PHASE TIB2_C32 % 2 1 2 !
 61: CONST TIB2_C32 : TI% VA : B% VA : !
 ~~~~
 
-[TiB-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-11Cac.tdb): TIB2_C32, type code %, sha256 `4e632683d15fe800…`
+[TiB-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-11Cac.tdb): TIB2_C32, type code %, sha256 `4e632683d15fe800…`
 
 ~~~~text
 61: PHASE TIB2_C32 % 2 1 2 !
 62: CONST TIB2_C32 : TI VA : B : !
 ~~~~
 
-[TiB-16Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-16Wit.tdb): TIB2_C32, type code %, sha256 `f17559a1695b8573…`
+[TiB-16Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-16Wit.tdb): TIB2_C32, type code %, sha256 `f17559a1695b8573…`
 
 ~~~~text
 59: PHASE TIB2_C32 % 2 1 2 !
 60: CONST TIB2_C32 : B TI% : B% TI : !
 ~~~~
 
-[TiB-19Wit.tdb](https://orchid-project.org/data/databases/sgte-binary/TiB-19Wit.tdb): TIB2_C32, type code %, sha256 `13ea870c397a4aba…`
+[TiB-19Wit.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiB-19Wit.tdb): TIB2_C32, type code %, sha256 `13ea870c397a4aba…`
 
 ~~~~text
 59: PHASE TIB2_C32 % 2 1 2 !
@@ -739,8 +739,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -750,22 +750,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

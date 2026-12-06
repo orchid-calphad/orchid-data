@@ -57,18 +57,18 @@ Table: Enthalpies of formation, C–Hf system (13)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| HfC |  | -262.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Coffman 1963_ | Table 3, p. 3, row 1; `ORC-HKOEZXIF3S` |  |
+| HfC |  | -262.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Coffman 1963_ | Table 3, p. 3, row 1; `ORC-HKOEZXIF3S.1bc6db` |  |
 | HfC |  | -210.5 kJ/mol (basis unstated) ± 20.9 | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Fesenko 1966_ | Table 3, p. 3, row 5; `ORC-RMCGK62JBP` |  |
-| HfC |  | -209.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Bittermann 1997 | Table 3, p. 3, row 9; `ORC-NMJERRALKA` |  |
-| HfC |  | -209.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites ref. 77Kor_ | p. 7; `ORC-RSG35SBR5A` | “Thus, the value Ae/-/(HfC, 298 K) = -209.4 kJ/mol from \[77Kor\] was selected in the present assessment, which was also confirmed by the calculation of the phase relations in the ternary Hf-B-C system \[97Bit\].” |
-| HfC0.6 |  | -140.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites ref. 77Kor_ | Table 3, p. 3, row 6; `ORC-4EMGIZRDJ4.2e7a9d` |  |
-| HfC0.621 |  | -133.1 kJ/mol (basis unstated) | 1780 | experimental |  |  | [1] Bittermann 1997; _cites ref. 89Ber_ | Table 3, p. 3, row 8; `ORC-65DNMZFNBQ.68fa12` |  |
+| HfC |  | -209.4 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Bittermann 1997 | Table 3, p. 3, row 9; `ORC-NMJERRALKA.db811d` |  |
+| HfC |  | -209.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites ref. 77Kor_ | p. 7; `ORC-RSG35SBR5A.0245dd` | “Thus, the value Ae/-/(HfC, 298 K) = -209.4 kJ/mol from \[77Kor\] was selected in the present assessment, which was also confirmed by the calculation of the phase relations in the ternary Hf-B-C system \[97Bit\].” |
+| HfC0.6 |  | -140.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites ref. 77Kor_ | Table 3, p. 3, row 6; `ORC-4EMGIZRDJ4.2a9dde` |  |
+| HfC0.621 |  | -133.1 kJ/mol (basis unstated) | 1780 | experimental |  |  | [1] Bittermann 1997; _cites ref. 89Ber_ | Table 3, p. 3, row 8; `ORC-65DNMZFNBQ.0feddc` |  |
 | HfC0.67 |  | -220.9 kJ/mol (basis unstated) ± 1.7 | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Zehlankin 1964_ | Table 3, p. 3, row 4; `ORC-ETLPIOEYDC.fd6ac4` |  |
 | HfC0.93 |  | -197.5 kJ/mol (basis unstated) ± 3.8 | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Maslov 1978_ | Table 3, p. 3, row 7; `ORC-HC6LULJ2MB` |  |
 | HfC0.958 |  | -218.4 kJ/mol (basis unstated) ± 1.7 | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Mah 1964_ | Table 3, p. 3, row 2; `ORC-KVEAKBY2VS` |  |
 | HfC0.97 |  | -238.1 kJ/mol (basis unstated) ± 29.3 | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites McClaine 1964_ | Table 3, p. 3, row 3; `ORC-GS5GPR5EZY` |  |
 | HfC0.980 |  | -209.7 kJ/mol (basis unstated) ± 13.5 | 1780 | experimental |  |  | [1] Bittermann 1997; _cites ref. 89Ber_ | Table 3, p. 3, row 8; `ORC-65DNMZFNBQ.711faf` |  |
-| HfC1.0 |  | -209.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites ref. 77Kor_ | Table 3, p. 3, row 6; `ORC-4EMGIZRDJ4.f2aab5` |  |
+| HfC1.0 |  | -209.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites ref. 77Kor_ | Table 3, p. 3, row 6; `ORC-4EMGIZRDJ4.eead21` |  |
 | HfC1.00 |  | -231.1 kJ/mol (basis unstated) ± 2.1 | 298.15 | experimental |  |  | [1] Bittermann 1997; _cites Zehlankin 1964_ | Table 3, p. 3, row 4; `ORC-ETLPIOEYDC.f02cd6` |  |
 
 ## Other properties
@@ -79,13 +79,13 @@ Table: Heat capacity / entropy / enthalpy, C–Hf system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Derived S298_ | 39.64 unknown | 298.15 | HfC; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 4a, p. 5, row 5; `ORC-T25OPZJFXR.6ce7d3` |  |
+| Entropy; _printed: Derived S298_ | 39.64 unknown | 298.15 | HfC; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 4a, p. 5, row 5; `ORC-T25OPZJFXR.c27b65` |  |
 | Entropy; _printed: Derived S298_ | 39.5 unknown ± 0.42 | 298.15 | HfC0.96; _alloy: Hf 0.510204_ | experimental | [1] Bittermann 1997; _cites McClaine 1964_ | Table 4a, p. 5, row 1; `ORC-LSVLPYWRDO.d43bad` |  |
-| Entropy; _printed: Derived S298_ | 39.36 unknown | 298.15 | HfC0.968; _alloy: Hf 0.50813_ | experimental | [1] Bittermann 1997; _cites E 1977_ | Table 4a, p. 5, row 4; `ORC-KYB2SMOI66.c9a02c` |  |
-| Heat capacity; _printed: Cp (298)_ | 37.56 J/mol (basis unstated)/K | 298.15 | HfC; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 4a, p. 5, row 5; `ORC-T25OPZJFXR.294538` |  |
-| Heat capacity; _printed: Cp (298)_ | 37.49 J/mol (basis unstated)/K | 298.15 | HfC0.96; _alloy: Hf 0.510204_ | experimental | [1] Bittermann 1997; _cites McClaine 1964_ | Table 4a, p. 5, row 1; `ORC-LSVLPYWRDO.2d74de` |  |
-| Heat capacity; _printed: Cp (298)_ | 37.37 J/mol (basis unstated)/K | 298.15 | HfC0.968; _alloy: Hf 0.50813_ | experimental | [1] Bittermann 1997; _cites E 1977_ | Table 4a, p. 5, row 4; `ORC-KYB2SMOI66.05b769` |  |
-| Heat capacity; _printed: Cp (298)_ | 41.82 J/mol (basis unstated)/K | 298.15 | HfC0.99; _alloy: Hf 0.502513_ | experimental | [1] Bittermann 1997; _cites Buravoi 1974_ | Table 4a, p. 5, row 3; `ORC-HFDFSZVSLJ` |  |
+| Entropy; _printed: Derived S298_ | 39.36 unknown | 298.15 | HfC0.968; _alloy: Hf 0.50813_ | experimental | [1] Bittermann 1997; _cites E 1977_ | Table 4a, p. 5, row 4; `ORC-KYB2SMOI66.fedd70` |  |
+| Heat capacity; _printed: Cp (298)_ | 37.56 J/mol (basis unstated)/K | 298.15 | HfC; _alloy: Hf 0.5_ | model | [1] Bittermann 1997 | Table 4a, p. 5, row 5; `ORC-T25OPZJFXR.62891f` |  |
+| Heat capacity; _printed: Cp (298)_ | 37.49 J/mol (basis unstated)/K | 298.15 | HfC0.96; _alloy: Hf 0.510204_ | experimental | [1] Bittermann 1997; _cites McClaine 1964_ | Table 4a, p. 5, row 1; `ORC-LSVLPYWRDO.5f8382` |  |
+| Heat capacity; _printed: Cp (298)_ | 37.37 J/mol (basis unstated)/K | 298.15 | HfC0.968; _alloy: Hf 0.50813_ | experimental | [1] Bittermann 1997; _cites E 1977_ | Table 4a, p. 5, row 4; `ORC-KYB2SMOI66.e6eea2` |  |
+| Heat capacity; _printed: Cp (298)_ | 41.82 J/mol (basis unstated)/K | 298.15 | HfC0.99; _alloy: Hf 0.502513_ | experimental | [1] Bittermann 1997; _cites Buravoi 1974_ | Table 4a, p. 5, row 3; `ORC-HFDFSZVSLJ.744e08` |  |
 
 ### Crystal structure (7)
 
@@ -110,9 +110,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -122,32 +122,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

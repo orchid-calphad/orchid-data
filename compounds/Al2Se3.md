@@ -14,11 +14,11 @@ Table: Enthalpy of formation of Al2Se3 reported in the literature (5)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -113.4 kJ/mol-atom | Al2Se3 | 298.15 | experimental | Direct synthesis calorimetry | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites Kapustinskii 1951_ | Table 3, p. 3, row 10; `ORC-VPPHYE4FQC.25648b` |  |
-| -108.5 kJ/mol-atom | Al2Se3 | 298.15 | experimental | Combustion calorimetry | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites Schneider 1954_ [doi](https://doi.org/10.1002/zaac.19542770107) | Table 3, p. 3, row 11; `ORC-FRT2UAKR3H.34e576` |  |
-| -107.7 kJ/mol-atom | Al2Se3 | 298.15 | model | CALPHAD | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019 | Table 3, p. 3, row 14; `ORC-NPVFONEB6B.dc12b7` |  |
-| -81.72 kJ/mol-atom | Al2Se3 | 0 | DFT | DFT | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites The 2019_ | Table 3, p. 3, row 12; `ORC-WIDE32Z3MK.0029f8` |  |
-| -81.24 kJ/mol-atom | Al2Se3 | 0 | DFT | DFT | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites The 2019_ | Table 3, p. 3, row 13; `ORC-7YBWCZ57BP.7d3dba` |  |
+| -113.4 kJ/mol-atom | Al2Se3 | 298.15 | experimental | Direct synthesis calorimetry | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites Kapustinskii 1951_ | Table 3, p. 3, row 10; `ORC-VPPHYE4FQC.ce61e1` |  |
+| -108.5 kJ/mol-atom | Al2Se3 | 298.15 | experimental | Combustion calorimetry | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites Schneider 1954_ [doi](https://doi.org/10.1002/zaac.19542770107) | Table 3, p. 3, row 11; `ORC-FRT2UAKR3H.bc2a6f` |  |
+| -107.7 kJ/mol-atom | Al2Se3 | 298.15 | model | CALPHAD | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019 | Table 3, p. 3, row 14; `ORC-NPVFONEB6B.23e434` |  |
+| -81.72 kJ/mol-atom | Al2Se3 | 0 | DFT | DFT | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites The 2019_ | Table 3, p. 3, row 12; `ORC-WIDE32Z3MK.a682fa` |  |
+| -81.24 kJ/mol-atom | Al2Se3 | 0 | DFT | DFT | [Al–Se](https://data.orchid-project.org/systems/AL-SE.html) | [1] Shi 2019; _cites The 2019_ | Table 3, p. 3, row 13; `ORC-7YBWCZ57BP.cb9f63` |  |
 
 ### Uncertainty budget
 
@@ -53,9 +53,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -65,33 +65,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

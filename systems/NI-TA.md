@@ -213,58 +213,58 @@ Table: Enthalpies of formation, Ni–Ta system (52)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C11b |  | -32.36 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 24; `ORC-VUIYVHJFEA.377a22` |  |
-| C11b |  | 5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 25; `ORC-ZHQSV7IXWI.339f50` |  |
-| C11b |  | 7.91 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 23; `ORC-FZKNMC4SZ2.100207` |  |
-| C11b |  | 10.49 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 26; `ORC-VSC4UEAVSD.537765` |  |
-| C16 |  | -21.15 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 15; `ORC-2GAQDY3VZS.8ec844` |  |
-| C16 |  | 26.77 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 13; `ORC-R6FL7GKINS.75cce1` |  |
-| C16 |  | 44.14 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 14; `ORC-333BU3QMFN.20e65b` |  |
-| C16 |  | 50.88 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 16; `ORC-Y6IDLUG3I3.36c7fe` |  |
-| D022 |  | -35.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 43; `ORC-FZVSCUVH7Z.962602` |  |
-| D0a |  | -34.81 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 40; `ORC-6SBNTK6HO4.c074e3` |  |
-| D0a |  | 12.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 41; `ORC-YZNYJAYX5M.3ed050` |  |
-| D0a |  | 30.8 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 42; `ORC-6A6CEUBZQC.fa27da` |  |
-| Mo3Mo |  | 41.09 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 37; `ORC-SSXKUHE3IV.c48c4c` |  |
-| Ni1Ni2 |  | 26.77 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 13; `ORC-R6FL7GKINS.b7ec0a` |  |
-| Ni1Ta2 |  | -21.15 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 15; `ORC-2GAQDY3VZS.b4a362` |  |
-| Ni2Ni |  | 7.91 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 23; `ORC-FZKNMC4SZ2.c243bf` |  |
-| Ni2Ta |  | -32.36 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 24; `ORC-VUIYVHJFEA.a98450` |  |
-| Ni3Ni |  | 3.5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 31; `ORC-MR7GIVKRHG.ac67dc` |  |
-| Ni3Ta |  | -35.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 43; `ORC-FZVSCUVH7Z.81ad1d` |  |
-| Ni3Ta |  | -34.81 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 40; `ORC-6SBNTK6HO4.44a846` |  |
-| Ni3Ta |  | -29.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 32; `ORC-BPEKARSRDH.36903a` |  |
-| Ni8Ta |  | -16.37 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 44; `ORC-YHSFSFYDGY.05d59d` |  |
-| NiTa4Ni2Ni6 |  | -12.92 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 17; `ORC-YKBZZRZWFY.26f2fa` |  |
-| NiTa4Ta2Ni6 |  | -22.99 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 19; `ORC-L2SGSUKKSN.fd3a19` |  |
-| Ta1Ni2 |  | 44.14 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 14; `ORC-333BU3QMFN.fbe3cb` |  |
-| Ta1Ta2 |  | 50.88 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 16; `ORC-Y6IDLUG3I3.c171b9` |  |
-| Ta2Ni |  | 5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 25; `ORC-ZHQSV7IXWI.361e15` |  |
-| Ta2Ta |  | 10.49 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 26; `ORC-VSC4UEAVSD.961efb` |  |
-| Ta3Ni |  | 12.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 41; `ORC-YZNYJAYX5M.b2aa6a` |  |
-| Ta3Ni |  | 12.54 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 33; `ORC-XWZAORI54N.6ec17f` |  |
-| Ta3Ta |  | 29.32 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 34; `ORC-MYTGEWLTXE.398a8c` |  |
-| Ta3Ta |  | 30.8 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 42; `ORC-6A6CEUBZQC.a90e54` |  |
-| TaTa4Mo2Ni6 |  | -17.52 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 22; `ORC-I2MWA253S7.0a4874` |  |
-| TaTa4Ni2Ni6 |  | -18.61 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 18; `ORC-ENOYXH55WA.47b3f0` |  |
-| TaTa4Ta2Ni6 |  | -25.51 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 20; `ORC-KP6PEL7DOG.d78c9d` |  |
-| TaTa4Ta2Ta6 |  | 17.05 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 21; `ORC-LNRBDOYEZ4.4cece7` |  |
-| ζ |  | -16.37 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 44; `ORC-YHSFSFYDGY.214f28` |  |
-| κ |  | -29.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 32; `ORC-BPEKARSRDH.c1996e` |  |
-| κ |  | -1.86 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 38; `ORC-R4AY5X6IM3.ed7637` |  |
-| κ |  | 3.5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 31; `ORC-MR7GIVKRHG.32080f` |  |
-| κ |  | 12.54 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 33; `ORC-XWZAORI54N.d62fad` |  |
-| κ |  | 18.85 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 39; `ORC-EXQUNEL3PS.29abcc` |  |
-| κ |  | 29.32 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 34; `ORC-MYTGEWLTXE.a7060b` |  |
-| κ |  | 32.08 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 35; `ORC-GWWEVMKERC.3a5176` |  |
-| κ |  | 36.6 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 36; `ORC-KDDQUBQQJS.17dc57` |  |
-| κ |  | 41.09 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 37; `ORC-SSXKUHE3IV.ff3f90` |  |
-| μ |  | -25.51 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 20; `ORC-KP6PEL7DOG.933169` |  |
-| μ |  | -22.99 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 19; `ORC-L2SGSUKKSN.220eb7` |  |
-| μ |  | -18.61 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 18; `ORC-ENOYXH55WA.e46f19` |  |
-| μ |  | -17.52 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 22; `ORC-I2MWA253S7.153ac0` |  |
-| μ |  | -12.92 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 17; `ORC-YKBZZRZWFY.15c967` |  |
-| μ |  | 17.05 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 21; `ORC-LNRBDOYEZ4.84db5f` |  |
+| C11b |  | -32.36 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 24; `ORC-VUIYVHJFEA.9540db` |  |
+| C11b |  | 5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 25; `ORC-ZHQSV7IXWI.439dba` |  |
+| C11b |  | 7.91 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 23; `ORC-FZKNMC4SZ2.9c7e5e` |  |
+| C11b |  | 10.49 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 26; `ORC-VSC4UEAVSD.81d158` |  |
+| C16 |  | -21.15 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 15; `ORC-2GAQDY3VZS.af03bd` |  |
+| C16 |  | 26.77 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 13; `ORC-R6FL7GKINS.640425` |  |
+| C16 |  | 44.14 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 14; `ORC-333BU3QMFN.d11fd9` |  |
+| C16 |  | 50.88 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 16; `ORC-Y6IDLUG3I3.1d5ec8` |  |
+| D022 |  | -35.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 43; `ORC-FZVSCUVH7Z.492692` |  |
+| D0a |  | -34.81 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 40; `ORC-6SBNTK6HO4.11838d` |  |
+| D0a |  | 12.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 41; `ORC-YZNYJAYX5M.91bc8d` |  |
+| D0a |  | 30.8 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 42; `ORC-6A6CEUBZQC.940be3` |  |
+| Mo3Mo |  | 41.09 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 37; `ORC-SSXKUHE3IV.f6432e` |  |
+| Ni1Ni2 |  | 26.77 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 13; `ORC-R6FL7GKINS.37612e` |  |
+| Ni1Ta2 |  | -21.15 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 15; `ORC-2GAQDY3VZS.d2bd1e` |  |
+| Ni2Ni |  | 7.91 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 23; `ORC-FZKNMC4SZ2.cc7478` |  |
+| Ni2Ta |  | -32.36 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 24; `ORC-VUIYVHJFEA.8367f2` |  |
+| Ni3Ni |  | 3.5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 31; `ORC-MR7GIVKRHG.d7a17d` |  |
+| Ni3Ta |  | -35.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 43; `ORC-FZVSCUVH7Z.3528ce` |  |
+| Ni3Ta |  | -34.81 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 40; `ORC-6SBNTK6HO4.e955be` |  |
+| Ni3Ta |  | -29.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 32; `ORC-BPEKARSRDH.114d11` |  |
+| Ni8Ta |  | -16.37 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 44; `ORC-YHSFSFYDGY.c813c2` |  |
+| NiTa4Ni2Ni6 |  | -12.92 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 17; `ORC-YKBZZRZWFY.4bd4cd` |  |
+| NiTa4Ta2Ni6 |  | -22.99 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 19; `ORC-L2SGSUKKSN.61ac8c` |  |
+| Ta1Ni2 |  | 44.14 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 14; `ORC-333BU3QMFN.e3fc5d` |  |
+| Ta1Ta2 |  | 50.88 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 16; `ORC-Y6IDLUG3I3.6102a0` |  |
+| Ta2Ni |  | 5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 25; `ORC-ZHQSV7IXWI.f5121e` |  |
+| Ta2Ta |  | 10.49 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 26; `ORC-VSC4UEAVSD.0949e5` |  |
+| Ta3Ni |  | 12.48 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 41; `ORC-YZNYJAYX5M.77a8f8` |  |
+| Ta3Ni |  | 12.54 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 33; `ORC-XWZAORI54N.0a7af9` |  |
+| Ta3Ta |  | 29.32 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 34; `ORC-MYTGEWLTXE.5613de` |  |
+| Ta3Ta |  | 30.8 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 42; `ORC-6A6CEUBZQC.885546` |  |
+| TaTa4Mo2Ni6 |  | -17.52 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 22; `ORC-I2MWA253S7.69cada` |  |
+| TaTa4Ni2Ni6 |  | -18.61 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 18; `ORC-ENOYXH55WA.b4c302` |  |
+| TaTa4Ta2Ni6 |  | -25.51 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 20; `ORC-KP6PEL7DOG.70d98c` |  |
+| TaTa4Ta2Ta6 |  | 17.05 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 21; `ORC-LNRBDOYEZ4.25d6e9` |  |
+| ζ |  | -16.37 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 44; `ORC-YHSFSFYDGY.283bf2` |  |
+| κ |  | -29.29 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 32; `ORC-BPEKARSRDH.e67ec5` |  |
+| κ |  | -1.86 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 38; `ORC-R4AY5X6IM3.91eff5` |  |
+| κ |  | 3.5 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 31; `ORC-MR7GIVKRHG.09c332` |  |
+| κ |  | 12.54 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 33; `ORC-XWZAORI54N.ff1f4b` |  |
+| κ |  | 18.85 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 39; `ORC-EXQUNEL3PS.bc40ad` |  |
+| κ |  | 29.32 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 34; `ORC-MYTGEWLTXE.7dfaaa` |  |
+| κ |  | 32.08 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 35; `ORC-GWWEVMKERC.b56395` |  |
+| κ |  | 36.6 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 36; `ORC-KDDQUBQQJS.161fde` |  |
+| κ |  | 41.09 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 37; `ORC-SSXKUHE3IV.e8782c` |  |
+| μ |  | -25.51 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 20; `ORC-KP6PEL7DOG.24052d` |  |
+| μ |  | -22.99 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 19; `ORC-L2SGSUKKSN.cf0b13` |  |
+| μ |  | -18.61 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 18; `ORC-ENOYXH55WA.b517cf` |  |
+| μ |  | -17.52 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 22; `ORC-I2MWA253S7.efb34d` |  |
+| μ |  | -12.92 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 17; `ORC-YKBZZRZWFY.73b206` |  |
+| μ |  | 17.05 kJ/mol-atom |  | DFT |  |  | [1] Zhou 2009 | Table 6, p. 7, row 21; `ORC-LNRBDOYEZ4.37587d` |  |
 
 ## Other properties
 
@@ -333,10 +333,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -346,42 +346,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

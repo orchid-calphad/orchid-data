@@ -105,57 +105,57 @@ Table: Enthalpies of formation, Ca–Si system (51)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ca14Si19 | [Ca14Si19](https://data.orchid-project.org/compounds/Ca14Si19.html) | -44.4 kJ/mol-atom | 298.15 | experimental | -40.575 (mp-aaaabqxx) | -45.81 (oqmd-14227) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.98b465` |  |
-| Ca14Si19 | [Ca14Si19](https://data.orchid-project.org/compounds/Ca14Si19.html) | -44.4 kJ/mol-atom | 298.15 | model | -40.575 (mp-aaaabqxx) | -45.81 (oqmd-14227) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.c117fe` |  |
-| Ca2Si |  | -483 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 62Shc_ | Table III, p. 12, row 1; `ORC-4PJ5LDNA3U` |  |
-| Ca2Si |  | -254.352 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.6f5dfd` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -254.35 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.6652b8` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -209 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.f6076c` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -209 kJ/mol-atom | 298.15 | model | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.9b2cda` |  |
-| Ca2Si |  | -209 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.ecff0a` |  |
-| Ca2Si |  | -209 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.f8ca49` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -71.4 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.bfb311` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -56.1 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.666538` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -56.1 kJ/mol-atom | 298.15 | model | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.ed824e` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -48.3 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Kubaschewski 1949_ | Table 1, p. 2, row 2; `ORC-VOQICLLMUA` |  |
-| Ca2Si |  | -23.864 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.90da11` |  |
-| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -23.86 kJ/mol-atom | 298.15 | model | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.c9f16c` |  |
-| Ca3Si4 | [Ca3Si4](https://data.orchid-project.org/compounds/Ca3Si4.html) | -46 kJ/mol-atom | 298.15 | model | -41.393 (mp-aaacrbyc) |  | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.aeccce` |  |
-| Ca3Si4 | [Ca3Si4](https://data.orchid-project.org/compounds/Ca3Si4.html) | -40.6 kJ/mol-atom | 298.15 | experimental | -41.393 (mp-aaacrbyc) |  | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.3066cd` |  |
-| Ca5Si3 | [Ca5Si3](https://data.orchid-project.org/compounds/Ca5Si3.html) | -55.3 kJ/mol-atom | 298.15 | experimental | -44.219 (mp-aaaaaben) | -47.993 (oqmd-7693) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.51fc9a` |  |
-| Ca5Si3 | [Ca5Si3](https://data.orchid-project.org/compounds/Ca5Si3.html) | -55.3 kJ/mol-atom | 298.15 | model | -44.219 (mp-aaaaaben) | -47.993 (oqmd-7693) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.4524a8` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -210.41 kJ/mol-atom | 298.15 | model | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.a45823` |  |
-| CaSi |  | -210.41 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.d52830` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -180.16 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.771bfa` |  |
-| CaSi |  | -180.158 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.b81cde` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -151 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.01d466` |  |
-| CaSi |  | -151 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.65eb1f` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -120.64 kJ/mol-atom | 298.15 | model | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.b484d4` |  |
-| CaSi |  | -120.64 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.bf7a5f` |  |
-| CaSi |  | -120.38 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Dzh_ | Table III, p. 12, row 6; `ORC-DZKVQXRJDP.33121c` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -120.38 kJ/mol-atom | 298.15 | unspecified | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Wagman 1982_ | Table 1, p. 2, row 7; `ORC-MVPCUY2QXZ.24c48a` |  |
-| CaSi |  | -91.96 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 71Wyn_ | Table III, p. 12, row 4; `ORC-N5ROC4RKTX.721bc7` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -79.1 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.a78679` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -49.6 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.94409a` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -48.9 kJ/mol-atom | 298.15 | model | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.0fbdc8` |  |
-| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -46 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Wynnyckyj 1971_ [doi](https://doi.org/10.1007/bf02664227) | Table 1, p. 2, row 5; `ORC-GKI2CB5HSS.8d0d88` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -200.34 kJ/mol-atom | 298.15 | model | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.ec7553` |  |
-| CaSi2 |  | -200.34 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.e8fcf3` |  |
-| CaSi2 |  | -191.235 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.f0add6` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -191.23 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.50a5a9` |  |
-| CaSi2 |  | -153.42 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 66Zvi_ | Table III, p. 12, row 2; `ORC-KOF3D5DOBU` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -153.42 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Shchukarev 1962_ | Table 1, p. 2, row 3; `ORC-TMGYG5CRHE` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -151 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.f95b49` |  |
-| CaSi2 |  | -151 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.8e03ae` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -150.4 kJ/mol-atom | 298.15 | model | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.da25fb` |  |
-| CaSi2 |  | -150.4 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Dzh_ | Table III, p. 12, row 6; `ORC-DZKVQXRJDP.21d114` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -150.4 kJ/mol-atom | 298.15 | unspecified | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Wagman 1982_ | Table 1, p. 2, row 7; `ORC-MVPCUY2QXZ.509ca2` |  |
-| CaSi2 |  | -150.4 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.3ff113` |  |
-| CaSi2 |  | -109.998 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 71Wyn_ | Table III, p. 12, row 4; `ORC-N5ROC4RKTX.7e6061` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -52.7 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.3a2f60` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -37.8 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.19aede` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -37.8 kJ/mol-atom | 298.15 | model | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.3cc744` |  |
-| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -36.7 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Wynnyckyj 1971_ [doi](https://doi.org/10.1007/bf02664227) | Table 1, p. 2, row 5; `ORC-GKI2CB5HSS.528a27` |  |
+| Ca14Si19 | [Ca14Si19](https://data.orchid-project.org/compounds/Ca14Si19.html) | -44.4 kJ/mol-atom | 298.15 | experimental | -40.575 (mp-aaaabqxx) | -45.81 (oqmd-14227) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.646e8c` |  |
+| Ca14Si19 | [Ca14Si19](https://data.orchid-project.org/compounds/Ca14Si19.html) | -44.4 kJ/mol-atom | 298.15 | model | -40.575 (mp-aaaabqxx) | -45.81 (oqmd-14227) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.dd14f6` |  |
+| Ca2Si |  | -483 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 62Shc_ | Table III, p. 12, row 1; `ORC-4PJ5LDNA3U.aead0e` |  |
+| Ca2Si |  | -254.352 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.45e060` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -254.35 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.f16e26` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -209 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.257563` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -209 kJ/mol-atom | 298.15 | model | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.8985f4` |  |
+| Ca2Si |  | -209 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.23ba77` |  |
+| Ca2Si |  | -209 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.ec36d5` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -71.4 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.9555d6` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -56.1 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.9563be` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -56.1 kJ/mol-atom | 298.15 | model | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.8d4e47` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -48.3 kJ/mol-atom | 298.15 | experimental | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Kubaschewski 1949_ | Table 1, p. 2, row 2; `ORC-VOQICLLMUA.2b3b72` |  |
+| Ca2Si |  | -23.864 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.003677` |  |
+| Ca2Si | [Ca2Si](https://data.orchid-project.org/compounds/Ca2Si.html) | -23.86 kJ/mol-atom | 298.15 | model | -41.918 (mp-aaaaadsv) | -45.505 (oqmd-4796) | [1] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.ea4b22` |  |
+| Ca3Si4 | [Ca3Si4](https://data.orchid-project.org/compounds/Ca3Si4.html) | -46 kJ/mol-atom | 298.15 | model | -41.393 (mp-aaacrbyc) |  | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.c8e3fe` |  |
+| Ca3Si4 | [Ca3Si4](https://data.orchid-project.org/compounds/Ca3Si4.html) | -40.6 kJ/mol-atom | 298.15 | experimental | -41.393 (mp-aaacrbyc) |  | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.9ca9da` |  |
+| Ca5Si3 | [Ca5Si3](https://data.orchid-project.org/compounds/Ca5Si3.html) | -55.3 kJ/mol-atom | 298.15 | experimental | -44.219 (mp-aaaaaben) | -47.993 (oqmd-7693) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.ba8aad` |  |
+| Ca5Si3 | [Ca5Si3](https://data.orchid-project.org/compounds/Ca5Si3.html) | -55.3 kJ/mol-atom | 298.15 | model | -44.219 (mp-aaaaaben) | -47.993 (oqmd-7693) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.dcd34b` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -210.41 kJ/mol-atom | 298.15 | model | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.6ad673` |  |
+| CaSi |  | -210.41 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.66bfe6` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -180.16 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.e1a9fd` |  |
+| CaSi |  | -180.158 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.9cc2c6` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -151 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.2d5f07` |  |
+| CaSi |  | -151 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.ea8b46` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -120.64 kJ/mol-atom | 298.15 | model | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.25dcbc` |  |
+| CaSi |  | -120.64 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.bd2896` |  |
+| CaSi |  | -120.38 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Dzh_ | Table III, p. 12, row 6; `ORC-DZKVQXRJDP.001d87` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -120.38 kJ/mol-atom | 298.15 | unspecified | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Wagman 1982_ | Table 1, p. 2, row 7; `ORC-MVPCUY2QXZ.6fb21c` |  |
+| CaSi |  | -91.96 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 71Wyn_ | Table III, p. 12, row 4; `ORC-N5ROC4RKTX.2c4765` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -79.1 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.78f6a0` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -49.6 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.dbe946` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -48.9 kJ/mol-atom | 298.15 | model | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.593ab0` |  |
+| CaSi | [CaSi](https://data.orchid-project.org/compounds/CaSi.html) | -46 kJ/mol-atom | 298.15 | experimental | -48.529 (mp-aaaaacid) | -53.093 (oqmd-52884) | [1] Gröbner 2003; _cites Wynnyckyj 1971_ [doi](https://doi.org/10.1007/bf02664227) | Table 1, p. 2, row 5; `ORC-GKI2CB5HSS.2eeb8a` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -200.34 kJ/mol-atom | 298.15 | model | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Lee 1986_ | Table 1, p. 2, row 8; `ORC-3HYDEZEJHJ.9a4c11` |  |
+| CaSi2 |  | -200.34 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994; _cites ref. 86Lee_ | Table III, p. 12, row 7; `ORC-G3QGQT2UTI.fd3d29` |  |
+| CaSi2 |  | -191.235 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 67Mur_ | Table III, p. 12, row 3; `ORC-JZPRQCK6LV.56b48f` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -191.23 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Zviadadze 2003_ | Table 1, p. 2, row 4; `ORC-5UBITMWKOB.ca2897` |  |
+| CaSi2 |  | -153.42 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 66Zvi_ | Table III, p. 12, row 2; `ORC-KOF3D5DOBU.858cca` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -153.42 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Shchukarev 1962_ | Table 1, p. 2, row 3; `ORC-TMGYG5CRHE.6ea51d` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -151 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Muradov 1967_ | Table 1, p. 2, row 6; `ORC-4M4CL2ZEFR.79a44d` |  |
+| CaSi2 |  | -151 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Wag_ | Table III, p. 12, row 5; `ORC-NHL3WKUEZI.f37344` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -150.4 kJ/mol-atom | 298.15 | model | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Anglezio 1994_ [doi](https://doi.org/10.1016/0364-5916%2894%2990034-5) | Table 1, p. 2, row 9; `ORC-DSIDS2MAX2.e60303` |  |
+| CaSi2 |  | -150.4 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Anglezio 1994; _cites ref. 82Dzh_ | Table III, p. 12, row 6; `ORC-DZKVQXRJDP.b66b9f` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -150.4 kJ/mol-atom | 298.15 | unspecified | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Wagman 1982_ | Table 1, p. 2, row 7; `ORC-MVPCUY2QXZ.8c6426` |  |
+| CaSi2 |  | -150.4 kJ/mol (basis unstated) |  | model |  |  | [2] Anglezio 1994 | Table III, p. 12, row 8; `ORC-SGG43HL74Z.530676` |  |
+| CaSi2 |  | -109.998 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Anglezio 1994; _cites ref. 71Wyn_ | Table III, p. 12, row 4; `ORC-N5ROC4RKTX.59ebff` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -52.7 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Wynnyckyj 1972_ | Table 1, p. 2, row 1; `ORC-F6T2FC7SLV.c9a374` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -37.8 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Sudatsova 1988_ | Table 1, p. 2, row 10; `ORC-6N2AN7HUCW.031dc9` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -37.8 kJ/mol-atom | 298.15 | model | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003 | Table 1, p. 2, row 11; `ORC-O66YRHEN77.df0790` |  |
+| CaSi2 | [CaSi2](https://data.orchid-project.org/compounds/CaSi2.html) | -36.7 kJ/mol-atom | 298.15 | experimental | -32.278 (mp-aaaaadzv) | -37.589 (oqmd-6152) | [1] Gröbner 2003; _cites Wynnyckyj 1971_ [doi](https://doi.org/10.1007/bf02664227) | Table 1, p. 2, row 5; `ORC-GKI2CB5HSS.2772bb` |  |
 
 ## Other properties
 
@@ -181,10 +181,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -194,42 +194,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

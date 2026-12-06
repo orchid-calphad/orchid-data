@@ -49,7 +49,7 @@ _tdb: _tdb:TiO-94Lee.tdb:HALITE_B1
 
 ### TDB models of HALITE_B1 (1): PHASE and CONSTITUENT statements as written
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): HALITE_B1, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): HALITE_B1, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 77: PHASE HALITE_B1:I % 3 1 1 1 !
@@ -70,28 +70,28 @@ _tdb: _tdb:TiO-07Can.tdb:B1_OXIDE, tdb:TiO-15Ham.tdb:B1_OXIDE, tdb:TiO-17Ila.tdb
 
 ### TDB models of B1_OXIDE (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): B1_OXIDE, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): B1_OXIDE, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 75: PHASE B1_OXIDE:I % 3 1 1 1 !
 76: CONST B1_OXIDE:I : TI+2% TI+3 VA : TI VA : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): B1_OXIDE, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): B1_OXIDE, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 64: PHASE B1_OXIDE:I % 2 1 1 !
 65: CONST B1_OXIDE:I : TI TI+2% TI+3 VA : O-2% VA : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): B1_OXIDE, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): B1_OXIDE, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 68: PHASE B1_OXIDE:I % 2 1 1 !
 69: CONST B1_OXIDE:I : TI TI+2% TI+3 VA : O-2% VA : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): B1_OXIDE, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): B1_OXIDE, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 78: PHASE B1_OXIDE:I % 2 1 1 !
@@ -124,35 +124,35 @@ _tdb: _tdb:TiO-07Can.tdb:BCC_A2, tdb:TiO-15Ham.tdb:BCC_A2, tdb:TiO-17Ila.tdb:BCC
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): BCC_A2, type code %B, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): BCC_A2, type code %B, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 60: PHASE BCC_A2 %B 2 1 1 !
 61: CONST BCC_A2 : TI : O VA% : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): BCC_A2, type code %B, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): BCC_A2, type code %B, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : TI : O VA% : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): BCC_A2, type code %B, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): BCC_A2, type code %B, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 53: PHASE BCC_A2 %B 2 1 3 !
 54: CONST BCC_A2 : TI : O VA% : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): BCC_A2, type code %B, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): BCC_A2, type code %B, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 63: PHASE BCC_A2 %B 2 1 3 !
 64: CONST BCC_A2 : TI : O VA% : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): BCC_A2, type code %B, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): BCC_A2, type code %B, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 62: PHASE BCC_A2 %B 2 1 3 !
@@ -189,35 +189,35 @@ _tdb: _tdb:TiO-07Can.tdb:RUTILE_C4, tdb:TiO-15Ham.tdb:RUTILE_C4, tdb:TiO-17Ila.t
 
 ### TDB models of RUTILE_C4 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): RUTILE_C4, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): RUTILE_C4, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 135: PHASE RUTILE_C4:I % 2 1 2 !
 136: CONST RUTILE_C4:I : TI+3 TI+4 : O-2 VA : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): RUTILE_C4, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): RUTILE_C4, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 124: PHASE RUTILE_C4:I % 2 1 2 !
 125: CONST RUTILE_C4:I : TI+4 : O-2 VA-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): RUTILE_C4, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): RUTILE_C4, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 128: PHASE RUTILE_C4:I % 2 1 2 !
 129: CONST RUTILE_C4:I : TI+4 : O-2 VA-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): RUTILE_C4, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): RUTILE_C4, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 138: PHASE RUTILE_C4:I % 2 1 2 !
 139: CONST RUTILE_C4:I : TI+4 : O-2 VA-2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): RUTILE_C4, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): RUTILE_C4, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 99: PHASE RUTILE_C4:I % 2 1 2 !
@@ -254,35 +254,35 @@ _tdb: _tdb:TiO-07Can.tdb:CORUNDUM_D51, tdb:TiO-15Ham.tdb:CORUNDUM_D51, tdb:TiO-1
 
 ### TDB models of CORUNDUM_D51 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): CORUNDUM_D51, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): CORUNDUM_D51, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 85: PHASE CORUNDUM_D51:I % 2 2 3 !
 86: CONST CORUNDUM_D51:I : TI+3 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): CORUNDUM_D51, type code %A, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): CORUNDUM_D51, type code %A, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 74: PHASE CORUNDUM_D51:I %A 2 2 3 !
 75: CONST CORUNDUM_D51:I : TI+3 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): CORUNDUM_D51, type code %A, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): CORUNDUM_D51, type code %A, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 78: PHASE CORUNDUM_D51:I %A 2 2 3 !
 79: CONST CORUNDUM_D51:I : TI+3 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): CORUNDUM_D51, type code %A, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): CORUNDUM_D51, type code %A, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 88: PHASE CORUNDUM_D51:I %A 2 2 3 !
 89: CONST CORUNDUM_D51:I : TI+3 : O-2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): CORUNDUM_D51, type code %A, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): CORUNDUM_D51, type code %A, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 72: PHASE CORUNDUM_D51:I %A 2 2 3 !
@@ -316,35 +316,35 @@ _tdb: _tdb:TiO-07Can.tdb:FCC_A1, tdb:TiO-15Ham.tdb:FCC_A1, tdb:TiO-17Ila.tdb:FCC
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): FCC_A1, type code %A, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): FCC_A1, type code %A, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 55: PHASE FCC_A1 %A 2 1 1 !
 56: CONST FCC_A1 : TI : O VA% : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): FCC_A1, type code %A, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): FCC_A1, type code %A, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 44: PHASE FCC_A1 %A 2 1 1 !
 45: CONST FCC_A1 : TI : O VA% : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): FCC_A1, type code %A, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): FCC_A1, type code %A, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 48: PHASE FCC_A1 %A 2 1 1 !
 49: CONST FCC_A1 : TI : O VA% : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): FCC_A1, type code %A, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): FCC_A1, type code %A, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 58: PHASE FCC_A1 %A 2 1 1 !
 59: CONST FCC_A1 : TI : O VA% : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): FCC_A1, type code %A, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): FCC_A1, type code %A, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 57: PHASE FCC_A1 %A 2 1 1 !
@@ -377,35 +377,35 @@ _tdb: _tdb:TiO-07Can.tdb:GAS, tdb:TiO-15Ham.tdb:GAS, tdb:TiO-17Ila.tdb:GAS, tdb:
 
 ### TDB models of GAS (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): GAS, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): GAS, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 138: PHASE GAS:G % 1 1 !
 139: CONST GAS:G : O O2% O3 TI TI2 TIO TIO2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): GAS, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): GAS, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 127: PHASE GAS:G % 1 1 !
 128: CONST GAS:G : O O2% O3 TI TI2 TIO TIO2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): GAS, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): GAS, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 131: PHASE GAS:G % 1 1 !
 132: CONST GAS:G : O O2% O3 TI TI2 TIO TIO2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): GAS, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): GAS, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 141: PHASE GAS:G % 1 1 !
 142: CONST GAS:G : O O2% O3 TI TI2 TIO TIO2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): GAS, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): GAS, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 102: PHASE GAS:G % 1 1 !
@@ -438,35 +438,35 @@ _tdb: _tdb:TiO-07Can.tdb:HCP_A3, tdb:TiO-15Ham.tdb:HCP_A3, tdb:TiO-17Ila.tdb:HCP
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): HCP_A3, type code %A, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): HCP_A3, type code %A, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 65: PHASE HCP_A3 %A 2 1 0.5 !
 66: CONST HCP_A3 : TI : O VA : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): HCP_A3, type code %A, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): HCP_A3, type code %A, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : TI : O VA : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): HCP_A3, type code %A, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): HCP_A3, type code %A, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 58: PHASE HCP_A3 %A 2 1 0.5 !
 59: CONST HCP_A3 : TI : O VA : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): HCP_A3, type code %A, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): HCP_A3, type code %A, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 68: PHASE HCP_A3 %A 2 1 0.5 !
 69: CONST HCP_A3 : TI : O VA : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): HCP_A3, type code %A, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): HCP_A3, type code %A, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 67: PHASE HCP_A3 %A 2 1 0.5 !
@@ -500,21 +500,21 @@ _tdb: _tdb:TiO-17Ila.tdb:ION, tdb:TiO-17Yan.tdb:ION, tdb:TiO-94Lee.tdb:ION
 
 ### TDB models of ION (3): PHASE and CONSTITUENT statements as written
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): ION, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): ION, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 40: PHASE ION:Y % 2 1 1 !
 41: CONST ION:Y : TI+2 TI+3 : O-2 VA O TIO2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): ION, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): ION, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 50: PHASE ION:Y % 2 1 1 !
 51: CONST ION:Y : TI+2 : O-2 VA O TIO1.5 TIO2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): ION, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): ION, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 49: PHASE ION:Y % 2 1 1 !
@@ -543,35 +543,35 @@ _tdb: _tdb:TiO-07Can.tdb:LIQUID, tdb:TiO-15Ham.tdb:LIQUID, tdb:TiO-17Ila.tdb:LIQ
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): LIQUID, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): LIQUID, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 50: PHASE LIQUID:L % 1 1 !
 51: CONST LIQUID:L : O TI TIO TIO1.5 TIO2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): LIQUID, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): LIQUID, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
 40: CONST LIQUID:L : O TI TIO TIO1.5 TIO2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): LIQUID, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): LIQUID, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 43: PHASE LIQUID:L % 1 1 !
 44: CONST LIQUID:L : O TI TIO TIO1.5 TIO2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): LIQUID, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): LIQUID, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 53: PHASE LIQUID:L % 1 1 !
 54: CONST LIQUID:L : O TI TIO TIO1.5 TIO2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): LIQUID, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): LIQUID, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 52: PHASE LIQUID:L % 1 1 !
@@ -605,35 +605,35 @@ _tdb: _tdb:TiO-07Can.tdb:O2GAS, tdb:TiO-15Ham.tdb:O2GAS, tdb:TiO-17Ila.tdb:O2GAS
 
 ### TDB models of O2GAS (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): O2GAS, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): O2GAS, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 141: PHASE O2GAS % 1 1 !
 142: CONST O2GAS : O2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): O2GAS, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): O2GAS, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 130: PHASE O2GAS % 1 1 !
 131: CONST O2GAS : O2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): O2GAS, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): O2GAS, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 134: PHASE O2GAS % 1 1 !
 135: CONST O2GAS : O2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): O2GAS, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): O2GAS, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 144: PHASE O2GAS % 1 1 !
 145: CONST O2GAS : O2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): O2GAS, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): O2GAS, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 105: PHASE O2GAS % 1 1 !
@@ -668,28 +668,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI10O19, tdb:TiO-15Ham.tdb:TI10O19, tdb:TiO-17Ila.tdb:T
 
 ### TDB models of TI10O19 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI10O19, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI10O19, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 125: PHASE TI10O19:I % 3 2 8 19 !
 126: CONST TI10O19:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI10O19, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI10O19, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 114: PHASE TI10O19:I % 3 2 8 19 !
 115: CONST TI10O19:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI10O19, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI10O19, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 118: PHASE TI10O19:I % 3 2 8 19 !
 119: CONST TI10O19:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI10O19, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI10O19, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 128: PHASE TI10O19:I % 3 2 8 19 !
@@ -724,28 +724,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI20O39, tdb:TiO-15Ham.tdb:TI20O39, tdb:TiO-17Ila.tdb:T
 
 ### TDB models of TI20O39 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI20O39, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI20O39, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 130: PHASE TI20O39:I % 3 2 18 39 !
 131: CONST TI20O39:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI20O39, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI20O39, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 119: PHASE TI20O39:I % 3 2 18 39 !
 120: CONST TI20O39:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI20O39, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI20O39, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 123: PHASE TI20O39:I % 3 2 18 39 !
 124: CONST TI20O39:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI20O39, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI20O39, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 133: PHASE TI20O39:I % 3 2 18 39 !
@@ -780,35 +780,35 @@ _tdb: _tdb:TiO-07Can.tdb:TI3O2, tdb:TiO-15Ham.tdb:TI3O2, tdb:TiO-17Ila.tdb:TI3O2
 
 ### TDB models of TI3O2 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI3O2, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI3O2, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 70: PHASE TI3O2:I % 3 2 1 2 !
 71: CONST TI3O2:I : TI+2 : TI : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI3O2, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI3O2, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 59: PHASE TI3O2:I % 3 2 1 2 !
 60: CONST TI3O2:I : TI+2 : TI : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI3O2, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI3O2, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 63: PHASE TI3O2:I % 3 2 1 2 !
 64: CONST TI3O2:I : TI+2 : TI : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI3O2, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI3O2, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 73: PHASE TI3O2:I % 3 2 1 2 !
 74: CONST TI3O2:I : TI+2 : TI : O-2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): TI3O2, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): TI3O2, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 82: PHASE TI3O2:I % 3 1 2 2 !
@@ -851,35 +851,35 @@ _tdb: _tdb:TiO-07Can.tdb:TI3O5, tdb:TiO-15Ham.tdb:TI3O5, tdb:TiO-17Ila.tdb:TI3O5
 
 ### TDB models of TI3O5 (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI3O5, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI3O5, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 90: PHASE TI3O5:I % 3 2 1 5 !
 91: CONST TI3O5:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI3O5, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI3O5, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 79: PHASE TI3O5:I % 3 2 1 5 !
 80: CONST TI3O5:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI3O5, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI3O5, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 83: PHASE TI3O5:I % 3 2 1 5 !
 84: CONST TI3O5:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI3O5, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI3O5, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 93: PHASE TI3O5:I % 3 2 1 5 !
 94: CONST TI3O5:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): TI3O5, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): TI3O5, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 94: PHASE TI3O5:I % 3 2 1 5 !
@@ -918,28 +918,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI4O7, tdb:TiO-15Ham.tdb:TI4O7, tdb:TiO-17Ila.tdb:TI4O7
 
 ### TDB models of TI4O7 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI4O7, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI4O7, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 95: PHASE TI4O7:I % 3 2 2 7 !
 96: CONST TI4O7:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI4O7, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI4O7, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 84: PHASE TI4O7:I % 3 2 2 7 !
 85: CONST TI4O7:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI4O7, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI4O7, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 88: PHASE TI4O7:I % 3 2 2 7 !
 89: CONST TI4O7:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI4O7, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI4O7, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 98: PHASE TI4O7:I % 3 2 2 7 !
@@ -976,28 +976,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI5O9, tdb:TiO-15Ham.tdb:TI5O9, tdb:TiO-17Ila.tdb:TI5O9
 
 ### TDB models of TI5O9 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI5O9, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI5O9, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 100: PHASE TI5O9:I % 3 2 3 9 !
 101: CONST TI5O9:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI5O9, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI5O9, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 89: PHASE TI5O9:I % 3 2 3 9 !
 90: CONST TI5O9:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI5O9, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI5O9, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 93: PHASE TI5O9:I % 3 2 3 9 !
 94: CONST TI5O9:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI5O9, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI5O9, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 103: PHASE TI5O9:I % 3 2 3 9 !
@@ -1036,28 +1036,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI6O11, tdb:TiO-15Ham.tdb:TI6O11, tdb:TiO-17Ila.tdb:TI6
 
 ### TDB models of TI6O11 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI6O11, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI6O11, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 105: PHASE TI6O11:I % 3 2 4 11 !
 106: CONST TI6O11:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI6O11, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI6O11, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 94: PHASE TI6O11:I % 3 2 4 11 !
 95: CONST TI6O11:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI6O11, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI6O11, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 98: PHASE TI6O11:I % 3 2 4 11 !
 99: CONST TI6O11:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI6O11, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI6O11, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 108: PHASE TI6O11:I % 3 2 4 11 !
@@ -1092,28 +1092,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI7O13, tdb:TiO-15Ham.tdb:TI7O13, tdb:TiO-17Ila.tdb:TI7
 
 ### TDB models of TI7O13 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI7O13, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI7O13, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 110: PHASE TI7O13:I % 3 2 5 13 !
 111: CONST TI7O13:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI7O13, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI7O13, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 99: PHASE TI7O13:I % 3 2 5 13 !
 100: CONST TI7O13:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI7O13, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI7O13, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 103: PHASE TI7O13:I % 3 2 5 13 !
 104: CONST TI7O13:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI7O13, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI7O13, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 113: PHASE TI7O13:I % 3 2 5 13 !
@@ -1150,28 +1150,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI8O15, tdb:TiO-15Ham.tdb:TI8O15, tdb:TiO-17Ila.tdb:TI8
 
 ### TDB models of TI8O15 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI8O15, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI8O15, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 115: PHASE TI8O15:I % 3 2 6 15 !
 116: CONST TI8O15:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI8O15, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI8O15, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 104: PHASE TI8O15:I % 3 2 6 15 !
 105: CONST TI8O15:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI8O15, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI8O15, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 108: PHASE TI8O15:I % 3 2 6 15 !
 109: CONST TI8O15:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI8O15, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI8O15, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 118: PHASE TI8O15:I % 3 2 6 15 !
@@ -1206,28 +1206,28 @@ _tdb: _tdb:TiO-07Can.tdb:TI9O17, tdb:TiO-15Ham.tdb:TI9O17, tdb:TiO-17Ila.tdb:TI9
 
 ### TDB models of TI9O17 (4): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TI9O17, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TI9O17, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 120: PHASE TI9O17:I % 3 2 7 17 !
 121: CONST TI9O17:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TI9O17, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TI9O17, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 109: PHASE TI9O17:I % 3 2 7 17 !
 110: CONST TI9O17:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TI9O17, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TI9O17, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 113: PHASE TI9O17:I % 3 2 7 17 !
 114: CONST TI9O17:I : TI+3 : TI+4 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TI9O17, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TI9O17, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 123: PHASE TI9O17:I % 3 2 7 17 !
@@ -1262,35 +1262,35 @@ _tdb: _tdb:TiO-07Can.tdb:TIO_ALPHA, tdb:TiO-15Ham.tdb:TIO_ALPHA, tdb:TiO-17Ila.t
 
 ### TDB models of TIO_ALPHA (5): PHASE and CONSTITUENT statements as written
 
-[TiO-07Can.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-07Can.tdb): TIO_ALPHA, type code %, sha256 `46fa6a309adf9c1c…`
+[TiO-07Can.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-07Can.tdb): TIO_ALPHA, type code %, sha256 `46fa6a309adf9c1c…`
 
 ~~~~text
 80: PHASE TIO_ALPHA:I % 2 1 1 !
 81: CONST TIO_ALPHA:I : TI+2 : O-2 : !
 ~~~~
 
-[TiO-15Ham.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-15Ham.tdb): TIO_ALPHA, type code %, sha256 `e95d8422ca5608f3…`
+[TiO-15Ham.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-15Ham.tdb): TIO_ALPHA, type code %, sha256 `e95d8422ca5608f3…`
 
 ~~~~text
 69: PHASE TIO_ALPHA:I % 2 1 1 !
 70: CONST TIO_ALPHA:I : TI+2 : O-2 : !
 ~~~~
 
-[TiO-17Ila.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Ila.tdb): TIO_ALPHA, type code %, sha256 `8e488837402ac5c9…`
+[TiO-17Ila.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Ila.tdb): TIO_ALPHA, type code %, sha256 `8e488837402ac5c9…`
 
 ~~~~text
 73: PHASE TIO_ALPHA:I % 2 1 1 !
 74: CONST TIO_ALPHA:I : TI+2 : O-2 : !
 ~~~~
 
-[TiO-17Yan.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-17Yan.tdb): TIO_ALPHA, type code %, sha256 `f79af7f26633b1d6…`
+[TiO-17Yan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-17Yan.tdb): TIO_ALPHA, type code %, sha256 `f79af7f26633b1d6…`
 
 ~~~~text
 83: PHASE TIO_ALPHA:I % 2 1 1 !
 84: CONST TIO_ALPHA:I : TI+2 : O-2 : !
 ~~~~
 
-[TiO-94Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/TiO-94Lee.tdb): TIO_ALPHA, type code %, sha256 `997ef7bf750652c5…`
+[TiO-94Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiO-94Lee.tdb): TIO_ALPHA, type code %, sha256 `997ef7bf750652c5…`
 
 ~~~~text
 87: PHASE TIO_ALPHA:I % 2 1 1 !
@@ -1312,8 +1312,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -1323,22 +1323,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

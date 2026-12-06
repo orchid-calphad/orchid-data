@@ -38,7 +38,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): BCC_A2, type code %B, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): BCC_A2, type code %B, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
@@ -68,7 +68,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:CU2SM
 
 ### TDB models of CU2SM (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): CU2SM, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): CU2SM, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 68: PHASE CU2SM % 2 2 1 !
@@ -98,7 +98,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:CU4SM
 
 ### TDB models of CU4SM (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): CU4SM, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): CU4SM, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 63: PHASE CU4SM % 2 4 1 !
@@ -129,7 +129,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:CU5SM_D2D
 
 ### TDB models of CU5SM_D2D (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): CU5SM_D2D, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): CU5SM_D2D, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 58: PHASE CU5SM_D2D % 2 5 1 !
@@ -159,7 +159,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:CU6SM
 
 ### TDB models of CU6SM (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): CU6SM, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): CU6SM, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 53: PHASE CU6SM % 2 6 1 !
@@ -195,7 +195,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:CUSM
 
 ### TDB models of CUSM (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): CUSM, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): CUSM, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 73: PHASE CUSM % 2 1 1 !
@@ -223,7 +223,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): FCC_A1, type code %A, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): FCC_A1, type code %A, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
@@ -249,7 +249,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): HCP_A3, type code %A, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): HCP_A3, type code %A, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
@@ -276,7 +276,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): LIQUID, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): LIQUID, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
@@ -304,7 +304,7 @@ _tdb: _tdb:CuSm-96Zhu.tdb:RHOMB_C19
 
 ### TDB models of RHOMB_C19 (1): PHASE and CONSTITUENT statements as written
 
-[CuSm-96Zhu.tdb](https://orchid-project.org/data/databases/sgte-binary/CuSm-96Zhu.tdb): RHOMB_C19, type code %, sha256 `c172df98a0ac4787…`
+[CuSm-96Zhu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuSm-96Zhu.tdb): RHOMB_C19, type code %, sha256 `c172df98a0ac4787…`
 
 ~~~~text
 48: PHASE RHOMB_C19 % 1 1 !
@@ -318,8 +318,8 @@ _assessment that models this phase; reports values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -329,22 +329,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

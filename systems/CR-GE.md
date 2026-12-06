@@ -4,7 +4,7 @@
 
 HTML: https://data.orchid-project.org/systems/CR-GE.html · Markdown: https://data.orchid-project.org/systems/CR-GE.md
 
-97 accepted literature values from 2 paper(s) (experimental 61, model 36); 3 calculated phase diagram(s). 21 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+97 accepted literature values from 2 paper(s) (experimental 63, model 34); 3 calculated phase diagram(s). 21 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CR-GE.json) · [CSV](https://data.orchid-project.org/systems/CR-GE.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CR-GE) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CR-GE/CrGe-09Li.json) · [phases (11)](https://data.orchid-project.org/phases/pages/CR-GE.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CR-GE.html) · [Markdown](https://data.orchid-project.org/systems/CR-GE.md)
 
@@ -12,8 +12,8 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 61 |
-| model | 36 |
+| experimental | 63 |
+| model | 34 |
 
 Table: Accepted values by property group
 
@@ -146,20 +146,20 @@ Table: Enthalpies of formation, Cr–Ge system (16)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Cr11Ge19 | [Cr11Ge19](https://data.orchid-project.org/compounds/Cr11Ge19.html) | -10.16 kJ/mol-atom | 298.15 | model | -1.079 (mp-aaabgzyh) |  | [1] Liu 2010 | Table 4, p. 7, row 12; `ORC-WUDG655ASY.ca522e` |  |
-| Cr11Ge19 | [Cr11Ge19](https://data.orchid-project.org/compounds/Cr11Ge19.html) | -7.28 kJ/mol-atom | 298.15 | experimental | -1.079 (mp-aaabgzyh) |  | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 11; `ORC-JUOGYNLXX5.6e916f` |  |
-| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -30.7 kJ/mol-atom | 1273 | experimental | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010; _cites Yassin 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900011-9) | p. 2; `ORC-DDPY5AV4XW.9b1320` | “The deduced enthalpies of formation for Cr11 Ge8 at 1305 K and 1273 K relative to both liquid components are about -28.6 kJ/mol-atom and -30.7 kJ/mol-atom, respectively.” |
-| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -28.6 kJ/mol-atom | 1305 | experimental | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010; _cites Yassin 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900011-9) | p. 2; `ORC-DDPY5AV4XW.66798b` | “The deduced enthalpies of formation for Cr11 Ge8 at 1305 K and 1273 K relative to both liquid components are about -28.6 kJ/mol-atom and -30.7 kJ/mol-atom, respectively.” |
-| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -16.19 kJ/mol-atom | 298.15 | model | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010 | Table 4, p. 7, row 8; `ORC-WMW5QZIUMC.fe8401` |  |
-| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -10.92 kJ/mol-atom | 298.15 | experimental | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 7; `ORC-RRUITAEIYM.4a9907` |  |
-| Cr3Ge |  | -19.3 unspecified ± 2.5 | 298.15 | model |  |  | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | p. 3; `ORC-FIZHRAX3MJ.de65ec` | “The reported standard enthalpies of formation at 298 K are -19.3 ± 2.5 kJ/mol atom for Cr0.75 Ge0.25 (Cr3 Ge) and -12.3 ± 2.5 kJ/mol-atom for Cr0.63 Ge0.37 (Cr5 Ge3 ).” |
+| Cr11Ge19 | [Cr11Ge19](https://data.orchid-project.org/compounds/Cr11Ge19.html) | -10.16 kJ/mol-atom | 298.15 | model | -1.079 (mp-aaabgzyh) |  | [1] Liu 2010 | Table 4, p. 7, row 12; `ORC-WUDG655ASY.04edcf` |  |
+| Cr11Ge19 | [Cr11Ge19](https://data.orchid-project.org/compounds/Cr11Ge19.html) | -7.28 kJ/mol-atom | 298.15 | experimental | -1.079 (mp-aaabgzyh) |  | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 11; `ORC-JUOGYNLXX5.53ed6a` |  |
+| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -30.7 kJ/mol-atom | 1273 | experimental | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010; _cites Yassin 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900011-9) | p. 2; `ORC-DDPY5AV4XW.dc0fab` | “The deduced enthalpies of formation for Cr11 Ge8 at 1305 K and 1273 K relative to both liquid components are about -28.6 kJ/mol-atom and -30.7 kJ/mol-atom, respectively.” |
+| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -28.6 kJ/mol-atom | 1305 | experimental | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010; _cites Yassin 1999_ [doi](https://doi.org/10.1016/s0966-9795%2898%2900011-9) | p. 2; `ORC-DDPY5AV4XW.e5ce04` | “The deduced enthalpies of formation for Cr11 Ge8 at 1305 K and 1273 K relative to both liquid components are about -28.6 kJ/mol-atom and -30.7 kJ/mol-atom, respectively.” |
+| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -16.19 kJ/mol-atom | 298.15 | model | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010 | Table 4, p. 7, row 8; `ORC-WMW5QZIUMC.2c5a70` |  |
+| Cr11Ge8 | [Cr11Ge8](https://data.orchid-project.org/compounds/Cr11Ge8.html) | -10.92 kJ/mol-atom | 298.15 | experimental | 0.724 (mp-aaabgmwh) |  | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 7; `ORC-RRUITAEIYM.75f196` |  |
+| Cr3Ge | [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | -19.3 kJ/mol-atom ± 2.5 | 298.15 | experimental | -10.8 (mp-aaaabepp) | -12.732 (oqmd-647110) | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | p. 3; `ORC-FIZHRAX3MJ.624b1a` | “The reported standard enthalpies of formation at 298 K are -19.3 ± 2.5 kJ/mol atom for Cr0.75 Ge0.25 (Cr3 Ge) and -12.3 ± 2.5 kJ/mol-atom for Cr0.63 Ge0.37 (Cr5 Ge3 ).” |
 | Cr3Ge | [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | -19.3 kJ/mol-atom ± 2.5 | 298.15 | experimental | -10.8 (mp-aaaabepp) | -12.732 (oqmd-647110) | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 1; `ORC-JC43FO644N.ee35b9` |  |
-| Cr3Ge | [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | -19.12 kJ/mol-atom | 298.15 | experimental | -10.8 (mp-aaaabepp) | -12.732 (oqmd-647110) | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 2; `ORC-WQZPJRIYBP.089b97` |  |
-| Cr3Ge | [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | -15.33 kJ/mol-atom | 298.15 | model | -10.8 (mp-aaaabepp) | -12.732 (oqmd-647110) | [1] Liu 2010 | Table 4, p. 7, row 3; `ORC-Y64YYBN6XM.088761` |  |
-| Cr5Ge3 |  | -12.3 unspecified ± 2.5 | 298.15 | model |  |  | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | p. 3; `ORC-FIZHRAX3MJ.2ba266` | “The reported standard enthalpies of formation at 298 K are -19.3 ± 2.5 kJ/mol atom for Cr0.75 Ge0.25 (Cr3 Ge) and -12.3 ± 2.5 kJ/mol-atom for Cr0.63 Ge0.37 (Cr5 Ge3 ).” |
-| CrGe | [CrGe](https://data.orchid-project.org/compounds/CrGe.html) | -13.85 kJ/mol-atom | 298.15 | model | 1.407 (mp-aaaabewj) | -1.042 (oqmd-1790912) | [1] Liu 2010 | Table 4, p. 7, row 10; `ORC-AEGTNE4V3R.c00b5c` |  |
-| CrGe | [CrGe](https://data.orchid-project.org/compounds/CrGe.html) | -10.25 kJ/mol-atom | 298.15 | experimental | 1.407 (mp-aaaabewj) | -1.042 (oqmd-1790912) | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 9; `ORC-57NY3YXVJ7.5ff086` |  |
-| αCr5Ge3 | [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | -16.3 kJ/mol-atom | 298.15 | model | 1.856 (mp-aaabgisq) | 1.106 (oqmd-13726) | [1] Liu 2010 | Table 4, p. 7, row 6; `ORC-P3R7LHZLX4.17f577` |  |
+| Cr3Ge | [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | -19.12 kJ/mol-atom | 298.15 | experimental | -10.8 (mp-aaaabepp) | -12.732 (oqmd-647110) | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 2; `ORC-WQZPJRIYBP.af3980` |  |
+| Cr3Ge | [Cr3Ge](https://data.orchid-project.org/compounds/Cr3Ge.html) | -15.33 kJ/mol-atom | 298.15 | model | -10.8 (mp-aaaabepp) | -12.732 (oqmd-647110) | [1] Liu 2010 | Table 4, p. 7, row 3; `ORC-Y64YYBN6XM.112b0c` |  |
+| Cr5Ge3 | [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | -12.3 kJ/mol-atom ± 2.5 | 298.15 | experimental | 1.856 (mp-aaabgisq) | 1.106 (oqmd-13726) | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | p. 3; `ORC-FIZHRAX3MJ.48a7fe` | “The reported standard enthalpies of formation at 298 K are -19.3 ± 2.5 kJ/mol atom for Cr0.75 Ge0.25 (Cr3 Ge) and -12.3 ± 2.5 kJ/mol-atom for Cr0.63 Ge0.37 (Cr5 Ge3 ).” |
+| CrGe | [CrGe](https://data.orchid-project.org/compounds/CrGe.html) | -13.85 kJ/mol-atom | 298.15 | model | 1.407 (mp-aaaabewj) | -1.042 (oqmd-1790912) | [1] Liu 2010 | Table 4, p. 7, row 10; `ORC-AEGTNE4V3R.2fac42` |  |
+| CrGe | [CrGe](https://data.orchid-project.org/compounds/CrGe.html) | -10.25 kJ/mol-atom | 298.15 | experimental | 1.407 (mp-aaaabewj) | -1.042 (oqmd-1790912) | [1] Liu 2010; _cites Lukashenko 1974_ | Table 4, p. 7, row 9; `ORC-57NY3YXVJ7.6140b3` |  |
+| αCr5Ge3 | [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | -16.3 kJ/mol-atom | 298.15 | model | 1.856 (mp-aaabgisq) | 1.106 (oqmd-13726) | [1] Liu 2010 | Table 4, p. 7, row 6; `ORC-P3R7LHZLX4.22020a` |  |
 | αCr5Ge3 | [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | -15.7 kJ/mol-atom ± 1 | 298.15 | experimental | 1.856 (mp-aaabgisq) | 1.106 (oqmd-13726) | [1] Liu 2010; _cites Kleppa 1990_ | Table 4, p. 7, row 5; `ORC-VYDTBVQGR6.7e076a` |  |
 | αCr5Ge3 | [Cr5Ge3](https://data.orchid-project.org/compounds/Cr5Ge3.html) | -12.3 kJ/mol-atom ± 2.5 | 298.15 | experimental | 1.856 (mp-aaabgisq) | 1.106 (oqmd-13726) | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 4; `ORC-6HTTW5327W.8f41bd` |  |
 
@@ -181,16 +181,16 @@ Table: Formation, Cr–Ge system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -16.47 kJ/mol-atom | 1530 | Cr0.63Ge0.37; _alloy: Ge 0.37_ | model | [1] Liu 2010 | Table 4, p. 7, row 31; `ORC-2FIN35TU4G.48559a` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -16.34 kJ/mol-atom | 1530 | Cr0.63Ge0.37; _alloy: Ge 0.37_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 30; `ORC-2J4IQSP6P5.455370` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -17.38 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 24; `ORC-5DSEUH4NK2.4030f3` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -19.22 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 23; `ORC-SHBHPLOWRZ.b6ec88` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -15.73 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | model | [1] Liu 2010 | Table 4, p. 7, row 25; `ORC-UYMP4Q5VIC.b34be0` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -18.07 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 22; `ORC-ZDS7SVJW37.6c99b2` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -13.4 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | model | [1] Liu 2010 | Table 4, p. 7, row 29; `ORC-2ZFWAB5PU5.0670bd` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -13.69 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 27; `ORC-D4GO4RDBQ3.0b66ef` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -14.37 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 26; `ORC-D6O6WD7FEM.41ccc1` |  |
-| Gibbs energy of formation; _printed: ΔfG0 1530_ | -14.51 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 28; `ORC-SQKDM2MIIO.7c252f` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -16.47 kJ/mol-atom | 1530 | Cr0.63Ge0.37; _alloy: Ge 0.37_ | model | [1] Liu 2010 | Table 4, p. 7, row 31; `ORC-2FIN35TU4G.fbc7a7` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -16.34 kJ/mol-atom | 1530 | Cr0.63Ge0.37; _alloy: Ge 0.37_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 30; `ORC-2J4IQSP6P5.b564d3` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -17.38 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 24; `ORC-5DSEUH4NK2.49f55d` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -19.22 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 23; `ORC-SHBHPLOWRZ.eea3db` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -15.73 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | model | [1] Liu 2010 | Table 4, p. 7, row 25; `ORC-UYMP4Q5VIC.6379be` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -18.07 kJ/mol-atom | 1530 | Cr0.75Ge0.25; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 22; `ORC-ZDS7SVJW37.199ad9` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -13.4 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | model | [1] Liu 2010 | Table 4, p. 7, row 29; `ORC-2ZFWAB5PU5.2f126c` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -13.69 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 27; `ORC-D4GO4RDBQ3.5a325c` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -14.37 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 26; `ORC-D6O6WD7FEM.522fe0` |  |
+| Gibbs energy of formation; _printed: ΔfG0 1530_ | -14.51 kJ/mol-atom | 1530 | Cr0.8Ge0.2; _alloy: Ge 0.2_ | experimental | [1] Liu 2010; _cites Zarembo 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2901551-1) | Table 4, p. 7, row 28; `ORC-SQKDM2MIIO.acb85c` |  |
 
 ### Heat capacity / entropy / enthalpy (9)
 
@@ -198,15 +198,15 @@ Table: Heat capacity / entropy / enthalpy, Cr–Ge system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S0 298_ | 31.7 J/mol-atom/K | 298.15 | Cr11Ge19; _alloy: Ge 0.633333_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 20; `ORC-JJU3CGVLU7.826061` |  |
-| Entropy; _printed: S0 298_ | 29.83 J/mol-atom/K | 298.15 | Cr11Ge19; _alloy: Ge 0.633333_ | model | [1] Liu 2010 | Table 4, p. 7, row 21; `ORC-K3BVTYBHGX.4b5efe` |  |
-| Entropy; _printed: S0 298_ | 26.07 J/mol-atom/K | 298.15 | Cr11Ge8; _alloy: Ge 0.421053_ | model | [1] Liu 2010 | Table 4, p. 7, row 17; `ORC-YYW7THDQNF.e8b9f3` |  |
-| Entropy; _printed: S0 298_ | 27.07 J/mol-atom/K | 298.15 | Cr3Ge; _alloy: Ge 0.25_ | model | [1] Liu 2010 | Table 4, p. 7, row 14; `ORC-7FHQW3MIEJ.914b84` |  |
-| Entropy; _printed: S0 298_ | 26 J/mol-atom/K | 298.15 | Cr3Ge; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 13; `ORC-AET63ATDZX.bb7fb2` |  |
-| Entropy; _printed: S0 298_ | 30.6 J/mol-atom/K | 298.15 | CrGe; _alloy: Ge 0.5_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 18; `ORC-5L35TGCFAL.ec28c3` |  |
-| Entropy; _printed: S0 298_ | 29.03 J/mol-atom/K | 298.15 | CrGe; _alloy: Ge 0.5_ | model | [1] Liu 2010 | Table 4, p. 7, row 19; `ORC-T67FXB2LOH.21706a` |  |
-| Entropy; _printed: S0 298_ | 29.6 J/mol-atom/K | 298.15 | αCr5Ge3; _alloy: Ge 0.375_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 15; `ORC-2ALE6E3FVH.dae7b0` |  |
-| Entropy; _printed: S0 298_ | 26.87 J/mol-atom/K | 298.15 | αCr5Ge3; _alloy: Ge 0.375_ | model | [1] Liu 2010 | Table 4, p. 7, row 16; `ORC-MIBJDCHPWM.3f735f` |  |
+| Entropy; _printed: S0 298_ | 31.7 J/mol-atom/K | 298.15 | Cr11Ge19; _alloy: Ge 0.633333_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 20; `ORC-JJU3CGVLU7.b02b38` |  |
+| Entropy; _printed: S0 298_ | 29.83 J/mol-atom/K | 298.15 | Cr11Ge19; _alloy: Ge 0.633333_ | model | [1] Liu 2010 | Table 4, p. 7, row 21; `ORC-K3BVTYBHGX.4b2f2d` |  |
+| Entropy; _printed: S0 298_ | 26.07 J/mol-atom/K | 298.15 | Cr11Ge8; _alloy: Ge 0.421053_ | model | [1] Liu 2010 | Table 4, p. 7, row 17; `ORC-YYW7THDQNF.cd0b4f` |  |
+| Entropy; _printed: S0 298_ | 27.07 J/mol-atom/K | 298.15 | Cr3Ge; _alloy: Ge 0.25_ | model | [1] Liu 2010 | Table 4, p. 7, row 14; `ORC-7FHQW3MIEJ.ce51d4` |  |
+| Entropy; _printed: S0 298_ | 26 J/mol-atom/K | 298.15 | Cr3Ge; _alloy: Ge 0.25_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 13; `ORC-AET63ATDZX.8f0a1c` |  |
+| Entropy; _printed: S0 298_ | 30.6 J/mol-atom/K | 298.15 | CrGe; _alloy: Ge 0.5_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 18; `ORC-5L35TGCFAL.2f373a` |  |
+| Entropy; _printed: S0 298_ | 29.03 J/mol-atom/K | 298.15 | CrGe; _alloy: Ge 0.5_ | model | [1] Liu 2010 | Table 4, p. 7, row 19; `ORC-T67FXB2LOH.3c9d17` |  |
+| Entropy; _printed: S0 298_ | 29.6 J/mol-atom/K | 298.15 | αCr5Ge3; _alloy: Ge 0.375_ | experimental | [1] Liu 2010; _cites Gokhale 1986_ [doi](https://doi.org/10.1007/bf02867813) | Table 4, p. 7, row 15; `ORC-2ALE6E3FVH.656110` |  |
+| Entropy; _printed: S0 298_ | 26.87 J/mol-atom/K | 298.15 | αCr5Ge3; _alloy: Ge 0.375_ | model | [1] Liu 2010 | Table 4, p. 7, row 16; `ORC-MIBJDCHPWM.99f967` |  |
 
 ## Sources
 
@@ -217,10 +217,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -230,42 +230,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

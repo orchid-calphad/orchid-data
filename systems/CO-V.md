@@ -152,61 +152,61 @@ Table: Enthalpies of formation, Co–V system (55)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Co3V |  | -16.3103 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 8; `ORC-DD374OL74D` |  |
-| Co3V |  | -7.2976 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 11; `ORC-QAIII4KUMU` |  |
-| Co3V |  | -7.1374 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 7; `ORC-PHRU4NQ5CT` |  |
-| Co3V |  | -7.0055 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 10; `ORC-BO42QNAHFH` |  |
-| Co3V |  | -1.3604 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 4; `ORC-BNGDYTKBIZ` |  |
-| Co3V |  | -6.000e-4 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 3; `ORC-DDIXQSLYF6` |  |
-| Co3V |  | 1.1026 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 1; `ORC-NUGYEFNDZM` |  |
-| Co3V |  | 1.7914 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 6; `ORC-YZJXUT3IKL` |  |
-| Co3V |  | 4.4217 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 12; `ORC-UL2KXUEW66` |  |
-| Co3V |  | 4.5149 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 5; `ORC-7C2YMW7A77` |  |
-| Co3V |  | 7.0017 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 9; `ORC-VLFCSVZM2Q` |  |
-| Co3V |  | 8.4967 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 16; `ORC-6ZZU27SDIK` |  |
-| Co3V |  | 9.8872 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 14; `ORC-JHN7POPRKN` |  |
-| Co3V |  | 13.9387 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 13; `ORC-2OVRJO3IAD` |  |
-| Co3V |  | 17.3899 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 15; `ORC-SZ65PHMG2Q` |  |
-| Co3V |  | 23.2844 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 2; `ORC-6SODOQ4MGY` |  |
-| CoV3 |  | -18.9595 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 19; `ORC-4T2NOFYF4Y` |  |
-| CoV3 |  | -2.6519 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 18; `ORC-YO25DK7EV4` |  |
-| CoV3 |  | 4.642 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 20; `ORC-3SRRMHKM5B` |  |
-| CoV3 |  | 9.1849 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 17; `ORC-RACHXT46RW` |  |
-| bcc |  | -2.845 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 17; `ORC-FXFJKQHZZV` |  |
-| bcc |  | -2.845 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 9; `ORC-XBRUG5EF45.350c25` |  |
-| bcc |  | -1.637 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 18; `ORC-XG3GNB6RMF` |  |
-| bcc |  | -1.445 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 19; `ORC-OGVDEIKLWQ` |  |
-| bcc |  | -1.445 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 10; `ORC-WKCNEY3JHT.91fa9d` |  |
-| bcc |  | -0.876 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 20; `ORC-D6KOZC2MOT` |  |
-| fcc |  | -9.75 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 7; `ORC-A6Y367GBWE` |  |
-| fcc |  | -9.75 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 4; `ORC-QNFDDQCFRA.35ccb5` |  |
-| fcc |  | -9.04 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 3; `ORC-2SMDMCLMSH.5e8ac3` |  |
-| fcc |  | -9.04 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 5; `ORC-D7JF4G5AGH` |  |
-| fcc |  | -8.861 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 8; `ORC-CYRMJB74CX` |  |
-| fcc |  | -8.651 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 6; `ORC-GPKNUOX7S7` |  |
-| fcc |  | -7.071 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 4; `ORC-MW3ZQJ6O7E` |  |
-| fcc |  | -7.03 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 3; `ORC-GNXKZJUIBK` |  |
-| fcc |  | -7.03 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 2; `ORC-P5LQZ6SY3W.8f351d` |  |
-| fcc |  | -4.1 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 1; `ORC-AU2XOWJ2LW.742aa0` |  |
-| fcc |  | -4.1 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 1; `ORC-WEIKVNCEON` |  |
-| fcc |  | -3.821 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 2; `ORC-F6INHVTDKW` |  |
+| Co3V |  | -16.3103 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 8; `ORC-DD374OL74D.e5534f` |  |
+| Co3V |  | -7.2976 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 11; `ORC-QAIII4KUMU.b576e6` |  |
+| Co3V |  | -7.1374 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 7; `ORC-PHRU4NQ5CT.d8ddc3` |  |
+| Co3V |  | -7.0055 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 10; `ORC-BO42QNAHFH.73b1da` |  |
+| Co3V |  | -1.3604 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 4; `ORC-BNGDYTKBIZ.d0e203` |  |
+| Co3V |  | -6.000e-4 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 3; `ORC-DDIXQSLYF6.fccdc5` |  |
+| Co3V |  | 1.1026 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 1; `ORC-NUGYEFNDZM.dc3710` |  |
+| Co3V |  | 1.7914 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 6; `ORC-YZJXUT3IKL.b5edb1` |  |
+| Co3V |  | 4.4217 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 12; `ORC-UL2KXUEW66.502efb` |  |
+| Co3V |  | 4.5149 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 5; `ORC-7C2YMW7A77.bef803` |  |
+| Co3V |  | 7.0017 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 9; `ORC-VLFCSVZM2Q.ef2bb9` |  |
+| Co3V |  | 8.4967 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 16; `ORC-6ZZU27SDIK.f8a961` |  |
+| Co3V |  | 9.8872 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 14; `ORC-JHN7POPRKN.0d4ff0` |  |
+| Co3V |  | 13.9387 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 13; `ORC-2OVRJO3IAD.e9a48e` |  |
+| Co3V |  | 17.3899 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 15; `ORC-SZ65PHMG2Q.3e3eab` |  |
+| Co3V |  | 23.2844 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 2; `ORC-6SODOQ4MGY.6f2bf9` |  |
+| CoV3 |  | -18.9595 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 19; `ORC-4T2NOFYF4Y.037d1d` |  |
+| CoV3 |  | -2.6519 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 18; `ORC-YO25DK7EV4.4da5c3` |  |
+| CoV3 |  | 4.642 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 20; `ORC-3SRRMHKM5B.227127` |  |
+| CoV3 |  | 9.1849 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 17; `ORC-RACHXT46RW.197668` |  |
+| bcc |  | -2.845 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 17; `ORC-FXFJKQHZZV.c1c7b8` |  |
+| bcc |  | -2.845 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 9; `ORC-XBRUG5EF45.005e0a` |  |
+| bcc |  | -1.637 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 18; `ORC-XG3GNB6RMF.90a1cb` |  |
+| bcc |  | -1.445 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 19; `ORC-OGVDEIKLWQ.2da2e6` |  |
+| bcc |  | -1.445 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 10; `ORC-WKCNEY3JHT.366136` |  |
+| bcc |  | -0.876 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 20; `ORC-D6KOZC2MOT.58469c` |  |
+| fcc |  | -9.75 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 7; `ORC-A6Y367GBWE.a4cd36` |  |
+| fcc |  | -9.75 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 4; `ORC-QNFDDQCFRA.c3e946` |  |
+| fcc |  | -9.04 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 3; `ORC-2SMDMCLMSH.e0ce0b` |  |
+| fcc |  | -9.04 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 5; `ORC-D7JF4G5AGH.bd203b` |  |
+| fcc |  | -8.861 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 8; `ORC-CYRMJB74CX.77036b` |  |
+| fcc |  | -8.651 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 6; `ORC-GPKNUOX7S7.066987` |  |
+| fcc |  | -7.071 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 4; `ORC-MW3ZQJ6O7E.a95308` |  |
+| fcc |  | -7.03 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 3; `ORC-GNXKZJUIBK.c74cfe` |  |
+| fcc |  | -7.03 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 2; `ORC-P5LQZ6SY3W.d5d6ca` |  |
+| fcc |  | -4.1 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 1; `ORC-AU2XOWJ2LW.8a481e` |  |
+| fcc |  | -4.1 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 1; `ORC-WEIKVNCEON.025b15` |  |
+| fcc |  | -3.821 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 2; `ORC-F6INHVTDKW.c9b931` |  |
 | σ |  | -11.225 kJ/mol-atom ± 0.85 | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 11; `ORC-UJJXYBJ42H` |  |
 | σ |  | -11.225 kJ/mol-atom ± 0.85 | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 6; `ORC-WF7GSIO23T.12951a` |  |
-| σ |  | -11.005 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 13; `ORC-5KBWMK5IJJ` |  |
-| σ |  | -11.005 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 7; `ORC-IXDSYJ3JRZ.03b816` |  |
-| σ |  | -10.88 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 9; `ORC-FNHDX46H7J` |  |
-| σ |  | -10.88 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 5; `ORC-Q6OEQ6HS6K.c27469` |  |
-| σ |  | -10.87 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 12; `ORC-XLPKYJHMOI` |  |
-| σ |  | -10.818 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 14; `ORC-HFSELBLM2Z` |  |
-| σ |  | -10.805 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 10; `ORC-VQORDATBBU` |  |
-| σ |  | -10.365 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 16; `ORC-C4MP5WGRG6` |  |
-| σ |  | -10 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 8; `ORC-IUKOSILTDB.8d5254` |  |
-| σ |  | -10 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 15; `ORC-TRZLG3DQPK` |  |
-| σ |  | -1.9192 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 24; `ORC-3KFV6SG6OR` |  |
-| σ |  | -0.2289 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 25; `ORC-BV3DGGBE7C` |  |
-| σ |  | 0.7562 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 22; `ORC-C7T5SRREBV` |  |
-| σ |  | 1.5473 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 23; `ORC-ZDHDJPBNKW` |  |
-| σ |  | 5.6217 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 21; `ORC-ABFFEBVUDH` |  |
+| σ |  | -11.005 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 13; `ORC-5KBWMK5IJJ.03260a` |  |
+| σ |  | -11.005 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 7; `ORC-IXDSYJ3JRZ.838dc4` |  |
+| σ |  | -10.88 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 9; `ORC-FNHDX46H7J.62c89b` |  |
+| σ |  | -10.88 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 5; `ORC-Q6OEQ6HS6K.80a4ea` |  |
+| σ |  | -10.87 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 12; `ORC-XLPKYJHMOI.6cd8ea` |  |
+| σ |  | -10.818 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 14; `ORC-HFSELBLM2Z.5dd0f3` |  |
+| σ |  | -10.805 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 10; `ORC-VQORDATBBU.33d0a1` |  |
+| σ |  | -10.365 kJ/mol-atom | 1473 | model |  |  | [1] Bratberg 2003 | Table 3, p. 6, row 16; `ORC-C4MP5WGRG6.3d3205` |  |
+| σ |  | -10 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 8; `ORC-IUKOSILTDB.21d97c` |  |
+| σ |  | -10 kJ/mol-atom | 1473 | experimental |  |  | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 3, p. 6, row 15; `ORC-TRZLG3DQPK.96e2d6` |  |
+| σ |  | -1.9192 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 24; `ORC-3KFV6SG6OR.4da57a` |  |
+| σ |  | -0.2289 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 25; `ORC-BV3DGGBE7C.ba6a5a` |  |
+| σ |  | 0.7562 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 22; `ORC-C7T5SRREBV.1dc9f0` |  |
+| σ |  | 1.5473 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 23; `ORC-ZDHDJPBNKW.05dcb4` |  |
+| σ |  | 5.6217 kJ/mol-atom | 0 | DFT |  |  | [4] Wang 2020 | Table 2, p. 20, row 21; `ORC-ABFFEBVUDH.100c21` |  |
 
 ## Other properties
 
@@ -229,25 +229,25 @@ Table: Formation, Co–V system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: Entropy of Formation_ | 1.07 unknown | 1473 | bcc; _alloy: Co 0.05, V 0.95_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 10; `ORC-WKCNEY3JHT.2d1820` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.57 unknown | 1473 | bcc; _alloy: Co 0.1, V 0.9_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 9; `ORC-XBRUG5EF45.8500e3` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.81 unknown | 1473 | fcc; _alloy: Co 0.7, V 0.3_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 3; `ORC-2SMDMCLMSH.fecd8c` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.07 unknown | 1473 | fcc; _alloy: Co 0.9, V 0.1_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 1; `ORC-AU2XOWJ2LW.ce6c2d` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.52 unknown | 1473 | fcc; _alloy: Co 0.8, V 0.2_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 2; `ORC-P5LQZ6SY3W.c0b09f` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.91 unknown | 1473 | fcc; _alloy: Co 0.65, V 0.35_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 4; `ORC-QNFDDQCFRA.60b1a0` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.87 unknown | 1473 | σ; _alloy: Co 0.35, V 0.65_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 8; `ORC-IUKOSILTDB.f6648c` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.79 unknown | 1473 | σ; _alloy: Co 0.4, V 0.6_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 7; `ORC-IXDSYJ3JRZ.b526c3` |  |
-| Entropy of formation; _printed: Entropy of Formation_ | 1.96 unknown | 1473 | σ; _alloy: Co 0.55, V 0.45_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 5; `ORC-Q6OEQ6HS6K.4afe83` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.07 unknown | 1473 | bcc; _alloy: Co 0.05, V 0.95_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 10; `ORC-WKCNEY3JHT.5a82e3` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.57 unknown | 1473 | bcc; _alloy: Co 0.1, V 0.9_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 9; `ORC-XBRUG5EF45.e14604` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.81 unknown | 1473 | fcc; _alloy: Co 0.7, V 0.3_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 3; `ORC-2SMDMCLMSH.55dc41` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.07 unknown | 1473 | fcc; _alloy: Co 0.9, V 0.1_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 1; `ORC-AU2XOWJ2LW.b34e73` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.52 unknown | 1473 | fcc; _alloy: Co 0.8, V 0.2_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 2; `ORC-P5LQZ6SY3W.194a86` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.91 unknown | 1473 | fcc; _alloy: Co 0.65, V 0.35_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 4; `ORC-QNFDDQCFRA.615156` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.87 unknown | 1473 | σ; _alloy: Co 0.35, V 0.65_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 8; `ORC-IUKOSILTDB.de5fcc` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.79 unknown | 1473 | σ; _alloy: Co 0.4, V 0.6_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 7; `ORC-IXDSYJ3JRZ.a6495f` |  |
+| Entropy of formation; _printed: Entropy of Formation_ | 1.96 unknown | 1473 | σ; _alloy: Co 0.55, V 0.45_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 5; `ORC-Q6OEQ6HS6K.271000` |  |
 | Entropy of formation; _printed: Entropy of Formation_ | 1.91 unknown ± 2 | 1473 | σ; _alloy: Co 0.5, V 0.5_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 6; `ORC-WF7GSIO23T.14933f` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -3.021 kJ/mol-atom | 1473 | bcc; _alloy: Co 0.05, V 0.95_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 10; `ORC-WKCNEY3JHT.07ab4a` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -5.158 kJ/mol-atom | 1473 | bcc; _alloy: Co 0.1, V 0.9_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 9; `ORC-XBRUG5EF45.7f311c` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -11.706 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.7, V 0.3_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 3; `ORC-2SMDMCLMSH.94311c` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -5.676 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.9, V 0.1_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 1; `ORC-AU2XOWJ2LW.38d3f4` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -9.279 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.8, V 0.2_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 2; `ORC-P5LQZ6SY3W.c8b3d3` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -12.563 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.65, V 0.35_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 4; `ORC-QNFDDQCFRA.f8e04d` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -12.755 kJ/mol-atom | 1473 | σ; _alloy: Co 0.35, V 0.65_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 8; `ORC-IUKOSILTDB.c0244e` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -13.642 kJ/mol-atom | 1473 | σ; _alloy: Co 0.4, V 0.6_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 7; `ORC-IXDSYJ3JRZ.e5cd7c` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -13.767 kJ/mol-atom | 1473 | σ; _alloy: Co 0.55, V 0.45_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 5; `ORC-Q6OEQ6HS6K.76b610` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -3.021 kJ/mol-atom | 1473 | bcc; _alloy: Co 0.05, V 0.95_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 10; `ORC-WKCNEY3JHT.72d1a0` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -5.158 kJ/mol-atom | 1473 | bcc; _alloy: Co 0.1, V 0.9_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 9; `ORC-XBRUG5EF45.893bc8` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -11.706 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.7, V 0.3_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 3; `ORC-2SMDMCLMSH.66daed` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -5.676 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.9, V 0.1_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 1; `ORC-AU2XOWJ2LW.68c5ac` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -9.279 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.8, V 0.2_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 2; `ORC-P5LQZ6SY3W.8ee5de` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -12.563 kJ/mol-atom | 1473 | fcc; _alloy: Co 0.65, V 0.35_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 4; `ORC-QNFDDQCFRA.90a68e` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -12.755 kJ/mol-atom | 1473 | σ; _alloy: Co 0.35, V 0.65_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 8; `ORC-IUKOSILTDB.e74e3a` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -13.642 kJ/mol-atom | 1473 | σ; _alloy: Co 0.4, V 0.6_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 7; `ORC-IXDSYJ3JRZ.9f3dcf` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -13.767 kJ/mol-atom | 1473 | σ; _alloy: Co 0.55, V 0.45_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 5; `ORC-Q6OEQ6HS6K.a97428` |  |
 | Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -14.068 kJ/mol-atom ± 3.8 | 1473 | σ; _alloy: Co 0.5, V 0.5_ | experimental | [1] Bratberg 2003; _cites Spencer 1976_ [doi](https://doi.org/10.1016/0021-9614%2876%2990028-8) | Table 2, p. 6, row 6; `ORC-WF7GSIO23T.fba13b` |  |
 
 ### Mixing / partial (2)
@@ -256,8 +256,8 @@ Table: Mixing / partial, Co–V system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of mixing; _printed: ΔGmag_ | 0 kJ/mol (basis unstated) | 298.15 | σ; _alloy: Co 0.866, V 0.134_ | unspecified | [4] Wang 2020 | Table 4, p. 24, row 1; `ORC-5GKWY3GVHU` |  |
-| Gibbs energy of mixing; _printed: ΔGmag_ | -3.849 kJ/mol (basis unstated) | 298.15 | σ; _alloy: Co 0.866, V 0.134_ | unspecified | [4] Wang 2020 | Table 4, p. 24, row 2; `ORC-TQ3GZVFBER` |  |
+| Gibbs energy of mixing; _printed: ΔGmag_ | 0 kJ/mol (basis unstated) | 298.15 | σ; _alloy: Co 0.866, V 0.134_ | unspecified | [4] Wang 2020 | Table 4, p. 24, row 1; `ORC-5GKWY3GVHU.590561` |  |
+| Gibbs energy of mixing; _printed: ΔGmag_ | -3.849 kJ/mol (basis unstated) | 298.15 | σ; _alloy: Co 0.866, V 0.134_ | unspecified | [4] Wang 2020 | Table 4, p. 24, row 2; `ORC-TQ3GZVFBER.450ea9` |  |
 
 ## Sources
 
@@ -270,10 +270,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -283,42 +283,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

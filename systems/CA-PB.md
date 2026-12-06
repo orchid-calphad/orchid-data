@@ -119,35 +119,35 @@ Table: Enthalpies of formation, Ca–Pb system (29)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -69.577 kJ/mol-atom | 300 | model | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [1] Cartigny 2004 | Table 2, p. 3, row 8; `ORC-26OFWWHHVQ` |  |
-| Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -69.577 kJ/mol-atom | 300 | model | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 4; `ORC-RTPSUJ6ZCH` |  |
-| Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -66.305 kJ/mol-atom | 300 | model | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008 | Table 5, p. 8, row 5; `ORC-FPAY4SRRJJ` |  |
+| Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -69.577 kJ/mol-atom | 300 | model | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [1] Cartigny 2004 | Table 2, p. 3, row 8; `ORC-26OFWWHHVQ.688d37` |  |
+| Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -69.577 kJ/mol-atom | 300 | model | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 4; `ORC-RTPSUJ6ZCH.ba3217` |  |
+| Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -66.305 kJ/mol-atom | 300 | model | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008 | Table 5, p. 8, row 5; `ORC-FPAY4SRRJJ.0cb3d8` |  |
 | Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -62 kJ/mol-atom ± 2 | 300 | experimental | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 1; `ORC-DRQY4EDHMG` |  |
 | Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -59 kJ/mol-atom ± 1.5 | 300 | experimental | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008; _cites Bouirden 1984_ | Table 5, p. 8, row 3; `ORC-INPTZVNKKX` |  |
 | Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -59 kJ/mol-atom ± 5 | 300 | experimental | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [2] Idbenali 2008; _cites Notin 1989_ [doi](https://doi.org/10.1016/0022-5088%2889%2990177-x) | Table 5, p. 8, row 2; `ORC-NTVCF44WPZ` |  |
 | Ca2Pb | [Ca2Pb](https://data.orchid-project.org/compounds/Ca2Pb.html) | -59 kJ/mol-atom ± 1.5 | 300 | experimental | -53.157 (mp-aaaabtcg) | -54.694 (oqmd-10998) | [1] Cartigny 2004; _cites Bouirden 1984_ | Table 2, p. 3, row 7; `ORC-RX7ZVH6AKG` |  |
-| Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -69.354 kJ/mol-atom | 300 | model | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [1] Cartigny 2004 | Table 2, p. 3, row 6; `ORC-462CZOYKID` |  |
-| Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -69.354 kJ/mol-atom | 300 | model | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 8; `ORC-YWMZKKVX56` |  |
-| Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -64.032 kJ/mol-atom | 300 | model | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [2] Idbenali 2008 | Table 5, p. 8, row 9; `ORC-PG4UPJCWGB` |  |
+| Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -69.354 kJ/mol-atom | 300 | model | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [1] Cartigny 2004 | Table 2, p. 3, row 6; `ORC-462CZOYKID.c8702f` |  |
+| Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -69.354 kJ/mol-atom | 300 | model | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 8; `ORC-YWMZKKVX56.7e2d5d` |  |
+| Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -64.032 kJ/mol-atom | 300 | model | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [2] Idbenali 2008 | Table 5, p. 8, row 9; `ORC-PG4UPJCWGB.8e103e` |  |
 | Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -56 kJ/mol-atom ± 5 | 300 | experimental | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [2] Idbenali 2008; _cites Notin 1989_ [doi](https://doi.org/10.1016/0022-5088%2889%2990177-x) | Table 5, p. 8, row 7; `ORC-CMPX5LC4JT` |  |
 | Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -56 kJ/mol-atom ± 1 | 300 | experimental | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [1] Cartigny 2004; _cites Bouirden 1984_ | Table 2, p. 3, row 5; `ORC-JCGTLRZTGV` |  |
 | Ca5Pb3 | [Ca5Pb3](https://data.orchid-project.org/compounds/Ca5Pb3.html) | -56 kJ/mol-atom ± 1 | 300 | experimental | -50.319 (mp-aaacpgte) | -51.959 (oqmd-55254) | [2] Idbenali 2008; _cites Bouirden 1984_ | Table 5, p. 8, row 6; `ORC-PMP6WF4RGT` |  |
-| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -58.664 kJ/mol-atom | 1040 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 12; `ORC-5CT2JJ3DIW` |  |
-| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -58.664 kJ/mol-atom | 1040 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [1] Cartigny 2004 | Table 2, p. 3, row 4; `ORC-E2M4QT2UHW` |  |
+| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -58.664 kJ/mol-atom | 1040 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 12; `ORC-5CT2JJ3DIW.8d0db1` |  |
+| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -58.664 kJ/mol-atom | 1040 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [1] Cartigny 2004 | Table 2, p. 3, row 4; `ORC-E2M4QT2UHW.d30b42` |  |
 | CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -57 kJ/mol-atom ± 2 | 1040 | experimental | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008; _cites Bouirden 1984_ | Table 5, p. 8, row 10; `ORC-TPLOTPL4WD` |  |
 | CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -57 kJ/mol-atom ± 2 | 1040 | experimental | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [1] Cartigny 2004; _cites Bouirden 1984_ | Table 2, p. 3, row 3; `ORC-YH5IZHGAMN` |  |
-| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -55.78 kJ/mol-atom | 300 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008 | Table 5, p. 8, row 13; `ORC-5FQK6RLRV6` |  |
-| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -52.865 kJ/mol-atom | 300 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008 | Table 5, p. 8, row 14; `ORC-6ZLIIJWT6L` |  |
+| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -55.78 kJ/mol-atom | 300 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008 | Table 5, p. 8, row 13; `ORC-5FQK6RLRV6.c63ccd` |  |
+| CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -52.865 kJ/mol-atom | 300 | model | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008 | Table 5, p. 8, row 14; `ORC-6ZLIIJWT6L.1f99ee` |  |
 | CaPb | [CaPb](https://data.orchid-project.org/compounds/CaPb.html) | -52 kJ/mol-atom ± 5 | 300 | experimental | -50.257 (mp-aaaabdqo) | -51.19 (oqmd-28966) | [2] Idbenali 2008; _cites Notin 1989_ [doi](https://doi.org/10.1016/0022-5088%2889%2990177-x) | Table 5, p. 8, row 11; `ORC-EEZLEZRAVO` |  |
-| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -36.251 kJ/mol-atom | 900 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [1] Cartigny 2004 | Table 2, p. 3, row 2; `ORC-F63SMGLFSE` |  |
-| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -36.251 kJ/mol-atom | 900 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 17; `ORC-HQCKQ5AGCR` |  |
+| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -36.251 kJ/mol-atom | 900 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [1] Cartigny 2004 | Table 2, p. 3, row 2; `ORC-F63SMGLFSE.1d9f12` |  |
+| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -36.251 kJ/mol-atom | 900 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 17; `ORC-HQCKQ5AGCR.0a9857` |  |
 | CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -35 kJ/mol-atom ± 0.3 | 900 | experimental | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [1] Cartigny 2004; _cites Bouirden 1984_ | Table 2, p. 3, row 1; `ORC-TOWLZTJ2AH` |  |
 | CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -35 kJ/mol-atom ± 0.3 | 900 | experimental | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008; _cites Bouirden 1984_ | Table 5, p. 8, row 16; `ORC-WYUVGUXXZD` |  |
 | CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -34 kJ/mol-atom ± 0.5 | 300 | experimental | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008; _cites Notin 1989_ [doi](https://doi.org/10.1016/0022-5088%2889%2990177-x) | Table 5, p. 8, row 19; `ORC-AH7AAOAJWZ` |  |
-| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -33.966 kJ/mol-atom | 300 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008 | Table 5, p. 8, row 21; `ORC-FTHWSN3N76` |  |
+| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -33.966 kJ/mol-atom | 300 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008 | Table 5, p. 8, row 21; `ORC-FTHWSN3N76.cb411f` |  |
 | CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -33.8 kJ/mol-atom ± 1.4 | 800 | experimental | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008; _cites Nouri 1985_ [doi](https://doi.org/10.1016/0040-6031%2885%2987099-4) | Table 5, p. 8, row 15; `ORC-AMGDFSUCY5` |  |
 | CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -33.2 kJ/mol-atom ± 2 | 300 | experimental | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 18; `ORC-D5LWL4JMJH` |  |
-| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -32.358 kJ/mol-atom | 300 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008 | Table 5, p. 8, row 20; `ORC-YLXNO5FYWI` |  |
+| CaPb3 | [CaPb3](https://data.orchid-project.org/compounds/CaPb3.html) | -32.358 kJ/mol-atom | 300 | model | -28.013 (mp-aaaabekj) | -32.338 (oqmd-18782) | [2] Idbenali 2008 | Table 5, p. 8, row 20; `ORC-YLXNO5FYWI.7c8440` |  |
 
 ## Other properties
 
@@ -173,17 +173,17 @@ Table: Mixing / partial, Ca–Pb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing | -57.297 kJ/mol-atom | 1020 | Ca2Pb(l); _alloy: Pb 0.333333_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 30; `ORC-2OS4DR4IGR.e83fdd` |  |
+| Enthalpy of mixing | -57.297 kJ/mol-atom | 1020 | Ca2Pb(l); _alloy: Pb 0.333333_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 30; `ORC-2OS4DR4IGR.da49eb` |  |
 | Enthalpy of mixing | -54 kJ/mol-atom ± 2.5 | 1020 | Ca2Pb(l); _alloy: Pb 0.333333_ | experimental | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 28; `ORC-67R62WBVGI.f4efec` |  |
-| Enthalpy of mixing | -53.756 kJ/mol-atom | 1020 | Ca2Pb(l); _alloy: Pb 0.333333_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 29; `ORC-F54SY2W5MY.492bc2` |  |
-| Enthalpy of mixing | -26.804 kJ/mol-atom | 1020 | CaPb3(l); _alloy: Pb 0.75_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 32; `ORC-3WPS7C3AWN.607b0e` |  |
-| Enthalpy of mixing | -27.426 kJ/mol-atom | 1020 | CaPb3(l); _alloy: Pb 0.75_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 33; `ORC-IB4R7S2BR5.333a77` |  |
+| Enthalpy of mixing | -53.756 kJ/mol-atom | 1020 | Ca2Pb(l); _alloy: Pb 0.333333_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 29; `ORC-F54SY2W5MY.d07df9` |  |
+| Enthalpy of mixing | -26.804 kJ/mol-atom | 1020 | CaPb3(l); _alloy: Pb 0.75_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 32; `ORC-3WPS7C3AWN.e61c9d` |  |
+| Enthalpy of mixing | -27.426 kJ/mol-atom | 1020 | CaPb3(l); _alloy: Pb 0.75_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 33; `ORC-IB4R7S2BR5.6b675b` |  |
 | Enthalpy of mixing | -27 kJ/mol-atom ± 2 | 1020 | CaPb3(l); _alloy: Pb 0.75_ | experimental | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 31; `ORC-JR73AQEICV.511c7b` |  |
-| Enthalpy of mixing | -57.297 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.333333_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 30; `ORC-2OS4DR4IGR.ca3dda` |  |
-| Enthalpy of mixing | -26.804 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.75_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 32; `ORC-3WPS7C3AWN.fb1392` |  |
+| Enthalpy of mixing | -57.297 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.333333_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 30; `ORC-2OS4DR4IGR.cd230e` |  |
+| Enthalpy of mixing | -26.804 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.75_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 32; `ORC-3WPS7C3AWN.f5bb38` |  |
 | Enthalpy of mixing | -54 kJ/mol-atom ± 2.5 | 1020 | liquid; _alloy: Pb 0.333333_ | experimental | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 28; `ORC-67R62WBVGI.a5f5b2` |  |
-| Enthalpy of mixing | -53.756 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.333333_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 29; `ORC-F54SY2W5MY.75d272` |  |
-| Enthalpy of mixing | -27.426 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.75_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 33; `ORC-IB4R7S2BR5.7c97b4` |  |
+| Enthalpy of mixing | -53.756 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.333333_ | model | [2] Idbenali 2008 | Table 5, p. 8, row 29; `ORC-F54SY2W5MY.bb808a` |  |
+| Enthalpy of mixing | -27.426 kJ/mol-atom | 1020 | liquid; _alloy: Pb 0.75_ | model | [2] Idbenali 2008; _cites Cartigny 2004_ [doi](https://doi.org/10.1016/j.tca.2004.01.001) | Table 5, p. 8, row 33; `ORC-IB4R7S2BR5.8c17b7` |  |
 | Enthalpy of mixing | -27 kJ/mol-atom ± 2 | 1020 | liquid; _alloy: Pb 0.75_ | experimental | [2] Idbenali 2008; _cites Sommer 2006_ [doi](https://doi.org/10.1016/j.intermet.2005.06.003) | Table 5, p. 8, row 31; `ORC-JR73AQEICV.fef2ee` |  |
 
 ## Sources
@@ -195,10 +195,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -208,42 +208,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

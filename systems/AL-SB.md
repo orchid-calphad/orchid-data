@@ -87,14 +87,14 @@ Table: Enthalpies of formation, Al–Sb system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| AlSb |  | -96.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005; _cites Jones 1941_ | Table 5, p. 7, row 1; `ORC-ATLFNG2KIE.69b47b` |  |
-| AlSb |  | -96.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Yamaguchi 1996_ | Table AI, p. 19, row 20; `ORC-SESVXEBSLE` |  |
-| AlSb |  | -84 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005; _cites Zajaczkowski 1995_ | Table 5, p. 7, row 3; `ORC-NLPHYGIO3T` |  |
+| AlSb |  | -96.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005; _cites Jones 1941_ | Table 5, p. 7, row 1; `ORC-ATLFNG2KIE.fdab5a` |  |
+| AlSb |  | -96.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Yamaguchi 1996_ | Table AI, p. 19, row 20; `ORC-SESVXEBSLE.2d2151` |  |
+| AlSb |  | -84 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005; _cites Zajaczkowski 1995_ | Table 5, p. 7, row 3; `ORC-NLPHYGIO3T.d10f83` |  |
 | AlSb |  | -82 kJ/mol (basis unstated) ± 2.51 | 298.15 | experimental |  |  | [1] Balakumar 2005; _cites Lichter 1969_ | Table 5, p. 7, row 4; `ORC-MOWA2MD2QK.90e2e1` |  |
-| AlSb |  | -81.27 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005 | Table 5, p. 7, row 5; `ORC-4ZDXOL6OHZ.63ee1d` |  |
-| AlSb |  | -73.49 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005; _cites Coughanowr 1990_ [doi](https://doi.org/10.1016/0364-5916%2890%2990020-z) | Table 5, p. 7, row 2; `ORC-JMW4UGZ6PO.3613e9` |  |
-| AlSb |  | -51 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 19, row 18; `ORC-WWDIHZM6SW.126248` |  |
-| AlSb |  | -48.95 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.58ceaf` |  |
+| AlSb |  | -81.27 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005 | Table 5, p. 7, row 5; `ORC-4ZDXOL6OHZ.7a0b8b` |  |
+| AlSb |  | -73.49 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Balakumar 2005; _cites Coughanowr 1990_ [doi](https://doi.org/10.1016/0364-5916%2890%2990020-z) | Table 5, p. 7, row 2; `ORC-JMW4UGZ6PO.9f8ccc` |  |
+| AlSb |  | -51 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 19, row 18; `ORC-WWDIHZM6SW.dfd9de` |  |
+| AlSb |  | -48.95 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.938233` |  |
 
 ## Other properties
 
@@ -127,9 +127,9 @@ Table: Formation, Al–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -42.13 J/mol (basis unstated)/K | 298.15 | AlSb; _alloy: Sb 0.5_ | model | [1] Balakumar 2005 | Table 5, p. 7, row 5; `ORC-4ZDXOL6OHZ.b73c72` |  |
-| Entropy of formation; _printed: ΔSf_ | -51.6 J/mol (basis unstated)/K | 298.15 | AlSb; _alloy: Sb 0.5_ | model | [1] Balakumar 2005; _cites Jones 1941_ | Table 5, p. 7, row 1; `ORC-ATLFNG2KIE.89eb59` |  |
-| Entropy of formation; _printed: ΔSf_ | -36.13 J/mol (basis unstated)/K | 298.15 | AlSb; _alloy: Sb 0.5_ | model | [1] Balakumar 2005; _cites Coughanowr 1990_ [doi](https://doi.org/10.1016/0364-5916%2890%2990020-z) | Table 5, p. 7, row 2; `ORC-JMW4UGZ6PO.52dd41` |  |
+| Entropy of formation; _printed: ΔSf_ | -42.13 J/mol (basis unstated)/K | 298.15 | AlSb; _alloy: Sb 0.5_ | model | [1] Balakumar 2005 | Table 5, p. 7, row 5; `ORC-4ZDXOL6OHZ.622000` |  |
+| Entropy of formation; _printed: ΔSf_ | -51.6 J/mol (basis unstated)/K | 298.15 | AlSb; _alloy: Sb 0.5_ | model | [1] Balakumar 2005; _cites Jones 1941_ | Table 5, p. 7, row 1; `ORC-ATLFNG2KIE.b4c5e5` |  |
+| Entropy of formation; _printed: ΔSf_ | -36.13 J/mol (basis unstated)/K | 298.15 | AlSb; _alloy: Sb 0.5_ | model | [1] Balakumar 2005; _cites Coughanowr 1990_ [doi](https://doi.org/10.1016/0364-5916%2890%2990020-z) | Table 5, p. 7, row 2; `ORC-JMW4UGZ6PO.599a3a` |  |
 
 ### Heat capacity / entropy / enthalpy (4)
 
@@ -137,10 +137,10 @@ Table: Heat capacity / entropy / enthalpy, Al–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°298_ | 66.66 J/mol-formula K | 298.15 | AlSb | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.417e77` |  |
-| Heat capacity; _printed: Cp,298_ | 47.98 J/mol (basis unstated)/K | 298.15 | AlSb | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.20111c` |  |
-| sm fusion; _printed: ΔmS_ | 60.64 J/mol-formula K | 1332 | AlSb; _alloy: Al 0.5, Sb 0.5_ | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.3c4edd` |  |
-| sm fusion; _printed: ΔmS_ | 59.32 J/mol-formula K | 1338 | AlSb; _alloy: Al 0.5, Sb 0.5_ | model | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 19, row 18; `ORC-WWDIHZM6SW.8a5f39` |  |
+| Entropy; _printed: S°298_ | 66.66 J/mol-formula K | 298.15 | AlSb | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.c0ade5` |  |
+| Heat capacity; _printed: Cp,298_ | 47.98 J/mol (basis unstated)/K | 298.15 | AlSb | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.9d88b1` |  |
+| sm fusion; _printed: ΔmS_ | 60.64 J/mol-formula K | 1332 | AlSb; _alloy: Al 0.5, Sb 0.5_ | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 19, row 19; `ORC-TMOP6UW2LX.3d610d` |  |
+| sm fusion; _printed: ΔmS_ | 59.32 J/mol-formula K | 1338 | AlSb; _alloy: Al 0.5, Sb 0.5_ | model | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 19, row 18; `ORC-WWDIHZM6SW.b62508` |  |
 
 ### Crystal structure (1)
 
@@ -161,10 +161,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -174,42 +174,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

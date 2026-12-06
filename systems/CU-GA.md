@@ -1,10 +1,10 @@
 # Cu–Ga system
 
-> Cu–Ga system: 89 accepted literature values (invariant reaction 85, model expression 4) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Cu–Ga system: 88 accepted literature values (invariant reaction 85, model expression 3) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CU-GA.html · Markdown: https://data.orchid-project.org/systems/CU-GA.md
 
-89 accepted literature values from 2 paper(s) (experimental 54, model 35); 2 calculated phase diagram(s). 6 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+88 accepted literature values from 2 paper(s) (experimental 53, model 35); 2 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CU-GA.json) · [CSV](https://data.orchid-project.org/systems/CU-GA.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CU-GA) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CU-GA/CuGa-08Li.json) · [phases (10)](https://data.orchid-project.org/phases/pages/CU-GA.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CU-GA.html) · [Markdown](https://data.orchid-project.org/systems/CU-GA.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 54 |
+| experimental | 53 |
 | model | 35 |
 
 Table: Accepted values by property group
@@ -20,7 +20,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 85 |
-| model expression | 4 |
+| model expression | 3 |
 
 ## Calculated phase diagrams
 
@@ -91,7 +91,7 @@ Table: Invariant reactions reported in the literature for the Cu–Ga system (85
 | 911.2 | order-disorder: gamma0 \<-> gamma1 | gamma0: Cu 0.5, Ga 0.5 | model | [2] Li 2008 | Table 1, p. 2, row 20; `ORC-V2MCPJCPJD` |  |
 | 895.5 | peritectoid: bcc + fcc \<-> hcp | bcc: Ga 0.237; fcc: Ga 0.203; hcp: Ga 0.224 | model | [2] Li 2008 | Table 1, p. 2, row 9; `ORC-4FMVM4T3RS` |  |
 | 895 | HCP_A3 + FCC_A1 + BCC_A2 |  | model | [1] Jendrzejczyk-Handzlik 2015; _cites Li 2008_ [doi](https://doi.org/10.1016/j.calphad.2008.03.006) | Table 4, p. 5, row 11; `ORC-N4WF5VZUQF` |  |
-| 895 | eutectoid: bcc \<-> hcp + gamma0 | gamma0: Cu 0.5, Ga 0.5 | experimental | [2] Li 2008 | Table 1, p. 2, row 13; `ORC-XUT6XC3RMJ` |  |
+| 895 | eutectoid: bcc \<-> hcp + gamma0 |  | experimental | [2] Li 2008 | Table 1, p. 2, row 13; `ORC-XUT6XC3RMJ.bb5140` |  |
 | 893 | HCP_A3 + FCC_A1 + BCC_A2 |  | model | [1] Jendrzejczyk-Handzlik 2015 | Table 4, p. 5, row 10; `ORC-OFID2FX3IH` |  |
 | 893 | HCP_A3 + FCC_A1 + BCC_A2 |  | experimental | [1] Jendrzejczyk-Handzlik 2015; _cites Weibke 1934_ | Table 4, p. 5, row 13; `ORC-ZIOTP5GVDU` |  |
 | 892.5 | peritectoid: bcc + fcc \<-> hcp | bcc: Ga 0.23; hcp: Ga 0.22 | experimental | [2] Li 2008; _cites Hume-Rothery 1937_ | Table 1, p. 2, row 10; `ORC-MICISLABKN` |  |
@@ -157,16 +157,15 @@ Table: Invariant reactions reported in the literature for the Cu–Ga system (85
 
 ## Other properties
 
-### Model expression (4)
+### Model expression (3)
 
 Table: Model expression, Cu–Ga system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| emf expression term; _printed: a_ | 0.486 V |  | UNKNOWN; _alloy: Cu 0, Ga 1_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 1; `ORC-HTTCR7QL5E.dc3060` |  |
-| emf expression term; _printed: a_ | 0.717 V |  | UNKNOWN; _alloy: Cu 0.68, Ga 0.32_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 3; `ORC-KBPIDUXNJB.fcc0be` |  |
-| emf expression term; _printed: a_ | 0.195 V |  | UNKNOWN; _alloy: Cu 0.9, Ga 0.1_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 4; `ORC-SI3MNWFVHG.1dbda2` |  |
-| emf expression term; _printed: a_ | 0.464 V |  | UNKNOWN; _alloy: Cu 0.25, Ga 0.75_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 2; `ORC-VQV3XXH7M3.58b7ce` |  |
+| emf expression term; _printed: a_ | 0.464 V |  | liquid; _alloy: Cu 0.25, Ga 0.75_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 2; `ORC-VQV3XXH7M3.107b49` |  |
+| emf expression term; _printed: a_ | 0.195 V |  | α; _alloy: Cu 0.9, Ga 0.1_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 4; `ORC-SI3MNWFVHG.1c6b6c` |  |
+| emf expression term; _printed: a_ | 0.717 V |  | γ₀; _alloy: Cu 0.68, Ga 0.32_ | experimental | [1] Jendrzejczyk-Handzlik 2015 | Table 2, p. 2, row 3; `ORC-KBPIDUXNJB.76f427` |  |
 
 ## Sources
 
@@ -177,10 +176,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -190,42 +189,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

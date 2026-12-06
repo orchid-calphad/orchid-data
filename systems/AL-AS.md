@@ -61,9 +61,9 @@ Table: Enthalpies of formation, Al–As system (11)
 | Al0.5As0.5(c) |  | -58.2 unknown ± 1.2 | 298.15 | experimental |  |  | [1] Ansara 1984; _cites ref. 38_ | Table V, p. 8, row 2; `ORC-7IUYZXQGF3.9aa222` |  |
 | Al0.5As0.5(c) |  | -31 kJ/mol (basis unstated) ± 3.5 | 298.15 | experimental |  |  | [1] Ansara 1984; _cites ref. 41_ | Table V, p. 8, row 4; `ORC-3LBVASEB5P.33b988` |  |
 | Al0.5As0.5(c) |  | -31 unknown ± 3.5 | 298.15 | experimental |  |  | [1] Ansara 1984; _cites ref. 41_ | Table V, p. 8, row 4; `ORC-3LBVASEB5P.b1af7d` |  |
-| AlAs |  | -134.6 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Onderka 2002; _cites Wagman 1968_ | Table AI, p. 18, row 48; `ORC-HOK2UWZXHL` |  |
-| AlAs |  | -117.1 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.67b69d` |  |
-| AlAs |  | -117.1 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 49; `ORC-S5FUBWNL62` |  |
+| AlAs |  | -134.6 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [2] Onderka 2002; _cites Wagman 1968_ | Table AI, p. 18, row 48; `ORC-HOK2UWZXHL.2227cd` |  |
+| AlAs |  | -117.1 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.ad9bc1` |  |
+| AlAs |  | -117.1 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 49; `ORC-S5FUBWNL62.167c48` |  |
 
 ## Other properties
 
@@ -73,11 +73,11 @@ Table: Heat capacity / entropy / enthalpy, Al–As system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S°298_ | 56.21 J/mol-formula K | 298.15 | AlAs | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.2742bf` |  |
-| Entropy; _printed: ΔmS_ | 70.9 J/mol-formula K | 2039 | AlAs | model | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 46; `ORC-7PB4WTBZVX` |  |
-| Entropy; _printed: °S^L - °S^f.c.c._ | 35.45 J/mol (basis unstated)/K | 2043 | Al0.5As0.5; _alloy: As 0.5_ | unspecified | [1] Ansara 1984 | Table VI, p. 13, row 5; `ORC-QDA4IJNRPO.a353ad` |  |
-| Entropy; _printed: ΔmS_ | 70.13 J/mol-formula K | 2058 | AlAs | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.379c01` |  |
-| Heat capacity; _printed: Cp,298_ | 24.48 J/mol (basis unstated)/K | 298.15 | AlAs | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.ded145` |  |
+| Entropy; _printed: S°298_ | 56.21 J/mol-formula K | 298.15 | AlAs | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.171a1d` |  |
+| Entropy; _printed: ΔmS_ | 70.9 J/mol-formula K | 2039 | AlAs | model | [2] Onderka 2002; _cites Kaufman 1981_ | Table AI, p. 18, row 46; `ORC-7PB4WTBZVX.c8772c` |  |
+| Entropy; _printed: °S^L - °S^f.c.c._ | 35.45 J/mol (basis unstated)/K | 2043 | Al0.5As0.5; _alloy: As 0.5_ | unspecified | [1] Ansara 1984 | Table VI, p. 13, row 5; `ORC-QDA4IJNRPO.760241` |  |
+| Entropy; _printed: ΔmS_ | 70.13 J/mol-formula K | 2058 | AlAs | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.c95264` |  |
+| Heat capacity; _printed: Cp,298_ | 24.48 J/mol (basis unstated)/K | 298.15 | AlAs | model | [2] Onderka 2002; _cites Ansara 1994_ | Table AI, p. 18, row 47; `ORC-AGCAJ6VM5G.f27e1f` |  |
 
 ## Sources
 
@@ -88,10 +88,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -101,42 +101,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

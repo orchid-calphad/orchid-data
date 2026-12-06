@@ -40,7 +40,7 @@ _tdb: _tdb:TiP-06Oht.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): BCC_A2, type code %B, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): BCC_A2, type code %B, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
@@ -69,7 +69,7 @@ _tdb: _tdb:TiP-06Oht.tdb:M2P_C22
 
 ### TDB models of M2P_C22 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): M2P_C22, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): M2P_C22, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 60: PHASE M2P_C22 % 2 2 1 !
@@ -95,7 +95,7 @@ _tdb: _tdb:TiP-06Oht.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): FCC_A1, type code %A, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): FCC_A1, type code %A, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
@@ -122,7 +122,7 @@ _tdb: _tdb:TiP-06Oht.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): HCP_A3, type code %A, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): HCP_A3, type code %A, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
@@ -148,7 +148,7 @@ _tdb: _tdb:TiP-06Oht.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): LIQUID, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): LIQUID, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
@@ -176,7 +176,7 @@ _tdb: _tdb:TiP-06Oht.tdb:RED_P
 
 ### TDB models of RED_P (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): RED_P, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): RED_P, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 50: PHASE RED_P % 1 1 !
@@ -204,7 +204,7 @@ _tdb: _tdb:TiP-06Oht.tdb:WHITE_P
 
 ### TDB models of WHITE_P (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): WHITE_P, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): WHITE_P, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 45: PHASE WHITE_P % 1 1 !
@@ -233,7 +233,7 @@ _tdb: _tdb:TiP-06Oht.tdb:TI3P
 
 ### TDB models of TI3P (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): TI3P, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): TI3P, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 55: PHASE TI3P % 2 3 1 !
@@ -260,7 +260,7 @@ _tdb: _tdb:TiP-06Oht.tdb:TI4P3_D73
 
 ### TDB models of TI4P3_D73 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): TI4P3_D73, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): TI4P3_D73, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 75: PHASE TI4P3_D73 % 2 4 3 !
@@ -289,7 +289,7 @@ _tdb: _tdb:TiP-06Oht.tdb:TI5P3_ALPHA
 
 ### TDB models of TI5P3_ALPHA (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): TI5P3_ALPHA, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): TI5P3_ALPHA, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 65: PHASE TI5P3_ALPHA % 2 0.63 0.37 !
@@ -318,7 +318,7 @@ _tdb: _tdb:TiP-06Oht.tdb:TI5P3_D88
 
 ### TDB models of TI5P3_D88 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): TI5P3_D88, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): TI5P3_D88, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 70: PHASE TI5P3_D88 % 2 0.61 0.39 !
@@ -344,7 +344,7 @@ _tdb: _tdb:TiP-06Oht.tdb:TIP_BI
 
 ### TDB models of TIP_BI (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): TIP_BI, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): TIP_BI, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 80: PHASE TIP_BI % 2 1 1 !
@@ -374,7 +374,7 @@ _tdb: _tdb:TiP-06Oht.tdb:TIP2_C37
 
 ### TDB models of TIP2_C37 (1): PHASE and CONSTITUENT statements as written
 
-[TiP-06Oht.tdb](https://orchid-project.org/data/databases/sgte-binary/TiP-06Oht.tdb): TIP2_C37, type code %, sha256 `e79ac2694bb46a76…`
+[TiP-06Oht.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/TiP-06Oht.tdb): TIP2_C37, type code %, sha256 `e79ac2694bb46a76…`
 
 ~~~~text
 85: PHASE TIP2_C37 % 2 1 2 !
@@ -388,8 +388,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -399,22 +399,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

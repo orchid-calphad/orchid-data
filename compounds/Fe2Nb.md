@@ -14,15 +14,15 @@ Table: Enthalpy of formation of Fe2Nb reported in the literature (9)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -23.7 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 | 1200 | experimental | emf | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 69_ | Table I, p. 2, row 2; `ORC-6GZDNBDPVG.f8c9c1` |  |
-| -20.5 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 | 1250 | experimental | emf | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 66_ | Table I, p. 2, row 1; `ORC-TGC4CYC2G5.de2249` |  |
-| -23.67 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000 | Table I, p. 2, row 9; `ORC-4D3HCPNIM4.d421c0` |  |
-| -23.41 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 94_ | Table I, p. 2, row 8; `ORC-YJXLAG7DV2.25b2e8` |  |
-| -22.5 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 67_ | Table I, p. 2, row 3; `ORC-HMUZXUJIKC.b81d4e` |  |
-| -21 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 77_ | Table I, p. 2, row 5; `ORC-EOMC5BUDBU.82d6bd` |  |
-| -17.9 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 72_ | Table I, p. 2, row 4; `ORC-Q4DYQP7SWB.32f29d` |  |
-| -17.87 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 90_ | Table I, p. 2, row 6; `ORC-CIWBF76ZZE.2cb146` |  |
-| -12.24 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 93_ | Table I, p. 2, row 7; `ORC-X3ZWWARLFB.8429f0` |  |
+| -23.7 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 | 1200 | experimental | emf | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 69_ | Table I, p. 2, row 2; `ORC-6GZDNBDPVG.b083fb` |  |
+| -20.5 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 | 1250 | experimental | emf | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 66_ | Table I, p. 2, row 1; `ORC-TGC4CYC2G5.12d7c0` |  |
+| -23.67 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000 | Table I, p. 2, row 9; `ORC-4D3HCPNIM4.8f4c61` |  |
+| -23.41 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 94_ | Table I, p. 2, row 8; `ORC-YJXLAG7DV2.5f7d25` |  |
+| -22.5 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 67_ | Table I, p. 2, row 3; `ORC-HMUZXUJIKC.e4feba` |  |
+| -21 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 77_ | Table I, p. 2, row 5; `ORC-EOMC5BUDBU.fe2ac9` |  |
+| -17.9 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 72_ | Table I, p. 2, row 4; `ORC-Q4DYQP7SWB.0ccb91` |  |
+| -17.87 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 90_ | Table I, p. 2, row 6; `ORC-CIWBF76ZZE.088efd` |  |
+| -12.24 kJ/mol (basis unstated) | Fe0.6667Nb0.3333 |  | model |  | [Fe–Nb](https://data.orchid-project.org/systems/FE-NB.html) | [1] Toffolon 2000; _cites ref. 93_ | Table I, p. 2, row 7; `ORC-X3ZWWARLFB.ac4099` |  |
 
 ### Uncertainty budget
 
@@ -48,9 +48,9 @@ Table: Uncertainty budget of the literature values of Fe2Nb
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -60,33 +60,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

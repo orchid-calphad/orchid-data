@@ -75,15 +75,15 @@ Table: Enthalpies of formation, Ag–O system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ag2O |  | -31.1 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Assal 1997; _cites Kubaschewski 1993_ | Table V, p. 6, row 4; `ORC-YKHQTP4PHB` |  |
-| Ag2O |  | -30.68 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 6; `ORC-B54EZ7YTTE` |  |
-| Ag2O |  | -30.54 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Assal 1997; _cites Pitzer 1937_ | Table V, p. 6, row 3; `ORC-GTVWBTH2DK` |  |
-| Ag2O |  | -29.99 kJ/mol (basis unstated) | 773 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 7; `ORC-CQ2UMNQX5Z.83cf17` |  |
-| Ag2O |  | -29.44 kJ/mol (basis unstated) | 609.5 | model |  |  | [1] Assal 1997; _cites Pitzer 1937_ | Table V, p. 6, row 5; `ORC-YQ7XUB3RNX` |  |
-| Ag2O |  | -26.53 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Assal 1997; _cites Lewis 1906_ | Table V, p. 6, row 1; `ORC-QPT5LPZO7I` |  |
-| Ag2O |  | -25.81 kJ/mol (basis unstated) | 773 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 7; `ORC-CQ2UMNQX5Z.b6af84` |  |
-| Ag2O |  | -25.81 kJ/mol (basis unstated) | 773 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 8; `ORC-YIERJAQR5V` |  |
-| Ag2O |  | -22.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Assal 1997; _cites Mixter 1911_ | Table V, p. 6, row 2; `ORC-IVQPHJSZYY` |  |
+| Ag2O |  | -31.1 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Assal 1997; _cites Kubaschewski 1993_ | Table V, p. 6, row 4; `ORC-YKHQTP4PHB.63c12f` |  |
+| Ag2O |  | -30.68 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 6; `ORC-B54EZ7YTTE.d86838` |  |
+| Ag2O |  | -30.54 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Assal 1997; _cites Pitzer 1937_ | Table V, p. 6, row 3; `ORC-GTVWBTH2DK.1891bf` |  |
+| Ag2O |  | -29.99 kJ/mol (basis unstated) | 773 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 7; `ORC-CQ2UMNQX5Z.f2f390` |  |
+| Ag2O |  | -29.44 kJ/mol (basis unstated) | 609.5 | model |  |  | [1] Assal 1997; _cites Pitzer 1937_ | Table V, p. 6, row 5; `ORC-YQ7XUB3RNX.f74816` |  |
+| Ag2O |  | -26.53 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Assal 1997; _cites Lewis 1906_ | Table V, p. 6, row 1; `ORC-QPT5LPZO7I.b19c5d` |  |
+| Ag2O |  | -25.81 kJ/mol (basis unstated) | 773 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 7; `ORC-CQ2UMNQX5Z.3bd32b` |  |
+| Ag2O |  | -25.81 kJ/mol (basis unstated) | 773 | model |  |  | [1] Assal 1997 | Table V, p. 6, row 8; `ORC-YIERJAQR5V.02cfb0` |  |
+| Ag2O |  | -22.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Assal 1997; _cites Mixter 1911_ | Table V, p. 6, row 2; `ORC-IVQPHJSZYY.678b24` |  |
 
 ## Other properties
 
@@ -102,13 +102,13 @@ Table: Heat capacity / entropy / enthalpy, Ag–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S_ | 40.3 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997; _cites Kubaschewski 1993_ | Table IV, p. 6, row 3; `ORC-2BIUY7EOVW.ce5055` |  |
-| Entropy; _printed: S_ | 40.3 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997 | Table IV, p. 6, row 4; `ORC-3FHDF7TFKC.e1db23` |  |
-| Entropy; _printed: S_ | 40.5667 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | experimental | [1] Assal 1997; _cites Pitzer 1937_ | Table IV, p. 6, row 1; `ORC-HO4PDQ4TPX.74deaa` |  |
-| Heat capacity; _printed: Cp_ | 22.1 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997; _cites Kubaschewski 1993_ | Table IV, p. 6, row 3; `ORC-2BIUY7EOVW.74e78b` |  |
-| Heat capacity; _printed: Cp_ | 22.1 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997 | Table IV, p. 6, row 4; `ORC-3FHDF7TFKC.fd5e06` |  |
-| Heat capacity; _printed: Cp_ | 21.8667 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | experimental | [1] Assal 1997; _cites Pitzer 1937_ | Table IV, p. 6, row 1; `ORC-HO4PDQ4TPX.44338c` |  |
-| Heat capacity; _printed: Cp_ | 22.2667 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | experimental | [1] Assal 1997; _cites Kobayashi 1951_ | Table IV, p. 6, row 2; `ORC-OLEMKAVMOH` |  |
+| Entropy; _printed: S_ | 40.3 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997; _cites Kubaschewski 1993_ | Table IV, p. 6, row 3; `ORC-2BIUY7EOVW.00baf7` |  |
+| Entropy; _printed: S_ | 40.3 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997 | Table IV, p. 6, row 4; `ORC-3FHDF7TFKC.f4c274` |  |
+| Entropy; _printed: S_ | 40.5667 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | experimental | [1] Assal 1997; _cites Pitzer 1937_ | Table IV, p. 6, row 1; `ORC-HO4PDQ4TPX.466b24` |  |
+| Heat capacity; _printed: Cp_ | 22.1 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997; _cites Kubaschewski 1993_ | Table IV, p. 6, row 3; `ORC-2BIUY7EOVW.c771ee` |  |
+| Heat capacity; _printed: Cp_ | 22.1 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | model | [1] Assal 1997 | Table IV, p. 6, row 4; `ORC-3FHDF7TFKC.2adfc8` |  |
+| Heat capacity; _printed: Cp_ | 21.8667 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | experimental | [1] Assal 1997; _cites Pitzer 1937_ | Table IV, p. 6, row 1; `ORC-HO4PDQ4TPX.f70741` |  |
+| Heat capacity; _printed: Cp_ | 22.2667 J/mol-atom/K | 298.15 | Ag2O; _alloy: O 0.333333_ | experimental | [1] Assal 1997; _cites Kobayashi 1951_ | Table IV, p. 6, row 2; `ORC-OLEMKAVMOH.6eb160` |  |
 
 ### Activity / EMF / Gibbs energy (5)
 
@@ -116,9 +116,9 @@ Table: Activity / EMF / Gibbs energy, Ag–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: Δ°G_ | -6887 J/mol |  | liquid Ag | experimental | [1] Assal 1997; _cites Sieverts 1909_ | Table I, p. 2, row 1; `ORC-HE7LQKN7Y4.35385c` |  |
-| Gibbs energy; _printed: Δ°G_ | -7028 J/mol |  | liquid Ag | experimental | [1] Assal 1997; _cites Sieverts 1909_ | Table I, p. 2, row 1; `ORC-HE7LQKN7Y4.7a70f3` |  |
-| Gibbs energy; _printed: Δ°G_ | -6975 J/mol | 1348 | liquid Ag | experimental | [1] Assal 1997; _cites Donnan 1910_ | Table I, p. 2, row 2; `ORC-XB4OBER4ZF.b4bd56` |  |
+| Gibbs energy; _printed: Δ°G_ | -7028 J/mol |  | liquid Ag | experimental | [1] Assal 1997; _cites Sieverts 1909_ | Table I, p. 2, row 1; `ORC-HE7LQKN7Y4.005384` |  |
+| Gibbs energy; _printed: Δ°G_ | -6887 J/mol |  | liquid Ag | experimental | [1] Assal 1997; _cites Sieverts 1909_ | Table I, p. 2, row 1; `ORC-HE7LQKN7Y4.6d627c` |  |
+| Gibbs energy; _printed: Δ°G_ | -6975 J/mol | 1348 | liquid Ag | experimental | [1] Assal 1997; _cites Donnan 1910_ | Table I, p. 2, row 2; `ORC-XB4OBER4ZF.dbbd45` |  |
 | Vapour pressure; _printed: PO2_ | 5.370e7 Pa | 803 |  | model | [1] Assal 1997; _cites Keyes 1922_ | p. 1; `ORC-7HCJB5YF5G` | “Using the silver-Ag2 O equilibrium measurements from Keyes and Hara,14 they could calculate the eutectic point (i.e., the intersection of these three equilibria) and found T 4 803 K and PO2 4 5.37 × 107 Pa.” |
 | Vapour pressure; _printed: PO2_ | 5.260e7 Pa | 803.6 |  | model | [1] Assal 1997 | p. 6; `ORC-VZ64O2L73O` | “The calculated eutectic point is at T 4 803.6 K, PO2 4 5.26 × 107 Pa, and xO 4 0.2514.” |
 
@@ -128,25 +128,25 @@ Table: Model expression, Ag–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.98 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Shah 1967_ | Table I, p. 2, row 6; `ORC-3657HPDZ3U.60c9f3` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14473 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Shah 1967_ | Table I, p. 2, row 6; `ORC-3657HPDZ3U.c6db97` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14940 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Lupis 1968_ | Table I, p. 2, row 8; `ORC-5WMBSK2UVU.2d72a2` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 21.68 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Lupis 1968_ | Table I, p. 2, row 8; `ORC-5WMBSK2UVU.4685b6` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 18.04 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Fischer 1966_ | Table I, p. 2, row 5; `ORC-5XFQRTEIRZ.113914` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -10463 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Fischer 1966_ | Table I, p. 2, row 5; `ORC-5XFQRTEIRZ.2fcf39` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 21.22 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Diaz 1966_ | Table I, p. 2, row 4; `ORC-6L4UMH62M7.b72ffa` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14145 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Diaz 1966_ | Table I, p. 2, row 4; `ORC-6L4UMH62M7.bf5b78` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -15004 J/mol |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 12; `ORC-7JQTIH33AX.286001` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.97 J/mol/K |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 12; `ORC-7JQTIH33AX.8500fb` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -13904 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Parlee 1965_ | Table I, p. 2, row 3; `ORC-CZ6ALN77AU.d31725` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.41 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Parlee 1965_ | Table I, p. 2, row 3; `ORC-CZ6ALN77AU.fe2818` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 6.52 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Otsuka 1981_ | Table I, p. 2, row 9; `ORC-EDFTECJ46X.928328` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -16140 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Otsuka 1981_ | Table I, p. 2, row 9; `ORC-EDFTECJ46X.d7b5c4` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -15614 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Magill 1988_ | Table I, p. 2, row 10; `ORC-UUKQ6CFBDO.b097cd` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 6.76 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Magill 1988_ | Table I, p. 2, row 10; `ORC-UUKQ6CFBDO.e58eee` |  |
-| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.79 J/mol/K |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 11; `ORC-VU72MJSBE6.7437a6` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14759 J/mol |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 11; `ORC-VU72MJSBE6.bc9cca` |  |
-| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -17872 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Baker 1968_ | Table I, p. 2, row 7; `ORC-X6MC6VX7HL` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14473 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Shah 1967_ | Table I, p. 2, row 6; `ORC-3657HPDZ3U.2af7a7` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.98 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Shah 1967_ | Table I, p. 2, row 6; `ORC-3657HPDZ3U.fdda0d` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 21.68 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Lupis 1968_ | Table I, p. 2, row 8; `ORC-5WMBSK2UVU.8280de` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14940 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Lupis 1968_ | Table I, p. 2, row 8; `ORC-5WMBSK2UVU.e73a22` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 18.04 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Fischer 1966_ | Table I, p. 2, row 5; `ORC-5XFQRTEIRZ.4ef913` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -10463 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Fischer 1966_ | Table I, p. 2, row 5; `ORC-5XFQRTEIRZ.b20ba9` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 21.22 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Diaz 1966_ | Table I, p. 2, row 4; `ORC-6L4UMH62M7.5109ab` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14145 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Diaz 1966_ | Table I, p. 2, row 4; `ORC-6L4UMH62M7.7eb0a1` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.97 J/mol/K |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 12; `ORC-7JQTIH33AX.3848cb` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -15004 J/mol |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 12; `ORC-7JQTIH33AX.8d6104` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -13904 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Parlee 1965_ | Table I, p. 2, row 3; `ORC-CZ6ALN77AU.51088b` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.41 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Parlee 1965_ | Table I, p. 2, row 3; `ORC-CZ6ALN77AU.a23486` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 6.52 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Otsuka 1981_ | Table I, p. 2, row 9; `ORC-EDFTECJ46X.19a035` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -16140 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Otsuka 1981_ | Table I, p. 2, row 9; `ORC-EDFTECJ46X.a91953` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 6.76 J/mol/K |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Magill 1988_ | Table I, p. 2, row 10; `ORC-UUKQ6CFBDO.07bb79` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -15614 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Magill 1988_ | Table I, p. 2, row 10; `ORC-UUKQ6CFBDO.549712` |  |
+| gibbs energy expression term; _printed: Δ°G (coefficient B of A + B·T)_ | 5.79 J/mol/K |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 11; `ORC-VU72MJSBE6.614676` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -14759 J/mol |  | liquid Ag; _alloy: O 0_ | model | [1] Assal 1997 | Table I, p. 2, row 11; `ORC-VU72MJSBE6.bdf402` |  |
+| gibbs energy expression term; _printed: Δ°G (constant term A of A + B·T)_ | -17872 J/mol |  | liquid Ag; _alloy: O 0_ | experimental | [1] Assal 1997; _cites Baker 1968_ | Table I, p. 2, row 7; `ORC-X6MC6VX7HL.5fbe90` |  |
 
 ## Sources
 
@@ -156,10 +156,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -169,42 +169,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

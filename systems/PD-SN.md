@@ -208,32 +208,32 @@ Table: Enthalpies of formation, Pd–Sn system (26)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd20Sn13 | [Pd20Sn13](https://data.orchid-project.org/compounds/Pd20Sn13.html) | -64.517 kJ/mol-atom | 298.15 | unspecified | -51.38 (mp-aaacrjpf) |  | [2] Ghosh 1999 | Table V, p. 8, row 10; `ORC-VRQOVPNYWP.68efa4` |  |
-| Pd2Sn | [Pd2Sn](https://data.orchid-project.org/compounds/Pd2Sn.html) | -64.222 kJ/mol-atom | 298.15 | unspecified | -52.167 (mp-aaaaactf) | -55.441 (oqmd-7830) | [2] Ghosh 1999 | Table V, p. 8, row 6; `ORC-BPA73GALKR.19f458` |  |
-| Pd2Sn | [Pd2Sn](https://data.orchid-project.org/compounds/Pd2Sn.html) | -64 kJ/mol-atom | 298.15 | model | -52.167 (mp-aaaaactf) | -55.441 (oqmd-7830) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 5; `ORC-AUTG2I37NU.280d42` |  |
+| Pd20Sn13 | [Pd20Sn13](https://data.orchid-project.org/compounds/Pd20Sn13.html) | -64.517 kJ/mol-atom | 298.15 | unspecified | -51.38 (mp-aaacrjpf) |  | [2] Ghosh 1999 | Table V, p. 8, row 10; `ORC-VRQOVPNYWP.783442` |  |
+| Pd2Sn | [Pd2Sn](https://data.orchid-project.org/compounds/Pd2Sn.html) | -64.222 kJ/mol-atom | 298.15 | unspecified | -52.167 (mp-aaaaactf) | -55.441 (oqmd-7830) | [2] Ghosh 1999 | Table V, p. 8, row 6; `ORC-BPA73GALKR.f61560` |  |
+| Pd2Sn | [Pd2Sn](https://data.orchid-project.org/compounds/Pd2Sn.html) | -64 kJ/mol-atom | 298.15 | model | -52.167 (mp-aaaaactf) | -55.441 (oqmd-7830) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 5; `ORC-AUTG2I37NU.62d236` |  |
 | Pd2Sn | [Pd2Sn](https://data.orchid-project.org/compounds/Pd2Sn.html) | -63.996 kJ/mol-atom ± 0.088 | 320 | experimental | -52.167 (mp-aaaaactf) | -55.441 (oqmd-7830) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 4; `ORC-WQH6W53A6M.a387b3` |  |
-| Pd3Sn | [Pd3Sn](https://data.orchid-project.org/compounds/Pd3Sn.html) | -59 kJ/mol-atom | 298.15 | model | -49.869 (mp-aaaaabbq) | -52.239 (oqmd-2170055) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 2; `ORC-Z3MVBW3G5J.c9dfbd` |  |
-| Pd3Sn | [Pd3Sn](https://data.orchid-project.org/compounds/Pd3Sn.html) | -58.976 kJ/mol-atom | 298.15 | unspecified | -49.869 (mp-aaaaabbq) | -52.239 (oqmd-2170055) | [2] Ghosh 1999 | Table V, p. 8, row 3; `ORC-SAGUIZ3JUN.ba40f8` |  |
+| Pd3Sn | [Pd3Sn](https://data.orchid-project.org/compounds/Pd3Sn.html) | -59 kJ/mol-atom | 298.15 | model | -49.869 (mp-aaaaabbq) | -52.239 (oqmd-2170055) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 2; `ORC-Z3MVBW3G5J.e5aee2` |  |
+| Pd3Sn | [Pd3Sn](https://data.orchid-project.org/compounds/Pd3Sn.html) | -58.976 kJ/mol-atom | 298.15 | unspecified | -49.869 (mp-aaaaabbq) | -52.239 (oqmd-2170055) | [2] Ghosh 1999 | Table V, p. 8, row 3; `ORC-SAGUIZ3JUN.82f9da` |  |
 | Pd3Sn | [Pd3Sn](https://data.orchid-project.org/compounds/Pd3Sn.html) | -58.579 kJ/mol-atom ± 0.218 | 320 | experimental | -49.869 (mp-aaaaabbq) | -52.239 (oqmd-2170055) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 1; `ORC-QBTBTA576Y.13bbfc` |  |
-| PdSn | [PdSn](https://data.orchid-project.org/compounds/PdSn.html) | -69 kJ/mol-atom | 298.15 | model | -51.312 (mp-aaaaadnd) | -55.827 (oqmd-17950) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 14; `ORC-SXJYARXJON.d28c7a` |  |
+| PdSn | [PdSn](https://data.orchid-project.org/compounds/PdSn.html) | -69 kJ/mol-atom | 298.15 | model | -51.312 (mp-aaaaadnd) | -55.827 (oqmd-17950) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 14; `ORC-SXJYARXJON.2350d9` |  |
 | PdSn | [PdSn](https://data.orchid-project.org/compounds/PdSn.html) | -61.166 kJ/mol-atom ± 0.184 | 320 | experimental | -51.312 (mp-aaaaadnd) | -55.827 (oqmd-17950) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 12; `ORC-LQN7YN3PVS.aa54d7` |  |
-| PdSn | [PdSn](https://data.orchid-project.org/compounds/PdSn.html) | -60.997 kJ/mol-atom | 298.15 | unspecified | -51.312 (mp-aaaaadnd) | -55.827 (oqmd-17950) | [2] Ghosh 1999 | Table V, p. 8, row 15; `ORC-36EUWHBZN6.8989a8` |  |
+| PdSn | [PdSn](https://data.orchid-project.org/compounds/PdSn.html) | -60.997 kJ/mol-atom | 298.15 | unspecified | -51.312 (mp-aaaaadnd) | -55.827 (oqmd-17950) | [2] Ghosh 1999 | Table V, p. 8, row 15; `ORC-36EUWHBZN6.02fed2` |  |
 | PdSn | [PdSn](https://data.orchid-project.org/compounds/PdSn.html) | -60.363 kJ/mol-atom ± 0.335 | 273 | experimental | -51.312 (mp-aaaaadnd) | -55.827 (oqmd-17950) | [2] Ghosh 1999; _cites Guadagno 1968_ | Table V, p. 8, row 13; `ORC-3IWLINAN5P.c6f340` |  |
-| PdSn2 | [PdSn2](https://data.orchid-project.org/compounds/PdSn2.html) | -52 kJ/mol-atom | 298.15 | model | -37.507 (mp-aaaaacin) | -43.643 (oqmd-2029391) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 18; `ORC-V4KSRNRXS6.c6b910` |  |
-| PdSn2 | [PdSn2](https://data.orchid-project.org/compounds/PdSn2.html) | -44.104 kJ/mol-atom | 298.15 | unspecified | -37.507 (mp-aaaaacin) | -43.643 (oqmd-2029391) | [2] Ghosh 1999 | Table V, p. 8, row 19; `ORC-GUJV3MWNON.ec0c85` |  |
+| PdSn2 | [PdSn2](https://data.orchid-project.org/compounds/PdSn2.html) | -52 kJ/mol-atom | 298.15 | model | -37.507 (mp-aaaaacin) | -43.643 (oqmd-2029391) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 18; `ORC-V4KSRNRXS6.ec7ce6` |  |
+| PdSn2 | [PdSn2](https://data.orchid-project.org/compounds/PdSn2.html) | -44.104 kJ/mol-atom | 298.15 | unspecified | -37.507 (mp-aaaaacin) | -43.643 (oqmd-2029391) | [2] Ghosh 1999 | Table V, p. 8, row 19; `ORC-GUJV3MWNON.ac7d3f` |  |
 | PdSn2 | [PdSn2](https://data.orchid-project.org/compounds/PdSn2.html) | -44.1 kJ/mol-atom ± 0.172 | 320 | experimental | -37.507 (mp-aaaaacin) | -43.643 (oqmd-2029391) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 16; `ORC-KGEHUOP3SH.248101` |  |
 | PdSn2 | [PdSn2](https://data.orchid-project.org/compounds/PdSn2.html) | -43.744 kJ/mol-atom ± 0.251 | 273 | experimental | -37.507 (mp-aaaaacin) | -43.643 (oqmd-2029391) | [2] Ghosh 1999; _cites Guadagno 1968_ | Table V, p. 8, row 17; `ORC-IRVRKYRVYA.a76274` |  |
-| PdSn3 | [PdSn3](https://data.orchid-project.org/compounds/PdSn3.html) | -39 kJ/mol-atom | 298.15 | model | -28.236 (mp-aaaaacat) | -34.635 (oqmd-17951) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 21; `ORC-JD4RMSWJUM.fded9f` |  |
-| PdSn3 | [PdSn3](https://data.orchid-project.org/compounds/PdSn3.html) | -34.826 kJ/mol-atom | 298.15 | unspecified | -28.236 (mp-aaaaacat) | -34.635 (oqmd-17951) | [2] Ghosh 1999 | Table V, p. 8, row 22; `ORC-JWPLEMBMSQ.39471d` |  |
+| PdSn3 | [PdSn3](https://data.orchid-project.org/compounds/PdSn3.html) | -39 kJ/mol-atom | 298.15 | model | -28.236 (mp-aaaaacat) | -34.635 (oqmd-17951) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 21; `ORC-JD4RMSWJUM.e6c54e` |  |
+| PdSn3 | [PdSn3](https://data.orchid-project.org/compounds/PdSn3.html) | -34.826 kJ/mol-atom | 298.15 | unspecified | -28.236 (mp-aaaaacat) | -34.635 (oqmd-17951) | [2] Ghosh 1999 | Table V, p. 8, row 22; `ORC-JWPLEMBMSQ.fdb08a` |  |
 | PdSn3 | [PdSn3](https://data.orchid-project.org/compounds/PdSn3.html) | -33.878 kJ/mol-atom ± 0.125 | 320 | experimental | -28.236 (mp-aaaaacat) | -34.635 (oqmd-17951) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 20; `ORC-IOZPT2WUPA.697e74` |  |
-| PdSn4 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | -31 kJ/mol-atom | 298.15 | model | -22.852 (mp-aaaaaddw) | -29.96 (oqmd-17952) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 25; `ORC-WBFYENHPAX.62be35` |  |
-| PdSn4 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | -28.56 kJ/mol-atom | 298.15 | unspecified | -22.852 (mp-aaaaaddw) | -29.96 (oqmd-17952) | [2] Ghosh 1999 | Table V, p. 8, row 26; `ORC-B2T5MZMLSJ.d216bf` |  |
+| PdSn4 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | -31 kJ/mol-atom | 298.15 | model | -22.852 (mp-aaaaaddw) | -29.96 (oqmd-17952) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 25; `ORC-WBFYENHPAX.41b47f` |  |
+| PdSn4 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | -28.56 kJ/mol-atom | 298.15 | unspecified | -22.852 (mp-aaaaaddw) | -29.96 (oqmd-17952) | [2] Ghosh 1999 | Table V, p. 8, row 26; `ORC-B2T5MZMLSJ.40ad91` |  |
 | PdSn4 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | -28.339 kJ/mol-atom ± 0.335 | 273 | experimental | -22.852 (mp-aaaaaddw) | -29.96 (oqmd-17952) | [2] Ghosh 1999; _cites Guadagno 1968_ | Table V, p. 8, row 24; `ORC-YQ6CITKJYH.eca9f0` |  |
 | PdSn4 | [PdSn4](https://data.orchid-project.org/compounds/PdSn4.html) | -27.841 kJ/mol-atom ± 0.075 | 320 | experimental | -22.852 (mp-aaaaaddw) | -29.96 (oqmd-17952) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 23; `ORC-ZLK2AFKPJQ.c4d86a` |  |
-| α-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -69 kJ/mol-atom | 298.15 | model |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 8; `ORC-HZTF6HN5ES.3bbde2` |  |
-| α-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -64.575 kJ/mol-atom | 298.15 | unspecified |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999 | Table V, p. 8, row 9; `ORC-4AP47QVW2J.01ba96` |  |
+| α-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -69 kJ/mol-atom | 298.15 | model |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999; _cites F 1988_ | Table V, p. 8, row 8; `ORC-HZTF6HN5ES.d26298` |  |
+| α-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -64.575 kJ/mol-atom | 298.15 | unspecified |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999 | Table V, p. 8, row 9; `ORC-4AP47QVW2J.df99b2` |  |
 | α-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -62.351 kJ/mol-atom ± 0.276 | 320 | experimental |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999; _cites Bryant 1970_ | Table V, p. 8, row 7; `ORC-LDP5O2JGT6.cde3eb` |  |
-| δ-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -64.286 kJ/mol-atom | 298.15 | unspecified |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999 | Table V, p. 8, row 11; `ORC-GUO2HTRXSB.40b3fe` |  |
+| δ-Pd3Sn2 | [Pd3Sn2](https://data.orchid-project.org/compounds/Pd3Sn2.html) | -64.286 kJ/mol-atom | 298.15 | unspecified |  | -54.261 (oqmd-1797420) | [2] Ghosh 1999 | Table V, p. 8, row 11; `ORC-GUO2HTRXSB.9b8958` |  |
 
 ## Other properties
 
@@ -254,24 +254,24 @@ Table: Mixing / partial, Pd–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.16 kJ/mol (basis unstated) | 698.1 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 3; `ORC-6OF6K57GKC` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -109.545 kJ/mol (basis unstated) | 698.1 | liquid | experimental | [2] Ghosh 1999; _cites Darby 1966_ | Table IV, p. 8, row 2; `ORC-SLFFZKM2YC` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -109.758 kJ/mol (basis unstated) | 700 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 4; `ORC-FCJO7H3CUM` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.161 kJ/mol (basis unstated) | 700 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 5; `ORC-X4A7UBJAQK` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -111.139 kJ/mol (basis unstated) | 703 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 1; `ORC-RP7PKMY4WT` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -108.921 kJ/mol (basis unstated) | 725 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 6; `ORC-46CDWOPUAJ` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.176 kJ/mol (basis unstated) | 725 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 7; `ORC-WKNWVLR6BA` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.183 kJ/mol (basis unstated) | 750 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 10; `ORC-AUSHWXMPW5` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -110.302 kJ/mol (basis unstated) | 750 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 9; `ORC-O3MHQ2WQ5J` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -113.274 kJ/mol (basis unstated) | 759 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 8; `ORC-U437VIIQFU` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -108.293 kJ/mol (basis unstated) | 763 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 11; `ORC-345GWC6OCD` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.183 kJ/mol (basis unstated) | 763 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 12; `ORC-ZKSXHYGGMH` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.18 kJ/mol (basis unstated) | 773 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 14; `ORC-A7PL6GNSYU` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -105.614 kJ/mol (basis unstated) | 773 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 13; `ORC-KUXTNRQ7W7` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.169 kJ/mol (basis unstated) | 775 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 16; `ORC-ANF7GUWFTG` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -105.656 kJ/mol (basis unstated) | 775 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 15; `ORC-BCMYWIACN4` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -104.861 kJ/mol (basis unstated) | 797 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 17; `ORC-GARPB5B44X` |  |
-| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.18 kJ/mol (basis unstated) | 797 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 18; `ORC-RFOQ2ZEFUZ` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.16 kJ/mol (basis unstated) | 698.1 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 3; `ORC-6OF6K57GKC.1b7155` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -109.545 kJ/mol (basis unstated) | 698.1 | liquid | experimental | [2] Ghosh 1999; _cites Darby 1966_ | Table IV, p. 8, row 2; `ORC-SLFFZKM2YC.df7311` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -109.758 kJ/mol (basis unstated) | 700 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 4; `ORC-FCJO7H3CUM.9feb20` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.161 kJ/mol (basis unstated) | 700 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 5; `ORC-X4A7UBJAQK.ada866` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -111.139 kJ/mol (basis unstated) | 703 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 1; `ORC-RP7PKMY4WT.edd67b` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -108.921 kJ/mol (basis unstated) | 725 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 6; `ORC-46CDWOPUAJ.2df4c8` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.176 kJ/mol (basis unstated) | 725 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 7; `ORC-WKNWVLR6BA.486f4b` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.183 kJ/mol (basis unstated) | 750 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 10; `ORC-AUSHWXMPW5.78589f` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -110.302 kJ/mol (basis unstated) | 750 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 9; `ORC-O3MHQ2WQ5J.9252f4` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -113.274 kJ/mol (basis unstated) | 759 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 8; `ORC-U437VIIQFU.16cd09` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -108.293 kJ/mol (basis unstated) | 763 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 11; `ORC-345GWC6OCD.9791c2` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.183 kJ/mol (basis unstated) | 763 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 12; `ORC-ZKSXHYGGMH.f8439f` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.18 kJ/mol (basis unstated) | 773 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 14; `ORC-A7PL6GNSYU.a17d5e` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -105.614 kJ/mol (basis unstated) | 773 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 13; `ORC-KUXTNRQ7W7.7b0fc6` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.169 kJ/mol (basis unstated) | 775 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 16; `ORC-ANF7GUWFTG.55d673` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -105.656 kJ/mol (basis unstated) | 775 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 15; `ORC-BCMYWIACN4.71401f` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -104.861 kJ/mol (basis unstated) | 797 | liquid | experimental | [2] Ghosh 1999; _cites Guadagno 1968_ | Table IV, p. 8, row 17; `ORC-GARPB5B44X.ca4371` |  |
+| Partial enthalpy; _printed: H̄\_Pd^liq_ | -119.18 kJ/mol (basis unstated) | 797 | liquid; _alloy: Pd 0.001, Sn 0.999_ | unspecified | [2] Ghosh 1999 | Table IV, p. 8, row 18; `ORC-RFOQ2ZEFUZ.6f54e8` |  |
 
 ### Crystal structure (56)
 
@@ -345,10 +345,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -358,42 +358,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -22,15 +22,17 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
-| ZnSe-14Che.tdb | 1179.25 | GAS (x(Se) 0) + LIQUID (x(Se) 0.0087) + LIQUID#2 (x(Se) 0.49133) |
-| ZnSe-14Che.tdb | 1023.86 | LIQUID#2 (x(Se) 0.69088) + LIQUID (x(Se) 0.78794) + GAS (x(Se) 1) |
-| ZnSe-14Che.tdb | 692.67 | HCP_A3 (x(Se) 0) + LIQUID (x(Se) 1.000e-5) + LIQUID#2 (x(Se) 0.49997) |
-| ZnSe-14Che.tdb | 493.1 | LIQUID (x(Se) 0.50575) + LIQUID#2 (x(Se) 0.99697) + HEXAGONAL_A8 (x(Se) 1) |
+| ZnSe-14Che.tdb | 1810.75 | GAS (x(Se) 0.08732) + ZNSE_B3 (x(Se) 0.5) + LIQUID (x(Se) 0.50092) |
+| ZnSe-14Che.tdb | 1794.68 | ZNSE_B3 (x(Se) 0.5) + LIQUID (x(Se) 0.51346) + GAS (x(Se) 0.8994) |
+| ZnSe-14Che.tdb | 1178.49 | GAS (x(Se) 0) + LIQUID (x(Se) 9.500e-4) + ZNSE_B3 (x(Se) 0.5) |
+| ZnSe-14Che.tdb | 990.69 | ZNSE_B3 (x(Se) 0.5) + LIQUID (x(Se) 0.9967) + GAS (x(Se) 1) |
+| ZnSe-14Che.tdb | 692.68 | HCP_A3 (x(Se) 0) + LIQUID (x(Se) 0) + ZNSE_B3 (x(Se) 0.5) |
+| ZnSe-14Che.tdb | 494 | ZNSE_B3 (x(Se) 0.5) + HEXAGONAL_A8 (x(Se) 1) + LIQUID (x(Se) 1) |
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -40,21 +42,21 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

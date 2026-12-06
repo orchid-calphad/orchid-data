@@ -1,10 +1,10 @@
 # Lu–O system
 
-> Lu–O system: 18 accepted literature values (heat capacity / entropy / enthalpy 8, other property 5, crystal structure 3, phase transition 1) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Lu–O system: 17 accepted literature values (heat capacity / entropy / enthalpy 7, other property 5, crystal structure 3, phase transition 1) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/LU-O.html · Markdown: https://data.orchid-project.org/systems/LU-O.md
 
-18 accepted literature values from 1 paper(s) (experimental 3, model 11, unspecified 4); 1 calculated phase diagram(s).
+17 accepted literature values from 1 paper(s) (experimental 2, model 11, unspecified 4); 1 calculated phase diagram(s). 1 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/LU-O.json) · [CSV](https://data.orchid-project.org/systems/LU-O.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#LU-O) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#LU-O/LuO-07Zin.json) · [phases (4)](https://data.orchid-project.org/phases/pages/LU-O.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/LU-O.html) · [Markdown](https://data.orchid-project.org/systems/LU-O.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 3 |
+| experimental | 2 |
 | model | 11 |
 | unspecified | 4 |
 
@@ -22,7 +22,7 @@ Table: Accepted values by property group
 |---|---:|
 | phase transition | 1 |
 | formation | 1 |
-| heat capacity / entropy / enthalpy | 8 |
+| heat capacity / entropy / enthalpy | 7 |
 | crystal structure | 3 |
 | other property | 5 |
 
@@ -46,7 +46,7 @@ Table: Enthalpies of formation, Lu–O system (1)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C-Lu2O3 |  | -1877 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 7; `ORC-CBFZPKSCJV.c80a45` |  |
+| C-Lu2O3 |  | -1877 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 7; `ORC-CBFZPKSCJV.df5500` |  |
 
 ## Other properties
 
@@ -58,20 +58,19 @@ Table: Phase transition, Lu–O system
 |---|---:|---:|---|---|---|---|---|
 | Phase transition | 1273 K | 1273 | polymorphic: C ⇒ B; _alloy: Lu 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 2.3, p. 10, row 27; `ORC-UKDNHU5F2E` |  |
 
-### Heat capacity / entropy / enthalpy (8)
+### Heat capacity / entropy / enthalpy (7)
 
 Table: Heat capacity / entropy / enthalpy, Lu–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Δtrs°S_ | 9.654 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 11; `ORC-OQENQ7QWFX.8dd7df` |  |
-| Entropy; _printed: Δtrs°S_ | 3.659 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 9; `ORC-S4UQWKGTRJ.6440ad` |  |
-| Entropy; _printed: Δtrs°S_ | 14.223 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 12; `ORC-UBJGSL7OI4.1708ac` |  |
-| Entropy; _printed: Δtrs°S_ | 5.27 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 10; `ORC-VLOU4COSWR.b72b5c` |  |
-| Entropy; _printed: ΔS_ | 3.719 J mol−1 K−1 |  | Lu2O3; _alloy: Lu 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 22; `ORC-2SZCPQFE5A.4ba1d9` |  |
-| Entropy; _printed: ΔS_ | 3.719 J mol^-1 K^-1 |  | UNKNOWN; _alloy: Lu 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 22; `ORC-2SZCPQFE5A.fc905c` |  |
-| Entropy; _printed: °S_ | 109.96 J/mol (basis unstated)/K | 298.15 | C-Lu2O3; _alloy: O 0.6_ | unspecified | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 7; `ORC-CBFZPKSCJV.8116cf` |  |
-| Entropy; _printed: Δtrs°S_ | 29.159 J mol^-1 K^-1 | 2763 | C-Lu₂O₃ | unspecified | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 8; `ORC-DNCIF3FEYW.d6f630` |  |
+| Entropy; _printed: Δtrs°S_ | 9.654 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 11; `ORC-OQENQ7QWFX.3ee147` |  |
+| Entropy; _printed: Δtrs°S_ | 3.659 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 9; `ORC-S4UQWKGTRJ.3f8dba` |  |
+| Entropy; _printed: Δtrs°S_ | 14.223 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 12; `ORC-UBJGSL7OI4.e539db` |  |
+| Entropy; _printed: Δtrs°S_ | 5.27 J mol^-1 K^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 10; `ORC-VLOU4COSWR.37ebfa` |  |
+| Entropy; _printed: ΔS_ | 3.719 J mol−1 K−1 |  | Lu2O3; _alloy: Lu 0.4, O 0.6_ | experimental | [1] ZINKEVICH 2007; _cites Hoekstra 1966_ | Table 5.1, p. 18, row 22; `ORC-2SZCPQFE5A.e2e4b5` |  |
+| Entropy; _printed: °S_ | 109.96 J/mol (basis unstated)/K | 298.15 | C-Lu2O3; _alloy: O 0.6_ | unspecified | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 7; `ORC-CBFZPKSCJV.974d28` |  |
+| Entropy; _printed: Δtrs°S_ | 29.159 J mol^-1 K^-1 | 2763 | C-Lu₂O₃ | unspecified | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 8; `ORC-DNCIF3FEYW.1aab7c` |  |
 
 ### Crystal structure (3)
 
@@ -89,11 +88,11 @@ Table: Other property, Lu–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Transition enthalpy; _printed: Δtrs°H_ | 27000 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 11; `ORC-OQENQ7QWFX.8558b5` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 16598 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 9; `ORC-S4UQWKGTRJ.6cc08c` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 39899 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 12; `ORC-UBJGSL7OI4.302f2f` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 27106 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 10; `ORC-VLOU4COSWR.cdf23c` |  |
-| Transition enthalpy; _printed: Δtrs°H_ | 80566 J mol^-1 | 2763 | C-Lu₂O₃ | unspecified | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 8; `ORC-DNCIF3FEYW.6ed332` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 27000 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 11; `ORC-OQENQ7QWFX.daad26` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 16598 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 9; `ORC-S4UQWKGTRJ.6d5d0c` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 39899 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 12; `ORC-UBJGSL7OI4.e0d3a7` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 27106 J mol^-1 |  | C-Lu₂O₃ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 10; `ORC-VLOU4COSWR.5c0514` |  |
+| Transition enthalpy; _printed: Δtrs°H_ | 80566 J mol^-1 | 2763 | C-Lu₂O₃ | unspecified | [1] ZINKEVICH 2007 | Table 6.1, p. 26, row 8; `ORC-DNCIF3FEYW.5c4333` |  |
 
 ## Sources
 
@@ -103,10 +102,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -116,42 +115,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

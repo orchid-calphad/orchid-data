@@ -12,7 +12,7 @@ Table: Phases of the Cu–S system (14)
 
 | Phase | Structure | Basis | Stability (calculated) | Literature values | TDB models |
 |---|---|---|---|---:|---:|
-| [ORTHORHOMBIC_A16](#phase-cu-s-a16-orthorhombic); _phase:cu-s:a16-orthorhombic_ | alpha-S · A16 · oF128 · Fddd (70) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 300–2499.34 K, x(S) 1–1 | 0 | 3 |
+| [ORTHORHOMBIC_A16](#phase-cu-s-a16-orthorhombic); _phase:cu-s:a16-orthorhombic_ | alpha-S · A16 · oF128 · Fddd (70) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 300–368.33 K, x(S) 1–1 | 0 | 3 |
 | [BCC_A2](#phase-cu-s-bcc-a2); _phase:cu-s:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | not stable in 3 calculated diagram(s) | 0 | 3 |
 | [CU2S_ALPHA](#phase-cu-s-cu2s-alpha); _phase:cu-s:cu2s-alpha_ |  | needs_review | stable in 3 of 3 calculated diagram(s): 300–379.45 K, x(S) 0.33333–0.33333 | 0 | 3 |
 | [CU2S_BETA](#phase-cu-s-cu2s-beta); _phase:cu-s:cu2s-beta_ |  | needs_review | stable in 3 of 3 calculated diagram(s): 375.97–710.93 K, x(S) 0.33333–0.33333 | 0 | 3 |
@@ -24,15 +24,15 @@ Table: Phases of the Cu–S system (14)
 | [GAS](#phase-cu-s-gas); _phase:cu-s:gas_ | gas | gas | stable in 1 of 1 calculated diagram(s): 723.86–2500 K, x(S) 0.96162–1 | 0 | 1 |
 | [HCP_A3](#phase-cu-s-hcp-a3); _phase:cu-s:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | not stable in 3 calculated diagram(s) | 0 | 3 |
 | [ION](#phase-cu-s-ion); _phase:cu-s:ion_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 1314–2328.03 K, x(S) 0–0.33391 | 0 | 2 |
-| [LIQUID](#phase-cu-s-liquid); _phase:cu-s:liquid_ | liquid | liquid | stable in 3 of 3 calculated diagram(s): 384.34–2500 K, x(S) 0–1 | 3 | 3 |
-| [MONOCLINIC_S](#phase-cu-s-s-monoclinic); _phase:cu-s:s-monoclinic_ |  | needs_review | stable in 1 of 3 calculated diagram(s): 368.33–2499.6 K, x(S) 1–1 | 0 | 3 |
+| [LIQUID](#phase-cu-s-liquid); _phase:cu-s:liquid_ | liquid | liquid | stable in 3 of 3 calculated diagram(s): 388.35–2500 K, x(S) 0–1 | 3 | 3 |
+| [MONOCLINIC_S](#phase-cu-s-s-monoclinic); _phase:cu-s:s-monoclinic_ |  | needs_review | stable in 3 of 3 calculated diagram(s): 368.3–2499.61 K, x(S) 1–1 | 0 | 3 |
 
 ## ORTHORHOMBIC_A16 (Cu–S)
 
 - Id: `phase:cu-s:a16-orthorhombic`; status `assigned`
 - Structure: alpha-S · A16 · oF128 · Fddd (70); type `st:a16-alpha-s-of128`; tier A: standard phase name; confidence high
 - Stoichiometry: S 1.0000
-- Stability: stable in 3 of 3 calculated diagram(s): 300–2499.34 K, x(S) 1–1
+- Stability: stable in 3 of 3 calculated diagram(s): 300–368.33 K, x(S) 1–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cu-s:a16-orthorhombic)
 
@@ -42,21 +42,21 @@ _tdb: _tdb:CuS-07Lee.tdb:ORTHORHOMBIC_A16, tdb:CuS-92Sun-LB.tdb:ORTHORHOMBIC_A16
 
 ### TDB models of ORTHORHOMBIC_A16 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): ORTHORHOMBIC_A16, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): ORTHORHOMBIC_A16, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 56: PHASE ORTHORHOMBIC_A16 % 1 1 !
 57: CONST ORTHORHOMBIC_A16 : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): ORTHORHOMBIC_A16, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): ORTHORHOMBIC_A16, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 55: PHASE ORTHORHOMBIC_A16 % 1 1 !
 56: CONST ORTHORHOMBIC_A16 : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): ORTHORHOMBIC_A16, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): ORTHORHOMBIC_A16, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 62: PHASE ORTHORHOMBIC_A16 % 1 1 !
@@ -82,21 +82,21 @@ _tdb: _tdb:CuS-07Lee.tdb:BCC_A2, tdb:CuS-92Sun-LB.tdb:BCC_A2, tdb:CuS-92Sun-newS
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): BCC_A2, type code %B, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): BCC_A2, type code %B, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
 47: CONST BCC_A2 : CU S : VA : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): BCC_A2, type code %B, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): BCC_A2, type code %B, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 45: PHASE BCC_A2 %B 2 1 3 !
 46: CONST BCC_A2 : CU S : VA : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): BCC_A2, type code %B, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): BCC_A2, type code %B, sha256 `137242d5bf305aad…`
 
 ~~~~text
 52: PHASE BCC_A2 %B 2 1 3 !
@@ -127,21 +127,21 @@ _tdb: _tdb:CuS-07Lee.tdb:CU2S_ALPHA, tdb:CuS-92Sun-LB.tdb:CU2S_ALPHA, tdb:CuS-92
 
 ### TDB models of CU2S_ALPHA (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): CU2S_ALPHA, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): CU2S_ALPHA, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 66: PHASE CU2S_ALPHA % 2 2 1 !
 67: CONST CU2S_ALPHA : CU : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): CU2S_ALPHA, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): CU2S_ALPHA, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 65: PHASE CU2S_ALPHA % 2 2 1 !
 66: CONST CU2S_ALPHA : CU : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): CU2S_ALPHA, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): CU2S_ALPHA, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 72: PHASE CU2S_ALPHA % 2 2 1 !
@@ -175,21 +175,21 @@ _tdb: _tdb:CuS-07Lee.tdb:CU2S_BETA, tdb:CuS-92Sun-LB.tdb:CU2S_BETA, tdb:CuS-92Su
 
 ### TDB models of CU2S_BETA (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): CU2S_BETA, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): CU2S_BETA, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 72: PHASE CU2S_BETA % 2 2 1 !
 73: CONST CU2S_BETA : CU : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): CU2S_BETA, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): CU2S_BETA, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 71: PHASE CU2S_BETA % 2 2 1 !
 72: CONST CU2S_BETA : CU : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): CU2S_BETA, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): CU2S_BETA, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 78: PHASE CU2S_BETA % 2 2 1 !
@@ -223,21 +223,21 @@ _tdb: _tdb:CuS-07Lee.tdb:CU2S_GAMMA, tdb:CuS-92Sun-LB.tdb:CU2S_GAMMA, tdb:CuS-92
 
 ### TDB models of CU2S_GAMMA (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): CU2S_GAMMA, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): CU2S_GAMMA, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 78: PHASE CU2S_GAMMA % 3 2 1 1 !
 79: CONST CU2S_GAMMA : CU VA : CU VA : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): CU2S_GAMMA, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): CU2S_GAMMA, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 77: PHASE CU2S_GAMMA % 3 2 1 1 !
 78: CONST CU2S_GAMMA : CU VA : CU VA : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): CU2S_GAMMA, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): CU2S_GAMMA, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 84: PHASE CU2S_GAMMA % 3 2 1 1 !
@@ -268,21 +268,21 @@ _tdb: _tdb:CuS-07Lee.tdb:CU31S16, tdb:CuS-92Sun-LB.tdb:CU31S16, tdb:CuS-92Sun-ne
 
 ### TDB models of CU31S16 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): CU31S16, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): CU31S16, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 83: PHASE CU31S16 % 2 1.93 1 !
 84: CONST CU31S16 : CU : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): CU31S16, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): CU31S16, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 82: PHASE CU31S16 % 2 1.93 1 !
 83: CONST CU31S16 : CU : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): CU31S16, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): CU31S16, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 89: PHASE CU31S16 % 2 1.93 1 !
@@ -311,21 +311,21 @@ _tdb: _tdb:CuS-07Lee.tdb:CU7S4, tdb:CuS-92Sun-LB.tdb:CU7S4, tdb:CuS-92Sun-newS.t
 
 ### TDB models of CU7S4 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): CU7S4, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): CU7S4, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 88: PHASE CU7S4 % 2 1.75 1 !
 89: CONST CU7S4 : CU : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): CU7S4, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): CU7S4, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 87: PHASE CU7S4 % 2 1.75 1 !
 88: CONST CU7S4 : CU : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): CU7S4, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): CU7S4, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 94: PHASE CU7S4 % 2 1.75 1 !
@@ -359,21 +359,21 @@ _tdb: _tdb:CuS-07Lee.tdb:CUS_B18, tdb:CuS-92Sun-LB.tdb:CUS_B18, tdb:CuS-92Sun-ne
 
 ### TDB models of CUS_B18 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): CUS_B18, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): CUS_B18, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 93: PHASE CUS_B18 % 2 1 1 !
 94: CONST CUS_B18 : CU : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): CUS_B18, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): CUS_B18, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 92: PHASE CUS_B18 % 2 1 1 !
 93: CONST CUS_B18 : CU : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): CUS_B18, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): CUS_B18, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 99: PHASE CUS_B18 % 2 1 1 !
@@ -399,21 +399,21 @@ _tdb: _tdb:CuS-07Lee.tdb:FCC_A1, tdb:CuS-92Sun-LB.tdb:FCC_A1, tdb:CuS-92Sun-newS
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): FCC_A1, type code %A, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): FCC_A1, type code %A, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 41: PHASE FCC_A1 %A 2 1 1 !
 42: CONST FCC_A1 : CU S : VA : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): FCC_A1, type code %A, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): FCC_A1, type code %A, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 40: PHASE FCC_A1 %A 2 1 1 !
 41: CONST FCC_A1 : CU S : VA : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): FCC_A1, type code %A, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): FCC_A1, type code %A, sha256 `137242d5bf305aad…`
 
 ~~~~text
 47: PHASE FCC_A1 %A 2 1 1 !
@@ -439,7 +439,7 @@ _tdb: _tdb:CuS-07Lee.tdb:GAS
 
 ### TDB models of GAS (1): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): GAS, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): GAS, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 96: PHASE GAS:G % 1 1 !
@@ -466,21 +466,21 @@ _tdb: _tdb:CuS-07Lee.tdb:HCP_A3, tdb:CuS-92Sun-LB.tdb:HCP_A3, tdb:CuS-92Sun-newS
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): HCP_A3, type code %A, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): HCP_A3, type code %A, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 51: PHASE HCP_A3 %A 2 1 0.5 !
 52: CONST HCP_A3 : CU : VA : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): HCP_A3, type code %A, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): HCP_A3, type code %A, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 50: PHASE HCP_A3 %A 2 1 0.5 !
 51: CONST HCP_A3 : CU : VA : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): HCP_A3, type code %A, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): HCP_A3, type code %A, sha256 `137242d5bf305aad…`
 
 ~~~~text
 57: PHASE HCP_A3 %A 2 1 0.5 !
@@ -506,14 +506,14 @@ _tdb: _tdb:CuS-92Sun-LB.tdb:ION, tdb:CuS-92Sun-newS.tdb:ION
 
 ### TDB models of ION (2): PHASE and CONSTITUENT statements as written
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): ION, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): ION, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 35: PHASE ION:Y % 2 1 1 !
 36: CONST ION:Y : CU+1 CU+2 : S-2 VA S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): ION, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): ION, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 42: PHASE ION:Y % 2 1 1 !
@@ -524,7 +524,7 @@ _tdb: _tdb:CuS-92Sun-LB.tdb:ION, tdb:CuS-92Sun-newS.tdb:ION
 
 - Id: `phase:cu-s:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
-- Stability: stable in 3 of 3 calculated diagram(s): 384.34–2500 K, x(S) 0–1
+- Stability: stable in 3 of 3 calculated diagram(s): 388.35–2500 K, x(S) 0–1
 - Literature: 3 values (2 accepted) from 1 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cu-s:liquid)
 
@@ -535,21 +535,21 @@ _tdb: _tdb:CuS-07Lee.tdb:LIQUID, tdb:CuS-92Sun-LB.tdb:LIQUID, tdb:CuS-92Sun-newS
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): LIQUID, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): LIQUID, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 36: PHASE LIQUID:L % 1 1 !
 37: CONST LIQUID:L : CU CU2S S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): LIQUID, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): LIQUID, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
 33: CONST LIQUID:L : CU S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): LIQUID, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): LIQUID, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
@@ -570,7 +570,7 @@ _assessment that models this phase; reports values for this phase_
 - Candidate (tdb_comment): beta-S · mP48 · P2_1/a — CuS-92Sun-LB.tdb: 'Prototype beta-S (mP48, P2_1/a)'
 - Candidate (tdb_comment): beta-S · mP48 · P2_1/a — CuS-92Sun-newS.tdb: 'Prototype beta-S (mP48, P2_1/a)'
 - Stoichiometry: S 1.0000
-- Stability: stable in 1 of 3 calculated diagram(s): 368.33–2499.6 K, x(S) 1–1
+- Stability: stable in 3 of 3 calculated diagram(s): 368.3–2499.61 K, x(S) 1–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cu-s:s-monoclinic)
 
@@ -580,21 +580,21 @@ _tdb: _tdb:CuS-07Lee.tdb:MONOCLINIC_S, tdb:CuS-92Sun-LB.tdb:MONOCLINIC_S, tdb:Cu
 
 ### TDB models of MONOCLINIC_S (3): PHASE and CONSTITUENT statements as written
 
-[CuS-07Lee.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-07Lee.tdb): MONOCLINIC_S, type code %, sha256 `d5d1065a84e9aabe…`
+[CuS-07Lee.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-07Lee.tdb): MONOCLINIC_S, type code %, sha256 `d5d1065a84e9aabe…`
 
 ~~~~text
 61: PHASE MONOCLINIC_S % 1 1 !
 62: CONST MONOCLINIC_S : S : !
 ~~~~
 
-[CuS-92Sun-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-LB.tdb): MONOCLINIC_S, type code %, sha256 `b8d5ff92c7cc3e83…`
+[CuS-92Sun-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-LB.tdb): MONOCLINIC_S, type code %, sha256 `b8d5ff92c7cc3e83…`
 
 ~~~~text
 60: PHASE MONOCLINIC_S % 1 1 !
 61: CONST MONOCLINIC_S : S : !
 ~~~~
 
-[CuS-92Sun-newS.tdb](https://orchid-project.org/data/databases/sgte-binary/CuS-92Sun-newS.tdb): MONOCLINIC_S, type code %, sha256 `137242d5bf305aad…`
+[CuS-92Sun-newS.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CuS-92Sun-newS.tdb): MONOCLINIC_S, type code %, sha256 `137242d5bf305aad…`
 
 ~~~~text
 67: PHASE MONOCLINIC_S % 1 1 !
@@ -608,8 +608,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -619,22 +619,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

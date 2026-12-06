@@ -160,26 +160,26 @@ Table: Enthalpies of formation, Sn–Zr system (20)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| (Zr4Sn)a |  | -58.898 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Dupin 1999_ [doi](https://doi.org/10.1016/s0022-3115%2899%2900125-7) | Table 4, p. 8, row 4; `ORC-FSL5FOSBCR.f52d44` |  |
-| (Zr4Sn)a |  | -48.082 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 5; `ORC-X4IOTSULJI.bd8667` |  |
-| (Zr4Sn)a |  | -42.667 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 3; `ORC-DJF6Q4DPMX.8b50c3` |  |
-| (Zr4Sn)a |  | -38.292 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 2; `ORC-FDCHLOAN23.9167b1` |  |
-| (Zr4Sn)a |  | -29.94 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 1; `ORC-LAIODVVQT2.130586` |  |
-| Zr5Sn3 |  | -81.551 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites Dupin 1999_ [doi](https://doi.org/10.1016/s0022-3115%2899%2900125-7) | Table 4, p. 8, row 9; `ORC-646VZ5S726` |  |
-| Zr5Sn3 |  | -80.96 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 11; `ORC-CCZMEPW74H` |  |
-| Zr5Sn3 |  | -74.345 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 8; `ORC-GY23XUYBU6` |  |
-| Zr5Sn3 |  | -71.2 kJ/mol (basis unstated) | 1473 | experimental |  |  | [1] Pérez 2008; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900467-x) | Table 4, p. 8, row 10; `ORC-XIHUVFQ73L` |  |
-| Zr5Sn3 |  | -71.2 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 7; `ORC-XX76GCTWTB` |  |
-| Zr5Sn3 |  | -55.67 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 6; `ORC-2VWXQTCZE4` |  |
-| Zr5Sn4 |  | -85.989 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 15; `ORC-7JUSQKW62W` |  |
-| Zr5Sn4 |  | -79.115 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 14; `ORC-XG4MRQPDRC` |  |
-| Zr5Sn4 |  | -74.806 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 13; `ORC-22DVUVCEH2` |  |
-| Zr5Sn4 |  | -58.49 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 12; `ORC-F6ATHOEPCQ` |  |
-| ZrSn2 |  | -72.639 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Dupin 1999_ [doi](https://doi.org/10.1016/s0022-3115%2899%2900125-7) | Table 4, p. 8, row 19; `ORC-Q5BEK3HVLD` |  |
-| ZrSn2 |  | -67.37 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 20; `ORC-GQITYEIYCW` |  |
-| ZrSn2 |  | -56.27 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 18; `ORC-BI2ZYYPNU3` |  |
-| ZrSn2 |  | -54.874 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 17; `ORC-LPYPKL4BBL` |  |
-| ZrSn2 |  | -42.905 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 16; `ORC-MCTPON6QTP` |  |
+| (Zr4Sn)a |  | -58.898 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Dupin 1999_ [doi](https://doi.org/10.1016/s0022-3115%2899%2900125-7) | Table 4, p. 8, row 4; `ORC-FSL5FOSBCR.10f9d3` |  |
+| (Zr4Sn)a |  | -48.082 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 5; `ORC-X4IOTSULJI.dbdbd6` |  |
+| (Zr4Sn)a |  | -42.667 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 3; `ORC-DJF6Q4DPMX.626c56` |  |
+| (Zr4Sn)a |  | -38.292 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 2; `ORC-FDCHLOAN23.e08705` |  |
+| (Zr4Sn)a |  | -29.94 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 1; `ORC-LAIODVVQT2.6a0b21` |  |
+| Zr5Sn3 |  | -81.551 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites Dupin 1999_ [doi](https://doi.org/10.1016/s0022-3115%2899%2900125-7) | Table 4, p. 8, row 9; `ORC-646VZ5S726.f4e396` |  |
+| Zr5Sn3 |  | -80.96 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 11; `ORC-CCZMEPW74H.fdcb4e` |  |
+| Zr5Sn3 |  | -74.345 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 8; `ORC-GY23XUYBU6.8a89b7` |  |
+| Zr5Sn3 |  | -71.2 kJ/mol (basis unstated) | 1473 | experimental |  |  | [1] Pérez 2008; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900467-x) | Table 4, p. 8, row 10; `ORC-XIHUVFQ73L.4c76c0` |  |
+| Zr5Sn3 |  | -71.2 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 7; `ORC-XX76GCTWTB.c1f801` |  |
+| Zr5Sn3 |  | -55.67 kJ/mol (basis unstated) | 1473 | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 6; `ORC-2VWXQTCZE4.100c86` |  |
+| Zr5Sn4 |  | -85.989 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 15; `ORC-7JUSQKW62W.da27cc` |  |
+| Zr5Sn4 |  | -79.115 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 14; `ORC-XG4MRQPDRC.44fcfc` |  |
+| Zr5Sn4 |  | -74.806 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 13; `ORC-22DVUVCEH2.9e8c87` |  |
+| Zr5Sn4 |  | -58.49 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 12; `ORC-F6ATHOEPCQ.d8bcfa` |  |
+| ZrSn2 |  | -72.639 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Dupin 1999_ [doi](https://doi.org/10.1016/s0022-3115%2899%2900125-7) | Table 4, p. 8, row 19; `ORC-Q5BEK3HVLD.8bc9e7` |  |
+| ZrSn2 |  | -67.37 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites De 1988_ | Table 4, p. 8, row 20; `ORC-GQITYEIYCW.6928f0` |  |
+| ZrSn2 |  | -56.27 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008 | Table 4, p. 8, row 18; `ORC-BI2ZYYPNU3.d57465` |  |
+| ZrSn2 |  | -54.874 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 17; `ORC-LPYPKL4BBL.278fe0` |  |
+| ZrSn2 |  | -42.905 kJ/mol (basis unstated) |  | model |  |  | [1] Pérez 2008; _cites Baykov 2006_ [doi](https://doi.org/10.1016/j.scriptamat.2006.04.047) | Table 4, p. 8, row 16; `ORC-MCTPON6QTP.1b8e68` |  |
 
 ## Other properties
 
@@ -223,10 +223,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -236,42 +236,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -159,86 +159,86 @@ Table: Enthalpies of formation, Mo–Si system (80)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -39.5 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Kaufman 1979_ | Table 8, p. 10, row 36; `ORC-W47HBGM3NN` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -35.83 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Zhong 2016_ | Table 8, p. 10, row 4; `ORC-MOER2VUXDQ` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -32.28 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Zhong 2016_ | Table 8, p. 10, row 5; `ORC-ABASQUJDD7` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -31.75 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-A2PTN67UKN.394aea` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -31.75 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.ab8a8f` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -39.5 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Kaufman 1979_ | Table 8, p. 10, row 36; `ORC-W47HBGM3NN.de7a27` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -35.83 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Zhong 2016_ | Table 8, p. 10, row 4; `ORC-MOER2VUXDQ.cd0c44` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -32.28 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Zhong 2016_ | Table 8, p. 10, row 5; `ORC-ABASQUJDD7.756c92` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -31.75 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-A2PTN67UKN.09d622` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -31.75 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.920b60` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -31.3 kJ/mol-atom ± 1.5 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Tomaszkiewicz 1996_ | Table 8, p. 10, row 24; `ORC-R4YXDYEJBL.4305f1` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -30.5 kJ/mol-atom ± 1.5 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 8, p. 10, row 15; `ORC-AVYPG47NCJ.cab93f` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.8052 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-PZWMRLV7SF.6692c8` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.8052 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.77d514` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.7102 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-CWSWTLE3GJ.aff795` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.7102 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.eff155` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.6 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Machlin 1981_ | Table 8, p. 10, row 35; `ORC-GJE7ZRR6YT` |  |
-| Mo3Si |  | -29.5 kJ/mol-atom | 298.15 | DFT |  |  | [3] Czerny 2024; _cites Colinet 2016_ | Table 8, p. 10, row 6; `ORC-B4U5NKBG4O` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.3 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024 | Table 8, p. 10, row 1; `ORC-NV2VYKUNPQ` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.3 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Guo 2012_ | Table 8, p. 10, row 9; `ORC-UDJALTMZVX` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.259 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.7e0c1b` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.8052 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-PZWMRLV7SF.56fca2` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.8052 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.9b9edb` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.7102 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-CWSWTLE3GJ.cc959e` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.7102 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.82068b` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.6 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Machlin 1981_ | Table 8, p. 10, row 35; `ORC-GJE7ZRR6YT.ece5e9` |  |
+| Mo3Si |  | -29.5 kJ/mol-atom | 298.15 | DFT |  |  | [3] Czerny 2024; _cites Colinet 2016_ | Table 8, p. 10, row 6; `ORC-B4U5NKBG4O.ad2619` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.3 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024 | Table 8, p. 10, row 1; `ORC-NV2VYKUNPQ.df93fa` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.3 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Guo 2012_ | Table 8, p. 10, row 9; `ORC-UDJALTMZVX.37661e` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.259 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.0e83e2` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.1 kJ/mol-atom ± 3 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-6NJR2EL6DN.d6bdca` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.1 kJ/mol-atom ± 3 | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.de8e32` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.1 kJ/mol-atom ± 3 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Chart 1974_ | Table 8, p. 10, row 40; `ORC-H7LMLSJE6I.c208fe` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.1 kJ/mol-atom ± 3 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-RM7S5JIB7D.764f10` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -29.1 kJ/mol-atom ± 3 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.98bac8` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -28.372 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-MXAF6CA4IG.b06b74` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -28.372 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.e89812` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -27.9 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000 | Table 2, p. 6, row 9; `ORC-EZWGO4NHZW.020805` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -27.9 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.5f8f0f` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -26 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Niessen 1981_ | Table 8, p. 10, row 33; `ORC-V5NBEZQYFM` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -25.418 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.d60b10` |  |
-| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -25.418 kJ/mol-atom | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-SUWM3K75UM.bc90d9` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -28.372 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-MXAF6CA4IG.690d6b` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -28.372 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.17e2fc` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -27.9 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000 | Table 2, p. 6, row 9; `ORC-EZWGO4NHZW.61e289` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -27.9 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.97dead` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -26 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Niessen 1981_ | Table 8, p. 10, row 33; `ORC-V5NBEZQYFM.77d5e8` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -25.418 kJ/mol-atom | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.ea284c` |  |
+| Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -25.418 kJ/mol-atom | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-SUWM3K75UM.2eeb15` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -24.89 kJ/mol-atom ± 2.09 | 298.15 | model | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [1] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.8760c1` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -24.89 kJ/mol-atom ± 2.09 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-PPDGI2EGQ3.1740d7` |  |
 | Mo3Si | [Mo3Si](https://data.orchid-project.org/compounds/Mo3Si.html) | -24.4 kJ/mol-atom ± 4.2 | 298.15 | experimental | -30.345 (mp-aaaaabxb) | -29.355 (oqmd-5887) | [3] Czerny 2024; _cites Searcy 1960_ | Table 8, p. 10, row 43; `ORC-B52PWVQAHE.b7d437` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39.3 kJ/mol-atom ± 1.1 | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Tomaszkiewicz 1997_ | Table 8, p. 10, row 23; `ORC-H3GH6NLA23.d14c9c` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39.2 kJ/mol-atom ± 1.5 | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 8, p. 10, row 16; `ORC-BHAI6MBH3L` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39.1725 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 16; `ORC-5J2PAY3JFT.16601c` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39.1725 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.39d097` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Guo 2012_ | Table 8, p. 10, row 10; `ORC-4QLRQTZL26` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Geng 2010_ | Table 8, p. 10, row 13; `ORC-L5ATMCNZIB` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.983 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.694203` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.98 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000 | Table 2, p. 6, row 18; `ORC-7K7TECS3Y5.8095da` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.98 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.1b614e` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39.1725 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 16; `ORC-5J2PAY3JFT.a21f32` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39.1725 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.9c1fb3` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Guo 2012_ | Table 8, p. 10, row 10; `ORC-4QLRQTZL26.7592f9` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -39 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Geng 2010_ | Table 8, p. 10, row 13; `ORC-L5ATMCNZIB.9dd67f` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.983 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.27488b` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.98 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000 | Table 2, p. 6, row 18; `ORC-7K7TECS3Y5.b3a2ae` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.98 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.26aecc` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.7 kJ/mol-atom ± 3 | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.6f7a52` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.7 kJ/mol-atom ± 3 | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.a9cbd4` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.7 kJ/mol-atom ± 3 | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 11; `ORC-WRVSDW3XTL.738960` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.7 kJ/mol-atom ± 3 | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Chart 1973_ | Table 2, p. 6, row 12; `ORC-XPFIW2D6EV.46dc46` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.682 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 14; `ORC-BBFXUSKQGV.1ab32d` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.68 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.337e48` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.682 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 14; `ORC-BBFXUSKQGV.ad9f96` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.68 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.2f41aa` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.62 kJ/mol-atom ± 2.09 | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.f94afb` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.62 kJ/mol-atom ± 2.09 | 2000 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 6, row 10; `ORC-KGEKIBBANO.01b8ca` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -38.2 kJ/mol-atom ± 1.6 | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024 | Table 8, p. 10, row 2; `ORC-CHMBZICGGN.8df31e` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.813 kJ/mol-atom | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 13; `ORC-OSHHDTFZW5.0e1d39` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.813 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.8a1eb2` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.813 kJ/mol-atom | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 13; `ORC-OSHHDTFZW5.682eee` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.813 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.e7a2b5` |  |
 | Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.4 kJ/mol-atom ± 0.1 | 298.15 | experimental | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [3] Czerny 2024; _cites Ohmori 1982_ | Table 8, p. 10, row 32; `ORC-ACWOKRMLDS.32b551` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0884 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 17; `ORC-UJAY2DWQPS.4469ef` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0884 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.ed12c0` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0084 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 15; `ORC-JMLLC3SJFE.199745` |  |
-| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0084 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.a572e8` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0884 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 17; `ORC-UJAY2DWQPS.886291` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0884 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.ef7717` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0084 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 15; `ORC-JMLLC3SJFE.95c4f1` |  |
+| Mo5Si3 | [Mo5Si3](https://data.orchid-project.org/compounds/Mo5Si3.html) | -37.0084 kJ/mol-atom | 298.15 | model | -38.65 (mp-aaaaabzg) | -38.421 (oqmd-6653) | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.66cd89` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -47.4 kJ/mol-atom ± 1 | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024; _cites Maslov 1978_ | Table 8, p. 10, row 39; `ORC-WWSFIW7E23.0137c8` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 26; `ORC-72UPOQ75NO.768c43` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.f633e5` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 24; `ORC-LF6NYJ2HQH.d07a64` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.064b0c` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 26; `ORC-72UPOQ75NO.79e93e` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.81a1d4` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 24; `ORC-LF6NYJ2HQH.d3993b` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -46.5157 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.8ac359` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.7 kJ/mol-atom ± 1.5 | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024; _cites OHare 1993_ | Table 8, p. 10, row 30; `ORC-2SYIOAGU2L.f6d5c3` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.7 kJ/mol-atom ± 1.5 | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024; _cites Costa 1994_ | Table 8, p. 10, row 27; `ORC-WYIEBEJVXR.d4f4a2` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.6667 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.069155` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.6667 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 25; `ORC-TZSK5OX2MB.36ea16` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.156 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000 | Table 2, p. 6, row 27; `ORC-M3CUEYDRTC.1e7d54` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.156 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.c51cef` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.6667 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.c31f8d` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.6667 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 25; `ORC-TZSK5OX2MB.050b09` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.156 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000 | Table 2, p. 6, row 27; `ORC-M3CUEYDRTC.3fa0a1` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -45.156 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.f28122` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.9 kJ/mol-atom ± 3 | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 20; `ORC-CALAB32J4W.063ea2` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.9 kJ/mol-atom ± 3 | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.a2b5c7` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.9 kJ/mol-atom ± 3 | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Chart 1973_ | Table 2, p. 6, row 21; `ORC-M3O5C3JLLJ.21b7b6` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.9 kJ/mol-atom ± 3 | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.85b551` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.816 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.38ad8e` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.8 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024; _cites Geng 2010_ | Table 8, p. 10, row 14; `ORC-NOI3Q52DJW.656260` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.816 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.1c4fb4` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.8 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024; _cites Geng 2010_ | Table 8, p. 10, row 14; `ORC-NOI3Q52DJW.e93549` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.76 kJ/mol-atom ± 2.09 | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.897053` |  |
 | MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.76 kJ/mol-atom ± 2.09 | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 6, row 19; `ORC-GDBNGL4GFO.2310c6` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.7 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024 | Table 8, p. 10, row 3; `ORC-QWWIQ6RGII` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -42.53 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 23; `ORC-7QWT3BDRW4.5632f2` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -42.53 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.e1f626` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -39.609 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.4c6e25` |  |
-| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -39.609 kJ/mol-atom | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 22; `ORC-WOU62CZIF5.598a21` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -43.7 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [3] Czerny 2024 | Table 8, p. 10, row 3; `ORC-QWWIQ6RGII.d204b0` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -42.53 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 23; `ORC-7QWT3BDRW4.5f35ef` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -42.53 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.b1926e` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -39.609 kJ/mol-atom | 298.15 | model | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.a92237` |  |
+| MoSi2 | [MoSi2](https://data.orchid-project.org/compounds/MoSi2.html) | -39.609 kJ/mol-atom | 298.15 | experimental | -48.078 (mp-aaaaadvs) | -47.919 (oqmd-17715) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 22; `ORC-WOU62CZIF5.ddc97b` |  |
 
 ## Other properties
 
@@ -286,89 +286,89 @@ Table: Formation, Mo–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | 0.6177 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Bai 1999_ | Table 3, p. 6, row 8; `ORC-2SHR2GR3UZ` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.6177 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Bai 1999_ | Table 3, p. 6, row 8; `ORC-2SHR2GR3UZ.48eafc` |  |
 | Entropy of formation; _printed: entropy of formation_ | 0.42 per mol-atom ± 1.3 | 298.15 | Mo3Si; _alloy: Si 0.25_ | experimental | [3] Czerny 2024; _cites Chart 1974_ | Table 9, p. 10, row 8; `ORC-57UVFPSSQP.fc7a41` |  |
 | Entropy of formation; _printed: ΔSf_ | 0.42 per mol-atom ± 1.3 | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | experimental | [2] Liu 2000; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 3, p. 6, row 2; `ORC-6ASP6P4PJR` |  |
-| Entropy of formation; _printed: ΔSf_ | 2.5 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Costa 1994_ | Table 3, p. 6, row 7; `ORC-6J56P42EUV` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.5096 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 3, p. 6, row 6; `ORC-A66R2JSUNW` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.28 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000 | Table 3, p. 6, row 9; `ORC-B4MS7YBCE5` |  |
-| Entropy of formation | 1.3007 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.8498fa` |  |
+| Entropy of formation; _printed: ΔSf_ | 2.5 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Costa 1994_ | Table 3, p. 6, row 7; `ORC-6J56P42EUV.77f6ef` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.5096 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 3, p. 6, row 6; `ORC-A66R2JSUNW.d3bd73` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.28 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000 | Table 3, p. 6, row 9; `ORC-B4MS7YBCE5.796672` |  |
+| Entropy of formation | 1.3007 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.609411` |  |
 | Entropy of formation | 0.42 J/mol-atom/K ± 1.2 | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.dc48d5` |  |
-| Entropy of formation; _printed: entropy of formation_ | -2.5 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Costa 1994_ | Table 9, p. 10, row 6; `ORC-DVH3MTOHKZ.c6660d` |  |
+| Entropy of formation; _printed: entropy of formation_ | -2.5 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Costa 1994_ | Table 9, p. 10, row 6; `ORC-DVH3MTOHKZ.401e81` |  |
 | Entropy of formation | 0.13 J/mol-atom/K ± 0.293 | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.3b56dc` |  |
-| Entropy of formation; _printed: entropy of formation_ | 0.28 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Liu 2000_ | Table 9, p. 10, row 5; `ORC-G7WUHYRDU4.261fa4` |  |
+| Entropy of formation; _printed: entropy of formation_ | 0.28 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Liu 2000_ | Table 9, p. 10, row 5; `ORC-G7WUHYRDU4.8e42ff` |  |
 | Entropy of formation; _printed: ΔSf_ | 0.42 per mol-atom ± 1.2 | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | experimental | [2] Liu 2000; _cites Chart 1973_ | Table 3, p. 6, row 3; `ORC-GCPRR3LOTV` |  |
-| Entropy of formation | 2.5 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.fa086e` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.296 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Kaufman 1997_ | Table 3, p. 6, row 5; `ORC-GZ3YJII675` |  |
-| Entropy of formation | 0.5096 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.0dea4f` |  |
+| Entropy of formation | 2.5 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.901aa2` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.296 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | model | [2] Liu 2000; _cites Kaufman 1997_ | Table 3, p. 6, row 5; `ORC-GZ3YJII675.330b51` |  |
+| Entropy of formation | 0.5096 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.e8dc47` |  |
 | Entropy of formation; _printed: entropy of formation_ | 0.1 per mol-atom ± 0.3 | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Hultgren 1973_ | Table 9, p. 10, row 9; `ORC-LDLDZBFVTG.7ce1b3` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.4184 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | experimental | [2] Liu 2000; _cites Barin 1989_ | Table 3, p. 6, row 4; `ORC-LILIITVEPW` |  |
-| Entropy of formation; _printed: entropy of formation_ | -0.5096 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Vahlas 1989_ | Table 9, p. 10, row 7; `ORC-MUDLMYGUWB.46ff99` |  |
-| Entropy of formation; _printed: entropy of formation_ | -1.3008 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Guo 2012_ | Table 9, p. 10, row 2; `ORC-NUMNHOAH6Y.8192ba` |  |
-| Entropy of formation | 0.28 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.79937e` |  |
-| Entropy of formation | 0.4184 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.5b170f` |  |
-| Entropy of formation; _printed: entropy of formation_ | -1.3007 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Geng 2010_ | Table 9, p. 10, row 3; `ORC-TCS45RQ7YB.e28d8b` |  |
-| Entropy of formation | 0.6177 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.55f30e` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.4184 per mol-atom | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | experimental | [2] Liu 2000; _cites Barin 1989_ | Table 3, p. 6, row 4; `ORC-LILIITVEPW.609eba` |  |
+| Entropy of formation; _printed: entropy of formation_ | -0.5096 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Vahlas 1989_ | Table 9, p. 10, row 7; `ORC-MUDLMYGUWB.82416e` |  |
+| Entropy of formation; _printed: entropy of formation_ | -1.3008 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Guo 2012_ | Table 9, p. 10, row 2; `ORC-NUMNHOAH6Y.8deb27` |  |
+| Entropy of formation | 0.28 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.1ffdf3` |  |
+| Entropy of formation | 0.4184 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.ff9c23` |  |
+| Entropy of formation; _printed: entropy of formation_ | -1.3007 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024; _cites Geng 2010_ | Table 9, p. 10, row 3; `ORC-TCS45RQ7YB.884afc` |  |
+| Entropy of formation | 0.6177 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.f50610` |  |
 | Entropy of formation | 0.42 J/mol-atom/K ± 1.3 | 298.15 | Mo3Si; _alloy: Si 0.25_ | experimental | [1] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.97955a` |  |
 | Entropy of formation; _printed: ΔSf_ | 0.13 per mol-atom ± 0.293 | 298.15 | Mo3Si; _alloy: Mo 0.75, Si 0.25_ | experimental | [2] Liu 2000; _cites Hultgren 1973_ | Table 3, p. 6, row 1; `ORC-VTZO46SUZZ` |  |
-| Entropy of formation | 0.296 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.739a56` |  |
-| Entropy of formation; _printed: entropy of formation_ | 0.284 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024 | Table 9, p. 10, row 1; `ORC-ZIFN74I6DE.993398` |  |
-| Entropy of formation; _printed: entropy of formation_ | -0.7589 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | experimental | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 9, p. 10, row 4; `ORC-ZLHU7RBHIT.70b337` |  |
-| Entropy of formation; _printed: ΔSf_ | 3.8197 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Bai 1999_ | Table 3, p. 6, row 17; `ORC-33KVXJQJDS` |  |
+| Entropy of formation | 0.296 J/mol-atom/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.a46df8` |  |
+| Entropy of formation; _printed: entropy of formation_ | 0.284 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | model | [3] Czerny 2024 | Table 9, p. 10, row 1; `ORC-ZIFN74I6DE.ab27cb` |  |
+| Entropy of formation; _printed: entropy of formation_ | -0.7589 J/mol (basis unstated)/K | 298.15 | Mo3Si; _alloy: Si 0.25_ | experimental | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 9, p. 10, row 4; `ORC-ZLHU7RBHIT.1143cb` |  |
+| Entropy of formation; _printed: ΔSf_ | 3.8197 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Bai 1999_ | Table 3, p. 6, row 17; `ORC-33KVXJQJDS.e0ac78` |  |
 | Entropy of formation; _printed: entropy of formation_ | 1 per mol-atom ± 1.3 | 298.15 | Mo5Si3; _alloy: Si 0.375_ | experimental | [3] Czerny 2024; _cites Chart 1974_ | Table 9, p. 10, row 8; `ORC-57UVFPSSQP.cb3c6e` |  |
 | Entropy of formation; _printed: ΔSf_ | 1 per mol-atom ± 1.2 | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | experimental | [2] Liu 2000; _cites Chart 1973_ | Table 3, p. 6, row 12; `ORC-5BJWF6ZAMR` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.9894 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | experimental | [2] Liu 2000; _cites Barin 1989_ | Table 3, p. 6, row 13; `ORC-BKIJU2AOUI` |  |
-| Entropy of formation | 3.545 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.8b246f` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.9894 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | experimental | [2] Liu 2000; _cites Barin 1989_ | Table 3, p. 6, row 13; `ORC-BKIJU2AOUI.089c56` |  |
+| Entropy of formation | 3.545 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.938cb7` |  |
 | Entropy of formation | 1 J/mol-atom/K ± 1.2 | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.3e59a8` |  |
-| Entropy of formation; _printed: entropy of formation_ | -5.745 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Costa 1994_ | Table 9, p. 10, row 6; `ORC-DVH3MTOHKZ.b288f4` |  |
+| Entropy of formation; _printed: entropy of formation_ | -5.745 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Costa 1994_ | Table 9, p. 10, row 6; `ORC-DVH3MTOHKZ.be347e` |  |
 | Entropy of formation | -0.749 J/mol-atom/K ± 1.254 | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.ae56b3` |  |
-| Entropy of formation; _printed: entropy of formation_ | 4.349 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Liu 2000_ | Table 9, p. 10, row 5; `ORC-G7WUHYRDU4.17885a` |  |
-| Entropy of formation | 5.745 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.38f4dc` |  |
-| Entropy of formation; _printed: ΔSf_ | 0.54 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Kaufman 1997_ | Table 3, p. 6, row 14; `ORC-IKU6HQPA6N` |  |
-| Entropy of formation | 3.78675 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.76a2a3` |  |
+| Entropy of formation; _printed: entropy of formation_ | 4.349 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Liu 2000_ | Table 9, p. 10, row 5; `ORC-G7WUHYRDU4.260601` |  |
+| Entropy of formation | 5.745 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.b0c795` |  |
+| Entropy of formation; _printed: ΔSf_ | 0.54 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Kaufman 1997_ | Table 3, p. 6, row 14; `ORC-IKU6HQPA6N.c47633` |  |
+| Entropy of formation | 3.78675 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.5f1fc9` |  |
 | Entropy of formation; _printed: entropy of formation_ | -0.8 per mol-atom ± 1.3 | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Hultgren 1973_ | Table 9, p. 10, row 9; `ORC-LDLDZBFVTG.f17302` |  |
-| Entropy of formation; _printed: ΔSf_ | 3.78675 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 3, p. 6, row 15; `ORC-LRIRZ553C3` |  |
-| Entropy of formation; _printed: ΔSf_ | 5.745 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Costa 1994_ | Table 3, p. 6, row 16; `ORC-MPQOATIFGE` |  |
-| Entropy of formation; _printed: entropy of formation_ | -3.78675 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Vahlas 1989_ | Table 9, p. 10, row 7; `ORC-MUDLMYGUWB.caf44e` |  |
-| Entropy of formation; _printed: entropy of formation_ | -3.5536 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Guo 2012_ | Table 9, p. 10, row 2; `ORC-NUMNHOAH6Y.d28fcc` |  |
-| Entropy of formation | 1.349 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.b063cc` |  |
-| Entropy of formation | 0.9894 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.9292cc` |  |
+| Entropy of formation; _printed: ΔSf_ | 3.78675 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 3, p. 6, row 15; `ORC-LRIRZ553C3.8d9762` |  |
+| Entropy of formation; _printed: ΔSf_ | 5.745 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000; _cites Costa 1994_ | Table 3, p. 6, row 16; `ORC-MPQOATIFGE.1b9925` |  |
+| Entropy of formation; _printed: entropy of formation_ | -3.78675 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Vahlas 1989_ | Table 9, p. 10, row 7; `ORC-MUDLMYGUWB.5ad12d` |  |
+| Entropy of formation; _printed: entropy of formation_ | -3.5536 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Guo 2012_ | Table 9, p. 10, row 2; `ORC-NUMNHOAH6Y.b7adeb` |  |
+| Entropy of formation | 1.349 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.b0f86f` |  |
+| Entropy of formation | 0.9894 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.9290a4` |  |
 | Entropy of formation; _printed: ΔSf_ | 1 per mol-atom ± 1.3 | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | experimental | [2] Liu 2000; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 3, p. 6, row 11; `ORC-RBQRQ5ZJX3` |  |
-| Entropy of formation; _printed: entropy of formation_ | -3.545 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Geng 2010_ | Table 9, p. 10, row 3; `ORC-TCS45RQ7YB.4076cb` |  |
-| Entropy of formation | 3.8197 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.399fe9` |  |
+| Entropy of formation; _printed: entropy of formation_ | -3.545 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024; _cites Geng 2010_ | Table 9, p. 10, row 3; `ORC-TCS45RQ7YB.5d0b77` |  |
+| Entropy of formation | 3.8197 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.00e6f3` |  |
 | Entropy of formation | 1 J/mol-atom/K ± 1.3 | 298.15 | Mo5Si3; _alloy: Si 0.375_ | experimental | [1] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.ba4d05` |  |
-| Entropy of formation | 0.54 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.af14ca` |  |
-| Entropy of formation; _printed: ΔSf_ | 1.349 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000 | Table 3, p. 6, row 18; `ORC-WUIK4ED6T5` |  |
-| Entropy of formation; _printed: entropy of formation_ | 3.214 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024 | Table 9, p. 10, row 1; `ORC-ZIFN74I6DE.138e97` |  |
-| Entropy of formation; _printed: entropy of formation_ | 0.55 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | experimental | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 9, p. 10, row 4; `ORC-ZLHU7RBHIT.758796` |  |
+| Entropy of formation | 0.54 J/mol-atom/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.182ad6` |  |
+| Entropy of formation; _printed: ΔSf_ | 1.349 per mol-atom | 298.15 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | model | [2] Liu 2000 | Table 3, p. 6, row 18; `ORC-WUIK4ED6T5.8699c8` |  |
+| Entropy of formation; _printed: entropy of formation_ | 3.214 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | model | [3] Czerny 2024 | Table 9, p. 10, row 1; `ORC-ZIFN74I6DE.427bd2` |  |
+| Entropy of formation; _printed: entropy of formation_ | 0.55 J/mol (basis unstated)/K | 298.15 | Mo5Si3; _alloy: Si 0.375_ | experimental | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 9, p. 10, row 4; `ORC-ZLHU7RBHIT.7380fa` |  |
 | Entropy of formation; _printed: entropy of formation_ | -0.42 per mol-atom ± 1.3 | 298.15 | MoSi2; _alloy: Si 0.666667_ | experimental | [3] Czerny 2024; _cites Chart 1974_ | Table 9, p. 10, row 8; `ORC-57UVFPSSQP.d9b73c` |  |
-| Entropy of formation; _printed: ΔSf_ | 4.2533 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Costa 1994_ | Table 3, p. 6, row 25; `ORC-6XUZEVIYI6` |  |
-| Entropy of formation | 1.84786 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.e0903a` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.07 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Kaufman 1997_ | Table 3, p. 6, row 23; `ORC-CKPMZ3AD7L` |  |
+| Entropy of formation; _printed: ΔSf_ | 4.2533 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Costa 1994_ | Table 3, p. 6, row 25; `ORC-6XUZEVIYI6.38c9b1` |  |
+| Entropy of formation | 1.84786 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.d42315` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.07 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Kaufman 1997_ | Table 3, p. 6, row 23; `ORC-CKPMZ3AD7L.f51527` |  |
 | Entropy of formation | -0.42 J/mol-atom/K ± 1.2 | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.b4a874` |  |
-| Entropy of formation; _printed: entropy of formation_ | -4.2533 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Costa 1994_ | Table 9, p. 10, row 6; `ORC-DVH3MTOHKZ.8304f5` |  |
-| Entropy of formation; _printed: ΔSf_ | 2.83236 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 3, p. 6, row 24; `ORC-FST27ANK5Y` |  |
+| Entropy of formation; _printed: entropy of formation_ | -4.2533 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Costa 1994_ | Table 9, p. 10, row 6; `ORC-DVH3MTOHKZ.1762be` |  |
+| Entropy of formation; _printed: ΔSf_ | 2.83236 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 3, p. 6, row 24; `ORC-FST27ANK5Y.107b9d` |  |
 | Entropy of formation | -2.625 J/mol-atom/K ± 4.222 | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.ed7f49` |  |
-| Entropy of formation; _printed: entropy of formation_ | -0.223 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Liu 2000_ | Table 9, p. 10, row 5; `ORC-G7WUHYRDU4.80b44c` |  |
-| Entropy of formation | 4.2533 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.4b6901` |  |
+| Entropy of formation; _printed: entropy of formation_ | -0.223 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Liu 2000_ | Table 9, p. 10, row 5; `ORC-G7WUHYRDU4.867c31` |  |
+| Entropy of formation | 4.2533 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.862ba0` |  |
 | Entropy of formation; _printed: ΔSf_ | -0.42 per mol-atom ± 1.3 | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | experimental | [2] Liu 2000; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 3, p. 6, row 20; `ORC-IKWSGWI6WG` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.223 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000 | Table 3, p. 6, row 27; `ORC-JAKRX5PBON` |  |
-| Entropy of formation | 2.83236 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.15d5e4` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.223 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000 | Table 3, p. 6, row 27; `ORC-JAKRX5PBON.f16f60` |  |
+| Entropy of formation | 2.83236 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.f83d60` |  |
 | Entropy of formation; _printed: entropy of formation_ | -2.6 per mol-atom ± 4.2 | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Hultgren 1973_ | Table 9, p. 10, row 9; `ORC-LDLDZBFVTG.8c211f` |  |
-| Entropy of formation; _printed: entropy of formation_ | -2.83236 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Vahlas 1989_ | Table 9, p. 10, row 7; `ORC-MUDLMYGUWB.7b92ac` |  |
+| Entropy of formation; _printed: entropy of formation_ | -2.83236 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Vahlas 1989_ | Table 9, p. 10, row 7; `ORC-MUDLMYGUWB.e219b3` |  |
 | Entropy of formation; _printed: ΔSf_ | -0.4 per mol-atom ± 1.2 | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | experimental | [2] Liu 2000; _cites Chart 1973_ | Table 3, p. 6, row 21; `ORC-NR7MT2CXDV` |  |
-| Entropy of formation; _printed: entropy of formation_ | -4.29 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Guo 2012_ | Table 9, p. 10, row 2; `ORC-NUMNHOAH6Y.cc2553` |  |
-| Entropy of formation | -0.223 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.9d59f2` |  |
-| Entropy of formation | -0.406 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.48c687` |  |
-| Entropy of formation; _printed: ΔSf_ | 2.8423 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Bai 1999_ | Table 3, p. 6, row 26; `ORC-RRGF4N3OUQ` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.406 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | experimental | [2] Liu 2000; _cites Barin 1989_ | Table 3, p. 6, row 22; `ORC-SZWEKNOZU3` |  |
-| Entropy of formation; _printed: entropy of formation_ | -1.84786 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Geng 2010_ | Table 9, p. 10, row 3; `ORC-TCS45RQ7YB.aa0b0d` |  |
+| Entropy of formation; _printed: entropy of formation_ | -4.29 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Guo 2012_ | Table 9, p. 10, row 2; `ORC-NUMNHOAH6Y.e50bef` |  |
+| Entropy of formation | -0.223 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.631176` |  |
+| Entropy of formation | -0.406 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.fe9981` |  |
+| Entropy of formation; _printed: ΔSf_ | 2.8423 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | model | [2] Liu 2000; _cites Bai 1999_ | Table 3, p. 6, row 26; `ORC-RRGF4N3OUQ.941839` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.406 per mol-atom | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | experimental | [2] Liu 2000; _cites Barin 1989_ | Table 3, p. 6, row 22; `ORC-SZWEKNOZU3.3be6ed` |  |
+| Entropy of formation; _printed: entropy of formation_ | -1.84786 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024; _cites Geng 2010_ | Table 9, p. 10, row 3; `ORC-TCS45RQ7YB.60e4e5` |  |
 | Entropy of formation; _printed: ΔSf_ | -2.625 per mol-atom ± 4.222 | 298.15 | MoSi2; _alloy: Mo 0.333, Si 0.667_ | experimental | [2] Liu 2000; _cites Hultgren 1973_ | Table 3, p. 6, row 19; `ORC-TW352UTJ5A` |  |
-| Entropy of formation | 2.8423 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.1234aa` |  |
+| Entropy of formation | 2.8423 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.faff64` |  |
 | Entropy of formation | -0.42 J/mol-atom/K ± 1.3 | 298.15 | MoSi2; _alloy: Si 0.666667_ | experimental | [1] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.c66317` |  |
-| Entropy of formation | -0.07 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.9ae1d2` |  |
-| Entropy of formation; _printed: entropy of formation_ | 0.148 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024 | Table 9, p. 10, row 1; `ORC-ZIFN74I6DE.d74451` |  |
-| Entropy of formation; _printed: entropy of formation_ | 8.54 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | experimental | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 9, p. 10, row 4; `ORC-ZLHU7RBHIT.3713c5` |  |
+| Entropy of formation | -0.07 J/mol-atom/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [1] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.b33c23` |  |
+| Entropy of formation; _printed: entropy of formation_ | 0.148 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | model | [3] Czerny 2024 | Table 9, p. 10, row 1; `ORC-ZIFN74I6DE.c52b64` |  |
+| Entropy of formation; _printed: entropy of formation_ | 8.54 J/mol (basis unstated)/K | 298.15 | MoSi2; _alloy: Si 0.666667_ | experimental | [3] Czerny 2024; _cites Fujiwara 2007_ | Table 9, p. 10, row 4; `ORC-ZLHU7RBHIT.93bdff` |  |
 | Entropy of formation; _printed: ΔSf_ | -0.794 per mol-atom ± 1.254 | 2000 | Mo5Si3; _alloy: Mo 0.625, Si 0.375_ | experimental | [2] Liu 2000; _cites Hultgren 1973_ | Table 3, p. 6, row 10; `ORC-XR3RXBIRVT` |  |
 
 ## Sources
@@ -381,10 +381,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -394,42 +394,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

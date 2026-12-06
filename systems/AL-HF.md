@@ -106,32 +106,32 @@ Table: Enthalpies of formation, Al–Hf system (26)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Hf2Al | [AlHf2](https://data.orchid-project.org/compounds/AlHf2.html) | -41.2 kJ/mol-atom |  | model | -25.526 (mp-aaaaasxg) | -25.508 (oqmd-19400) | [1] Wang 2002 | Table 2, p. 3, row 3; `ORC-272IXOMJZP` |  |
-| Hf2Al | [AlHf2](https://data.orchid-project.org/compounds/AlHf2.html) | -41 kJ/mol-atom |  | model | -25.526 (mp-aaaaasxg) | -25.508 (oqmd-19400) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 1; `ORC-H7ATN5M4J6` |  |
-| Hf2Al | [AlHf2](https://data.orchid-project.org/compounds/AlHf2.html) | -38.9 kJ/mol-atom |  | model | -25.526 (mp-aaaaasxg) | -25.508 (oqmd-19400) | [1] Wang 2002 | Table 2, p. 3, row 2; `ORC-2MDQVL4PQG` |  |
-| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -49.2 kJ/mol-atom |  | model | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002 | Table 2, p. 3, row 16; `ORC-GU3IQQP2JB` |  |
-| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -47.5 kJ/mol-atom |  | model | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 15; `ORC-A6GWJYJZ62` |  |
-| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -42.9 kJ/mol-atom |  | model | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002 | Table 2, p. 3, row 17; `ORC-XYIUW3AAEV` |  |
-| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -40.8 kJ/mol-atom | 298.15 | experimental | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002; _cites Balducci 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906039-8) | Table 2, p. 3, row 14; `ORC-KBQOXUGQIW` |  |
-| Hf3Al2 | [Al2Hf3](https://data.orchid-project.org/compounds/Al2Hf3.html) | -48.9 kJ/mol-atom |  | model | -31.894 (mp-aaaaamnm) | -31.931 (oqmd-11338) | [1] Wang 2002 | Table 2, p. 3, row 6; `ORC-IYHU6Z5SN3` |  |
-| Hf3Al2 | [Al2Hf3](https://data.orchid-project.org/compounds/Al2Hf3.html) | -45 kJ/mol-atom |  | model | -31.894 (mp-aaaaamnm) | -31.931 (oqmd-11338) | [1] Wang 2002 | Table 2, p. 3, row 5; `ORC-OCUDZAIO53` |  |
-| Hf3Al2 | [Al2Hf3](https://data.orchid-project.org/compounds/Al2Hf3.html) | -43.5 kJ/mol-atom |  | model | -31.894 (mp-aaaaamnm) | -31.931 (oqmd-11338) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 4; `ORC-TXWBMFUIM2` |  |
-| Hf4Al3 | [Al3Hf4](https://data.orchid-project.org/compounds/Al3Hf4.html) | -47.9 kJ/mol-atom |  | model | -38 (mp-aaacgipr) | -37.785 (oqmd-27836) | [1] Wang 2002 | Table 2, p. 3, row 9; `ORC-VDEYROWCAP` |  |
-| Hf4Al3 | [Al3Hf4](https://data.orchid-project.org/compounds/Al3Hf4.html) | -47.1 kJ/mol-atom |  | model | -38 (mp-aaacgipr) | -37.785 (oqmd-27836) | [1] Wang 2002 | Table 2, p. 3, row 8; `ORC-ORBJUA7PMB` |  |
-| Hf4Al3 | [Al3Hf4](https://data.orchid-project.org/compounds/Al3Hf4.html) | -44.4 kJ/mol-atom |  | model | -38 (mp-aaacgipr) | -37.785 (oqmd-27836) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 7; `ORC-QJBSIFLPT2` |  |
-| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -50.3 kJ/mol-atom |  | model | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002 | Table 2, p. 3, row 12; `ORC-3XM7NEEBUB` |  |
-| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -46.3 kJ/mol-atom |  | model | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 11; `ORC-LKFGJNOSKA` |  |
-| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -45.2 kJ/mol-atom |  | model | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002 | Table 2, p. 3, row 13; `ORC-CO3ZHQ5MU5` |  |
-| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -39.9 kJ/mol-atom | 298.15 | experimental | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002; _cites Meschel 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990621-s) | Table 2, p. 3, row 10; `ORC-O3DEJUQXKL` |  |
-| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -48.3 kJ/mol-atom |  | model | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 19; `ORC-WSAYULNCVA` |  |
-| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -44.7 kJ/mol-atom |  | model | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002 | Table 2, p. 3, row 20; `ORC-77G3WVIKLZ` |  |
-| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -43.8 kJ/mol-atom | 298.15 | experimental | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002; _cites Meschel 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990621-s) | Table 2, p. 3, row 18; `ORC-DWELRRJ7TF` |  |
-| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -41.7 kJ/mol-atom |  | model | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002 | Table 2, p. 3, row 21; `ORC-ISQR3YV3ZG` |  |
-| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -44.7 kJ/mol-atom | 298.15 | experimental | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002; _cites Balducci 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906039-8) | Table 2, p. 3, row 23; `ORC-H3GLAFRIM7` |  |
-| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -41.8 kJ/mol-atom |  | model | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 24; `ORC-DDFGOZ3PKZ` |  |
-| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -41.1 kJ/mol-atom |  | model | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002 | Table 2, p. 3, row 26; `ORC-AL35XEQFMA` |  |
-| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -40.6 kJ/mol-atom | 298.15 | experimental | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002; _cites Meschel 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990621-s) | Table 2, p. 3, row 22; `ORC-UVWYIQWC3J` |  |
-| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -35.6 kJ/mol-atom |  | model | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002 | Table 2, p. 3, row 25; `ORC-6JLUSDS27Q` |  |
+| Hf2Al | [AlHf2](https://data.orchid-project.org/compounds/AlHf2.html) | -41.2 kJ/mol-atom |  | model | -25.526 (mp-aaaaasxg) | -25.508 (oqmd-19400) | [1] Wang 2002 | Table 2, p. 3, row 3; `ORC-272IXOMJZP.7ccd63` |  |
+| Hf2Al | [AlHf2](https://data.orchid-project.org/compounds/AlHf2.html) | -41 kJ/mol-atom |  | model | -25.526 (mp-aaaaasxg) | -25.508 (oqmd-19400) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 1; `ORC-H7ATN5M4J6.686d97` |  |
+| Hf2Al | [AlHf2](https://data.orchid-project.org/compounds/AlHf2.html) | -38.9 kJ/mol-atom |  | model | -25.526 (mp-aaaaasxg) | -25.508 (oqmd-19400) | [1] Wang 2002 | Table 2, p. 3, row 2; `ORC-2MDQVL4PQG.cc5b7b` |  |
+| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -49.2 kJ/mol-atom |  | model | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002 | Table 2, p. 3, row 16; `ORC-GU3IQQP2JB.67718f` |  |
+| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -47.5 kJ/mol-atom |  | model | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 15; `ORC-A6GWJYJZ62.465f5d` |  |
+| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -42.9 kJ/mol-atom |  | model | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002 | Table 2, p. 3, row 17; `ORC-XYIUW3AAEV.19b6e5` |  |
+| Hf2Al3 | [Al3Hf2](https://data.orchid-project.org/compounds/Al3Hf2.html) | -40.8 kJ/mol-atom | 298.15 | experimental | -41.152 (mp-aaaaabgo) | -41.101 (oqmd-19010) | [1] Wang 2002; _cites Balducci 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906039-8) | Table 2, p. 3, row 14; `ORC-KBQOXUGQIW.08b20a` |  |
+| Hf3Al2 | [Al2Hf3](https://data.orchid-project.org/compounds/Al2Hf3.html) | -48.9 kJ/mol-atom |  | model | -31.894 (mp-aaaaamnm) | -31.931 (oqmd-11338) | [1] Wang 2002 | Table 2, p. 3, row 6; `ORC-IYHU6Z5SN3.e5069b` |  |
+| Hf3Al2 | [Al2Hf3](https://data.orchid-project.org/compounds/Al2Hf3.html) | -45 kJ/mol-atom |  | model | -31.894 (mp-aaaaamnm) | -31.931 (oqmd-11338) | [1] Wang 2002 | Table 2, p. 3, row 5; `ORC-OCUDZAIO53.33e492` |  |
+| Hf3Al2 | [Al2Hf3](https://data.orchid-project.org/compounds/Al2Hf3.html) | -43.5 kJ/mol-atom |  | model | -31.894 (mp-aaaaamnm) | -31.931 (oqmd-11338) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 4; `ORC-TXWBMFUIM2.841453` |  |
+| Hf4Al3 | [Al3Hf4](https://data.orchid-project.org/compounds/Al3Hf4.html) | -47.9 kJ/mol-atom |  | model | -38 (mp-aaacgipr) | -37.785 (oqmd-27836) | [1] Wang 2002 | Table 2, p. 3, row 9; `ORC-VDEYROWCAP.6b385b` |  |
+| Hf4Al3 | [Al3Hf4](https://data.orchid-project.org/compounds/Al3Hf4.html) | -47.1 kJ/mol-atom |  | model | -38 (mp-aaacgipr) | -37.785 (oqmd-27836) | [1] Wang 2002 | Table 2, p. 3, row 8; `ORC-ORBJUA7PMB.cc414b` |  |
+| Hf4Al3 | [Al3Hf4](https://data.orchid-project.org/compounds/Al3Hf4.html) | -44.4 kJ/mol-atom |  | model | -38 (mp-aaacgipr) | -37.785 (oqmd-27836) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 7; `ORC-QJBSIFLPT2.5d300f` |  |
+| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -50.3 kJ/mol-atom |  | model | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002 | Table 2, p. 3, row 12; `ORC-3XM7NEEBUB.1198ec` |  |
+| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -46.3 kJ/mol-atom |  | model | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 11; `ORC-LKFGJNOSKA.f99b62` |  |
+| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -45.2 kJ/mol-atom |  | model | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002 | Table 2, p. 3, row 13; `ORC-CO3ZHQ5MU5.9654da` |  |
+| HfAl | [AlHf](https://data.orchid-project.org/compounds/AlHf.html) | -39.9 kJ/mol-atom | 298.15 | experimental | -38.759 (mp-aaaaaajp) | -38.774 (oqmd-18706) | [1] Wang 2002; _cites Meschel 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990621-s) | Table 2, p. 3, row 10; `ORC-O3DEJUQXKL.41ddc3` |  |
+| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -48.3 kJ/mol-atom |  | model | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 19; `ORC-WSAYULNCVA.8e6cee` |  |
+| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -44.7 kJ/mol-atom |  | model | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002 | Table 2, p. 3, row 20; `ORC-77G3WVIKLZ.85bd2b` |  |
+| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -43.8 kJ/mol-atom | 298.15 | experimental | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002; _cites Meschel 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990621-s) | Table 2, p. 3, row 18; `ORC-DWELRRJ7TF.945352` |  |
+| HfAl2 | [Al2Hf](https://data.orchid-project.org/compounds/Al2Hf.html) | -41.7 kJ/mol-atom |  | model | -42.633 (mp-aaaaassv) | -42.842 (oqmd-19094) | [1] Wang 2002 | Table 2, p. 3, row 21; `ORC-ISQR3YV3ZG.cd4ffb` |  |
+| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -44.7 kJ/mol-atom | 298.15 | experimental | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002; _cites Balducci 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906039-8) | Table 2, p. 3, row 23; `ORC-H3GLAFRIM7.2180cb` |  |
+| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -41.8 kJ/mol-atom |  | model | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002; _cites ref. 1975Kao_ | Table 2, p. 3, row 24; `ORC-DDFGOZ3PKZ.fe7764` |  |
+| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -41.1 kJ/mol-atom |  | model | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002 | Table 2, p. 3, row 26; `ORC-AL35XEQFMA.e2acba` |  |
+| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -40.6 kJ/mol-atom | 298.15 | experimental | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002; _cites Meschel 1993_ [doi](https://doi.org/10.1016/0925-8388%2893%2990621-s) | Table 2, p. 3, row 22; `ORC-UVWYIQWC3J.98e8b3` |  |
+| HfAl3 | [Al3Hf](https://data.orchid-project.org/compounds/Al3Hf.html) | -35.6 kJ/mol-atom |  | model | -38.14 (mp-aaabgjhu) | -38.236 (oqmd-19074) | [1] Wang 2002 | Table 2, p. 3, row 25; `ORC-6JLUSDS27Q.c3f608` |  |
 
 ## Sources
 
@@ -141,10 +141,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -154,42 +154,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

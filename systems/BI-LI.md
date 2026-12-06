@@ -70,13 +70,13 @@ Table: Enthalpies of formation, Bi–Li system (7)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| BiLi | [BiLi](https://data.orchid-project.org/compounds/BiLi.html) | -48.55 kJ/mol-atom |  | model | -36.049 (mp-aaaabhww) | -37.398 (oqmd-28740) | [1] Liu 2013 | Table 2, p. 5, row 1; `ORC-XZPRJE4OOL.19d22d` |  |
-| BiLi | [BiLi](https://data.orchid-project.org/compounds/BiLi.html) | -46.3 kJ/mol-atom | 298.15 | experimental | -36.049 (mp-aaaabhww) | -37.398 (oqmd-28740) | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 2; `ORC-HSK6QNTTOF.8f631f` |  |
-| BiLi | [BiLi](https://data.orchid-project.org/compounds/BiLi.html) | -35.5 kJ/mol-atom | 298.15 | experimental | -36.049 (mp-aaaabhww) | -37.398 (oqmd-28740) | [1] Liu 2013; _cites Sommer 1982_ | Table 2, p. 5, row 3; `ORC-WDMJMMR37T` |  |
-| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -70.75 kJ/mol-atom | 298.15 | experimental | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013; _cites Foster 1964_ [doi](https://doi.org/10.1021/ic50020a019) | Table 2, p. 5, row 6; `ORC-OBDCYBTZAE.a085bb` |  |
-| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -67.575 kJ/mol-atom |  | model | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013 | Table 2, p. 5, row 4; `ORC-HVKFDKRXMW.4ed5e9` |  |
-| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -63.85 kJ/mol-atom | 298.15 | experimental | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 5; `ORC-TYQ4EMBU5T.fe9ba5` |  |
-| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -62.825 kJ/mol-atom | 298.15 | experimental | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013; _cites Seith 1937_ | Table 2, p. 5, row 7; `ORC-5BQLLHY5BT` |  |
+| BiLi | [BiLi](https://data.orchid-project.org/compounds/BiLi.html) | -48.55 kJ/mol-atom |  | model | -36.049 (mp-aaaabhww) | -37.398 (oqmd-28740) | [1] Liu 2013 | Table 2, p. 5, row 1; `ORC-XZPRJE4OOL.7d2f6f` |  |
+| BiLi | [BiLi](https://data.orchid-project.org/compounds/BiLi.html) | -46.3 kJ/mol-atom | 298.15 | experimental | -36.049 (mp-aaaabhww) | -37.398 (oqmd-28740) | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 2; `ORC-HSK6QNTTOF.1c558a` |  |
+| BiLi | [BiLi](https://data.orchid-project.org/compounds/BiLi.html) | -35.5 kJ/mol-atom | 298.15 | experimental | -36.049 (mp-aaaabhww) | -37.398 (oqmd-28740) | [1] Liu 2013; _cites Sommer 1982_ | Table 2, p. 5, row 3; `ORC-WDMJMMR37T.13f55e` |  |
+| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -70.75 kJ/mol-atom | 298.15 | experimental | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013; _cites Foster 1964_ [doi](https://doi.org/10.1021/ic50020a019) | Table 2, p. 5, row 6; `ORC-OBDCYBTZAE.99fb5e` |  |
+| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -67.575 kJ/mol-atom |  | model | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013 | Table 2, p. 5, row 4; `ORC-HVKFDKRXMW.ee9210` |  |
+| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -63.85 kJ/mol-atom | 298.15 | experimental | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 5; `ORC-TYQ4EMBU5T.78ba72` |  |
+| BiLi3 | [BiLi3](https://data.orchid-project.org/compounds/BiLi3.html) | -62.825 kJ/mol-atom | 298.15 | experimental | -51.091 (mp-aaaabije) | -52.899 (oqmd-10938) | [1] Liu 2013; _cites Seith 1937_ | Table 2, p. 5, row 7; `ORC-5BQLLHY5BT.d65161` |  |
 
 ## Other properties
 
@@ -97,11 +97,11 @@ Table: Formation, Bi–Li system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: Entropies of formation_ | -15.55 J/mol-atom/K |  | BiLi; _alloy: Li 0.5_ | model | [1] Liu 2013 | Table 2, p. 5, row 1; `ORC-XZPRJE4OOL.344f6d` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -18.175 J/mol-atom/K |  | BiLi3; _alloy: Li 0.75_ | model | [1] Liu 2013 | Table 2, p. 5, row 4; `ORC-HVKFDKRXMW.4fde79` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -12.25 J/mol-atom/K | 298.15 | BiLi; _alloy: Li 0.5_ | experimental | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 2; `ORC-HSK6QNTTOF.428513` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -22.5 J/mol-atom/K | 298.15 | BiLi3; _alloy: Li 0.75_ | experimental | [1] Liu 2013; _cites Foster 1964_ [doi](https://doi.org/10.1021/ic50020a019) | Table 2, p. 5, row 6; `ORC-OBDCYBTZAE.1a500d` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -14.725 J/mol-atom/K | 298.15 | BiLi3; _alloy: Li 0.75_ | experimental | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 5; `ORC-TYQ4EMBU5T.a10bc3` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -15.55 J/mol-atom/K |  | BiLi; _alloy: Li 0.5_ | model | [1] Liu 2013 | Table 2, p. 5, row 1; `ORC-XZPRJE4OOL.634610` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -18.175 J/mol-atom/K |  | BiLi3; _alloy: Li 0.75_ | model | [1] Liu 2013 | Table 2, p. 5, row 4; `ORC-HVKFDKRXMW.fc453c` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -12.25 J/mol-atom/K | 298.15 | BiLi; _alloy: Li 0.5_ | experimental | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 2; `ORC-HSK6QNTTOF.6baf7e` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -22.5 J/mol-atom/K | 298.15 | BiLi3; _alloy: Li 0.75_ | experimental | [1] Liu 2013; _cites Foster 1964_ [doi](https://doi.org/10.1021/ic50020a019) | Table 2, p. 5, row 6; `ORC-OBDCYBTZAE.e9ebe3` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -14.725 J/mol-atom/K | 298.15 | BiLi3; _alloy: Li 0.75_ | experimental | [1] Liu 2013; _cites Weppner 1978_ [doi](https://doi.org/10.1149/1.2131401) | Table 2, p. 5, row 5; `ORC-TYQ4EMBU5T.28d21e` |  |
 
 ## Sources
 
@@ -111,10 +111,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -124,42 +124,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

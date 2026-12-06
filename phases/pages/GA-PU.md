@@ -53,7 +53,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:ORTHORHOMBIC_A11
 
 ### TDB models of ORTHORHOMBIC_A11 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): ORTHORHOMBIC_A11, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): ORTHORHOMBIC_A11, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 51: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -74,7 +74,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:TETRAGONAL_A6
 
 ### TDB models of TETRAGONAL_A6 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): TETRAGONAL_A6, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): TETRAGONAL_A6, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 46: PHASE TETRAGONAL_A6 % 1 1 !
@@ -95,7 +95,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): BCC_A2, type code %B, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): BCC_A2, type code %B, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -116,7 +116,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): FCC_A1, type code %A, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): FCC_A1, type code %A, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -139,7 +139,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA11PU3
 
 ### TDB models of GA11PU3 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA11PU3, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA11PU3, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 86: PHASE GA11PU3 % 2 11 3 !
@@ -162,7 +162,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA15PU2
 
 ### TDB models of GA15PU2 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA15PU2, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA15PU2, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 71: PHASE GA15PU2 % 2 15 2 !
@@ -184,7 +184,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA2PU_C32
 
 ### TDB models of GA2PU_C32 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA2PU_C32, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA2PU_C32, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 111: PHASE GA2PU_C32 % 2 2 1 !
@@ -206,7 +206,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA3PU_D019
 
 ### TDB models of GA3PU_D019 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU_D019, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU_D019, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 101: PHASE GA3PU_D019 % 2 3 1 !
@@ -231,7 +231,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA3PU_HT
 
 ### TDB models of GA3PU_HT (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU_HT, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU_HT, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 106: PHASE GA3PU_HT % 2 3 1 !
@@ -255,7 +255,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA3PU_LT
 
 ### TDB models of GA3PU_LT (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU_LT, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU_LT, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 96: PHASE GA3PU_LT % 2 3 1 !
@@ -278,7 +278,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA3PU2
 
 ### TDB models of GA3PU2 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU2, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU2, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 116: PHASE GA3PU2 % 2 3 2 !
@@ -300,7 +300,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA3PU5_D8M
 
 ### TDB models of GA3PU5_D8M (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU5_D8M, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA3PU5_D8M, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 131: PHASE GA3PU5_D8M % 2 3 5 !
@@ -325,7 +325,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA4PU_D1B
 
 ### TDB models of GA4PU_D1B (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA4PU_D1B, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA4PU_D1B, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 81: PHASE GA4PU_D1B % 2 4 1 !
@@ -349,7 +349,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA6PU
 
 ### TDB models of GA6PU (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA6PU, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA6PU, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 76: PHASE GA6PU % 2 6 1 !
@@ -372,7 +372,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GA7PU2
 
 ### TDB models of GA7PU2 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GA7PU2, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GA7PU2, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 91: PHASE GA7PU2 % 2 7 2 !
@@ -396,7 +396,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAPU_HT
 
 ### TDB models of GAPU_HT (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GAPU_HT, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GAPU_HT, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 126: PHASE GAPU_HT % 2 1 1 !
@@ -420,7 +420,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAPU_LT
 
 ### TDB models of GAPU_LT (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GAPU_LT, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GAPU_LT, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 121: PHASE GAPU_LT % 2 1 1 !
@@ -443,7 +443,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAPU2_ETA
 
 ### TDB models of GAPU2_ETA (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GAPU2_ETA, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GAPU2_ETA, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 136: PHASE GAPU2_ETA % 1 1 !
@@ -467,7 +467,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAPU3_LT
 
 ### TDB models of GAPU3_LT (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GAPU3_LT, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GAPU3_LT, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 141: PHASE GAPU3_LT % 2 1 3 !
@@ -489,7 +489,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAPU3_L12
 
 ### TDB models of GAPU3_L12 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GAPU3_L12, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GAPU3_L12, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 146: PHASE GAPU3_L12 % 2 1 3 !
@@ -511,7 +511,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): HCP_A3, type code %A, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): HCP_A3, type code %A, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
@@ -532,7 +532,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): LIQUID, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): LIQUID, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -555,7 +555,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:ALPHA_PU
 
 ### TDB models of ALPHA_PU (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): ALPHA_PU, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): ALPHA_PU, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 56: PHASE ALPHA_PU % 1 1 !
@@ -579,7 +579,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:BETA_PU
 
 ### TDB models of BETA_PU (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): BETA_PU, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): BETA_PU, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 61: PHASE BETA_PU % 1 1 !
@@ -602,7 +602,7 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAMMA_PU
 
 ### TDB models of GAMMA_PU (1): PHASE and CONSTITUENT statements as written
 
-[GaPu-04Tur.tdb](https://orchid-project.org/data/databases/sgte-binary/GaPu-04Tur.tdb): GAMMA_PU, type code %, sha256 `bdabd8b0c19a4ee0…`
+[GaPu-04Tur.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaPu-04Tur.tdb): GAMMA_PU, type code %, sha256 `bdabd8b0c19a4ee0…`
 
 ~~~~text
 66: PHASE GAMMA_PU % 1 1 !
@@ -611,8 +611,8 @@ _tdb: _tdb:GaPu-04Tur.tdb:GAMMA_PU
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -622,22 +622,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

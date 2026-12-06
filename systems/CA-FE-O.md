@@ -108,14 +108,14 @@ Table: Heat capacity / entropy / enthalpy, Ca–Fe–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S (298.15)_ | 188.7 J/mol (basis unstated)/K | 298.15 | C2F | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 4; `ORC-JXE5JW2MGS.4bfe28` |  |
-| Entropy; _printed: S (298.15)_ | 189.4 J/mol (basis unstated)/K | 298.15 | C2F | model | [1] Hillert 1990 | Table I, p. 5, row 3; `ORC-KLV6GW2RH6.e5ec9d` |  |
-| Entropy; _printed: S (298.15)_ | 145.2 J/mol (basis unstated)/K | 298.15 | CF | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 2; `ORC-J6CM5ETDOG.106a38` |  |
-| Entropy; _printed: S (298.15)_ | 145.9 J/mol (basis unstated)/K | 298.15 | CF | model | [1] Hillert 1990 | Table I, p. 5, row 1; `ORC-TLXEP6FAYF.055253` |  |
-| Heat capacity; _printed: Cp (298.15)_ | 192.9 J/mol (basis unstated)/K | 298.15 | C2F | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 4; `ORC-JXE5JW2MGS.65ec65` |  |
-| Heat capacity; _printed: Cp (298.15)_ | 197 J/mol (basis unstated)/K | 298.15 | C2F | model | [1] Hillert 1990 | Table I, p. 5, row 3; `ORC-KLV6GW2RH6.7d7f11` |  |
-| Heat capacity; _printed: Cp (298.15)_ | 153.6 J/mol (basis unstated)/K | 298.15 | CF | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 2; `ORC-J6CM5ETDOG.74ba31` |  |
-| Heat capacity; _printed: Cp (298.15)_ | 155.3 J/mol (basis unstated)/K | 298.15 | CF | model | [1] Hillert 1990 | Table I, p. 5, row 1; `ORC-TLXEP6FAYF.f9515b` |  |
+| Entropy; _printed: S (298.15)_ | 188.7 J/mol (basis unstated)/K | 298.15 | C2F | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 4; `ORC-JXE5JW2MGS.1cf980` |  |
+| Entropy; _printed: S (298.15)_ | 189.4 J/mol (basis unstated)/K | 298.15 | C2F | model | [1] Hillert 1990 | Table I, p. 5, row 3; `ORC-KLV6GW2RH6.982039` |  |
+| Entropy; _printed: S (298.15)_ | 145.2 J/mol (basis unstated)/K | 298.15 | CF | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 2; `ORC-J6CM5ETDOG.3dfffd` |  |
+| Entropy; _printed: S (298.15)_ | 145.9 J/mol (basis unstated)/K | 298.15 | CF | model | [1] Hillert 1990 | Table I, p. 5, row 1; `ORC-TLXEP6FAYF.c97942` |  |
+| Heat capacity; _printed: Cp (298.15)_ | 192.9 J/mol (basis unstated)/K | 298.15 | C2F | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 4; `ORC-JXE5JW2MGS.15f4b8` |  |
+| Heat capacity; _printed: Cp (298.15)_ | 197 J/mol (basis unstated)/K | 298.15 | C2F | model | [1] Hillert 1990 | Table I, p. 5, row 3; `ORC-KLV6GW2RH6.25acbf` |  |
+| Heat capacity; _printed: Cp (298.15)_ | 153.6 J/mol (basis unstated)/K | 298.15 | CF | experimental | [1] Hillert 1990; _cites King 1954_ [doi](https://doi.org/10.1021/ja01651a092) | Table I, p. 5, row 2; `ORC-J6CM5ETDOG.59e8b4` |  |
+| Heat capacity; _printed: Cp (298.15)_ | 155.3 J/mol (basis unstated)/K | 298.15 | CF | model | [1] Hillert 1990 | Table I, p. 5, row 1; `ORC-TLXEP6FAYF.8df9ce` |  |
 
 ### Activity / EMF / Gibbs energy (2)
 
@@ -123,8 +123,8 @@ Table: Activity / EMF / Gibbs energy, Ca–Fe–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Chemical potential; _printed: oxygen potential_ | -112.5 kcal/mole O2 | 563.15 | CWF + Fe + WF + C2F | model | [1] Hillert 1990 | p. 9; `ORC-NYBSSYALLF` | “Reeve and Gregory12sl gave a more careful consideration of the position of the univariant line X and predicted that it would intersect the other lines to form the invariant equilibrium VII at 290 ~ and -112.5 kcal/ mole 02.” |
-| Chemical potential; _printed: oxygen potential_ | -105.6 kcal/mole O2 | 688.15 | WF | model | [1] Hillert 1990 | p. 9; `ORC-TUKJM5VKEW` | “If we extend the X line below point XIX, we find that the present assessment predicts that the metastable equilibrium VII should occur at 415 ~ and -105.6 kcal/mole 02.” |
+| Chemical potential; _printed: oxygen potential_ | -112.5 kcal/mole O2 | 563.15 | CWF + Fe + WF + C2F | model | [1] Hillert 1990 | p. 9; `ORC-NYBSSYALLF.f1a9c0` | “Reeve and Gregory12sl gave a more careful consideration of the position of the univariant line X and predicted that it would intersect the other lines to form the invariant equilibrium VII at 290 ~ and -112.5 kcal/ mole 02.” |
+| Chemical potential; _printed: oxygen potential_ | -105.6 kcal/mole O2 | 688.15 | WF | model | [1] Hillert 1990 | p. 9; `ORC-TUKJM5VKEW.c7aee6` | “If we extend the X line below point XIX, we find that the present assessment predicts that the metastable equilibrium VII should occur at 415 ~ and -105.6 kcal/mole 02.” |
 
 ## Sources
 
@@ -134,8 +134,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -145,22 +145,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -94,33 +94,33 @@ Table: Enthalpies of formation, Ba–Pb system (27)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ba0.25Pb0.75 | [BaPb3](https://data.orchid-project.org/compounds/BaPb3.html) | -49.434 kJ/mol-atom | 300 | model | -35.948 (mp-aaaabfsw) | -35.568 (oqmd-10854) | [1] Idbenali 2007 | Table 5, p. 9, row 27; `ORC-MRIEGVLCDX.570f98` |  |
-| Ba0.25Pb0.75 | [BaPb3](https://data.orchid-project.org/compounds/BaPb3.html) | -47.202 kJ/mol-atom | 300 | model | -35.948 (mp-aaaabfsw) | -35.568 (oqmd-10854) | [1] Idbenali 2007 | Table 5, p. 9, row 29; `ORC-7NGBHY4CNT.313364` |  |
+| Ba0.25Pb0.75 | [BaPb3](https://data.orchid-project.org/compounds/BaPb3.html) | -49.434 kJ/mol-atom | 300 | model | -35.948 (mp-aaaabfsw) | -35.568 (oqmd-10854) | [1] Idbenali 2007 | Table 5, p. 9, row 27; `ORC-MRIEGVLCDX.8caefd` |  |
+| Ba0.25Pb0.75 | [BaPb3](https://data.orchid-project.org/compounds/BaPb3.html) | -47.202 kJ/mol-atom | 300 | model | -35.948 (mp-aaaabfsw) | -35.568 (oqmd-10854) | [1] Idbenali 2007 | Table 5, p. 9, row 29; `ORC-7NGBHY4CNT.176cac` |  |
 | Ba0.25Pb0.75 | [BaPb3](https://data.orchid-project.org/compounds/BaPb3.html) | -46 kJ/mol-atom ± 2 | 300 | experimental | -35.948 (mp-aaaabfsw) | -35.568 (oqmd-10854) | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 28; `ORC-DKETY2HHWK.a61b98` |  |
 | Ba0.25Pb0.75 | [BaPb3](https://data.orchid-project.org/compounds/BaPb3.html) | -44 kJ/mol-atom ± 2 | 300 | experimental | -35.948 (mp-aaaabfsw) | -35.568 (oqmd-10854) | [1] Idbenali 2007; _cites Kubaschewski 1949_ | Table 5, p. 9, row 30; `ORC-Y34T3BZUQO.83a804` |  |
-| Ba0.425Pb0.575 |  | -68.449 kJ/mol-atom | 300 | model |  |  | [1] Idbenali 2007 | Table 5, p. 9, row 16; `ORC-GETC43PTFN.02cbc8` |  |
+| Ba0.425Pb0.575 |  | -68.449 kJ/mol-atom | 300 | model |  |  | [1] Idbenali 2007 | Table 5, p. 9, row 16; `ORC-GETC43PTFN.75304b` |  |
 | Ba0.425Pb0.575 |  | -67.7 kJ/mol-atom ± 2 | 300 | experimental |  |  | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 17; `ORC-NUMEZ333OM.dbafa6` |  |
-| Ba0.425Pb0.575 |  | -65.055 kJ/mol-atom | 300 | model |  |  | [1] Idbenali 2007 | Table 5, p. 9, row 18; `ORC-GCCX3DPJVL.ba8c80` |  |
-| Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -101 kJ/mol-atom | 300 | model | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007; _cites F 2007_ | Table 5, p. 9, row 13; `ORC-6XULWJNBVR.513983` |  |
-| Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -76.223 kJ/mol-atom | 300 | model | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007 | Table 5, p. 9, row 11; `ORC-VGQOLF43ZR.1ada1c` |  |
+| Ba0.425Pb0.575 |  | -65.055 kJ/mol-atom | 300 | model |  |  | [1] Idbenali 2007 | Table 5, p. 9, row 18; `ORC-GCCX3DPJVL.e4db13` |  |
+| Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -101 kJ/mol-atom | 300 | model | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007; _cites F 2007_ | Table 5, p. 9, row 13; `ORC-6XULWJNBVR.de8969` |  |
+| Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -76.223 kJ/mol-atom | 300 | model | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007 | Table 5, p. 9, row 11; `ORC-VGQOLF43ZR.d05b34` |  |
 | Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -75.3 kJ/mol-atom ± 12 | 300 | experimental | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007; _cites Kubaschewski 1949_ | Table 5, p. 9, row 15; `ORC-3XQQHMM7AK.14b409` |  |
-| Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -74.454 kJ/mol-atom | 300 | model | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007 | Table 5, p. 9, row 14; `ORC-SZ6DA3CM6L.c2e760` |  |
+| Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -74.454 kJ/mol-atom | 300 | model | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007 | Table 5, p. 9, row 14; `ORC-SZ6DA3CM6L.b3a448` |  |
 | Ba0.5Pb0.5 | [BaPb](https://data.orchid-project.org/compounds/BaPb.html) | -73 kJ/mol-atom ± 2 | 300 | experimental | -56.755 (mp-aaaabdum) | -56.392 (oqmd-10853) | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 12; `ORC-G673WTHHLV.508dd2` |  |
 | Ba0.625Pb0.375 | [Ba5Pb3](https://data.orchid-project.org/compounds/Ba5Pb3.html) | -69 kJ/mol-atom ± 2 | 300 | experimental | -51.899 (mp-aaabjkhe) | -51.776 (oqmd-10856) | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 7; `ORC-KJLEYKP22O.30573f` |  |
-| Ba0.625Pb0.375 | [Ba5Pb3](https://data.orchid-project.org/compounds/Ba5Pb3.html) | -68.993 kJ/mol-atom | 300 | model | -51.899 (mp-aaabjkhe) | -51.776 (oqmd-10856) | [1] Idbenali 2007 | Table 5, p. 9, row 6; `ORC-KLIBE5HAEQ.1141fd` |  |
-| Ba0.625Pb0.375 | [Ba5Pb3](https://data.orchid-project.org/compounds/Ba5Pb3.html) | -68.54 kJ/mol-atom | 300 | model | -51.899 (mp-aaabjkhe) | -51.776 (oqmd-10856) | [1] Idbenali 2007 | Table 5, p. 9, row 5; `ORC-IF2N6RRRC5.01af4a` |  |
+| Ba0.625Pb0.375 | [Ba5Pb3](https://data.orchid-project.org/compounds/Ba5Pb3.html) | -68.993 kJ/mol-atom | 300 | model | -51.899 (mp-aaabjkhe) | -51.776 (oqmd-10856) | [1] Idbenali 2007 | Table 5, p. 9, row 6; `ORC-KLIBE5HAEQ.885c81` |  |
+| Ba0.625Pb0.375 | [Ba5Pb3](https://data.orchid-project.org/compounds/Ba5Pb3.html) | -68.54 kJ/mol-atom | 300 | model | -51.899 (mp-aaabjkhe) | -51.776 (oqmd-10856) | [1] Idbenali 2007 | Table 5, p. 9, row 5; `ORC-IF2N6RRRC5.111741` |  |
 | Ba0.6667Pb0.3333 | [Ba2Pb](https://data.orchid-project.org/compounds/Ba2Pb.html) | -96 kJ/mol-atom ± 12 | 300 | experimental | -52.226 (mp-aaaabfle) | -52.132 (oqmd-10855) | [1] Idbenali 2007; _cites Kubaschewski 1949_ | Table 5, p. 9, row 4; `ORC-ILKXXSNCXH.2c30af` |  |
-| Ba0.6667Pb0.3333 | [Ba2Pb](https://data.orchid-project.org/compounds/Ba2Pb.html) | -67.814 kJ/mol-atom | 300 | model | -52.226 (mp-aaaabfle) | -52.132 (oqmd-10855) | [1] Idbenali 2007 | Table 5, p. 9, row 3; `ORC-IC6O5TQ7AG.421083` |  |
+| Ba0.6667Pb0.3333 | [Ba2Pb](https://data.orchid-project.org/compounds/Ba2Pb.html) | -67.814 kJ/mol-atom | 300 | model | -52.226 (mp-aaaabfle) | -52.132 (oqmd-10855) | [1] Idbenali 2007 | Table 5, p. 9, row 3; `ORC-IC6O5TQ7AG.281ab5` |  |
 | Ba0.6667Pb0.3333 | [Ba2Pb](https://data.orchid-project.org/compounds/Ba2Pb.html) | -67 kJ/mol-atom ± 2 | 300 | experimental | -52.226 (mp-aaaabfle) | -52.132 (oqmd-10855) | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 2; `ORC-KYETK65V4M.2e058a` |  |
-| Ba0.6667Pb0.3333 | [Ba2Pb](https://data.orchid-project.org/compounds/Ba2Pb.html) | -64.24 kJ/mol-atom | 300 | model | -52.226 (mp-aaaabfle) | -52.132 (oqmd-10855) | [1] Idbenali 2007 | Table 5, p. 9, row 1; `ORC-J3W27GCOGT.945af2` |  |
-| αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.811 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 25; `ORC-NKOI3BAOYY.5b6a16` |  |
-| αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.709 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 23; `ORC-KT2PAP7VWW.57e7af` |  |
+| Ba0.6667Pb0.3333 | [Ba2Pb](https://data.orchid-project.org/compounds/Ba2Pb.html) | -64.24 kJ/mol-atom | 300 | model | -52.226 (mp-aaaabfle) | -52.132 (oqmd-10855) | [1] Idbenali 2007 | Table 5, p. 9, row 1; `ORC-J3W27GCOGT.52a2a4` |  |
+| αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.811 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 25; `ORC-NKOI3BAOYY.e3e482` |  |
+| αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.709 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 23; `ORC-KT2PAP7VWW.2f57d1` |  |
 | αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -60 kJ/mol-atom ± 2 | 300 | experimental | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 24; `ORC-XPGR46OSAB.1518c7` |  |
-| αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -59.844 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 26; `ORC-FE4LOUYFBC.68bfa6` |  |
-| βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.809 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 21; `ORC-Y3H5G7UCBP.6692a3` |  |
-| βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.708 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 19; `ORC-HH7D3WMAT5.2ce88c` |  |
+| αBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -59.844 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 26; `ORC-FE4LOUYFBC.a1ef20` |  |
+| βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.809 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 21; `ORC-Y3H5G7UCBP.73c180` |  |
+| βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -62.708 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 19; `ORC-HH7D3WMAT5.52903a` |  |
 | βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -60 kJ/mol-atom ± 2 | 300 | experimental | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007; _cites Conclusion_ | Table 5, p. 9, row 20; `ORC-ERUWHO6TNF.7818e1` |  |
-| βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -59.843 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 22; `ORC-VPP4XDCYMT.5e421e` |  |
+| βBa0.375Pb0.625 | [Ba3Pb5](https://data.orchid-project.org/compounds/Ba3Pb5.html) | -59.843 kJ/mol-atom | 300 | model | -48.835 (mp-aaabjxih) | -48.642 (oqmd-20937) | [1] Idbenali 2007 | Table 5, p. 9, row 22; `ORC-VPP4XDCYMT.954498` |  |
 
 ## Other properties
 
@@ -156,10 +156,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -169,42 +169,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

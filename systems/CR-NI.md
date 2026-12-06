@@ -1,10 +1,10 @@
 # Cr–Ni system
 
-> Cr–Ni system: 42 accepted literature values (formation 14, mixing / partial 10, phase transition 10, invariant reaction 5) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Cr–Ni system: 40 accepted literature values (formation 14, mixing / partial 10, phase transition 8, invariant reaction 5) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CR-NI.html · Markdown: https://data.orchid-project.org/systems/CR-NI.md
 
-42 accepted literature values from 4 paper(s) (experimental 8, model 7, DFT 27); 7 calculated phase diagram(s). 4 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+40 accepted literature values from 4 paper(s) (experimental 8, model 5, DFT 27); 7 calculated phase diagram(s). 4 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CR-NI.json) · [CSV](https://data.orchid-project.org/systems/CR-NI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CR-NI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CR-NI/CrNi-06Hal.json) · [phases (10)](https://data.orchid-project.org/phases/pages/CR-NI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CR-NI.html) · [Markdown](https://data.orchid-project.org/systems/CR-NI.md)
 
@@ -13,7 +13,7 @@ Table: Accepted values by evidence class
 | Evidence class | Values |
 |---|---:|
 | experimental | 8 |
-| model | 7 |
+| model | 5 |
 | DFT | 27 |
 
 Table: Accepted values by property group
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 5 |
-| phase transition | 10 |
+| phase transition | 8 |
 | formation | 14 |
 | mixing / partial | 10 |
 | crystal structure | 3 |
@@ -89,18 +89,18 @@ Table: Enthalpies of formation, Cr–Ni system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B2 |  | 24.262 kJ/mol-atom | 298.15 | DFT |  |  | [3] Liu 2016 | Table 4, p. 38, row 11; `ORC-JE3KL3TAG6.6e3c2e` |  |
-| B2-β |  | 20.12 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 6, p. 40, row 17; `ORC-4AVGOLDRYY.d5c876` |  |
-| L12-γ’ |  | -13.88 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 16; `ORC-BJCC23KTCK.cb1de8` |  |
-| L12-γ’ |  | -10.03 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 18; `ORC-CG6B7EHP2R.be88a2` |  |
-| γ' |  | -13.88 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 16; `ORC-BJCC23KTCK.568105` |  |
-| γ' |  | -10.03 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 18; `ORC-CG6B7EHP2R.d87371` |  |
-| γ'-L12 |  | -0.719 kJ/mol-atom | 298.15 | DFT |  |  | [3] Liu 2016 | Table 4, p. 38, row 32; `ORC-IZ6H4R6V52.352a19` |  |
-| γ'-L12 |  | 14.291 kJ/mol-atom | 298.15 | DFT |  |  | [3] Liu 2016 | Table 4, p. 38, row 31; `ORC-CYR5RW36IJ.b01bef` |  |
+| B2 |  | 24.262 kJ/mol-atom | 298.15 | DFT |  |  | [3] Liu 2016 | Table 4, p. 38, row 11; `ORC-JE3KL3TAG6.bcf0e1` |  |
+| B2-β |  | 20.12 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 6, p. 40, row 17; `ORC-4AVGOLDRYY.916a54` |  |
+| L12-γ’ |  | -13.88 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 16; `ORC-BJCC23KTCK.d4e0d5` |  |
+| L12-γ’ |  | -10.03 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 18; `ORC-CG6B7EHP2R.b31c2b` |  |
+| γ' |  | -13.88 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 16; `ORC-BJCC23KTCK.a2a7dc` |  |
+| γ' |  | -10.03 kJ/mol-atom | 0 | DFT |  |  | [3] Liu 2016 | Table 7, p. 41, row 18; `ORC-CG6B7EHP2R.322fd8` |  |
+| γ'-L12 |  | -0.719 kJ/mol-atom | 298.15 | DFT |  |  | [3] Liu 2016 | Table 4, p. 38, row 32; `ORC-IZ6H4R6V52.c80a56` |  |
+| γ'-L12 |  | 14.291 kJ/mol-atom | 298.15 | DFT |  |  | [3] Liu 2016 | Table 4, p. 38, row 31; `ORC-CYR5RW36IJ.4d53aa` |  |
 
 ## Other properties
 
-### Phase transition (10)
+### Phase transition (8)
 
 Table: Phase transition, Cr–Ni system
 
@@ -112,9 +112,7 @@ Table: Phase transition, Cr–Ni system
 | Phase transition | 863 K | 863 | other | model | [1] Hao 2021 | p. 18; `ORC-FWWPHXWR5Z` | “According to our calculation, the CrNi2 phase forms from a peritectoid reaction at 863 K.” |
 | Phase transition | 1873 K | 1873 | bcc + liquid | experimental | [1] Hao 2021; _cites Umino 1926_ | p. 16; `ORC-2M4FWURZF3` | “These two data points from the work of Umino \[97\] are not reliable since the melting point of Cr was highly underestimated as 1873 K.” |
 | Phase transition | 2136 K | 2136 | bcc + liquid | model | [1] Hao 2021 | p. 8; `ORC-O24YICU5WD` | “To better reproduce experimental phase equilibria data in Cr-containing binary or even high-order systems during future thermodynamic assessments, the value 2136 K was adopted as the melting point for bcc Cr in this work.” |
-| Phase transition | 2136 K | 2136 | liquid | model | [1] Hao 2021 | p. 16; `ORC-42HR6B6LUU.0028e2` | “From the calculated lattice stabilities of Cr by the second-generation and third-generation databases, as shown in Fig. 3, it can be observed that the melting point of Cr is changed from 2180 K to 2136 K in this work, based on the reason mentioned in Section 4.1.1.” |
 | Phase transition | 2136 K | 2136 | liquid | experimental | [1] Hao 2021; _cites Hultgren 1973_ | p. 8; `ORC-UWNYLPUNSF` | “Therefore, they suggested to adopt a lower value, 2136 K \[37,52\], for the melting point of Cr.” |
-| Phase transition | 2180 K | 2180 | liquid | model | [1] Hao 2021 | p. 16; `ORC-42HR6B6LUU.3bf076` | “From the calculated lattice stabilities of Cr by the second-generation and third-generation databases, as shown in Fig. 3, it can be observed that the melting point of Cr is changed from 2180 K to 2136 K in this work, based on the reason mentioned in Section 4.1.1.” |
 | Phase transition | 2180 K | 2180 | liquid | experimental | [1] Hao 2021; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | p. 8; `ORC-XBIQHO5JWX` | “The SGTE database \[9\] accepted the melting point of Cr to be 2180 K, as recommended by Gurvich et al. \[47\].” |
 
 ### Formation (6)
@@ -123,12 +121,12 @@ Table: Formation, Cr–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS298_ | 5.925 J/mol-atom/K | 298.15 | B2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 11; `ORC-JE3KL3TAG6.66aaf4` |  |
-| Entropy of formation; _printed: ΔfS298_ | 2.291 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 31; `ORC-CYR5RW36IJ.0c4c49` |  |
-| Entropy of formation; _printed: ΔfS298_ | -1.52 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 32; `ORC-IZ6H4R6V52.890469` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 22.497 kJ/mol-atom | 298.15 | B2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 11; `ORC-JE3KL3TAG6.643118` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | 13.609 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 31; `ORC-CYR5RW36IJ.88127f` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -0.266 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 32; `ORC-IZ6H4R6V52.4d97a4` |  |
+| Entropy of formation; _printed: ΔfS298_ | 5.925 J/mol-atom/K | 298.15 | B2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 11; `ORC-JE3KL3TAG6.1aaf91` |  |
+| Entropy of formation; _printed: ΔfS298_ | 2.291 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 31; `ORC-CYR5RW36IJ.ee9645` |  |
+| Entropy of formation; _printed: ΔfS298_ | -1.52 J/mol-atom/K | 298.15 | γ'-L12; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 32; `ORC-IZ6H4R6V52.73a0f7` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 22.497 kJ/mol-atom | 298.15 | B2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 11; `ORC-JE3KL3TAG6.82cd19` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | 13.609 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 31; `ORC-CYR5RW36IJ.5b48ae` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -0.266 kJ/mol-atom | 298.15 | γ'-L12; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 4, p. 38, row 32; `ORC-IZ6H4R6V52.fc925f` |  |
 
 ### Mixing / partial (10)
 
@@ -136,16 +134,16 @@ Table: Mixing / partial, Cr–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | 9.15 kJ/mol-atom | 0 | A2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 6, p. 40, row 17; `ORC-4AVGOLDRYY.862ddc` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 10.02 kJ/mol-atom | 0 | A2; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 6, p. 40, row 16; `ORC-ECXY5ARLCL` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 4.98 kJ/mol-atom | 0 | A2; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 6, p. 40, row 18; `ORC-NNQH4SF765` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 20.12 kJ/mol-atom | 0 | B2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 8, p. 42, row 25; `ORC-326E3OHRXX` |  |
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -9.719 kJ/mol-atom |  | fcc; _alloy: Cr 0.5, Ni 0.5_ | DFT | [4] Bracq 2021 | Table 1, p. 4, row 7; `ORC-NYY5VGMVQQ.0cb658` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -12.69 kJ/mol-atom | 0 | γ; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 7, p. 41, row 16; `ORC-BJCC23KTCK.7c92d8` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -5.79 kJ/mol-atom | 0 | γ; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 7, p. 41, row 18; `ORC-CG6B7EHP2R.127230` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -9.03 kJ/mol-atom | 0 | γ; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 7, p. 41, row 17; `ORC-XYCE5GPHM6` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -10.03 kJ/mol-atom | 0 | γ’; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 9, p. 43, row 22; `ORC-7BZ4YFYJFR` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -13.88 kJ/mol-atom | 0 | γ’; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 9, p. 43, row 27; `ORC-BSYOVSRLCW` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 9.15 kJ/mol-atom | 0 | A2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 6, p. 40, row 17; `ORC-4AVGOLDRYY.8136f4` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 10.02 kJ/mol-atom | 0 | A2; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 6, p. 40, row 16; `ORC-ECXY5ARLCL.253a2a` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 4.98 kJ/mol-atom | 0 | A2; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 6, p. 40, row 18; `ORC-NNQH4SF765.247319` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 20.12 kJ/mol-atom | 0 | B2; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 8, p. 42, row 25; `ORC-326E3OHRXX.217a40` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -9.719 kJ/mol-atom |  | fcc; _alloy: Cr 0.5, Ni 0.5_ | DFT | [4] Bracq 2021 | Table 1, p. 4, row 7; `ORC-NYY5VGMVQQ.013d0c` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -12.69 kJ/mol-atom | 0 | γ; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 7, p. 41, row 16; `ORC-BJCC23KTCK.3edef6` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -5.79 kJ/mol-atom | 0 | γ; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 7, p. 41, row 18; `ORC-CG6B7EHP2R.4772c5` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -9.03 kJ/mol-atom | 0 | γ; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 7, p. 41, row 17; `ORC-XYCE5GPHM6.436d21` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -10.03 kJ/mol-atom | 0 | γ’; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 9, p. 43, row 22; `ORC-7BZ4YFYJFR.9a3f25` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -13.88 kJ/mol-atom | 0 | γ’; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 9, p. 43, row 27; `ORC-BSYOVSRLCW.3bd903` |  |
 
 ### Crystal structure (3)
 
@@ -153,9 +151,9 @@ Table: Crystal structure, Cr–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Molar volume; _printed: V0_ | 12.175 Å3/atom | 298.15 | B2 CrNi; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 2, p. 36, row 15; `ORC-IKVOK7HGUY` |  |
-| Molar volume; _printed: V0_ | 11.44 Å3/atom | 298.15 | γ'-L12 Cr3Ni; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 2, p. 36, row 33; `ORC-D4NDOFFZFN` |  |
-| Molar volume; _printed: V0_ | 11.261 Å3/atom | 298.15 | γ'-L12 Ni3Cr; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 2, p. 36, row 34; `ORC-ZEG2HDHCIO` |  |
+| Molar volume; _printed: V0_ | 12.175 Å3/atom | 298.15 | B2 CrNi; _alloy: Cr 0.5, Ni 0.5_ | DFT | [3] Liu 2016 | Table 2, p. 36, row 15; `ORC-IKVOK7HGUY.2099ee` |  |
+| Molar volume; _printed: V0_ | 11.44 Å3/atom | 298.15 | γ'-L12 Cr3Ni; _alloy: Cr 0.75, Ni 0.25_ | DFT | [3] Liu 2016 | Table 2, p. 36, row 33; `ORC-D4NDOFFZFN.4d332d` |  |
+| Molar volume; _printed: V0_ | 11.261 Å3/atom | 298.15 | γ'-L12 Ni3Cr; _alloy: Cr 0.25, Ni 0.75_ | DFT | [3] Liu 2016 | Table 2, p. 36, row 34; `ORC-ZEG2HDHCIO.5e9967` |  |
 
 ## Sources
 
@@ -168,10 +166,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -181,42 +179,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

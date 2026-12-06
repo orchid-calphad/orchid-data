@@ -80,24 +80,24 @@ Table: Enthalpies of formation, Er–Te system (21)
 | Er2Te3 | [Er2Te3](https://data.orchid-project.org/compounds/Er2Te3.html) | -164.44 kJ/mol-atom ± 16.7 | 298.15 | experimental | -158.255 (mp-aaaaavrf) | -134.147 (oqmd-665800) | [1] Bennoui 2022; _cites Vassiliev 1980_ | Table 2, p. 5, row 34; `ORC-FW6AN2OQ2Q` |  |
 | Er2Te3 | [Er2Te3](https://data.orchid-project.org/compounds/Er2Te3.html) | -159.1 kJ/mol-atom ± 10 |  | model | -158.255 (mp-aaaaavrf) | -134.147 (oqmd-665800) | [1] Bennoui 2022; _cites Vassiliev 2016_ [doi](https://doi.org/10.1016/j.electacta.2016.11.075) | Table 2, p. 5, row 33; `ORC-QBCE3JMSZB` |  |
 | Er2Te3 | [Er2Te3](https://data.orchid-project.org/compounds/Er2Te3.html) | -158.62 kJ/mol-atom ± 2.5 | 298.15 | experimental | -158.255 (mp-aaaaavrf) | -134.147 (oqmd-665800) | [1] Bennoui 2022; _cites Imamaliyeva 2020_ [doi](https://doi.org/10.15330/pcss.21.2.312-318) | Table 2, p. 5, row 35; `ORC-SHIMGAGZXU` |  |
-| Er2Te3 |  | -157.965 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 32; `ORC-SC3LCWNFYX` |  |
-| Er2Te3 | [Er2Te3](https://data.orchid-project.org/compounds/Er2Te3.html) | -136.475 kJ/mol-atom |  | model | -158.255 (mp-aaaaavrf) | -134.147 (oqmd-665800) | [1] Bennoui 2022 | Table 2, p. 5, row 30; `ORC-4CZFWXX4DI` |  |
-| Er2Te3 |  | -133.951 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 31; `ORC-HPKJF6GDPI` |  |
-| Er2Te3 |  | -133.731 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 29; `ORC-JUOO7MQ5EN` |  |
+| Er2Te3 |  | -157.965 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 32; `ORC-SC3LCWNFYX.10dfa2` |  |
+| Er2Te3 | [Er2Te3](https://data.orchid-project.org/compounds/Er2Te3.html) | -136.475 kJ/mol-atom |  | model | -158.255 (mp-aaaaavrf) | -134.147 (oqmd-665800) | [1] Bennoui 2022 | Table 2, p. 5, row 30; `ORC-4CZFWXX4DI.528278` |  |
+| Er2Te3 |  | -133.951 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 31; `ORC-HPKJF6GDPI.d6471f` |  |
+| Er2Te3 |  | -133.731 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 29; `ORC-JUOO7MQ5EN.f50446` |  |
 | ErTe | [ErTe](https://data.orchid-project.org/compounds/ErTe.html) | -179.45 kJ/mol-atom ± 0.6 | 298.15 | experimental | -136.706 (mp-aaaaabxg) | -120.964 (oqmd-1880751) | [1] Bennoui 2022; _cites Imamaliyeva 2020_ [doi](https://doi.org/10.15330/pcss.21.2.312-318) | Table 2, p. 5, row 40; `ORC-23O2KQG2NE` |  |
 | ErTe | [ErTe](https://data.orchid-project.org/compounds/ErTe.html) | -157 kJ/mol-atom ± 60 | 298.15 | experimental | -136.706 (mp-aaaaabxg) | -120.964 (oqmd-1880751) | [1] Bennoui 2022; _cites Mills 1974_ | Table 2, p. 5, row 41; `ORC-RAENSKTS3C` |  |
-| ErTe |  | -136.485 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 39; `ORC-JSIH54OHCH` |  |
-| ErTe |  | -119.399 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 38; `ORC-YDJL5RJKTH` |  |
-| ErTe | [ErTe](https://data.orchid-project.org/compounds/ErTe.html) | -118.947 kJ/mol-atom |  | model | -136.706 (mp-aaaaabxg) | -120.964 (oqmd-1880751) | [1] Bennoui 2022 | Table 2, p. 5, row 37; `ORC-2ZNL544DDC` |  |
-| ErTe |  | -115.927 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 36; `ORC-CKZF2IEQZ3` |  |
-| ErTe2 |  | -132.921 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 44; `ORC-IMMCRH2W7L` |  |
-| ErTe2 |  | -106.39 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 43; `ORC-DF6K4SBVZJ` |  |
-| ErTe2 |  | -105.846 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 42; `ORC-S3QCHLIENU` |  |
-| ErTe3 |  | -116.258 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 27; `ORC-GG7U4IMJX6` |  |
+| ErTe |  | -136.485 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 39; `ORC-JSIH54OHCH.7c1e24` |  |
+| ErTe |  | -119.399 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 38; `ORC-YDJL5RJKTH.b24581` |  |
+| ErTe | [ErTe](https://data.orchid-project.org/compounds/ErTe.html) | -118.947 kJ/mol-atom |  | model | -136.706 (mp-aaaaabxg) | -120.964 (oqmd-1880751) | [1] Bennoui 2022 | Table 2, p. 5, row 37; `ORC-2ZNL544DDC.596c5f` |  |
+| ErTe |  | -115.927 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 36; `ORC-CKZF2IEQZ3.c70fd1` |  |
+| ErTe2 |  | -132.921 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 44; `ORC-IMMCRH2W7L.a692c9` |  |
+| ErTe2 |  | -106.39 kJ/mol-atom |  | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 43; `ORC-DF6K4SBVZJ.ac8289` |  |
+| ErTe2 |  | -105.846 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 42; `ORC-S3QCHLIENU.388827` |  |
+| ErTe3 |  | -116.258 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 5, row 27; `ORC-GG7U4IMJX6.d364f0` |  |
 | ErTe3 | [ErTe3](https://data.orchid-project.org/compounds/ErTe3.html) | -102.85 kJ/mol-atom ± 1.3 | 298.15 | experimental | -116.416 (mp-aaacjkdr) | -85.055 (oqmd-665801) | [1] Bennoui 2022; _cites Imamaliyeva 2020_ [doi](https://doi.org/10.15330/pcss.21.2.312-318) | Table 2, p. 5, row 28; `ORC-RZMRYJWGSF` |  |
-| ErTe3 | [ErTe3](https://data.orchid-project.org/compounds/ErTe3.html) | -86.964 kJ/mol-atom |  | model | -116.416 (mp-aaacjkdr) | -85.055 (oqmd-665801) | [1] Bennoui 2022 | Table 2, p. 5, row 25; `ORC-7GXILZANYI` |  |
-| ErTe3 |  | -84.996 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 26; `ORC-TWYNLDJHKK` |  |
-| ErTe3 |  | -84.589 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 24; `ORC-NNXY3KAC4Z` |  |
+| ErTe3 | [ErTe3](https://data.orchid-project.org/compounds/ErTe3.html) | -86.964 kJ/mol-atom |  | model | -116.416 (mp-aaacjkdr) | -85.055 (oqmd-665801) | [1] Bennoui 2022 | Table 2, p. 5, row 25; `ORC-7GXILZANYI.4550ae` |  |
+| ErTe3 |  | -84.996 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 5, row 26; `ORC-TWYNLDJHKK.127d2c` |  |
+| ErTe3 |  | -84.589 kJ/mol-atom | 0 | DFT |  |  | [1] Bennoui 2022 | Table 2, p. 5, row 24; `ORC-NNXY3KAC4Z.641c7a` |  |
 
 ## Other properties
 
@@ -156,10 +156,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -169,42 +169,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

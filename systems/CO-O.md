@@ -1,10 +1,10 @@
 # Co–O system
 
-> Co–O system: 120 accepted literature values (model expression 73, invariant reaction 19, formation 10, phase transition 10) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Co–O system: 63 accepted literature values (invariant reaction 19, model expression 16, formation 10, phase transition 10) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CO-O.html · Markdown: https://data.orchid-project.org/systems/CO-O.md
 
-120 accepted literature values from 1 paper(s) (experimental 91, model 29); 1 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+63 accepted literature values from 1 paper(s) (experimental 40, model 23); 1 calculated phase diagram(s). 64 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CO-O.json) · [CSV](https://data.orchid-project.org/systems/CO-O.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CO-O) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CO-O/CoO-03Che-LB.json) · [phases (9)](https://data.orchid-project.org/phases/pages/CO-O.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CO-O.html) · [Markdown](https://data.orchid-project.org/systems/CO-O.md)
 
@@ -12,8 +12,8 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 91 |
-| model | 29 |
+| experimental | 40 |
+| model | 23 |
 
 Table: Accepted values by property group
 
@@ -23,7 +23,7 @@ Table: Accepted values by property group
 | phase transition | 10 |
 | formation | 10 |
 | heat capacity / entropy / enthalpy | 8 |
-| model expression | 73 |
+| model expression | 16 |
 
 ## Calculated phase diagrams
 
@@ -71,16 +71,16 @@ Table: Enthalpies of formation, Co–O system (10)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Co3O4 | [Co3O4](https://data.orchid-project.org/compounds/Co3O4.html) | -130.77 kJ/mol-atom | 298.15 | model | -125.536 (mp-aaacujjd) | -129.587 (oqmd-4562) | [1] Chen 2003 | Table 5, p. 10, row 7; `ORC-6CA7FA2MAK.daaed4` |  |
-| Co3O4 | [Co3O4](https://data.orchid-project.org/compounds/Co3O4.html) | -130 kJ/mol-atom | 298.15 | model | -125.536 (mp-aaacujjd) | -129.587 (oqmd-4562) | [1] Chen 2003; _cites Chase 1985_ | Table 5, p. 10, row 6; `ORC-CWHCU6KGXD.e87886` |  |
-| Co3O4 | [Co3O4](https://data.orchid-project.org/compounds/Co3O4.html) | -127.286 kJ/mol-atom | 298.15 | model | -125.536 (mp-aaacujjd) | -129.587 (oqmd-4562) | [1] Chen 2003; _cites Wagman 1969_ | Table 5, p. 10, row 4; `ORC-MT6IPPMHOI.ee40bd` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -120.29 kJ/mol-atom | 298.15 | experimental | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Mixter 1910_ [doi](https://doi.org/10.2475/ajs.s4-30.177.193) | Table 5, p. 10, row 1; `ORC-PDP2R4RQRL` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -120.29 kJ/mol-atom | 298.15 | experimental | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Roth 1931_ [doi](https://doi.org/10.1002/zaac.19311950125) | Table 5, p. 10, row 2; `ORC-YY6S4JS6II` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -119.45 kJ/mol-atom | 298.15 | experimental | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Boyle 1954_ [doi](https://doi.org/10.1021/ja01643a072) | Table 5, p. 10, row 3; `ORC-V546TAYISH` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.97 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Wagman 1969_ | Table 5, p. 10, row 4; `ORC-MT6IPPMHOI.77ac43` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.85 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Chase 1985_ | Table 5, p. 10, row 6; `ORC-CWHCU6KGXD.7fb507` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.75 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Cyr 1981_ [doi](https://doi.org/10.1021/je00025a030) | Table 5, p. 10, row 5; `ORC-WHMXOZSXAH` |  |
-| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.43 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003 | Table 5, p. 10, row 7; `ORC-6CA7FA2MAK.f62029` |  |
+| Co3O4 | [Co3O4](https://data.orchid-project.org/compounds/Co3O4.html) | -130.77 kJ/mol-atom | 298.15 | model | -125.536 (mp-aaacujjd) | -129.587 (oqmd-4562) | [1] Chen 2003 | Table 5, p. 10, row 7; `ORC-6CA7FA2MAK.bca360` |  |
+| Co3O4 | [Co3O4](https://data.orchid-project.org/compounds/Co3O4.html) | -130 kJ/mol-atom | 298.15 | model | -125.536 (mp-aaacujjd) | -129.587 (oqmd-4562) | [1] Chen 2003; _cites Chase 1985_ | Table 5, p. 10, row 6; `ORC-CWHCU6KGXD.17ad5a` |  |
+| Co3O4 | [Co3O4](https://data.orchid-project.org/compounds/Co3O4.html) | -127.286 kJ/mol-atom | 298.15 | model | -125.536 (mp-aaacujjd) | -129.587 (oqmd-4562) | [1] Chen 2003; _cites Wagman 1969_ | Table 5, p. 10, row 4; `ORC-MT6IPPMHOI.3c0649` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -120.29 kJ/mol-atom | 298.15 | experimental | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Mixter 1910_ [doi](https://doi.org/10.2475/ajs.s4-30.177.193) | Table 5, p. 10, row 1; `ORC-PDP2R4RQRL.0bc39c` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -120.29 kJ/mol-atom | 298.15 | experimental | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Roth 1931_ [doi](https://doi.org/10.1002/zaac.19311950125) | Table 5, p. 10, row 2; `ORC-YY6S4JS6II.81a72f` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -119.45 kJ/mol-atom | 298.15 | experimental | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Boyle 1954_ [doi](https://doi.org/10.1021/ja01643a072) | Table 5, p. 10, row 3; `ORC-V546TAYISH.cfe73d` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.97 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Wagman 1969_ | Table 5, p. 10, row 4; `ORC-MT6IPPMHOI.60e22b` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.85 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Chase 1985_ | Table 5, p. 10, row 6; `ORC-CWHCU6KGXD.f24fc6` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.75 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003; _cites Cyr 1981_ [doi](https://doi.org/10.1021/je00025a030) | Table 5, p. 10, row 5; `ORC-WHMXOZSXAH.d81bb7` |  |
+| CoO | [CoO](https://data.orchid-project.org/compounds/CoO.html) | -118.43 kJ/mol-atom | 298.15 | model | -123.923 (mp-aaaabhdw) | -123.858 (oqmd-2169004) | [1] Chen 2003 | Table 5, p. 10, row 7; `ORC-6CA7FA2MAK.df5fae` |  |
 
 ## Other properties
 
@@ -107,94 +107,37 @@ Table: Heat capacity / entropy / enthalpy, Co–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S (Co3O4)_ | 15.6286 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | model | [1] Chen 2003 | Table 6, p. 10, row 5; `ORC-JEHXCEXTYA.bd7d5a` |  |
-| Entropy; _printed: S (Co3O4)_ | 15.6143 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | experimental | [1] Chen 2003; _cites Khriplovich 1982_ [doi](https://doi.org/10.1016/0021-9614%2882%2990012-x) | Table 6, p. 10, row 2; `ORC-MMFZ5D4GHC` |  |
-| Entropy; _printed: S (Co3O4)_ | 14.6429 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | experimental | [1] Chen 2003; _cites King 1957_ [doi](https://doi.org/10.1021/ja01567a016) | Table 6, p. 10, row 1; `ORC-WQR5MAUTRO.6414c4` |  |
-| Entropy; _printed: S (Co3O4)_ | 16.3271 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | model | [1] Chen 2003; _cites Chase 1985_ | Table 6, p. 10, row 4; `ORC-XNDN5U3S75.f4f52b` |  |
-| Entropy; _printed: S (CoO)_ | 27.155 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | model | [1] Chen 2003 | Table 6, p. 10, row 5; `ORC-JEHXCEXTYA.710b91` |  |
-| Entropy; _printed: S (CoO)_ | 26.415 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | experimental | [1] Chen 2003; _cites Nabutovskaya 1985_ | Table 6, p. 10, row 3; `ORC-TTCJKT7JBF` |  |
-| Entropy; _printed: S (CoO)_ | 26.485 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | experimental | [1] Chen 2003; _cites King 1957_ [doi](https://doi.org/10.1021/ja01567a016) | Table 6, p. 10, row 1; `ORC-WQR5MAUTRO.e410ad` |  |
-| Entropy; _printed: S (CoO)_ | 26.4965 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | model | [1] Chen 2003; _cites Chase 1985_ | Table 6, p. 10, row 4; `ORC-XNDN5U3S75.976eed` |  |
+| Entropy; _printed: S (Co3O4)_ | 15.6286 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | model | [1] Chen 2003 | Table 6, p. 10, row 5; `ORC-JEHXCEXTYA.779a67` |  |
+| Entropy; _printed: S (Co3O4)_ | 15.6143 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | experimental | [1] Chen 2003; _cites Khriplovich 1982_ [doi](https://doi.org/10.1016/0021-9614%2882%2990012-x) | Table 6, p. 10, row 2; `ORC-MMFZ5D4GHC.44cb09` |  |
+| Entropy; _printed: S (Co3O4)_ | 14.6429 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | experimental | [1] Chen 2003; _cites King 1957_ [doi](https://doi.org/10.1021/ja01567a016) | Table 6, p. 10, row 1; `ORC-WQR5MAUTRO.2a2938` |  |
+| Entropy; _printed: S (Co3O4)_ | 16.3271 J/mol-atom/K | 298.15 | Co3O4; _alloy: O 0.571429_ | model | [1] Chen 2003; _cites Chase 1985_ | Table 6, p. 10, row 4; `ORC-XNDN5U3S75.864162` |  |
+| Entropy; _printed: S (CoO)_ | 27.155 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | model | [1] Chen 2003 | Table 6, p. 10, row 5; `ORC-JEHXCEXTYA.243439` |  |
+| Entropy; _printed: S (CoO)_ | 26.415 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | experimental | [1] Chen 2003; _cites Nabutovskaya 1985_ | Table 6, p. 10, row 3; `ORC-TTCJKT7JBF.7fba88` |  |
+| Entropy; _printed: S (CoO)_ | 26.485 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | experimental | [1] Chen 2003; _cites King 1957_ [doi](https://doi.org/10.1021/ja01567a016) | Table 6, p. 10, row 1; `ORC-WQR5MAUTRO.ccf444` |  |
+| Entropy; _printed: S (CoO)_ | 26.4965 J/mol-atom/K | 298.15 | CoO; _alloy: O 0.5_ | model | [1] Chen 2003; _cites Chase 1985_ | Table 6, p. 10, row 4; `ORC-XNDN5U3S75.14cffb` |  |
 
-### Model expression (73)
+### Model expression (16)
 
 Table: Model expression, Co–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 177.58 J/mol/K |  | UNKNOWN | model | [1] Chen 2003 | Table 3, p. 9, row 27; `ORC-2WCUYBHQAN.748f84` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -213459 J/mol |  | UNKNOWN | model | [1] Chen 2003 | Table 3, p. 9, row 27; `ORC-2WCUYBHQAN.d8f974` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -215413 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Sreedharan 1977_ | Table 3, p. 9, row 14; `ORC-6L5FIOH67M.0c3755` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 180.15 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Sreedharan 1977_ | Table 3, p. 9, row 14; `ORC-6L5FIOH67M.63f278` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 138.616 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites ref. 1965_ | Table 3, p. 9, row 8; `ORC-AHSDMXE4NZ.891a37` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -171251 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites ref. 1965_ | Table 3, p. 9, row 8; `ORC-AHSDMXE4NZ.f30841` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -207759 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Kale 1988_ [doi](https://doi.org/10.2320/matertrans1960.29.125) | Table 3, p. 9, row 24; `ORC-BLXVJGSZMP.4158a7` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 172.606 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Kale 1988_ [doi](https://doi.org/10.2320/matertrans1960.29.125) | Table 3, p. 9, row 24; `ORC-BLXVJGSZMP.b947d6` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 144.197 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Grimsey 1986_ [doi](https://doi.org/10.1016/0021-9614%2886%2990095-9) | Table 3, p. 9, row 23; `ORC-BQRLR65FOI.363fda` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -188824 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Grimsey 1986_ [doi](https://doi.org/10.1016/0021-9614%2886%2990095-9) | Table 3, p. 9, row 23; `ORC-BQRLR65FOI.88012c` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 130.44 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites ref. 1985_ | Table 3, p. 9, row 22; `ORC-D2AIBLYYTE.6efec9` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -161071 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites ref. 1985_ | Table 3, p. 9, row 22; `ORC-D2AIBLYYTE.c0c738` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -201995 J/mol |  | UNKNOWN | model | [1] Chen 2003; _cites Chase 1985_ | Table 3, p. 9, row 26; `ORC-D6QHFRA4JI.aa31fd` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 165.062 J/mol/K |  | UNKNOWN | model | [1] Chen 2003; _cites Chase 1985_ | Table 3, p. 9, row 26; `ORC-D6QHFRA4JI.eac437` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -212713 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites ref. 1985_ | Table 3, p. 9, row 21; `ORC-GRNZPQCJVF.4555d8` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 175.972 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites ref. 1985_ | Table 3, p. 9, row 21; `ORC-GRNZPQCJVF.5d324b` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 162.545 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bugden 1970_ | Table 3, p. 9, row 10; `ORC-KTGJYDVQRS.9e8bd3` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -197142 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bugden 1970_ | Table 3, p. 9, row 10; `ORC-KTGJYDVQRS.cfc279` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 165.433 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bugden 1970_ | Table 3, p. 9, row 9; `ORC-L5QT5VAIWT.30a79c` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -200022 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bugden 1970_ | Table 3, p. 9, row 9; `ORC-L5QT5VAIWT.abc12c` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -169432 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Melnik 1974_ | Table 3, p. 9, row 12; `ORC-LBXR47ODHV.351b86` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 137.515 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Melnik 1974_ | Table 3, p. 9, row 12; `ORC-LBXR47ODHV.ae28c5` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -191643 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Enoki 1977_ [doi](https://doi.org/10.2320/jinstmet1952.41.5_505) | Table 3, p. 9, row 13; `ORC-MBHNS4GUOA.3f0909` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 153.282 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Enoki 1977_ [doi](https://doi.org/10.2320/jinstmet1952.41.5_505) | Table 3, p. 9, row 13; `ORC-MBHNS4GUOA.d84967` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 122.668 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Ingraham 1964_ [doi](https://doi.org/10.1179/cmq.1964.3.3.221) | Table 3, p. 9, row 6; `ORC-MJV5D3DTSX.580918` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -151244 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Ingraham 1964_ [doi](https://doi.org/10.1179/cmq.1964.3.3.221) | Table 3, p. 9, row 6; `ORC-MJV5D3DTSX.5b3d25` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 129.381 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Kale 1988_ [doi](https://doi.org/10.2320/matertrans1960.29.125) | Table 3, p. 9, row 25; `ORC-N4M2XGTUEO.1afa28` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -159324 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Kale 1988_ [doi](https://doi.org/10.2320/matertrans1960.29.125) | Table 3, p. 9, row 25; `ORC-N4M2XGTUEO.fe1039` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -108698 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Biltz 1907_ | Table 3, p. 9, row 1; `ORC-NBNVU56QZ4.6dd6fd` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 85.958 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Biltz 1907_ | Table 3, p. 9, row 1; `ORC-NBNVU56QZ4.8210a9` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 128.332 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Watanabe 1933_ | Table 3, p. 9, row 3; `ORC-NLW6ZVXXBO.0b8614` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -161074 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Watanabe 1933_ | Table 3, p. 9, row 3; `ORC-NLW6ZVXXBO.32ce47` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 140.219 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Narducci 1985_ [doi](https://doi.org/10.1016/0254-0584%2885%2990107-5) | Table 3, p. 9, row 20; `ORC-OOQ6PFPLEM.9c2085` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -172172 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Narducci 1985_ [doi](https://doi.org/10.1016/0254-0584%2885%2990107-5) | Table 3, p. 9, row 20; `ORC-OOQ6PFPLEM.a7b8cf` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -165686 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Alcock 1965_ | Table 3, p. 9, row 7; `ORC-PEY6APS45Z.0253d4` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 135.771 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Alcock 1965_ | Table 3, p. 9, row 7; `ORC-PEY6APS45Z.6e18c8` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 150.334 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Chizhikov 1972_ | Table 3, p. 9, row 11; `ORC-PG3OZZ3BIY.4b88c5` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -179962 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Chizhikov 1972_ | Table 3, p. 9, row 11; `ORC-PG3OZZ3BIY.f140bd` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 189.972 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Koumoto 1981_ [doi](https://doi.org/10.1143/jjap.20.445) | Table 3, p. 9, row 18; `ORC-POYWY6TTNO.3fb2ee` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -223995 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Koumoto 1981_ [doi](https://doi.org/10.1143/jjap.20.445) | Table 3, p. 9, row 18; `ORC-POYWY6TTNO.b616b2` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -147573 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Balakirev 1961_ | Table 3, p. 9, row 5; `ORC-PZCX3V666A.166ebd` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 118.051 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Balakirev 1961_ | Table 3, p. 9, row 5; `ORC-PZCX3V666A.47f1ee` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 147.875 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Flamand 1984_ | Table 3, p. 9, row 19; `ORC-QQ5PVZUIYL.97510b` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -181187 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Flamand 1984_ | Table 3, p. 9, row 19; `ORC-QQ5PVZUIYL.e39109` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -146890 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Foote 1908_ [doi](https://doi.org/10.1021/ja01951a002) | Table 3, p. 9, row 2; `ORC-R4ZD4VRTIJ.9d9c6d` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 118.266 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Foote 1908_ [doi](https://doi.org/10.1021/ja01951a002) | Table 3, p. 9, row 2; `ORC-R4ZD4VRTIJ.b4235f` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -122011 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Chufarov 1950_ | Table 3, p. 9, row 4; `ORC-T4RLOJITNH.badf81` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 94.855 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Chufarov 1950_ | Table 3, p. 9, row 4; `ORC-T4RLOJITNH.e5f327` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T ln T)_ | -258.981 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bjorkman 1979_ | Table 3, p. 9, row 16; `ORC-V3LAHR6NTN.3fe4ab` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 2219.6 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bjorkman 1979_ | Table 3, p. 9, row 16; `ORC-V3LAHR6NTN.502e06` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -463419 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Bjorkman 1979_ | Table 3, p. 9, row 16; `ORC-V3LAHR6NTN.d093f5` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 140.226 J/mol/K |  | UNKNOWN | model | [1] Chen 2003 | Table 3, p. 9, row 28; `ORC-WO7ALJWO3Z.20fb7b` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -171649 J/mol |  | UNKNOWN | model | [1] Chen 2003 | Table 3, p. 9, row 28; `ORC-WO7ALJWO3Z.2f5396` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -167564 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Sreedharan 1977_ | Table 3, p. 9, row 15; `ORC-WUENY7IROL.9767b7` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 77.593 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Sreedharan 1977_ | Table 3, p. 9, row 15; `ORC-WUENY7IROL.ec7efe` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A)_ | -165220 J/mol |  | UNKNOWN | experimental | [1] Chen 2003; _cites Oppermann 1980_ [doi](https://doi.org/10.1002/zaac.19804610126) | Table 3, p. 9, row 17; `ORC-X65QXBCISV.1c3eaa` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient of T)_ | 135.851 J/mol/K |  | UNKNOWN | experimental | [1] Chen 2003; _cites Oppermann 1980_ [doi](https://doi.org/10.1002/zaac.19804610126) | Table 3, p. 9, row 17; `ORC-X65QXBCISV.c6dd17` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -61504.8 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Tankins 1964_ | Table 7, p. 11, row 1; `ORC-GM3CIC2AYR.728679` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -20.489 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Tankins 1964_ | Table 7, p. 11, row 1; `ORC-GM3CIC2AYR.cc905a` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -0.326 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Fischer 1966_ [doi](https://doi.org/10.1002/srin.196602732) | Table 7, p. 11, row 2; `ORC-INDWBMMV5A.8128f6` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -98240 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Fischer 1966_ [doi](https://doi.org/10.1002/srin.196602732) | Table 7, p. 11, row 2; `ORC-INDWBMMV5A.edc42e` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -61630 J/mol |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Sigworth 1976_ [doi](https://doi.org/10.1179/cmq.1976.15.2.123) | Table 7, p. 11, row 6; `ORC-JF4BLIJOXU.50a832` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -20.493 J/mol/K |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Sigworth 1976_ [doi](https://doi.org/10.1179/cmq.1976.15.2.123) | Table 7, p. 11, row 6; `ORC-JF4BLIJOXU.5e6e3d` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -90984 J/mol |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003 | Table 7, p. 11, row 9; `ORC-LDPCJMATTP.8e9445` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -4.292 J/mol/K |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003 | Table 7, p. 11, row 9; `ORC-LDPCJMATTP.f3749f` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -16.681 J/mol/K |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Chiang 1976_ [doi](https://doi.org/10.1007/bf02652717) | Table 7, p. 11, row 5; `ORC-QDGFUWND5E.ab2387` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -67613 J/mol |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Chiang 1976_ [doi](https://doi.org/10.1007/bf02652717) | Table 7, p. 11, row 5; `ORC-QDGFUWND5E.c45611` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -72467 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Belov 1967_ | Table 7, p. 11, row 3; `ORC-TLHUQCK7UK.3ca308` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -13.086 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Belov 1967_ | Table 7, p. 11, row 3; `ORC-TLHUQCK7UK.f7bef1` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -7.555 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Jacob 1985_ | Table 7, p. 11, row 8; `ORC-WTMUSMAFJQ.d59882` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -84935 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Jacob 1985_ | Table 7, p. 11, row 8; `ORC-WTMUSMAFJQ.dee6ec` |  |
-| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -4.181 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Janke 1978_ | Table 7, p. 11, row 7; `ORC-YC6MZA5BT3.d7482e` |  |
-| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -91335 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Janke 1978_ | Table 7, p. 11, row 7; `ORC-YC6MZA5BT3.d9942e` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -20.489 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Tankins 1964_ | Table 7, p. 11, row 1; `ORC-GM3CIC2AYR.213142` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -61504.8 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Tankins 1964_ | Table 7, p. 11, row 1; `ORC-GM3CIC2AYR.f746bc` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -0.326 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Fischer 1966_ [doi](https://doi.org/10.1002/srin.196602732) | Table 7, p. 11, row 2; `ORC-INDWBMMV5A.77fbab` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -98240 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Fischer 1966_ [doi](https://doi.org/10.1002/srin.196602732) | Table 7, p. 11, row 2; `ORC-INDWBMMV5A.becea5` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -61630 J/mol |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Sigworth 1976_ [doi](https://doi.org/10.1179/cmq.1976.15.2.123) | Table 7, p. 11, row 6; `ORC-JF4BLIJOXU.20ca20` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -20.493 J/mol/K |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Sigworth 1976_ [doi](https://doi.org/10.1179/cmq.1976.15.2.123) | Table 7, p. 11, row 6; `ORC-JF4BLIJOXU.c2794f` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -90984 J/mol |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003 | Table 7, p. 11, row 9; `ORC-LDPCJMATTP.493967` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -4.292 J/mol/K |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003 | Table 7, p. 11, row 9; `ORC-LDPCJMATTP.d41d7c` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -16.681 J/mol/K |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Chiang 1976_ [doi](https://doi.org/10.1007/bf02652717) | Table 7, p. 11, row 5; `ORC-QDGFUWND5E.b2619d` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -67613 J/mol |  | liquid Co; _alloy: O 0_ | model | [1] Chen 2003; _cites Chiang 1976_ [doi](https://doi.org/10.1007/bf02652717) | Table 7, p. 11, row 5; `ORC-QDGFUWND5E.edc4d4` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -13.086 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Belov 1967_ | Table 7, p. 11, row 3; `ORC-TLHUQCK7UK.1342e5` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -72467 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Belov 1967_ | Table 7, p. 11, row 3; `ORC-TLHUQCK7UK.85afc5` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -7.555 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Jacob 1985_ | Table 7, p. 11, row 8; `ORC-WTMUSMAFJQ.d0375e` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -84935 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Jacob 1985_ | Table 7, p. 11, row 8; `ORC-WTMUSMAFJQ.f46f40` |  |
+| gibbs energy expression term; _printed: ΔG° (coefficient B of A + B·T)_ | -4.181 J/mol/K |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Janke 1978_ | Table 7, p. 11, row 7; `ORC-YC6MZA5BT3.19477c` |  |
+| gibbs energy expression term; _printed: ΔG° (constant term A of A + B·T)_ | -91335 J/mol |  | liquid Co; _alloy: O 0_ | experimental | [1] Chen 2003; _cites Janke 1978_ | Table 7, p. 11, row 7; `ORC-YC6MZA5BT3.a823e6` |  |
 
 ## Sources
 
@@ -204,10 +147,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -217,42 +160,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

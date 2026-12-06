@@ -34,25 +34,25 @@ Table: Enthalpies of formation, Ni system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| A1-Ni |  | 0 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Berche 2016 | Table 2, p. 4, row 1; `ORC-AHKQDN4OVJ.4a984b` |  |
-| D0_22 |  | 20 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.b9c91b` |  |
-| D0_22 |  | 27.044 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.ecb543` |  |
-| D0_22 |  | 33.187 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.ba0343` |  |
-| D0_22 |  | 35.782 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.2cd403` |  |
-| D0_22 |  | 41.925 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.2970ec` |  |
-| D0_a |  | 0.488 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 6; `ORC-SOVSORX6GL.744ece` |  |
-| D0_a |  | 9.226 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 6; `ORC-SOVSORX6GL.679bf3` |  |
-| D0_a |  | 20 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 6; `ORC-SOVSORX6GL.2596b2` |  |
-| Ni |  | 0 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 24; `ORC-5EBBIE7IWM.335297` |  |
-| Ni |  | 0 kJ/mol (basis unstated) |  | DFT |  |  | [3] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 24; `ORC-5EBBIE7IWM.d0ecfd` |  |
-| Ni |  | 0 kJ/mol-atom |  | DFT |  |  | [4] Zhou 2009 | Table 6, p. 7, row 1; `ORC-Z5BP2ECH5W` |  |
-| Ni |  | 9.33 kJ/mol (basis unstated) |  | DFT |  |  | [3] Zhou 2005 | Table 2, p. 4, row 25; `ORC-IL45GRAGXF.753057` |  |
-| Ni |  | 9.33 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Zhou 2005 | Table 2, p. 4, row 25; `ORC-IL45GRAGXF.f4a144` |  |
-| Ni |  | 9.33 kJ/mol-atom |  | DFT |  |  | [4] Zhou 2009 | Table 6, p. 7, row 2; `ORC-TW47OPDAEX` |  |
-| Ni A1 |  | 9.2 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 13; `ORC-RATDL7RTN4` |  |
-| Ni A2 |  | 0 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 14; `ORC-M6ZH5C4SG6` |  |
-| Ni(fcc-A1) |  | 0 kJ/mol-atom | 298.15 | model |  |  | [6] Ross 2018 | Table 1, p. 4, row 1; `ORC-NXB4QUUXWI.faa632` |  |
-| sigma |  | 9.843 kJ/mol-atom | 0 | DFT |  |  | [7] Tonyali 2024 | Table 4, p. 5, row 14; `ORC-D4Y3NAPN56` |  |
+| A1-Ni |  | 0 kJ/mol (basis unstated) | 0 | DFT |  |  | [1] Berche 2016 | Table 2, p. 4, row 1; `ORC-AHKQDN4OVJ.3a074a` |  |
+| D0_22 |  | 20 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.bee9fc` |  |
+| D0_22 |  | 27.044 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.aaf0c6` |  |
+| D0_22 |  | 33.187 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.bc9188` |  |
+| D0_22 |  | 35.782 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.ab8cd0` |  |
+| D0_22 |  | 41.925 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 15; `ORC-RC3BSYWH7Y.c142e1` |  |
+| D0_a |  | 0.488 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 6; `ORC-SOVSORX6GL.8bbd08` |  |
+| D0_a |  | 9.226 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 6; `ORC-SOVSORX6GL.49d54c` |  |
+| D0_a |  | 20 kJ/mol (basis unstated) | 0 | unspecified |  |  | [2] Mathon 2009 | Table 2, p. 10, row 6; `ORC-SOVSORX6GL.6122cc` |  |
+| Ni |  | 0 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 24; `ORC-5EBBIE7IWM.a570f3` |  |
+| Ni |  | 0 kJ/mol (basis unstated) |  | DFT |  |  | [3] Zhou 2005; _cites Wang 2005_ [doi](https://doi.org/10.1016/j.scriptamat.2004.09.007) | Table 2, p. 4, row 24; `ORC-5EBBIE7IWM.bcc59c` |  |
+| Ni |  | 0 kJ/mol-atom |  | DFT |  |  | [4] Zhou 2009 | Table 6, p. 7, row 1; `ORC-Z5BP2ECH5W.507b89` |  |
+| Ni |  | 9.33 kJ/mol (basis unstated) |  | DFT |  |  | [3] Zhou 2005 | Table 2, p. 4, row 25; `ORC-IL45GRAGXF.8a81fa` |  |
+| Ni |  | 9.33 kJ/mol (basis unstated) | 0 | DFT |  |  | [3] Zhou 2005 | Table 2, p. 4, row 25; `ORC-IL45GRAGXF.9da909` |  |
+| Ni |  | 9.33 kJ/mol-atom |  | DFT |  |  | [4] Zhou 2009 | Table 6, p. 7, row 2; `ORC-TW47OPDAEX.57fc37` |  |
+| Ni A1 |  | 9.2 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 13; `ORC-RATDL7RTN4.400152` |  |
+| Ni A2 |  | 0 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 14; `ORC-M6ZH5C4SG6.d66964` |  |
+| Ni(fcc-A1) |  | 0 kJ/mol-atom | 298.15 | model |  |  | [6] Ross 2018 | Table 1, p. 4, row 1; `ORC-NXB4QUUXWI.172094` |  |
+| sigma |  | 9.843 kJ/mol-atom | 0 | DFT |  |  | [7] Tonyali 2024 | Table 4, p. 5, row 14; `ORC-D4Y3NAPN56.15389d` |  |
 
 ## Other properties
 
@@ -81,7 +81,7 @@ Table: Formation, Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| end member formation energy; _printed: ΔEf_ | 7.08 kJ/mol-atom | 0 | (Ni)3(Ni)1; _alloy: Ni 1_ | DFT | [10] Santhy 2015 | Table 5, p. 4, row 10; `ORC-LXX4NRREAG` |  |
+| end member formation energy; _printed: ΔEf_ | 7.08 kJ/mol-atom | 0 | (Ni)3(Ni)1; _alloy: Ni 1_ | DFT | [10] Santhy 2015 | Table 5, p. 4, row 10; `ORC-LXX4NRREAG.f2c555` |  |
 
 ### Activity / EMF / Gibbs energy (8)
 
@@ -89,14 +89,14 @@ Table: Activity / EMF / Gibbs energy, Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -766.64 J/mol | 0 | BCC_A2; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 47; `ORC-5VECLZ5PXN.cc693a` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -766.64 J/mol | 0 | BCC_A2; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 47; `ORC-5VECLZ5PXN.cfd90c` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | FCC_A1; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 41; `ORC-5JLEG4GE3A.063f06` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | FCC_A1; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 41; `ORC-5JLEG4GE3A.1f45bb` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | HCP_A3; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 53; `ORC-BP4LLE3UCY.874543` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | HCP_A3; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 53; `ORC-BP4LLE3UCY.e2d33d` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -80.44 J/mol | 0 | σ; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 58; `ORC-WCTOB43OG6.0086b7` |  |
-| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -80.44 J/mol | 0 | σ; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 58; `ORC-WCTOB43OG6.3a92fc` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -766.64 J/mol | 0 | BCC_A2; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 47; `ORC-5VECLZ5PXN.29ae6a` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -766.64 J/mol | 0 | BCC_A2; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 47; `ORC-5VECLZ5PXN.904b06` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | FCC_A1; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 41; `ORC-5JLEG4GE3A.4199ab` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | FCC_A1; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 41; `ORC-5JLEG4GE3A.a10034` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | HCP_A3; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 53; `ORC-BP4LLE3UCY.0a2d11` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | 0 J/mol | 0 | HCP_A3; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 53; `ORC-BP4LLE3UCY.d729b6` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -80.44 J/mol | 0 | σ; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 58; `ORC-WCTOB43OG6.3fd9c8` |  |
+| gibbs energy contribution; _printed: magΔG_i^φ/SER(0 K)_ | -80.44 J/mol | 0 | σ; _alloy: Ni 1_ | model | [11] Santos 2024; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 8, row 58; `ORC-WCTOB43OG6.7d1acd` |  |
 
 ### Crystal structure (20)
 
@@ -104,26 +104,26 @@ Table: Crystal structure, Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 3.516 Å | 0 | A1-Ni; _alloy: Ni 1_ | DFT | [1] Berche 2016 | Table 2, p. 4, row 1; `ORC-MNXIWEI33D.0cda5d` |  |
-| Lattice a; _printed: a (M)_ | 2.799 Å | 0 | Bcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 5; `ORC-UTNDABMEJB.28c421` |  |
-| Lattice a; _printed: a_ | 2.792 Å | 0 | Bcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 5; `ORC-UTNDABMEJB.569cdf` |  |
-| Lattice a; _printed: a (M)_ | 3.518 Å | 0 | Fcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 10; `ORC-FH67ZBF6LL.0b0dd5` |  |
-| Lattice a; _printed: a_ | 3.513 Å | 0 | Fcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 10; `ORC-FH67ZBF6LL.3fa2fc` |  |
+| Lattice a; _printed: a_ | 3.516 Å | 0 | A1-Ni; _alloy: Ni 1_ | DFT | [1] Berche 2016 | Table 2, p. 4, row 1; `ORC-MNXIWEI33D.f2e4c9` |  |
+| Lattice a; _printed: a_ | 2.792 Å | 0 | Bcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 5; `ORC-UTNDABMEJB.0cf788` |  |
+| Lattice a; _printed: a (M)_ | 2.799 Å | 0 | Bcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 5; `ORC-UTNDABMEJB.efda1f` |  |
+| Lattice a; _printed: a (M)_ | 3.518 Å | 0 | Fcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 10; `ORC-FH67ZBF6LL.775774` |  |
+| Lattice a; _printed: a_ | 3.513 Å | 0 | Fcc; _alloy: Ni 1_ | DFT | [12] Shang 2007 | Table 1, p. 2, row 10; `ORC-FH67ZBF6LL.f5c7c8` |  |
 | Lattice a | 2.8041 Å |  | bcc; _alloy: Ni 1_ | DFT | [13] Xiong 2011 | Table 1, p. 5, row 16; `ORC-4U4NGDPV44.22c972` |  |
 | Lattice a | 3.523 Å |  | fcc; _alloy: Ni 1_ | model | [14] Kim 2011 | Table 1, p. 2, row 9; `ORC-F5WYALFFST` |  |
 | Lattice a | 3.517 Å |  | fcc; _alloy: Ni 1_ | model | [14] Kim 2011 | Table 1, p. 2, row 8; `ORC-GS6IVXN2DL` |  |
 | Lattice a | 3.498 Å |  | fcc; _alloy: Ni 1_ | model | [14] Kim 2011 | Table 1, p. 2, row 7; `ORC-RTF7TN4GBQ` |  |
-| Lattice a; _printed: a_ | 3.531 Å | 0 | fcc-Ni; _alloy: Ni 1_ | DFT | [15] Hu 2017 | Table 3, p. 26, row 3; `ORC-IAXRV6DN7K.189ffc` |  |
-| Lattice a; _printed: a_ | 3.54 Å | 0 | fcc-Ni | DFT | [15] Hu 2017 | Table 3, p. 26, row 4; `ORC-ZJ37KVI7VQ.224856` |  |
+| Lattice a; _printed: a_ | 3.531 Å | 0 | fcc-Ni; _alloy: Ni 1_ | DFT | [15] Hu 2017 | Table 3, p. 26, row 3; `ORC-IAXRV6DN7K.2fe545` |  |
+| Lattice a; _printed: a_ | 3.54 Å | 0 | fcc-Ni | DFT | [15] Hu 2017 | Table 3, p. 26, row 4; `ORC-ZJ37KVI7VQ.a50844` |  |
 | Lattice a | 3.523 Å | 298.15 | Ni; _alloy: Ni 1_ | unspecified | [16] An 2012 | Table 2, p. 5, row 4; `ORC-OZI6YJRPV3` |  |
 | Lattice a | 3.523 Å | 298.15 | Ni; _alloy: Ni 1_ | unspecified | [17] An 2013 | Table 3, p. 5, row 4; `ORC-PBEQT7JZZK.484054` |  |
 | Lattice a | 3.524 Å | 298.15 | fcc(Ni); _alloy: Ni 1_ | model | [18] Liu 2016; _cites Massalski 1990_ | Table II, p. 2, row 6; `ORC-VHADNQ7HST` |  |
-| Lattice a; _printed: Lattice parameter a_ | 3.525 Å | 298.15 | fcc-Ni; _alloy: Ni 1_ | experimental | [15] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 2; `ORC-TDHPQBYUMS.127862` |  |
-| Lattice a; _printed: a_ | 3.524 Å | 298.15 | fcc-Ni; _alloy: Ni 1_ | experimental | [15] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 1; `ORC-ZFHGIWUYEC.261581` |  |
+| Lattice a; _printed: Lattice parameter a_ | 3.525 Å | 298.15 | fcc-Ni; _alloy: Ni 1_ | experimental | [15] Hu 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0022-5088%2873%2990188-4) | Table 3, p. 26, row 2; `ORC-TDHPQBYUMS.63ba1f` |  |
+| Lattice a; _printed: a_ | 3.524 Å | 298.15 | fcc-Ni; _alloy: Ni 1_ | experimental | [15] Hu 2017; _cites Buschow 1972_ [doi](https://doi.org/10.1016/0022-5088%2872%2990082-3) | Table 3, p. 26, row 1; `ORC-ZFHGIWUYEC.e71bb7` |  |
 | Lattice a | 3.5232 Å | 298.15 | γ-(Fe, Ni); _alloy: Ni 1_ | model | [19] Keyzer 2009 | Table 1, p. 3, row 1; `ORC-L4SLJ36CHK.2d4c95` |  |
-| Molar volume; _printed: V0_ | 10.88 Å3/atom | 0 | fcc(Ni); _alloy: Ni 1_ | DFT | [20] Zhou 2020 | Table V, p. 12, row 3; `ORC-6I27XH5CWH` |  |
-| lattice unspecified axis; _printed: a0_ | 2.8 Å | 0 | Ni A1; _alloy: Ni 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 13; `ORC-SV2DYP2GC2` |  |
-| lattice unspecified axis; _printed: a0_ | 3.518 Å | 0 | Ni A2; _alloy: Ni 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 14; `ORC-32TJT4ZUEC` |  |
+| Molar volume; _printed: V0_ | 10.88 Å3/atom | 0 | fcc(Ni); _alloy: Ni 1_ | DFT | [20] Zhou 2020 | Table V, p. 12, row 3; `ORC-6I27XH5CWH.fc31d2` |  |
+| lattice unspecified axis; _printed: a0_ | 2.8 Å | 0 | Ni A1; _alloy: Ni 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 13; `ORC-SV2DYP2GC2.2617e1` |  |
+| lattice unspecified axis; _printed: a0_ | 3.518 Å | 0 | Ni A2; _alloy: Ni 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 14; `ORC-32TJT4ZUEC.191d8f` |  |
 
 ## Sources
 
@@ -152,8 +152,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -163,22 +163,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

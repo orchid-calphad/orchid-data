@@ -152,33 +152,33 @@ Table: Enthalpies of formation, Al–Ba system (27)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -53.874 kJ/mol-atom |  | model | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 12; `ORC-2LRNPD7QXF.72bb97` |  |
-| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -51.72 kJ/mol-atom |  | model | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [3] Azza 2017 | Table 4, p. 6, row 6; `ORC-AXA6DW2X7A` |  |
-| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -45.93 kJ/mol-atom | 298.15 | experimental | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [3] Azza 2017; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 4, p. 6, row 5; `ORC-3DVOGK725V` |  |
-| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -45.93 kJ/mol-atom | 298.15 | experimental | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [1] Benhafid 2019; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 3, p. 4, row 11; `ORC-IZIWYKSQMB.604044` |  |
-| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -23.896 kJ/mol-atom |  | model | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [1] Benhafid 2019 | Table 3, p. 4, row 10; `ORC-7TCWNVLREA.a60f0d` |  |
-| Al13Ba7 |  | -21.795 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 9; `ORC-QYY5MNFVPQ.b095f2` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -50.63 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017; _cites Nepochatov 1979_ | Table 4, p. 6, row 4; `ORC-XUQQ5XTL6A` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -50.63 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Nepochatov 1979_ | Table 3, p. 4, row 4; `ORC-ZE3OFMSVCC.796172` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -47.98 kJ/mol-atom |  | model | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017 | Table 4, p. 6, row 2; `ORC-2MUGVLESQJ` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -46.649 kJ/mol-atom |  | model | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 8; `ORC-CFH754WSHF.0f7926` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 3, p. 4, row 7; `ORC-5YFZYV3IRV.d6af2a` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Notin 2019_ | Table 3, p. 4, row 6; `ORC-6CHYKUPMPS.faf95b` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 4, p. 6, row 1; `ORC-NRF4P5DJDZ` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017; _cites Notin 1982_ [doi](https://doi.org/10.1016/0040-6031%2882%2987023-8) | Table 4, p. 6, row 3; `ORC-ORYM5UETZ7` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -24.8 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Vigdorovich 1972_ | Table 3, p. 4, row 3; `ORC-WIJE3L72LE.1e819d` |  |
-| Al4Ba |  | -23.576 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 1; `ORC-64D3KDWP6N.56cc5b` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -23.474 kJ/mol-atom |  | model | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019 | Table 3, p. 4, row 2; `ORC-ANN5XK3DH3.77755b` |  |
-| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -22.7 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Kulichkina 1967_ | Table 3, p. 4, row 5; `ORC-AEEOONZYCH.1e34f9` |  |
-| Al5Ba3 | [Al5Ba3](https://data.orchid-project.org/compounds/Al5Ba3.html) | -52.72 kJ/mol-atom |  | model | -22.211 (mp-aaaaaakb) | -22.16 (oqmd-26824) | [3] Azza 2017 | Table 4, p. 6, row 7; `ORC-A6OBW4NEWU` |  |
-| Al5Ba3 | [Al5Ba3](https://data.orchid-project.org/compounds/Al5Ba3.html) | -23.954 kJ/mol-atom |  | model | -22.211 (mp-aaaaaakb) | -22.16 (oqmd-26824) | [1] Benhafid 2019 | Table 3, p. 4, row 14; `ORC-WBINUFGMKP.54cf03` |  |
-| Al5Ba3 |  | -23.356 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 13; `ORC-UVQZPXF73I.507686` |  |
-| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -50.94 kJ/mol-atom |  | model | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [3] Azza 2017 | Table 4, p. 6, row 9; `ORC-MVFM2B6SOH` |  |
-| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -48.16 kJ/mol-atom |  | model | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 18; `ORC-YZ2LFUSPFK.4050df` |  |
-| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -44.47 kJ/mol-atom | 298.15 | experimental | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [1] Benhafid 2019; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 3, p. 4, row 17; `ORC-PPLIIO72A6.3501eb` |  |
-| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -44.47 kJ/mol-atom | 298.15 | experimental | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [3] Azza 2017; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 4, p. 6, row 8; `ORC-SENELRNSHU` |  |
-| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -22.928 kJ/mol-atom |  | model | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [1] Benhafid 2019 | Table 3, p. 4, row 16; `ORC-TOSYMAY4KI.1db7fb` |  |
-| Al5Ba4 |  | -22.927 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 15; `ORC-C6MHFW5CGI.1d0aa0` |  |
+| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -53.874 kJ/mol-atom |  | model | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 12; `ORC-2LRNPD7QXF.dfc183` |  |
+| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -51.72 kJ/mol-atom |  | model | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [3] Azza 2017 | Table 4, p. 6, row 6; `ORC-AXA6DW2X7A.3db209` |  |
+| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -45.93 kJ/mol-atom | 298.15 | experimental | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [3] Azza 2017; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 4, p. 6, row 5; `ORC-3DVOGK725V.12a8ab` |  |
+| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -45.93 kJ/mol-atom | 298.15 | experimental | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [1] Benhafid 2019; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 3, p. 4, row 11; `ORC-IZIWYKSQMB.a475b4` |  |
+| Al13Ba7 | [Al13Ba7](https://data.orchid-project.org/compounds/Al13Ba7.html) | -23.896 kJ/mol-atom |  | model | -20.981 (mp-aaaaacxc) | -20.651 (oqmd-10392) | [1] Benhafid 2019 | Table 3, p. 4, row 10; `ORC-7TCWNVLREA.981590` |  |
+| Al13Ba7 |  | -21.795 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 9; `ORC-QYY5MNFVPQ.0b6ac4` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -50.63 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017; _cites Nepochatov 1979_ | Table 4, p. 6, row 4; `ORC-XUQQ5XTL6A.91a65a` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -50.63 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Nepochatov 1979_ | Table 3, p. 4, row 4; `ORC-ZE3OFMSVCC.57e3a9` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -47.98 kJ/mol-atom |  | model | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017 | Table 4, p. 6, row 2; `ORC-2MUGVLESQJ.bc815c` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -46.649 kJ/mol-atom |  | model | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 8; `ORC-CFH754WSHF.ba97ac` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 3, p. 4, row 7; `ORC-5YFZYV3IRV.a6e907` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Notin 2019_ | Table 3, p. 4, row 6; `ORC-6CHYKUPMPS.ae48ee` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 4, p. 6, row 1; `ORC-NRF4P5DJDZ.4c3335` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -37.1 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [3] Azza 2017; _cites Notin 1982_ [doi](https://doi.org/10.1016/0040-6031%2882%2987023-8) | Table 4, p. 6, row 3; `ORC-ORYM5UETZ7.1b3bc2` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -24.8 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Vigdorovich 1972_ | Table 3, p. 4, row 3; `ORC-WIJE3L72LE.33082d` |  |
+| Al4Ba |  | -23.576 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 1; `ORC-64D3KDWP6N.def489` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -23.474 kJ/mol-atom |  | model | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019 | Table 3, p. 4, row 2; `ORC-ANN5XK3DH3.3ee382` |  |
+| Al4Ba | [Al4Ba](https://data.orchid-project.org/compounds/Al4Ba.html) | -22.7 kJ/mol-atom | 298.15 | experimental | -23.27 (mp-aaaaacvf) | -22.888 (oqmd-10391) | [1] Benhafid 2019; _cites Kulichkina 1967_ | Table 3, p. 4, row 5; `ORC-AEEOONZYCH.b7c645` |  |
+| Al5Ba3 | [Al5Ba3](https://data.orchid-project.org/compounds/Al5Ba3.html) | -52.72 kJ/mol-atom |  | model | -22.211 (mp-aaaaaakb) | -22.16 (oqmd-26824) | [3] Azza 2017 | Table 4, p. 6, row 7; `ORC-A6OBW4NEWU.2ab020` |  |
+| Al5Ba3 | [Al5Ba3](https://data.orchid-project.org/compounds/Al5Ba3.html) | -23.954 kJ/mol-atom |  | model | -22.211 (mp-aaaaaakb) | -22.16 (oqmd-26824) | [1] Benhafid 2019 | Table 3, p. 4, row 14; `ORC-WBINUFGMKP.a59823` |  |
+| Al5Ba3 |  | -23.356 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 13; `ORC-UVQZPXF73I.bf6b17` |  |
+| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -50.94 kJ/mol-atom |  | model | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [3] Azza 2017 | Table 4, p. 6, row 9; `ORC-MVFM2B6SOH.cc932b` |  |
+| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -48.16 kJ/mol-atom |  | model | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 18; `ORC-YZ2LFUSPFK.b1edc7` |  |
+| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -44.47 kJ/mol-atom | 298.15 | experimental | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [1] Benhafid 2019; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 3, p. 4, row 17; `ORC-PPLIIO72A6.d51625` |  |
+| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -44.47 kJ/mol-atom | 298.15 | experimental | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [3] Azza 2017; _cites Srikanth 1991_ [doi](https://doi.org/10.1007/bf02679015) | Table 4, p. 6, row 8; `ORC-SENELRNSHU.20745a` |  |
+| Al5Ba4 | [Al5Ba4](https://data.orchid-project.org/compounds/Al5Ba4.html) | -22.928 kJ/mol-atom |  | model | -21.401 (mp-aaaaadxf) | -21.61 (oqmd-2029) | [1] Benhafid 2019 | Table 3, p. 4, row 16; `ORC-TOSYMAY4KI.43cd5e` |  |
+| Al5Ba4 |  | -22.927 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 15; `ORC-C6MHFW5CGI.7c3da7` |  |
 
 ## Other properties
 
@@ -211,13 +211,13 @@ Table: Formation, Al–Ba system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | -22.49 J/mol-atom/K |  | Al13Ba7; _alloy: Ba 0.35_ | model | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 12; `ORC-2LRNPD7QXF.e6ccd3` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.291 J/mol-atom/K |  | Al13Ba7; _alloy: Ba 0.35_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 10; `ORC-7TCWNVLREA.2f4408` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.251 J/mol-atom/K |  | Al4Ba; _alloy: Ba 0.2_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 2; `ORC-ANN5XK3DH3.6ecf3a` |  |
-| Entropy of formation; _printed: ΔfS_ | -17.46 J/mol-atom/K |  | Al4Ba; _alloy: Ba 0.2_ | model | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 8; `ORC-CFH754WSHF.a60527` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.746 J/mol-atom/K |  | Al5Ba3; _alloy: Ba 0.375_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 14; `ORC-WBINUFGMKP.bba371` |  |
-| Entropy of formation; _printed: ΔfS_ | -1.032 J/mol-atom/K |  | Al5Ba4; _alloy: Ba 0.444444_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 16; `ORC-TOSYMAY4KI.d1a2f2` |  |
-| Entropy of formation; _printed: ΔfS_ | -19.88 J/mol-atom/K |  | Al5Ba4; _alloy: Ba 0.444444_ | model | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 18; `ORC-YZ2LFUSPFK.d24386` |  |
+| Entropy of formation; _printed: ΔfS_ | -22.49 J/mol-atom/K |  | Al13Ba7; _alloy: Ba 0.35_ | model | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 12; `ORC-2LRNPD7QXF.31ac32` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.291 J/mol-atom/K |  | Al13Ba7; _alloy: Ba 0.35_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 10; `ORC-7TCWNVLREA.c17382` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.251 J/mol-atom/K |  | Al4Ba; _alloy: Ba 0.2_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 2; `ORC-ANN5XK3DH3.e4e199` |  |
+| Entropy of formation; _printed: ΔfS_ | -17.46 J/mol-atom/K |  | Al4Ba; _alloy: Ba 0.2_ | model | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 8; `ORC-CFH754WSHF.f58f2f` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.746 J/mol-atom/K |  | Al5Ba3; _alloy: Ba 0.375_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 14; `ORC-WBINUFGMKP.9e45b9` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.032 J/mol-atom/K |  | Al5Ba4; _alloy: Ba 0.444444_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 16; `ORC-TOSYMAY4KI.bc8684` |  |
+| Entropy of formation; _printed: ΔfS_ | -19.88 J/mol-atom/K |  | Al5Ba4; _alloy: Ba 0.444444_ | model | [1] Benhafid 2019; _cites Bao 2016_ [doi](https://doi.org/10.1007/s11669-016-0466-y) | Table 3, p. 4, row 18; `ORC-YZ2LFUSPFK.ba64ed` |  |
 
 ### Crystal structure (24)
 
@@ -260,10 +260,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -273,42 +273,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

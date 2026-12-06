@@ -1,10 +1,10 @@
 # Ni–Zr system
 
-> Ni–Zr system: 427 accepted literature values (crystal structure 185, invariant reaction 145, formation 83, phase transition 14) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ni–Zr system: 418 accepted literature values (crystal structure 176, invariant reaction 145, formation 83, phase transition 14) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/NI-ZR.html · Markdown: https://data.orchid-project.org/systems/NI-ZR.md
 
-427 accepted literature values from 3 paper(s) (experimental 134, model 180, DFT 55, unspecified 58); 7 calculated phase diagram(s). 18 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+418 accepted literature values from 3 paper(s) (experimental 134, model 171, DFT 55, unspecified 58); 7 calculated phase diagram(s). 27 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/NI-ZR.json) · [CSV](https://data.orchid-project.org/systems/NI-ZR.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#NI-ZR) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#NI-ZR/NiZr-05Abe.json) · [phases (12)](https://data.orchid-project.org/phases/pages/NI-ZR.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/NI-ZR.html) · [Markdown](https://data.orchid-project.org/systems/NI-ZR.md)
 
@@ -13,7 +13,7 @@ Table: Accepted values by evidence class
 | Evidence class | Values |
 |---|---:|
 | experimental | 134 |
-| model | 180 |
+| model | 171 |
 | DFT | 55 |
 | unspecified | 58 |
 
@@ -24,7 +24,7 @@ Table: Accepted values by property group
 | invariant reaction | 145 |
 | phase transition | 14 |
 | formation | 83 |
-| crystal structure | 185 |
+| crystal structure | 176 |
 
 ## Calculated phase diagrams
 
@@ -338,87 +338,87 @@ Table: Enthalpies of formation, Ni–Zr system (83)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni10Z7 (Cmce) |  | -54 kJ/mol-atom |  | model |  |  | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 39; `ORC-PEO5MLDXF3.d6eff6` |  |
+| Ni10Z7 (Cmce) |  | -54 kJ/mol-atom |  | model |  |  | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 39; `ORC-PEO5MLDXF3.e96325` |  |
 | Ni10Z7 (Cmce) |  | -52.17 kJ/mol-atom ± 5 | 298.15 | experimental |  |  | [1] Jana 2020; _cites Henaff 1984_ [doi](https://doi.org/10.1063/1.333963) | Table 6, p. 7, row 37; `ORC-KXUDL7OM6F.40519d` |  |
-| Ni10Z7 (Cmce) |  | -52.097 kJ/mol-atom |  | model |  |  | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 40; `ORC-LWR5ZGMXIA.e0b48e` |  |
-| Ni10Z7 (Cmce) |  | -48.418 kJ/mol-atom |  | model |  |  | [1] Jana 2020 | Table 6, p. 7, row 44; `ORC-FANXAX2G6R.023ee4` |  |
-| Ni10Z7 (Cmce) |  | -48.216 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 43; `ORC-2WUWUQ34HC.1d274e` |  |
+| Ni10Z7 (Cmce) |  | -52.097 kJ/mol-atom |  | model |  |  | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 40; `ORC-LWR5ZGMXIA.e02b8e` |  |
+| Ni10Z7 (Cmce) |  | -48.418 kJ/mol-atom |  | model |  |  | [1] Jana 2020 | Table 6, p. 7, row 44; `ORC-FANXAX2G6R.e08d72` |  |
+| Ni10Z7 (Cmce) |  | -48.216 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 43; `ORC-2WUWUQ34HC.2a3cae` |  |
 | Ni10Z7 (Cmce) |  | -48 kJ/mol-atom ± 4 | 298.15 | experimental |  |  | [1] Jana 2020; _cites Spit 1980_ [doi](https://doi.org/10.1016/0036-9748%2880%2990208-2) | Table 6, p. 7, row 36; `ORC-UNCLQ3XYUM.431024` |  |
-| Ni10Z7 (Cmce) |  | -46.817 kJ/mol-atom |  | model |  |  | [1] Jana 2020 | Table 6, p. 7, row 45; `ORC-ULXNGAS2A5.faaf83` |  |
+| Ni10Z7 (Cmce) |  | -46.817 kJ/mol-atom |  | model |  |  | [1] Jana 2020 | Table 6, p. 7, row 45; `ORC-ULXNGAS2A5.288c6c` |  |
 | Ni10Z7 (Cmce) |  | -46.7 kJ/mol-atom ± 3 | 298.15 | experimental |  |  | [1] Jana 2020; _cites Zaitsev 2002_ [doi](https://doi.org/10.1039/b201036b) | Table 6, p. 7, row 38; `ORC-YD4ZMVK7XT.dcfda7` |  |
-| Ni10Z7 (Cmce) |  | -44.383 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 42; `ORC-PK7BHD23RS.6b85cd` |  |
-| Ni10Z7 (Cmce) |  | -43.804 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 41; `ORC-MPXS4RSC5U.51f8c5` |  |
-| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -54 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 39; `ORC-PEO5MLDXF3.ef2c69` |  |
+| Ni10Z7 (Cmce) |  | -44.383 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 42; `ORC-PK7BHD23RS.23c5ae` |  |
+| Ni10Z7 (Cmce) |  | -43.804 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 41; `ORC-MPXS4RSC5U.668e6f` |  |
+| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -54 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 39; `ORC-PEO5MLDXF3.932a7b` |  |
 | Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -52.17 kJ/mol-atom ± 5 | 298.15 | experimental | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Henaff 1984_ [doi](https://doi.org/10.1063/1.333963) | Table 6, p. 7, row 37; `ORC-KXUDL7OM6F.6f0ea7` |  |
-| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -52.097 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 40; `ORC-LWR5ZGMXIA.88d30a` |  |
-| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -48.418 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020 | Table 6, p. 7, row 44; `ORC-FANXAX2G6R.d42dc8` |  |
-| Ni10Zr7 (Cmce) |  | -48.216 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 43; `ORC-2WUWUQ34HC.d31fe8` |  |
+| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -52.097 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 40; `ORC-LWR5ZGMXIA.4ff98d` |  |
+| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -48.418 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020 | Table 6, p. 7, row 44; `ORC-FANXAX2G6R.f81754` |  |
+| Ni10Zr7 (Cmce) |  | -48.216 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 43; `ORC-2WUWUQ34HC.4621f9` |  |
 | Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -48 kJ/mol-atom ± 4 | 298.15 | experimental | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Spit 1980_ [doi](https://doi.org/10.1016/0036-9748%2880%2990208-2) | Table 6, p. 7, row 36; `ORC-UNCLQ3XYUM.e16ebf` |  |
-| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -46.817 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020 | Table 6, p. 7, row 45; `ORC-ULXNGAS2A5.7c5a7c` |  |
+| Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -46.817 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020 | Table 6, p. 7, row 45; `ORC-ULXNGAS2A5.071839` |  |
 | Ni10Zr7 (Cmce) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -46.7 kJ/mol-atom ± 3 | 298.15 | experimental | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020; _cites Zaitsev 2002_ [doi](https://doi.org/10.1039/b201036b) | Table 6, p. 7, row 38; `ORC-YD4ZMVK7XT.3bcb4a` |  |
-| Ni10Zr7 (Cmce) |  | -44.383 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 42; `ORC-PK7BHD23RS.0a7ff9` |  |
-| Ni10Zr7 (Cmce) |  | -43.804 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 41; `ORC-MPXS4RSC5U.4e3999` |  |
-| Ni10Zr7 (Pbca) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -48.389 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020 | Table 6, p. 7, row 35; `ORC-H4WUSHGUYB` |  |
-| Ni10Zr7 (Pbca) |  | -48.218 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 34; `ORC-DTOFTSLMYF` |  |
-| Ni11Zr9 | [Ni11Zr9](https://data.orchid-project.org/compounds/Ni11Zr9.html) | -46.745 kJ/mol-atom |  | model | -36.55 (mp-aaaabtpe) | -37.159 (oqmd-17869) | [1] Jana 2020 | Table 6, p. 7, row 51; `ORC-GB6NYFOTIB` |  |
-| Ni11Zr9 | [Ni11Zr9](https://data.orchid-project.org/compounds/Ni11Zr9.html) | -41.68 kJ/mol-atom |  | model | -36.55 (mp-aaaabtpe) | -37.159 (oqmd-17869) | [1] Jana 2020 | Table 6, p. 7, row 50; `ORC-CA44EFIYON` |  |
-| Ni11Zr9 |  | -41.466 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 49; `ORC-5F6KHYBYYD` |  |
-| Ni11Zr9 |  | -39.7 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 48; `ORC-FFCQ3E4LDH` |  |
-| Ni11Zr9 |  | -37.147 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 47; `ORC-VNEVGK7Q6I` |  |
-| Ni11Zr9 | [Ni11Zr9](https://data.orchid-project.org/compounds/Ni11Zr9.html) | -25.215 kJ/mol-atom |  | model | -36.55 (mp-aaaabtpe) | -37.159 (oqmd-17869) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 46; `ORC-BZZILRQMJL` |  |
-| Ni21Zr8 |  | -47.655 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 29; `ORC-6MTO6RBD7I` |  |
-| Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -47.443 kJ/mol-atom |  | model | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020 | Table 6, p. 7, row 32; `ORC-SWHS37PIN2` |  |
+| Ni10Zr7 (Cmce) |  | -44.383 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 42; `ORC-PK7BHD23RS.6c2490` |  |
+| Ni10Zr7 (Cmce) |  | -43.804 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 41; `ORC-MPXS4RSC5U.02e79b` |  |
+| Ni10Zr7 (Pbca) | [Ni10Zr7](https://data.orchid-project.org/compounds/Ni10Zr7.html) | -48.389 kJ/mol-atom |  | model | -43.278 (mp-aaabkfpt) | -43.841 (oqmd-22936) | [1] Jana 2020 | Table 6, p. 7, row 35; `ORC-H4WUSHGUYB.20ec22` |  |
+| Ni10Zr7 (Pbca) |  | -48.218 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 34; `ORC-DTOFTSLMYF.593127` |  |
+| Ni11Zr9 | [Ni11Zr9](https://data.orchid-project.org/compounds/Ni11Zr9.html) | -46.745 kJ/mol-atom |  | model | -36.55 (mp-aaaabtpe) | -37.159 (oqmd-17869) | [1] Jana 2020 | Table 6, p. 7, row 51; `ORC-GB6NYFOTIB.3e170a` |  |
+| Ni11Zr9 | [Ni11Zr9](https://data.orchid-project.org/compounds/Ni11Zr9.html) | -41.68 kJ/mol-atom |  | model | -36.55 (mp-aaaabtpe) | -37.159 (oqmd-17869) | [1] Jana 2020 | Table 6, p. 7, row 50; `ORC-CA44EFIYON.2a2479` |  |
+| Ni11Zr9 |  | -41.466 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 49; `ORC-5F6KHYBYYD.ffa94f` |  |
+| Ni11Zr9 |  | -39.7 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 48; `ORC-FFCQ3E4LDH.cd0c78` |  |
+| Ni11Zr9 |  | -37.147 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 47; `ORC-VNEVGK7Q6I.33ab19` |  |
+| Ni11Zr9 | [Ni11Zr9](https://data.orchid-project.org/compounds/Ni11Zr9.html) | -25.215 kJ/mol-atom |  | model | -36.55 (mp-aaaabtpe) | -37.159 (oqmd-17869) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 46; `ORC-BZZILRQMJL.8a27b8` |  |
+| Ni21Zr8 |  | -47.655 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 29; `ORC-6MTO6RBD7I.5cab81` |  |
+| Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -47.443 kJ/mol-atom |  | model | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020 | Table 6, p. 7, row 32; `ORC-SWHS37PIN2.3459f7` |  |
 | Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -45 kJ/mol-atom ± 4 | 298.15 | experimental | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020; _cites Spit 1980_ [doi](https://doi.org/10.1016/0036-9748%2880%2990208-2) | Table 6, p. 7, row 28; `ORC-7E33JTQBGV` |  |
-| Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -42.821 kJ/mol-atom |  | model | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 30; `ORC-VXPSPECYVI` |  |
-| Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -42.235 kJ/mol-atom |  | model | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020 | Table 6, p. 7, row 33; `ORC-XR5LQBYAQE` |  |
-| Ni21Zr8 |  | -41.392 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 31; `ORC-STYGBX7V34` |  |
-| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -49.841 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020 | Table 6, p. 7, row 26; `ORC-4NKKPWN3P5` |  |
-| Ni3Zr |  | -49.486 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 25; `ORC-IQDGXNPUVC` |  |
-| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -49 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 21; `ORC-Z5NYQI7MSF` |  |
-| Ni3Zr |  | -44.866 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 23; `ORC-KGIVYCHB6R` |  |
-| Ni3Zr |  | -44.384 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 24; `ORC-6UF2BIWHBG` |  |
-| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -39.635 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 22; `ORC-YXJABFTAWI` |  |
-| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -39.247 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020 | Table 6, p. 7, row 27; `ORC-WRGRFW3UT2` |  |
-| Ni5Zr |  | -39.109 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 8; `ORC-YBD3FC5VSL` |  |
-| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -39 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 4; `ORC-Y5XIVNG6DK` |  |
-| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -36.112 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020 | Table 6, p. 7, row 9; `ORC-FAPCA6PXNQ` |  |
+| Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -42.821 kJ/mol-atom |  | model | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 30; `ORC-VXPSPECYVI.09232f` |  |
+| Ni21Zr8 | [Ni21Zr8](https://data.orchid-project.org/compounds/Ni21Zr8.html) | -42.235 kJ/mol-atom |  | model | -41.892 (mp-aaaabstw) | -42.642 (oqmd-24762) | [1] Jana 2020 | Table 6, p. 7, row 33; `ORC-XR5LQBYAQE.84c370` |  |
+| Ni21Zr8 |  | -41.392 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 31; `ORC-STYGBX7V34.eee529` |  |
+| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -49.841 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020 | Table 6, p. 7, row 26; `ORC-4NKKPWN3P5.db09d8` |  |
+| Ni3Zr |  | -49.486 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 25; `ORC-IQDGXNPUVC.d855e6` |  |
+| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -49 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 21; `ORC-Z5NYQI7MSF.8d3964` |  |
+| Ni3Zr |  | -44.866 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 23; `ORC-KGIVYCHB6R.2d6b57` |  |
+| Ni3Zr |  | -44.384 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 24; `ORC-6UF2BIWHBG.b77f60` |  |
+| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -39.635 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 22; `ORC-YXJABFTAWI.de345c` |  |
+| Ni3Zr | [Ni3Zr](https://data.orchid-project.org/compounds/Ni3Zr.html) | -39.247 kJ/mol-atom |  | model | -44.234 (mp-aaaaaasr) | -44.887 (oqmd-17867) | [1] Jana 2020 | Table 6, p. 7, row 27; `ORC-WRGRFW3UT2.6bea10` |  |
+| Ni5Zr |  | -39.109 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 8; `ORC-YBD3FC5VSL.47306a` |  |
+| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -39 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 4; `ORC-Y5XIVNG6DK.32daf3` |  |
+| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -36.112 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020 | Table 6, p. 7, row 9; `ORC-FAPCA6PXNQ.443f18` |  |
 | Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -34.98 kJ/mol-atom ± 6.7 | 298.15 | experimental | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Henaff 1984_ [doi](https://doi.org/10.1063/1.333963) | Table 6, p. 7, row 2; `ORC-NBII3YNUOQ` |  |
-| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -32.009 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020 | Table 6, p. 7, row 10; `ORC-OJMHUMMPVX` |  |
+| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -32.009 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020 | Table 6, p. 7, row 10; `ORC-OJMHUMMPVX.bc719b` |  |
 | Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -31.8 kJ/mol-atom ± 3 | 298.15 | experimental | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0022-5088%2883%2990497-6) | Table 6, p. 7, row 1; `ORC-JHGFPEFR4Q` |  |
 | Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -31.4 kJ/mol-atom ± 3 | 298.15 | experimental | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Zaitsev 2002_ [doi](https://doi.org/10.1039/b201036b) | Table 6, p. 7, row 3; `ORC-DW34TPDF4Z` |  |
-| Ni5Zr |  | -31.358 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 6; `ORC-RS6VJRJSVB` |  |
-| Ni5Zr |  | -30.876 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 7; `ORC-32XE34GMC6` |  |
-| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -27.294 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 5; `ORC-JAK7P56BTV` |  |
-| Ni7Zr2 |  | -46.863 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 18; `ORC-7R2MS4KKVQ` |  |
-| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -46.28 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020 | Table 6, p. 7, row 19; `ORC-737FGYBVRQ` |  |
+| Ni5Zr |  | -31.358 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 6; `ORC-RS6VJRJSVB.21904e` |  |
+| Ni5Zr |  | -30.876 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 7; `ORC-32XE34GMC6.2601f7` |  |
+| Ni5Zr | [Ni5Zr](https://data.orchid-project.org/compounds/Ni5Zr.html) | -27.294 kJ/mol-atom |  | model | -30.872 (mp-aaaaadpv) | -31.344 (oqmd-669588) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 5; `ORC-JAK7P56BTV.4d7c27` |  |
+| Ni7Zr2 |  | -46.863 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 18; `ORC-7R2MS4KKVQ.a964f9` |  |
+| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -46.28 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020 | Table 6, p. 7, row 19; `ORC-737FGYBVRQ.cacd38` |  |
 | Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -45.94 kJ/mol-atom ± 3.48 | 298.15 | experimental | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Henaff 1984_ [doi](https://doi.org/10.1063/1.333963) | Table 6, p. 7, row 11; `ORC-E4GHYBSZIC` |  |
-| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -45 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 14; `ORC-EHLTJH2RZO` |  |
+| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -45 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 14; `ORC-EHLTJH2RZO.ae96bc` |  |
 | Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -42.1 kJ/mol-atom ± 3 | 298.15 | experimental | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Zaitsev 2002_ [doi](https://doi.org/10.1039/b201036b) | Table 6, p. 7, row 13; `ORC-NZMKKYQGQA` |  |
-| Ni7Zr2 |  | -41.5 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 17; `ORC-7BK2MP7HDT` |  |
-| Ni7Zr2 |  | -41.489 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 16; `ORC-Z37L3H5WDH` |  |
+| Ni7Zr2 |  | -41.5 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 17; `ORC-7BK2MP7HDT.298b45` |  |
+| Ni7Zr2 |  | -41.489 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 16; `ORC-Z37L3H5WDH.946394` |  |
 | Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -40.6 kJ/mol-atom ± 0.7 | 298.15 | experimental | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 6, p. 7, row 12; `ORC-GU43PC6QE6` |  |
-| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -36.594 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020 | Table 6, p. 7, row 20; `ORC-LBKCL7YNK6` |  |
-| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -35.821 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 15; `ORC-CRB6ONXOAH` |  |
+| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -36.594 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020 | Table 6, p. 7, row 20; `ORC-LBKCL7YNK6.cbd4af` |  |
+| Ni7Zr2 | [Ni7Zr2](https://data.orchid-project.org/compounds/Ni7Zr2.html) | -35.821 kJ/mol-atom |  | model | -41.229 (mp-aaaaaean) | -41.505 (oqmd-2288) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 15; `ORC-CRB6ONXOAH.45933f` |  |
 | NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -53 kJ/mol-atom ± 3 | 298.15 | experimental | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Sidorov 1989_ | Table 6, p. 7, row 53; `ORC-SQKWTPBE3O` |  |
-| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -50.87 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 58; `ORC-EWYB4CEXAQ` |  |
+| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -50.87 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 58; `ORC-EWYB4CEXAQ.818c63` |  |
 | NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -50.5 kJ/mol-atom ± 1.5 | 298.15 | experimental | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 6, p. 7, row 54; `ORC-CKFBRJRIJZ` |  |
-| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -50 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 57; `ORC-L7AY7AL264` |  |
+| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -50 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 57; `ORC-L7AY7AL264.c9e027` |  |
 | NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -48.53 kJ/mol-atom ± 2.47 | 298.15 | experimental | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Henaff 1984_ [doi](https://doi.org/10.1063/1.333963) | Table 6, p. 7, row 52; `ORC-C4WYA34UNE` |  |
-| NiZr |  | -48.384 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 60; `ORC-H7AA4OGAT3` |  |
-| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -48.369 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020 | Table 6, p. 7, row 62; `ORC-I45M3R3FH7` |  |
-| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -48.243 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Watson 1981_ [doi](https://doi.org/10.1016/0364-5916%2881%2990015-8) | Table 6, p. 7, row 56; `ORC-QSMAK57FUU` |  |
-| NiZr |  | -48.137 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 61; `ORC-UMW5SKLJZP` |  |
+| NiZr |  | -48.384 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 60; `ORC-H7AA4OGAT3.17add8` |  |
+| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -48.369 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020 | Table 6, p. 7, row 62; `ORC-I45M3R3FH7.1071cc` |  |
+| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -48.243 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Watson 1981_ [doi](https://doi.org/10.1016/0364-5916%2881%2990015-8) | Table 6, p. 7, row 56; `ORC-QSMAK57FUU.c36623` |  |
+| NiZr |  | -48.137 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 61; `ORC-UMW5SKLJZP.65c538` |  |
 | NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -46.7 kJ/mol-atom ± 2.5 | 298.15 | experimental | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020; _cites Zaitsev 2002_ [doi](https://doi.org/10.1039/b201036b) | Table 6, p. 7, row 55; `ORC-XPCTUCJD7M` |  |
-| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -46.23 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020 | Table 6, p. 7, row 63; `ORC-LE7JOZUOLJ` |  |
-| NiZr |  | -43.997 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 59; `ORC-ACFGMPKJBB` |  |
-| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -37.288 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 68; `ORC-6SAV7FNKSG` |  |
+| NiZr | [NiZr](https://data.orchid-project.org/compounds/NiZr.html) | -46.23 kJ/mol-atom |  | model | -43.971 (mp-aaaaaavk) | -43.978 (oqmd-17864) | [1] Jana 2020 | Table 6, p. 7, row 63; `ORC-LE7JOZUOLJ.4fdfb9` |  |
+| NiZr |  | -43.997 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 59; `ORC-ACFGMPKJBB.39bf48` |  |
+| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -37.288 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 6, p. 7, row 68; `ORC-6SAV7FNKSG.4cfba3` |  |
 | NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -37.24 kJ/mol-atom ± 6.11 | 298.15 | experimental | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Henaff 1984_ [doi](https://doi.org/10.1063/1.333963) | Table 6, p. 7, row 65; `ORC-T5HGFKTXNE` |  |
-| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -35 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 67; `ORC-NJ4YWFRO75` |  |
-| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -34.034 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020 | Table 6, p. 7, row 72; `ORC-T3CZFXMRMM` |  |
-| NiZr2 |  | -33.917 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 71; `ORC-NC755NLLRE` |  |
-| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -31.852 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020 | Table 6, p. 7, row 73; `ORC-JZ7L3HAQVX` |  |
-| NiZr2 |  | -31.84 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 70; `ORC-NWCFMGE54O` |  |
-| NiZr2 |  | -31.358 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 69; `ORC-B4KWZSDQXV` |  |
+| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -35 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 6, p. 7, row 67; `ORC-NJ4YWFRO75.84240c` |  |
+| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -34.034 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020 | Table 6, p. 7, row 72; `ORC-T3CZFXMRMM.8018dc` |  |
+| NiZr2 |  | -33.917 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Du 2014_ [doi](https://doi.org/10.1016/j.intermet.2014.05.021) | Table 6, p. 7, row 71; `ORC-NC755NLLRE.7daece` |  |
+| NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -31.852 kJ/mol-atom |  | model | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020 | Table 6, p. 7, row 73; `ORC-JZ7L3HAQVX.4e42ec` |  |
+| NiZr2 |  | -31.84 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Hennig 2005_ [doi](https://doi.org/10.1103/physrevb.71.144103) | Table 6, p. 7, row 70; `ORC-NWCFMGE54O.5491bd` |  |
+| NiZr2 |  | -31.358 kJ/mol-atom |  | DFT |  |  | [1] Jana 2020; _cites Kirklin_ | Table 6, p. 7, row 69; `ORC-B4KWZSDQXV.8bf7d8` |  |
 | NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -31.2 kJ/mol-atom ± 0.9 | 298.15 | experimental | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 6, p. 7, row 66; `ORC-PG6CDZMBRO` |  |
 | NiZr2 | [NiZr2](https://data.orchid-project.org/compounds/NiZr2.html) | -30.7 kJ/mol-atom ± 2 | 298.15 | experimental | -31.171 (mp-aaaaaamq) | -31.327 (oqmd-103369) | [1] Jana 2020; _cites Zaitsev 2002_ [doi](https://doi.org/10.1039/b201036b) | Table 6, p. 7, row 64; `ORC-2E4AGFCJE5` |  |
 
@@ -445,7 +445,7 @@ Table: Phase transition, Ni–Zr system
 | Phase transition | 1492.15 K | 1492.15 | congruent melting: L -> ZrNi; _L: Zr 0.5; ZrNi: Zr 0.5_ | model | [3] Cacciamani 2011 | Table 8, p. 9, row 2; `ORC-WP5BAHZM4F` |  |
 | Phase transition | 1658.15 K | 1658.15 | congruent melting: L -> Zr2Ni7; _L: Zr 0.222; Zr2Ni7: Zr 0.222_ | model | [3] Cacciamani 2011 | Table 8, p. 9, row 1; `ORC-UMA7DFJEBR` |  |
 
-### Crystal structure (185)
+### Crystal structure (176)
 
 Table: Crystal structure, Ni–Zr system
 
@@ -627,15 +627,6 @@ Table: Crystal structure, Ni–Zr system
 | site fractional coordinates |  |  | Ni7Zr2; _alloy: Zr 0.222222_ | model | [1] Jana 2020 | Table 2, p. 2, row 8; `ORC-Q4N3AVPWBQ.e13a6a` |  |
 | site fractional coordinates |  |  | NiZr2; _alloy: Zr 0.666667_ | model | [1] Jana 2020 | Table 2, p. 2, row 33; `ORC-A2JRANT3ZP.0d2e0c` |  |
 | site fractional coordinates |  |  | NiZr2; _alloy: Zr 0.666667_ | model | [1] Jana 2020 | Table 2, p. 2, row 33; `ORC-A2JRANT3ZP.f5a3b0` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.011ea0` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.5aaf92` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.5b6da3` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.6f7a5d` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.7d7ddc` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.b5b86b` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.ce4513` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.e6d278` |  |
-| site fractional coordinates |  |  | UNKNOWN | model | [1] Jana 2020 | Table 2, p. 3, row 5; `ORC-SQJFQUKSMO.ecd8dd` |  |
 
 ## Sources
 
@@ -647,10 +638,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -660,42 +651,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

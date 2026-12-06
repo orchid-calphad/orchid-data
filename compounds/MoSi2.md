@@ -20,24 +20,24 @@ Table: Enthalpy of formation of MoSi2 reported in the literature (24)
 | -43.9 kJ/mol-atom ± 3 | MoSi2 | 298.15 | experimental |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Chart 1973_ | Table 2, p. 6, row 21; `ORC-M3O5C3JLLJ.21b7b6` |  |
 | -43.9 kJ/mol-atom ± 3 | MoSi2 | 298.15 | experimental | Exp | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Chart 1974_ [doi](https://doi.org/10.1179/msc.1974.8.1.344) | Table 2, p. 6, row 2; `ORC-VRBIJS44FV.85b551` |  |
 | -43.76 kJ/mol-atom ± 2.09 | MoSi2 | 298.15 | experimental |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 6, row 19; `ORC-GDBNGL4GFO.2310c6` |  |
-| -39.609 kJ/mol-atom | MoSi2 | 298.15 | experimental |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 22; `ORC-WOU62CZIF5.598a21` |  |
-| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 26; `ORC-72UPOQ75NO.768c43` |  |
-| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model | Assessed | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.f633e5` |  |
-| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 24; `ORC-LF6NYJ2HQH.d07a64` |  |
-| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.064b0c` |  |
+| -39.609 kJ/mol-atom | MoSi2 | 298.15 | experimental |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Barin 1989_ | Table 2, p. 6, row 22; `ORC-WOU62CZIF5.ddc97b` |  |
+| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Bai 1999_ | Table 2, p. 6, row 26; `ORC-72UPOQ75NO.79e93e` |  |
+| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model | Assessed | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 6; `ORC-KPVD2C4CKW.81a1d4` |  |
+| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Vahlas 1989_ [doi](https://doi.org/10.1016/0364-5916%2889%2990007-2) | Table 2, p. 6, row 24; `ORC-LF6NYJ2HQH.d3993b` |  |
+| -46.5157 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Bai 1999_ | Table 2, p. 6, row 8; `ORC-VGX23NVNQZ.8ac359` |  |
 | -45.7 kJ/mol-atom ± 1.5 | MoSi2 | 298.15 | model | Assessment | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [1] Czerny 2024; _cites Costa 1994_ | Table 8, p. 10, row 27; `ORC-WYIEBEJVXR.d4f4a2` |  |
-| -45.6667 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.069155` |  |
-| -45.6667 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 25; `ORC-TZSK5OX2MB.36ea16` |  |
-| -45.156 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000 | Table 2, p. 6, row 27; `ORC-M3CUEYDRTC.1e7d54` |  |
-| -45.156 kJ/mol-atom | MoSi2 | 298.15 | model | CALPHAD | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.c51cef` |  |
+| -45.6667 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Costa 1994_ | Table 2, p. 6, row 7; `ORC-GFO44IP4CM.c31f8d` |  |
+| -45.6667 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Costa 1994_ | Table 2, p. 6, row 25; `ORC-TZSK5OX2MB.050b09` |  |
+| -45.156 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000 | Table 2, p. 6, row 27; `ORC-M3CUEYDRTC.3fa0a1` |  |
+| -45.156 kJ/mol-atom | MoSi2 | 298.15 | model | CALPHAD | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Liu 2000_ [doi](https://doi.org/10.1016/s0966-9795%2800%2900068-6) | Table 2, p. 6, row 9; `ORC-OSSPFCUL4M.f28122` |  |
 | -43.9 kJ/mol-atom ± 3 | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Chart 1973_ | Table 2, p. 6, row 3; `ORC-D6DSJ4DWSR.a2b5c7` |  |
-| -43.816 kJ/mol-atom | MoSi2 | 298.15 | model | CALPHAD | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.38ad8e` |  |
-| -43.8 kJ/mol-atom | MoSi2 | 298.15 | model | Assessment | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [1] Czerny 2024; _cites Geng 2010_ | Table 8, p. 10, row 14; `ORC-NOI3Q52DJW.656260` |  |
+| -43.816 kJ/mol-atom | MoSi2 | 298.15 | model | CALPHAD | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010 | Table 2, p. 6, row 10; `ORC-C3QZAHPECJ.1c4fb4` |  |
+| -43.8 kJ/mol-atom | MoSi2 | 298.15 | model | Assessment | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [1] Czerny 2024; _cites Geng 2010_ | Table 8, p. 10, row 14; `ORC-NOI3Q52DJW.e93549` |  |
 | -43.76 kJ/mol-atom ± 2.09 | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Hultgren 1973_ | Table 2, p. 6, row 1; `ORC-FVEUPZLTEK.897053` |  |
-| -43.7 kJ/mol-atom | MoSi2 | 298.15 | model | Assessment | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [1] Czerny 2024 | Table 8, p. 10, row 3; `ORC-QWWIQ6RGII` |  |
-| -42.53 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 23; `ORC-7QWT3BDRW4.5632f2` |  |
-| -42.53 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.e1f626` |  |
-| -39.609 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.4c6e25` |  |
+| -43.7 kJ/mol-atom | MoSi2 | 298.15 | model | Assessment | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [1] Czerny 2024 | Table 8, p. 10, row 3; `ORC-QWWIQ6RGII.d204b0` |  |
+| -42.53 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [2] Liu 2000; _cites Kaufman 1997_ | Table 2, p. 6, row 23; `ORC-7QWT3BDRW4.5f35ef` |  |
+| -42.53 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Kaufman 1997_ | Table 2, p. 6, row 5; `ORC-WHSRVVJRMD.b1926e` |  |
+| -39.609 kJ/mol-atom | MoSi2 | 298.15 | model |  | [Mo–Si](https://data.orchid-project.org/systems/MO-SI.html) | [3] Geng 2010; _cites Barin 1989_ | Table 2, p. 6, row 4; `ORC-QA72M4QXDT.a92237` |  |
 
 ### Uncertainty budget
 
@@ -93,9 +93,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -105,33 +105,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

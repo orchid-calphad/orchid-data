@@ -148,37 +148,37 @@ Table: Enthalpies of formation, Sn–Yb system (31)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Yb2Sn | [SnYb2](https://data.orchid-project.org/compounds/SnYb2.html) | -63.305 kJ/mol-atom |  | model |  | -67.458 (oqmd-18137) | [1] Kali-Ali 2017 | Table 2, p. 4, row 12; `ORC-S7RE5UKPXU.195a62` |  |
-| Yb2Sn |  | -63.299 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 10; `ORC-BTDNBB6AGY.d1e116` |  |
-| Yb2Sn | [SnYb2](https://data.orchid-project.org/compounds/SnYb2.html) | -62.898 kJ/mol-atom |  | model |  | -67.458 (oqmd-18137) | [1] Kali-Ali 2017 | Table 2, p. 4, row 11; `ORC-LKMHCO7JU4.58199d` |  |
-| Yb2Sn | [SnYb2](https://data.orchid-project.org/compounds/SnYb2.html) | -57.56 kJ/mol-atom |  | model |  | -67.458 (oqmd-18137) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 13; `ORC-KQ7DQSJNQK.28ef63` |  |
-| Yb3Sn5 |  | -53.926 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 32; `ORC-F74KCHOMXU.fb2fb3` |  |
-| Yb3Sn5 | [Sn5Yb3](https://data.orchid-project.org/compounds/Sn5Yb3.html) | -53.82 kJ/mol-atom |  | model |  | -59.991 (oqmd-2038002) | [1] Kali-Ali 2017 | Table 2, p. 4, row 33; `ORC-QUJ6D4UT55.bdbfe5` |  |
+| Yb2Sn | [SnYb2](https://data.orchid-project.org/compounds/SnYb2.html) | -63.305 kJ/mol-atom |  | model |  | -67.458 (oqmd-18137) | [1] Kali-Ali 2017 | Table 2, p. 4, row 12; `ORC-S7RE5UKPXU.65993a` |  |
+| Yb2Sn |  | -63.299 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 10; `ORC-BTDNBB6AGY.8c5796` |  |
+| Yb2Sn | [SnYb2](https://data.orchid-project.org/compounds/SnYb2.html) | -62.898 kJ/mol-atom |  | model |  | -67.458 (oqmd-18137) | [1] Kali-Ali 2017 | Table 2, p. 4, row 11; `ORC-LKMHCO7JU4.f155f3` |  |
+| Yb2Sn | [SnYb2](https://data.orchid-project.org/compounds/SnYb2.html) | -57.56 kJ/mol-atom |  | model |  | -67.458 (oqmd-18137) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 13; `ORC-KQ7DQSJNQK.6dd429` |  |
+| Yb3Sn5 |  | -53.926 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 32; `ORC-F74KCHOMXU.e8531e` |  |
+| Yb3Sn5 | [Sn5Yb3](https://data.orchid-project.org/compounds/Sn5Yb3.html) | -53.82 kJ/mol-atom |  | model |  | -59.991 (oqmd-2038002) | [1] Kali-Ali 2017 | Table 2, p. 4, row 33; `ORC-QUJ6D4UT55.1e7799` |  |
 | Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -65.5 kJ/mol-atom ± 7.3 |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017; _cites Witusiewicz 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902659-x) | Table 2, p. 4, row 28; `ORC-FVYX3IE4J4.764fdf` |  |
-| Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -63.721 kJ/mol-atom |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017 | Table 2, p. 4, row 25; `ORC-IUGZOBAMZF.be7f02` |  |
-| Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -61.621 kJ/mol-atom |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017 | Table 2, p. 4, row 24; `ORC-3QTEATZL6P.3ad99e` |  |
-| Yb5Sn4 |  | -61.147 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 23; `ORC-3GJKXKSQM7.bf33ee` |  |
+| Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -63.721 kJ/mol-atom |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017 | Table 2, p. 4, row 25; `ORC-IUGZOBAMZF.b478e3` |  |
+| Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -61.621 kJ/mol-atom |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017 | Table 2, p. 4, row 24; `ORC-3QTEATZL6P.e003b8` |  |
+| Yb5Sn4 |  | -61.147 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 23; `ORC-3GJKXKSQM7.c086dd` |  |
 | Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -58.9 kJ/mol-atom ± 5.2 |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017; _cites Witusiewicz 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902659-x) | Table 2, p. 4, row 27; `ORC-PFJ74VWGWU.e0f3da` |  |
-| Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -56.787 kJ/mol-atom |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 26; `ORC-GXIBK47EFP.828e2c` |  |
-| YbSn |  | -64.074 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 29; `ORC-Q5SJPEFWYC.2f96e3` |  |
-| YbSn | [SnYb](https://data.orchid-project.org/compounds/SnYb.html) | -63.99 kJ/mol-atom |  | model |  | -69.504 (oqmd-31091) | [1] Kali-Ali 2017 | Table 2, p. 4, row 30; `ORC-VGHUFYDARW.af8408` |  |
-| YbSn | [SnYb](https://data.orchid-project.org/compounds/SnYb.html) | -55.077 kJ/mol-atom |  | model |  | -69.504 (oqmd-31091) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 31; `ORC-RUXWYBM5XY.31fe48` |  |
-| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -48.002 kJ/mol-atom | 298.15 | experimental |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0040-6031%2873%2980026-7) | Table 2, p. 4, row 38; `ORC-SURFEZ42PB.389f41` |  |
-| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -44.066 kJ/mol-atom | 294 | experimental |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Colinet 1970_ | Table 2, p. 4, row 37; `ORC-UP6356ZS7Y.7756c4` |  |
-| YbSn3 |  | -42.219 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 34; `ORC-MDIBD6QLYB.bd0745` |  |
-| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -42.2 kJ/mol-atom |  | model |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017 | Table 2, p. 4, row 35; `ORC-HKLBIWUU7V.006598` |  |
-| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -41.797 kJ/mol-atom |  | model |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 36; `ORC-WYNWI4FXXY.1cbf9a` |  |
+| Yb5Sn4 | [Sn4Yb5](https://data.orchid-project.org/compounds/Sn4Yb5.html) | -56.787 kJ/mol-atom |  | model |  | -65.829 (oqmd-2053255) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 26; `ORC-GXIBK47EFP.cc4f86` |  |
+| YbSn |  | -64.074 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 29; `ORC-Q5SJPEFWYC.1045fe` |  |
+| YbSn | [SnYb](https://data.orchid-project.org/compounds/SnYb.html) | -63.99 kJ/mol-atom |  | model |  | -69.504 (oqmd-31091) | [1] Kali-Ali 2017 | Table 2, p. 4, row 30; `ORC-VGHUFYDARW.deed42` |  |
+| YbSn | [SnYb](https://data.orchid-project.org/compounds/SnYb.html) | -55.077 kJ/mol-atom |  | model |  | -69.504 (oqmd-31091) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 31; `ORC-RUXWYBM5XY.9bb9ab` |  |
+| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -48.002 kJ/mol-atom | 298.15 | experimental |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Palenzona 1973_ [doi](https://doi.org/10.1016/0040-6031%2873%2980026-7) | Table 2, p. 4, row 38; `ORC-SURFEZ42PB.abcf84` |  |
+| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -44.066 kJ/mol-atom | 294 | experimental |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Colinet 1970_ | Table 2, p. 4, row 37; `ORC-UP6356ZS7Y.0a9094` |  |
+| YbSn3 |  | -42.219 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 34; `ORC-MDIBD6QLYB.7007fc` |  |
+| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -42.2 kJ/mol-atom |  | model |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017 | Table 2, p. 4, row 35; `ORC-HKLBIWUU7V.f7d224` |  |
+| YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -41.797 kJ/mol-atom |  | model |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 36; `ORC-WYNWI4FXXY.6a55bb` |  |
 | YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -41.6 kJ/mol-atom ± 8.5 |  | model |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Witusiewicz 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902659-x) | Table 2, p. 4, row 40; `ORC-N24ZZYIOJJ.fb00bc` |  |
 | YbSn3 | [Sn3Yb](https://data.orchid-project.org/compounds/Sn3Yb.html) | -37 kJ/mol-atom ± 3.8 |  | model |  | -49.687 (oqmd-18138) | [1] Kali-Ali 2017; _cites Witusiewicz 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902659-x) | Table 2, p. 4, row 39; `ORC-EOQDO2SCOZ.5de490` |  |
-| αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -63.59 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017 | Table 2, p. 4, row 16; `ORC-SEZOSXNOLS.c96bd0` |  |
-| αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -62.39 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017 | Table 2, p. 4, row 15; `ORC-FVFS2RVWAG.08c89b` |  |
+| αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -63.59 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017 | Table 2, p. 4, row 16; `ORC-SEZOSXNOLS.07e640` |  |
+| αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -62.39 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017 | Table 2, p. 4, row 15; `ORC-FVFS2RVWAG.98fc26` |  |
 | αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -60.3 kJ/mol-atom ± 5.9 |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017; _cites Witusiewicz 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902659-x) | Table 2, p. 4, row 19; `ORC-GQI757EHY5.0715da` |  |
-| αYb5Sn3 |  | -58.549 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 14; `ORC-UBJA4SLO7O.0cbfc6` |  |
-| αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -58.4 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 17; `ORC-4R2IKF4N4T.734578` |  |
+| αYb5Sn3 |  | -58.549 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 14; `ORC-UBJA4SLO7O.20b937` |  |
+| αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -58.4 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 17; `ORC-4R2IKF4N4T.240eff` |  |
 | αYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -53.3 kJ/mol-atom ± 4.4 |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017; _cites Witusiewicz 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902659-x) | Table 2, p. 4, row 18; `ORC-YULZMCRPNL.f1acc1` |  |
-| βYb5Sn3 |  | -62.285 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 20; `ORC-5JBEDNDHOR.78b9f6` |  |
-| βYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -58.697 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017 | Table 2, p. 4, row 21; `ORC-6EDJSEOCOE.a81e4a` |  |
-| βYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -57.602 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 22; `ORC-4OZLIRRYDY.b54b5f` |  |
+| βYb5Sn3 |  | -62.285 kJ/mol-atom | 0 | DFT |  |  | [1] Kali-Ali 2017 | Table 2, p. 4, row 20; `ORC-5JBEDNDHOR.5ec7fa` |  |
+| βYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -58.697 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017 | Table 2, p. 4, row 21; `ORC-6EDJSEOCOE.e0e1c9` |  |
+| βYb5Sn3 | [Sn3Yb5](https://data.orchid-project.org/compounds/Sn3Yb5.html) | -57.602 kJ/mol-atom |  | model |  | -66.217 (oqmd-2028783) | [1] Kali-Ali 2017; _cites Idbenali 2011_ [doi](https://doi.org/10.1007/s10973-010-1082-4) | Table 2, p. 4, row 22; `ORC-4OZLIRRYDY.2abdd7` |  |
 
 ## Other properties
 
@@ -253,10 +253,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -266,42 +266,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

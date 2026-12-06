@@ -250,94 +250,94 @@ Table: Enthalpies of formation, Ni–Ti system (88)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ni3Ti |  | -48.73 per mol-atom |  | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 11; `ORC-PXQSABPIMU` |  |
-| Ni3Ti |  | -47.6 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 10; `ORC-HJ3XLPEXJD` |  |
-| Ni3Ti |  | -47.1 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 9; `ORC-D7DNHPNF6K` |  |
+| Ni3Ti |  | -48.73 per mol-atom |  | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 11; `ORC-PXQSABPIMU.790d2c` |  |
+| Ni3Ti |  | -47.6 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 10; `ORC-HJ3XLPEXJD.88b55e` |  |
+| Ni3Ti |  | -47.1 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 9; `ORC-D7DNHPNF6K.44afb1` |  |
 | Ni3Ti |  | -42.9 per mol-atom ± 1000 | 1513.15 | experimental |  |  | [1] Santhy 2015; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 9, p. 6, row 3; `ORC-AZYJ2LADOX` |  |
 | Ni3Ti |  | -42.2 per mol-atom ± 1200 | 1477.15 | experimental |  |  | [1] Santhy 2015; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 9, p. 6, row 5; `ORC-RASMQUZLPB` |  |
-| Ni3Ti |  | -40.067 per mol-atom | 1513.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 4; `ORC-FQJFJOB5HP` |  |
-| Ni3Ti |  | -39.92 per mol-atom | 1477.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 6; `ORC-D75WRGPTRY` |  |
+| Ni3Ti |  | -40.067 per mol-atom | 1513.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 4; `ORC-FQJFJOB5HP.f07271` |  |
+| Ni3Ti |  | -39.92 per mol-atom | 1477.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 6; `ORC-D75WRGPTRY.231fc7` |  |
 | Ni3Ti |  | -34.852 per mol-atom ± 2000 | 298.15 | experimental |  |  | [1] Santhy 2015; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 9, p. 6, row 1; `ORC-C7DOZ3P3EZ` |  |
-| Ni3Ti |  | -33.369 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 2; `ORC-6GH34YTD7A` |  |
-| Ni3Ti |  | -32.5 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 12; `ORC-FFOAFW4XLR` |  |
-| Ni3Ti(D024) |  | -45.99 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 11; `ORC-SCR5BXKZPF.531ef5` |  |
+| Ni3Ti |  | -33.369 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 2; `ORC-6GH34YTD7A.bc59d9` |  |
+| Ni3Ti |  | -32.5 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 12; `ORC-FFOAFW4XLR.3ab28d` |  |
+| Ni3Ti(D024) |  | -45.99 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 11; `ORC-SCR5BXKZPF.caaa67` |  |
 | Ni3Ti(D024) | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -42.2 kJ/mol-atom ± 1.2 | 298.15 | experimental | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [3] Tokunaga 2004; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 2, p. 3, row 12; `ORC-3VGEQTV6FF` |  |
-| Ni3Ti(D03) |  | -46.8 kJ/mol-atom |  | DFT |  |  | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 13; `ORC-4XGNW6UYVR` |  |
-| Ni3Ti(D03) | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -44.4 kJ/mol-atom |  | model | -46.582 (mp-aaaaaccf) | -31.322 (oqmd-308086) | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 12; `ORC-P7NG6K4JV3` |  |
-| Ni3Ti(D03) | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -30.68 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -31.322 (oqmd-308086) | [4] Hu 2014 | Table 1, p. 5, row 15; `ORC-B56Y6OEZBZ` |  |
-| Ni3Ti(D03) |  | -29.5 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 14; `ORC-7G3N7SITPN` |  |
-| Ni3Ti(L12) |  | -45.1 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 6; `ORC-S5IWBLQOKP.31dedb` |  |
-| NiTi |  | -45.8 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 28; `ORC-DOG4QYG2QE` |  |
-| NiTi |  | -38.347 per mol-atom | 1477.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 22; `ORC-TR4ISUM33S` |  |
-| NiTi |  | -38.286 per mol-atom | 1460.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 16; `ORC-5PKCCWZZCU` |  |
-| NiTi |  | -38.1 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 25; `ORC-5K2VMN54GI` |  |
-| NiTi |  | -37.212 per mol-atom | 1173.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 20; `ORC-3CUO6Q7KIJ` |  |
-| NiTi |  | -36.1 per mol-atom |  | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 27; `ORC-YUYMZPONBL` |  |
-| NiTi |  | -36 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 26; `ORC-VRXRBLVP3F` |  |
+| Ni3Ti(D03) |  | -46.8 kJ/mol-atom |  | DFT |  |  | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 13; `ORC-4XGNW6UYVR.7c4b0c` |  |
+| Ni3Ti(D03) | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -44.4 kJ/mol-atom |  | model | -46.582 (mp-aaaaaccf) | -31.322 (oqmd-308086) | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 12; `ORC-P7NG6K4JV3.7b26bd` |  |
+| Ni3Ti(D03) | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -30.68 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -31.322 (oqmd-308086) | [4] Hu 2014 | Table 1, p. 5, row 15; `ORC-B56Y6OEZBZ.4f580f` |  |
+| Ni3Ti(D03) |  | -29.5 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 14; `ORC-7G3N7SITPN.9ac142` |  |
+| Ni3Ti(L12) |  | -45.1 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 6; `ORC-S5IWBLQOKP.913fa8` |  |
+| NiTi |  | -45.8 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 28; `ORC-DOG4QYG2QE.65e0f5` |  |
+| NiTi |  | -38.347 per mol-atom | 1477.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 22; `ORC-TR4ISUM33S.e695dd` |  |
+| NiTi |  | -38.286 per mol-atom | 1460.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 16; `ORC-5PKCCWZZCU.4dfcab` |  |
+| NiTi |  | -38.1 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 25; `ORC-5K2VMN54GI.c72ea3` |  |
+| NiTi |  | -37.212 per mol-atom | 1173.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 20; `ORC-3CUO6Q7KIJ.f8c14c` |  |
+| NiTi |  | -36.1 per mol-atom |  | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 27; `ORC-YUYMZPONBL.f5302c` |  |
+| NiTi |  | -36 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 26; `ORC-VRXRBLVP3F.9a4267` |  |
 | NiTi |  | -34.2 per mol-atom ± 2000 | 999.15 | experimental |  |  | [1] Santhy 2015; _cites Gomozov 1986_ | Table 9, p. 6, row 17; `ORC-A2VKLEYF66` |  |
-| NiTi |  | -34.16 per mol-atom | 999.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 18; `ORC-KMD5SSYUTK` |  |
+| NiTi |  | -34.16 per mol-atom | 999.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 18; `ORC-KMD5SSYUTK.a82350` |  |
 | NiTi |  | -34 per mol-atom ± 2000 | 1460.15 | experimental |  |  | [1] Santhy 2015; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 9, p. 6, row 15; `ORC-42EA2HRQQS` |  |
 | NiTi |  | -33.911 per mol-atom ± 2000 | 298.15 | experimental |  |  | [1] Santhy 2015; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 9, p. 6, row 13; `ORC-2S5WH36XGG` |  |
 | NiTi |  | -33.1 per mol-atom ± 1100 | 1477.15 | experimental |  |  | [1] Santhy 2015; _cites ref. 1998Guo_ | Table 9, p. 6, row 21; `ORC-OK2TYX3B7R` |  |
-| NiTi |  | -32.51 per mol-atom | 1173.15 | experimental |  |  | [1] Santhy 2015; _cites Yi 1989_ [doi](https://doi.org/10.1007/bf02385723) | Table 9, p. 6, row 19; `ORC-6MAYECTT2N` |  |
-| NiTi |  | -31.159 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 14; `ORC-5THPFCF46R` |  |
-| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -46 kJ/mol-atom |  | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 1; `ORC-GJLJE4AMAL` |  |
-| NiTi(B2) |  | -40.9 kJ/mol-atom |  | DFT |  |  | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 2; `ORC-ZBVIXAGZK4` |  |
-| NiTi(B2) |  | -34.59 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 2; `ORC-CEJYONOTZK.28f7a6` |  |
-| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34.15 kJ/mol-atom | 999 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Gomozov 1986_ | Table 1, p. 5, row 5; `ORC-BEB5Y4LZT2` |  |
-| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34 kJ/mol-atom | 1460 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 1, p. 5, row 3; `ORC-2YDOIF7YWA` |  |
-| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.9 kJ/mol-atom | 298.15 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 1, p. 5, row 4; `ORC-HYPU3NBXDV` |  |
-| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.85 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014 | Table 1, p. 5, row 7; `ORC-AMXW2U6OBS` |  |
-| NiTi(B2) |  | -33.24 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 6; `ORC-GUI4FRBXZC` |  |
+| NiTi |  | -32.51 per mol-atom | 1173.15 | experimental |  |  | [1] Santhy 2015; _cites Yi 1989_ [doi](https://doi.org/10.1007/bf02385723) | Table 9, p. 6, row 19; `ORC-6MAYECTT2N.1dc068` |  |
+| NiTi |  | -31.159 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 14; `ORC-5THPFCF46R.fa9d59` |  |
+| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -46 kJ/mol-atom |  | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 1; `ORC-GJLJE4AMAL.8ad638` |  |
+| NiTi(B2) |  | -40.9 kJ/mol-atom |  | DFT |  |  | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 2; `ORC-ZBVIXAGZK4.97a402` |  |
+| NiTi(B2) |  | -34.59 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 2; `ORC-CEJYONOTZK.deaeff` |  |
+| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34.15 kJ/mol-atom | 999 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Gomozov 1986_ | Table 1, p. 5, row 5; `ORC-BEB5Y4LZT2.f0c54a` |  |
+| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34 kJ/mol-atom | 1460 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 1, p. 5, row 3; `ORC-2YDOIF7YWA.bffebb` |  |
+| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.9 kJ/mol-atom | 298.15 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 1, p. 5, row 4; `ORC-HYPU3NBXDV.fd04c0` |  |
+| NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.85 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [4] Hu 2014 | Table 1, p. 5, row 7; `ORC-AMXW2U6OBS.2f9e3b` |  |
+| NiTi(B2) |  | -33.24 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 6; `ORC-GUI4FRBXZC.d04d3d` |  |
 | NiTi(B2) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.1 kJ/mol-atom ± 1.1 | 298.15 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [3] Tokunaga 2004; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 2, p. 3, row 3; `ORC-W2AEPF25IN` |  |
-| NiTi(B32) |  | -38.5 kJ/mol-atom |  | DFT |  |  | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 9; `ORC-VFTSMFU73D` |  |
-| NiTi(B32) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -36.5 kJ/mol-atom |  | model | -38.194 (mp-aaaaaboi) | -32.491 (oqmd-2082617) | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 8; `ORC-M76EK3XHFY` |  |
-| NiTi(B32) |  | -29.29 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 10; `ORC-QV67TMJDFO` |  |
-| NiTi(B32) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -9.8 kJ/mol-atom | 298.15 | model | -38.194 (mp-aaaaaboi) | -32.491 (oqmd-2082617) | [4] Hu 2014 | Table 1, p. 5, row 11; `ORC-TZDUPCUZ3I` |  |
-| NiTi2 |  | -35.3 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 36; `ORC-Z3DPWMWWJG` |  |
-| NiTi2 |  | -33.7 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 33; `ORC-PEWMDBISIK` |  |
-| NiTi2 |  | -30.393 per mol-atom | 1202.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 32; `ORC-XH5ZFBUOA5` |  |
+| NiTi(B32) |  | -38.5 kJ/mol-atom |  | DFT |  |  | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 9; `ORC-VFTSMFU73D.31a854` |  |
+| NiTi(B32) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -36.5 kJ/mol-atom |  | model | -38.194 (mp-aaaaaboi) | -32.491 (oqmd-2082617) | [4] Hu 2014; _cites Colinet 1993_ [doi](https://doi.org/10.1016/0921-4526%2893%2990026-3) | Table 1, p. 5, row 8; `ORC-M76EK3XHFY.1ab7ca` |  |
+| NiTi(B32) |  | -29.29 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 10; `ORC-QV67TMJDFO.028a9c` |  |
+| NiTi(B32) | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -9.8 kJ/mol-atom | 298.15 | model | -38.194 (mp-aaaaaboi) | -32.491 (oqmd-2082617) | [4] Hu 2014 | Table 1, p. 5, row 11; `ORC-TZDUPCUZ3I.0f33c4` |  |
+| NiTi2 |  | -35.3 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 36; `ORC-Z3DPWMWWJG.83c6fe` |  |
+| NiTi2 |  | -33.7 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 33; `ORC-PEWMDBISIK.0b6847` |  |
+| NiTi2 |  | -30.393 per mol-atom | 1202.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 32; `ORC-XH5ZFBUOA5.5fb4f5` |  |
 | NiTi2 |  | -29.3 per mol-atom ± 500 | 1202.15 | experimental |  |  | [1] Santhy 2015; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 9, p. 6, row 31; `ORC-DKBHZHHMO5` |  |
-| NiTi2 |  | -28.96 per mol-atom |  | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 35; `ORC-PGGDLMCOL3` |  |
-| NiTi2 |  | -28.2 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 34; `ORC-SJLLP6NH2U` |  |
+| NiTi2 |  | -28.96 per mol-atom |  | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 35; `ORC-PGGDLMCOL3.acc255` |  |
+| NiTi2 |  | -28.2 per mol-atom |  | model |  |  | [1] Santhy 2015; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 9, p. 6, row 34; `ORC-SJLLP6NH2U.57daea` |  |
 | NiTi2 |  | -26.896 per mol-atom ± 2000 | 298.15 | experimental |  |  | [1] Santhy 2015; _cites Kubaschewski 1956_ [doi](https://doi.org/10.1039/tf9565200214) | Table 9, p. 6, row 29; `ORC-M5NJPL46CN` |  |
-| NiTi2 |  | -25.849 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 30; `ORC-SI5WWVJHY2` |  |
-| NiTi3(D03) | [NiTi3](https://data.orchid-project.org/compounds/NiTi3.html) | -13.68 kJ/mol-atom | 298.15 | model | -7.619 (mp-aaacdvmv) | -10.781 (oqmd-311353) | [4] Hu 2014 | Table 1, p. 5, row 17; `ORC-WKLF5QN66S` |  |
-| NiTi3(D03) |  | -12.11 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 16; `ORC-ROPQKQG3WK` |  |
-| Ti2Ni |  | -33.7 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 19; `ORC-QVWDFAJQI3.3a6e31` |  |
-| Ti2Ni |  | -28.2 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 20; `ORC-N5KHCICVLX.50919e` |  |
-| Ti2Ni | [NiTi2](https://data.orchid-project.org/compounds/NiTi2.html) | -26.977 kJ/mol-atom | 298.15 | model | -26.758 (mp-aaaaacro) | -33.202 (oqmd-1372059) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 14; `ORC-VZ42TLKJHT.7cd9c0` |  |
-| Ti2Ni | [NiTi2](https://data.orchid-project.org/compounds/NiTi2.html) | -26.901 kJ/mol-atom | 298.15 | model | -26.758 (mp-aaaaacro) | -33.202 (oqmd-1372059) | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 15; `ORC-RUO2L3D6YH.958025` |  |
-| Ti2Ni | [NiTi2](https://data.orchid-project.org/compounds/NiTi2.html) | -26.8 kJ/mol-atom | 298.15 | experimental | -26.758 (mp-aaaaacro) | -33.202 (oqmd-1372059) | [5] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 16; `ORC-PEPGNW2DTY.86597c` |  |
-| Ti3Ni(D024) |  | -5.69 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 13; `ORC-U5LPOUSGI5.436bc2` |  |
-| Ti3Ni(L12) |  | -8.04 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 7; `ORC-GHVW4IOUCB.9f2031` |  |
-| TiNi B19' |  | -39.8 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 35; `ORC-VJDAY63XJC.ebd44e` |  |
-| TiNi B19' |  | -39.5 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 37; `ORC-XXBR7PY5JP.8baacf` |  |
-| TiNi B19' |  | -37.8 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 36; `ORC-A3RVHCV7SZ.b800ef` |  |
-| TiNi B19' | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -37.721 kJ/mol-atom | 298.15 | model | -38.194 (mp-aaaaaboi) | -40.284 (oqmd-107703) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.26cd87` |  |
-| TiNi-B2 |  | -38.1 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 26; `ORC-AEZ3NUS2GY.3029aa` |  |
-| TiNi-B2 |  | -38 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Sanati 1998_ [doi](https://doi.org/10.1103/physrevb.58.13590) | Table 6, p. 8, row 28; `ORC-PY7OAANHXS.129e17` |  |
-| TiNi-B2 |  | -36.665 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Lu 2007_ [doi](https://doi.org/10.1103/physrevb.75.094108) | Table 6, p. 8, row 31; `ORC-THKKQEXNTY.7b9738` |  |
-| TiNi-B2 |  | -36 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 27; `ORC-4FGZPPJ2XA.ccd139` |  |
-| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34.721 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.762d6d` |  |
-| TiNi-B2 |  | -34.1 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 29; `ORC-AKMVKBOLWE.4e78c3` |  |
-| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34.052 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.a9c57f` |  |
-| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.9 kJ/mol-atom | 298.15 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 24; `ORC-YEW6RRQCYU.9b4e30` |  |
-| TiNi-B2 |  | -33.77 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Huang 2002_ | Table 6, p. 8, row 32; `ORC-ALLTHFCF2Z.310a6d` |  |
-| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.339 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.426365` |  |
-| TiNi-B2 |  | -32.784 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 25; `ORC-4R2G2JJ6I6.0053d5` |  |
-| TiNi-B2 |  | -31.84 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Stott 2010_ [doi](https://doi.org/10.1021/jp103552s) | Table 6, p. 8, row 30; `ORC-FNCW2HM35O.ca4734` |  |
+| NiTi2 |  | -25.849 per mol-atom | 298.15 | model |  |  | [1] Santhy 2015 | Table 9, p. 6, row 30; `ORC-SI5WWVJHY2.afe15c` |  |
+| NiTi3(D03) | [NiTi3](https://data.orchid-project.org/compounds/NiTi3.html) | -13.68 kJ/mol-atom | 298.15 | model | -7.619 (mp-aaacdvmv) | -10.781 (oqmd-311353) | [4] Hu 2014 | Table 1, p. 5, row 17; `ORC-WKLF5QN66S.cddc32` |  |
+| NiTi3(D03) |  | -12.11 kJ/mol-atom | 0 | DFT |  |  | [4] Hu 2014 | Table 1, p. 5, row 16; `ORC-ROPQKQG3WK.f8b327` |  |
+| Ti2Ni |  | -33.7 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 19; `ORC-QVWDFAJQI3.4bb5fa` |  |
+| Ti2Ni |  | -28.2 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 20; `ORC-N5KHCICVLX.a3a12c` |  |
+| Ti2Ni | [NiTi2](https://data.orchid-project.org/compounds/NiTi2.html) | -26.977 kJ/mol-atom | 298.15 | model | -26.758 (mp-aaaaacro) | -33.202 (oqmd-1372059) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 14; `ORC-VZ42TLKJHT.e05666` |  |
+| Ti2Ni | [NiTi2](https://data.orchid-project.org/compounds/NiTi2.html) | -26.901 kJ/mol-atom | 298.15 | model | -26.758 (mp-aaaaacro) | -33.202 (oqmd-1372059) | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 15; `ORC-RUO2L3D6YH.99e724` |  |
+| Ti2Ni | [NiTi2](https://data.orchid-project.org/compounds/NiTi2.html) | -26.8 kJ/mol-atom | 298.15 | experimental | -26.758 (mp-aaaaacro) | -33.202 (oqmd-1372059) | [5] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 16; `ORC-PEPGNW2DTY.70936d` |  |
+| Ti3Ni(D024) |  | -5.69 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 13; `ORC-U5LPOUSGI5.e5c786` |  |
+| Ti3Ni(L12) |  | -8.04 kJ/mol-atom | 0 | DFT |  |  | [3] Tokunaga 2004 | Table 2, p. 3, row 7; `ORC-GHVW4IOUCB.d3f03a` |  |
+| TiNi B19' |  | -39.8 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 35; `ORC-VJDAY63XJC.5203ae` |  |
+| TiNi B19' |  | -39.5 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 37; `ORC-XXBR7PY5JP.7834c8` |  |
+| TiNi B19' |  | -37.8 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 36; `ORC-A3RVHCV7SZ.1b349d` |  |
+| TiNi B19' | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -37.721 kJ/mol-atom | 298.15 | model | -38.194 (mp-aaaaaboi) | -40.284 (oqmd-107703) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.5864d3` |  |
+| TiNi-B2 |  | -38.1 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 26; `ORC-AEZ3NUS2GY.44ce68` |  |
+| TiNi-B2 |  | -38 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Sanati 1998_ [doi](https://doi.org/10.1103/physrevb.58.13590) | Table 6, p. 8, row 28; `ORC-PY7OAANHXS.2875b8` |  |
+| TiNi-B2 |  | -36.665 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Lu 2007_ [doi](https://doi.org/10.1103/physrevb.75.094108) | Table 6, p. 8, row 31; `ORC-THKKQEXNTY.07ee95` |  |
+| TiNi-B2 |  | -36 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 27; `ORC-4FGZPPJ2XA.22e7e7` |  |
+| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34.721 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.cb924f` |  |
+| TiNi-B2 |  | -34.1 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 6, p. 8, row 29; `ORC-AKMVKBOLWE.8ba01c` |  |
+| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -34.052 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.f54a32` |  |
+| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.9 kJ/mol-atom | 298.15 | experimental | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 24; `ORC-YEW6RRQCYU.0f96c1` |  |
+| TiNi-B2 |  | -33.77 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Huang 2002_ | Table 6, p. 8, row 32; `ORC-ALLTHFCF2Z.f10656` |  |
+| TiNi-B2 | [NiTi](https://data.orchid-project.org/compounds/NiTi.html) | -33.339 kJ/mol-atom | 298.15 | model | -33.515 (mp-aaaaaavz) | -36.473 (oqmd-116608) | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.9b4d2f` |  |
+| TiNi-B2 |  | -32.784 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 25; `ORC-4R2G2JJ6I6.ed5264` |  |
+| TiNi-B2 |  | -31.84 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Stott 2010_ [doi](https://doi.org/10.1021/jp103552s) | Table 6, p. 8, row 30; `ORC-FNCW2HM35O.e43786` |  |
 | TiNi3 |  | -43800 per mol-atom ± 1600 | 298.15 | experimental |  |  | [5] Povoden-Karadeniz 2013; _cites Moser 2006_ | Table 6, p. 8, row 5; `ORC-CZXUNUNPIV.039ff2` |  |
-| TiNi3 |  | -34700 per mol-atom | 298.15 | experimental |  |  | [5] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 7; `ORC-EKEI6H6ON4.a168d0` |  |
-| TiNi3 |  | -47.6 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 12; `ORC-YSPAWP22OA.73965b` |  |
-| TiNi3 |  | -47.1 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 11; `ORC-JCYRE4PV3K.624621` |  |
-| TiNi3 |  | -46.313 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Stott 2010_ [doi](https://doi.org/10.1021/jp103552s) | Table 6, p. 8, row 13; `ORC-GW46WWUZT2.ff74b0` |  |
-| TiNi3 |  | -45.928 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 10; `ORC-L2OPU6DDBU.b904a0` |  |
+| TiNi3 |  | -34700 per mol-atom | 298.15 | experimental |  |  | [5] Povoden-Karadeniz 2013; _cites Kubaschewski 1958_ [doi](https://doi.org/10.1039/tf9585400814) | Table 6, p. 8, row 7; `ORC-EKEI6H6ON4.66f5c8` |  |
+| TiNi3 |  | -47.6 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 12; `ORC-YSPAWP22OA.6937ce` |  |
+| TiNi3 |  | -47.1 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 6, p. 8, row 11; `ORC-JCYRE4PV3K.234446` |  |
+| TiNi3 |  | -46.313 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013; _cites Stott 2010_ [doi](https://doi.org/10.1021/jp103552s) | Table 6, p. 8, row 13; `ORC-GW46WWUZT2.116b8d` |  |
+| TiNi3 |  | -45.928 kJ/mol-atom | 0 | DFT |  |  | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 10; `ORC-L2OPU6DDBU.79824a` |  |
 | TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -42.2 kJ/mol-atom ± 1200 | 298.15 | experimental | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 6, p. 8, row 6; `ORC-LAZG747PW7.cfff53` |  |
-| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -42.132 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 1; `ORC-GGV4NIYGUE.038c77` |  |
-| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -40.043 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 3; `ORC-TO7LV3HK7P.85d984` |  |
-| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -36.978 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 6, p. 8, row 4; `ORC-TFYC3BEAP3.5d67ab` |  |
-| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -36.871 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 2; `ORC-AWMN4E2VH3.e58de0` |  |
+| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -42.132 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 1; `ORC-GGV4NIYGUE.3819ff` |  |
+| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -40.043 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 3; `ORC-TO7LV3HK7P.9e0311` |  |
+| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -36.978 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 6, p. 8, row 4; `ORC-TFYC3BEAP3.ae4e66` |  |
+| TiNi3 | [Ni3Ti](https://data.orchid-project.org/compounds/Ni3Ti.html) | -36.871 kJ/mol-atom | 298.15 | model | -46.582 (mp-aaaaaccf) | -47.751 (oqmd-5776) | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 2; `ORC-AWMN4E2VH3.bed91b` |  |
 
 ## Other properties
 
@@ -396,15 +396,15 @@ Table: Formation, Ni–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf(TiNi3)_ | -14.9 J/mol K | 1653 | Sf(TiNi3) | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | p. 7; `ORC-UPEU77MNC6` | “Smith et al. \[62\] derived a ΔSf(TiNi3) 1⁄4 -14.9 J/mol K at 1653 K, close to the melting point.” |
-| Gibbs energy of formation; _printed: ΔGf_ | -43.6 per mol-atom | 1300.15 | Ni3Ti; _alloy: Ti 0.25_ | experimental | [1] Santhy 2015; _cites Levshin 1979_ | Table 9, p. 6, row 7; `ORC-3ICO7Z73UI` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -29.607 per mol-atom | 1300.15 | Ni3Ti; _alloy: Ti 0.25_ | model | [1] Santhy 2015 | Table 9, p. 6, row 8; `ORC-MYMJGMA2C3` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -31.943 per mol-atom | 1300.15 | NiTi; _alloy: Ti 0.5_ | model | [1] Santhy 2015 | Table 9, p. 6, row 24; `ORC-KP2CK3KXXC` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -31.6 per mol-atom | 1300.15 | NiTi; _alloy: Ti 0.5_ | experimental | [1] Santhy 2015; _cites Levshin 1979_ | Table 9, p. 6, row 23; `ORC-OVNEQTKGLU` |  |
-| end member formation energy; _printed: ΔEf_ | -36.1 kJ/mol-atom | 0 | (Ni)0.5(Ti)0.5(Va)3 / (Ti)0.5(Ni)0.5(Va)3; _alloy: Ni 0.5, Ti 0.5_ | DFT | [1] Santhy 2015 | Table 5, p. 4, row 12; `ORC-5U3HR2W7ID` |  |
-| end member formation energy; _printed: ΔEf_ | 58.14 kJ/mol-atom | 0 | (Ni)0.5(Va)0.5(Va)3 / (Va)0.5(Ti)0.5(Va)3 | DFT | [1] Santhy 2015 | Table 5, p. 4, row 13; `ORC-5EZOM72ZDW` |  |
-| end member formation energy; _printed: ΔEf_ | -48.73 kJ/mol-atom | 0 | (Ni)3(Ti)1; _alloy: Ni 0.75, Ti 0.25_ | DFT | [1] Santhy 2015 | Table 5, p. 4, row 8; `ORC-O2SV5STX32` |  |
-| end member formation energy; _printed: ΔEf_ | -8.72 kJ/mol-atom | 0 | (Ti)3(Ni)1; _alloy: Ni 0.25, Ti 0.75_ | DFT | [1] Santhy 2015 | Table 5, p. 4, row 9; `ORC-H7SQPVQY5Z` |  |
+| Entropy of formation; _printed: ΔSf(TiNi3)_ | -14.9 J/mol K | 1653 | Sf(TiNi3) | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | p. 7; `ORC-UPEU77MNC6.0b80e1` | “Smith et al. \[62\] derived a ΔSf(TiNi3) 1⁄4 -14.9 J/mol K at 1653 K, close to the melting point.” |
+| Gibbs energy of formation; _printed: ΔGf_ | -43.6 per mol-atom | 1300.15 | Ni3Ti; _alloy: Ti 0.25_ | experimental | [1] Santhy 2015; _cites Levshin 1979_ | Table 9, p. 6, row 7; `ORC-3ICO7Z73UI.690b03` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -29.607 per mol-atom | 1300.15 | Ni3Ti; _alloy: Ti 0.25_ | model | [1] Santhy 2015 | Table 9, p. 6, row 8; `ORC-MYMJGMA2C3.942f86` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -31.943 per mol-atom | 1300.15 | NiTi; _alloy: Ti 0.5_ | model | [1] Santhy 2015 | Table 9, p. 6, row 24; `ORC-KP2CK3KXXC.f94cdf` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -31.6 per mol-atom | 1300.15 | NiTi; _alloy: Ti 0.5_ | experimental | [1] Santhy 2015; _cites Levshin 1979_ | Table 9, p. 6, row 23; `ORC-OVNEQTKGLU.3ea0a8` |  |
+| end member formation energy; _printed: ΔEf_ | -36.1 kJ/mol-atom | 0 | (Ni)0.5(Ti)0.5(Va)3 / (Ti)0.5(Ni)0.5(Va)3; _alloy: Ni 0.5, Ti 0.5_ | DFT | [1] Santhy 2015 | Table 5, p. 4, row 12; `ORC-5U3HR2W7ID.f92fca` |  |
+| end member formation energy; _printed: ΔEf_ | 58.14 kJ/mol-atom | 0 | (Ni)0.5(Va)0.5(Va)3 / (Va)0.5(Ti)0.5(Va)3 | DFT | [1] Santhy 2015 | Table 5, p. 4, row 13; `ORC-5EZOM72ZDW.940aa6` |  |
+| end member formation energy; _printed: ΔEf_ | -48.73 kJ/mol-atom | 0 | (Ni)3(Ti)1; _alloy: Ni 0.75, Ti 0.25_ | DFT | [1] Santhy 2015 | Table 5, p. 4, row 8; `ORC-O2SV5STX32.43a4d8` |  |
+| end member formation energy; _printed: ΔEf_ | -8.72 kJ/mol-atom | 0 | (Ti)3(Ni)1; _alloy: Ni 0.25, Ti 0.75_ | DFT | [1] Santhy 2015 | Table 5, p. 4, row 9; `ORC-H7SQPVQY5Z.848398` |  |
 
 ### Heat capacity / entropy / enthalpy (43)
 
@@ -412,49 +412,49 @@ Table: Heat capacity / entropy / enthalpy, Ni–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Sm, 298.15 K_ | 28.63 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 15; `ORC-RUO2L3D6YH.da5c6d` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 29.22 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 14; `ORC-VZ42TLKJHT.a9228e` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 22.31 per mol-atom | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.000df8` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 30.82 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.51bf13` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 31.19 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.780a52` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 31.47 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.606818` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 27.01 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 2; `ORC-AWMN4E2VH3.01be67` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 27.44 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 1; `ORC-GGV4NIYGUE.aed7ad` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 27.01 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 6, p. 8, row 4; `ORC-TFYC3BEAP3.6502c7` |  |
-| Entropy; _printed: Sm, 298.15 K_ | 25.09 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 3; `ORC-TO7LV3HK7P.f5741f` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 24.6 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | Table 6, p. 8, row 18; `ORC-IS6SRA7BLW.330048` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 23.4 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | experimental | [5] Povoden-Karadeniz 2013; _cites Zabdyr_ | Table 6, p. 8, row 17; `ORC-N6WSGETJJC.45561d` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.09 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 15; `ORC-RUO2L3D6YH.8d36b2` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 24.71 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 14; `ORC-VZ42TLKJHT.ac7ff8` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.54 per mol-atom | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.fdfdf2` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 24.2 per mol-atom | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | Table 6, p. 8, row 34; `ORC-L455SW7B3D.1ba23f` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.52 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.49814b` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.52 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.4f1d35` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.58 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.e172ad` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.02 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 2; `ORC-AWMN4E2VH3.5ff15c` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 21.42 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 1; `ORC-GGV4NIYGUE.cdb9de` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 23.4 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | Table 6, p. 8, row 9; `ORC-OF5U35NQQT.992d72` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 21.79 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | experimental | [5] Povoden-Karadeniz 2013; _cites Onderka 2010_ | Table 6, p. 8, row 8; `ORC-RH4LYZGE3Y.f7a613` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.02 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 6, p. 8, row 4; `ORC-TFYC3BEAP3.8c5139` |  |
-| Heat capacity; _printed: Cp, 298.15 K_ | 25.02 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 3; `ORC-TO7LV3HK7P.c35daf` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -3275 unknown | 0 | R-Phase | DFT | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 4, p. 5, row 17; `ORC-NLDSG7REDW` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -5114 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Vishnu 2010_ [doi](https://doi.org/10.1016/j.actamat.2009.09.019) | Table 4, p. 5, row 11; `ORC-BXRZOACID3` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -2895 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 13; `ORC-CORKSZUGCN` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -3911 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 4, p. 5, row 15; `ORC-FOWZ3QT6TK` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | 6800 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 10; `ORC-HK3MBX7TRH` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | 3600 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 9; `ORC-K7FLGOJQU5` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -3859 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 12; `ORC-QEVBEY5ZW5` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -3281 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Ye 1997_ [doi](https://doi.org/10.1103/physrevb.56.3678) | Table 4, p. 5, row 14; `ORC-XBJUXYPVKD` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -1700 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 1; `ORC-O5UZI5EEU3` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -4052 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 5; `ORC-P4EHNFLWFH` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -4438 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Ye 1997_ [doi](https://doi.org/10.1103/physrevb.56.3678) | Table 4, p. 5, row 6; `ORC-U5SWCC3LKQ` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -5347 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 4, p. 5, row 7; `ORC-VMACHNROFF` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -7815 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Vishnu 2010_ [doi](https://doi.org/10.1016/j.actamat.2009.09.019) | Table 4, p. 5, row 3; `ORC-XHKQKVZL2D` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -4728 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 4; `ORC-Y2SZRYXG7K` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -1800 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 2; `ORC-YQG4JX73GF` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -928.6 unknown | 298.15 | R-Phase | model | [5] Povoden-Karadeniz 2013 | Table 4, p. 5, row 18; `ORC-CE3V6HS5V4` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -1564.3 unknown | 298.15 | TiNi B19; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 4, p. 5, row 16; `ORC-AWYRP3IPYZ` |  |
-| Transition enthalpy; _printed: enthalpy of formation_ | -3001 unknown | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 4, p. 5, row 8; `ORC-3H34JQAVS5` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 28.63 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 15; `ORC-RUO2L3D6YH.dbed3d` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 29.22 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 14; `ORC-VZ42TLKJHT.29edd4` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 22.31 per mol-atom | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.fb2733` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 30.82 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.59d0eb` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 31.19 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.e6fecd` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 31.47 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.2c42af` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 27.01 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 2; `ORC-AWMN4E2VH3.093647` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 27.44 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 1; `ORC-GGV4NIYGUE.bbff61` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 27.01 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 6, p. 8, row 4; `ORC-TFYC3BEAP3.1dba06` |  |
+| Entropy; _printed: Sm, 298.15 K_ | 25.09 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 3; `ORC-TO7LV3HK7P.7759c7` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 24.6 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | Table 6, p. 8, row 18; `ORC-IS6SRA7BLW.5cf9d7` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 23.4 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | experimental | [5] Povoden-Karadeniz 2013; _cites Zabdyr_ | Table 6, p. 8, row 17; `ORC-N6WSGETJJC.f0457f` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.09 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 15; `ORC-RUO2L3D6YH.d22966` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 24.71 per mol-atom | 298.15 | Ti2Ni; _alloy: Ti 0.666667_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 14; `ORC-VZ42TLKJHT.124feb` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.54 per mol-atom | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 33; `ORC-HHKNYOONKX.1fa615` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 24.2 per mol-atom | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | Table 6, p. 8, row 34; `ORC-L455SW7B3D.401079` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.52 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 21; `ORC-BFT55GLVVO.227bc1` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.52 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 22; `ORC-DAZ6OBEEXC.498508` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.58 per mol-atom | 298.15 | TiNi-B2; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 23; `ORC-VW75NPAQGL.84dd63` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.02 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Bellen 1996_ | Table 6, p. 8, row 2; `ORC-AWMN4E2VH3.0a74a8` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 21.42 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013 | Table 6, p. 8, row 1; `ORC-GGV4NIYGUE.bc98df` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 23.4 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | experimental | [5] Povoden-Karadeniz 2013; _cites Smith 1993_ [doi](https://doi.org/10.1007/bf02671969) | Table 6, p. 8, row 9; `ORC-OF5U35NQQT.a7acc6` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 21.79 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | experimental | [5] Povoden-Karadeniz 2013; _cites Onderka 2010_ | Table 6, p. 8, row 8; `ORC-RH4LYZGE3Y.3da9a1` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.02 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites De 2009_ [doi](https://doi.org/10.1016/j.calphad.2008.10.003) | Table 6, p. 8, row 4; `ORC-TFYC3BEAP3.f5d09b` |  |
+| Heat capacity; _printed: Cp, 298.15 K_ | 25.02 per mol-atom | 298.15 | TiNi3; _alloy: Ti 0.25_ | model | [5] Povoden-Karadeniz 2013; _cites Matsumoto 2005_ [doi](https://doi.org/10.2320/matertrans.46.2920) | Table 6, p. 8, row 3; `ORC-TO7LV3HK7P.67a3e7` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -3275 unknown | 0 | R-Phase | DFT | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 4, p. 5, row 17; `ORC-NLDSG7REDW.6f34dc` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -5114 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Vishnu 2010_ [doi](https://doi.org/10.1016/j.actamat.2009.09.019) | Table 4, p. 5, row 11; `ORC-BXRZOACID3.e4f85a` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -2895 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 13; `ORC-CORKSZUGCN.d50ab5` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -3911 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 4, p. 5, row 15; `ORC-FOWZ3QT6TK.f34662` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | 6800 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 10; `ORC-HK3MBX7TRH.183128` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | 3600 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 9; `ORC-K7FLGOJQU5.8fe530` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -3859 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 12; `ORC-QEVBEY5ZW5.fe6112` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -3281 unknown | 0 | TiNi B19; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Ye 1997_ [doi](https://doi.org/10.1103/physrevb.56.3678) | Table 4, p. 5, row 14; `ORC-XBJUXYPVKD.60de0e` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -1700 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 1; `ORC-O5UZI5EEU3.10f0b1` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -4052 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 5; `ORC-P4EHNFLWFH.a641fa` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -4438 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Ye 1997_ [doi](https://doi.org/10.1103/physrevb.56.3678) | Table 4, p. 5, row 6; `ORC-U5SWCC3LKQ.4c96cf` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -5347 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Hatcher 2009_ [doi](https://doi.org/10.1103/physrevb.80.144203) | Table 4, p. 5, row 7; `ORC-VMACHNROFF.e8f8a4` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -7815 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Vishnu 2010_ [doi](https://doi.org/10.1016/j.actamat.2009.09.019) | Table 4, p. 5, row 3; `ORC-XHKQKVZL2D.6a92cf` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -4728 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Huang 2003_ [doi](https://doi.org/10.1038/nmat884) | Table 4, p. 5, row 4; `ORC-Y2SZRYXG7K.5d5c2b` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -1800 unknown | 0 | TiNi B19'; _alloy: Ti 0.5_ | DFT | [5] Povoden-Karadeniz 2013; _cites Pasturel 1995_ [doi](https://doi.org/10.1103/physrevb.52.15176) | Table 4, p. 5, row 2; `ORC-YQG4JX73GF.3c455f` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -928.6 unknown | 298.15 | R-Phase | model | [5] Povoden-Karadeniz 2013 | Table 4, p. 5, row 18; `ORC-CE3V6HS5V4.d89e7a` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -1564.3 unknown | 298.15 | TiNi B19; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 4, p. 5, row 16; `ORC-AWYRP3IPYZ.e4cc08` |  |
+| Transition enthalpy; _printed: enthalpy of formation_ | -3001 unknown | 298.15 | TiNi B19'; _alloy: Ti 0.5_ | model | [5] Povoden-Karadeniz 2013 | Table 4, p. 5, row 8; `ORC-3H34JQAVS5.16a84d` |  |
 
 ### Crystal structure (56)
 
@@ -463,15 +463,15 @@ Table: Crystal structure, Ni–Ti system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 5.101 Å | 0 | Ni3Ti; _alloy: Ti 0.25_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 1; `ORC-IHDK4DAA7O.cac76b` |  |
-| Lattice a; _printed: a_ | 5.1327 Å | 0 | Ni3Ti(D024); _alloy: Ti 0.25_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 11; `ORC-BGQLLISS7T.2078ab` |  |
-| Lattice a; _printed: a_ | 3.6255 Å | 0 | Ni3Ti(L12); _alloy: Ti 0.25_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 6; `ORC-CJHZPCCEZV.afba34` |  |
-| Lattice a; _printed: a_ | 3.0165 Å | 0 | NiTi(B2); _alloy: Ti 0.5_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 2; `ORC-X2AZQRV6BB.32f54c` |  |
+| Lattice a; _printed: a_ | 5.1327 Å | 0 | Ni3Ti(D024); _alloy: Ti 0.25_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 11; `ORC-BGQLLISS7T.d8ed0f` |  |
+| Lattice a; _printed: a_ | 3.6255 Å | 0 | Ni3Ti(L12); _alloy: Ti 0.25_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 6; `ORC-CJHZPCCEZV.7ee277` |  |
+| Lattice a; _printed: a_ | 3.0165 Å | 0 | NiTi(B2); _alloy: Ti 0.5_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 2; `ORC-X2AZQRV6BB.396287` |  |
 | Lattice a | 3.095 Å | 0 | Ti2Ni3; _alloy: Ti 0.4_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 33; `ORC-LIUNWHL5XX.978215` |  |
 | Lattice a | 4.398 Å | 0 | Ti2Ni3_L; _alloy: Ti 0.4_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 44; `ORC-M6EUW6WCOE.bf488b` |  |
-| Lattice a; _printed: a_ | 5.5958 Å | 0 | Ti3Ni(D024); _alloy: Ti 0.75_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 13; `ORC-NE2272HKKI.760edc` |  |
-| Lattice a; _printed: a_ | 3.9458 Å | 0 | Ti3Ni(L12); _alloy: Ti 0.75_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 7; `ORC-EZULD3WQWJ.740753` |  |
+| Lattice a; _printed: a_ | 5.5958 Å | 0 | Ti3Ni(D024); _alloy: Ti 0.75_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 13; `ORC-NE2272HKKI.b7dd6d` |  |
+| Lattice a; _printed: a_ | 3.9458 Å | 0 | Ti3Ni(L12); _alloy: Ti 0.75_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 7; `ORC-EZULD3WQWJ.179b97` |  |
 | Lattice a | 6.72 Å | 0 | Ti3Ni4; _alloy: Ti 0.428571_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 18; `ORC-36E6RTOTLS.491212` |  |
-| Lattice a | 3.224 Å |  | UNKNOWN; _alloy: Ni 0.095, Ti 0.905_ | model | [7] Keyzer 2009 | Table 1, p. 3, row 2; `ORC-NQSMHMCSDK.34c830` |  |
+| Lattice a | 3.224 Å |  | bcc; _alloy: Ni 0.095, Ti 0.905_ | model | [7] Keyzer 2009 | Table 1, p. 3, row 2; `ORC-NQSMHMCSDK.a43613` |  |
 | Lattice a | 3.01 Å | 298.15 | (Fe, Ni)Ti; _alloy: Ni 0.52, Ti 0.48_ | model | [7] Keyzer 2009 | Table 1, p. 3, row 7; `ORC-WDC6LCRASA.917b0f` |  |
 | Lattice a | 5.101 Å | 298.15 | Ni3Ti (D024); _alloy: Ti 0.25_ | unspecified | [3] Tokunaga 2004 | Table 1, p. 3, row 10; `ORC-PIJ7AINIE5.da0d14` |  |
 | Lattice a | 3.007 Å | 298.15 | NiTi (B2); _alloy: Ti 0.5_ | unspecified | [3] Tokunaga 2004 | Table 1, p. 3, row 2; `ORC-SABQIIKH74` |  |
@@ -492,10 +492,10 @@ Table: Crystal structure, Ni–Ti system
 | Lattice b | 6.72 Å | 0 | Ti3Ni4; _alloy: Ti 0.428571_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 18; `ORC-36E6RTOTLS.931d42` |  |
 | Lattice b | 4.3705 Å | 298.15 | Ti2Ni3_L; _alloy: Ti 0.4_ | unspecified | [5] Povoden-Karadeniz 2013 | Table 1, p. 2, row 6; `ORC-B6BSMCZNUE.803447` |  |
 | Lattice c | 8.307 Å | 0 | Ni3Ti; _alloy: Ti 0.25_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 1; `ORC-IHDK4DAA7O.491e45` |  |
-| Lattice c; _printed: c_ | 8.3577 Å | 0 | Ni3Ti(D024); _alloy: Ti 0.25_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 11; `ORC-BGQLLISS7T.21dedc` |  |
+| Lattice c; _printed: c_ | 8.3577 Å | 0 | Ni3Ti(D024); _alloy: Ti 0.25_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 11; `ORC-BGQLLISS7T.585941` |  |
 | Lattice c | 13.585 Å | 0 | Ti2Ni3; _alloy: Ti 0.4_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 33; `ORC-LIUNWHL5XX.d7a195` |  |
 | Lattice c | 13.544 Å | 0 | Ti2Ni3_L; _alloy: Ti 0.4_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 44; `ORC-M6EUW6WCOE.868d18` |  |
-| Lattice c; _printed: c_ | 9.0987 Å | 0 | Ti3Ni(D024); _alloy: Ti 0.75_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 13; `ORC-NE2272HKKI.383355` |  |
+| Lattice c; _printed: c_ | 9.0987 Å | 0 | Ti3Ni(D024); _alloy: Ti 0.75_ | DFT | [3] Tokunaga 2004 | Table 2, p. 3, row 13; `ORC-NE2272HKKI.d308c4` |  |
 | Lattice c | 6.72 Å | 0 | Ti3Ni4; _alloy: Ti 0.428571_ | DFT | [5] Povoden-Karadeniz 2013 | Table A1, p. 11, row 18; `ORC-36E6RTOTLS.31e5fd` |  |
 | Lattice c | 8.3067 Å | 298.15 | Ni3Ti (D024); _alloy: Ti 0.25_ | unspecified | [3] Tokunaga 2004 | Table 1, p. 3, row 10; `ORC-PIJ7AINIE5.bbe7fc` |  |
 | Lattice c | 13.5852 Å | 298.15 | Ti2Ni3; _alloy: Ti 0.4_ | unspecified | [5] Povoden-Karadeniz 2013 | Table 1, p. 2, row 7; `ORC-C7IGNJNG2Y.56a86e` |  |
@@ -533,10 +533,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -546,42 +546,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

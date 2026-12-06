@@ -174,10 +174,10 @@ Table: Enthalpies of formation, Co–Sn system (4)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| AuSn4 |  | -7.2 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 10; `ORC-SWZZVGOYZS.0a530c` |  |
-| AuSn4 |  | -7.19 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-HSM3BPNK47.567916` |  |
-| NiAs-type CoSn |  | -3.82 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-WR4H7JQYRM.da54de` |  |
-| NiAs-type CoSn |  | -3.75 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 2; `ORC-GIYKV3WK3V.26c5f5` |  |
+| AuSn4 |  | -7.2 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 10; `ORC-SWZZVGOYZS.9cc6ad` |  |
+| AuSn4 |  | -7.19 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-HSM3BPNK47.c75b25` |  |
+| NiAs-type CoSn |  | -3.82 kJ/mol (basis unstated) | 0 | DFT |  |  | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-WR4H7JQYRM.a2642e` |  |
+| NiAs-type CoSn |  | -3.75 kJ/mol (basis unstated) | 10 | model |  |  | [4] Dong 2009 | Table II, p. 4, row 2; `ORC-GIYKV3WK3V.649e33` |  |
 
 ## Other properties
 
@@ -216,24 +216,24 @@ Table: Crystal structure, Co–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 3.362 Å | 0 | NiAs-type CoSn; _alloy: Co 0.5, Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-YS4DNAWQFT.c5f5ad` |  |
-| Lattice a; _printed: a_ | 6.051 Å | 0 | PdSn4 type, AuSn4; _alloy: Co 0, Sn 0.8_ | DFT | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-544FIMDRHF.6c306b` |  |
+| Lattice a; _printed: a_ | 3.362 Å | 0 | NiAs-type CoSn; _alloy: Co 0.5, Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-YS4DNAWQFT.8d6d0a` |  |
+| Lattice a; _printed: a_ | 6.051 Å | 0 | PdSn4 type, AuSn4; _alloy: Co 0, Sn 0.8_ | DFT | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-544FIMDRHF.54bca9` |  |
 | Lattice a | 5.234 Å | 298.15 | CoSn; _alloy: Co 0.5, Sn 0.5_ | unspecified | [5] Hu 2022; _cites Mikhaylushkin 2008_ [doi](https://doi.org/10.1103/physrevb.77.014102) | Table 1, p. 3, row 3; `ORC-ZC4MQXMEFO.793fa5` |  |
 | Lattice a | 6.361 Å | 298.15 | CoSn2; _alloy: Co 0.333333, Sn 0.666667_ | experimental | [5] Hu 2022; _cites Armbruster 2007_ | Table 1, p. 3, row 4; `ORC-ZNYILAIC7X.68f85d` |  |
 | Lattice a | 7.085 Å | 298.15 | αCo3Sn2; _alloy: Co 0.6, Sn 0.4_ | unspecified | [5] Hu 2022; _cites Fjellvag 1986_ [doi](https://doi.org/10.3891/acta.chem.scand.40a-0023) | Table 1, p. 3, row 1; `ORC-UTGGZMLSJK.9a7711` |  |
 | Lattice a | 16.864 Å | 298.15 | αCoSn3; _alloy: Co 0.25, Sn 0.75_ | experimental | [5] Hu 2022; _cites Lang 1996_ | Table 1, p. 3, row 5; `ORC-QVEPI2BRLZ.a6d3e0` |  |
 | Lattice a | 4.162 Å | 298.15 | βCo3Sn2; _alloy: Co 0.6, Sn 0.4_ | unspecified | [5] Hu 2022; _cites Fjellvag 1986_ [doi](https://doi.org/10.3891/acta.chem.scand.40a-0023) | Table 1, p. 3, row 2; `ORC-QTJWCJNHAS.ca2519` |  |
 | Lattice a | 6.275 Å | 298.15 | βCoSn3; _alloy: Co 0.25, Sn 0.75_ | experimental | [5] Hu 2022; _cites Lang 1996_ | Table 1, p. 3, row 6; `ORC-YG7CXOKNAJ.632ad8` |  |
-| Lattice b; _printed: b_ | 1.94 Å | 0 | NiAs-type CoSn; _alloy: Co 0.5, Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-YS4DNAWQFT.100e0c` |  |
-| Lattice b; _printed: b_ | 3.032 Å | 0 | PdSn4 type, AuSn4; _alloy: Co 0, Sn 0.8_ | DFT | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-544FIMDRHF.ab29a2` |  |
+| Lattice b; _printed: b_ | 1.94 Å | 0 | NiAs-type CoSn; _alloy: Co 0.5, Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-YS4DNAWQFT.c06647` |  |
+| Lattice b; _printed: b_ | 3.032 Å | 0 | PdSn4 type, AuSn4; _alloy: Co 0, Sn 0.8_ | DFT | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-544FIMDRHF.151775` |  |
 | Lattice b | 5.234 Å | 298.15 | CoSn; _alloy: Co 0.5, Sn 0.5_ | unspecified | [5] Hu 2022; _cites Mikhaylushkin 2008_ [doi](https://doi.org/10.1103/physrevb.77.014102) | Table 1, p. 3, row 3; `ORC-ZC4MQXMEFO.241167` |  |
 | Lattice b | 6.361 Å | 298.15 | CoSn2; _alloy: Co 0.333333, Sn 0.666667_ | experimental | [5] Hu 2022; _cites Armbruster 2007_ | Table 1, p. 3, row 4; `ORC-ZNYILAIC7X.5cb895` |  |
 | Lattice b | 5.216 Å | 298.15 | αCo3Sn2; _alloy: Co 0.6, Sn 0.4_ | unspecified | [5] Hu 2022; _cites Fjellvag 1986_ [doi](https://doi.org/10.3891/acta.chem.scand.40a-0023) | Table 1, p. 3, row 1; `ORC-UTGGZMLSJK.304f68` |  |
 | Lattice b | 6.268 Å | 298.15 | αCoSn3; _alloy: Co 0.25, Sn 0.75_ | experimental | [5] Hu 2022; _cites Lang 1996_ | Table 1, p. 3, row 5; `ORC-QVEPI2BRLZ.cfaf9e` |  |
 | Lattice b | 4.162 Å | 298.15 | βCo3Sn2; _alloy: Co 0.6, Sn 0.4_ | unspecified | [5] Hu 2022; _cites Fjellvag 1986_ [doi](https://doi.org/10.3891/acta.chem.scand.40a-0023) | Table 1, p. 3, row 2; `ORC-QTJWCJNHAS.5f009f` |  |
 | Lattice b | 6.275 Å | 298.15 | βCoSn3; _alloy: Co 0.25, Sn 0.75_ | experimental | [5] Hu 2022; _cites Lang 1996_ | Table 1, p. 3, row 6; `ORC-YG7CXOKNAJ.cb8660` |  |
-| Lattice c; _printed: c_ | 5.258 Å | 0 | NiAs-type CoSn; _alloy: Co 0.5, Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-YS4DNAWQFT.85d440` |  |
-| Lattice c; _printed: c_ | 5.98 Å | 0 | PdSn4 type, AuSn4; _alloy: Co 0, Sn 0.8_ | DFT | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-544FIMDRHF.29b107` |  |
+| Lattice c; _printed: c_ | 5.258 Å | 0 | NiAs-type CoSn; _alloy: Co 0.5, Sn 0.5_ | DFT | [4] Dong 2009 | Table II, p. 4, row 1; `ORC-YS4DNAWQFT.a5033c` |  |
+| Lattice c; _printed: c_ | 5.98 Å | 0 | PdSn4 type, AuSn4; _alloy: Co 0, Sn 0.8_ | DFT | [4] Dong 2009 | Table II, p. 4, row 9; `ORC-544FIMDRHF.b26847` |  |
 | Lattice c | 4.166 Å | 298.15 | CoSn; _alloy: Co 0.5, Sn 0.5_ | unspecified | [5] Hu 2022; _cites Mikhaylushkin 2008_ [doi](https://doi.org/10.1103/physrevb.77.014102) | Table 1, p. 3, row 3; `ORC-ZC4MQXMEFO.f08a9e` |  |
 | Lattice c | 5.458 Å | 298.15 | CoSn2; _alloy: Co 0.333333, Sn 0.666667_ | experimental | [5] Hu 2022; _cites Armbruster 2007_ | Table 1, p. 3, row 4; `ORC-ZNYILAIC7X.4cf838` |  |
 | Lattice c | 8.194 Å | 298.15 | αCo3Sn2; _alloy: Co 0.6, Sn 0.4_ | unspecified | [5] Hu 2022; _cites Fjellvag 1986_ [doi](https://doi.org/10.3891/acta.chem.scand.40a-0023) | Table 1, p. 3, row 1; `ORC-UTGGZMLSJK.9a8377` |  |
@@ -261,10 +261,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -274,42 +274,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

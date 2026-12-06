@@ -1,10 +1,10 @@
 # Al–Ti system
 
-> Al–Ti system: 365 accepted literature values (invariant reaction 160, phase transition 136, formation 49, phase equilibrium 18) and 5 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Al–Ti system: 366 accepted literature values (invariant reaction 160, phase transition 137, formation 49, phase equilibrium 18) and 5 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AL-TI.html · Markdown: https://data.orchid-project.org/systems/AL-TI.md
 
-365 accepted literature values from 5 paper(s) (experimental 184, model 138, DFT 20, unspecified 23); 5 calculated phase diagram(s). 13 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+366 accepted literature values from 5 paper(s) (experimental 185, model 138, DFT 20, unspecified 23); 5 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AL-TI.json) · [CSV](https://data.orchid-project.org/systems/AL-TI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-TI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AL-TI/AlTi-00Ohn.json) · [phases (18)](https://data.orchid-project.org/phases/pages/AL-TI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-TI.html) · [Markdown](https://data.orchid-project.org/systems/AL-TI.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 184 |
+| experimental | 185 |
 | model | 138 |
 | DFT | 20 |
 | unspecified | 23 |
@@ -22,7 +22,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 160 |
-| phase transition | 136 |
+| phase transition | 137 |
 | phase equilibrium | 18 |
 | formation | 49 |
 | activity / EMF / Gibbs energy | 2 |
@@ -314,59 +314,59 @@ Table: Enthalpies of formation, Al–Ti system (49)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| BCC |  | -29.8065 kJ/mol-atom |  | model |  |  | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 2; `ORC-43Z46ZKRYM` |  |
-| BCC |  | -25.876 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 1; `ORC-PRZTW522S2` |  |
-| BCC |  | -25.8759 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 3; `ORC-VIZZSQKQM7` |  |
-| BCC |  | -15.4001 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 6; `ORC-S4SWHJRGEG` |  |
-| BCC |  | -15.3986 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 7; `ORC-GJ7VIKIWDP` |  |
-| BCC |  | -9.11182 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 5; `ORC-QYO3CRCGQ5` |  |
-| BCC |  | -9.10445 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 4; `ORC-UIRJ25LQEE` |  |
-| BCC |  | 3.30257 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 8; `ORC-BDT6YBXLFQ` |  |
-| BCC |  | 3.30933 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 9; `ORC-GASXPKKG3X` |  |
-| Laves C14 |  | -33.1918 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 42; `ORC-ANTPBC2LYC` |  |
-| Laves C14 |  | -33.1918 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 43; `ORC-Z4AKVFORGU` |  |
-| Laves C14 |  | -22.8676 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 48; `ORC-2R3RSFLVML` |  |
-| Laves C14 |  | -22.8676 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 49; `ORC-PEBHKVQA35` |  |
-| Laves C14 |  | -4.63142 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 51; `ORC-2GHWI74KQT` |  |
-| Laves C14 |  | -4.63142 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 50; `ORC-SVJTYZQSOO` |  |
-| Laves C14 |  | 1.44732 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 47; `ORC-WPZUOC2AWF` |  |
-| Laves C14 |  | 1.44732 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 46; `ORC-YWMCF3MY3L` |  |
-| Laves C14 |  | 3.76303 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 45; `ORC-METZC673YV` |  |
-| Laves C14 |  | 3.76303 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 44; `ORC-PHBWW54AYA` |  |
-| Laves C14 |  | 7.71903 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 40; `ORC-FFQKM5UWR6` |  |
-| Laves C14 |  | 7.71903 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 41; `ORC-L5I2U7M6AL` |  |
-| Laves C14 |  | 12.4469 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 38; `ORC-QCFMJ36AAG` |  |
-| Laves C14 |  | 12.4469 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 39; `ORC-WUFFIC4Y54` |  |
-| Ti3Al |  | -30.8727 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 31; `ORC-MJOUQEISRQ` |  |
-| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | -27.395 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024 | Table 2, p. 6, row 30; `ORC-WDNDWVNF63` |  |
-| Ti3Al |  | -27.395 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 28; `ORC-YUR327YIFN` |  |
-| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | -27.0479 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 29; `ORC-2C42LMQMWS` |  |
-| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | -20.3574 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 32; `ORC-3SYLGJCCF5` |  |
-| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | 30.8727 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024 | Table 2, p. 6, row 33; `ORC-KWPV2VO5Q6` |  |
-| Ti3Al5 | [Al5Ti3](https://data.orchid-project.org/compounds/Al5Ti3.html) | -41.64 kJ/mol-atom |  | model | -39.557 (mp-aaacrglg) | -42.592 (oqmd-2170248) | [4] Liang 2024 | Table 2, p. 6, row 24; `ORC-6576GZ7W3D` |  |
-| Ti3Al5 |  | -41.64 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 22; `ORC-UQ2DIGIMVW` |  |
-| Ti3Al5 | [Al5Ti3](https://data.orchid-project.org/compounds/Al5Ti3.html) | -38.9971 kJ/mol-atom |  | model | -39.557 (mp-aaacrglg) | -42.592 (oqmd-2170248) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 23; `ORC-7YXPL4SL5B` |  |
-| TiAl | [AlTi](https://data.orchid-project.org/compounds/AlTi.html) | -39.712 kJ/mol-atom |  | model | -39.264 (mp-aaaaacxd) | -42.07 (oqmd-18721) | [4] Liang 2024 | Table 2, p. 6, row 27; `ORC-B7CO6R2YG7` |  |
-| TiAl |  | -39.712 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 25; `ORC-T6CKW7SYVB` |  |
-| TiAl | [AlTi](https://data.orchid-project.org/compounds/AlTi.html) | -37.5039 kJ/mol-atom |  | model | -39.264 (mp-aaaaacxd) | -42.07 (oqmd-18721) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 26; `ORC-NKVSZUPHL4` |  |
-| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -41.1038 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024 | Table 2, p. 6, row 12; `ORC-BDOAJNKGK7` |  |
-| TiAl2 |  | -41.1038 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Tang 2011_ [doi](https://doi.org/10.1016/j.commatsci.2010.12.001) | Table 2, p. 6, row 10; `ORC-KBECAONIIO` |  |
-| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -39.0556 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 11; `ORC-RKPHE67U5I` |  |
-| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -27.8233 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024 | Table 2, p. 6, row 15; `ORC-JDLHMCMBNF` |  |
-| TiAl2 |  | -27.8233 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 13; `ORC-HYZE77CKMI` |  |
-| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -22.4735 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 14; `ORC-H6JMF22TDY` |  |
-| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -38.895 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024 | Table 2, p. 6, row 18; `ORC-OCF44UH54L` |  |
-| TiAl3 |  | -38.895 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 16; `ORC-VC4VM33UXC` |  |
-| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -36.905 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 17; `ORC-DOF7HLCISA` |  |
-| TiAl3 |  | -24.4297 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 19; `ORC-2VUNA4DF5Y` |  |
-| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -24.4297 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024 | Table 2, p. 6, row 21; `ORC-WFC63SHNOF` |  |
-| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -14.0035 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 20; `ORC-XRUSDLCKNT` |  |
-| τ3 |  | -36.583 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 35; `ORC-3WOCFWA5YP` |  |
-| τ3 |  | -36.583 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 34; `ORC-4KH6SWHQ3O` |  |
+| BCC |  | -29.8065 kJ/mol-atom |  | model |  |  | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 2; `ORC-43Z46ZKRYM.45851e` |  |
+| BCC |  | -25.876 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 1; `ORC-PRZTW522S2.7dd4bd` |  |
+| BCC |  | -25.8759 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 3; `ORC-VIZZSQKQM7.989ea3` |  |
+| BCC |  | -15.4001 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 6; `ORC-S4SWHJRGEG.bd7030` |  |
+| BCC |  | -15.3986 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 7; `ORC-GJ7VIKIWDP.6e87c0` |  |
+| BCC |  | -9.11182 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 5; `ORC-QYO3CRCGQ5.7254b6` |  |
+| BCC |  | -9.10445 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 4; `ORC-UIRJ25LQEE.9dedf9` |  |
+| BCC |  | 3.30257 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 8; `ORC-BDT6YBXLFQ.ccfe08` |  |
+| BCC |  | 3.30933 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 9; `ORC-GASXPKKG3X.91d6ed` |  |
+| Laves C14 |  | -33.1918 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 42; `ORC-ANTPBC2LYC.ede921` |  |
+| Laves C14 |  | -33.1918 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 43; `ORC-Z4AKVFORGU.05a68d` |  |
+| Laves C14 |  | -22.8676 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 48; `ORC-2R3RSFLVML.c18baa` |  |
+| Laves C14 |  | -22.8676 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 49; `ORC-PEBHKVQA35.bd77a9` |  |
+| Laves C14 |  | -4.63142 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 51; `ORC-2GHWI74KQT.a133ba` |  |
+| Laves C14 |  | -4.63142 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 50; `ORC-SVJTYZQSOO.89e223` |  |
+| Laves C14 |  | 1.44732 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 47; `ORC-WPZUOC2AWF.b4dc3b` |  |
+| Laves C14 |  | 1.44732 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 46; `ORC-YWMCF3MY3L.9ab1f8` |  |
+| Laves C14 |  | 3.76303 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 45; `ORC-METZC673YV.d50a67` |  |
+| Laves C14 |  | 3.76303 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 44; `ORC-PHBWW54AYA.5a48ac` |  |
+| Laves C14 |  | 7.71903 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 40; `ORC-FFQKM5UWR6.96f83e` |  |
+| Laves C14 |  | 7.71903 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 41; `ORC-L5I2U7M6AL.45e3dc` |  |
+| Laves C14 |  | 12.4469 kJ/mol-atom | 0 | DFT |  |  | [4] Liang 2024 | Table 2, p. 6, row 38; `ORC-QCFMJ36AAG.3508c4` |  |
+| Laves C14 |  | 12.4469 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 39; `ORC-WUFFIC4Y54.325f31` |  |
+| Ti3Al |  | -30.8727 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 31; `ORC-MJOUQEISRQ.64f8a5` |  |
+| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | -27.395 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024 | Table 2, p. 6, row 30; `ORC-WDNDWVNF63.6439ff` |  |
+| Ti3Al |  | -27.395 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 28; `ORC-YUR327YIFN.d20602` |  |
+| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | -27.0479 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 29; `ORC-2C42LMQMWS.c9af6b` |  |
+| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | -20.3574 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 32; `ORC-3SYLGJCCF5.ca03ce` |  |
+| Ti3Al | [AlTi3](https://data.orchid-project.org/compounds/AlTi3.html) | 30.8727 kJ/mol-atom |  | model | -26.934 (mp-aaaaacsd) | -31.691 (oqmd-10598) | [4] Liang 2024 | Table 2, p. 6, row 33; `ORC-KWPV2VO5Q6.1aecaf` |  |
+| Ti3Al5 | [Al5Ti3](https://data.orchid-project.org/compounds/Al5Ti3.html) | -41.64 kJ/mol-atom |  | model | -39.557 (mp-aaacrglg) | -42.592 (oqmd-2170248) | [4] Liang 2024 | Table 2, p. 6, row 24; `ORC-6576GZ7W3D.faf98e` |  |
+| Ti3Al5 |  | -41.64 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 22; `ORC-UQ2DIGIMVW.3bf86f` |  |
+| Ti3Al5 | [Al5Ti3](https://data.orchid-project.org/compounds/Al5Ti3.html) | -38.9971 kJ/mol-atom |  | model | -39.557 (mp-aaacrglg) | -42.592 (oqmd-2170248) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 23; `ORC-7YXPL4SL5B.2243de` |  |
+| TiAl | [AlTi](https://data.orchid-project.org/compounds/AlTi.html) | -39.712 kJ/mol-atom |  | model | -39.264 (mp-aaaaacxd) | -42.07 (oqmd-18721) | [4] Liang 2024 | Table 2, p. 6, row 27; `ORC-B7CO6R2YG7.19c540` |  |
+| TiAl |  | -39.712 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 25; `ORC-T6CKW7SYVB.770e65` |  |
+| TiAl | [AlTi](https://data.orchid-project.org/compounds/AlTi.html) | -37.5039 kJ/mol-atom |  | model | -39.264 (mp-aaaaacxd) | -42.07 (oqmd-18721) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 26; `ORC-NKVSZUPHL4.2b9de9` |  |
+| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -41.1038 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024 | Table 2, p. 6, row 12; `ORC-BDOAJNKGK7.c6fe7d` |  |
+| TiAl2 |  | -41.1038 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Tang 2011_ [doi](https://doi.org/10.1016/j.commatsci.2010.12.001) | Table 2, p. 6, row 10; `ORC-KBECAONIIO.48e163` |  |
+| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -39.0556 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 11; `ORC-RKPHE67U5I.252510` |  |
+| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -27.8233 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024 | Table 2, p. 6, row 15; `ORC-JDLHMCMBNF.3ce379` |  |
+| TiAl2 |  | -27.8233 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 13; `ORC-HYZE77CKMI.99136b` |  |
+| TiAl2 | [Al2Ti](https://data.orchid-project.org/compounds/Al2Ti.html) | -22.4735 kJ/mol-atom |  | model | -41.623 (mp-aaabghuv) | -43.383 (oqmd-18487) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 14; `ORC-H6JMF22TDY.6c8ecd` |  |
+| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -38.895 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024 | Table 2, p. 6, row 18; `ORC-OCF44UH54L.3b9c5a` |  |
+| TiAl3 |  | -38.895 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 16; `ORC-VC4VM33UXC.72b59b` |  |
+| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -36.905 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 17; `ORC-DOF7HLCISA.0cd27a` |  |
+| TiAl3 |  | -24.4297 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Curtarolo 2012_ [doi](https://doi.org/10.1016/j.commatsci.2012.02.002) | Table 2, p. 6, row 19; `ORC-2VUNA4DF5Y.890f4b` |  |
+| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -24.4297 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024 | Table 2, p. 6, row 21; `ORC-WFC63SHNOF.25cdbd` |  |
+| TiAl3 | [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.html) | -14.0035 kJ/mol-atom |  | model | -38.428 (mp-aaabexdj) | -40.324 (oqmd-2170264) | [4] Liang 2024; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.10.061) | Table 2, p. 6, row 20; `ORC-XRUSDLCKNT.ecb21e` |  |
+| τ3 |  | -36.583 kJ/mol-atom |  | model |  |  | [4] Liang 2024 | Table 2, p. 6, row 35; `ORC-3WOCFWA5YP.136c40` |  |
+| τ3 |  | -36.583 kJ/mol-atom |  | DFT |  |  | [4] Liang 2024; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 6, row 34; `ORC-4KH6SWHQ3O.645ff5` |  |
 
 ## Other properties
 
-### Phase transition (136)
+### Phase transition (137)
 
 Table: Phase transition, Al–Ti system
 
@@ -477,6 +477,7 @@ Table: Phase transition, Al–Ti system
 | Phase transition | 1758 K | 1758 | α ↔ L + α; _alloy: Al 0.475, Ti 0.525_ | model | [1] Witusiewicz 2008 | Table 2, p. 3, row 41; `ORC-NVRWGARVUV` |  |
 | Phase transition | 1761 K | 1761 | L + α ↔ L + β; _alloy: Al 0.475, Ti 0.525_ | experimental | [1] Witusiewicz 2008 | Table 2, p. 3, row 43; `ORC-JD7DZ44FLJ` |  |
 | Phase transition | 1761 K | 1761 | L + α ↔ L + β; _alloy: Al 0.475, Ti 0.525_ | experimental | [1] Witusiewicz 2008 | Table 2, p. 3, row 46; `ORC-WDXOXRQKOK` |  |
+| Phase transition | 1763 K | 1763 | L + α ↔ L; _alloy: Al 0.505, Ti 0.495_ | experimental | [1] Witusiewicz 2008 | Table 2, p. 3, row 91; `ORC-S4ZIORSOPU.687a11` |  |
 | Phase transition | 1764 K | 1764 | L + α ↔ L + β; _alloy: Al 0.49, Ti 0.51_ | model | [1] Witusiewicz 2008 | Table 2, p. 3, row 71; `ORC-APTL4PVYCD` |  |
 | Phase transition | 1764 K | 1764 | L + α ↔ L + β; _alloy: Al 0.475, Ti 0.525_ | model | [1] Witusiewicz 2008 | Table 2, p. 3, row 47; `ORC-BUD6OO7NZB` |  |
 | Phase transition | 1764.5 K | 1764.5 | L + α ↔ L + β; _alloy: Al 0.49, Ti 0.51_ | experimental | [1] Witusiewicz 2008 | Table 2, p. 3, row 70; `ORC-7EDD7QOLBD` |  |
@@ -555,10 +556,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -568,42 +569,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

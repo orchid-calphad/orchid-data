@@ -66,66 +66,66 @@ Table: Enthalpies of formation, Ce–Ru system (60)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -33.8647 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 37; `ORC-A46KNCEYPQ.68f326` |  |
-| Ce16Ru9 |  | -31.908 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 39; `ORC-LBUPARNRUS.272b00` |  |
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -31.341 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 36; `ORC-YBPRCYZB2H.0475df` |  |
-| Ce16Ru9 |  | -29.329 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 38; `ORC-ZMXNEYGZL5.09fd2e` |  |
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -27.8668 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023 | Table 3, p. 9, row 32; `ORC-GZEEKA2PE2.32fd34` |  |
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -26.861 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 41; `ORC-T3WQ3M4KFJ.287b77` |  |
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -25.897 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 35; `ORC-D5EPHVCXGY.94c038` |  |
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -25.7403 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023 | Table 3, p. 9, row 34; `ORC-WCTLSAZAIK.1a5485` |  |
-| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -21.4321 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023 | Table 3, p. 9, row 33; `ORC-NIWJB4B24L.ae8aac` |  |
-| Ce16Ru9 |  | -7.9048 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 40; `ORC-NRNAL6T5LS.487fb1` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -25.143 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.1c09a1` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -23.5314 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 6; `ORC-HOYJMDYKZU.0ea4a3` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -20.3527 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 12; `ORC-4UEDHEHS4J.49e571` |  |
-| Ce3Ru |  | -20.0124 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 7; `ORC-3HHMRXOKHN.83359d` |  |
-| Ce3Ru |  | -20.0093 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 8; `ORC-Q53U57HH3F.c2b906` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -19.693 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.a0b5cd` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -19.3496 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.53970d` |  |
-| Ce3Ru |  | -19.28 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 9; `ORC-OIQEMJBNWZ.0963a7` |  |
-| Ce3Ru |  | -19.264 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Oses 2018_ [doi](https://doi.org/10.1021/acs.jcim.8b00393) | Table 3, p. 9, row 11; `ORC-GGPUDRKAVZ.b7753d` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -17.801 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.fad670` |  |
-| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -14.8361 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.9dfbce` |  |
-| Ce3Ru |  | -12.9176 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 10; `ORC-K3SFZ3O4KW.65187e` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -39.4856 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 47; `ORC-XKLLNZILXF.5983c8` |  |
-| Ce4Ru3 |  | -36.1464 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 48; `ORC-3U2CRGWCDB.1baf41` |  |
-| Ce4Ru3 |  | -36.0861 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 49; `ORC-SG67QYCIKD.626fb6` |  |
-| Ce4Ru3 |  | -36.053 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 50; `ORC-NMLHSDMWLI.078535` |  |
-| Ce4Ru3 |  | -36.0237 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 52; `ORC-ESTHABD52L.b2b99d` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -33.043 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 46; `ORC-22LVMZZ7D6.4fa252` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -32.3866 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023 | Table 3, p. 9, row 42; `ORC-CVSNOPMSIV.cfc48a` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -30.7889 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023 | Table 3, p. 9, row 44; `ORC-VXXWESIF2L.03ee4a` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -29.3653 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 53; `ORC-RFCDOYZKCV.1a18e0` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -28.082 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 45; `ORC-FCNAPG2RML.058cb9` |  |
-| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -25.6237 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023 | Table 3, p. 9, row 43; `ORC-AVFSVPV26U.2725e5` |  |
-| Ce4Ru3 |  | -8.4832 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 51; `ORC-NIQHHSQXQD.99e1c2` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -28.425 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 24; `ORC-MO254WUMM4.0767f1` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -28.3098 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 25; `ORC-HDCXAWRQ5S.77c13f` |  |
-| Ce7Ru3 |  | -26.4186 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 27; `ORC-BSFBCVBOS3.abf9b9` |  |
-| Ce7Ru3 |  | -26.3241 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 26; `ORC-HJMFZA2XRU.9d6e31` |  |
-| Ce7Ru3 |  | -26.2954 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Oses 2018_ [doi](https://doi.org/10.1021/acs.jcim.8b00393) | Table 3, p. 9, row 30; `ORC-C4T6WTSM5O.9647e3` |  |
-| Ce7Ru3 |  | -26.22 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 28; `ORC-DYLFXQYHI3.76f322` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -23.3098 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 31; `ORC-E7PK3NT5H2.b2ad26` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -23.1605 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023 | Table 3, p. 9, row 20; `ORC-6Q36JYCSJN.3ba988` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -22.882 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 23; `ORC-N5RB2AHMFG.54da91` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -21.3837 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023 | Table 3, p. 9, row 22; `ORC-ELZ4V7PWAT.1b4932` |  |
-| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -17.8141 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023 | Table 3, p. 9, row 21; `ORC-3LROBZR2AI.73e76d` |  |
-| Ce7Ru3 |  | -12.4356 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 29; `ORC-SC5DZ4F3LQ.9fde3e` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -41.9778 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 61; `ORC-DTS5P7SSTW.cbd56c` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -32.2203 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 68; `ORC-RY67VPLQVK.dcf730` |  |
-| CeRu2 |  | -30.848 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 65; `ORC-YCWDPGSSKB.ffaf01` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -29.721 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.d44200` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -29.72 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.7c462e` |  |
-| CeRu2 |  | -28.0524 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Choudhary 2020_ [doi](https://doi.org/10.1038/s41524-020-00440-1) | Table 3, p. 9, row 66; `ORC-XKYDVKSDWB.7bec7c` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -33.8647 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 37; `ORC-A46KNCEYPQ.d9913a` |  |
+| Ce16Ru9 |  | -31.908 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 39; `ORC-LBUPARNRUS.b98a6c` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -31.341 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 36; `ORC-YBPRCYZB2H.478b53` |  |
+| Ce16Ru9 |  | -29.329 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 38; `ORC-ZMXNEYGZL5.18f999` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -27.8668 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023 | Table 3, p. 9, row 32; `ORC-GZEEKA2PE2.cededf` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -26.861 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 41; `ORC-T3WQ3M4KFJ.6c154c` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -25.897 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 35; `ORC-D5EPHVCXGY.46ad61` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -25.7403 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023 | Table 3, p. 9, row 34; `ORC-WCTLSAZAIK.7813db` |  |
+| Ce16Ru9 | [Ce16Ru9](https://data.orchid-project.org/compounds/Ce16Ru9.html) | -21.4321 kJ/mol-atom |  | model | -31.702 (mp-aaabglth) | -7.886 (oqmd-94704) | [1] Kardellass 2023 | Table 3, p. 9, row 33; `ORC-NIWJB4B24L.6c7217` |  |
+| Ce16Ru9 |  | -7.9048 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 40; `ORC-NRNAL6T5LS.ae5163` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -25.143 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.d4b8f6` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -23.5314 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 6; `ORC-HOYJMDYKZU.dbb65f` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -20.3527 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 12; `ORC-4UEDHEHS4J.64fc95` |  |
+| Ce3Ru |  | -20.0124 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 7; `ORC-3HHMRXOKHN.420d93` |  |
+| Ce3Ru |  | -20.0093 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 8; `ORC-Q53U57HH3F.e3f7ae` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -19.693 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.65aed3` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -19.3496 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.6e00c9` |  |
+| Ce3Ru |  | -19.28 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 9; `ORC-OIQEMJBNWZ.5f41e0` |  |
+| Ce3Ru |  | -19.264 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Oses 2018_ [doi](https://doi.org/10.1021/acs.jcim.8b00393) | Table 3, p. 9, row 11; `ORC-GGPUDRKAVZ.392b77` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -17.801 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.e6d058` |  |
+| Ce3Ru | [Ce3Ru](https://data.orchid-project.org/compounds/Ce3Ru.html) | -14.8361 kJ/mol-atom |  | model | -19.26 (mp-aaabmgmf) | -12.977 (oqmd-18274) | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.b05135` |  |
+| Ce3Ru |  | -12.9176 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 10; `ORC-K3SFZ3O4KW.f7b5bf` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -39.4856 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 47; `ORC-XKLLNZILXF.cf443e` |  |
+| Ce4Ru3 |  | -36.1464 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 48; `ORC-3U2CRGWCDB.a1a8e7` |  |
+| Ce4Ru3 |  | -36.0861 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 49; `ORC-SG67QYCIKD.45faf0` |  |
+| Ce4Ru3 |  | -36.053 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 50; `ORC-NMLHSDMWLI.bbf3a3` |  |
+| Ce4Ru3 |  | -36.0237 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 52; `ORC-ESTHABD52L.05c62b` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -33.043 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 46; `ORC-22LVMZZ7D6.99966f` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -32.3866 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023 | Table 3, p. 9, row 42; `ORC-CVSNOPMSIV.a01bf9` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -30.7889 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023 | Table 3, p. 9, row 44; `ORC-VXXWESIF2L.219005` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -29.3653 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 53; `ORC-RFCDOYZKCV.cf344c` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -28.082 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 45; `ORC-FCNAPG2RML.bac7df` |  |
+| Ce4Ru3 | [Ce4Ru3](https://data.orchid-project.org/compounds/Ce4Ru3.html) | -25.6237 kJ/mol-atom |  | model | -36.04 (mp-aaabgmdh) | -8.5 (oqmd-94706) | [1] Kardellass 2023 | Table 3, p. 9, row 43; `ORC-AVFSVPV26U.a8d991` |  |
+| Ce4Ru3 |  | -8.4832 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 51; `ORC-NIQHHSQXQD.8517bc` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -28.425 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 24; `ORC-MO254WUMM4.e9723e` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -28.3098 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 25; `ORC-HDCXAWRQ5S.d7ccf4` |  |
+| Ce7Ru3 |  | -26.4186 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 27; `ORC-BSFBCVBOS3.f3c3c1` |  |
+| Ce7Ru3 |  | -26.3241 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 26; `ORC-HJMFZA2XRU.8bbe98` |  |
+| Ce7Ru3 |  | -26.2954 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Oses 2018_ [doi](https://doi.org/10.1021/acs.jcim.8b00393) | Table 3, p. 9, row 30; `ORC-C4T6WTSM5O.56e1de` |  |
+| Ce7Ru3 |  | -26.22 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 28; `ORC-DYLFXQYHI3.cb67b6` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -23.3098 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 31; `ORC-E7PK3NT5H2.d1a0b0` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -23.1605 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023 | Table 3, p. 9, row 20; `ORC-6Q36JYCSJN.0ef4c3` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -22.882 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 23; `ORC-N5RB2AHMFG.d759b6` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -21.3837 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023 | Table 3, p. 9, row 22; `ORC-ELZ4V7PWAT.7ecd96` |  |
+| Ce7Ru3 | [Ce7Ru3](https://data.orchid-project.org/compounds/Ce7Ru3.html) | -17.8141 kJ/mol-atom |  | model | -26.372 (mp-aaaabucq) | -12.465 (oqmd-18275) | [1] Kardellass 2023 | Table 3, p. 9, row 21; `ORC-3LROBZR2AI.a2c6df` |  |
+| Ce7Ru3 |  | -12.4356 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 29; `ORC-SC5DZ4F3LQ.e43292` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -41.9778 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites De 2014_ | Table 3, p. 9, row 61; `ORC-DTS5P7SSTW.d0f6b5` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -32.2203 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 3, p. 9, row 68; `ORC-RY67VPLQVK.680ab6` |  |
+| CeRu2 |  | -30.848 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 9, row 65; `ORC-YCWDPGSSKB.847ed6` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -29.721 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.8dc5cf` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -29.72 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.63c4fe` |  |
+| CeRu2 |  | -28.0524 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Choudhary 2020_ [doi](https://doi.org/10.1038/s41524-020-00440-1) | Table 3, p. 9, row 66; `ORC-XKYDVKSDWB.cc81c9` |  |
 | CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -27.9 kJ/mol-atom ± 1.5 | 298.15 | experimental | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023; _cites Selhaoui 1993_ [doi](https://doi.org/10.1515/ijmr-1993-841103) | Table 3, p. 9, row 57; `ORC-W5KLNF6CIZ.d07ab2` |  |
-| CeRu2 |  | -27.281 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 64; `ORC-7GUKHO3CKW.91ea83` |  |
-| CeRu2 |  | -27.2586 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 67; `ORC-LGWTRKSQ2T.d0e9c0` |  |
-| CeRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 62; `ORC-26O4L7E3P4.99d18e` |  |
-| CeRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 63; `ORC-E7PQROTPL6.633ada` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -22.5988 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.9e69c8` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -18.9068 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.41f3cd` |  |
-| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -14.6208 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.22005f` |  |
+| CeRu2 |  | -27.281 kJ/mol-atom |  | DFT |  |  | [1] Kardellass 2023; _cites Ceder 2010_ | Table 3, p. 9, row 64; `ORC-7GUKHO3CKW.45f48a` |  |
+| CeRu2 |  | -27.2586 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 67; `ORC-LGWTRKSQ2T.389f32` |  |
+| CeRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 62; `ORC-26O4L7E3P4.bd0d1b` |  |
+| CeRu2 |  | -27.1978 kJ/mol-atom | 0 | DFT |  |  | [1] Kardellass 2023 | Table 3, p. 9, row 63; `ORC-E7PQROTPL6.fb5f91` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -22.5988 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.d9a4bb` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -18.9068 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.3f5655` |  |
+| CeRu2 | [CeRu2](https://data.orchid-project.org/compounds/CeRu2.html) | -14.6208 kJ/mol-atom |  | model | -27.343 (mp-aaaaaaxj) | -5.092 (oqmd-1800977) | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.b4f694` |  |
 
 ## Other properties
 
@@ -135,57 +135,57 @@ Table: Formation, Ce–Ru system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -11.16 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 35; `ORC-D5EPHVCXGY.1eb39c` |  |
-| Entropy of formation; _printed: ΔSf_ | -11.1051 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 32; `ORC-GZEEKA2PE2.6535e8` |  |
-| Entropy of formation; _printed: ΔSf_ | -8.16255 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 33; `ORC-NIWJB4B24L.61e454` |  |
-| Entropy of formation; _printed: ΔSf_ | -9.29977 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 34; `ORC-WCTLSAZAIK.19bd1f` |  |
-| Entropy of formation; _printed: ΔSf_ | -19.44 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 36; `ORC-YBPRCYZB2H.808aa4` |  |
-| Entropy of formation; _printed: ΔSf_ | -8.81 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.d4ed8d` |  |
-| Entropy of formation; _printed: ΔSf_ | -6.4063 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.c5dada` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.97241 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.e3e6f4` |  |
-| Entropy of formation; _printed: ΔSf_ | -16.58 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.f21a9e` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.50766 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.0c1b57` |  |
-| Entropy of formation; _printed: ΔSf_ | -20.07 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 46; `ORC-22LVMZZ7D6.1faeb7` |  |
-| Entropy of formation; _printed: ΔSf_ | -11.5731 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 43; `ORC-AVFSVPV26U.59d640` |  |
-| Entropy of formation; _printed: ΔSf_ | -14.5869 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 42; `ORC-CVSNOPMSIV.7d70a9` |  |
-| Entropy of formation; _printed: ΔSf_ | -12.13 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 45; `ORC-FCNAPG2RML.04dcb1` |  |
-| Entropy of formation; _printed: ΔSf_ | -13.3951 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 44; `ORC-VXXWESIF2L.c138cc` |  |
-| Entropy of formation; _printed: ΔSf_ | -5.75373 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 21; `ORC-3LROBZR2AI.086407` |  |
-| Entropy of formation; _printed: ΔSf_ | -7.93641 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 20; `ORC-6Q36JYCSJN.ac47f6` |  |
-| Entropy of formation; _printed: ΔSf_ | -6.41807 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 22; `ORC-ELZ4V7PWAT.6b7a38` |  |
-| Entropy of formation; _printed: ΔSf_ | -18.08 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 24; `ORC-MO254WUMM4.1595bc` |  |
-| Entropy of formation; _printed: ΔSf_ | -9.93 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 23; `ORC-N5RB2AHMFG.76e254` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.29661 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.4969f9` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.98435 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.ea8d20` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.50954 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.17c974` |  |
-| Entropy of formation; _printed: ΔSf_ | -11.34 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.fc9a7b` |  |
-| Entropy of formation; _printed: ΔSf_ | -15 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 60; `ORC-F5YP2I6EUK.3c0aed` |  |
-| Entropy of formation; _printed: ΔSf_ | -14.8 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.e0d83b` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -16.7617 kJ/mol-atom |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 32; `ORC-GZEEKA2PE2.181fbc` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -16.4405 kJ/mol-atom |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 34; `ORC-WCTLSAZAIK.0e3d43` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -14.0506 kJ/mol-atom |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 43; `ORC-AVFSVPV26U.93a9be` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -15.952 kJ/mol-atom |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 45; `ORC-FCNAPG2RML.893e50` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -17.3937 kJ/mol-atom |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 44; `ORC-VXXWESIF2L.243113` |  |
-| Gibbs energy of formation; _printed: ΔGf_ | -12.952 kJ/mol-atom |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 23; `ORC-N5RB2AHMFG.56ad9e` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.737 kJ/mol-atom | 1000 | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 35; `ORC-D5EPHVCXGY.308c0b` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -13.2695 kJ/mol-atom | 1000 | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 33; `ORC-NIWJB4B24L.014b18` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -11.901 kJ/mol-atom | 1000 | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 36; `ORC-YBPRCYZB2H.092f9b` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -10.883 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.31fd4f` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.9433 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.84e427` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.8285 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.556714` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -8.563 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.fcc4d7` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -10.3284 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.19116c` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.973 kJ/mol-atom | 1000 | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 46; `ORC-22LVMZZ7D6.086c37` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -17.7997 kJ/mol-atom | 1000 | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 42; `ORC-CVSNOPMSIV.2847c5` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.0604 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 21; `ORC-3LROBZR2AI.2d75d1` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -15.2241 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 20; `ORC-6Q36JYCSJN.21f155` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.9656 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 22; `ORC-ELZ4V7PWAT.b6f612` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -10.345 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 24; `ORC-MO254WUMM4.043e56` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.3242 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.fa11af` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -17.9224 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.78da2f` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -18.0893 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.08b04c` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -18.38 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.6b438e` |  |
-| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.921 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.d86a37` |  |
+| Entropy of formation; _printed: ΔSf_ | -11.16 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 35; `ORC-D5EPHVCXGY.dac7a2` |  |
+| Entropy of formation; _printed: ΔSf_ | -11.1051 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 32; `ORC-GZEEKA2PE2.30aedd` |  |
+| Entropy of formation; _printed: ΔSf_ | -8.16255 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 33; `ORC-NIWJB4B24L.a63896` |  |
+| Entropy of formation; _printed: ΔSf_ | -9.29977 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 34; `ORC-WCTLSAZAIK.93f449` |  |
+| Entropy of formation; _printed: ΔSf_ | -19.44 J/mol-atom/K |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 36; `ORC-YBPRCYZB2H.b17a1a` |  |
+| Entropy of formation; _printed: ΔSf_ | -8.81 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.e3c531` |  |
+| Entropy of formation; _printed: ΔSf_ | -6.4063 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.a412fa` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.97241 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.afa93c` |  |
+| Entropy of formation; _printed: ΔSf_ | -16.58 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.a1f388` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.50766 J/mol-atom/K |  | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.0a8898` |  |
+| Entropy of formation; _printed: ΔSf_ | -20.07 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 46; `ORC-22LVMZZ7D6.a6e148` |  |
+| Entropy of formation; _printed: ΔSf_ | -11.5731 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 43; `ORC-AVFSVPV26U.49e837` |  |
+| Entropy of formation; _printed: ΔSf_ | -14.5869 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 42; `ORC-CVSNOPMSIV.96fdb2` |  |
+| Entropy of formation; _printed: ΔSf_ | -12.13 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 45; `ORC-FCNAPG2RML.ce4cf1` |  |
+| Entropy of formation; _printed: ΔSf_ | -13.3951 J/mol-atom/K |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 44; `ORC-VXXWESIF2L.97dc65` |  |
+| Entropy of formation; _printed: ΔSf_ | -5.75373 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 21; `ORC-3LROBZR2AI.ccb99a` |  |
+| Entropy of formation; _printed: ΔSf_ | -7.93641 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 20; `ORC-6Q36JYCSJN.4a8b66` |  |
+| Entropy of formation; _printed: ΔSf_ | -6.41807 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 22; `ORC-ELZ4V7PWAT.68d1f0` |  |
+| Entropy of formation; _printed: ΔSf_ | -18.08 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 24; `ORC-MO254WUMM4.02545a` |  |
+| Entropy of formation; _printed: ΔSf_ | -9.93 J/mol-atom/K |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 23; `ORC-N5RB2AHMFG.090428` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.29661 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.3e81f2` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.98435 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.3cae6d` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.50954 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.5d7373` |  |
+| Entropy of formation; _printed: ΔSf_ | -11.34 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.7e0af5` |  |
+| Entropy of formation; _printed: ΔSf_ | -15 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 60; `ORC-F5YP2I6EUK.e72e7d` |  |
+| Entropy of formation; _printed: ΔSf_ | -14.8 J/mol-atom/K |  | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.003bde` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -16.7617 kJ/mol-atom |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 32; `ORC-GZEEKA2PE2.353487` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -16.4405 kJ/mol-atom |  | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 34; `ORC-WCTLSAZAIK.81e64d` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -14.0506 kJ/mol-atom |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 43; `ORC-AVFSVPV26U.5c1b0d` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -15.952 kJ/mol-atom |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 45; `ORC-FCNAPG2RML.95d8c3` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -17.3937 kJ/mol-atom |  | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 44; `ORC-VXXWESIF2L.3742d6` |  |
+| Gibbs energy of formation; _printed: ΔGf_ | -12.952 kJ/mol-atom |  | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 23; `ORC-N5RB2AHMFG.1dac23` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.737 kJ/mol-atom | 1000 | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 35; `ORC-D5EPHVCXGY.494c42` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -13.2695 kJ/mol-atom | 1000 | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 33; `ORC-NIWJB4B24L.1e59b3` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -11.901 kJ/mol-atom | 1000 | Ce16Ru9; _alloy: Ru 0.36_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 36; `ORC-YBPRCYZB2H.b82ea2` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -10.883 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 4; `ORC-4MMXHXNUY5.f17622` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.9433 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 1; `ORC-BDVKAFBZWB.c3fe1c` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.8285 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 3; `ORC-HHV7SUKI5U.16d240` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -8.563 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 5; `ORC-MAZQSWPJOR.002385` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -10.3284 kJ/mol-atom | 1000 | Ce3Ru; _alloy: Ce 0.75, Ru 0.25_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 2; `ORC-VJ6JMVLWWW.3f8061` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.973 kJ/mol-atom | 1000 | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 46; `ORC-22LVMZZ7D6.59b68f` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -17.7997 kJ/mol-atom | 1000 | Ce4Ru3; _alloy: Ru 0.428571_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 42; `ORC-CVSNOPMSIV.62c634` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -12.0604 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 21; `ORC-3LROBZR2AI.1c6e2f` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -15.2241 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 20; `ORC-6Q36JYCSJN.c827a1` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.9656 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 22; `ORC-ELZ4V7PWAT.7bc921` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -10.345 kJ/mol-atom | 1000 | Ce7Ru3; _alloy: Ru 0.3_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 24; `ORC-MO254WUMM4.4676ef` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.3242 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 55; `ORC-6RD5OF4WPV.c26e1c` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -17.9224 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 54; `ORC-7MC7PKE2T6.2404eb` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -18.0893 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023 | Table 3, p. 9, row 56; `ORC-ANIKCUON47.8db5f5` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -18.38 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 58; `ORC-DC7JN3FBWG.815bce` |  |
+| Gibbs energy of formation; _printed: ΔGf at 1000 K_ | -14.921 kJ/mol-atom | 1000 | CeRu2; _alloy: Ce 0.333333, Ru 0.666667_ | model | [1] Kardellass 2023; _cites Selhaoui 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900125-x) | Table 3, p. 9, row 59; `ORC-ZDAXKNXMPW.71daf7` |  |
 
 ### Crystal structure (16)
 
@@ -218,10 +218,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -231,42 +231,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

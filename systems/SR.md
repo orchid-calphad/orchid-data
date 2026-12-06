@@ -44,8 +44,8 @@ Table: Enthalpies of formation, Sr system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Sr2Sr-C14 |  | 7.2511 kJ/mol-atom | 0 | unspecified |  |  | [2] Zhong 2006 | Table 2, p. 4, row 21; `ORC-RQ55AFCRKN.717e35` |  |
-| fcc-Sr |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [2] Zhong 2006 | Table 2, p. 4, row 23; `ORC-DOEYMK3VQU.b8835b` |  |
+| Sr2Sr-C14 |  | 7.2511 kJ/mol-atom | 0 | unspecified |  |  | [2] Zhong 2006 | Table 2, p. 4, row 21; `ORC-RQ55AFCRKN.fe9371` |  |
+| fcc-Sr |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [2] Zhong 2006 | Table 2, p. 4, row 23; `ORC-DOEYMK3VQU.fb1d88` |  |
 
 ## Other properties
 
@@ -57,8 +57,8 @@ Table: Crystal structure, Sr system
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 6.027 Å | 0 | (αSr); _alloy: Sr 1_ | DFT | [3] Li 2013 | Table 1, p. 2, row 9; `ORC-NQIJXF4SO6` |  |
 | Lattice a | 4.745 Å | 0 | (βSr); _alloy: Sr 1_ | DFT | [3] Li 2013 | Table 1, p. 2, row 11; `ORC-L6FGRFDWTW` |  |
-| Lattice a; _printed: a_ | 7.814 Å | 0 | Sr2Sr-C14; _alloy: Sr 1_ | unspecified | [2] Zhong 2006 | Table 2, p. 4, row 21; `ORC-Y36R4BP6LS.769570` |  |
-| Lattice a; _printed: a (=b=c)_ | 5.996 Å | 0 | fcc-Sr; _alloy: Sr 1_ | unspecified | [2] Zhong 2006 | Table 2, p. 4, row 23; `ORC-KZM2BXSYZE.ab157e` |  |
+| Lattice a; _printed: a_ | 7.814 Å | 0 | Sr2Sr-C14; _alloy: Sr 1_ | unspecified | [2] Zhong 2006 | Table 2, p. 4, row 21; `ORC-Y36R4BP6LS.18b40a` |  |
+| Lattice a; _printed: a (=b=c)_ | 5.996 Å | 0 | fcc-Sr; _alloy: Sr 1_ | unspecified | [2] Zhong 2006 | Table 2, p. 4, row 23; `ORC-KZM2BXSYZE.d97b6c` |  |
 | Lattice a | 6.084 Å | 273.5 | fcc (αSr); _fcc (αSr): _ | unspecified | [4] Smith 1988; _cites ref. 2_ | Table I, p. 2, row 3; `ORC-26VKSVNYGV` |  |
 | Lattice a | 6.023 Å | 298.15 | (αSr); _alloy: Sr 1_ | unspecified | [5] Wang 2014 | Table 1, p. 2, row 4; `ORC-2GGDVSH3QM` |  |
 | Lattice a | 6.076 Å | 298.15 | (αSr); _alloy: Sr 1_ | unspecified | [5] Wang 2014 | Table 1, p. 2, row 3; `ORC-7552A6G3HS` |  |
@@ -70,9 +70,9 @@ Table: Crystal structure, Sr system
 | Lattice a | 4.87 Å | 658 | bcc (βSr); _bcc (βSr): _ | unspecified | [4] Smith 1988; _cites ref. 2_ | Table I, p. 2, row 4; `ORC-Y2WBEPJKEB` |  |
 | Lattice a | 6.084 Å | 820 (\<) | (αSr); _alloy: Sr 1_ | model | [7] Chen 2012; _cites King 1981_ [doi](https://doi.org/10.1007/bf02868307) | Table 2, p. 2, row 6; `ORC-UB4M26JPCB` |  |
 | Lattice a | 4.87 Å | 1050 (\<) | (βSr); _alloy: Sr 1_ | model | [7] Chen 2012; _cites Massalski 1986_ | Table 2, p. 2, row 7; `ORC-XPUENI5DLN` |  |
-| Lattice c; _printed: c_ | 12.84 Å | 0 | Sr2Sr-C14; _alloy: Sr 1_ | unspecified | [2] Zhong 2006 | Table 2, p. 4, row 21; `ORC-Y36R4BP6LS.b23930` |  |
-| volume; _printed: V_ | 54.54 Å3/atom | 0 | fcc-Sr; _alloy: Sr 1_ | model | [6] Zhou 2014 | Table 3, p. 4, row 5; `ORC-3AHMXPM4R5.647914` |  |
-| volume; _printed: V_ | 56.3 Å3/atom |  | fcc-Sr; _alloy: Sr 1_ | experimental | [6] Zhou 2014; _cites Anderson 1990_ [doi](https://doi.org/10.1103/physrevb.41.3329) | Table 3, p. 4, row 6; `ORC-LUXDAUMY2C.39bf98` |  |
+| Lattice c; _printed: c_ | 12.84 Å | 0 | Sr2Sr-C14; _alloy: Sr 1_ | unspecified | [2] Zhong 2006 | Table 2, p. 4, row 21; `ORC-Y36R4BP6LS.56c2ad` |  |
+| volume; _printed: V_ | 54.54 Å3/atom | 0 | fcc-Sr; _alloy: Sr 1_ | model | [6] Zhou 2014 | Table 3, p. 4, row 5; `ORC-3AHMXPM4R5.8c4e75` |  |
+| volume; _printed: V_ | 56.3 Å3/atom |  | fcc-Sr; _alloy: Sr 1_ | experimental | [6] Zhou 2014; _cites Anderson 1990_ [doi](https://doi.org/10.1103/physrevb.41.3329) | Table 3, p. 4, row 6; `ORC-LUXDAUMY2C.e77024` |  |
 
 ### Other property (2)
 
@@ -80,8 +80,8 @@ Table: Other property, Sr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B_ | 11.443 GPa | 0 | fcc-Sr; _alloy: Sr 1_ | model | [6] Zhou 2014 | Table 3, p. 4, row 5; `ORC-3AHMXPM4R5.6eec5a` |  |
-| bulk modulus; _printed: B_ | 11.88 GPa |  | fcc-Sr; _alloy: Sr 1_ | experimental | [6] Zhou 2014; _cites Anderson 1990_ [doi](https://doi.org/10.1103/physrevb.41.3329) | Table 3, p. 4, row 6; `ORC-LUXDAUMY2C.00c599` |  |
+| bulk modulus; _printed: B_ | 11.443 GPa | 0 | fcc-Sr; _alloy: Sr 1_ | model | [6] Zhou 2014 | Table 3, p. 4, row 5; `ORC-3AHMXPM4R5.70483c` |  |
+| bulk modulus; _printed: B_ | 11.88 GPa |  | fcc-Sr; _alloy: Sr 1_ | experimental | [6] Zhou 2014; _cites Anderson 1990_ [doi](https://doi.org/10.1103/physrevb.41.3329) | Table 3, p. 4, row 6; `ORC-LUXDAUMY2C.1d1cdd` |  |
 
 ## Sources
 
@@ -97,8 +97,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -108,22 +108,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

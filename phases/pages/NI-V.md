@@ -40,49 +40,49 @@ _tdb: _tdb:NiV-01Wat.tdb:BCC_A2, tdb:NiV-10Kab.tdb:BCC_A2, tdb:NiV-18Pan.tdb:BCC
 
 ### TDB models of BCC_A2 (7): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): BCC_A2, type code %B, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): BCC_A2, type code %B, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : NI V% : VA : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): BCC_A2, type code %B, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): BCC_A2, type code %B, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : NI V% : VA : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): BCC_A2, type code %B, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): BCC_A2, type code %B, sha256 `18c5215f577364d8…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NI V% : VA : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): BCC_A2, type code %B, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): BCC_A2, type code %B, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NI V% : VA : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): BCC_A2, type code %B, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): BCC_A2, type code %B, sha256 `280f505b819a27e3…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : NI V% : VA : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): BCC_A2, type code %B, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): BCC_A2, type code %B, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : NI V% : VA : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): BCC_A2, type code %B, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): BCC_A2, type code %B, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -127,42 +127,42 @@ _tdb: _tdb:NiV-01Wat.tdb:SIGMA_D8B, tdb:NiV-18Pan.tdb:SIGMA_D8B, tdb:NiV-19Noo-f
 
 ### TDB models of SIGMA_D8B (6): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): SIGMA_D8B, type code %, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): SIGMA_D8B, type code %, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 79: PHASE SIGMA_D8B % 3 10 4 16 !
 80: CONST SIGMA_D8B : NI V : V : NI V : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): SIGMA_D8B, type code %, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): SIGMA_D8B, type code %, sha256 `18c5215f577364d8…`
 
 ~~~~text
 58: PHASE SIGMA_D8B % 3 10 4 16 !
 59: CONST SIGMA_D8B : NI V : V : NI V : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): SIGMA_D8B, type code %P, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): SIGMA_D8B, type code %P, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 63: PHASE SIGMA_D8B %P 5 2 4 8 8 8 !
 64: CONST SIGMA_D8B : NI V : NI V : NI V : NI V : NI V : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): SIGMA_D8B, type code %, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): SIGMA_D8B, type code %, sha256 `280f505b819a27e3…`
 
 ~~~~text
 58: PHASE SIGMA_D8B % 3 10 4 16 !
 59: CONST SIGMA_D8B : NI V : NI V : NI V : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): SIGMA_D8B, type code %, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): SIGMA_D8B, type code %, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 59: PHASE SIGMA_D8B % 2 10 20 !
 60: CONST SIGMA_D8B : NI% V : NI V% : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): SIGMA_D8B, type code %, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): SIGMA_D8B, type code %, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 66: PHASE SIGMA_D8B % 3 10 4 16 !
@@ -199,7 +199,7 @@ _tdb: _tdb:NiV-19Noo-full.tdb:DIS_SIGMA
 
 ### TDB models of DIS_SIGMA (1): PHASE and CONSTITUENT statements as written
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): DIS_SIGMA, type code %, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): DIS_SIGMA, type code %, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 58: PHASE DIS_SIGMA % 1 1 !
@@ -226,49 +226,49 @@ _tdb: _tdb:NiV-01Wat.tdb:FCC_A1, tdb:NiV-10Kab.tdb:FCC_A1, tdb:NiV-18Pan.tdb:FCC
 
 ### TDB models of FCC_A1 (7): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): FCC_A1, type code %A, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): FCC_A1, type code %A, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 44: PHASE FCC_A1 %A 2 1 1 !
 45: CONST FCC_A1 : NI% V : VA : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): FCC_A1, type code %A, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): FCC_A1, type code %A, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : NI% V : VA : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): FCC_A1, type code %A, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): FCC_A1, type code %A, sha256 `18c5215f577364d8…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NI% V : VA : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): FCC_A1, type code %A, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): FCC_A1, type code %A, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NI% V : VA : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): FCC_A1, type code %A, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): FCC_A1, type code %A, sha256 `280f505b819a27e3…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : NI% V : VA : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): FCC_A1, type code %A, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): FCC_A1, type code %A, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : NI% V : VA : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): FCC_A1, type code %A, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): FCC_A1, type code %A, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -306,49 +306,49 @@ _tdb: _tdb:NiV-01Wat.tdb:HCP_A3, tdb:NiV-10Kab.tdb:HCP_A3, tdb:NiV-18Pan.tdb:HCP
 
 ### TDB models of HCP_A3 (7): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): HCP_A3, type code %A, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): HCP_A3, type code %A, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : NI V : VA : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): HCP_A3, type code %A, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): HCP_A3, type code %A, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : NI V : VA : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): HCP_A3, type code %A, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): HCP_A3, type code %A, sha256 `18c5215f577364d8…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NI V : VA : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): HCP_A3, type code %A, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): HCP_A3, type code %A, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NI V : VA : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): HCP_A3, type code %A, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): HCP_A3, type code %A, sha256 `280f505b819a27e3…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : NI V : VA : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): HCP_A3, type code %A, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): HCP_A3, type code %A, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : NI V : VA : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): HCP_A3, type code %A, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): HCP_A3, type code %A, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
@@ -383,49 +383,49 @@ _tdb: _tdb:NiV-01Wat.tdb:LIQUID, tdb:NiV-10Kab.tdb:LIQUID, tdb:NiV-18Pan.tdb:LIQ
 
 ### TDB models of LIQUID (7): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): LIQUID, type code %, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): LIQUID, type code %, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
 40: CONST LIQUID:L : NI V : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): LIQUID, type code %, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): LIQUID, type code %, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : NI V : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): LIQUID, type code %, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): LIQUID, type code %, sha256 `18c5215f577364d8…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NI V : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): LIQUID, type code %, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): LIQUID, type code %, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NI V : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): LIQUID, type code %, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): LIQUID, type code %, sha256 `280f505b819a27e3…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : NI V : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): LIQUID, type code %, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): LIQUID, type code %, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : NI V : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): LIQUID, type code %, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): LIQUID, type code %, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -466,49 +466,49 @@ _tdb: _tdb:NiV-01Wat.tdb:NI2V, tdb:NiV-10Kab.tdb:NI2V, tdb:NiV-18Pan.tdb:NI2V, t
 
 ### TDB models of NI2V (7): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): NI2V, type code %, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): NI2V, type code %, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 64: PHASE NI2V % 2 2 1 !
 65: CONST NI2V : NI : V : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): NI2V, type code %, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): NI2V, type code %, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 51: PHASE NI2V % 2 2 1 !
 52: CONST NI2V : NI : V : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): NI2V, type code %, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): NI2V, type code %, sha256 `18c5215f577364d8…`
 
 ~~~~text
 48: PHASE NI2V % 2 2 1 !
 49: CONST NI2V : NI : V : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): NI2V, type code %, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): NI2V, type code %, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 53: PHASE NI2V % 2 2 1 !
 54: CONST NI2V : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): NI2V, type code %, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): NI2V, type code %, sha256 `280f505b819a27e3…`
 
 ~~~~text
 53: PHASE NI2V % 2 2 1 !
 54: CONST NI2V : NI : V : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): NI2V, type code %, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): NI2V, type code %, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 49: PHASE NI2V % 2 2 1 !
 50: CONST NI2V : NI : V : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): NI2V, type code %, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): NI2V, type code %, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 51: PHASE NI2V % 2 2 1 !
@@ -553,14 +553,14 @@ _tdb: _tdb:NiV-18Pan.tdb:NI2V7_A15, tdb:NiV-98Kor-LB.tdb:NI2V7_A15
 
 ### TDB models of NI2V7_A15 (2): PHASE and CONSTITUENT statements as written
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): NI2V7_A15, type code %, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): NI2V7_A15, type code %, sha256 `18c5215f577364d8…`
 
 ~~~~text
 53: PHASE NI2V7_A15 % 2 2 7 !
 54: CONST NI2V7_A15 : NI : V : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): NI2V7_A15, type code %, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): NI2V7_A15, type code %, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 56: PHASE NI2V7_A15 % 2 2 7 !
@@ -597,49 +597,49 @@ _tdb: _tdb:NiV-01Wat.tdb:NI3V_D022, tdb:NiV-10Kab.tdb:NI3V_D022, tdb:NiV-18Pan.t
 
 ### TDB models of NI3V_D022 (7): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): NI3V_D022, type code %, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): NI3V_D022, type code %, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 59: PHASE NI3V_D022 % 2 3 1 !
 60: CONST NI3V_D022 : NI% V : NI V% : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): NI3V_D022, type code %, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): NI3V_D022, type code %, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 46: PHASE NI3V_D022 % 2 3 1 !
 47: CONST NI3V_D022 : NI% V : NI V% : !
 ~~~~
 
-[NiV-18Pan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-18Pan.tdb): NI3V_D022, type code %, sha256 `18c5215f577364d8…`
+[NiV-18Pan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-18Pan.tdb): NI3V_D022, type code %, sha256 `18c5215f577364d8…`
 
 ~~~~text
 43: PHASE NI3V_D022 % 2 3 1 !
 44: CONST NI3V_D022 : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): NI3V_D022, type code %, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): NI3V_D022, type code %, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 48: PHASE NI3V_D022 % 2 3 1 !
 49: CONST NI3V_D022 : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): NI3V_D022, type code %, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): NI3V_D022, type code %, sha256 `280f505b819a27e3…`
 
 ~~~~text
 48: PHASE NI3V_D022 % 2 3 1 !
 49: CONST NI3V_D022 : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): NI3V_D022, type code %, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): NI3V_D022, type code %, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 44: PHASE NI3V_D022 % 2 3 1 !
 45: CONST NI3V_D022 : NI% V : NI V% : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): NI3V_D022, type code %, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): NI3V_D022, type code %, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 46: PHASE NI3V_D022 % 2 3 1 !
@@ -679,14 +679,14 @@ _tdb: _tdb:NiV-19Noo-full.tdb:NI8V, tdb:NiV-19Noo-simple.tdb:NI8V
 
 ### TDB models of NI8V (2): PHASE and CONSTITUENT statements as written
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): NI8V, type code %, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): NI8V, type code %, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 43: PHASE NI8V % 3 8 8 2 !
 44: CONST NI8V : NI% V : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): NI8V, type code %, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): NI8V, type code %, sha256 `280f505b819a27e3…`
 
 ~~~~text
 43: PHASE NI8V % 2 8 1 !
@@ -720,28 +720,28 @@ _tdb: _tdb:NiV-01Wat.tdb:NIV3_A15, tdb:NiV-19Noo-full.tdb:NIV3_A15, tdb:NiV-19No
 
 ### TDB models of NIV3_A15 (4): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): NIV3_A15, type code %, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): NIV3_A15, type code %, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 69: PHASE NIV3_A15 % 2 0.225 0.775 !
 70: CONST NIV3_A15 : NI : V : !
 ~~~~
 
-[NiV-19Noo-full.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-full.tdb): NIV3_A15, type code %, sha256 `e44cbfbdf39108b1…`
+[NiV-19Noo-full.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-full.tdb): NIV3_A15, type code %, sha256 `e44cbfbdf39108b1…`
 
 ~~~~text
 68: PHASE NIV3_A15 % 2 1 3 !
 69: CONST NIV3_A15 : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Noo-simple.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Noo-simple.tdb): NIV3_A15, type code %, sha256 `280f505b819a27e3…`
+[NiV-19Noo-simple.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Noo-simple.tdb): NIV3_A15, type code %, sha256 `280f505b819a27e3…`
 
 ~~~~text
 63: PHASE NIV3_A15 % 2 1 3 !
 64: CONST NIV3_A15 : NI% V : NI V% : !
 ~~~~
 
-[NiV-19Zou.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-19Zou.tdb): NIV3_A15, type code %, sha256 `cab38dd7f44a0129…`
+[NiV-19Zou.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-19Zou.tdb): NIV3_A15, type code %, sha256 `cab38dd7f44a0129…`
 
 ~~~~text
 54: PHASE NIV3_A15 % 2 1 3 !
@@ -772,21 +772,21 @@ _tdb: _tdb:NiV-01Wat.tdb:SIGMA_OLD, tdb:NiV-10Kab.tdb:SIGMA_OLD, tdb:NiV-98Kor-L
 
 ### TDB models of SIGMA_OLD (3): PHASE and CONSTITUENT statements as written
 
-[NiV-01Wat.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-01Wat.tdb): SIGMA_OLD, type code %, sha256 `cd99dd38bf6fcab8…`
+[NiV-01Wat.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-01Wat.tdb): SIGMA_OLD, type code %, sha256 `cd99dd38bf6fcab8…`
 
 ~~~~text
 74: PHASE SIGMA_OLD % 3 8 4 18 !
 75: CONST SIGMA_OLD : NI : V : NI V : !
 ~~~~
 
-[NiV-10Kab.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-10Kab.tdb): SIGMA_OLD, type code %, sha256 `328d1c8d6ac9314a…`
+[NiV-10Kab.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-10Kab.tdb): SIGMA_OLD, type code %, sha256 `328d1c8d6ac9314a…`
 
 ~~~~text
 61: PHASE SIGMA_OLD % 3 8 4 18 !
 62: CONST SIGMA_OLD : NI : V : NI V : !
 ~~~~
 
-[NiV-98Kor-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiV-98Kor-LB.tdb): SIGMA_OLD, type code %, sha256 `7b4eb525c5232690…`
+[NiV-98Kor-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiV-98Kor-LB.tdb): SIGMA_OLD, type code %, sha256 `7b4eb525c5232690…`
 
 ~~~~text
 61: PHASE SIGMA_OLD % 3 8 4 18 !
@@ -802,8 +802,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -813,22 +813,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

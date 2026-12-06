@@ -78,19 +78,19 @@ Table: Enthalpies of formation, Cr–Fe system (13)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| σ |  | 4.62 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-JXWLYB6EB6.aed6eb` |  |
-| σ |  | 4.94 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-JXWLYB6EB6.e96724` |  |
-| σ |  | 5.62 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-M7EPAXOZ4E.1c457e` |  |
-| σ |  | 5.69 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-M7EPAXOZ4E.94465f` |  |
-| σ |  | 12.35 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-I4IFEBTBVT.c4ebc8` |  |
-| σ |  | 13.2 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 2, p. 5, row 1; `ORC-LETLE5A27M` |  |
-| σ |  | 13.52 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-I4IFEBTBVT.3800d2` |  |
-| σ |  | 14.04 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-BTP4CUVFAO.4fd5d4` |  |
-| σ |  | 14.11 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-BTP4CUVFAO.ce1ac2` |  |
-| σ |  | 14.89 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-SCIFYGD7YR.8ae027` |  |
-| σ |  | 15.27 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-W5E7BGYBF2.7dbe14` |  |
-| σ |  | 18.4 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-W5E7BGYBF2.688a59` |  |
-| σ |  | 19.74 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-SCIFYGD7YR.a6aba2` |  |
+| σ |  | 4.62 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-JXWLYB6EB6.970d73` |  |
+| σ |  | 4.94 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-JXWLYB6EB6.787cf9` |  |
+| σ |  | 5.62 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-M7EPAXOZ4E.d7bd4f` |  |
+| σ |  | 5.69 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-M7EPAXOZ4E.3889ed` |  |
+| σ |  | 12.35 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-I4IFEBTBVT.ecb56f` |  |
+| σ |  | 13.2 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 2, p. 5, row 1; `ORC-LETLE5A27M.28bf14` |  |
+| σ |  | 13.52 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-I4IFEBTBVT.5a97c2` |  |
+| σ |  | 14.04 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-BTP4CUVFAO.de576e` |  |
+| σ |  | 14.11 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-BTP4CUVFAO.7adbcb` |  |
+| σ |  | 14.89 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-SCIFYGD7YR.c3ddf4` |  |
+| σ |  | 15.27 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-W5E7BGYBF2.c77e15` |  |
+| σ |  | 18.4 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-W5E7BGYBF2.8e2e56` |  |
+| σ |  | 19.74 kJ/mol-atom | 0 | DFT |  |  | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-SCIFYGD7YR.63859c` |  |
 
 ## Other properties
 
@@ -121,7 +121,7 @@ Table: Mixing / partial, Cr–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -9.782 kJ/mol-atom |  | fcc; _alloy: Cr 0.5, Fe 0.5_ | DFT | [4] Bracq 2021 | Table 1, p. 4, row 5; `ORC-T3N36DZ6HL.d4e9e0` |  |
+| Enthalpy of mixing; _printed: ΔmixH^SQS_ | -9.782 kJ/mol-atom |  | fcc; _alloy: Cr 0.5, Fe 0.5_ | DFT | [4] Bracq 2021 | Table 1, p. 4, row 5; `ORC-T3N36DZ6HL.f1804d` |  |
 
 ### Crystal structure (25)
 
@@ -129,30 +129,30 @@ Table: Crystal structure, Cr–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a (Ferromagnetic)_ | 8.64 Å | 0 | σ; _alloy: Fe 0.466667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-7AKNN7OGAT.20c3ee` |  |
-| Lattice a; _printed: a (Non magnetic)_ | 8.42 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.1e2942` |  |
-| Lattice a; _printed: a (Ferromagnetic)_ | 8.44 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.d1d973` |  |
-| Lattice a; _printed: a (Ferromagnetic)_ | 8.66 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.046cf7` |  |
-| Lattice a; _printed: a (Non magnetic)_ | 8.48 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.208ca0` |  |
-| Lattice a; _printed: a (Ferromagnetic)_ | 8.6 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.235435` |  |
-| Lattice a; _printed: a (Non magnetic)_ | 8.43 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.39c458` |  |
-| Lattice a; _printed: a (Non magnetic)_ | 9.14 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.93f167` |  |
-| Lattice a; _printed: a (Ferromagnetic)_ | 8.69 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.a00355` |  |
-| Lattice a; _printed: a (Non magnetic)_ | 8.71 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.202c70` |  |
-| Lattice a; _printed: a (Ferromagnetic)_ | 8.735 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.b503c7` |  |
+| Lattice a; _printed: a (Ferromagnetic)_ | 8.64 Å | 0 | σ; _alloy: Fe 0.466667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-7AKNN7OGAT.f674d7` |  |
+| Lattice a; _printed: a (Non magnetic)_ | 8.42 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.02d95e` |  |
+| Lattice a; _printed: a (Ferromagnetic)_ | 8.44 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.53d0c0` |  |
+| Lattice a; _printed: a (Ferromagnetic)_ | 8.66 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.499fe2` |  |
+| Lattice a; _printed: a (Non magnetic)_ | 8.48 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.c9729b` |  |
+| Lattice a; _printed: a (Non magnetic)_ | 8.43 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.006656` |  |
+| Lattice a; _printed: a (Ferromagnetic)_ | 8.6 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.59ae95` |  |
+| Lattice a; _printed: a (Ferromagnetic)_ | 8.69 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.622c6c` |  |
+| Lattice a; _printed: a (Non magnetic)_ | 9.14 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.e4b29a` |  |
+| Lattice a; _printed: a (Non magnetic)_ | 8.71 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.3cfa49` |  |
+| Lattice a; _printed: a (Ferromagnetic)_ | 8.735 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.beaeb2` |  |
 | Lattice a | 8.7961 Å | 298.15 | σ-CrFe; _alloy: Fe 0.5_ | unspecified | [1] Jacob 2018; _cites Yakel 1983_ [doi](https://doi.org/10.1107/s0108768183001974) | Table 1, p. 3, row 3; `ORC-6REY33BWWB.12e175` |  |
-| Lattice c; _printed: c (Non magnetic)_ | 4.44 Å | 0 | σ; _alloy: Fe 0.466667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-7AKNN7OGAT.38e5f0` |  |
-| Lattice c; _printed: c (Ferromagnetic)_ | 4.39 Å | 0 | σ; _alloy: Fe 0.466667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-7AKNN7OGAT.4b5c24` |  |
-| Lattice c; _printed: c (Non magnetic)_ | 4.44 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.0bf1d2` |  |
-| Lattice c; _printed: c (Ferromagnetic)_ | 4.54 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.19d2ac` |  |
-| Lattice c; _printed: c (Ferromagnetic)_ | 4.58 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.2b7e65` |  |
-| Lattice c; _printed: c (Non magnetic)_ | 4.51 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.9b0599` |  |
-| Lattice c; _printed: c (Ferromagnetic)_ | 4.58 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.8fa386` |  |
-| Lattice c; _printed: c (Non magnetic)_ | 4.62 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.ae28a2` |  |
-| Lattice c; _printed: c (Non magnetic)_ | 6.04 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.5aa5f5` |  |
-| Lattice c; _printed: c (Ferromagnetic)_ | 4.43 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.cdf485` |  |
-| Lattice c; _printed: c (Non magnetic)_ | 4.54 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.6e39e0` |  |
-| Lattice c; _printed: c (Ferromagnetic)_ | 4.55 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.d4e5fe` |  |
+| Lattice c; _printed: c (Ferromagnetic)_ | 4.39 Å | 0 | σ; _alloy: Fe 0.466667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-7AKNN7OGAT.35e330` |  |
+| Lattice c; _printed: c (Non magnetic)_ | 4.44 Å | 0 | σ; _alloy: Fe 0.466667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 4; `ORC-7AKNN7OGAT.a22055` |  |
+| Lattice c; _printed: c (Non magnetic)_ | 4.44 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.1b585a` |  |
+| Lattice c; _printed: c (Ferromagnetic)_ | 4.54 Å | 0 | σ; _alloy: Fe 0.866667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 7; `ORC-AOBXXA4MVA.dcaebb` |  |
+| Lattice c; _printed: c (Ferromagnetic)_ | 4.58 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.482ec4` |  |
+| Lattice c; _printed: c (Non magnetic)_ | 4.51 Å | 0 | σ; _alloy: Fe 0.666667_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 6; `ORC-H7UW4NDGD2.5c2f62` |  |
+| Lattice c; _printed: c (Ferromagnetic)_ | 4.58 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.57c393` |  |
+| Lattice c; _printed: c (Non magnetic)_ | 4.62 Å | 0 | σ; _alloy: Fe 0.533333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 5; `ORC-LIW33O4HYI.6f5074` |  |
+| Lattice c; _printed: c (Non magnetic)_ | 6.04 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.a5cc98` |  |
+| Lattice c; _printed: c (Ferromagnetic)_ | 4.43 Å | 0 | σ; _alloy: Fe 0.333333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 3; `ORC-LTOFWDR6Z2.c98b61` |  |
+| Lattice c; _printed: c (Non magnetic)_ | 4.54 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.583688` |  |
+| Lattice c; _printed: c (Ferromagnetic)_ | 4.55 Å | 0 | σ; _alloy: Fe 0.133333_ | DFT | [1] Jacob 2018 | Table 2, p. 5, row 2; `ORC-V6MNR72WGI.6c79dd` |  |
 | Lattice c | 4.5605 Å | 298.15 | σ-CrFe; _alloy: Fe 0.5_ | unspecified | [1] Jacob 2018; _cites Yakel 1983_ [doi](https://doi.org/10.1107/s0108768183001974) | Table 1, p. 3, row 3; `ORC-6REY33BWWB.b8b896` |  |
 
 ## Sources
@@ -166,10 +166,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -179,42 +179,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

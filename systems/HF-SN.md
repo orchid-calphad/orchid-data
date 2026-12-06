@@ -78,18 +78,18 @@ Table: Enthalpies of formation, Hf–Sn system (12)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| 40-HfSn |  | -28.18 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 16; `ORC-FKEGO7DKLX.6c408a` |  |
-| B11-HfSn |  | -25.51 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 18; `ORC-VKNT6H6Q7M.01074a` |  |
-| B20-HfSn |  | -28 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 17; `ORC-4RVXMDB5ME.491357` |  |
-| B27-HfSn |  | -21.96 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-TBEHUAZGE2.96fbaa` |  |
-| B33-HfSn |  | -20.38 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-F7FLM2AC4Y.25fd4a` |  |
-| B35-HfSn |  | 1.62 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 24; `ORC-IE5F2SYQF3.0bc804` |  |
-| Bh-HfSn |  | -26.64 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 19; `ORC-PCVMNCQBC7.d665b4` |  |
-| Bx-HfSn |  | -20.07 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 23; `ORC-JN4L7YGGMI.f48fc1` |  |
-| D88-Hf5Sn3 |  | -37.57 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 14; `ORC-6HY3HTMIF5.007046` |  |
-| D88-Hf5Sn4 |  | -39.24 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 15; `ORC-5J7TESTKGI.210add` |  |
-| HfSn2 |  | -27.99 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 25; `ORC-FXEWIXVKMN.99ed54` |  |
-| L10-HfSn |  | -22.76 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 20; `ORC-OIOD5DM4V3.a071b6` |  |
+| 40-HfSn |  | -28.18 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 16; `ORC-FKEGO7DKLX.7e90b0` |  |
+| B11-HfSn |  | -25.51 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 18; `ORC-VKNT6H6Q7M.297584` |  |
+| B20-HfSn |  | -28 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 17; `ORC-4RVXMDB5ME.6d57ac` |  |
+| B27-HfSn |  | -21.96 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-TBEHUAZGE2.d55250` |  |
+| B33-HfSn |  | -20.38 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-F7FLM2AC4Y.aa73e0` |  |
+| B35-HfSn |  | 1.62 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 24; `ORC-IE5F2SYQF3.ba303f` |  |
+| Bh-HfSn |  | -26.64 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 19; `ORC-PCVMNCQBC7.5e7920` |  |
+| Bx-HfSn |  | -20.07 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 23; `ORC-JN4L7YGGMI.fe9791` |  |
+| D88-Hf5Sn3 |  | -37.57 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 14; `ORC-6HY3HTMIF5.51cab3` |  |
+| D88-Hf5Sn4 |  | -39.24 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 15; `ORC-5J7TESTKGI.a6e8ed` |  |
+| HfSn2 |  | -27.99 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 25; `ORC-FXEWIXVKMN.322372` |  |
+| L10-HfSn |  | -22.76 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 20; `ORC-OIOD5DM4V3.889981` |  |
 
 ## Other properties
 
@@ -99,42 +99,42 @@ Table: Crystal structure, Hf–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 4.259 Å | 0 | 40-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 16; `ORC-L6WZFKHDQ6.fffba2` |  |
-| Lattice a; _printed: a_ | 3.906 Å | 0 | B11-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 18; `ORC-AXBYN7T6UU.8f70f4` |  |
-| Lattice a; _printed: a_ | 5.668 Å | 0 | B20-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 17; `ORC-MW4HAM62CG.a9bd7a` |  |
-| Lattice a; _printed: a_ | 7.251 Å | 0 | B27-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-V5LCSJP3WC.d5ba2f` |  |
-| Lattice a; _printed: a_ | 4.109 Å | 0 | B33-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-DDYSGQQR4H.c99fe4` |  |
-| Lattice a; _printed: a_ | 5.7 Å | 0 | B35-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 24; `ORC-DRJSJFY6DP.947007` |  |
-| Lattice a; _printed: a_ | 3.244 Å | 0 | Bh-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 19; `ORC-ICS7WYERUZ.929a10` |  |
-| Lattice a; _printed: a_ | 4.156 Å | 0 | Bx-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 23; `ORC-IJOPXO46R3.015d7e` |  |
-| Lattice a; _printed: a_ | 8.441 Å | 0 | D88-Hf5Sn3; _alloy: Sn 0.375_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 14; `ORC-JO2KWV5NVY.e99bf4` |  |
-| Lattice a; _printed: a_ | 8.766 Å | 0 | D88-Hf5Sn4; _alloy: Sn 0.444444_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 15; `ORC-CRRQ66Q7TY.32dbeb` |  |
+| Lattice a; _printed: a_ | 4.259 Å | 0 | 40-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 16; `ORC-L6WZFKHDQ6.36d551` |  |
+| Lattice a; _printed: a_ | 3.906 Å | 0 | B11-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 18; `ORC-AXBYN7T6UU.5f4ac4` |  |
+| Lattice a; _printed: a_ | 5.668 Å | 0 | B20-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 17; `ORC-MW4HAM62CG.151f90` |  |
+| Lattice a; _printed: a_ | 7.251 Å | 0 | B27-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-V5LCSJP3WC.5c3732` |  |
+| Lattice a; _printed: a_ | 4.109 Å | 0 | B33-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-DDYSGQQR4H.5d79d6` |  |
+| Lattice a; _printed: a_ | 5.7 Å | 0 | B35-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 24; `ORC-DRJSJFY6DP.3e8cae` |  |
+| Lattice a; _printed: a_ | 3.244 Å | 0 | Bh-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 19; `ORC-ICS7WYERUZ.8623e9` |  |
+| Lattice a; _printed: a_ | 4.156 Å | 0 | Bx-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 23; `ORC-IJOPXO46R3.74eda9` |  |
+| Lattice a; _printed: a_ | 8.441 Å | 0 | D88-Hf5Sn3; _alloy: Sn 0.375_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 14; `ORC-JO2KWV5NVY.f77685` |  |
+| Lattice a; _printed: a_ | 8.766 Å | 0 | D88-Hf5Sn4; _alloy: Sn 0.444444_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 15; `ORC-CRRQ66Q7TY.0dc8bd` |  |
 | Lattice a | 8.43 Å |  | Hf5Sn3; _alloy: Sn 0.375_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 9; `ORC-J2C7P26SAU.568c35` |  |
 | Lattice a | 8.752 Å |  | Hf5Sn4; _alloy: Sn 0.444444_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 11; `ORC-LZFQEXU55L.21e3d9` |  |
 | Lattice a | 5.657 Å |  | HfSn; _alloy: Sn 0.5_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 5; `ORC-YM7EY2VSI5` |  |
-| Lattice a; _printed: a_ | 5.54 Å | 0 | HfSn2; _alloy: Sn 0.666667_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 25; `ORC-QKMEPQ3XWE.8920e4` |  |
+| Lattice a; _printed: a_ | 5.54 Å | 0 | HfSn2; _alloy: Sn 0.666667_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 25; `ORC-QKMEPQ3XWE.55480a` |  |
 | Lattice a | 5.534 Å |  | HfSn2; _alloy: Sn 0.666667_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 7; `ORC-Z66CCKKGB5.b11b3e` |  |
-| Lattice a; _printed: a_ | 3.207 Å | 0 | L10-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 20; `ORC-XAHMC4PQZ5.f0725d` |  |
+| Lattice a; _printed: a_ | 3.207 Å | 0 | L10-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 20; `ORC-XAHMC4PQZ5.78f884` |  |
 | Lattice a | 8.36 Å | 298.15 | Hf5Sn3; _alloy: Sn 0.375_ | experimental | [1] Tang 2012; _cites Tsygamova 1971_ | Table 4, p. 5, row 8; `ORC-OIQKKDSGTT.430af5` |  |
 | Lattice a | 8.695 Å | 298.15 | Hf5Sn4; _alloy: Sn 0.444444_ | experimental | [1] Tang 2012; _cites Schubert 1962_ [doi](https://doi.org/10.1007/bf00595382) | Table 4, p. 5, row 10; `ORC-NBJJ3TKXQU.9a0d8b` |  |
 | Lattice a | 5.594 Å | 298.15 | HfSn; _alloy: Sn 0.5_ | experimental | [1] Tang 2012; _cites Schob 1964_ [doi](https://doi.org/10.1107/s0365110x64001025) | Table 4, p. 5, row 4; `ORC-GAVYOHDMLZ` |  |
 | Lattice a | 5.47 Å | 298.15 | HfSn2; _alloy: Sn 0.666667_ | experimental | [1] Tang 2012; _cites Schubert 1962_ [doi](https://doi.org/10.1007/bf00595382) | Table 4, p. 5, row 6; `ORC-3NEYMYXLEO.cd3c4e` |  |
-| Lattice b; _printed: b_ | 4.422 Å | 0 | B27-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-V5LCSJP3WC.6afd83` |  |
-| Lattice b; _printed: b_ | 10.598 Å | 0 | B33-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-DDYSGQQR4H.b582bd` |  |
-| Lattice c; _printed: c_ | 9.724 Å | 0 | 40-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 16; `ORC-L6WZFKHDQ6.4fe4db` |  |
-| Lattice c; _printed: c_ | 5.981 Å | 0 | B11-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 18; `ORC-AXBYN7T6UU.7b1917` |  |
-| Lattice c; _printed: c_ | 5.664 Å | 0 | B27-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-V5LCSJP3WC.90dc36` |  |
-| Lattice c; _printed: c_ | 4.222 Å | 0 | B33-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-DDYSGQQR4H.e74514` |  |
-| Lattice c; _printed: c_ | 5.312 Å | 0 | B35-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 24; `ORC-DRJSJFY6DP.475803` |  |
-| Lattice c; _printed: c_ | 4.902 Å | 0 | Bh-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 19; `ORC-ICS7WYERUZ.70244c` |  |
-| Lattice c; _printed: c_ | 21.252 Å | 0 | Bx-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 23; `ORC-IJOPXO46R3.abc06a` |  |
-| Lattice c; _printed: c_ | 5.728 Å | 0 | D88-Hf5Sn3; _alloy: Sn 0.375_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 14; `ORC-JO2KWV5NVY.2cb46f` |  |
-| Lattice c; _printed: c_ | 5.909 Å | 0 | D88-Hf5Sn4; _alloy: Sn 0.444444_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 15; `ORC-CRRQ66Q7TY.469577` |  |
+| Lattice b; _printed: b_ | 4.422 Å | 0 | B27-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-V5LCSJP3WC.14ec4c` |  |
+| Lattice b; _printed: b_ | 10.598 Å | 0 | B33-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-DDYSGQQR4H.0a4306` |  |
+| Lattice c; _printed: c_ | 9.724 Å | 0 | 40-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 16; `ORC-L6WZFKHDQ6.3621b5` |  |
+| Lattice c; _printed: c_ | 5.981 Å | 0 | B11-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 18; `ORC-AXBYN7T6UU.b73dba` |  |
+| Lattice c; _printed: c_ | 5.664 Å | 0 | B27-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 21; `ORC-V5LCSJP3WC.eba43f` |  |
+| Lattice c; _printed: c_ | 4.222 Å | 0 | B33-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 22; `ORC-DDYSGQQR4H.c18c8f` |  |
+| Lattice c; _printed: c_ | 5.312 Å | 0 | B35-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 24; `ORC-DRJSJFY6DP.701342` |  |
+| Lattice c; _printed: c_ | 4.902 Å | 0 | Bh-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 19; `ORC-ICS7WYERUZ.2413c4` |  |
+| Lattice c; _printed: c_ | 21.252 Å | 0 | Bx-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 23; `ORC-IJOPXO46R3.29366d` |  |
+| Lattice c; _printed: c_ | 5.728 Å | 0 | D88-Hf5Sn3; _alloy: Sn 0.375_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 14; `ORC-JO2KWV5NVY.d47446` |  |
+| Lattice c; _printed: c_ | 5.909 Å | 0 | D88-Hf5Sn4; _alloy: Sn 0.444444_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 15; `ORC-CRRQ66Q7TY.43f478` |  |
 | Lattice c | 5.711 Å |  | Hf5Sn3; _alloy: Sn 0.375_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 9; `ORC-J2C7P26SAU.2c8fce` |  |
 | Lattice c | 5.903 Å |  | Hf5Sn4; _alloy: Sn 0.444444_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 11; `ORC-LZFQEXU55L.3d9329` |  |
-| Lattice c; _printed: c_ | 7.768 Å | 0 | HfSn2; _alloy: Sn 0.666667_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 25; `ORC-QKMEPQ3XWE.ea7b39` |  |
+| Lattice c; _printed: c_ | 7.768 Å | 0 | HfSn2; _alloy: Sn 0.666667_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 25; `ORC-QKMEPQ3XWE.08a7af` |  |
 | Lattice c | 7.674 Å |  | HfSn2; _alloy: Sn 0.666667_ | unspecified | [1] Tang 2012 | Table 4, p. 5, row 7; `ORC-Z66CCKKGB5.4fddde` |  |
-| Lattice c; _printed: c_ | 4.281 Å | 0 | L10-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 20; `ORC-XAHMC4PQZ5.5a5e66` |  |
+| Lattice c; _printed: c_ | 4.281 Å | 0 | L10-HfSn; _alloy: Sn 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 20; `ORC-XAHMC4PQZ5.2e2da5` |  |
 | Lattice c | 5.71 Å | 298.15 | Hf5Sn3; _alloy: Sn 0.375_ | experimental | [1] Tang 2012; _cites Tsygamova 1971_ | Table 4, p. 5, row 8; `ORC-OIQKKDSGTT.0bf0a7` |  |
 | Lattice c | 5.872 Å | 298.15 | Hf5Sn4; _alloy: Sn 0.444444_ | experimental | [1] Tang 2012; _cites Schubert 1962_ [doi](https://doi.org/10.1007/bf00595382) | Table 4, p. 5, row 10; `ORC-NBJJ3TKXQU.d7ff70` |  |
 | Lattice c | 7.6 Å | 298.15 | HfSn2; _alloy: Sn 0.666667_ | experimental | [1] Tang 2012; _cites Schubert 1962_ [doi](https://doi.org/10.1007/bf00595382) | Table 4, p. 5, row 6; `ORC-3NEYMYXLEO.46cc50` |  |
@@ -148,10 +148,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -161,42 +161,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

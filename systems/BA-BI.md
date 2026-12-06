@@ -132,18 +132,18 @@ Table: Crystal structure, Ba–Bi system
 | Lattice c | 7.79 Å | 298.15 | Ba5Bi3; _alloy: Bi 0.375_ | experimental | [1] Liu 2019; _cites Calvert 1991_ | Table 1, p. 4, row 11; `ORC-NQRNNN5DHI.240c07` |  |
 | Lattice c | 5.17 Å | 298.15 | BaBi3; _alloy: Bi 0.75_ | DFT | [1] Liu 2019 | Table 1, p. 4, row 6; `ORC-PIPOHQL75B.a3aa18` |  |
 | Lattice c | 5.16 Å | 298.15 | BaBi3; _alloy: Bi 0.75_ | experimental | [1] Liu 2019; _cites Zhuravlev 1970_ | Table 1, p. 4, row 5; `ORC-PRR7LGZFRT.2354c1` |  |
-| Molar volume; _printed: V0_ | 40.345 Å3/atom |  | Ba11Bi10; _alloy: Bi 0.47619_ | experimental | [1] Liu 2019; _cites Derrien 2002_ [doi](https://doi.org/10.1006/jssc.2001.9470) | Table 2, p. 4, row 12; `ORC-7VP636AP5L.080e04` |  |
-| Molar volume; _printed: V0_ | 42.541 Å3/atom | 0 | Ba11Bi10; _alloy: Bi 0.47619_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 11; `ORC-IF5JXEEWRD.b5cbdf` |  |
-| Molar volume; _printed: V0_ | 46.117 Å3/atom | 0 | Ba2Bi; _alloy: Bi 0.333333_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 5; `ORC-2BKNZFALKM.5c7d4c` |  |
-| Molar volume; _printed: V0_ | 43.164 Å3/atom |  | Ba2Bi; _alloy: Bi 0.333333_ | experimental | [1] Liu 2019; _cites Martinez-Ripoll 1974_ [doi](https://doi.org/10.1107/s0567740874006261) | Table 2, p. 4, row 6; `ORC-WLF5EYEA73.a7270d` |  |
-| Molar volume; _printed: V0_ | 39.909 Å3/atom | 0 | Ba2Bi3; _alloy: Bi 0.6_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 16; `ORC-W7HKN4WGMK.6f3436` |  |
-| Molar volume; _printed: V0_ | 57.096 Å3/atom | 0 | Ba3Bi2; _alloy: Bi 0.4_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 15; `ORC-NCECYQJANM.c9c258` |  |
-| Molar volume; _printed: V0_ | 41.937 Å3/atom |  | Ba4Bi3; _alloy: Bi 0.428571_ | experimental | [1] Liu 2019; _cites Bin 2003_ | Table 2, p. 4, row 8; `ORC-JKKSMLKO5P.31e053` |  |
-| Molar volume; _printed: V0_ | 44.03 Å3/atom | 0 | Ba4Bi3; _alloy: Bi 0.428571_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 7; `ORC-NYOT274CEP.4c3ea1` |  |
-| Molar volume; _printed: V0_ | 45.922 Å3/atom | 0 | Ba5Bi3; _alloy: Bi 0.375_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 9; `ORC-EH6LVTPPR5.32e6c7` |  |
-| Molar volume; _printed: V0_ | 43.24 Å3/atom |  | Ba5Bi3; _alloy: Bi 0.375_ | experimental | [1] Liu 2019; _cites Eisenmann 1975_ [doi](https://doi.org/10.1515/znb-1975-1-218) | Table 2, p. 4, row 10; `ORC-SG2DAZAUJU.6cb3d2` |  |
-| Molar volume; _printed: V0_ | 34.779 Å3/atom | 0 | BaBi3; _alloy: Bi 0.75_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 13; `ORC-G2R6IYPYWJ.48b7ca` |  |
-| Molar volume; _printed: V0_ | 34.748 Å3/atom |  | BaBi3; _alloy: Bi 0.75_ | experimental | [1] Liu 2019; _cites Zhuravlev 1970_ | Table 2, p. 4, row 14; `ORC-SJIOGFW6PV.28dfe4` |  |
+| Molar volume; _printed: V0_ | 40.345 Å3/atom |  | Ba11Bi10; _alloy: Bi 0.47619_ | experimental | [1] Liu 2019; _cites Derrien 2002_ [doi](https://doi.org/10.1006/jssc.2001.9470) | Table 2, p. 4, row 12; `ORC-7VP636AP5L.228fd1` |  |
+| Molar volume; _printed: V0_ | 42.541 Å3/atom | 0 | Ba11Bi10; _alloy: Bi 0.47619_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 11; `ORC-IF5JXEEWRD.ea1a1d` |  |
+| Molar volume; _printed: V0_ | 46.117 Å3/atom | 0 | Ba2Bi; _alloy: Bi 0.333333_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 5; `ORC-2BKNZFALKM.517e1b` |  |
+| Molar volume; _printed: V0_ | 43.164 Å3/atom |  | Ba2Bi; _alloy: Bi 0.333333_ | experimental | [1] Liu 2019; _cites Martinez-Ripoll 1974_ [doi](https://doi.org/10.1107/s0567740874006261) | Table 2, p. 4, row 6; `ORC-WLF5EYEA73.0e4ab2` |  |
+| Molar volume; _printed: V0_ | 39.909 Å3/atom | 0 | Ba2Bi3; _alloy: Bi 0.6_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 16; `ORC-W7HKN4WGMK.ec8f7a` |  |
+| Molar volume; _printed: V0_ | 57.096 Å3/atom | 0 | Ba3Bi2; _alloy: Bi 0.4_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 15; `ORC-NCECYQJANM.ebebd0` |  |
+| Molar volume; _printed: V0_ | 41.937 Å3/atom |  | Ba4Bi3; _alloy: Bi 0.428571_ | experimental | [1] Liu 2019; _cites Bin 2003_ | Table 2, p. 4, row 8; `ORC-JKKSMLKO5P.1c80fe` |  |
+| Molar volume; _printed: V0_ | 44.03 Å3/atom | 0 | Ba4Bi3; _alloy: Bi 0.428571_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 7; `ORC-NYOT274CEP.eae6fb` |  |
+| Molar volume; _printed: V0_ | 45.922 Å3/atom | 0 | Ba5Bi3; _alloy: Bi 0.375_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 9; `ORC-EH6LVTPPR5.62d1d3` |  |
+| Molar volume; _printed: V0_ | 43.24 Å3/atom |  | Ba5Bi3; _alloy: Bi 0.375_ | experimental | [1] Liu 2019; _cites Eisenmann 1975_ [doi](https://doi.org/10.1515/znb-1975-1-218) | Table 2, p. 4, row 10; `ORC-SG2DAZAUJU.7a982e` |  |
+| Molar volume; _printed: V0_ | 34.779 Å3/atom | 0 | BaBi3; _alloy: Bi 0.75_ | DFT | [1] Liu 2019 | Table 2, p. 4, row 13; `ORC-G2R6IYPYWJ.422599` |  |
+| Molar volume; _printed: V0_ | 34.748 Å3/atom |  | BaBi3; _alloy: Bi 0.75_ | experimental | [1] Liu 2019; _cites Zhuravlev 1970_ | Table 2, p. 4, row 14; `ORC-SJIOGFW6PV.7b988d` |  |
 
 ## Sources
 
@@ -153,10 +153,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -166,42 +166,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -41,18 +41,18 @@ Table: Mixing / partial, Ba–Sr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.238 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.992, Sr 0.008_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 12; `ORC-477HAXPKWZ.99bc42` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.36 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.99745, Sr 0.00255_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 3; `ORC-6754AX6WY7.08a5eb` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.439 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9956, Sr 0.0044_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 6; `ORC-ACM4GDMKON.cc30c9` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.259 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9925, Sr 0.0075_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 11; `ORC-GKGC5IADHD.c59dbc` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.406 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.99655, Sr 0.00345_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 4; `ORC-HQOSILDZRO.5aa9f1` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.444 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9945, Sr 0.0055_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 8; `ORC-K4K5GFP45P.f118e8` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.213 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9981, Sr 0.0019_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 2; `ORC-LGKKP76FMD.033cee` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.155 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9989, Sr 0.0011_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 1; `ORC-PCBQVCAZQW.c0075c` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.347 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9933, Sr 0.0067_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 10; `ORC-REEJUDG3QP.b808cf` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.418 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.99605, Sr 0.00395_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 5; `ORC-S4WYDP7Y7P.77d333` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.439 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9949, Sr 0.0051_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 7; `ORC-SPKGK6IBZZ.d2e769` |  |
-| Enthalpy of mixing; _printed: -ΔmixH_ | -0.418 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9939, Sr 0.0061_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 9; `ORC-TD23PO4FR6.8af2e8` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.238 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.992, Sr 0.008_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 12; `ORC-477HAXPKWZ.0c1e2c` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.36 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.99745, Sr 0.00255_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 3; `ORC-6754AX6WY7.e41452` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.439 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9956, Sr 0.0044_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 6; `ORC-ACM4GDMKON.e82650` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.259 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9925, Sr 0.0075_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 11; `ORC-GKGC5IADHD.c1a3c7` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.406 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.99655, Sr 0.00345_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 4; `ORC-HQOSILDZRO.35c5cb` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.444 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9945, Sr 0.0055_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 8; `ORC-K4K5GFP45P.2c40c6` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.213 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9981, Sr 0.0019_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 2; `ORC-LGKKP76FMD.4cc5bd` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.155 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9989, Sr 0.0011_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 1; `ORC-PCBQVCAZQW.47bf56` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.347 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9933, Sr 0.0067_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 10; `ORC-REEJUDG3QP.d87219` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.418 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.99605, Sr 0.00395_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 5; `ORC-S4WYDP7Y7P.d0daea` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.439 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9949, Sr 0.0051_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 7; `ORC-SPKGK6IBZZ.78a18d` |  |
+| Enthalpy of mixing; _printed: -ΔmixH_ | -0.418 kJ/mol (basis unstated) |  | liquid; _alloy: Ba 0.9939, Sr 0.0061_ | experimental | [1] Alcock 1987; _cites ref. 74Pre_ | Table 2, p. 3, row 9; `ORC-TD23PO4FR6.3ce9c9` |  |
 
 ## Sources
 
@@ -62,10 +62,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -75,42 +75,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

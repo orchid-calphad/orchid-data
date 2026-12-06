@@ -28,18 +28,18 @@ Table: Mixing / partial, Co–Cr–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔHmix_ | 11.95 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.5, Ni 0.25_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 28; `ORC-DES3Y567OU` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 8.03 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.25, Ni 0.5_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 29; `ORC-GEKREDAI23` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 0.86 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Cr 0.25, Ni 0.25_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 27; `ORC-X7EHOUKTPD` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 10.8 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.25, Ni 0.25_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 20; `ORC-32GMQ4UZPY` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 17.62 kJ/mol-atom | 0 | B2; _alloy: Co 0.25, Cr 0.5, Ni 0.25_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 23; `ORC-DOSQLG6EWU` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | 16.02 kJ/mol-atom | 0 | B2; _alloy: Co 0.25, Cr 0.25, Ni 0.5_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 26; `ORC-S77VZEGXQ3` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -3.2 kJ/mol-atom | 0 | γ; _alloy: Co 0.5, Cr 0.25, Ni 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 27; `ORC-FCRRH4IFTR` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -5.04 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Cr 0.25, Ni 0.5_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 29; `ORC-MRYCPD3MGU` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -8.14 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Cr 0.5, Ni 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 28; `ORC-WSKLBJ7O6R` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -5.64 kJ/mol-atom | 0 | γ’; _alloy: Co 0.25, Cr 0.375, Ni 0.375_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 20; `ORC-BZVTAKWUEV` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -3.87 kJ/mol-atom | 0 | γ’; _alloy: Co 0.375, Cr 0.25, Ni 0.375_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 23; `ORC-EAJVUJJ3L3` |  |
-| Enthalpy of mixing; _printed: ΔHmix_ | -5.61 kJ/mol-atom | 0 | γ’; _alloy: Co 0.375, Cr 0.375, Ni 0.25_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 26; `ORC-YFI3VYJ3UQ` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 11.95 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.5, Ni 0.25_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 28; `ORC-DES3Y567OU.3a5eda` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 8.03 kJ/mol-atom | 0 | A2; _alloy: Co 0.25, Cr 0.25, Ni 0.5_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 29; `ORC-GEKREDAI23.315b5a` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 0.86 kJ/mol-atom | 0 | A2; _alloy: Co 0.5, Cr 0.25, Ni 0.25_ | DFT | [1] Liu 2016 | Table 6, p. 40, row 27; `ORC-X7EHOUKTPD.7c9b5c` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 10.8 kJ/mol-atom | 0 | B2; _alloy: Co 0.5, Cr 0.25, Ni 0.25_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 20; `ORC-32GMQ4UZPY.402c52` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 17.62 kJ/mol-atom | 0 | B2; _alloy: Co 0.25, Cr 0.5, Ni 0.25_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 23; `ORC-DOSQLG6EWU.97ab76` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | 16.02 kJ/mol-atom | 0 | B2; _alloy: Co 0.25, Cr 0.25, Ni 0.5_ | DFT | [1] Liu 2016 | Table 8, p. 42, row 26; `ORC-S77VZEGXQ3.4b500a` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -3.2 kJ/mol-atom | 0 | γ; _alloy: Co 0.5, Cr 0.25, Ni 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 27; `ORC-FCRRH4IFTR.bc1105` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -5.04 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Cr 0.25, Ni 0.5_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 29; `ORC-MRYCPD3MGU.b67bb9` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -8.14 kJ/mol-atom | 0 | γ; _alloy: Co 0.25, Cr 0.5, Ni 0.25_ | DFT | [1] Liu 2016 | Table 7, p. 41, row 28; `ORC-WSKLBJ7O6R.532c59` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -5.64 kJ/mol-atom | 0 | γ’; _alloy: Co 0.25, Cr 0.375, Ni 0.375_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 20; `ORC-BZVTAKWUEV.2bd05f` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -3.87 kJ/mol-atom | 0 | γ’; _alloy: Co 0.375, Cr 0.25, Ni 0.375_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 23; `ORC-EAJVUJJ3L3.ad2b66` |  |
+| Enthalpy of mixing; _printed: ΔHmix_ | -5.61 kJ/mol-atom | 0 | γ’; _alloy: Co 0.375, Cr 0.375, Ni 0.25_ | DFT | [1] Liu 2016 | Table 9, p. 43, row 26; `ORC-YFI3VYJ3UQ.fb8962` |  |
 
 ## Sources
 
@@ -49,8 +49,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -60,22 +60,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

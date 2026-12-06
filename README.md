@@ -1,6 +1,6 @@
 # ORCHID data
 
-This is the local December correction review package for v2026.10. It contains 73,543 literature observations, 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,790 datasets and 29,206 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.
+ORCHID v2026.10.1 is a corrected version of v2026.10 with the same reporting papers. It contains 73,543 literature observations: 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified. The ESPEI bundle contains 8,790 datasets and 29,206 values; likelihood evaluation of all 8,790 datasets is finite. Every change is listed in CHANGES_v2026.10-corrected.csv. The published v2026.10 remains available at its original DOIs.
 
 
 
@@ -9,7 +9,7 @@ This is the local December correction review package for v2026.10. It contains 7
 Open data of the **ORCHID** project (Open Repository for CALPHAD Hypotheses, Intelligence, and Discovery),
 served at <https://data.orchid-project.org> and browsable at <https://orchid-project.org>.
 
-**Release v2026.10. Version 1, machine-extracted: values were read from papers by language-model readers constrained to quote their source and checked automatically (quote verification, field-placement rule, printed-page sign checks, DFT and Kim et al. 2017 cross-checks); a hand-checked precision sample is in progress.**
+**Release v2026.10.1. Version 1, machine-extracted: values were read from papers by language-model readers constrained to quote their source and checked automatically (quote verification, field-placement rule, printed-page sign checks, DFT and Kim et al. 2017 cross-checks); a hand-checked precision sample is in progress.**
 
 | Folder | Content |
 |---|---|
@@ -48,21 +48,21 @@ to `contributions/`, where every value is checked automatically and then against
 `GOVERNANCE.md` and `CONTRIBUTORS.md`, or https://orchid-project.org/contribute/.
 
 ## Citing
-Release v2026.10 is archived on Zenodo as eight citable datasets, each its own record and DOI, plus an umbrella
+Release v2026.10.1 is distributed through Zenodo as eight citable datasets, each its own record and DOI, plus an umbrella
 record that links them (`isPartOf` / `hasPart`). Cite the dataset you use and the umbrella record, and the original
 source of every value (its paper and DOI).
 
 | Dataset | Content | DOI |
 |---|---|---|
-| ORCHID literature values | `literature/` (except the DFT benchmark files), Parquet `literature_values`, `papers`, `experimental_context` | [10.5281/zenodo.23735569](https://doi.org/10.5281/zenodo.23735569) |
-| ORCHID calculated binary phase diagrams | `phase-diagrams/`, Parquet `phase_diagram_index`, `phase_diagram_invariants` | [10.5281/zenodo.23735859](https://doi.org/10.5281/zenodo.23735859) |
-| ORCHID binary convex hulls (Materials Project, OQMD, assessed CALPHAD) | `hulls/`, Parquet `hull_vertices` | [10.5281/zenodo.23735891](https://doi.org/10.5281/zenodo.23735891) |
-| ORCHID DFT-vs-experiment formation-enthalpy benchmark | `literature/dft_parity.json`, `literature/kim2017_crosscheck.*`, Parquet `dft_parity` | [10.5281/zenodo.23735943](https://doi.org/10.5281/zenodo.23735943) |
-| ORCHID phase registry (binary systems) | `phases/` (registry JSON, CSV, Parquet, JSON-LD, structure types, review queue) | [10.5281/zenodo.23735970](https://doi.org/10.5281/zenodo.23735970) |
-| ORCHID assessed phase assemblages (binary systems) | `assessed-phase-assemblages/` (JSONL, CSV, Parquet, ESPEI ZPF datasets, exclusions) | [10.5281/zenodo.23735996](https://doi.org/10.5281/zenodo.23735996) |
-| ORCHID ESPEI datasets from the literature | `espei/` (ESPEI JSON per evidence class, index, references, validation, DFT calibration) | [10.5281/zenodo.23735788](https://doi.org/10.5281/zenodo.23735788) |
-| ORCHID bibliography | `bibliography/` (papers, edges, per-paper and per-system JSON, BibTeX, CSL-JSON, JSON-LD), Parquet `bibliography_papers`, `bibliography_edges` | [10.5281/zenodo.23736021](https://doi.org/10.5281/zenodo.23736021) |
-| ORCHID data | umbrella: documentation, licences, `DATASET_CARD.md`, Parquet manifest, Zenodo metadata | [10.5281/zenodo.23736065](https://doi.org/10.5281/zenodo.23736065) |
+| ORCHID literature values | `literature/` (except the DFT benchmark files), Parquet `literature_values`, `papers`, `experimental_context` | [10.5281/zenodo.PENDING-literature](https://doi.org/10.5281/zenodo.PENDING-literature) |
+| ORCHID calculated binary phase diagrams | `phase-diagrams/`, Parquet `phase_diagram_index`, `phase_diagram_invariants` | [10.5281/zenodo.PENDING-phase-diagrams](https://doi.org/10.5281/zenodo.PENDING-phase-diagrams) |
+| ORCHID binary convex hulls (Materials Project, OQMD, assessed CALPHAD) | `hulls/`, Parquet `hull_vertices` | [10.5281/zenodo.PENDING-hulls](https://doi.org/10.5281/zenodo.PENDING-hulls) |
+| ORCHID DFT-vs-experiment formation-enthalpy benchmark | `literature/dft_parity.json`, `literature/kim2017_crosscheck.*`, Parquet `dft_parity` | [10.5281/zenodo.PENDING-dft-benchmark](https://doi.org/10.5281/zenodo.PENDING-dft-benchmark) |
+| ORCHID phase registry (binary systems) | `phases/` (registry JSON, CSV, Parquet, JSON-LD, structure types, review queue) | [10.5281/zenodo.PENDING-phase-registry](https://doi.org/10.5281/zenodo.PENDING-phase-registry) |
+| ORCHID assessed phase assemblages (binary systems) | `assessed-phase-assemblages/` (JSONL, CSV, Parquet, ESPEI ZPF datasets, exclusions) | [10.5281/zenodo.PENDING-assessed-phase-assemblages](https://doi.org/10.5281/zenodo.PENDING-assessed-phase-assemblages) |
+| ORCHID ESPEI datasets from the literature | `espei/` (ESPEI JSON per evidence class, index, references, validation, DFT calibration) | [10.5281/zenodo.PENDING-espei](https://doi.org/10.5281/zenodo.PENDING-espei) |
+| ORCHID bibliography | `bibliography/` (papers, edges, per-paper and per-system JSON, BibTeX, CSL-JSON, JSON-LD), Parquet `bibliography_papers`, `bibliography_edges` | [10.5281/zenodo.PENDING-bibliography](https://doi.org/10.5281/zenodo.PENDING-bibliography) |
+| ORCHID data | umbrella: documentation, licences, `DATASET_CARD.md`, Parquet manifest, Zenodo metadata | [10.5281/zenodo.PENDING-orchid-data](https://doi.org/10.5281/zenodo.PENDING-orchid-data) |
 
 Machine-readable: a top-level `cite_as` object (text, BibTeX, DOI) in every index/catalog JSON and in each
 `literature/systems/*.json`; `orchid.cite_as` metadata in the Parquet files; `literature/CITATION.txt` beside the
@@ -87,3 +87,5 @@ This work was supported by the U.S. National Science Foundation under awards [OA
 ## Software and data credits
 
 See [papers and repositories](CITATIONS.md) for pycalphad, ESPEI, PhaseForge, PhaseForge+, Materials Project, and OQMD. [Machine-readable citations](CITATIONS.json) are also provided.
+
+The frozen October umbrella is available at https://doi.org/10.5281/zenodo.23736065; its component DOIs remain unchanged.

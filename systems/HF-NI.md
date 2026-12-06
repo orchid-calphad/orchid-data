@@ -211,32 +211,32 @@ Table: Enthalpies of formation, Hf–Ni system (26)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B33-HfNi |  | -50.06 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-SWSJNQ2BTR.6e34ee` |  |
-| C15-HfNi2 |  | -46.01 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 8; `ORC-DKVV5WBFEL.a46e41` |  |
-| C15b-HfNi5 |  | -33.65 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 12; `ORC-5BCHB6S3VB.49d737` |  |
-| C16-Hf2Ni |  | -32.85 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 4; `ORC-UQJS5SDZRO.1d8d06` |  |
-| Hf(fcc-A1) |  | 6.92 kJ/mol-atom | 298.15 | model |  |  | [3] Ross 2018 | Table 1, p. 4, row 13; `ORC-4MYJ3AWCDR.abc2ef` |  |
-| Hf(hcp-A3) |  | 0 kJ/mol-atom | 298.15 | model |  |  | [3] Ross 2018 | Table 1, p. 4, row 14; `ORC-D5L34MTVI5.5fe4b8` |  |
-| Hf(hcp-A3) |  | 0 kJ/mol-atom | 298.15 | model |  |  | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 15; `ORC-ZI2OLEGY4O.42e5bb` |  |
-| Hf2Ni7 |  | -45.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-WODAGSDF5C.21e172` |  |
-| Hf3Ni7 |  | -48.71 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-WV52QW42TL.a2f04d` |  |
-| Hf7Ni10 |  | -49.99 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-6WJKO2ZURF.258bb2` |  |
-| Hf8Ni21 |  | -48.09 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-2WMVBESIWF.91fad7` |  |
-| Hf9Ni11 |  | -47.61 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 7; `ORC-QMBHCWHOGL.8d3e2b` |  |
-| Ni3Hf(L12) | [HfNi3](https://data.orchid-project.org/compounds/HfNi3.html) | -51.41 kJ/mol-atom | 298.15 | model | -51.918 (mp-aaaaasag) | -49.866 (oqmd-344729) | [3] Ross 2018 | Table 1, p. 4, row 16; `ORC-RNJJ4OPH5G.b230ab` |  |
-| Ni5Hf(C15b) | [HfNi5](https://data.orchid-project.org/compounds/HfNi5.html) | -33.67 kJ/mol-atom | 298.15 | model | -33.322 (mp-aaabgkmm) | -33.745 (oqmd-19424) | [3] Ross 2018 | Table 1, p. 4, row 2; `ORC-KGXCD4BLYH.d91922` |  |
-| Ni5Hf(C15b) | [HfNi5](https://data.orchid-project.org/compounds/HfNi5.html) | -33.65 kJ/mol-atom | 298.15 | model | -33.322 (mp-aaabgkmm) | -33.745 (oqmd-19424) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 3; `ORC-EQYZ4EKJTF.12d489` |  |
-| Ni7Hf2 | [Hf2Ni7](https://data.orchid-project.org/compounds/Hf2Ni7.html) | -45.18 kJ/mol-atom | 298.15 | model | -44.758 (mp-aaacqpve) | -45.225 (oqmd-1437798) | [3] Ross 2018 | Table 1, p. 4, row 4; `ORC-MCM6OSD5NL.0b1437` |  |
-| Ni7Hf2 | [Hf2Ni7](https://data.orchid-project.org/compounds/Hf2Ni7.html) | -45.1 kJ/mol-atom | 298.15 | model | -44.758 (mp-aaacqpve) | -45.225 (oqmd-1437798) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 5; `ORC-SUIJ6WR7DL.c202dd` |  |
-| Ni7Hf3 | [Hf3Ni7](https://data.orchid-project.org/compounds/Hf3Ni7.html) | -48.88 kJ/mol-atom | 298.15 | model | -48.429 (mp-aaaaboew) | -48.931 (oqmd-2175) | [3] Ross 2018 | Table 1, p. 4, row 6; `ORC-QTR653AO47.3bab61` |  |
-| Ni7Hf3 | [Hf3Ni7](https://data.orchid-project.org/compounds/Hf3Ni7.html) | -48.71 kJ/mol-atom | 298.15 | model | -48.429 (mp-aaaaboew) | -48.931 (oqmd-2175) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 7; `ORC-5LTSSEU5BD.76be18` |  |
-| NiHf(B2) | [HfNi](https://data.orchid-project.org/compounds/HfNi.html) | -41.77 kJ/mol-atom | 298.15 | model | -50.09 (mp-aaacfyaa) | -41.908 (oqmd-305271) | [3] Ross 2018 | Table 1, p. 4, row 10; `ORC-SMDYQTNVJ5.a51ff8` |  |
-| NiHf(B33) | [HfNi](https://data.orchid-project.org/compounds/HfNi.html) | -50.06 kJ/mol-atom | 298.15 | model | -50.09 (mp-aaacfyaa) | -50.079 (oqmd-30515) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 9; `ORC-OFNCAV2ZOM.953f73` |  |
-| NiHf(B33) | [HfNi](https://data.orchid-project.org/compounds/HfNi.html) | -50 kJ/mol-atom | 298.15 | model | -50.09 (mp-aaacfyaa) | -50.079 (oqmd-30515) | [3] Ross 2018 | Table 1, p. 4, row 8; `ORC-2V6MMT6W3Q.b18886` |  |
-| NiHf2 | [Hf2Ni](https://data.orchid-project.org/compounds/Hf2Ni.html) | -32.88 kJ/mol-atom | 298.15 | model | -32.839 (mp-aaaaabhd) | -32.982 (oqmd-88683) | [3] Ross 2018 | Table 1, p. 4, row 11; `ORC-HI2NIG257C.1c1787` |  |
-| NiHf2 | [Hf2Ni](https://data.orchid-project.org/compounds/Hf2Ni.html) | -32.85 kJ/mol-atom | 298.15 | model | -32.839 (mp-aaaaabhd) | -32.982 (oqmd-88683) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 12; `ORC-XV264PQMCQ.32a4ff` |  |
-| NiHf3(L12) | [Hf3Ni](https://data.orchid-project.org/compounds/Hf3Ni.html) | -1.6 kJ/mol-atom | 298.15 | model | 3.481 (mp-aaacpkik) | 3.469 (oqmd-345248) | [3] Ross 2018 | Table 1, p. 4, row 17; `ORC-L7AKTTTK6T.f4661a` |  |
-| α-HfNi3 |  | -52.23 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 10; `ORC-5D3KENYQR6.bd35fa` |  |
+| B33-HfNi |  | -50.06 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-SWSJNQ2BTR.b06b31` |  |
+| C15-HfNi2 |  | -46.01 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 8; `ORC-DKVV5WBFEL.dabe4c` |  |
+| C15b-HfNi5 |  | -33.65 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 12; `ORC-5BCHB6S3VB.997be1` |  |
+| C16-Hf2Ni |  | -32.85 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 4; `ORC-UQJS5SDZRO.87e863` |  |
+| Hf(fcc-A1) |  | 6.92 kJ/mol-atom | 298.15 | model |  |  | [3] Ross 2018 | Table 1, p. 4, row 13; `ORC-4MYJ3AWCDR.698626` |  |
+| Hf(hcp-A3) |  | 0 kJ/mol-atom | 298.15 | model |  |  | [3] Ross 2018 | Table 1, p. 4, row 14; `ORC-D5L34MTVI5.43f6df` |  |
+| Hf(hcp-A3) |  | 0 kJ/mol-atom | 298.15 | model |  |  | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 15; `ORC-ZI2OLEGY4O.fde86f` |  |
+| Hf2Ni7 |  | -45.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-WODAGSDF5C.569a83` |  |
+| Hf3Ni7 |  | -48.71 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-WV52QW42TL.7fbc18` |  |
+| Hf7Ni10 |  | -49.99 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-6WJKO2ZURF.002965` |  |
+| Hf8Ni21 |  | -48.09 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-2WMVBESIWF.672c09` |  |
+| Hf9Ni11 |  | -47.61 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 7; `ORC-QMBHCWHOGL.4a0edf` |  |
+| Ni3Hf(L12) | [HfNi3](https://data.orchid-project.org/compounds/HfNi3.html) | -51.41 kJ/mol-atom | 298.15 | model | -51.918 (mp-aaaaasag) | -49.866 (oqmd-344729) | [3] Ross 2018 | Table 1, p. 4, row 16; `ORC-RNJJ4OPH5G.07633f` |  |
+| Ni5Hf(C15b) | [HfNi5](https://data.orchid-project.org/compounds/HfNi5.html) | -33.67 kJ/mol-atom | 298.15 | model | -33.322 (mp-aaabgkmm) | -33.745 (oqmd-19424) | [3] Ross 2018 | Table 1, p. 4, row 2; `ORC-KGXCD4BLYH.0295d6` |  |
+| Ni5Hf(C15b) | [HfNi5](https://data.orchid-project.org/compounds/HfNi5.html) | -33.65 kJ/mol-atom | 298.15 | model | -33.322 (mp-aaabgkmm) | -33.745 (oqmd-19424) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 3; `ORC-EQYZ4EKJTF.e83ca4` |  |
+| Ni7Hf2 | [Hf2Ni7](https://data.orchid-project.org/compounds/Hf2Ni7.html) | -45.18 kJ/mol-atom | 298.15 | model | -44.758 (mp-aaacqpve) | -45.225 (oqmd-1437798) | [3] Ross 2018 | Table 1, p. 4, row 4; `ORC-MCM6OSD5NL.52728f` |  |
+| Ni7Hf2 | [Hf2Ni7](https://data.orchid-project.org/compounds/Hf2Ni7.html) | -45.1 kJ/mol-atom | 298.15 | model | -44.758 (mp-aaacqpve) | -45.225 (oqmd-1437798) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 5; `ORC-SUIJ6WR7DL.74c5fa` |  |
+| Ni7Hf3 | [Hf3Ni7](https://data.orchid-project.org/compounds/Hf3Ni7.html) | -48.88 kJ/mol-atom | 298.15 | model | -48.429 (mp-aaaaboew) | -48.931 (oqmd-2175) | [3] Ross 2018 | Table 1, p. 4, row 6; `ORC-QTR653AO47.15ca58` |  |
+| Ni7Hf3 | [Hf3Ni7](https://data.orchid-project.org/compounds/Hf3Ni7.html) | -48.71 kJ/mol-atom | 298.15 | model | -48.429 (mp-aaaaboew) | -48.931 (oqmd-2175) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 7; `ORC-5LTSSEU5BD.b2a139` |  |
+| NiHf(B2) | [HfNi](https://data.orchid-project.org/compounds/HfNi.html) | -41.77 kJ/mol-atom | 298.15 | model | -50.09 (mp-aaacfyaa) | -41.908 (oqmd-305271) | [3] Ross 2018 | Table 1, p. 4, row 10; `ORC-SMDYQTNVJ5.b83377` |  |
+| NiHf(B33) | [HfNi](https://data.orchid-project.org/compounds/HfNi.html) | -50.06 kJ/mol-atom | 298.15 | model | -50.09 (mp-aaacfyaa) | -50.079 (oqmd-30515) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 9; `ORC-OFNCAV2ZOM.f0dba0` |  |
+| NiHf(B33) | [HfNi](https://data.orchid-project.org/compounds/HfNi.html) | -50 kJ/mol-atom | 298.15 | model | -50.09 (mp-aaacfyaa) | -50.079 (oqmd-30515) | [3] Ross 2018 | Table 1, p. 4, row 8; `ORC-2V6MMT6W3Q.b8b093` |  |
+| NiHf2 | [Hf2Ni](https://data.orchid-project.org/compounds/Hf2Ni.html) | -32.88 kJ/mol-atom | 298.15 | model | -32.839 (mp-aaaaabhd) | -32.982 (oqmd-88683) | [3] Ross 2018 | Table 1, p. 4, row 11; `ORC-HI2NIG257C.dcab8b` |  |
+| NiHf2 | [Hf2Ni](https://data.orchid-project.org/compounds/Hf2Ni.html) | -32.85 kJ/mol-atom | 298.15 | model | -32.839 (mp-aaaaabhd) | -32.982 (oqmd-88683) | [3] Ross 2018; _cites Berche 2016_ [doi](https://doi.org/10.1016/j.commatsci.2016.08.042) | Table 1, p. 4, row 12; `ORC-XV264PQMCQ.ae9cda` |  |
+| NiHf3(L12) | [Hf3Ni](https://data.orchid-project.org/compounds/Hf3Ni.html) | -1.6 kJ/mol-atom | 298.15 | model | 3.481 (mp-aaacpkik) | 3.469 (oqmd-345248) | [3] Ross 2018 | Table 1, p. 4, row 17; `ORC-L7AKTTTK6T.48a346` |  |
+| α-HfNi3 |  | -52.23 kJ/mol (basis unstated) | 0 | DFT |  |  | [2] Berche 2016 | Table 2, p. 4, row 10; `ORC-5D3KENYQR6.781203` |  |
 
 ## Other properties
 
@@ -271,21 +271,21 @@ Table: Mixing / partial, Hf–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | -55.15 kJ/mol-atom |  | B2; _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 2, p. 4, row 6; `ORC-K7DQFSZIQI.198982` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -49.68 kJ/mol-atom |  | L12; _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 2, p. 4, row 14; `ORC-JFQCQ7TUJB.46c8f9` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 3.59 kJ/mol-atom |  | L12; _alloy: Ni 0.25_ | model | [3] Ross 2018 | Table 2, p. 4, row 15; `ORC-LHHF4LOYLJ.3612b0` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -8.06 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.25_ | model | [3] Ross 2018 | Table 2, p. 4, row 4; `ORC-2EKSW6DYOY.221cf5` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -9.13 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.969697_ | model | [3] Ross 2018 | Table 2, p. 4, row 1; `ORC-3DU6H76OP4.013860` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -1.3 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.030303_ | model | [3] Ross 2018 | Table 2, p. 4, row 5; `ORC-3TKEVVMXL2.82343f` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -8.81 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 2, p. 4, row 3; `ORC-OCXI7TLGHL.065df7` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -17.06 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 2, p. 4, row 2; `ORC-QANEROFXOH.c54c30` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -29.94 kJ/mol-atom |  | bcc-B2 | model | [3] Ross 2018 | Table 2, p. 4, row 7; `ORC-OVW7PKBNS5.2492ff` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -10.22 kJ/mol-atom |  | bcc-B2 | model | [3] Ross 2018 | Table 2, p. 4, row 8; `ORC-WM6IOAYSXD.31d003` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 2.24 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.030303_ | model | [3] Ross 2018 | Table 2, p. 4, row 13; `ORC-3VPHYT2VEW.a5b207` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -6.75 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.969697_ | model | [3] Ross 2018 | Table 2, p. 4, row 9; `ORC-ERE2IKL5BV.3e3705` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -6.45 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 2, p. 4, row 10; `ORC-G73WOIXNMN.3f989b` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -6.46 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 2, p. 4, row 11; `ORC-TZO5HCE2EU.eab19b` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 3.65 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.25_ | model | [3] Ross 2018 | Table 2, p. 4, row 12; `ORC-XWTQOXNBAI.d6c917` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -55.15 kJ/mol-atom |  | B2; _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 2, p. 4, row 6; `ORC-K7DQFSZIQI.aaa1d6` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -49.68 kJ/mol-atom |  | L12; _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 2, p. 4, row 14; `ORC-JFQCQ7TUJB.993c4e` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 3.59 kJ/mol-atom |  | L12; _alloy: Ni 0.25_ | model | [3] Ross 2018 | Table 2, p. 4, row 15; `ORC-LHHF4LOYLJ.fdb1d7` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -8.06 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.25_ | model | [3] Ross 2018 | Table 2, p. 4, row 4; `ORC-2EKSW6DYOY.421b04` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -9.13 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.969697_ | model | [3] Ross 2018 | Table 2, p. 4, row 1; `ORC-3DU6H76OP4.3eee21` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -1.3 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.030303_ | model | [3] Ross 2018 | Table 2, p. 4, row 5; `ORC-3TKEVVMXL2.82e2bc` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -8.81 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 2, p. 4, row 3; `ORC-OCXI7TLGHL.2d8f98` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -17.06 kJ/mol-atom |  | bcc-A2; _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 2, p. 4, row 2; `ORC-QANEROFXOH.af5fb5` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -29.94 kJ/mol-atom |  | bcc-B2 | model | [3] Ross 2018 | Table 2, p. 4, row 7; `ORC-OVW7PKBNS5.2d2fb4` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -10.22 kJ/mol-atom |  | bcc-B2 | model | [3] Ross 2018 | Table 2, p. 4, row 8; `ORC-WM6IOAYSXD.c3fad7` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 2.24 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.030303_ | model | [3] Ross 2018 | Table 2, p. 4, row 13; `ORC-3VPHYT2VEW.9fd9ee` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -6.75 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.969697_ | model | [3] Ross 2018 | Table 2, p. 4, row 9; `ORC-ERE2IKL5BV.ab99ab` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -6.45 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 2, p. 4, row 10; `ORC-G73WOIXNMN.7bed6b` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -6.46 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 2, p. 4, row 11; `ORC-TZO5HCE2EU.359471` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 3.65 kJ/mol-atom |  | fcc-A1; _alloy: Ni 0.25_ | model | [3] Ross 2018 | Table 2, p. 4, row 12; `ORC-XWTQOXNBAI.f61e3a` |  |
 
 ### Heat capacity / entropy / enthalpy (6)
 
@@ -293,12 +293,12 @@ Table: Heat capacity / entropy / enthalpy, Hf–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S298.15_ | 38.8683 J/mol-atom/K | 298.15 | Hf(hcp-A3); _alloy: Ni 0_ | model | [3] Ross 2018 | Table 1, p. 4, row 14; `ORC-D5L34MTVI5.7d7560` |  |
-| Entropy; _printed: S298.15_ | 29.0286 J/mol-atom/K | 298.15 | Ni3Hf(L12); _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 1, p. 4, row 16; `ORC-RNJJ4OPH5G.afba84` |  |
-| Entropy; _printed: S298.15_ | 27.4825 J/mol-atom/K | 298.15 | Ni5Hf(C15b); _alloy: Ni 0.833333_ | model | [3] Ross 2018 | Table 1, p. 4, row 2; `ORC-KGXCD4BLYH.d04807` |  |
-| Entropy; _printed: S298.15_ | 40.29 J/mol-atom/K | 298.15 | NiHf(B2); _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 1, p. 4, row 10; `ORC-SMDYQTNVJ5.855936` |  |
-| Entropy; _printed: S298.15_ | 38.8575 J/mol-atom/K | 298.15 | NiHf(B33); _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 1, p. 4, row 8; `ORC-2V6MMT6W3Q.2793bb` |  |
-| Entropy; _printed: S298.15_ | 51.5817 J/mol-atom/K | 298.15 | NiHf2; _alloy: Ni 0.333333_ | model | [3] Ross 2018 | Table 1, p. 4, row 11; `ORC-HI2NIG257C.1e93ea` |  |
+| Entropy; _printed: S298.15_ | 38.8683 J/mol-atom/K | 298.15 | Hf(hcp-A3); _alloy: Ni 0_ | model | [3] Ross 2018 | Table 1, p. 4, row 14; `ORC-D5L34MTVI5.ce07ac` |  |
+| Entropy; _printed: S298.15_ | 29.0286 J/mol-atom/K | 298.15 | Ni3Hf(L12); _alloy: Ni 0.75_ | model | [3] Ross 2018 | Table 1, p. 4, row 16; `ORC-RNJJ4OPH5G.2175c5` |  |
+| Entropy; _printed: S298.15_ | 27.4825 J/mol-atom/K | 298.15 | Ni5Hf(C15b); _alloy: Ni 0.833333_ | model | [3] Ross 2018 | Table 1, p. 4, row 2; `ORC-KGXCD4BLYH.a8b2e0` |  |
+| Entropy; _printed: S298.15_ | 40.29 J/mol-atom/K | 298.15 | NiHf(B2); _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 1, p. 4, row 10; `ORC-SMDYQTNVJ5.5df058` |  |
+| Entropy; _printed: S298.15_ | 38.8575 J/mol-atom/K | 298.15 | NiHf(B33); _alloy: Ni 0.5_ | model | [3] Ross 2018 | Table 1, p. 4, row 8; `ORC-2V6MMT6W3Q.0b4b59` |  |
+| Entropy; _printed: S298.15_ | 51.5817 J/mol-atom/K | 298.15 | NiHf2; _alloy: Ni 0.333333_ | model | [3] Ross 2018 | Table 1, p. 4, row 11; `ORC-HI2NIG257C.aa7c1e` |  |
 
 ### Crystal structure (23)
 
@@ -306,29 +306,29 @@ Table: Crystal structure, Hf–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 3.242 Å | 0 | B33-HfNi; _alloy: Ni 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-EZ3ARAAN3N.578f83` |  |
-| Lattice a; _printed: a_ | 6.673 Å | 0 | C15-HfNi2; _alloy: Ni 0.666667_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 8; `ORC-IAI7M53EZE.c4c23e` |  |
-| Lattice a; _printed: a_ | 6.92 Å | 0 | C15b-HfNi5; _alloy: Ni 0.833333_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 12; `ORC-3JVNKSVQH5.4d91ee` |  |
-| Lattice a; _printed: a_ | 6.411 Å | 0 | C16-Hf2Ni; _alloy: Ni 0.333333_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 4; `ORC-QGG5BVQ6YL.2815a0` |  |
-| Lattice a; _printed: a_ | 4.666 Å | 0 | Hf2Ni7; _alloy: Ni 0.777778_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-TBD36PPM67.c569e6` |  |
-| Lattice a; _printed: a_ | 6.512 Å | 0 | Hf3Ni7; _alloy: Ni 0.7_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-5TFECMEBQ7.c63f18` |  |
-| Lattice a; _printed: a_ | 9.11 Å | 0 | Hf7Ni10; _alloy: Ni 0.588235_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-UNS5FDIRN7.28152c` |  |
-| Lattice a; _printed: a_ | 6.424 Å | 0 | Hf8Ni21; _alloy: Ni 0.724138_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-F2PVJYYCNK.3c512a` |  |
-| Lattice a; _printed: a_ | 9.811 Å | 0 | Hf9Ni11; _alloy: Ni 0.55_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 7; `ORC-D36QIBIH4Q.b93367` |  |
-| Lattice a; _printed: a_ | 5.278 Å | 0 | α-HfNi3; _alloy: Ni 0.75_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 10; `ORC-5SD54IYJM7.66f795` |  |
-| Lattice b; _printed: b_ | 9.817 Å | 0 | B33-HfNi; _alloy: Ni 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-EZ3ARAAN3N.8bcb03` |  |
-| Lattice b; _printed: b_ | 8.187 Å | 0 | Hf2Ni7; _alloy: Ni 0.777778_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-TBD36PPM67.b455dc` |  |
-| Lattice b; _printed: b_ | 6.582 Å | 0 | Hf3Ni7; _alloy: Ni 0.7_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-5TFECMEBQ7.21abc7` |  |
-| Lattice b; _printed: b_ | 9.103 Å | 0 | Hf7Ni10; _alloy: Ni 0.588235_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-UNS5FDIRN7.1271d9` |  |
-| Lattice b; _printed: b_ | 7.998 Å | 0 | Hf8Ni21; _alloy: Ni 0.724138_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-F2PVJYYCNK.821322` |  |
-| Lattice c; _printed: c_ | 4.085 Å | 0 | B33-HfNi; _alloy: Ni 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-EZ3ARAAN3N.10abd2` |  |
-| Lattice c; _printed: c_ | 5.24 Å | 0 | C16-Hf2Ni; _alloy: Ni 0.333333_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 4; `ORC-QGG5BVQ6YL.e77cca` |  |
-| Lattice c; _printed: c_ | 12.099 Å | 0 | Hf2Ni7; _alloy: Ni 0.777778_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-TBD36PPM67.9eeef1` |  |
-| Lattice c; _printed: c_ | 7.635 Å | 0 | Hf3Ni7; _alloy: Ni 0.7_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-5TFECMEBQ7.420bd2` |  |
-| Lattice c; _printed: c_ | 12.29 Å | 0 | Hf7Ni10; _alloy: Ni 0.588235_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-UNS5FDIRN7.7fa52e` |  |
-| Lattice c; _printed: c_ | 8.531 Å | 0 | Hf8Ni21; _alloy: Ni 0.724138_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-F2PVJYYCNK.9dfee7` |  |
-| Lattice c; _printed: c_ | 6.444 Å | 0 | Hf9Ni11; _alloy: Ni 0.55_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 7; `ORC-D36QIBIH4Q.a25a12` |  |
-| Lattice c; _printed: c_ | 21.433 Å | 0 | α-HfNi3; _alloy: Ni 0.75_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 10; `ORC-5SD54IYJM7.cc9da9` |  |
+| Lattice a; _printed: a_ | 3.242 Å | 0 | B33-HfNi; _alloy: Ni 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-EZ3ARAAN3N.4f3f1a` |  |
+| Lattice a; _printed: a_ | 6.673 Å | 0 | C15-HfNi2; _alloy: Ni 0.666667_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 8; `ORC-IAI7M53EZE.0d8cd7` |  |
+| Lattice a; _printed: a_ | 6.92 Å | 0 | C15b-HfNi5; _alloy: Ni 0.833333_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 12; `ORC-3JVNKSVQH5.99250d` |  |
+| Lattice a; _printed: a_ | 6.411 Å | 0 | C16-Hf2Ni; _alloy: Ni 0.333333_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 4; `ORC-QGG5BVQ6YL.f24e36` |  |
+| Lattice a; _printed: a_ | 4.666 Å | 0 | Hf2Ni7; _alloy: Ni 0.777778_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-TBD36PPM67.0b98b5` |  |
+| Lattice a; _printed: a_ | 6.512 Å | 0 | Hf3Ni7; _alloy: Ni 0.7_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-5TFECMEBQ7.4143b1` |  |
+| Lattice a; _printed: a_ | 9.11 Å | 0 | Hf7Ni10; _alloy: Ni 0.588235_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-UNS5FDIRN7.49999f` |  |
+| Lattice a; _printed: a_ | 6.424 Å | 0 | Hf8Ni21; _alloy: Ni 0.724138_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-F2PVJYYCNK.25f5c1` |  |
+| Lattice a; _printed: a_ | 9.811 Å | 0 | Hf9Ni11; _alloy: Ni 0.55_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 7; `ORC-D36QIBIH4Q.59dffe` |  |
+| Lattice a; _printed: a_ | 5.278 Å | 0 | α-HfNi3; _alloy: Ni 0.75_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 10; `ORC-5SD54IYJM7.50ccda` |  |
+| Lattice b; _printed: b_ | 9.817 Å | 0 | B33-HfNi; _alloy: Ni 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-EZ3ARAAN3N.74ce8a` |  |
+| Lattice b; _printed: b_ | 8.187 Å | 0 | Hf2Ni7; _alloy: Ni 0.777778_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-TBD36PPM67.31e9c8` |  |
+| Lattice b; _printed: b_ | 6.582 Å | 0 | Hf3Ni7; _alloy: Ni 0.7_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-5TFECMEBQ7.e31bc0` |  |
+| Lattice b; _printed: b_ | 9.103 Å | 0 | Hf7Ni10; _alloy: Ni 0.588235_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-UNS5FDIRN7.37a5f9` |  |
+| Lattice b; _printed: b_ | 7.998 Å | 0 | Hf8Ni21; _alloy: Ni 0.724138_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-F2PVJYYCNK.af3d4e` |  |
+| Lattice c; _printed: c_ | 4.085 Å | 0 | B33-HfNi; _alloy: Ni 0.5_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 5; `ORC-EZ3ARAAN3N.820170` |  |
+| Lattice c; _printed: c_ | 5.24 Å | 0 | C16-Hf2Ni; _alloy: Ni 0.333333_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 4; `ORC-QGG5BVQ6YL.822fff` |  |
+| Lattice c; _printed: c_ | 12.099 Å | 0 | Hf2Ni7; _alloy: Ni 0.777778_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 11; `ORC-TBD36PPM67.de04be` |  |
+| Lattice c; _printed: c_ | 7.635 Å | 0 | Hf3Ni7; _alloy: Ni 0.7_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 9; `ORC-5TFECMEBQ7.4210f0` |  |
+| Lattice c; _printed: c_ | 12.29 Å | 0 | Hf7Ni10; _alloy: Ni 0.588235_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 6; `ORC-UNS5FDIRN7.ab3b34` |  |
+| Lattice c; _printed: c_ | 8.531 Å | 0 | Hf8Ni21; _alloy: Ni 0.724138_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 13; `ORC-F2PVJYYCNK.f38495` |  |
+| Lattice c; _printed: c_ | 6.444 Å | 0 | Hf9Ni11; _alloy: Ni 0.55_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 7; `ORC-D36QIBIH4Q.e01bac` |  |
+| Lattice c; _printed: c_ | 21.433 Å | 0 | α-HfNi3; _alloy: Ni 0.75_ | DFT | [2] Berche 2016 | Table 2, p. 4, row 10; `ORC-5SD54IYJM7.e98eca` |  |
 
 ## Sources
 
@@ -340,10 +340,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -353,42 +353,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

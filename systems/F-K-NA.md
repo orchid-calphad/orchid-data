@@ -46,13 +46,13 @@ Table: Enthalpies of formation, F–K–Na system (7)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| F2 |  | 0 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 21; `ORC-CWUABOAPHC.13f556` |  |
-| Halite |  | 9.869 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 35; `ORC-KTRPCNRG65.049d0d` |  |
-| Halite |  | 19.165 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 36; `ORC-NIHK37LH2X.094f7b` |  |
-| Halite |  | 24.312 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 37; `ORC-37YQ42FPYZ.95d652` |  |
-| bcc |  | 1.786 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 32; `ORC-PLZAVIKXC6.864a1c` |  |
-| bcc |  | 2.408 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 34; `ORC-SYTQKWBHES.bf4bfb` |  |
-| bcc |  | 2.994 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 33; `ORC-MSELOGJIE5.90fdff` |  |
+| F2 |  | 0 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 21; `ORC-CWUABOAPHC.d8449b` |  |
+| Halite |  | 9.869 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 35; `ORC-KTRPCNRG65.7f5090` |  |
+| Halite |  | 19.165 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 36; `ORC-NIHK37LH2X.e7b0ea` |  |
+| Halite |  | 24.312 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 37; `ORC-37YQ42FPYZ.4e0d7f` |  |
+| bcc |  | 1.786 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 32; `ORC-PLZAVIKXC6.abf1a0` |  |
+| bcc |  | 2.408 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 34; `ORC-SYTQKWBHES.ed3109` |  |
+| bcc |  | 2.994 kJ/mol-atom | 0 | DFT |  |  | [1] Zhang 2006 | Table 2, p. 3, row 33; `ORC-MSELOGJIE5.988d19` |  |
 
 ## Other properties
 
@@ -62,12 +62,12 @@ Table: Crystal structure, F–K–Na system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: Lattice constant a_ | 3.052 Å | 0 | Halite; _alloy: K 0.125, Na 0.375_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 37; `ORC-AWMVKLLL4H` |  |
-| Lattice a; _printed: Lattice constant a_ | 3.082 Å | 0 | Halite; _alloy: K 0.25, Na 0.25_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 36; `ORC-D4W3TGOIME` |  |
-| Lattice a; _printed: Lattice constant a_ | 2.869 Å | 0 | Halite; _alloy: K 0.375, Na 0.125_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 35; `ORC-HMZUDT57BH` |  |
-| Lattice a; _printed: Lattice constant a_ | 5.026 Å | 0 | bcc; _alloy: Na 0.25_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 32; `ORC-2KGQQC3M2K` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.763 Å | 0 | bcc; _alloy: Na 0.5_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 33; `ORC-2YR56PTUGJ` |  |
-| Lattice a; _printed: Lattice constant a_ | 4.508 Å | 0 | bcc; _alloy: Na 0.75_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 34; `ORC-INBPJ3RJR3` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.052 Å | 0 | Halite; _alloy: K 0.125, Na 0.375_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 37; `ORC-AWMVKLLL4H.748fb3` |  |
+| Lattice a; _printed: Lattice constant a_ | 3.082 Å | 0 | Halite; _alloy: K 0.25, Na 0.25_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 36; `ORC-D4W3TGOIME.37845e` |  |
+| Lattice a; _printed: Lattice constant a_ | 2.869 Å | 0 | Halite; _alloy: K 0.375, Na 0.125_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 35; `ORC-HMZUDT57BH.9bb3db` |  |
+| Lattice a; _printed: Lattice constant a_ | 5.026 Å | 0 | bcc; _alloy: Na 0.25_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 32; `ORC-2KGQQC3M2K.6af42d` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.763 Å | 0 | bcc; _alloy: Na 0.5_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 33; `ORC-2YR56PTUGJ.0823d1` |  |
+| Lattice a; _printed: Lattice constant a_ | 4.508 Å | 0 | bcc; _alloy: Na 0.75_ | DFT | [1] Zhang 2006 | Table 2, p. 3, row 34; `ORC-INBPJ3RJR3.391b44` |  |
 
 ## Sources
 
@@ -77,8 +77,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -88,22 +88,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

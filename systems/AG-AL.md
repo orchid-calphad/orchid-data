@@ -140,61 +140,61 @@ Table: Mixing / partial, Ag–Al system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | 0.075 kJ/mol (basis unstated) | 1257 | liquid; _alloy: Ag 0.01119, Al 0.98881_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 33; `ORC-OUFFZ4NUT6.dddf79` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -1.102 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.241, Al 0.759_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 21; `ORC-2O4JUH27VB.b662f4` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.757 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4178, Al 0.5822_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 28; `ORC-2TX7LFD3MI.cb130d` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.774 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8798, Al 0.1202_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 4; `ORC-3I6VR6ZDAU.b6b8e8` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.002 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0215, Al 0.9785_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 14; `ORC-3MQYJ52Q7A.d8b724` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -4.765 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6667, Al 0.3333_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 9; `ORC-3XTZIFYB7M.ff15e7` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -1.917 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3212, Al 0.6788_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 23; `ORC-6UT22CYEGJ.9ea29f` |  |
-| Enthalpy of mixing; _printed: ΔH_ | 0.009 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0405, Al 0.9595_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 15; `ORC-E3HWG773UQ.d51db9` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.891 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.432, Al 0.568_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 30; `ORC-EBF4OI2QO5.bb0e15` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -4.765 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7502, Al 0.2498_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 7; `ORC-EYFSFUAOVH.8de409` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -1.796 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3094, Al 0.6906_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 24; `ORC-GRNVJBZUX6.d70c6a` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.285 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3609, Al 0.6391_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 26; `ORC-J34CQRFRYX.757c44` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.063 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3376, Al 0.6624_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 25; `ORC-JJXTGT5WZG.5a0ce9` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.325 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1428, Al 0.8572_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 19; `ORC-JZHLVSS7DQ.e32bda` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.804 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1965, Al 0.8035_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 20; `ORC-N3SLK5V6IG.6c88e2` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.372 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1504, Al 0.8496_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 18; `ORC-ND2S3K6D7B.a912bf` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -4.906 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7099, Al 0.2901_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 8; `ORC-ONHTONOTXV.d850b1` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -4.787 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6715, Al 0.3285_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 10; `ORC-OSHJJERJUE.c2bed0` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.049 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0694, Al 0.9306_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 16; `ORC-RHYNPE2UN5.ebca2d` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -0.182 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1133, Al 0.8867_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 17; `ORC-RNTCHNYGJO.0e2266` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -1.455 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.9394, Al 0.0606_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 3; `ORC-SQTEOVU3NE.3ea98c` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -1.41 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.2772, Al 0.7228_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 22; `ORC-XIYJYCCKVM.906e3b` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -4.571 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7829, Al 0.2171_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 6; `ORC-XL3EPH2WPK.d5301e` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.574 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3941, Al 0.6059_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 27; `ORC-Y36OVWBV23.ed8574` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2.652 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4043, Al 0.5957_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 29; `ORC-Y4RGPLOXQI.3890cc` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -3.688 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8375, Al 0.1625_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 5; `ORC-YFE2RMPEYL.6a45e4` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0 kJ/mol (basis unstated) | 1257 | liquid; _alloy: Ag 0, Al 1_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 32; `ORC-B4KB6D5M4Q.430eea` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 6.268 kJ/mol (basis unstated) | 1257 | liquid; _alloy: Ag 0.01119, Al 0.98881_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 33; `ORC-OUFFZ4NUT6.fa142c` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -6.54 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.241, Al 0.759_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 21; `ORC-2O4JUH27VB.82b4ac` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -7.76 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4178, Al 0.5822_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 28; `ORC-2TX7LFD3MI.6d8435` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -23.06 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8798, Al 0.1202_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 4; `ORC-3I6VR6ZDAU.8500d6` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0.86 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0215, Al 0.9785_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 14; `ORC-3MQYJ52Q7A.c4babd` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -3.49 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6667, Al 0.3333_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 9; `ORC-3XTZIFYB7M.a287eb` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -10.35 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3212, Al 0.6788_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 23; `ORC-6UT22CYEGJ.577e03` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0, Al 1_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 12; `ORC-A457RLOQUZ.aefe52` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 1, Al 0_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 2; `ORC-D4UB6MT7XP.d34adf` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0.97 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0405, Al 0.9595_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 15; `ORC-E3HWG773UQ.4ad25a` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -8.38 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.432, Al 0.568_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 30; `ORC-EBF4OI2QO5.511f72` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -9.84 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7502, Al 0.2498_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 7; `ORC-EYFSFUAOVH.6e6c5d` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 1.58 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3094, Al 0.6906_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 24; `ORC-GRNVJBZUX6.a2f228` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -8.78 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3609, Al 0.6391_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 26; `ORC-J34CQRFRYX.f24645` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -8.8 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3376, Al 0.6624_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 25; `ORC-JJXTGT5WZG.8b2f2f` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0.52 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1428, Al 0.8572_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 19; `ORC-JZHLVSS7DQ.97b8c6` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -8.06 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1965, Al 0.8035_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 20; `ORC-N3SLK5V6IG.0fd009` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -4.57 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1504, Al 0.8496_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 18; `ORC-ND2S3K6D7B.055d54` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -8.15 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7099, Al 0.2901_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 8; `ORC-ONHTONOTXV.9fd12a` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -6.17 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6715, Al 0.3285_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 10; `ORC-OSHJJERJUE.8c8e33` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -1.47 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0694, Al 0.9306_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 16; `ORC-RHYNPE2UN5.9793eb` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -2.44 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1133, Al 0.8867_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 17; `ORC-RNTCHNYGJO.04a6dd` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -24.49 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.9394, Al 0.0606_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 3; `ORC-SQTEOVU3NE.afb847` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -7.96 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.2772, Al 0.7228_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 22; `ORC-XIYJYCCKVM.8da3c5` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -18.02 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7829, Al 0.2171_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 6; `ORC-XL3EPH2WPK.f69353` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -8.49 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3941, Al 0.6059_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 27; `ORC-Y36OVWBV23.64b0fb` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | 0.84 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4043, Al 0.5957_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 29; `ORC-Y4RGPLOXQI.63560c` |  |
-| Partial enthalpy; _printed: ΔH̄i_ | -22.35 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8375, Al 0.1625_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 5; `ORC-YFE2RMPEYL.9ed313` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0.075 kJ/mol (basis unstated) | 1257 | liquid; _alloy: Ag 0.01119, Al 0.98881_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 33; `ORC-OUFFZ4NUT6.3acc4a` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -1.102 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.241, Al 0.759_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 21; `ORC-2O4JUH27VB.267332` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.757 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4178, Al 0.5822_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 28; `ORC-2TX7LFD3MI.9814d9` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.774 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8798, Al 0.1202_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 4; `ORC-3I6VR6ZDAU.bd0dfc` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.002 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0215, Al 0.9785_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 14; `ORC-3MQYJ52Q7A.823ee4` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -4.765 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6667, Al 0.3333_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 9; `ORC-3XTZIFYB7M.be1ba8` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -1.917 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3212, Al 0.6788_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 23; `ORC-6UT22CYEGJ.644177` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0.009 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0405, Al 0.9595_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 15; `ORC-E3HWG773UQ.8473e9` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.891 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.432, Al 0.568_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 30; `ORC-EBF4OI2QO5.0255d8` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -4.765 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7502, Al 0.2498_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 7; `ORC-EYFSFUAOVH.0aad8e` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -1.796 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3094, Al 0.6906_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 24; `ORC-GRNVJBZUX6.72a676` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.285 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3609, Al 0.6391_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 26; `ORC-J34CQRFRYX.b064d5` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.063 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3376, Al 0.6624_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 25; `ORC-JJXTGT5WZG.b4b860` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.325 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1428, Al 0.8572_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 19; `ORC-JZHLVSS7DQ.713413` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.804 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1965, Al 0.8035_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 20; `ORC-N3SLK5V6IG.009b0c` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.372 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1504, Al 0.8496_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 18; `ORC-ND2S3K6D7B.82c45c` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -4.906 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7099, Al 0.2901_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 8; `ORC-ONHTONOTXV.801ea1` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -4.787 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6715, Al 0.3285_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 10; `ORC-OSHJJERJUE.8209a4` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.049 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0694, Al 0.9306_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 16; `ORC-RHYNPE2UN5.3c2e65` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -0.182 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1133, Al 0.8867_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 17; `ORC-RNTCHNYGJO.fa7b55` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -1.455 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.9394, Al 0.0606_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 3; `ORC-SQTEOVU3NE.551543` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -1.41 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.2772, Al 0.7228_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 22; `ORC-XIYJYCCKVM.f047ee` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -4.571 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7829, Al 0.2171_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 6; `ORC-XL3EPH2WPK.f09c78` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.574 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3941, Al 0.6059_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 27; `ORC-Y36OVWBV23.5989b0` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2.652 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4043, Al 0.5957_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 29; `ORC-Y4RGPLOXQI.bdcfcf` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -3.688 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8375, Al 0.1625_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 5; `ORC-YFE2RMPEYL.29323b` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0 kJ/mol (basis unstated) | 1257 | liquid; _alloy: Ag 0, Al 1_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 32; `ORC-B4KB6D5M4Q.857e8e` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 6.268 kJ/mol (basis unstated) | 1257 | liquid; _alloy: Ag 0.01119, Al 0.98881_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 33; `ORC-OUFFZ4NUT6.6ed20d` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -6.54 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.241, Al 0.759_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 21; `ORC-2O4JUH27VB.262911` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -7.76 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4178, Al 0.5822_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 28; `ORC-2TX7LFD3MI.8723ff` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -23.06 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8798, Al 0.1202_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 4; `ORC-3I6VR6ZDAU.0dbd4b` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0.86 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0215, Al 0.9785_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 14; `ORC-3MQYJ52Q7A.2ecf86` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -3.49 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6667, Al 0.3333_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 9; `ORC-3XTZIFYB7M.7da103` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -10.35 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3212, Al 0.6788_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 23; `ORC-6UT22CYEGJ.2bd17b` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0, Al 1_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 12; `ORC-A457RLOQUZ.3e8f38` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 1, Al 0_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 2; `ORC-D4UB6MT7XP.2b8a24` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0.97 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0405, Al 0.9595_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 15; `ORC-E3HWG773UQ.b46d86` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -8.38 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.432, Al 0.568_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 30; `ORC-EBF4OI2QO5.7df76b` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -9.84 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7502, Al 0.2498_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 7; `ORC-EYFSFUAOVH.c4f975` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 1.58 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3094, Al 0.6906_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 24; `ORC-GRNVJBZUX6.1c534d` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -8.78 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3609, Al 0.6391_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 26; `ORC-J34CQRFRYX.57f2d8` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -8.8 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3376, Al 0.6624_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 25; `ORC-JJXTGT5WZG.6f983a` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0.52 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1428, Al 0.8572_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 19; `ORC-JZHLVSS7DQ.05956b` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -8.06 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1965, Al 0.8035_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 20; `ORC-N3SLK5V6IG.a242c9` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -4.57 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1504, Al 0.8496_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 18; `ORC-ND2S3K6D7B.5ccd1a` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -8.15 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7099, Al 0.2901_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 8; `ORC-ONHTONOTXV.27d428` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -6.17 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.6715, Al 0.3285_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 10; `ORC-OSHJJERJUE.b236e0` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -1.47 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.0694, Al 0.9306_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 16; `ORC-RHYNPE2UN5.e81c2f` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -2.44 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.1133, Al 0.8867_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 17; `ORC-RNTCHNYGJO.8efe27` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -24.49 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.9394, Al 0.0606_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 3; `ORC-SQTEOVU3NE.a5efc5` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -7.96 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.2772, Al 0.7228_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 22; `ORC-XIYJYCCKVM.95d1ea` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -18.02 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.7829, Al 0.2171_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 6; `ORC-XL3EPH2WPK.0275fb` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -8.49 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.3941, Al 0.6059_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 27; `ORC-Y36OVWBV23.6ffffe` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | 0.84 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.4043, Al 0.5957_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 29; `ORC-Y4RGPLOXQI.c57f6b` |  |
+| Partial enthalpy; _printed: ΔH̄i_ | -22.35 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ag 0.8375, Al 0.1625_ | experimental | [1] Witusiewicz 2004 | Table 2, p. 4, row 5; `ORC-YFE2RMPEYL.001470` |  |
 
 ### Other property (1)
 
@@ -213,10 +213,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -226,42 +226,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

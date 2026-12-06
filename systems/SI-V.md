@@ -118,62 +118,62 @@ Table: Enthalpies of formation, Si–V system (66)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -54.674 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018 | Table 3, p. 5, row 23; `ORC-MYXDZSOOKG` |  |
-| Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -54.1 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 21; `ORC-2YCSLZ6MEB` |  |
-| Si2V |  | -47 kJ/mol-atom | 0 | DFT |  |  | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 22; `ORC-2RO2CPZLGD` |  |
+| Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -54.674 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018 | Table 3, p. 5, row 23; `ORC-MYXDZSOOKG.95bdfe` |  |
+| Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -54.1 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 21; `ORC-2YCSLZ6MEB.0bddef` |  |
+| Si2V |  | -47 kJ/mol-atom | 0 | DFT |  |  | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 22; `ORC-2RO2CPZLGD.4c6194` |  |
 | Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -44.4 kJ/mol-atom ± 1 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018; _cites OHare 2000_ | Table 3, p. 5, row 24; `ORC-YYTBKWC54S` |  |
-| Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -8.285 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018 | Table 3, p. 5, row 25; `ORC-S42MPJBDNY` |  |
-| Si3V | [Si3V](https://data.orchid-project.org/compounds/Si3V.html) | 6.3 kJ/mol-atom | 0 | unspecified |  | 1.542 (oqmd-2031400) | [3] Broz 2013 | Table 2, p. 6, row 19; `ORC-5MMOK5QZYV.edf8ae` |  |
-| Si3V | [Si3V](https://data.orchid-project.org/compounds/Si3V.html) | 54.3 kJ/mol-atom | 0 | model |  | 1.542 (oqmd-2031400) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 20; `ORC-JO4R7F2VDG.9363b1` |  |
+| Si2V | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -8.285 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [2] Luo 2018 | Table 3, p. 5, row 25; `ORC-S42MPJBDNY.af794b` |  |
+| Si3V | [Si3V](https://data.orchid-project.org/compounds/Si3V.html) | 6.3 kJ/mol-atom | 0 | unspecified |  | 1.542 (oqmd-2031400) | [3] Broz 2013 | Table 2, p. 6, row 19; `ORC-5MMOK5QZYV.ab045e` |  |
+| Si3V | [Si3V](https://data.orchid-project.org/compounds/Si3V.html) | 54.3 kJ/mol-atom | 0 | model |  | 1.542 (oqmd-2031400) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 20; `ORC-JO4R7F2VDG.2cee56` |  |
 | Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -59 kJ/mol-atom ± 2 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 3, p. 5, row 17; `ORC-UQXKCAW45X` |  |
-| Si3V5 |  | -57.6 kJ/mol-atom | 0 | DFT |  |  | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-JHB4TPZQRJ` |  |
-| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -55.4 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-JGGCTCCSK2` |  |
-| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -43.584 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018 | Table 3, p. 5, row 18; `ORC-TE5W2GWK2K` |  |
-| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -17.465 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018 | Table 3, p. 5, row 19; `ORC-2EVC7CW2S4` |  |
-| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -10.955 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018 | Table 3, p. 5, row 20; `ORC-DY7B3NTYOU` |  |
+| Si3V5 |  | -57.6 kJ/mol-atom | 0 | DFT |  |  | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-JHB4TPZQRJ.0efae3` |  |
+| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -55.4 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-JGGCTCCSK2.c5fc9a` |  |
+| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -43.584 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018 | Table 3, p. 5, row 18; `ORC-TE5W2GWK2K.3ec2a5` |  |
+| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -17.465 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018 | Table 3, p. 5, row 19; `ORC-2EVC7CW2S4.73ae80` |  |
+| Si3V5 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -10.955 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [2] Luo 2018 | Table 3, p. 5, row 20; `ORC-DY7B3NTYOU.cf9464` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -46.4 kJ/mol-atom ± 1 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 3, row 12; `ORC-FFDVWGNDKF` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -46.4 kJ/mol-atom ± 1 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 6, row 12; `ORC-JFNS7AKBWK.a2ca06` |  |
-| V3Si |  | -45.23 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 22; `ORC-5HU4OWBS3U` |  |
-| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -45.2 kJ/mol-atom |  | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 15; `ORC-YMWCYBTRLO.4a04d0` |  |
+| V3Si |  | -45.23 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 22; `ORC-5HU4OWBS3U.ae2f3f` |  |
+| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -45.2 kJ/mol-atom |  | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 15; `ORC-YMWCYBTRLO.33561e` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -45.1 kJ/mol-atom ± 2 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 10; `ORC-BY2HU6MQNL.f33902` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -45.1 kJ/mol-atom ± 2 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites Eremenko 1976_ | Table 2, p. 3, row 7; `ORC-QEXAHZ3ONW` |  |
-| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -44.5 kJ/mol-atom | 0 | unspecified | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013 | Table 2, p. 6, row 8; `ORC-COBEAP4KVX.e19e0d` |  |
-| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -44.3 kJ/mol-atom | 0 | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 16; `ORC-GVGTUTJRCF.95795b` |  |
+| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -44.5 kJ/mol-atom | 0 | unspecified | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013 | Table 2, p. 6, row 8; `ORC-COBEAP4KVX.0d31d6` |  |
+| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -44.3 kJ/mol-atom | 0 | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 16; `ORC-GVGTUTJRCF.a5aaf0` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -41.8 kJ/mol-atom ± 1 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites P 2000_ | Table 2, p. 6, row 13; `ORC-NOQRPZOKOH.e98002` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -41.75 kJ/mol-atom ± 1 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites OHare 2000_ [doi](https://doi.org/10.1006/jcht.1999.0612) | Table 2, p. 3, row 14; `ORC-YLRSGGKRSG` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -38.8 kJ/mol-atom ± 1 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Storms 1985_ | Table 2, p. 6, row 11; `ORC-Z4WCXIXYJK.f41241` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -38.75 kJ/mol-atom ± 1 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites Storms 1985_ | Table 2, p. 3, row 10; `ORC-WHRZQGJ3HU` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -35.3 kJ/mol-atom ± 3 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 9; `ORC-B6H7GTR3L3.2cbd17` |  |
 | V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -35.25 kJ/mol-atom ± 3 | 298.15 | experimental | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites Gorelkin 1971_ | Table 2, p. 3, row 3; `ORC-73PREVCNJL` |  |
-| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -33.9 kJ/mol-atom |  | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 14; `ORC-3TPLMBAZBR.227fc0` |  |
-| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -33.88 kJ/mol-atom | 298.15 | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 18; `ORC-YFEOZOHFTZ` |  |
+| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -33.9 kJ/mol-atom |  | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 14; `ORC-3TPLMBAZBR.3b52c0` |  |
+| V3Si | [SiV3](https://data.orchid-project.org/compounds/SiV3.html) | -33.88 kJ/mol-atom | 298.15 | model | -42.956 (mp-aaaaadut) | -45.324 (oqmd-4182) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 18; `ORC-YFEOZOHFTZ.892a1d` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -59 kJ/mol-atom ± 2 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [1] Zhang 2008; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 3, row 11; `ORC-FWJ6LQCKTR` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -59 kJ/mol-atom ± 2 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 6, row 31; `ORC-MYA4FGX3D5.8f3b25` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -58.1 kJ/mol-atom ± 3 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 28; `ORC-2V7Y755FUX.a9ae17` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -58.1 kJ/mol-atom ± 3 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [1] Zhang 2008; _cites Gorelkin 1971_ | Table 2, p. 3, row 2; `ORC-3A7QRR27QX` |  |
-| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -57.6 kJ/mol-atom | 0 | unspecified | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013 | Table 2, p. 6, row 27; `ORC-P5SMKPU56G.ace4e3` |  |
-| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -55.4 kJ/mol-atom | 0 | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 34; `ORC-BDUK6IC4KH.2f633d` |  |
+| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -57.6 kJ/mol-atom | 0 | unspecified | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013 | Table 2, p. 6, row 27; `ORC-P5SMKPU56G.08e7e2` |  |
+| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -55.4 kJ/mol-atom | 0 | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 34; `ORC-BDUK6IC4KH.b8dcb0` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -54.2 kJ/mol-atom ± 2 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 29; `ORC-PUUXIOFR6P.73dd16` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -54.2 kJ/mol-atom ± 2 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [1] Zhang 2008; _cites Eremenko 1976_ | Table 2, p. 3, row 5; `ORC-QV6JF2J44N` |  |
-| V5Si3 |  | -53.73 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 20; `ORC-3SHN2OB64J` |  |
-| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -53.7 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 33; `ORC-W2FCAIZHFR.f2c9dc` |  |
+| V5Si3 |  | -53.73 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 20; `ORC-3SHN2OB64J.f7dbc7` |  |
+| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -53.7 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 33; `ORC-W2FCAIZHFR.f3cea7` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -50.5 kJ/mol-atom ± 1 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Storms 1985_ | Table 2, p. 6, row 30; `ORC-N7SXCG3K4J.03a9c0` |  |
 | V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -50.48 kJ/mol-atom ± 1 | 298.15 | experimental | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [1] Zhang 2008; _cites Storms 1985_ | Table 2, p. 3, row 9; `ORC-INMUSS56OX` |  |
-| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -46 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 32; `ORC-2PYZXLH7DF.e64460` |  |
-| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -45.95 kJ/mol-atom | 298.15 | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 16; `ORC-ICJ34P5ZPO` |  |
-| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -52.8 kJ/mol-atom | 0 | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 22; `ORC-RDHUSWQ6RO.7ca1c1` |  |
-| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -52.7 kJ/mol-atom | 0 | unspecified | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013 | Table 2, p. 6, row 23; `ORC-FZ7K66SEY7.1b7578` |  |
-| V6Si5 |  | -51.22 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 21; `ORC-KP72AHKTW2` |  |
-| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -51.2 kJ/mol-atom |  | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 26; `ORC-DGB6VGUJK7.b97a31` |  |
+| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -46 kJ/mol-atom |  | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 32; `ORC-2PYZXLH7DF.707abf` |  |
+| V5Si3 | [Si3V5](https://data.orchid-project.org/compounds/Si3V5.html) | -45.95 kJ/mol-atom | 298.15 | model | -53.719 (mp-aaabgjfz) | -55.174 (oqmd-31069) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 16; `ORC-ICJ34P5ZPO.bb7458` |  |
+| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -52.8 kJ/mol-atom | 0 | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 22; `ORC-RDHUSWQ6RO.0e173a` |  |
+| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -52.7 kJ/mol-atom | 0 | unspecified | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013 | Table 2, p. 6, row 23; `ORC-FZ7K66SEY7.90bc5d` |  |
+| V6Si5 |  | -51.22 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 21; `ORC-KP72AHKTW2.d46474` |  |
+| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -51.2 kJ/mol-atom |  | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 26; `ORC-DGB6VGUJK7.7bd6cf` |  |
 | V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -50.7 kJ/mol-atom ± 2 | 298.15 | experimental | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [1] Zhang 2008; _cites Eremenko 1976_ | Table 2, p. 3, row 6; `ORC-5U2CRXZVLS` |  |
 | V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -50.7 kJ/mol-atom ± 2 | 298.15 | experimental | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 24; `ORC-6LNQ3YT4SG.f6f47d` |  |
-| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -48.13 kJ/mol-atom | 298.15 | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 17; `ORC-NYSZ5LL7KH` |  |
-| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -48.1 kJ/mol-atom |  | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 25; `ORC-RR7YCNGK2U.d5d036` |  |
-| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -44.1 kJ/mol-atom | 0 | unspecified | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013 | Table 2, p. 6, row 21; `ORC-L4MCHEX5G6.9eda7d` |  |
-| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -54.1 kJ/mol-atom | 0 | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 42; `ORC-5NXXAZCV3G.f997db` |  |
-| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -47 kJ/mol-atom | 0 | unspecified | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013 | Table 2, p. 6, row 35; `ORC-PR2BW2XU6M.8ea770` |  |
-| VSi2 |  | -45.91 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 19; `ORC-WQDQE3WMWA` |  |
-| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -45.9 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 41; `ORC-JRV4VLE5B5.f68ba6` |  |
+| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -48.13 kJ/mol-atom | 298.15 | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 17; `ORC-NYSZ5LL7KH.d82606` |  |
+| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -48.1 kJ/mol-atom |  | model | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 25; `ORC-RR7YCNGK2U.e363e0` |  |
+| V6Si5 | [Si5V6](https://data.orchid-project.org/compounds/Si5V6.html) | -44.1 kJ/mol-atom | 0 | unspecified | -49.196 (mp-aaaaablo) | -51.21 (oqmd-31070) | [3] Broz 2013 | Table 2, p. 6, row 21; `ORC-L4MCHEX5G6.5f7f82` |  |
+| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -54.1 kJ/mol-atom | 0 | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 2, p. 6, row 42; `ORC-5NXXAZCV3G.e41098` |  |
+| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -47 kJ/mol-atom | 0 | unspecified | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013 | Table 2, p. 6, row 35; `ORC-PR2BW2XU6M.fb901e` |  |
+| VSi2 |  | -45.91 kJ/mol-atom | 298.15 | DFT |  |  | [1] Zhang 2008; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 3, row 19; `ORC-WQDQE3WMWA.faebec` |  |
+| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -45.9 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Zhang 2007_ [doi](https://doi.org/10.1007/s10853-007-1865-6) | Table 2, p. 6, row 41; `ORC-JRV4VLE5B5.ba9acf` |  |
 | VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -44.43 kJ/mol-atom ± 1 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [1] Zhang 2008; _cites OHare 1999_ [doi](https://doi.org/10.1006/jcht.1999.0579) | Table 2, p. 3, row 13; `ORC-TN3VW5X7D4` |  |
 | VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -44.4 kJ/mol-atom ± 1 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites P 1999_ | Table 2, p. 6, row 39; `ORC-S6OKYNP3SZ.f8c408` |  |
 | VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -41.7 kJ/mol-atom ± 3 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 36; `ORC-XZLTNIIPM3.9ff47c` |  |
@@ -182,8 +182,8 @@ Table: Enthalpies of formation, Si–V system (66)
 | VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -41.5 kJ/mol-atom ± 2 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 37; `ORC-WLDYUZIK3T.d8121c` |  |
 | VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -39.7 kJ/mol-atom ± 1 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Storms 1985_ | Table 2, p. 6, row 38; `ORC-S2UGGDAQ7Q.ef55e3` |  |
 | VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -39.67 kJ/mol-atom ± 1 | 298.15 | experimental | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [1] Zhang 2008; _cites Storms 1985_ | Table 2, p. 3, row 8; `ORC-YC3TG34YZ3` |  |
-| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -29 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 40; `ORC-4Y3CJJQB5F.d39aab` |  |
-| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -29 kJ/mol-atom | 298.15 | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 15; `ORC-JJ45LQ5ECG` |  |
+| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -29 kJ/mol-atom |  | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [3] Broz 2013; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 6, row 40; `ORC-4Y3CJJQB5F.d2979e` |  |
+| VSi2 | [Si2V](https://data.orchid-project.org/compounds/Si2V.html) | -29 kJ/mol-atom | 298.15 | model | -42.137 (mp-aaaaapvz) | -45.955 (oqmd-16520) | [1] Zhang 2008; _cites Chen 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.04.004) | Table 2, p. 3, row 15; `ORC-JJ45LQ5ECG.f84e90` |  |
 
 ## Other properties
 
@@ -216,14 +216,14 @@ Table: Crystal structure, Si–V system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 4.872 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 25; `ORC-ARHZUQUIVQ.cf9cdf` |  |
-| Lattice a; _printed: a_ | 4.573 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 21; `ORC-PVPCCSRZWC.aec657` |  |
-| Lattice a; _printed: a_ | 4.578 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 23; `ORC-T7JXWBHVL5.ca364e` |  |
-| Lattice a; _printed: a_ | 4.563 Å | 0 | Si2V; _alloy: Si 0.666667, V 0.333333_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 22; `ORC-W42XXH445F.fa7df8` |  |
-| Lattice a; _printed: a_ | 9.49 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 18; `ORC-4JWKLO43JG.d0dd56` |  |
-| Lattice a; _printed: a_ | 9.395 Å | 0 | Si3V5; _alloy: Si 0.375, V 0.625_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-4SWOUJHJLY.95bca1` |  |
-| Lattice a; _printed: a_ | 9.383 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-CMUXFEVZTS.b6a53f` |  |
-| Lattice a; _printed: a_ | 9.864 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 20; `ORC-OQ5OKHYTLK.19ee11` |  |
+| Lattice a; _printed: a_ | 4.872 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 25; `ORC-ARHZUQUIVQ.0091e4` |  |
+| Lattice a; _printed: a_ | 4.573 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 21; `ORC-PVPCCSRZWC.a85eac` |  |
+| Lattice a; _printed: a_ | 4.578 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 23; `ORC-T7JXWBHVL5.238d4d` |  |
+| Lattice a; _printed: a_ | 4.563 Å | 0 | Si2V; _alloy: Si 0.666667, V 0.333333_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 22; `ORC-W42XXH445F.ecbf83` |  |
+| Lattice a; _printed: a_ | 9.49 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 18; `ORC-4JWKLO43JG.72f438` |  |
+| Lattice a; _printed: a_ | 9.395 Å | 0 | Si3V5; _alloy: Si 0.375, V 0.625_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-4SWOUJHJLY.2ad5e3` |  |
+| Lattice a; _printed: a_ | 9.383 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-CMUXFEVZTS.29382b` |  |
+| Lattice a; _printed: a_ | 9.864 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 20; `ORC-OQ5OKHYTLK.169b9f` |  |
 | Lattice a | 4.711 Å | 0 | V3Si; _alloy: V 0.75_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 39; `ORC-6LBXCWDGUI` |  |
 | Lattice a | 9.395 Å | 0 | V5Si3; _alloy: V 0.625_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 21; `ORC-XTJRL73TU3.19f17a` |  |
 | Lattice a | 4.882 Å | 0 | V6Si5; _alloy: V 0.545455_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 43; `ORC-4QCPKRA2EI.d3d33b` |  |
@@ -240,15 +240,15 @@ Table: Crystal structure, Si–V system
 | Lattice b | 15.897 Å | 0 | V6Si5; _alloy: V 0.545455_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 45; `ORC-DEGVX3G5NU.12ba8d` |  |
 | Lattice b | 15.966 Å | 298.15 | V6Si5; _alloy: V 0.545455_ | model | [3] Broz 2013; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 1, p. 3, row 42; `ORC-MNZLFTZKHC.bcd4aa` |  |
 | Lattice b | 15.966 Å | 298.15 | V6Si5; _alloy: V 0.545455_ | model | [3] Broz 2013; _cites Spinat 1970_ [doi](https://doi.org/10.3406/bulmi.1970.6423) | Table 1, p. 3, row 44; `ORC-WNI2INOMN6.129e62` |  |
-| Lattice c; _printed: c_ | 6.736 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 25; `ORC-ARHZUQUIVQ.896926` |  |
-| Lattice c; _printed: c_ | 6.374 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 21; `ORC-PVPCCSRZWC.768b70` |  |
-| Lattice c; _printed: c_ | 6.367 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 23; `ORC-T7JXWBHVL5.4bf547` |  |
-| Lattice c; _printed: c_ | 6.364 Å | 0 | Si2V; _alloy: Si 0.666667, V 0.333333_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 22; `ORC-W42XXH445F.7915d0` |  |
-| Lattice c; _printed: c_ | 4.86 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 18; `ORC-4JWKLO43JG.cf872f` |  |
-| Lattice c; _printed: c_ | 4.731 Å | 0 | Si3V5; _alloy: Si 0.375, V 0.625_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-4SWOUJHJLY.4c2011` |  |
-| Lattice c; _printed: c_ | 4.76 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-CMUXFEVZTS.21b2df` |  |
-| Lattice c; _printed: c_ | 4.812 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 20; `ORC-OQ5OKHYTLK.f53dd5` |  |
-| Lattice c; _printed: c_ | 4.682 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 19; `ORC-RHGUAAQELX.a1ac92` |  |
+| Lattice c; _printed: c_ | 6.736 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 25; `ORC-ARHZUQUIVQ.53ccd7` |  |
+| Lattice c; _printed: c_ | 6.374 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 21; `ORC-PVPCCSRZWC.f04a75` |  |
+| Lattice c; _printed: c_ | 6.367 Å |  | Si2V; _alloy: Si 0.666667, V 0.333333_ | model | [2] Luo 2018 | Table 3, p. 5, row 23; `ORC-T7JXWBHVL5.178fbd` |  |
+| Lattice c; _printed: c_ | 6.364 Å | 0 | Si2V; _alloy: Si 0.666667, V 0.333333_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 22; `ORC-W42XXH445F.41173c` |  |
+| Lattice c; _printed: c_ | 4.86 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 18; `ORC-4JWKLO43JG.77b394` |  |
+| Lattice c; _printed: c_ | 4.731 Å | 0 | Si3V5; _alloy: Si 0.375, V 0.625_ | DFT | [2] Luo 2018; _cites Broz 2013_ [doi](https://doi.org/10.1016/j.jssc.2012.12.003) | Table 3, p. 5, row 16; `ORC-4SWOUJHJLY.7ece94` |  |
+| Lattice c; _printed: c_ | 4.76 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018; _cites Zhang 2008_ [doi](https://doi.org/10.1016/j.calphad.2007.12.005) | Table 3, p. 5, row 15; `ORC-CMUXFEVZTS.c65864` |  |
+| Lattice c; _printed: c_ | 4.812 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 20; `ORC-OQ5OKHYTLK.706f1e` |  |
+| Lattice c; _printed: c_ | 4.682 Å |  | Si3V5; _alloy: Si 0.375, V 0.625_ | model | [2] Luo 2018 | Table 3, p. 5, row 19; `ORC-RHGUAAQELX.8f33f6` |  |
 | Lattice c | 4.731 Å | 0 | V5Si3; _alloy: V 0.625_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 21; `ORC-XTJRL73TU3.6ec2cd` |  |
 | Lattice c | 7.582 Å | 0 | V6Si5; _alloy: V 0.545455_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 43; `ORC-4QCPKRA2EI.7ad35c` |  |
 | Lattice c | 4.827 Å | 0 | V6Si5; _alloy: V 0.545455_ | DFT | [3] Broz 2013 | Table 1, p. 3, row 45; `ORC-DEGVX3G5NU.1017df` |  |
@@ -269,10 +269,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -282,42 +282,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

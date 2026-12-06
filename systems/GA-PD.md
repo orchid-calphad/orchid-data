@@ -54,22 +54,22 @@ Table: Enthalpies of formation, Ga–Pd system (16)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd2Ga | [GaPd2](https://data.orchid-project.org/compounds/GaPd2.html) | -77 kJ/mol-atom | 1410 | experimental | -62.272 (mp-aaaaactx) | -61.947 (oqmd-18584) | [1] Gröbner 1999; _cites El 1992_ [doi](https://doi.org/10.1007/bf02654034) | Table 1, p. 2, row 28; `ORC-ZACCS6JOUC` |  |
-| Pd2Ga | [GaPd2](https://data.orchid-project.org/compounds/GaPd2.html) | -67.2 kJ/mol-atom | 298.15 | model | -62.272 (mp-aaaaactx) | -61.947 (oqmd-18584) | [1] Gröbner 1999 | Table 1, p. 2, row 29; `ORC-J3X3CPXIT7` |  |
-| Pd2Ga | [GaPd2](https://data.orchid-project.org/compounds/GaPd2.html) | -66 kJ/mol-atom | 298.15 | model | -62.272 (mp-aaaaactx) | -61.947 (oqmd-18584) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 30; `ORC-6KLE74DNFQ` |  |
-| Pd3Ga(b) | [GaPd3](https://data.orchid-project.org/compounds/GaPd3.html) | -59 kJ/mol-atom | 1000 | experimental | -43.858 (mp-aaacpjxe) | -47.778 (oqmd-1338998) | [1] Gröbner 1999; _cites Vogelbein 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2980036-6) | Table 1, p. 2, row 31; `ORC-SPHFWCNHBJ.6772cd` |  |
-| Pd3Ga(b) | [GaPd3](https://data.orchid-project.org/compounds/GaPd3.html) | -50.3 kJ/mol-atom | 298.15 | model | -43.858 (mp-aaacpjxe) | -47.778 (oqmd-1338998) | [1] Gröbner 1999 | Table 1, p. 2, row 32; `ORC-6EW36DMTGX.c633ba` |  |
-| Pd3Ga7 | [Ga7Pd3](https://data.orchid-project.org/compounds/Ga7Pd3.html) | -61.4 kJ/mol-atom | 298.15 | model | -42.994 (mp-aaackynp) | -42.648 (oqmd-22139) | [1] Gröbner 1999 | Table 1, p. 2, row 39; `ORC-KAFEHW3JD3` |  |
-| Pd3Ga7 | [Ga7Pd3](https://data.orchid-project.org/compounds/Ga7Pd3.html) | -60 kJ/mol-atom | 298.15 | model | -42.994 (mp-aaackynp) | -42.648 (oqmd-22139) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 38; `ORC-MSJ7DYLHTM` |  |
-| Pd5Ga3 | [Ga3Pd5](https://data.orchid-project.org/compounds/Ga3Pd5.html) | -73.2 kJ/mol-atom | 298.15 | model | -61.425 (mp-aaaaadoq) | -61.425 (oqmd-30321) | [1] Gröbner 1999 | Table 1, p. 2, row 34; `ORC-RIKALZ5SXR` |  |
-| Pd5Ga3 | [Ga3Pd5](https://data.orchid-project.org/compounds/Ga3Pd5.html) | -72 kJ/mol-atom | 298.15 | model | -61.425 (mp-aaaaadoq) | -61.425 (oqmd-30321) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 33; `ORC-D4N2SOQMOH` |  |
-| PdGa | [GaPd](https://data.orchid-project.org/compounds/GaPd.html) | -79.4 kJ/mol-atom | 298.15 | model | -63.934 (mp-aaacjjlu) | -63.587 (oqmd-23801) | [1] Gröbner 1999 | Table 1, p. 2, row 36; `ORC-OLPNHKTXYO` |  |
-| PdGa | [GaPd](https://data.orchid-project.org/compounds/GaPd.html) | -79 kJ/mol-atom | 298.15 | model | -63.934 (mp-aaacjjlu) | -63.587 (oqmd-23801) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 37; `ORC-5V52NOTEWR` |  |
-| PdGa | [GaPd](https://data.orchid-project.org/compounds/GaPd.html) | -72 kJ/mol-atom | 320 | experimental | -63.934 (mp-aaacjjlu) | -63.587 (oqmd-23801) | [1] Gröbner 1999; _cites Pratt 1971_ | Table 1, p. 2, row 35; `ORC-3RIQYIC3XA` |  |
-| PdGa5 | [Ga5Pd](https://data.orchid-project.org/compounds/Ga5Pd.html) | -39.8 kJ/mol-atom | 298.15 | model | -24.79 (mp-aaaabtjg) | -24.149 (oqmd-17279) | [1] Gröbner 1999 | Table 1, p. 2, row 41; `ORC-BL4HIGFMXM` |  |
-| PdGa5 | [Ga5Pd](https://data.orchid-project.org/compounds/Ga5Pd.html) | -33 kJ/mol-atom | 298.15 | model | -24.79 (mp-aaaabtjg) | -24.149 (oqmd-17279) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 40; `ORC-IZN2PVGASG` |  |
-| Pg3Ga(b) |  | -59 kJ/mol-atom | 1000 | experimental |  |  | [1] Gröbner 1999; _cites Vogelbein 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2980036-6) | Table 1, p. 2, row 31; `ORC-SPHFWCNHBJ.5cf5db` |  |
-| Pg3Ga(b) |  | -50.3 kJ/mol-atom | 298.15 | model |  |  | [1] Gröbner 1999 | Table 1, p. 2, row 32; `ORC-6EW36DMTGX.d7822f` |  |
+| Pd2Ga | [GaPd2](https://data.orchid-project.org/compounds/GaPd2.html) | -77 kJ/mol-atom | 1410 | experimental | -62.272 (mp-aaaaactx) | -61.947 (oqmd-18584) | [1] Gröbner 1999; _cites El 1992_ [doi](https://doi.org/10.1007/bf02654034) | Table 1, p. 2, row 28; `ORC-ZACCS6JOUC.e10a49` |  |
+| Pd2Ga | [GaPd2](https://data.orchid-project.org/compounds/GaPd2.html) | -67.2 kJ/mol-atom | 298.15 | model | -62.272 (mp-aaaaactx) | -61.947 (oqmd-18584) | [1] Gröbner 1999 | Table 1, p. 2, row 29; `ORC-J3X3CPXIT7.410aec` |  |
+| Pd2Ga | [GaPd2](https://data.orchid-project.org/compounds/GaPd2.html) | -66 kJ/mol-atom | 298.15 | model | -62.272 (mp-aaaaactx) | -61.947 (oqmd-18584) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 30; `ORC-6KLE74DNFQ.81bb9b` |  |
+| Pd3Ga(b) | [GaPd3](https://data.orchid-project.org/compounds/GaPd3.html) | -59 kJ/mol-atom | 1000 | experimental | -43.858 (mp-aaacpjxe) | -47.778 (oqmd-1338998) | [1] Gröbner 1999; _cites Vogelbein 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2980036-6) | Table 1, p. 2, row 31; `ORC-SPHFWCNHBJ.9de35a` |  |
+| Pd3Ga(b) | [GaPd3](https://data.orchid-project.org/compounds/GaPd3.html) | -50.3 kJ/mol-atom | 298.15 | model | -43.858 (mp-aaacpjxe) | -47.778 (oqmd-1338998) | [1] Gröbner 1999 | Table 1, p. 2, row 32; `ORC-6EW36DMTGX.1e5f94` |  |
+| Pd3Ga7 | [Ga7Pd3](https://data.orchid-project.org/compounds/Ga7Pd3.html) | -61.4 kJ/mol-atom | 298.15 | model | -42.994 (mp-aaackynp) | -42.648 (oqmd-22139) | [1] Gröbner 1999 | Table 1, p. 2, row 39; `ORC-KAFEHW3JD3.4ae8e3` |  |
+| Pd3Ga7 | [Ga7Pd3](https://data.orchid-project.org/compounds/Ga7Pd3.html) | -60 kJ/mol-atom | 298.15 | model | -42.994 (mp-aaackynp) | -42.648 (oqmd-22139) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 38; `ORC-MSJ7DYLHTM.f477aa` |  |
+| Pd5Ga3 | [Ga3Pd5](https://data.orchid-project.org/compounds/Ga3Pd5.html) | -73.2 kJ/mol-atom | 298.15 | model | -61.425 (mp-aaaaadoq) | -61.425 (oqmd-30321) | [1] Gröbner 1999 | Table 1, p. 2, row 34; `ORC-RIKALZ5SXR.5d8b94` |  |
+| Pd5Ga3 | [Ga3Pd5](https://data.orchid-project.org/compounds/Ga3Pd5.html) | -72 kJ/mol-atom | 298.15 | model | -61.425 (mp-aaaaadoq) | -61.425 (oqmd-30321) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 33; `ORC-D4N2SOQMOH.87150b` |  |
+| PdGa | [GaPd](https://data.orchid-project.org/compounds/GaPd.html) | -79.4 kJ/mol-atom | 298.15 | model | -63.934 (mp-aaacjjlu) | -63.587 (oqmd-23801) | [1] Gröbner 1999 | Table 1, p. 2, row 36; `ORC-OLPNHKTXYO.f333fc` |  |
+| PdGa | [GaPd](https://data.orchid-project.org/compounds/GaPd.html) | -79 kJ/mol-atom | 298.15 | model | -63.934 (mp-aaacjjlu) | -63.587 (oqmd-23801) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 37; `ORC-5V52NOTEWR.a6d9eb` |  |
+| PdGa | [GaPd](https://data.orchid-project.org/compounds/GaPd.html) | -72 kJ/mol-atom | 320 | experimental | -63.934 (mp-aaacjjlu) | -63.587 (oqmd-23801) | [1] Gröbner 1999; _cites Pratt 1971_ | Table 1, p. 2, row 35; `ORC-3RIQYIC3XA.feb3fd` |  |
+| PdGa5 | [Ga5Pd](https://data.orchid-project.org/compounds/Ga5Pd.html) | -39.8 kJ/mol-atom | 298.15 | model | -24.79 (mp-aaaabtjg) | -24.149 (oqmd-17279) | [1] Gröbner 1999 | Table 1, p. 2, row 41; `ORC-BL4HIGFMXM.73c9b0` |  |
+| PdGa5 | [Ga5Pd](https://data.orchid-project.org/compounds/Ga5Pd.html) | -33 kJ/mol-atom | 298.15 | model | -24.79 (mp-aaaabtjg) | -24.149 (oqmd-17279) | [1] Gröbner 1999; _cites F 1988_ | Table 1, p. 2, row 40; `ORC-IZN2PVGASG.72379f` |  |
+| Pg3Ga(b) |  | -59 kJ/mol-atom | 1000 | experimental |  |  | [1] Gröbner 1999; _cites Vogelbein 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2980036-6) | Table 1, p. 2, row 31; `ORC-SPHFWCNHBJ.5e0b05` |  |
+| Pg3Ga(b) |  | -50.3 kJ/mol-atom | 298.15 | model |  |  | [1] Gröbner 1999 | Table 1, p. 2, row 32; `ORC-6EW36DMTGX.f16bbe` |  |
 
 ## Sources
 
@@ -79,10 +79,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -92,42 +92,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

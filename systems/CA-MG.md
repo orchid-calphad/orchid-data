@@ -107,25 +107,25 @@ Table: Enthalpies of formation, Ca–Mg system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| C14 |  | -11.72 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 4, p. 5, row 1; `ORC-YAFNVUVC7X` |  |
-| C15 |  | -11.33 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 4, p. 5, row 2; `ORC-OY76UFOWVA` |  |
-| C36 |  | -11.62 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 4, p. 5, row 3; `ORC-AWNMO6ZWEX` |  |
-| Ca2Mg-C14 | [Ca2Mg](https://data.orchid-project.org/compounds/Ca2Mg.html) | 26.8549 kJ/mol-atom | 0 | unspecified | 5.636 (mp-aaachdih) | 3.889 (oqmd-290195) | [4] Zhong 2006 | Table 2, p. 4, row 16; `ORC-OOZ4JZME4Z.5bf5d2` |  |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.5 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [2] Islam 2005; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | p. 11; `ORC-3LFXR22QOA.709ed5` | “In this study, the calculated enthalpy of formation of Mg2 Ca intermetallic compound at 298 K is -12.70 kJ/g atom, which is in close agreement with King and Kleppa \[51\] and Davison and Smith \[52\] who reported this value as -13.5 kJ/g atom and -13.17 kJ/g atom, respectively.” |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.5 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 2, p. 5, row 4; `ORC-UWGNHDPS6J` |  |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.17 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [2] Islam 2005; _cites Davison 1968_ | p. 11; `ORC-3LFXR22QOA.15c12a` | “In this study, the calculated enthalpy of formation of Mg2 Ca intermetallic compound at 298 K is -12.70 kJ/g atom, which is in close agreement with King and Kleppa \[51\] and Davison and Smith \[52\] who reported this value as -13.5 kJ/g atom and -13.17 kJ/g atom, respectively.” |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites Davison 1968_ | Table 2, p. 5, row 6; `ORC-JZ4L4Q7U2N` |  |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -12.85 kJ/mol-atom | 298.15 | model | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites Agarwal 1995_ | Table 2, p. 5, row 2; `ORC-XFTNAJZ22Q` |  |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -12.78 kJ/mol-atom | 298.15 | model | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008 | Table 2, p. 5, row 3; `ORC-S4AJ47FAEA` |  |
-| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -12.7 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites Gartner 1965_ | Table 2, p. 5, row 5; `ORC-7O4OZG2DBF` |  |
-| Mg2Ca |  | -12.37 kJ/mol-atom | 298.15 | DFT |  |  | [5] Kozlov 2008 | Table 2, p. 5, row 1; `ORC-VKZEPFIM3R` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -20.97 kJ/mol-atom | 0 | unspecified | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Pyagai 1990_ | Table 2, p. 4, row 8; `ORC-PZ7TZP7URJ.a0a8e2` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -14.59 kJ/mol-atom | 255.5 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Chiotti 1964_ [doi](https://doi.org/10.1016/0022-5088%2864%2990053-0) | Table 2, p. 4, row 13; `ORC-RZCL7BY52Z.730e2e` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.38 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 2, p. 4, row 9; `ORC-NICUD3CMK2.13630a` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.04 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Gartner 1965_ | Table 2, p. 4, row 10; `ORC-IKPTGBFS7P.6f9e12` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.04 kJ/mol-atom | 0 | unspecified | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Davison 1968_ | Table 2, p. 4, row 11; `ORC-RGWLMRTDMG.5e2caf` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -11.7161 kJ/mol-atom | 0 | unspecified | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006 | Table 2, p. 4, row 6; `ORC-QFNUO7XCBY.c38408` |  |
-| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -11.29 kJ/mol-atom | 359 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Smith 1961_ | Table 2, p. 4, row 12; `ORC-MFXA4ERQYD.227b60` |  |
+| C14 |  | -11.72 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 4, p. 5, row 1; `ORC-YAFNVUVC7X.556651` |  |
+| C15 |  | -11.33 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 4, p. 5, row 2; `ORC-OY76UFOWVA.3f4884` |  |
+| C36 |  | -11.62 kJ/mol-atom | 0 | unspecified |  |  | [3] Zhong 2006 | Table 4, p. 5, row 3; `ORC-AWNMO6ZWEX.a3887e` |  |
+| Ca2Mg-C14 | [Ca2Mg](https://data.orchid-project.org/compounds/Ca2Mg.html) | 26.8549 kJ/mol-atom | 0 | unspecified | 5.636 (mp-aaachdih) | 3.889 (oqmd-290195) | [4] Zhong 2006 | Table 2, p. 4, row 16; `ORC-OOZ4JZME4Z.335d61` |  |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.5 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [2] Islam 2005; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | p. 11; `ORC-3LFXR22QOA.b14aaa` | “In this study, the calculated enthalpy of formation of Mg2 Ca intermetallic compound at 298 K is -12.70 kJ/g atom, which is in close agreement with King and Kleppa \[51\] and Davison and Smith \[52\] who reported this value as -13.5 kJ/g atom and -13.17 kJ/g atom, respectively.” |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.5 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 2, p. 5, row 4; `ORC-UWGNHDPS6J.92d13c` |  |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.17 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [2] Islam 2005; _cites Davison 1968_ | p. 11; `ORC-3LFXR22QOA.4a4318` | “In this study, the calculated enthalpy of formation of Mg2 Ca intermetallic compound at 298 K is -12.70 kJ/g atom, which is in close agreement with King and Kleppa \[51\] and Davison and Smith \[52\] who reported this value as -13.5 kJ/g atom and -13.17 kJ/g atom, respectively.” |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites Davison 1968_ | Table 2, p. 5, row 6; `ORC-JZ4L4Q7U2N.60b68e` |  |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -12.85 kJ/mol-atom | 298.15 | model | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites Agarwal 1995_ | Table 2, p. 5, row 2; `ORC-XFTNAJZ22Q.a9444c` |  |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -12.78 kJ/mol-atom | 298.15 | model | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008 | Table 2, p. 5, row 3; `ORC-S4AJ47FAEA.e9dd09` |  |
+| Mg2Ca | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -12.7 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [5] Kozlov 2008; _cites Gartner 1965_ | Table 2, p. 5, row 5; `ORC-7O4OZG2DBF.891b1f` |  |
+| Mg2Ca |  | -12.37 kJ/mol-atom | 298.15 | DFT |  |  | [5] Kozlov 2008 | Table 2, p. 5, row 1; `ORC-VKZEPFIM3R.bcd7c6` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -20.97 kJ/mol-atom | 0 | unspecified | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Pyagai 1990_ | Table 2, p. 4, row 8; `ORC-PZ7TZP7URJ.b5750e` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -14.59 kJ/mol-atom | 255.5 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Chiotti 1964_ [doi](https://doi.org/10.1016/0022-5088%2864%2990053-0) | Table 2, p. 4, row 13; `ORC-RZCL7BY52Z.18b3f1` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.38 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 2, p. 4, row 9; `ORC-NICUD3CMK2.c12f6e` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.04 kJ/mol-atom | 298.15 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Gartner 1965_ | Table 2, p. 4, row 10; `ORC-IKPTGBFS7P.5a57ab` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -13.04 kJ/mol-atom | 0 | unspecified | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Davison 1968_ | Table 2, p. 4, row 11; `ORC-RGWLMRTDMG.53961a` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -11.7161 kJ/mol-atom | 0 | unspecified | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006 | Table 2, p. 4, row 6; `ORC-QFNUO7XCBY.be3a20` |  |
+| Mg2Ca-C14 | [CaMg2](https://data.orchid-project.org/compounds/CaMg2.html) | -11.29 kJ/mol-atom | 359 | experimental | -10.24 (mp-aaaaadpo) | -12.167 (oqmd-21025) | [4] Zhong 2006; _cites Smith 1961_ | Table 2, p. 4, row 12; `ORC-MFXA4ERQYD.91c326` |  |
 
 ## Other properties
 
@@ -153,9 +153,9 @@ Table: Heat capacity / entropy / enthalpy, Ca–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S298_ | 36.21 J/mol-atom/K | 298.15 | Mg2Ca; _alloy: Mg 0.666667_ | DFT | [5] Kozlov 2008; _cites Arroyave 2006_ | Table 2, p. 5, row 7; `ORC-GQQ6O2FOLK` |  |
-| Entropy; _printed: S298_ | 32.48 J/mol-atom/K | 298.15 | Mg2Ca; _alloy: Mg 0.666667_ | model | [5] Kozlov 2008; _cites Agarwal 1995_ | Table 2, p. 5, row 8; `ORC-NGIRKMPOWN` |  |
-| Entropy; _printed: S298_ | 32.56 J/mol-atom/K | 298.15 | Mg2Ca; _alloy: Mg 0.666667_ | model | [5] Kozlov 2008 | Table 2, p. 5, row 9; `ORC-WASZNJLU2C` |  |
+| Entropy; _printed: S298_ | 36.21 J/mol-atom/K | 298.15 | Mg2Ca; _alloy: Mg 0.666667_ | DFT | [5] Kozlov 2008; _cites Arroyave 2006_ | Table 2, p. 5, row 7; `ORC-GQQ6O2FOLK.2954b4` |  |
+| Entropy; _printed: S298_ | 32.48 J/mol-atom/K | 298.15 | Mg2Ca; _alloy: Mg 0.666667_ | model | [5] Kozlov 2008; _cites Agarwal 1995_ | Table 2, p. 5, row 8; `ORC-NGIRKMPOWN.663870` |  |
+| Entropy; _printed: S298_ | 32.56 J/mol-atom/K | 298.15 | Mg2Ca; _alloy: Mg 0.666667_ | model | [5] Kozlov 2008 | Table 2, p. 5, row 9; `ORC-WASZNJLU2C.4e0c71` |  |
 
 ### Crystal structure (22)
 
@@ -163,12 +163,12 @@ Table: Crystal structure, Ca–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 6.212 Å | 0 | C14 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 1; `ORC-5TF4CUFTLZ.79b677` |  |
-| Lattice a; _printed: a_ | 8.76 Å | 0 | C15 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 2; `ORC-JBXUST33F4` |  |
-| Lattice a; _printed: a_ | 6.2 Å | 0 | C36 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 3; `ORC-CD5RL4JFUD.7952fc` |  |
-| Lattice a; _printed: a_ | 6.887 Å | 0 | Ca2Mg-C14; _alloy: Mg 0.333333_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 16; `ORC-W3LIEBHNAW.8601dd` |  |
-| Lattice a; _printed: a_ | 6.271 Å |  | Mg2Ca-C14; _alloy: Mg 0.666667_ | experimental | [4] Zhong 2006; _cites Gingl 1993_ [doi](https://doi.org/10.1524/zkri.1993.206.part-2.313) | Table 2, p. 4, row 7; `ORC-UXCVXS5BUG.2807e5` |  |
-| Lattice a; _printed: a (=b)_ | 6.212 Å | 0 | Mg2Ca-C14; _alloy: Mg 0.666667_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 6; `ORC-ZPAMVKC7IH.359742` |  |
+| Lattice a; _printed: a_ | 6.212 Å | 0 | C14 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 1; `ORC-5TF4CUFTLZ.b680a3` |  |
+| Lattice a; _printed: a_ | 8.76 Å | 0 | C15 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 2; `ORC-JBXUST33F4.2cb2fe` |  |
+| Lattice a; _printed: a_ | 6.2 Å | 0 | C36 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 3; `ORC-CD5RL4JFUD.f94326` |  |
+| Lattice a; _printed: a_ | 6.887 Å | 0 | Ca2Mg-C14; _alloy: Mg 0.333333_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 16; `ORC-W3LIEBHNAW.0c2708` |  |
+| Lattice a; _printed: a_ | 6.271 Å |  | Mg2Ca-C14; _alloy: Mg 0.666667_ | experimental | [4] Zhong 2006; _cites Gingl 1993_ [doi](https://doi.org/10.1524/zkri.1993.206.part-2.313) | Table 2, p. 4, row 7; `ORC-UXCVXS5BUG.98cb82` |  |
+| Lattice a; _printed: a (=b)_ | 6.212 Å | 0 | Mg2Ca-C14; _alloy: Mg 0.666667_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 6; `ORC-ZPAMVKC7IH.a35c73` |  |
 | Lattice a | 4.211 Å | 2 | bcc (A2); _alloy: Mg 0_ | DFT | [3] Zhong 2006 | Table 1, p. 4, row 31; `ORC-CLQDMWYFUM` |  |
 | Lattice a | 4.218 Å | 2 | bcc (A2); _alloy: Mg 0_ | DFT | [3] Zhong 2006 | Table 1, p. 4, row 38; `ORC-IYYKLL4WRL` |  |
 | Lattice a | 4.345 Å | 2 | bcc (A2); _alloy: Mg 0_ | DFT | [3] Zhong 2006 | Table 1, p. 4, row 39; `ORC-MW2KUZ3QYH` |  |
@@ -178,11 +178,11 @@ Table: Crystal structure, Ca–Mg system
 | Lattice a | 5.486 Å | 2 | fcc (A1); _alloy: Mg 0_ | DFT | [3] Zhong 2006 | Table 1, p. 4, row 37; `ORC-OHT66OJTI2` |  |
 | Lattice a | 6.23 Å | 711 (\<) | Mg2Ca; _alloy: Mg 0.666667_ | unspecified | [5] Kozlov 2008 | Table 1, p. 4, row 6; `ORC-S5GHLNLNUB.5395f3` |  |
 | Lattice a | 6.251 not_printed ± 0.004 | 711 (\<) | Mg2Ca; _alloy: Mg 0.666667_ | unspecified | [5] Kozlov 2008 | Table 1, p. 4, row 6; `ORC-S5GHLNLNUB.79a72b` |  |
-| Lattice c; _printed: c_ | 10.05 Å | 0 | C14 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 1; `ORC-5TF4CUFTLZ.52d842` |  |
-| Lattice c; _printed: c_ | 20.184 Å | 0 | C36 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 3; `ORC-CD5RL4JFUD.641670` |  |
-| Lattice c; _printed: c_ | 10.836 Å | 0 | Ca2Mg-C14; _alloy: Mg 0.333333_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 16; `ORC-W3LIEBHNAW.d0dfe0` |  |
-| Lattice c; _printed: c_ | 10.17 Å |  | Mg2Ca-C14; _alloy: Mg 0.666667_ | experimental | [4] Zhong 2006; _cites Gingl 1993_ [doi](https://doi.org/10.1524/zkri.1993.206.part-2.313) | Table 2, p. 4, row 7; `ORC-UXCVXS5BUG.168a11` |  |
-| Lattice c; _printed: c_ | 10.05 Å | 0 | Mg2Ca-C14; _alloy: Mg 0.666667_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 6; `ORC-ZPAMVKC7IH.6776bc` |  |
+| Lattice c; _printed: c_ | 10.05 Å | 0 | C14 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 1; `ORC-5TF4CUFTLZ.149e9b` |  |
+| Lattice c; _printed: c_ | 20.184 Å | 0 | C36 | unspecified | [3] Zhong 2006 | Table 4, p. 5, row 3; `ORC-CD5RL4JFUD.88db43` |  |
+| Lattice c; _printed: c_ | 10.836 Å | 0 | Ca2Mg-C14; _alloy: Mg 0.333333_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 16; `ORC-W3LIEBHNAW.8771a7` |  |
+| Lattice c; _printed: c_ | 10.17 Å |  | Mg2Ca-C14; _alloy: Mg 0.666667_ | experimental | [4] Zhong 2006; _cites Gingl 1993_ [doi](https://doi.org/10.1524/zkri.1993.206.part-2.313) | Table 2, p. 4, row 7; `ORC-UXCVXS5BUG.f82e77` |  |
+| Lattice c; _printed: c_ | 10.05 Å | 0 | Mg2Ca-C14; _alloy: Mg 0.666667_ | unspecified | [4] Zhong 2006 | Table 2, p. 4, row 6; `ORC-ZPAMVKC7IH.aba716` |  |
 | Lattice c | 10.141 not_printed ± 0.007 | 711 (\<) | Mg2Ca; _alloy: Mg 0.666667_ | unspecified | [5] Kozlov 2008 | Table 1, p. 4, row 6; `ORC-S5GHLNLNUB.356e1d` |  |
 | Lattice c | 10.15 Å | 711 (\<) | Mg2Ca; _alloy: Mg 0.666667_ | unspecified | [5] Kozlov 2008 | Table 1, p. 4, row 6; `ORC-S5GHLNLNUB.6946c1` |  |
 
@@ -198,10 +198,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -211,42 +211,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

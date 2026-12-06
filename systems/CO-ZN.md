@@ -134,77 +134,77 @@ Table: Heat capacity / entropy / enthalpy, Co–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy | 36.5 J/mol-atom/K | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 11; `ORC-A7G2RD45AU.217d01` |  |
-| Entropy | 39.8 J/mol-atom/K | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 1; `ORC-5R35WE3W4D.ab414f` |  |
-| Entropy | 41.1 J/mol-atom/K | 298.15 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 21; `ORC-6UIRLH3B3R.997507` |  |
-| Entropy | 44.5 J/mol-atom/K | 358.38 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 2; `ORC-LSHGVODAOL.355b5d` |  |
-| Entropy | 42.2 J/mol-atom/K | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.c20c2d` |  |
-| Entropy | 47.2 J/mol-atom/K | 377.97 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 22; `ORC-QMWPK4OV4B.44ea7d` |  |
-| Entropy | 48.6 J/mol-atom/K | 418.62 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 3; `ORC-2CAXAP6DAP.23f32f` |  |
-| Entropy | 47 J/mol-atom/K | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.9e25c1` |  |
-| Entropy | 52.3 J/mol-atom/K | 457.78 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 23; `ORC-K3JUIO22WH.2c4c5d` |  |
-| Entropy | 52.2 J/mol-atom/K | 478.85 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 4; `ORC-5ZJLC6K6LC.42c670` |  |
-| Entropy | 51.1 J/mol-atom/K | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.9b08fd` |  |
-| Entropy | 56.7 J/mol-atom/K | 537.6 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 24; `ORC-I3AIMGKW2G.cf635a` |  |
-| Entropy | 55.4 J/mol-atom/K | 539.08 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 5; `ORC-JAJA4ZBE6S.3252e0` |  |
-| Entropy | 54.8 J/mol-atom/K | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.ad0c44` |  |
-| Entropy | 58.4 J/mol-atom/K | 599.32 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 6; `ORC-NYRG2RDVSI.0edd2b` |  |
-| Entropy | 60.6 J/mol-atom/K | 617.41 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 25; `ORC-NFY6QYKFQ6.ce756b` |  |
-| Entropy | 61.1 J/mol-atom/K | 659.55 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 7; `ORC-JCD73MBB3I.749672` |  |
-| Entropy | 58.2 J/mol-atom/K | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.3749fb` |  |
-| Entropy | 64.1 J/mol-atom/K | 697.23 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 26; `ORC-OUSODREJ74.6540df` |  |
-| Entropy | 63.7 J/mol-atom/K | 719.78 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 8; `ORC-KOTAAUKEJO.c0ee14` |  |
-| Entropy | 61.3 J/mol-atom/K | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.e5835e` |  |
-| Entropy | 67.4 J/mol-atom/K | 777.04 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 27; `ORC-JCZ6SQIZRN.71b8fb` |  |
-| Entropy | 66.2 J/mol-atom/K | 780.02 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 9; `ORC-3NVZQHZMUZ.b3a491` |  |
-| Entropy | 64.3 J/mol-atom/K | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.20624c` |  |
-| Entropy | 68.5 J/mol-atom/K | 840.25 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 10; `ORC-JPNVBJ5QKJ.2eb591` |  |
-| Entropy | 70.4 J/mol-atom/K | 856.86 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 28; `ORC-W7MMFA4NYK.4d7ec7` |  |
-| Entropy | 66.9 J/mol-atom/K | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.395cc2` |  |
-| Entropy | 73.2 J/mol-atom/K | 936.67 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 29; `ORC-7ZJANHVRTX.002ec4` |  |
-| Entropy | 69.4 J/mol-atom/K | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.dd51b9` |  |
-| Entropy | 75.7 J/mol-atom/K | 1016.49 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 30; `ORC-K7MWY2UOKW.477b88` |  |
-| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 19; `ORC-7IUSZF2DMM` |  |
-| Heat capacity; _printed: Cp_ | 25.4 J/mol-atom/K | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 11; `ORC-A7G2RD45AU.51ab59` |  |
-| Heat capacity; _printed: Cp_ | 25.4 J/mol-atom/K | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 1; `ORC-5R35WE3W4D.010b97` |  |
-| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 7, p. 9, row 10; `ORC-EEOB326IEO` |  |
-| Heat capacity; _printed: Cp_ | 25.4 J/mol-atom/K | 298.15 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 21; `ORC-6UIRLH3B3R.4e5cb0` |  |
-| Heat capacity; _printed: Cp_ | 25.9 J/mol-atom/K | 358.38 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 2; `ORC-LSHGVODAOL.ff72f1` |  |
-| Heat capacity; _printed: Cp_ | 26 J/mol-atom/K | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.5d3e9f` |  |
-| Heat capacity; _printed: Cp_ | 26.1 J/mol-atom/K | 377.97 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 22; `ORC-QMWPK4OV4B.e1d6b6` |  |
-| Heat capacity; _printed: Cp_ | 26.5 J/mol-atom/K | 418.62 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 3; `ORC-2CAXAP6DAP.60021d` |  |
-| Heat capacity; _printed: Cp_ | 26.8 J/mol-atom/K | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.9c1d5b` |  |
-| Heat capacity; _printed: Cp_ | 26.9 J/mol-atom/K | 457.78 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 23; `ORC-K3JUIO22WH.e84201` |  |
-| Heat capacity; _printed: Cp_ | 27.1 J/mol-atom/K | 478.85 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 4; `ORC-5ZJLC6K6LC.5d59ee` |  |
-| Heat capacity; _printed: Cp_ | 27.5 J/mol-atom/K | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.f39778` |  |
-| Heat capacity; _printed: Cp_ | 27.7 J/mol-atom/K | 537.6 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 24; `ORC-I3AIMGKW2G.e22e9f` |  |
-| Heat capacity; _printed: Cp_ | 27.8 J/mol-atom/K | 539.08 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 5; `ORC-JAJA4ZBE6S.71c607` |  |
-| Heat capacity; _printed: Cp_ | 28.4 J/mol-atom/K | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.1769d1` |  |
-| Heat capacity; _printed: Cp_ | 28.5 J/mol-atom/K | 599.32 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 6; `ORC-NYRG2RDVSI.83f85d` |  |
-| Heat capacity; _printed: Cp_ | 28.7 J/mol-atom/K | 617.41 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 25; `ORC-NFY6QYKFQ6.ae8551` |  |
-| Heat capacity; _printed: Cp_ | 29.2 J/mol-atom/K | 659.55 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 7; `ORC-JCD73MBB3I.e7cd76` |  |
-| Heat capacity; _printed: Cp_ | 29.3 J/mol-atom/K | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.2fbfe9` |  |
-| Heat capacity; _printed: Cp_ | 29.7 J/mol-atom/K | 697.23 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 26; `ORC-OUSODREJ74.02ba41` |  |
-| Heat capacity; _printed: Cp_ | 30.2 J/mol-atom/K | 719.78 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 8; `ORC-KOTAAUKEJO.e8c63e` |  |
-| Heat capacity; _printed: Cp_ | 30.4 J/mol-atom/K | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.6ca696` |  |
-| Heat capacity; _printed: Cp_ | 30.7 J/mol-atom/K | 777.04 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 27; `ORC-JCZ6SQIZRN.5dde8d` |  |
-| Heat capacity; _printed: Cp_ | 30.8 J/mol-atom/K | 780.02 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 9; `ORC-3NVZQHZMUZ.4cc0ee` |  |
-| Heat capacity; _printed: Cp_ | 30.9 J/mol-atom/K | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.725007` |  |
-| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 840.25 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 10; `ORC-JPNVBJ5QKJ.736ad1` |  |
-| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 856.86 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 28; `ORC-W7MMFA4NYK.e44e9a` |  |
-| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.1065bd` |  |
-| Heat capacity; _printed: Cp_ | 31.2 J/mol-atom/K | 936.67 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 29; `ORC-7ZJANHVRTX.9c9eb9` |  |
-| Heat capacity; _printed: Cp_ | 31.3 J/mol-atom/K | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.b23ddb` |  |
-| Heat capacity; _printed: Cp_ | 31.4 J/mol-atom/K | 1016.49 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 30; `ORC-K7MWY2UOKW.0836f5` |  |
-| Heat content; _printed: Enthalpy_ | -9100 J·mol−1 per mol-atom | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.977c3d` |  |
-| Heat content; _printed: Enthalpy_ | -7100 J·mol−1 per mol-atom | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.5608ca` |  |
-| Heat content; _printed: Enthalpy_ | -5100 J·mol−1 per mol-atom | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.31d3e9` |  |
-| Heat content; _printed: Enthalpy_ | -3100 J·mol−1 per mol-atom | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.4ef3e2` |  |
-| Heat content; _printed: Enthalpy_ | -1000 J·mol−1 per mol-atom | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.fcc1c3` |  |
-| Heat content; _printed: Enthalpy_ | 1200 J·mol−1 per mol-atom | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.2a877d` |  |
-| Heat content; _printed: Enthalpy_ | 3500 J·mol−1 per mol-atom | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.28bbc7` |  |
-| Heat content; _printed: Enthalpy_ | 5800 J·mol−1 per mol-atom | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.2acee6` |  |
-| Heat content; _printed: Enthalpy_ | 8100 J·mol−1 per mol-atom | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.f72c98` |  |
+| Entropy | 36.5 J/mol-atom/K | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 11; `ORC-A7G2RD45AU.8d6dfb` |  |
+| Entropy | 39.8 J/mol-atom/K | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 1; `ORC-5R35WE3W4D.49b118` |  |
+| Entropy | 41.1 J/mol-atom/K | 298.15 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 21; `ORC-6UIRLH3B3R.02e1be` |  |
+| Entropy | 44.5 J/mol-atom/K | 358.38 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 2; `ORC-LSHGVODAOL.48e8f2` |  |
+| Entropy | 42.2 J/mol-atom/K | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.71ea84` |  |
+| Entropy | 47.2 J/mol-atom/K | 377.97 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 22; `ORC-QMWPK4OV4B.9474b8` |  |
+| Entropy | 48.6 J/mol-atom/K | 418.62 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 3; `ORC-2CAXAP6DAP.7886d8` |  |
+| Entropy | 47 J/mol-atom/K | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.e181a8` |  |
+| Entropy | 52.3 J/mol-atom/K | 457.78 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 23; `ORC-K3JUIO22WH.855b36` |  |
+| Entropy | 52.2 J/mol-atom/K | 478.85 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 4; `ORC-5ZJLC6K6LC.f03a72` |  |
+| Entropy | 51.1 J/mol-atom/K | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.6a6906` |  |
+| Entropy | 56.7 J/mol-atom/K | 537.6 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 24; `ORC-I3AIMGKW2G.4ff082` |  |
+| Entropy | 55.4 J/mol-atom/K | 539.08 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 5; `ORC-JAJA4ZBE6S.6d5cdb` |  |
+| Entropy | 54.8 J/mol-atom/K | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.8696a1` |  |
+| Entropy | 58.4 J/mol-atom/K | 599.32 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 6; `ORC-NYRG2RDVSI.c44bc2` |  |
+| Entropy | 60.6 J/mol-atom/K | 617.41 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 25; `ORC-NFY6QYKFQ6.713b1e` |  |
+| Entropy | 61.1 J/mol-atom/K | 659.55 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 7; `ORC-JCD73MBB3I.b92980` |  |
+| Entropy | 58.2 J/mol-atom/K | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.236d03` |  |
+| Entropy | 64.1 J/mol-atom/K | 697.23 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 26; `ORC-OUSODREJ74.c658b0` |  |
+| Entropy | 63.7 J/mol-atom/K | 719.78 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 8; `ORC-KOTAAUKEJO.b0dc44` |  |
+| Entropy | 61.3 J/mol-atom/K | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.14c7f4` |  |
+| Entropy | 67.4 J/mol-atom/K | 777.04 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 27; `ORC-JCZ6SQIZRN.c90d32` |  |
+| Entropy | 66.2 J/mol-atom/K | 780.02 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 9; `ORC-3NVZQHZMUZ.b615c9` |  |
+| Entropy | 64.3 J/mol-atom/K | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.5eb960` |  |
+| Entropy | 68.5 J/mol-atom/K | 840.25 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 10; `ORC-JPNVBJ5QKJ.0251ed` |  |
+| Entropy | 70.4 J/mol-atom/K | 856.86 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 28; `ORC-W7MMFA4NYK.f0df2d` |  |
+| Entropy | 66.9 J/mol-atom/K | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.1708dc` |  |
+| Entropy | 73.2 J/mol-atom/K | 936.67 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 29; `ORC-7ZJANHVRTX.4a86c0` |  |
+| Entropy | 69.4 J/mol-atom/K | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.b8fc78` |  |
+| Entropy | 75.7 J/mol-atom/K | 1016.49 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 30; `ORC-K7MWY2UOKW.7ba31f` |  |
+| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 19; `ORC-7IUSZF2DMM.9427f5` |  |
+| Heat capacity; _printed: Cp_ | 25.4 J/mol-atom/K | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 11; `ORC-A7G2RD45AU.71f82b` |  |
+| Heat capacity; _printed: Cp_ | 25.4 J/mol-atom/K | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 1; `ORC-5R35WE3W4D.031ca7` |  |
+| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 7, p. 9, row 10; `ORC-EEOB326IEO.1b8c0d` |  |
+| Heat capacity; _printed: Cp_ | 25.4 J/mol-atom/K | 298.15 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 21; `ORC-6UIRLH3B3R.e251be` |  |
+| Heat capacity; _printed: Cp_ | 25.9 J/mol-atom/K | 358.38 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 2; `ORC-LSHGVODAOL.1d8271` |  |
+| Heat capacity; _printed: Cp_ | 26 J/mol-atom/K | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.33bfba` |  |
+| Heat capacity; _printed: Cp_ | 26.1 J/mol-atom/K | 377.97 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 22; `ORC-QMWPK4OV4B.c7455e` |  |
+| Heat capacity; _printed: Cp_ | 26.5 J/mol-atom/K | 418.62 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 3; `ORC-2CAXAP6DAP.4679da` |  |
+| Heat capacity; _printed: Cp_ | 26.8 J/mol-atom/K | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.2f9384` |  |
+| Heat capacity; _printed: Cp_ | 26.9 J/mol-atom/K | 457.78 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 23; `ORC-K3JUIO22WH.75812f` |  |
+| Heat capacity; _printed: Cp_ | 27.1 J/mol-atom/K | 478.85 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 4; `ORC-5ZJLC6K6LC.14d7d1` |  |
+| Heat capacity; _printed: Cp_ | 27.5 J/mol-atom/K | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.5c0bf5` |  |
+| Heat capacity; _printed: Cp_ | 27.7 J/mol-atom/K | 537.6 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 24; `ORC-I3AIMGKW2G.e70e8b` |  |
+| Heat capacity; _printed: Cp_ | 27.8 J/mol-atom/K | 539.08 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 5; `ORC-JAJA4ZBE6S.ffbc0c` |  |
+| Heat capacity; _printed: Cp_ | 28.4 J/mol-atom/K | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.ca47a8` |  |
+| Heat capacity; _printed: Cp_ | 28.5 J/mol-atom/K | 599.32 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 6; `ORC-NYRG2RDVSI.b5d31a` |  |
+| Heat capacity; _printed: Cp_ | 28.7 J/mol-atom/K | 617.41 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 25; `ORC-NFY6QYKFQ6.da3f29` |  |
+| Heat capacity; _printed: Cp_ | 29.2 J/mol-atom/K | 659.55 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 7; `ORC-JCD73MBB3I.d54286` |  |
+| Heat capacity; _printed: Cp_ | 29.3 J/mol-atom/K | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.096b5b` |  |
+| Heat capacity; _printed: Cp_ | 29.7 J/mol-atom/K | 697.23 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 26; `ORC-OUSODREJ74.adb894` |  |
+| Heat capacity; _printed: Cp_ | 30.2 J/mol-atom/K | 719.78 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 8; `ORC-KOTAAUKEJO.f0d861` |  |
+| Heat capacity; _printed: Cp_ | 30.4 J/mol-atom/K | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.614148` |  |
+| Heat capacity; _printed: Cp_ | 30.7 J/mol-atom/K | 777.04 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 27; `ORC-JCZ6SQIZRN.5fb674` |  |
+| Heat capacity; _printed: Cp_ | 30.8 J/mol-atom/K | 780.02 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 9; `ORC-3NVZQHZMUZ.499a34` |  |
+| Heat capacity; _printed: Cp_ | 30.9 J/mol-atom/K | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.b06b47` |  |
+| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 840.25 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 10; `ORC-JPNVBJ5QKJ.f025e3` |  |
+| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 856.86 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 28; `ORC-W7MMFA4NYK.c96d7d` |  |
+| Heat capacity; _printed: Cp_ | 31.1 J/mol-atom/K | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.7f0d7d` |  |
+| Heat capacity; _printed: Cp_ | 31.2 J/mol-atom/K | 936.67 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 29; `ORC-7ZJANHVRTX.d99ea5` |  |
+| Heat capacity; _printed: Cp_ | 31.3 J/mol-atom/K | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.90ee05` |  |
+| Heat capacity; _printed: Cp_ | 31.4 J/mol-atom/K | 1016.49 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 30; `ORC-K7MWY2UOKW.77f305` |  |
+| Heat content; _printed: Enthalpy_ | -9100 J·mol−1 per mol-atom | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.f9da0e` |  |
+| Heat content; _printed: Enthalpy_ | -7100 J·mol−1 per mol-atom | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.fb2854` |  |
+| Heat content; _printed: Enthalpy_ | -5100 J·mol−1 per mol-atom | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.480d00` |  |
+| Heat content; _printed: Enthalpy_ | -3100 J·mol−1 per mol-atom | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.8ee567` |  |
+| Heat content; _printed: Enthalpy_ | -1000 J·mol−1 per mol-atom | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.ebadd2` |  |
+| Heat content; _printed: Enthalpy_ | 1200 J·mol−1 per mol-atom | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.11e15c` |  |
+| Heat content; _printed: Enthalpy_ | 3500 J·mol−1 per mol-atom | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.18ee90` |  |
+| Heat content; _printed: Enthalpy_ | 5800 J·mol−1 per mol-atom | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.c0abb9` |  |
+| Heat content; _printed: Enthalpy_ | 8100 J·mol−1 per mol-atom | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.c34b46` |  |
 
 ### Activity / EMF / Gibbs energy (31)
 
@@ -212,37 +212,37 @@ Table: Activity / EMF / Gibbs energy, Co–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: G_ | -21900 J·mol−1 per mol-atom | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 11; `ORC-A7G2RD45AU.c57c45` |  |
-| Gibbs energy; _printed: G_ | -26300 J · mol^-1 per mol-atom | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 7, p. 9, row 4; `ORC-35MKP5HOTD` |  |
-| Gibbs energy; _printed: G_ | -18000 J · mol^-1 per mol-atom | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 1; `ORC-5R35WE3W4D.a0de3e` |  |
-| Gibbs energy; _printed: G_ | -18700 J mol-1 per mol-atom | 298.15 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 21; `ORC-6UIRLH3B3R.03e9ee` |  |
-| Gibbs energy; _printed: G_ | -20500 J · mol^-1 per mol-atom | 358.38 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 2; `ORC-LSHGVODAOL.545cfb` |  |
-| Gibbs energy; _printed: G_ | -24800 J·mol−1 per mol-atom | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.ee5a05` |  |
-| Gibbs energy; _printed: G_ | -22300 J mol-1 per mol-atom | 377.97 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 22; `ORC-QMWPK4OV4B.dc270c` |  |
-| Gibbs energy; _printed: G_ | -23300 J · mol^-1 per mol-atom | 418.62 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 3; `ORC-2CAXAP6DAP.619067` |  |
-| Gibbs energy; _printed: G_ | -28100 J·mol−1 per mol-atom | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.b58981` |  |
-| Gibbs energy; _printed: G_ | -26300 J mol-1 per mol-atom | 457.78 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 23; `ORC-K3JUIO22WH.0fd991` |  |
-| Gibbs energy; _printed: G_ | -26300 J · mol^-1 per mol-atom | 478.85 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 4; `ORC-5ZJLC6K6LC.174ca8` |  |
-| Gibbs energy; _printed: G_ | -31700 J·mol−1 per mol-atom | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.a09aac` |  |
-| Gibbs energy; _printed: G_ | -30600 J mol-1 per mol-atom | 537.6 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 24; `ORC-I3AIMGKW2G.f138a1` |  |
-| Gibbs energy; _printed: G_ | -29600 J · mol^-1 per mol-atom | 539.08 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 5; `ORC-JAJA4ZBE6S.36f7ee` |  |
-| Gibbs energy; _printed: G_ | -35600 J·mol−1 per mol-atom | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.9ce336` |  |
-| Gibbs energy; _printed: G_ | -33000 J · mol^-1 per mol-atom | 599.32 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 6; `ORC-NYRG2RDVSI.b71257` |  |
-| Gibbs energy; _printed: G_ | -35300 J mol-1 per mol-atom | 617.41 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 25; `ORC-NFY6QYKFQ6.bd2538` |  |
-| Gibbs energy; _printed: G_ | -36600 J · mol^-1 per mol-atom | 659.55 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 7; `ORC-JCD73MBB3I.bbba38` |  |
-| Gibbs energy; _printed: G_ | -39800 J·mol−1 per mol-atom | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.8e8da2` |  |
-| Gibbs energy; _printed: G_ | -40300 J mol-1 per mol-atom | 697.23 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 26; `ORC-OUSODREJ74.f016eb` |  |
-| Gibbs energy; _printed: G_ | -40400 J · mol^-1 per mol-atom | 719.78 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 8; `ORC-KOTAAUKEJO.282475` |  |
-| Gibbs energy; _printed: G_ | -44200 J·mol−1 per mol-atom | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.aad798` |  |
-| Gibbs energy; _printed: G_ | -45500 J mol-1 per mol-atom | 777.04 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 27; `ORC-JCZ6SQIZRN.9bbee0` |  |
-| Gibbs energy; _printed: G_ | -44300 J · mol^-1 per mol-atom | 780.02 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 9; `ORC-3NVZQHZMUZ.59b7c0` |  |
-| Gibbs energy; _printed: G_ | -48800 J·mol−1 per mol-atom | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.86870b` |  |
-| Gibbs energy; _printed: G_ | -48300 J · mol^-1 per mol-atom | 840.25 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 10; `ORC-JPNVBJ5QKJ.2074af` |  |
-| Gibbs energy; _printed: G_ | -51000 J mol-1 per mol-atom | 856.86 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 28; `ORC-W7MMFA4NYK.f0d25b` |  |
-| Gibbs energy; _printed: G_ | -53600 J·mol−1 per mol-atom | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.4f814a` |  |
-| Gibbs energy; _printed: G_ | -56700 J mol-1 per mol-atom | 936.67 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 29; `ORC-7ZJANHVRTX.15a8ee` |  |
-| Gibbs energy; _printed: G_ | -58700 J·mol−1 per mol-atom | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.1f2c13` |  |
-| Gibbs energy; _printed: G_ | -62700 J mol-1 per mol-atom | 1016.49 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 30; `ORC-K7MWY2UOKW.119285` |  |
+| Gibbs energy; _printed: G_ | -21900 J·mol−1 per mol-atom | 298.15 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 11; `ORC-A7G2RD45AU.d0143c` |  |
+| Gibbs energy; _printed: G_ | -26300 J · mol^-1 per mol-atom | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 7, p. 9, row 4; `ORC-35MKP5HOTD.abd0a1` |  |
+| Gibbs energy; _printed: G_ | -18000 J · mol^-1 per mol-atom | 298.15 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 1; `ORC-5R35WE3W4D.3023b8` |  |
+| Gibbs energy; _printed: G_ | -18700 J mol-1 per mol-atom | 298.15 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 21; `ORC-6UIRLH3B3R.be73cb` |  |
+| Gibbs energy; _printed: G_ | -20500 J · mol^-1 per mol-atom | 358.38 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 2; `ORC-LSHGVODAOL.c1a5b7` |  |
+| Gibbs energy; _printed: G_ | -24800 J·mol−1 per mol-atom | 371.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 12; `ORC-XACCQNHMJZ.f4c54b` |  |
+| Gibbs energy; _printed: G_ | -22300 J mol-1 per mol-atom | 377.97 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 22; `ORC-QMWPK4OV4B.f2b67c` |  |
+| Gibbs energy; _printed: G_ | -23300 J · mol^-1 per mol-atom | 418.62 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 3; `ORC-2CAXAP6DAP.d2e0bc` |  |
+| Gibbs energy; _printed: G_ | -28100 J·mol−1 per mol-atom | 445.48 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 13; `ORC-6SDZ2JWRGF.9ff101` |  |
+| Gibbs energy; _printed: G_ | -26300 J mol-1 per mol-atom | 457.78 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 23; `ORC-K3JUIO22WH.fe12ce` |  |
+| Gibbs energy; _printed: G_ | -26300 J · mol^-1 per mol-atom | 478.85 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 4; `ORC-5ZJLC6K6LC.2812ef` |  |
+| Gibbs energy; _printed: G_ | -31700 J·mol−1 per mol-atom | 519.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 14; `ORC-QKRURU3DIW.2391df` |  |
+| Gibbs energy; _printed: G_ | -30600 J mol-1 per mol-atom | 537.6 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 24; `ORC-I3AIMGKW2G.a0ab30` |  |
+| Gibbs energy; _printed: G_ | -29600 J · mol^-1 per mol-atom | 539.08 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 5; `ORC-JAJA4ZBE6S.88018b` |  |
+| Gibbs energy; _printed: G_ | -35600 J·mol−1 per mol-atom | 592.81 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 5, p. 9, row 15; `ORC-2D3JOI4GJG.9aa5e5` |  |
+| Gibbs energy; _printed: G_ | -33000 J · mol^-1 per mol-atom | 599.32 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 6; `ORC-NYRG2RDVSI.21232a` |  |
+| Gibbs energy; _printed: G_ | -35300 J mol-1 per mol-atom | 617.41 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 25; `ORC-NFY6QYKFQ6.99ff2a` |  |
+| Gibbs energy; _printed: G_ | -36600 J · mol^-1 per mol-atom | 659.55 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 7; `ORC-JCD73MBB3I.97e112` |  |
+| Gibbs energy; _printed: G_ | -39800 J·mol−1 per mol-atom | 666.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 16; `ORC-JXJWZN7WJ2.88a26e` |  |
+| Gibbs energy; _printed: G_ | -40300 J mol-1 per mol-atom | 697.23 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 26; `ORC-OUSODREJ74.d34e78` |  |
+| Gibbs energy; _printed: G_ | -40400 J · mol^-1 per mol-atom | 719.78 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 8; `ORC-KOTAAUKEJO.f95bea` |  |
+| Gibbs energy; _printed: G_ | -44200 J·mol−1 per mol-atom | 740.14 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 17; `ORC-LLQXO35HO2.adb5c4` |  |
+| Gibbs energy; _printed: G_ | -45500 J mol-1 per mol-atom | 777.04 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 27; `ORC-JCZ6SQIZRN.fa05fc` |  |
+| Gibbs energy; _printed: G_ | -44300 J · mol^-1 per mol-atom | 780.02 | γ2 | model | [1] Vassilev 2004 | Table 5, p. 9, row 9; `ORC-3NVZQHZMUZ.21f290` |  |
+| Gibbs energy; _printed: G_ | -48800 J·mol−1 per mol-atom | 813.8 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 18; `ORC-3N6JBLRDSJ.f3c6bc` |  |
+| Gibbs energy; _printed: G_ | -48300 J · mol^-1 per mol-atom | 840.25 | γ2 | model | [1] Vassilev 2004 | Table 6, p. 9, row 10; `ORC-JPNVBJ5QKJ.50054d` |  |
+| Gibbs energy; _printed: G_ | -51000 J mol-1 per mol-atom | 856.86 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 28; `ORC-W7MMFA4NYK.9d9117` |  |
+| Gibbs energy; _printed: G_ | -53600 J·mol−1 per mol-atom | 887.47 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 19; `ORC-FZTNR6CA4I.6acf36` |  |
+| Gibbs energy; _printed: G_ | -56700 J mol-1 per mol-atom | 936.67 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 29; `ORC-7ZJANHVRTX.507463` |  |
+| Gibbs energy; _printed: G_ | -58700 J·mol−1 per mol-atom | 961.13 | γ1-phase (CoZn7); _alloy: Zn 0.875_ | model | [1] Vassilev 2004 | Table 6, p. 9, row 20; `ORC-53QNG5X44B.7d0bdb` |  |
+| Gibbs energy; _printed: G_ | -62700 J mol-1 per mol-atom | 1016.49 | δ-Phase (Co2Zn15); _alloy: Zn 0.882353_ | model | [1] Vassilev 2004 | Table 7, p. 9, row 30; `ORC-K7MWY2UOKW.49af6b` |  |
 
 ### Crystal structure (11)
 
@@ -272,10 +272,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -285,42 +285,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

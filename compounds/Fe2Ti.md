@@ -14,45 +14,45 @@ Table: Enthalpy of formation of Fe2Ti reported in the literature (39)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -27.6 kJ/mol-atom | Fe2Ti | 1514 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Gachon 1983_ | Table 8, p. 8, row 9; `ORC-GOVAUFJIFS` |  |
+| -27.6 kJ/mol-atom | Fe2Ti | 1514 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Gachon 1983_ | Table 8, p. 8, row 9; `ORC-GOVAUFJIFS.dc995d` |  |
 | -27.6 kJ/mol-atom ± 1 | Fe2Ti | 1514 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [2] Jonsson 1998; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table I, p. 2, row 7; `ORC-KGFHLLF5NI.7efd8a` |  |
-| -27.6 kJ/mol (basis unstated) | Fe2Ti | 1514.15 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 4, p. 6, row 10; `ORC-SGNIH44YCN` |  |
+| -27.6 kJ/mol (basis unstated) | Fe2Ti | 1514.15 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 4, p. 6, row 10; `ORC-SGNIH44YCN.8c8562` |  |
 | -27.6 kJ/mol-atom ± 1 | Fe2Ti | 1514 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 3, p. 4, row 22; `ORC-WXRAG23JHL.893a3e` |  |
 | -25.4 kJ/mol-atom ± 2 | Fe2Ti | 1413 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [2] Jonsson 1998; _cites Dinsdale 1981_ | Table I, p. 2, row 9; `ORC-DJCHWQNF3R.58497e` |  |
 | -25.4 kJ/mol-atom ± 2 | Fe2Ti | 1413 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Dinsdale 1985_ | Table 3, p. 4, row 27; `ORC-L33SZH2T6B.074a20` |  |
-| -25.394 kJ/mol (basis unstated) | Fe2Ti | 1413.15 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 14; `ORC-PTQB4ZYDK3` |  |
-| -25.39 kJ/mol-atom | Fe2Ti | 1413 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 6; `ORC-P4WCM62ZDX` |  |
-| -21.294 kJ/mol (basis unstated) | Fe2Ti | 973.15 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 12; `ORC-C6OTHNBHHQ` |  |
-| -21.29 kJ/mol-atom | Fe2Ti | 973 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 3; `ORC-4OG4MKELM3` |  |
-| -34.52 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 31; `ORC-G5H7WB2DTJ.02734c` |  |
-| -34.168 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 29; `ORC-NET4DEKXCP.39cc72` |  |
-| -33.93 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 32; `ORC-67PMJG5U64.44461e` |  |
-| -33.9 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [2] Jonsson 1998 | Table I, p. 2, row 10; `ORC-RLSDTO2JWE.51559e` |  |
-| -31.84 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 30; `ORC-RDK7OZGCSW.9a9247` |  |
-| -31.815 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 24; `ORC-T4UHOC4DHM.6fe47c` |  |
-| -31.513 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 25; `ORC-QDVF7Z3NKD.0c6042` |  |
-| -31.5 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [2] Jonsson 1998 | Table I, p. 2, row 8; `ORC-HKVUXEMB2Q.104a7c` |  |
-| -30.13 kJ/mol-atom | Fe2Ti | 0 | model | FP method | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 10; `ORC-Z47EMNVNOU` |  |
-| -29.752 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 23; `ORC-I42D5AZQH2.97173b` |  |
-| -29.273 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998 | Table 3, p. 4, row 33; `ORC-YA5XQ5LCYS.1ab5cb` |  |
-| -29.11 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 7; `ORC-NWZEPHGB45` |  |
-| -28.42 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 4; `ORC-DDCH6754G7` |  |
-| -26.863 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998 | Table 3, p. 4, row 26; `ORC-YHCCMOHQXS.0f28df` |  |
-| -26.13 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 8; `ORC-PMICVUNWQI` |  |
-| -26.01 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 5; `ORC-MJZWAIWQCB` |  |
-| -25 kJ/mol-atom | Fe2Ti | 0 | model | Miedema | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Miedema 1981_ | Table 8, p. 8, row 11; `ORC-VPHAKU5GGH` |  |
-| -22.4 kJ/mol-atom | Fe2Ti | 973 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 1; `ORC-T7BNVZPSWU` |  |
-| -21.26 kJ/mol-atom | Fe2Ti | 973 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 2; `ORC-VYALI4MXIW` |  |
-| 7.179 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 28; `ORC-Y5NZC5TFL6.2d4fb1` |  |
-| -30.131 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 10; `ORC-HDFGUJ7UVH.db3c2b` |  |
-| -29.817 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 11; `ORC-DEHQQTXKH3.6bdb2d` |  |
-| -27.134 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 12; `ORC-JMRBMLSGXJ.d3ce5b` |  |
-| -23.678 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 15; `ORC-AY6WYV5N4N.5d48dc` |  |
-| 26.931 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 13; `ORC-FTSSDAMRWK.3331a5` |  |
-| 37.039 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 14; `ORC-RYYYSEVZSO.c3a675` |  |
-| -34.3 kJ/mol (basis unstated) | Fe2Ti | 1413.15 | unspecified |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011 | Table 4, p. 6, row 13; `ORC-RLQBXFCWLQ` |  |
-| -31.6 kJ/mol (basis unstated) | Fe2Ti | 1514.15 | unspecified |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011 | Table 4, p. 6, row 9; `ORC-L5HBF3AFTE` |  |
-| -30.8 kJ/mol (basis unstated) | Fe2Ti | 973.15 | unspecified |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011 | Table 4, p. 6, row 11; `ORC-KDNZ5APPKO` |  |
+| -25.394 kJ/mol (basis unstated) | Fe2Ti | 1413.15 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 14; `ORC-PTQB4ZYDK3.3f5845` |  |
+| -25.39 kJ/mol-atom | Fe2Ti | 1413 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 6; `ORC-P4WCM62ZDX.9ae385` |  |
+| -21.294 kJ/mol (basis unstated) | Fe2Ti | 973.15 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011; _cites Dinsdale 1985_ | Table 4, p. 6, row 12; `ORC-C6OTHNBHHQ.c2f8d6` |  |
+| -21.29 kJ/mol-atom | Fe2Ti | 973 | experimental |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Dinsdale 1985_ | Table 8, p. 8, row 3; `ORC-4OG4MKELM3.6a030b` |  |
+| -34.52 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 31; `ORC-G5H7WB2DTJ.7a2821` |  |
+| -34.168 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Balasubramanian 1989_ | Table 3, p. 4, row 29; `ORC-NET4DEKXCP.9eaf1c` |  |
+| -33.93 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 32; `ORC-67PMJG5U64.1719b2` |  |
+| -33.9 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [2] Jonsson 1998 | Table I, p. 2, row 10; `ORC-RLSDTO2JWE.606d03` |  |
+| -31.84 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 30; `ORC-RDK7OZGCSW.2c82c5` |  |
+| -31.815 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Haft 1994_ | Table 3, p. 4, row 24; `ORC-T4UHOC4DHM.a38947` |  |
+| -31.513 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Jonsson 1998_ | Table 3, p. 4, row 25; `ORC-QDVF7Z3NKD.f1f34e` |  |
+| -31.5 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [2] Jonsson 1998 | Table I, p. 2, row 8; `ORC-HKVUXEMB2Q.8f8079` |  |
+| -30.13 kJ/mol-atom | Fe2Ti | 0 | model | FP method | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 10; `ORC-Z47EMNVNOU.c40435` |  |
+| -29.752 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Rand 1998_ | Table 3, p. 4, row 23; `ORC-I42D5AZQH2.b9050c` |  |
+| -29.273 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998 | Table 3, p. 4, row 33; `ORC-YA5XQ5LCYS.f7be3c` |  |
+| -29.11 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 7; `ORC-NWZEPHGB45.f14c0b` |  |
+| -28.42 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 4; `ORC-DDCH6754G7.22e802` |  |
+| -26.863 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998 | Table 3, p. 4, row 26; `ORC-YHCCMOHQXS.c8c435` |  |
+| -26.13 kJ/mol-atom | Fe2Ti | 1514 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 8; `ORC-PMICVUNWQI.8cc850` |  |
+| -26.01 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 5; `ORC-MJZWAIWQCB.a474d2` |  |
+| -25 kJ/mol-atom | Fe2Ti | 0 | model | Miedema | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021; _cites Miedema 1981_ | Table 8, p. 8, row 11; `ORC-VPHAKU5GGH.0a8d87` |  |
+| -22.4 kJ/mol-atom | Fe2Ti | 973 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 1; `ORC-T7BNVZPSWU.da3484` |  |
+| -21.26 kJ/mol-atom | Fe2Ti | 973 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 8, p. 8, row 2; `ORC-VYALI4MXIW.eb662a` |  |
+| 7.179 kJ/mol-atom | Fe2Ti | 1413 | model |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [4] Dumitrescu 1998; _cites Murray 1987_ | Table 3, p. 4, row 28; `ORC-Y5NZC5TFL6.e365d5` |  |
+| -30.131 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 10; `ORC-HDFGUJ7UVH.c59c7d` |  |
+| -29.817 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 11; `ORC-DEHQQTXKH3.3515dc` |  |
+| -27.134 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 12; `ORC-JMRBMLSGXJ.9f2ab1` |  |
+| -23.678 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 15; `ORC-AY6WYV5N4N.307b78` |  |
+| 26.931 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 13; `ORC-FTSSDAMRWK.43d80a` |  |
+| 37.039 kJ/mol-atom | Fe₂Ti | 0 | DFT | first-principles | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [1] Santhy 2021 | Table 5, p. 3, row 14; `ORC-RYYYSEVZSO.e6a558` |  |
+| -34.3 kJ/mol (basis unstated) | Fe2Ti | 1413.15 | unspecified |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011 | Table 4, p. 6, row 13; `ORC-RLQBXFCWLQ.32be17` |  |
+| -31.6 kJ/mol (basis unstated) | Fe2Ti | 1514.15 | unspecified |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011 | Table 4, p. 6, row 9; `ORC-L5HBF3AFTE.51e8cf` |  |
+| -30.8 kJ/mol (basis unstated) | Fe2Ti | 973.15 | unspecified |  | [Fe–Ti](https://data.orchid-project.org/systems/FE-TI.html) | [3] Wang 2011 | Table 4, p. 6, row 11; `ORC-KDNZ5APPKO.06fd5a` |  |
 
 ### Uncertainty budget
 
@@ -125,9 +125,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -137,33 +137,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

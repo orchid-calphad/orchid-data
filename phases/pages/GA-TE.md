@@ -37,28 +37,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:ORTHORHOMBIC_A11, tdb:GaTe-22Yu.tdb:ORTHORHOMBIC_A11, 
 
 ### TDB models of ORTHORHOMBIC_A11 (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): ORTHORHOMBIC_A11, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): ORTHORHOMBIC_A11, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 40: PHASE ORTHORHOMBIC_A11 % 1 1 !
 41: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): ORTHORHOMBIC_A11, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): ORTHORHOMBIC_A11, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 36: PHASE ORTHORHOMBIC_A11 % 1 1 !
 37: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): ORTHORHOMBIC_A11, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): ORTHORHOMBIC_A11, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 51: PHASE ORTHORHOMBIC_A11 % 1 1 !
 52: CONST ORTHORHOMBIC_A11 : GA : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): ORTHORHOMBIC_A11, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): ORTHORHOMBIC_A11, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 47: PHASE ORTHORHOMBIC_A11 % 1 1 !
@@ -94,28 +94,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:HEXAGONAL_A8, tdb:GaTe-22Yu.tdb:HEXAGONAL_A8, tdb:GaTe
 
 ### TDB models of HEXAGONAL_A8 (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): HEXAGONAL_A8, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): HEXAGONAL_A8, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 35: PHASE HEXAGONAL_A8 % 1 1 !
 36: CONST HEXAGONAL_A8 : TE : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): HEXAGONAL_A8, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): HEXAGONAL_A8, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 31: PHASE HEXAGONAL_A8 % 1 1 !
 32: CONST HEXAGONAL_A8 : TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): HEXAGONAL_A8, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): HEXAGONAL_A8, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 46: PHASE HEXAGONAL_A8 % 1 1 !
 47: CONST HEXAGONAL_A8 : TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): HEXAGONAL_A8, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): HEXAGONAL_A8, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 42: PHASE HEXAGONAL_A8 % 1 1 !
@@ -152,28 +152,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:GA2TE3_B3, tdb:GaTe-22Yu.tdb:GA2TE3_B3, tdb:GaTe-92Oh-
 
 ### TDB models of GA2TE3_B3 (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): GA2TE3_B3, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): GA2TE3_B3, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 55: PHASE GA2TE3_B3 % 2 2 3 !
 56: CONST GA2TE3_B3 : GA% VA : TE% VA : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): GA2TE3_B3, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): GA2TE3_B3, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 51: PHASE GA2TE3_B3 % 2 2 3 !
 52: CONST GA2TE3_B3 : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): GA2TE3_B3, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): GA2TE3_B3, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 66: PHASE GA2TE3_B3 % 2 2 3 !
 67: CONST GA2TE3_B3 : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): GA2TE3_B3, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): GA2TE3_B3, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 62: PHASE GA2TE3_B3 % 2 2 3 !
@@ -213,28 +213,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:GA2TE5, tdb:GaTe-22Yu.tdb:GA2TE5, tdb:GaTe-92Oh-LB.tdb
 
 ### TDB models of GA2TE5 (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): GA2TE5, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): GA2TE5, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 60: PHASE GA2TE5 % 2 2 5 !
 61: CONST GA2TE5 : GA : TE : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): GA2TE5, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): GA2TE5, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 56: PHASE GA2TE5 % 2 2 5 !
 57: CONST GA2TE5 : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): GA2TE5, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): GA2TE5, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 71: PHASE GA2TE5 % 2 2 5 !
 72: CONST GA2TE5 : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): GA2TE5, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): GA2TE5, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 67: PHASE GA2TE5 % 2 2 5 !
@@ -276,28 +276,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:GA3TE4, tdb:GaTe-22Yu.tdb:GA3TE4, tdb:GaTe-92Oh-LB.tdb
 
 ### TDB models of GA3TE4 (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): GA3TE4, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): GA3TE4, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 50: PHASE GA3TE4 % 2 3 4 !
 51: CONST GA3TE4 : GA : TE : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): GA3TE4, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): GA3TE4, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 46: PHASE GA3TE4 % 2 3 4 !
 47: CONST GA3TE4 : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): GA3TE4, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): GA3TE4, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 61: PHASE GA3TE4 % 2 3 4 !
 62: CONST GA3TE4 : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): GA3TE4, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): GA3TE4, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 57: PHASE GA3TE4 % 2 3 4 !
@@ -335,28 +335,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:GATE, tdb:GaTe-22Yu.tdb:GATE, tdb:GaTe-92Oh-LB.tdb:GAT
 
 ### TDB models of GATE (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): GATE, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): GATE, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 45: PHASE GATE % 2 1 1 !
 46: CONST GATE : GA : TE : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): GATE, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): GATE, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 41: PHASE GATE % 2 1 1 !
 42: CONST GATE : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): GATE, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): GATE, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 56: PHASE GATE % 2 1 1 !
 57: CONST GATE : GA : TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): GATE, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): GATE, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 52: PHASE GATE % 2 1 1 !
@@ -400,21 +400,21 @@ _tdb: _tdb:GaTe-20Liu.tdb:ION, tdb:GaTe-92Oh-LB.tdb:ION, tdb:GaTe-92Oh-orig.tdb:
 
 ### TDB models of ION (3): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): ION, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): ION, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 25: PHASE ION:Y % 2 1 1 !
 26: CONST ION:Y : GA+3 : TE-2 VA TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): ION, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): ION, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 36: PHASE ION:Y % 2 1 1 !
 37: CONST ION:Y : GA+3 : TE-2 VA TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): ION, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): ION, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 32: PHASE ION:Y % 2 1 1 !
@@ -443,28 +443,28 @@ _tdb: _tdb:GaTe-20Liu.tdb:LIQUID, tdb:GaTe-22Yu.tdb:LIQUID, tdb:GaTe-92Oh-LB.tdb
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[GaTe-20Liu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-20Liu.tdb): LIQUID, type code %, sha256 `6e512eecdb14d34e…`
+[GaTe-20Liu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-20Liu.tdb): LIQUID, type code %, sha256 `6e512eecdb14d34e…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : GA TE : !
 ~~~~
 
-[GaTe-22Yu.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-22Yu.tdb): LIQUID, type code %, sha256 `d2acb81d4faa1ada…`
+[GaTe-22Yu.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-22Yu.tdb): LIQUID, type code %, sha256 `d2acb81d4faa1ada…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : GA GA2TE3 TE : !
 ~~~~
 
-[GaTe-92Oh-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-LB.tdb): LIQUID, type code %, sha256 `148eccd2bb30ba95…`
+[GaTe-92Oh-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-LB.tdb): LIQUID, type code %, sha256 `148eccd2bb30ba95…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
 40: CONST LIQUID:L : GA TE : !
 ~~~~
 
-[GaTe-92Oh-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/GaTe-92Oh-orig.tdb): LIQUID, type code %, sha256 `0eb6105b80254fbf…`
+[GaTe-92Oh-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/GaTe-92Oh-orig.tdb): LIQUID, type code %, sha256 `0eb6105b80254fbf…`
 
 ~~~~text
 35: PHASE LIQUID:L % 1 1 !
@@ -492,8 +492,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -503,22 +503,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

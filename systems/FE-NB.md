@@ -257,15 +257,15 @@ Table: Enthalpies of formation, Fe–Nb system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe0.6667Nb0.3333 |  | -23.7 kJ/mol (basis unstated) | 1200 | experimental |  |  | [5] Toffolon 2000; _cites ref. 69_ | Table I, p. 2, row 2; `ORC-6GZDNBDPVG.f8c9c1` |  |
-| Fe0.6667Nb0.3333 |  | -23.67 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000 | Table I, p. 2, row 9; `ORC-4D3HCPNIM4.d421c0` |  |
-| Fe0.6667Nb0.3333 |  | -23.41 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 94_ | Table I, p. 2, row 8; `ORC-YJXLAG7DV2.25b2e8` |  |
-| Fe0.6667Nb0.3333 |  | -22.5 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 67_ | Table I, p. 2, row 3; `ORC-HMUZXUJIKC.b81d4e` |  |
-| Fe0.6667Nb0.3333 |  | -21 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 77_ | Table I, p. 2, row 5; `ORC-EOMC5BUDBU.82d6bd` |  |
-| Fe0.6667Nb0.3333 |  | -20.5 kJ/mol (basis unstated) | 1250 | experimental |  |  | [5] Toffolon 2000; _cites ref. 66_ | Table I, p. 2, row 1; `ORC-TGC4CYC2G5.de2249` |  |
-| Fe0.6667Nb0.3333 |  | -17.9 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 72_ | Table I, p. 2, row 4; `ORC-Q4DYQP7SWB.32f29d` |  |
-| Fe0.6667Nb0.3333 |  | -17.87 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 90_ | Table I, p. 2, row 6; `ORC-CIWBF76ZZE.2cb146` |  |
-| Fe0.6667Nb0.3333 |  | -12.24 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 93_ | Table I, p. 2, row 7; `ORC-X3ZWWARLFB.8429f0` |  |
+| Fe0.6667Nb0.3333 |  | -23.7 kJ/mol (basis unstated) | 1200 | experimental |  |  | [5] Toffolon 2000; _cites ref. 69_ | Table I, p. 2, row 2; `ORC-6GZDNBDPVG.b083fb` |  |
+| Fe0.6667Nb0.3333 |  | -23.67 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000 | Table I, p. 2, row 9; `ORC-4D3HCPNIM4.8f4c61` |  |
+| Fe0.6667Nb0.3333 |  | -23.41 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 94_ | Table I, p. 2, row 8; `ORC-YJXLAG7DV2.5f7d25` |  |
+| Fe0.6667Nb0.3333 |  | -22.5 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 67_ | Table I, p. 2, row 3; `ORC-HMUZXUJIKC.e4feba` |  |
+| Fe0.6667Nb0.3333 |  | -21 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 77_ | Table I, p. 2, row 5; `ORC-EOMC5BUDBU.fe2ac9` |  |
+| Fe0.6667Nb0.3333 |  | -20.5 kJ/mol (basis unstated) | 1250 | experimental |  |  | [5] Toffolon 2000; _cites ref. 66_ | Table I, p. 2, row 1; `ORC-TGC4CYC2G5.12d7c0` |  |
+| Fe0.6667Nb0.3333 |  | -17.9 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 72_ | Table I, p. 2, row 4; `ORC-Q4DYQP7SWB.0ccb91` |  |
+| Fe0.6667Nb0.3333 |  | -17.87 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 90_ | Table I, p. 2, row 6; `ORC-CIWBF76ZZE.088efd` |  |
+| Fe0.6667Nb0.3333 |  | -12.24 kJ/mol (basis unstated) |  | model |  |  | [5] Toffolon 2000; _cites ref. 93_ | Table I, p. 2, row 7; `ORC-X3ZWWARLFB.ac4099` |  |
 
 ## Other properties
 
@@ -286,8 +286,8 @@ Table: Mixing / partial, Fe–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of mixing; _printed: -ΔS measured_ | -4.56 J/mol (basis unstated)/K | 1200 | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | experimental | [5] Toffolon 2000; _cites ref. 69_ | Table I, p. 2, row 2; `ORC-6GZDNBDPVG.105d34` |  |
-| Entropy of mixing; _printed: -ΔS measured_ | -4.6 J/mol (basis unstated)/K | 1250 | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | experimental | [5] Toffolon 2000; _cites ref. 66_ | Table I, p. 2, row 1; `ORC-TGC4CYC2G5.69bf8e` |  |
+| Entropy of mixing; _printed: -ΔS measured_ | -4.56 J/mol (basis unstated)/K | 1200 | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | experimental | [5] Toffolon 2000; _cites ref. 69_ | Table I, p. 2, row 2; `ORC-6GZDNBDPVG.104193` |  |
+| Entropy of mixing; _printed: -ΔS measured_ | -4.6 J/mol (basis unstated)/K | 1250 | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | experimental | [5] Toffolon 2000; _cites ref. 66_ | Table I, p. 2, row 1; `ORC-TGC4CYC2G5.3b5c4e` |  |
 
 ### Heat capacity / entropy / enthalpy (4)
 
@@ -295,10 +295,10 @@ Table: Heat capacity / entropy / enthalpy, Fe–Nb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: -ΔS calculated_ | -5.42 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000 | Table I, p. 2, row 9; `ORC-4D3HCPNIM4.85d3fc` |  |
-| Entropy; _printed: -ΔS calculated_ | -1.84 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000; _cites ref. 90_ | Table I, p. 2, row 6; `ORC-CIWBF76ZZE.4fb36d` |  |
-| Entropy; _printed: -ΔS calculated_ | -0.33 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000; _cites ref. 93_ | Table I, p. 2, row 7; `ORC-X3ZWWARLFB.495b2f` |  |
-| Entropy; _printed: -ΔS calculated_ | -5.33 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000; _cites ref. 94_ | Table I, p. 2, row 8; `ORC-YJXLAG7DV2.b0f285` |  |
+| Entropy; _printed: -ΔS calculated_ | -5.42 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000 | Table I, p. 2, row 9; `ORC-4D3HCPNIM4.dc8e12` |  |
+| Entropy; _printed: -ΔS calculated_ | -1.84 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000; _cites ref. 90_ | Table I, p. 2, row 6; `ORC-CIWBF76ZZE.6a575c` |  |
+| Entropy; _printed: -ΔS calculated_ | -0.33 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000; _cites ref. 93_ | Table I, p. 2, row 7; `ORC-X3ZWWARLFB.031ea8` |  |
+| Entropy; _printed: -ΔS calculated_ | -5.33 J/mol.at.K |  | Fe0.6667Nb0.3333; _alloy: Nb 0.3333_ | model | [5] Toffolon 2000; _cites ref. 94_ | Table I, p. 2, row 8; `ORC-YJXLAG7DV2.bc4ecb` |  |
 
 ## Sources
 
@@ -312,10 +312,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -325,42 +325,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,24 +1,12 @@
 # Cu–Rh system
 
-> Cu–Rh system: 6 accepted literature values (activity / EMF / Gibbs energy 6) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Cu–Rh system: 0 accepted literature values (none) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/CU-RH.html · Markdown: https://data.orchid-project.org/systems/CU-RH.md
 
-6 accepted literature values from 1 paper(s) (experimental 6); 1 calculated phase diagram(s).
+0 accepted literature values from 0 paper(s); 1 calculated phase diagram(s). 6 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CU-RH.json) · [CSV](https://data.orchid-project.org/systems/CU-RH.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CU-RH) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CU-RH/CuRh-00Pri.json) · [phases (4)](https://data.orchid-project.org/phases/pages/CU-RH.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CU-RH.html) · [Markdown](https://data.orchid-project.org/systems/CU-RH.md)
-
-Table: Accepted values by evidence class
-
-| Evidence class | Values |
-|---|---:|
-| experimental | 6 |
-
-Table: Accepted values by property group
-
-| Property group | Values |
-|---|---:|
-| activity / EMF / Gibbs energy | 6 |
 
 ## Calculated phase diagrams
 
@@ -32,33 +20,12 @@ Table: Assessments with a calculated phase diagram
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/CU/CU-RH.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/CU/CU-RH.json)
 
-## Other properties
-
-### Activity / EMF / Gibbs energy (6)
-
-Table: Activity / EMF / Gibbs energy, Cu–Rh system
-
-| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
-|---|---:|---:|---|---|---|---|---|
-| EMF; _printed: Emf(E)_ | 13.3 mV | 1200 | UNKNOWN; _alloy: Cu 0.259, Rh 0.741_ | experimental | [1] Priya 2000 | Table 1, p. 3, row 7; `ORC-ZVT2BMYZYB` |  |
-| EMF; _printed: Emf(E)_ | 15 mV | 1225 | UNKNOWN; _alloy: Cu 0.259, Rh 0.741_ | experimental | [1] Priya 2000 | Table 1, p. 3, row 8; `ORC-THN45QZSEQ` |  |
-| EMF; _printed: Emf(E)_ | 16.9 mV | 1250 | UNKNOWN; _alloy: Cu 0.259, Rh 0.741_ | experimental | [1] Priya 2000 | Table 1, p. 3, row 9; `ORC-YUY257VTVV` |  |
-| EMF; _printed: Emf(E)_ | 18.8 mV | 1273 | UNKNOWN; _alloy: Cu 0.259, Rh 0.741_ | experimental | [1] Priya 2000 | Table 1, p. 3, row 10; `ORC-P2GOYEEEYO` |  |
-| EMF; _printed: Emf(E)_ | 21.3 mV | 1300 | UNKNOWN; _alloy: Cu 0.259, Rh 0.741_ | experimental | [1] Priya 2000 | Table 1, p. 3, row 11; `ORC-Z6DBXECAEZ` |  |
-| EMF; _printed: Emf(E)_ | 23.8 mV | 1325 | UNKNOWN; _alloy: Cu 0.259, Rh 0.741_ | experimental | [1] Priya 2000 | Table 1, p. 3, row 12; `ORC-VFYQ5KVHW7` |  |
-
-## Sources
-
-Reporting papers the values were read from (a value cited from another work names that work in its row).
-
-1. Shashank Priya, K. T. Jacob, Activities and immiscibility in the system Cu-Rh, JPE 21, 342-349 (2000). [doi:10.1361/105497100770339860](https://doi.org/10.1361/105497100770339860)
-
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -68,42 +35,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

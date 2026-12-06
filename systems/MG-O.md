@@ -47,11 +47,11 @@ Table: Enthalpies of formation, Mg–O system (5)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| MgO |  | -602 kJ/(mol 0) | 298.15 | experimental |  |  | [1] Hallstedt 1993; _cites Fikner_ | p. 5; `ORC-HACIS2G7EH` | “However, Fikner \[5J and Otsuka and Kozuka \[6J have found correlations between the enthalpy and entropy of dissolution of 0 into liquid metals and the enthalpy of formation of the oxide at 298 K. Using the expressions provided by Fitzner I5J with the enthalpy of formation of MgO (A?&s = -602 kJ/(mol 0)) gives A"G = -500000 + 90T J/mol for dissolution of 0 in liquid Mg (1 mol-W standard state).” |
-| MgO | [MgO](https://data.orchid-project.org/compounds/MgO.html) | -300.62 kJ/mol-atom |  | model | -294.608 (mp-aaaaabwr) | -284.268 (oqmd-1443261) | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.04345a` |  |
-| MgO |  | -282.82 kJ/mol-atom |  | DFT |  |  | [2] Li 2023 | Table 3, p. 5, row 2; `ORC-FD66XG5EMK` |  |
-| MgO |  | -281.86 kJ/mol-atom | 0 | DFT |  |  | [2] Li 2023 | Table 3, p. 5, row 1; `ORC-HM2EPURU2E` |  |
-| MgO |  | -263.71 kJ/mol-atom |  | DFT |  |  | [2] Li 2023 | Table 3, p. 5, row 3; `ORC-DAWTDSHCJ3` |  |
+| MgO |  | -602 kJ/(mol 0) | 298.15 | experimental |  |  | [1] Hallstedt 1993; _cites Fikner_ | p. 5; `ORC-HACIS2G7EH.1f224e` | “However, Fikner \[5J and Otsuka and Kozuka \[6J have found correlations between the enthalpy and entropy of dissolution of 0 into liquid metals and the enthalpy of formation of the oxide at 298 K. Using the expressions provided by Fitzner I5J with the enthalpy of formation of MgO (A?&s = -602 kJ/(mol 0)) gives A"G = -500000 + 90T J/mol for dissolution of 0 in liquid Mg (1 mol-W standard state).” |
+| MgO | [MgO](https://data.orchid-project.org/compounds/MgO.html) | -300.62 kJ/mol-atom |  | model | -294.608 (mp-aaaaabwr) | -284.268 (oqmd-1443261) | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.e8ed7b` |  |
+| MgO |  | -282.82 kJ/mol-atom |  | DFT |  |  | [2] Li 2023 | Table 3, p. 5, row 2; `ORC-FD66XG5EMK.ce6813` |  |
+| MgO |  | -281.86 kJ/mol-atom | 0 | DFT |  |  | [2] Li 2023 | Table 3, p. 5, row 1; `ORC-HM2EPURU2E.08b16d` |  |
+| MgO |  | -263.71 kJ/mol-atom |  | DFT |  |  | [2] Li 2023 | Table 3, p. 5, row 3; `ORC-DAWTDSHCJ3.6b9fb4` |  |
 
 ## Other properties
 
@@ -102,9 +102,9 @@ Table: Heat capacity / entropy / enthalpy, Mg–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Standard entropy_ | 28.1 J/mol (basis unstated)/K |  | MgO; _alloy: Mg 0.5, O 0.5_ | model | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.278992` |  |
-| Heat capacity; _printed: Heat capacity of the liquid oxide_ | 33.47 J/mol-atom/K |  | liquid oxide; _alloy: Mg 0.5, O 0.5_ | model | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.5a74b6` |  |
-| Heat capacity; _printed: Heat capacity at 298.15 K_ | 18.65 J/mol-atom/K | 298.15 | MgO; _alloy: Mg 0.5, O 0.5_ | model | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.5c0a66` |  |
+| Entropy; _printed: Standard entropy_ | 28.1 J/mol (basis unstated)/K |  | MgO; _alloy: Mg 0.5, O 0.5_ | model | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.422fab` |  |
+| Heat capacity; _printed: Heat capacity of the liquid oxide_ | 33.47 J/mol-atom/K |  | liquid oxide; _alloy: Mg 0.5, O 0.5_ | model | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.763678` |  |
+| Heat capacity; _printed: Heat capacity at 298.15 K_ | 18.65 J/mol-atom/K | 298.15 | MgO; _alloy: Mg 0.5, O 0.5_ | model | [2] Li 2023 | Table 5, p. 6, row 1; `ORC-XV5TPNSVBM.378cbf` |  |
 
 ## Sources
 
@@ -116,10 +116,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -129,42 +129,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

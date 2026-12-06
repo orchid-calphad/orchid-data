@@ -1,10 +1,10 @@
 # Cr–S phases
 
-> Cr–S system: 14 phases (tier A 5, tier C 5, liquid 1, gas 1, needs_review 2); 10 stable in a calculated diagram in the ORCHID phase registry, with names, structure type when the stored evidence supports an assignment under the stated tier rules, calculated stability, verbatim TDB PHASE/CONSTITUENT statements and example references.
+> Cr–S system: 14 phases (tier A 5, tier C 5, liquid 1, gas 1, needs_review 2); 11 stable in a calculated diagram in the ORCHID phase registry, with names, structure type when the stored evidence supports an assignment under the stated tier rules, calculated stability, verbatim TDB PHASE/CONSTITUENT statements and example references.
 
 HTML: https://data.orchid-project.org/phases/pages/CR-S.html · Markdown: https://data.orchid-project.org/phases/pages/CR-S.md
 
-14 phases (tier A 5, tier C 5, liquid 1, gas 1, needs_review 2); 10 stable in a calculated diagram. Structure types are assigned only when the stored evidence supports an assignment under the stated tier rules (tier A: standard phase name; tier B: unique Materials Project + OQMD on-hull match, DFT-supported; tier C: one structure stated by the assessment's crystallographic table, assessor-stated); other phases list candidates and are marked needs_review. Stability is from phase diagrams calculated with pycalphad from the SGTE binary collection (evidence class: model).
+14 phases (tier A 5, tier C 5, liquid 1, gas 1, needs_review 2); 11 stable in a calculated diagram. Structure types are assigned only when the stored evidence supports an assignment under the stated tier rules (tier A: standard phase name; tier B: unique Materials Project + OQMD on-hull match, DFT-supported; tier C: one structure stated by the assessment's crystallographic table, assessor-stated); other phases list candidates and are marked needs_review. Stability is from phase diagrams calculated with pycalphad from the SGTE binary collection (evidence class: model).
 
 Data: [interactive registry](https://orchid-project.org/phases/?q=CR-S) · [full JSON](https://data.orchid-project.org/phases/systems/CR-S.json) · [Cr–S system page](https://data.orchid-project.org/systems/CR-S.html) · [Markdown](https://data.orchid-project.org/phases/pages/CR-S.md) · [field reference](https://data.orchid-project.org/phases/SCHEMA.md)
 
@@ -12,7 +12,7 @@ Table: Phases of the Cr–S system (14)
 
 | Phase | Structure | Basis | Stability (calculated) | Literature values | TDB models |
 |---|---|---|---|---:|---:|
-| [ORTHORHOMBIC_A16](#phase-cr-s-a16-orthorhombic); _phase:cr-s:a16-orthorhombic_ | alpha-S · A16 · oF128 · Fddd (70) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–385.34 K, x(S) 1–1 | 0 | 2 |
+| [ORTHORHOMBIC_A16](#phase-cr-s-a16-orthorhombic); _phase:cr-s:a16-orthorhombic_ | alpha-S · A16 · oF128 · Fddd (70) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–368.3 K, x(S) 1–1 | 0 | 2 |
 | [BCC_A2](#phase-cr-s-bcc-a2); _phase:cr-s:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–4000 K, x(S) 0–0.55708 | 0 | 2 |
 | [CR2S3_HT](#phase-cr-s-cr2s3-ht); _phase:cr-s:cr2s3-ht_ | Cr2S3-ht · hR10 · R-3 (148) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | not stable in 1 calculated diagram(s) | 0 | 1 |
 | [CR2S3_LT](#phase-cr-s-cr2s3-lt); _phase:cr-s:cr2s3-lt_ | Cr2S3-lt · hP20 · P-31c (163) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 1 of 1 calculated diagram(s): 300–1175.1 K, x(S) 0.6–0.6 | 0 | 1 |
@@ -24,15 +24,15 @@ Table: Phases of the Cr–S system (14)
 | [FCC_A1](#phase-cr-s-fcc-a1); _phase:cr-s:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
 | [GAS](#phase-cr-s-gas); _phase:cr-s:gas_ | gas | gas | stable in 2 of 2 calculated diagram(s): 725.1–4000 K, x(S) 1–1 | 0 | 2 |
 | [HCP_A3](#phase-cr-s-hcp-a3); _phase:cr-s:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
-| [LIQUID](#phase-cr-s-liquid); _phase:cr-s:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 384.27–4000 K, x(S) 0–1 | 0 | 2 |
-| [MONOCLINIC_S](#phase-cr-s-s-monoclinic); _phase:cr-s:s-monoclinic_ |  | needs_review | not stable in 2 calculated diagram(s) | 0 | 2 |
+| [LIQUID](#phase-cr-s-liquid); _phase:cr-s:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 388.26–4000 K, x(S) 0–1 | 0 | 2 |
+| [MONOCLINIC_S](#phase-cr-s-s-monoclinic); _phase:cr-s:s-monoclinic_ |  | needs_review | stable in 2 of 2 calculated diagram(s): 368.3–388.36 K, x(S) 1–1 | 0 | 2 |
 
 ## ORTHORHOMBIC_A16 (Cr–S)
 
 - Id: `phase:cr-s:a16-orthorhombic`; status `assigned`
 - Structure: alpha-S · A16 · oF128 · Fddd (70); type `st:a16-alpha-s-of128`; tier A: standard phase name; confidence high
 - Stoichiometry: S 1.0000
-- Stability: stable in 2 of 2 calculated diagram(s): 300–385.34 K, x(S) 1–1
+- Stability: stable in 2 of 2 calculated diagram(s): 300–368.3 K, x(S) 1–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cr-s:a16-orthorhombic)
 
@@ -42,14 +42,14 @@ _tdb: _tdb:CrS-00Oik.tdb:ORTHORHOMBIC_A16, tdb:CrS-17Jan.tdb:ORTHORHOMBIC_A16
 
 ### TDB models of ORTHORHOMBIC_A16 (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): ORTHORHOMBIC_A16, type code %, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): ORTHORHOMBIC_A16, type code %, sha256 `c922c6ce57870188…`
 
 ~~~~text
 59: PHASE ORTHORHOMBIC_A16 % 1 1 !
 60: CONST ORTHORHOMBIC_A16 : S : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): ORTHORHOMBIC_A16, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): ORTHORHOMBIC_A16, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 64: PHASE ORTHORHOMBIC_A16 % 1 1 !
@@ -77,14 +77,14 @@ _tdb: _tdb:CrS-00Oik.tdb:BCC_A2, tdb:CrS-17Jan.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): BCC_A2, type code %B, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): BCC_A2, type code %B, sha256 `c922c6ce57870188…`
 
 ~~~~text
 49: PHASE BCC_A2 %B 2 1 3 !
 50: CONST BCC_A2 : CR : S VA% : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): BCC_A2, type code %B, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): BCC_A2, type code %B, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 54: PHASE BCC_A2 %B 2 1 3 !
@@ -115,7 +115,7 @@ _tdb: _tdb:CrS-17Jan.tdb:CR2S3_HT
 
 ### TDB models of CR2S3_HT (1): PHASE and CONSTITUENT statements as written
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CR2S3_HT, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CR2S3_HT, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 104: PHASE CR2S3_HT % 2 2 3 !
@@ -144,7 +144,7 @@ _tdb: _tdb:CrS-17Jan.tdb:CR2S3_LT
 
 ### TDB models of CR2S3_LT (1): PHASE and CONSTITUENT statements as written
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CR2S3_LT, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CR2S3_LT, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 99: PHASE CR2S3_LT % 2 2 3 !
@@ -173,7 +173,7 @@ _tdb: _tdb:CrS-17Jan.tdb:CR3S4
 
 ### TDB models of CR3S4 (1): PHASE and CONSTITUENT statements as written
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CR3S4, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CR3S4, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 94: PHASE CR3S4 % 2 3 4 !
@@ -202,7 +202,7 @@ _tdb: _tdb:CrS-17Jan.tdb:CR5S6
 
 ### TDB models of CR5S6 (1): PHASE and CONSTITUENT statements as written
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CR5S6, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CR5S6, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 89: PHASE CR5S6 % 2 5 6 !
@@ -231,7 +231,7 @@ _tdb: _tdb:CrS-17Jan.tdb:CR7S8
 
 ### TDB models of CR7S8 (1): PHASE and CONSTITUENT statements as written
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CR7S8, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CR7S8, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 84: PHASE CR7S8 % 2 7 8 !
@@ -260,7 +260,7 @@ _tdb: _tdb:CrS-17Jan.tdb:CRS_LT
 
 ### TDB models of CRS_LT (1): PHASE and CONSTITUENT statements as written
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CRS_LT, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CRS_LT, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 74: PHASE CRS_LT % 2 1.03 1 !
@@ -286,14 +286,14 @@ _tdb: _tdb:CrS-00Oik.tdb:CRS_B81, tdb:CrS-17Jan.tdb:CRS_B81
 
 ### TDB models of CRS_B81 (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): CRS_B81, type code %, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): CRS_B81, type code %, sha256 `c922c6ce57870188…`
 
 ~~~~text
 69: PHASE CRS_B81 % 2 1 1 !
 70: CONST CRS_B81 : CR : S : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): CRS_B81, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): CRS_B81, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 79: PHASE CRS_B81 % 2 1 1 !
@@ -321,14 +321,14 @@ _tdb: _tdb:CrS-00Oik.tdb:FCC_A1, tdb:CrS-17Jan.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): FCC_A1, type code %A, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): FCC_A1, type code %A, sha256 `c922c6ce57870188…`
 
 ~~~~text
 44: PHASE FCC_A1 %A 2 1 1 !
 45: CONST FCC_A1 : CR : S VA% : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): FCC_A1, type code %A, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): FCC_A1, type code %A, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 49: PHASE FCC_A1 %A 2 1 1 !
@@ -356,14 +356,14 @@ _tdb: _tdb:CrS-00Oik.tdb:GAS, tdb:CrS-17Jan.tdb:GAS
 
 ### TDB models of GAS (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): GAS, type code %, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): GAS, type code %, sha256 `c922c6ce57870188…`
 
 ~~~~text
 72: PHASE GAS:G % 1 1 !
 73: CONST GAS:G : S S2 S3 S4 S5 S6 S7 S8 : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): GAS, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): GAS, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 107: PHASE GAS:G % 1 1 !
@@ -392,14 +392,14 @@ _tdb: _tdb:CrS-00Oik.tdb:HCP_A3, tdb:CrS-17Jan.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): HCP_A3, type code %A, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): HCP_A3, type code %A, sha256 `c922c6ce57870188…`
 
 ~~~~text
 54: PHASE HCP_A3 %A 2 1 0.5 !
 55: CONST HCP_A3 : CR : VA: !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): HCP_A3, type code %A, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): HCP_A3, type code %A, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 59: PHASE HCP_A3 %A 2 1 0.5 !
@@ -417,7 +417,7 @@ _assessment that models this phase_
 
 - Id: `phase:cr-s:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
-- Stability: stable in 2 of 2 calculated diagram(s): 384.27–4000 K, x(S) 0–1
+- Stability: stable in 2 of 2 calculated diagram(s): 388.26–4000 K, x(S) 0–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cr-s:liquid)
 
@@ -427,14 +427,14 @@ _tdb: _tdb:CrS-00Oik.tdb:LIQUID, tdb:CrS-17Jan.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): LIQUID, type code %, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): LIQUID, type code %, sha256 `c922c6ce57870188…`
 
 ~~~~text
 39: PHASE LIQUID:L % 1 1 !
 40: CONST LIQUID:L : CR CRS S : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): LIQUID, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): LIQUID, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 44: PHASE LIQUID:L % 1 1 !
@@ -456,7 +456,7 @@ _assessment that models this phase_
 - Candidate (tdb_comment): beta-S · mP48 · P2_1/a — CrS-00Oik.tdb: 'Prototype beta-S (mP48, P2_1/a)'
 - Candidate (tdb_comment): beta-S · mP48 · P2_1/a — CrS-17Jan.tdb: 'Prototype beta-S (mP48, P2_1/a)'
 - Stoichiometry: S 1.0000
-- Stability: not stable in 2 calculated diagram(s)
+- Stability: stable in 2 of 2 calculated diagram(s): 368.3–388.36 K, x(S) 1–1
 - Literature: 0 values (0 accepted) from 0 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:cr-s:s-monoclinic)
 
@@ -466,14 +466,14 @@ _tdb: _tdb:CrS-00Oik.tdb:MONOCLINIC_S, tdb:CrS-17Jan.tdb:MONOCLINIC_S
 
 ### TDB models of MONOCLINIC_S (2): PHASE and CONSTITUENT statements as written
 
-[CrS-00Oik.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-00Oik.tdb): MONOCLINIC_S, type code %, sha256 `c922c6ce57870188…`
+[CrS-00Oik.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-00Oik.tdb): MONOCLINIC_S, type code %, sha256 `c922c6ce57870188…`
 
 ~~~~text
 64: PHASE MONOCLINIC_S % 1 1 !
 65: CONST MONOCLINIC_S : S : !
 ~~~~
 
-[CrS-17Jan.tdb](https://orchid-project.org/data/databases/sgte-binary/CrS-17Jan.tdb): MONOCLINIC_S, type code %, sha256 `9031e59c6c495b89…`
+[CrS-17Jan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CrS-17Jan.tdb): MONOCLINIC_S, type code %, sha256 `9031e59c6c495b89…`
 
 ~~~~text
 69: PHASE MONOCLINIC_S % 1 1 !
@@ -489,8 +489,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -500,22 +500,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

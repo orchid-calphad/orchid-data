@@ -58,23 +58,23 @@ Table: Enthalpies of formation, La–O system (17)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| A-La2O3 | [La2O3](https://data.orchid-project.org/compounds/La2O3.html) | -358.32 kJ/mol-atom | 298.15 | model | -373.797 (mp-aaaaadke) | -358.204 (oqmd-30652) | [1] ZINKEVICH 2007 | Table 6.1, p. 24, row 13; `ORC-R5Z7F2ZFHA.25c306` |  |
-| La2O3 |  | -2255.2 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Roth 1940_ | Table 3, p. 3, row 11; `ORC-7HVF4JYGKC` |  |
-| La2O3 |  | -2255.2 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Roth 1940_ | Table 3, p. 3, row 3; `ORC-YFLPG2T5CJ` |  |
-| La2O3 |  | -1907.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Moose 1932_ | Table 3, p. 3, row 10; `ORC-VTONN5KR2B` |  |
-| La2O3 |  | -1907.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Moose 1932_ | Table 3, p. 3, row 2; `ORC-WODDK3PHVQ` |  |
-| La2O3 |  | -1866.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Von 1959_ | Table 3, p. 3, row 5; `ORC-N2BINSDHMC` |  |
-| La2O3 |  | -1866.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Von 1959_ | Table 3, p. 3, row 13; `ORC-SNQD26D234` |  |
-| La2O3 |  | -1862.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Muthmann 1904_ [doi](https://doi.org/10.1002/jlac.19043310102) | Table 3, p. 3, row 1; `ORC-MZVN67SSDB` |  |
-| La2O3 |  | -1862.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Muthmann 1904_ [doi](https://doi.org/10.1002/jlac.19043310102) | Table 3, p. 3, row 9; `ORC-YGURYXCQZ3` |  |
-| La2O3 |  | -1797.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Gvelesiani 1967_ | Table 3, p. 3, row 15; `ORC-5IIOJL5L26` |  |
-| La2O3 |  | -1797.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Gvelesiani 1967_ | Table 3, p. 3, row 7; `ORC-O42ENWTUDL` |  |
-| La2O3 |  | -1795.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Grundy 2001 | Table 3, p. 3, row 8; `ORC-TJJQJSMBNO` |  |
-| La2O3 |  | -1795.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Grundy 2001 | Table 3, p. 3, row 16; `ORC-WDJW24J6FZ` |  |
-| La2O3 |  | -1794.5 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Fitzgibbon 1965_ [doi](https://doi.org/10.1021/j100891a504) | Table 3, p. 3, row 14; `ORC-5GOJNYDWQX` |  |
-| La2O3 |  | -1794.5 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Fitzgibbon 1965_ [doi](https://doi.org/10.1021/j100891a504) | Table 3, p. 3, row 6; `ORC-NJY6NALODN` |  |
-| La2O3 |  | -1793.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Huber 1953_ [doi](https://doi.org/10.1021/ja01110a511) | Table 3, p. 3, row 12; `ORC-DMGNH64DQO` |  |
-| La2O3 |  | -1793.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Huber 1953_ [doi](https://doi.org/10.1021/ja01110a511) | Table 3, p. 3, row 4; `ORC-LZHJ3DOIB7` |  |
+| A-La2O3 | [La2O3](https://data.orchid-project.org/compounds/La2O3.html) | -358.32 kJ/mol-atom | 298.15 | model | -373.797 (mp-aaaaadke) | -358.204 (oqmd-30652) | [1] ZINKEVICH 2007 | Table 6.1, p. 24, row 13; `ORC-R5Z7F2ZFHA.35e61f` |  |
+| La2O3 |  | -2255.2 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Roth 1940_ | Table 3, p. 3, row 11; `ORC-7HVF4JYGKC.070cfd` |  |
+| La2O3 |  | -2255.2 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Roth 1940_ | Table 3, p. 3, row 3; `ORC-YFLPG2T5CJ.1e62a1` |  |
+| La2O3 |  | -1907.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Moose 1932_ | Table 3, p. 3, row 10; `ORC-VTONN5KR2B.2d5927` |  |
+| La2O3 |  | -1907.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Moose 1932_ | Table 3, p. 3, row 2; `ORC-WODDK3PHVQ.067a1f` |  |
+| La2O3 |  | -1866.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Von 1959_ | Table 3, p. 3, row 5; `ORC-N2BINSDHMC.fdd18a` |  |
+| La2O3 |  | -1866.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Von 1959_ | Table 3, p. 3, row 13; `ORC-SNQD26D234.bd1075` |  |
+| La2O3 |  | -1862.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Muthmann 1904_ [doi](https://doi.org/10.1002/jlac.19043310102) | Table 3, p. 3, row 1; `ORC-MZVN67SSDB.53cfd5` |  |
+| La2O3 |  | -1862.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Muthmann 1904_ [doi](https://doi.org/10.1002/jlac.19043310102) | Table 3, p. 3, row 9; `ORC-YGURYXCQZ3.40ee75` |  |
+| La2O3 |  | -1797.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Gvelesiani 1967_ | Table 3, p. 3, row 15; `ORC-5IIOJL5L26.f03bf4` |  |
+| La2O3 |  | -1797.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Gvelesiani 1967_ | Table 3, p. 3, row 7; `ORC-O42ENWTUDL.b428a9` |  |
+| La2O3 |  | -1795.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Grundy 2001 | Table 3, p. 3, row 8; `ORC-TJJQJSMBNO.d2b291` |  |
+| La2O3 |  | -1795.5 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Grundy 2001 | Table 3, p. 3, row 16; `ORC-WDJW24J6FZ.467720` |  |
+| La2O3 |  | -1794.5 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Fitzgibbon 1965_ [doi](https://doi.org/10.1021/j100891a504) | Table 3, p. 3, row 14; `ORC-5GOJNYDWQX.c71302` |  |
+| La2O3 |  | -1794.5 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Fitzgibbon 1965_ [doi](https://doi.org/10.1021/j100891a504) | Table 3, p. 3, row 6; `ORC-NJY6NALODN.965905` |  |
+| La2O3 |  | -1793.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Huber 1953_ [doi](https://doi.org/10.1021/ja01110a511) | Table 3, p. 3, row 12; `ORC-DMGNH64DQO.91ccbe` |  |
+| La2O3 |  | -1793.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Grundy 2001; _cites Huber 1953_ [doi](https://doi.org/10.1021/ja01110a511) | Table 3, p. 3, row 4; `ORC-LZHJ3DOIB7.75b712` |  |
 
 ## Other properties
 
@@ -110,14 +110,14 @@ Table: Heat capacity / entropy / enthalpy, La–O system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: °S_ | 127.38 unknown | 298.15 | A-La2O3; _alloy: La 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 24, row 13; `ORC-R5Z7F2ZFHA.7ae51e` |  |
-| Entropy; _printed: -ΔS298.15_ | -292.88 J/mol·K | 298.15 | La2O3; _alloy: O 0.6_ | experimental | [2] Grundy 2001; _cites Justice 1963_ [doi](https://doi.org/10.1021/j100796a031) | Table 4, p. 4, row 2; `ORC-FOGZE2XMGN` |  |
-| Entropy; _printed: S298.15_ | 25.464 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001; _cites Justice 1963_ [doi](https://doi.org/10.1021/j100796a031) | Table 2, p. 3, row 1; `ORC-JNVTUXQCPD` |  |
-| Entropy; _printed: S298.15_ | 25.468 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001 | Table 2, p. 3, row 4; `ORC-MOGBDVKS4N` |  |
-| Entropy; _printed: S298.15_ | 25.59 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001; _cites Goldstein 1959_ [doi](https://doi.org/10.1021/j150579a028) | Table 2, p. 3, row 2; `ORC-MW3FCHNXUD` |  |
-| Entropy; _printed: -ΔS298.15_ | -294.02 J/mol·K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001 | Table 4, p. 4, row 3; `ORC-O6NCUQ65FX` |  |
-| Entropy; _printed: S298.15_ | 25.714 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001; _cites King 1961_ | Table 2, p. 3, row 3; `ORC-VQORFOQAX6` |  |
-| Entropy; _printed: -ΔS298.15_ | -294.56 J/mol·K | 298.15 | La2O3; _alloy: O 0.6_ | experimental | [2] Grundy 2001; _cites King 1961_ | Table 4, p. 4, row 1; `ORC-VSCIOHTF62` |  |
+| Entropy; _printed: °S_ | 127.38 unknown | 298.15 | A-La2O3; _alloy: La 0.4, O 0.6_ | model | [1] ZINKEVICH 2007 | Table 6.1, p. 24, row 13; `ORC-R5Z7F2ZFHA.3f285d` |  |
+| Entropy; _printed: -ΔS298.15_ | -292.88 J/mol·K | 298.15 | La2O3; _alloy: O 0.6_ | experimental | [2] Grundy 2001; _cites Justice 1963_ [doi](https://doi.org/10.1021/j100796a031) | Table 4, p. 4, row 2; `ORC-FOGZE2XMGN.040892` |  |
+| Entropy; _printed: S298.15_ | 25.464 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001; _cites Justice 1963_ [doi](https://doi.org/10.1021/j100796a031) | Table 2, p. 3, row 1; `ORC-JNVTUXQCPD.335558` |  |
+| Entropy; _printed: S298.15_ | 25.468 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001 | Table 2, p. 3, row 4; `ORC-MOGBDVKS4N.2a6ee0` |  |
+| Entropy; _printed: S298.15_ | 25.59 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001; _cites Goldstein 1959_ [doi](https://doi.org/10.1021/j150579a028) | Table 2, p. 3, row 2; `ORC-MW3FCHNXUD.1a0148` |  |
+| Entropy; _printed: -ΔS298.15_ | -294.02 J/mol·K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001 | Table 4, p. 4, row 3; `ORC-O6NCUQ65FX.069451` |  |
+| Entropy; _printed: S298.15_ | 25.714 J/mol-atom/K | 298.15 | La2O3; _alloy: O 0.6_ | model | [2] Grundy 2001; _cites King 1961_ | Table 2, p. 3, row 3; `ORC-VQORFOQAX6.cf5ce1` |  |
+| Entropy; _printed: -ΔS298.15_ | -294.56 J/mol·K | 298.15 | La2O3; _alloy: O 0.6_ | experimental | [2] Grundy 2001; _cites King 1961_ | Table 4, p. 4, row 1; `ORC-VSCIOHTF62.748080` |  |
 
 ### Crystal structure (3)
 
@@ -138,10 +138,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -151,42 +151,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

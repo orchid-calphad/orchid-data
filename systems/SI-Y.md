@@ -131,41 +131,41 @@ Table: Enthalpies of formation, Si–Y system (36)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Y3Si5 | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -74.2 kJ/mol-atom ± 3.8 | 298.15 | experimental |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 6; `ORC-BFAMJ2DIA5.917539` |  |
-| Y3Si5 | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -66.625 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 7; `ORC-GMCXKOYY5C.ba6711` |  |
-| Y3Si5 (H) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -61.25 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019 | Table 3, p. 3, row 8; `ORC-B43BTGH6JQ` |  |
-| Y3Si5 (H) |  | -47.06 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 7; `ORC-XAWUXWICRX` |  |
-| Y3Si5 (R) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -61.88 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019 | Table 3, p. 3, row 10; `ORC-V3OLJUKJ5V` |  |
-| Y3Si5 (R) |  | -61.31 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 9; `ORC-3E7T6VEXR2` |  |
-| Y3Si5(H) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -44.43 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 9; `ORC-XODFJ2OJEI.b549ee` |  |
-| Y3Si5(R) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -45.153 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 8; `ORC-BNY46GIZ3M.bcb664` |  |
+| Y3Si5 | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -66.625 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 7; `ORC-GMCXKOYY5C.11fe24` |  |
+| Y3Si5 (H) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -61.25 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019 | Table 3, p. 3, row 8; `ORC-B43BTGH6JQ.8a2cbc` |  |
+| Y3Si5 (H) |  | -47.06 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 7; `ORC-XAWUXWICRX.0b4bd0` |  |
+| Y3Si5 (R) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -61.88 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019 | Table 3, p. 3, row 10; `ORC-V3OLJUKJ5V.0b8c4c` |  |
+| Y3Si5 (R) |  | -61.31 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 9; `ORC-3E7T6VEXR2.c5195b` |  |
+| Y3Si5(H) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -44.43 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 9; `ORC-XODFJ2OJEI.ac0060` |  |
+| Y3Si5(R) | [Si5Y3](https://data.orchid-project.org/compounds/Si5Y3.html) | -45.153 kJ/mol-atom |  | model |  | -66.956 (oqmd-2132119) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 8; `ORC-BNY46GIZ3M.49c088` |  |
 | Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -92.1 kJ/mol-atom ± 6.7 | 298.15 | experimental | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 18; `ORC-6S6FJDBDPS.361c7d` |  |
 | Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -80.4 kJ/mol-atom ± 2.3 | 298.15 | experimental | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 2, p. 3, row 19; `ORC-DSMEXZLUVF.79fcd5` |  |
-| Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -76.25 kJ/mol-atom |  | model | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 21; `ORC-QHTM3V44JE.96cc50` |  |
+| Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -76.25 kJ/mol-atom |  | model | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 21; `ORC-QHTM3V44JE.a5c98f` |  |
 | Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -71.7 kJ/mol-atom ± 3.6 | 298.15 | experimental | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Topor 1990_ [doi](https://doi.org/10.1016/0022-5088%2890%2990292-r) | Table 2, p. 3, row 20; `ORC-DI7K5WNBQD.9f1700` |  |
-| Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -70.38 kJ/mol-atom |  | model | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019 | Table 3, p. 3, row 2; `ORC-RFYH5SIN6U` |  |
-| Y5Si3 |  | -69.99 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 1; `ORC-BXE4DG4MGE` |  |
-| Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -60 kJ/mol-atom |  | model | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 22; `ORC-AE33NW5SCU.78b361` |  |
+| Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -70.38 kJ/mol-atom |  | model | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019 | Table 3, p. 3, row 2; `ORC-RFYH5SIN6U.a52cc4` |  |
+| Y5Si3 |  | -69.99 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 1; `ORC-BXE4DG4MGE.ff04bd` |  |
+| Y5Si3 | [Si3Y5](https://data.orchid-project.org/compounds/Si3Y5.html) | -60 kJ/mol-atom |  | model | -66.906 (mp-aaaaadtq) | -69.568 (oqmd-8194) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 22; `ORC-AE33NW5SCU.6e7839` |  |
 | Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -93 kJ/mol-atom ± 5.5 | 850.15 | experimental | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 15; `ORC-3KKWBH2XDZ.b64d86` |  |
-| Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -81.222 kJ/mol-atom |  | model | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 16; `ORC-O4VSQBSGLF.2aea17` |  |
-| Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -76.67 kJ/mol-atom |  | model | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019 | Table 3, p. 3, row 4; `ORC-ZR6D4A3ZJQ` |  |
-| Y5Si4 |  | -75.09 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 3; `ORC-3F4IKD7X5A` |  |
-| Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -65.15 kJ/mol-atom |  | model | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 17; `ORC-OFWJAMR2XL.124240` |  |
+| Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -81.222 kJ/mol-atom |  | model | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 16; `ORC-O4VSQBSGLF.10a2c1` |  |
+| Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -76.67 kJ/mol-atom |  | model | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019 | Table 3, p. 3, row 4; `ORC-ZR6D4A3ZJQ.184374` |  |
+| Y5Si4 |  | -75.09 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 3; `ORC-3F4IKD7X5A.481416` |  |
+| Y5Si4 | [Si4Y5](https://data.orchid-project.org/compounds/Si4Y5.html) | -65.15 kJ/mol-atom |  | model | -71.399 (mp-aaacqgzq) | -74.682 (oqmd-643385) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 17; `ORC-OFWJAMR2XL.224ec3` |  |
 | YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -89.1 kJ/mol-atom ± 4 | 298.15 | experimental | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 10; `ORC-AYWJZHYTRS.aeb0ce` |  |
-| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -86.5 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 12; `ORC-EREDQQYMFI.a71699` |  |
-| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -81.89 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019 | Table 3, p. 3, row 6; `ORC-644PZJN6PG` |  |
-| YSi |  | -81.89 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 5; `ORC-HXREVNZHBF` |  |
+| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -86.5 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 12; `ORC-EREDQQYMFI.2f4098` |  |
+| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -81.89 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019 | Table 3, p. 3, row 6; `ORC-644PZJN6PG.f6ab66` |  |
+| YSi |  | -81.89 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 5; `ORC-HXREVNZHBF.e99abf` |  |
 | YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -80.7 kJ/mol-atom ± 1.3 | 298.15 | experimental | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 2, p. 3, row 11; `ORC-M5W5YRWCXR.cc9321` |  |
-| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -78 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 2, p. 3, row 14; `ORC-ALWZX3LKS2.a33dfa` |  |
-| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -61.92 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 13; `ORC-YXP34I2RE5.ff2476` |  |
-| YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -68 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 2, p. 3, row 5; `ORC-HEAPMVD35C.a085fe` |  |
+| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -78 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 2, p. 3, row 14; `ORC-ALWZX3LKS2.db4016` |  |
+| YSi | [SiY](https://data.orchid-project.org/compounds/SiY.html) | -61.92 kJ/mol-atom |  | model | -78.793 (mp-aaaaaoto) | -82.308 (oqmd-1338441) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 13; `ORC-YXP34I2RE5.da604e` |  |
+| YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -68 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Niessen 1981_ [doi](https://doi.org/10.1016/0022-5088%2881%2990200-9) | Table 2, p. 3, row 5; `ORC-HEAPMVD35C.116226` |  |
 | YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -66 kJ/mol-atom ± 3.4 | 298.15 | experimental | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 1; `ORC-URIPMRCZ3I.8cc05d` |  |
 | YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -61.8 kJ/mol-atom ± 1.4 | 298.15 | experimental | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 2, p. 3, row 2; `ORC-4GRDKBOGIM.4fa341` |  |
-| YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -60.266 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 3; `ORC-5TNMRC7JAK.eb508b` |  |
-| YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -38.9214 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 4; `ORC-ZFKVRMRWWG.78afef` |  |
-| YSi2 (H) | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -54.4 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019 | Table 3, p. 3, row 12; `ORC-3NVN2XDUWX` |  |
-| YSi2 (H) |  | -49.25 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 11; `ORC-K47LECRQ4P` |  |
-| YSi2 (R) | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -54.67 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019 | Table 3, p. 3, row 14; `ORC-WOUJPUI6TH` |  |
-| YSi2 (R) |  | -50.91 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 13; `ORC-PXWJTJAKXJ` |  |
+| YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -60.266 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 3; `ORC-5TNMRC7JAK.cf8ad5` |  |
+| YSi2 | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -38.9214 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 4; `ORC-ZFKVRMRWWG.160b1a` |  |
+| YSi2 (H) | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -54.4 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019 | Table 3, p. 3, row 12; `ORC-3NVN2XDUWX.79dd6e` |  |
+| YSi2 (H) |  | -49.25 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 11; `ORC-K47LECRQ4P.b8772e` |  |
+| YSi2 (R) | [Si2Y](https://data.orchid-project.org/compounds/Si2Y.html) | -54.67 kJ/mol-atom |  | model | -48.296 (mp-aaaaasxd) | -52.293 (oqmd-19375) | [1] Xu 2019 | Table 3, p. 3, row 14; `ORC-WOUJPUI6TH.f69229` |  |
+| YSi2 (R) |  | -50.91 kJ/mol-atom | 0 | DFT |  |  | [1] Xu 2019 | Table 3, p. 3, row 13; `ORC-PXWJTJAKXJ.2cd6c5` |  |
 
 ## Other properties
 
@@ -175,17 +175,17 @@ Table: Formation, Si–Y system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: Formation entropy_ | -1.727 J/mol-atom/K |  | Y3Si5; _alloy: Si 0.625, Y 0.375_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 7; `ORC-GMCXKOYY5C.8c5791` |  |
-| Entropy of formation; _printed: Formation entropy_ | -4 J/mol-atom/K |  | Y3Si5(H); _alloy: Si 0.625, Y 0.375_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 9; `ORC-XODFJ2OJEI.0286f6` |  |
-| Entropy of formation; _printed: Formation entropy_ | -5 J/mol-atom/K |  | Y3Si5(R); _alloy: Si 0.625, Y 0.375_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 8; `ORC-BNY46GIZ3M.52c020` |  |
-| Entropy of formation; _printed: Formation entropy_ | -11.187 J/mol-atom/K |  | Y5Si3; _alloy: Si 0.375, Y 0.625_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 22; `ORC-AE33NW5SCU.51e9eb` |  |
-| Entropy of formation; _printed: Formation entropy_ | -1.483 J/mol-atom/K |  | Y5Si3; _alloy: Si 0.375, Y 0.625_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 21; `ORC-QHTM3V44JE.c3219e` |  |
-| Entropy of formation; _printed: Formation entropy_ | -1.242 J/mol-atom/K |  | Y5Si4; _alloy: Si 0.444444, Y 0.555556_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 16; `ORC-O4VSQBSGLF.c1aa71` |  |
-| Entropy of formation; _printed: Formation entropy_ | -12.5997 J/mol-atom/K |  | Y5Si4; _alloy: Si 0.444444, Y 0.555556_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 17; `ORC-OFWJAMR2XL.5331a9` |  |
-| Entropy of formation; _printed: Formation entropy_ | -6.049 J/mol-atom/K |  | YSi; _alloy: Si 0.5, Y 0.5_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 12; `ORC-EREDQQYMFI.3f45a3` |  |
-| Entropy of formation; _printed: Formation entropy_ | -10.6649 J/mol-atom/K |  | YSi; _alloy: Si 0.5, Y 0.5_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 13; `ORC-YXP34I2RE5.a8b67b` |  |
-| Entropy of formation; _printed: Formation entropy_ | -1.969 J/mol-atom/K |  | YSi2; _alloy: Si 0.666667, Y 0.333333_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 3; `ORC-5TNMRC7JAK.d38d71` |  |
-| Entropy of formation; _printed: Formation entropy_ | -2.5 J/mol-atom/K |  | YSi2; _alloy: Si 0.666667, Y 0.333333_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 4; `ORC-ZFKVRMRWWG.e31d01` |  |
+| Entropy of formation; _printed: Formation entropy_ | -1.727 J/mol-atom/K |  | Y3Si5; _alloy: Si 0.625, Y 0.375_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 7; `ORC-GMCXKOYY5C.719cf7` |  |
+| Entropy of formation; _printed: Formation entropy_ | -4 J/mol-atom/K |  | Y3Si5(H); _alloy: Si 0.625, Y 0.375_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 9; `ORC-XODFJ2OJEI.6be988` |  |
+| Entropy of formation; _printed: Formation entropy_ | -5 J/mol-atom/K |  | Y3Si5(R); _alloy: Si 0.625, Y 0.375_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 8; `ORC-BNY46GIZ3M.79fca2` |  |
+| Entropy of formation; _printed: Formation entropy_ | -11.187 J/mol-atom/K |  | Y5Si3; _alloy: Si 0.375, Y 0.625_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 22; `ORC-AE33NW5SCU.be0eaf` |  |
+| Entropy of formation; _printed: Formation entropy_ | -1.483 J/mol-atom/K |  | Y5Si3; _alloy: Si 0.375, Y 0.625_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 21; `ORC-QHTM3V44JE.ecd74c` |  |
+| Entropy of formation; _printed: Formation entropy_ | -1.242 J/mol-atom/K |  | Y5Si4; _alloy: Si 0.444444, Y 0.555556_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 16; `ORC-O4VSQBSGLF.14f5cb` |  |
+| Entropy of formation; _printed: Formation entropy_ | -12.5997 J/mol-atom/K |  | Y5Si4; _alloy: Si 0.444444, Y 0.555556_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 17; `ORC-OFWJAMR2XL.30216f` |  |
+| Entropy of formation; _printed: Formation entropy_ | -6.049 J/mol-atom/K |  | YSi; _alloy: Si 0.5, Y 0.5_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 12; `ORC-EREDQQYMFI.d1c65e` |  |
+| Entropy of formation; _printed: Formation entropy_ | -10.6649 J/mol-atom/K |  | YSi; _alloy: Si 0.5, Y 0.5_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 13; `ORC-YXP34I2RE5.af5052` |  |
+| Entropy of formation; _printed: Formation entropy_ | -1.969 J/mol-atom/K |  | YSi2; _alloy: Si 0.666667, Y 0.333333_ | model | [1] Xu 2019; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 2, p. 3, row 3; `ORC-5TNMRC7JAK.835a94` |  |
+| Entropy of formation; _printed: Formation entropy_ | -2.5 J/mol-atom/K |  | YSi2; _alloy: Si 0.666667, Y 0.333333_ | model | [1] Xu 2019; _cites Ran 1989_ | Table 2, p. 3, row 4; `ORC-ZFKVRMRWWG.1ac5ee` |  |
 | Entropy of formation; _printed: Formation entropy_ | -3.1 J/mol-atom/K ± 4500 | 298.15 | Y3Si5; _alloy: Si 0.625, Y 0.375_ | experimental | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 6; `ORC-BFAMJ2DIA5.f3bc8b` |  |
 | Entropy of formation; _printed: Formation entropy_ | -2.8 J/mol-atom/K ± 4000 | 298.15 | YSi2; _alloy: Si 0.666667, Y 0.333333_ | experimental | [1] Xu 2019; _cites Polotskaya 1997_ [doi](https://doi.org/10.1007/bf02676225) | Table 2, p. 3, row 1; `ORC-URIPMRCZ3I.d59230` |  |
 
@@ -315,10 +315,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -328,42 +328,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

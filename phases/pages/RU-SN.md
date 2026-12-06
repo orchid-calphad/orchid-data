@@ -17,7 +17,7 @@ Table: Phases of the Ru–Sn system (8)
 | [BCC_A2](#phase-ru-sn-bcc-a2); _phase:ru-sn:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
 | [FCC_A1](#phase-ru-sn-fcc-a1); _phase:ru-sn:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | not stable in 2 calculated diagram(s) | 0 | 2 |
 | [HCP_A3](#phase-ru-sn-hcp-a3); _phase:ru-sn:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–2635.71 K, x(Sn) 0–0.02449 | 2 | 2 |
-| [LIQUID](#phase-ru-sn-liquid); _phase:ru-sn:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 505.08–4000 K, x(Sn) 0–1 | 229 | 2 |
+| [LIQUID](#phase-ru-sn-liquid); _phase:ru-sn:liquid_ | liquid | liquid | stable in 2 of 2 calculated diagram(s): 505.08–4000 K, x(Sn) 0–1 | 230 | 2 |
 | [RU2SN3](#phase-ru-sn-ru2sn3); _phase:ru-sn:ru2sn3_ | Ru2Sn3 · tP20 · P-4c2 (116) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 2 of 2 calculated diagram(s): 300–1535.35 K, x(Sn) 0.6–0.6 | 4 | 2 |
 | [RU3SN7_D8F](#phase-ru-sn-ru3sn7-d8f); _phase:ru-sn:ru3sn7-d8f_ | Ru3Sn7 · D8_f · cI40 · Im-3m (229) | tier A: standard phase name | stable in 2 of 2 calculated diagram(s): 300–1529.95 K, x(Sn) 0.7–0.7 | 6 | 2 |
 
@@ -36,14 +36,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:DIAMOND_A4, tdb:RuSn-99Cha.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): DIAMOND_A4, type code %, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): DIAMOND_A4, type code %, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 44: PHASE DIAMOND_A4 % 1 1 !
 45: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): DIAMOND_A4, type code %, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): DIAMOND_A4, type code %, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 46: PHASE DIAMOND_A4 % 1 1 !
@@ -73,14 +73,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:BCT_A5, tdb:RuSn-99Cha.tdb:BCT_A5
 
 ### TDB models of BCT_A5 (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): BCT_A5, type code %, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): BCT_A5, type code %, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 49: PHASE BCT_A5 % 1 1 !
 50: CONST BCT_A5 : SN : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): BCT_A5, type code %, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): BCT_A5, type code %, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 51: PHASE BCT_A5 % 1 1 !
@@ -110,14 +110,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:BCC_A2, tdb:RuSn-99Cha.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): BCC_A2, type code %B, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): BCC_A2, type code %B, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : RU SN : VA : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): BCC_A2, type code %B, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): BCC_A2, type code %B, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -145,14 +145,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:FCC_A1, tdb:RuSn-99Cha.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): FCC_A1, type code %A, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): FCC_A1, type code %A, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : RU SN : VA : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): FCC_A1, type code %A, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): FCC_A1, type code %A, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -181,14 +181,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:HCP_A3, tdb:RuSn-99Cha.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): HCP_A3, type code %, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): HCP_A3, type code %, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 39: PHASE HCP_A3 % 2 1 0.5 !
 40: CONST HCP_A3 : RU% SN : VA : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): HCP_A3, type code %, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): HCP_A3, type code %, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 41: PHASE HCP_A3 % 2 1 0.5 !
@@ -209,7 +209,7 @@ _cited as the source of values for this phase_
 - Id: `phase:ru-sn:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
 - Stability: stable in 2 of 2 calculated diagram(s): 505.08–4000 K, x(Sn) 0–1
-- Literature: 229 values (229 accepted) from 2 papers
+- Literature: 230 values (230 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ru-sn:liquid)
 
 Names (6): _corpus: _corpus:phase:ru-sn:liquid  
@@ -219,21 +219,21 @@ _tdb: _tdb:RuSn-12Lon.tdb:LIQUID, tdb:RuSn-99Cha.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): LIQUID, type code %, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): LIQUID, type code %, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : RU SN : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): LIQUID, type code %, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): LIQUID, type code %, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : RU SN : !
 ~~~~
 
-Example references (4 of 4; assessments first): 
+Example references (5 of 5; assessments first): 
 
 - [doi:10.1361/105497199770340563](https://doi.org/10.1361/105497199770340563) J. Charles, J. J. Kuntz, J. C. Gachon, L. Perring, A thermodynamic assessment of the ruthenium-tin (Ru-Sn) system, JPE 20, 573-580 (1999).  
 _assessment that models this phase; reports values for this phase_
@@ -242,6 +242,8 @@ _assessment that models this phase; reports values for this phase_
 - [doi:10.1007/s11663-998-0092-0](https://doi.org/10.1007/s11663-998-0092-0) Ryo Kawabata, Munetaka Myo-Chin, Masanori Iwase, A thermodynamic study of Ru-Sn binary alloys, Metall Mater Trans B 29, 577-581 (1998).  
 _cited as the source of values for this phase_
 - [doi:10.1016/s0925-8388(96)02396-1](https://doi.org/10.1016/s0925-8388%2896%2902396-1) L. Perring, P. Feschotte, F. Bussy, J.C. Gachon, The ruthenium-tin system, Journal of Alloys and Compounds 245, 157-163 (1996).  
+_cited as the source of values for this phase_
+- [doi:10.1016/0364-5916(91)90030-n](https://doi.org/10.1016/0364-5916%2891%2990030-n) A.T. Dinsdale, SGTE data for pure elements, Calphad 15, 317-425 (1991).  
 _cited as the source of values for this phase_
 
 ## RU2SN3 (Ru–Sn)
@@ -262,14 +264,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:RU2SN3, tdb:RuSn-99Cha.tdb:RU2SN3
 
 ### TDB models of RU2SN3 (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): RU2SN3, type code %, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): RU2SN3, type code %, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 54: PHASE RU2SN3 % 2 2 3 !
 55: CONST RU2SN3 : RU : SN : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): RU2SN3, type code %, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): RU2SN3, type code %, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 56: PHASE RU2SN3 % 2 2 3 !
@@ -304,14 +306,14 @@ _tdb: _tdb:RuSn-12Lon.tdb:RU3SN7_D8F, tdb:RuSn-99Cha.tdb:RU3SN7_D8F
 
 ### TDB models of RU3SN7_D8F (2): PHASE and CONSTITUENT statements as written
 
-[RuSn-12Lon.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-12Lon.tdb): RU3SN7_D8F, type code %, sha256 `912e8bd5d807110a…`
+[RuSn-12Lon.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-12Lon.tdb): RU3SN7_D8F, type code %, sha256 `912e8bd5d807110a…`
 
 ~~~~text
 59: PHASE RU3SN7_D8F % 2 3 7 !
 60: CONST RU3SN7_D8F : RU : SN : !
 ~~~~
 
-[RuSn-99Cha.tdb](https://orchid-project.org/data/databases/sgte-binary/RuSn-99Cha.tdb): RU3SN7_D8F, type code %, sha256 `141c00cda55c6e3e…`
+[RuSn-99Cha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RuSn-99Cha.tdb): RU3SN7_D8F, type code %, sha256 `141c00cda55c6e3e…`
 
 ~~~~text
 61: PHASE RU3SN7_D8F % 2 3 7 !
@@ -329,8 +331,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -340,22 +342,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

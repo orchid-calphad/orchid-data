@@ -181,26 +181,26 @@ Table: Enthalpies of formation, Ru–Si system (40)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -38.7 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001 | Table 1, p. 2, row 25; `ORC-PGAFJUUGD4` |  |
-| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -37.6 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001; _cites Pasturel 1984_ | Table 1, p. 2, row 23; `ORC-EE4LJHGEAT` |  |
-| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -29 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 22; `ORC-T6KSYB4GL5` |  |
-| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -22.2 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001; _cites Searcy 1962_ | Table 1, p. 2, row 24; `ORC-3SXUKRL2DE` |  |
+| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -38.7 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001 | Table 1, p. 2, row 25; `ORC-PGAFJUUGD4.62bfbe` |  |
+| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -37.6 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001; _cites Pasturel 1984_ | Table 1, p. 2, row 23; `ORC-EE4LJHGEAT.17d697` |  |
+| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -29 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 22; `ORC-T6KSYB4GL5.df28a3` |  |
+| Ru2Si | [Ru2Si](https://data.orchid-project.org/compounds/Ru2Si.html) | -22.2 kJ/mol-atom |  | model | -39.077 (mp-aaaaaovp) | -38.314 (oqmd-8148) | [1] Liu 2001; _cites Searcy 1962_ | Table 1, p. 2, row 24; `ORC-3SXUKRL2DE.90e4cc` |  |
 | Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -60.7 kJ/mol-atom ± 1.7 | 298.15 | experimental | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009; _cites Perring 1998_ [doi](https://doi.org/10.1002/bbpc.19981020925) | Table 1, p. 2, row 12; `ORC-6O6ZZDCLP2` |  |
 | Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -60.7 kJ/mol-atom ± 1.7 | 298.15 | experimental | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 1, p. 2, row 13; `ORC-FBOT7E6AZD` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -53.053 kJ/mol-atom | 298.15 | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009 | Table 1, p. 2, row 15; `ORC-EWXMHVI66O` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -53.053 kJ/mol-atom | 298.15 | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009 | Table 1, p. 2, row 15; `ORC-EWXMHVI66O.05e2c8` |  |
 | Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -50.3 kJ/mol-atom ± 1 | 1704 | experimental | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 14; `ORC-SYECQ5RETF` |  |
 | Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -50.3 kJ/mol-atom ± 1 | 1704 | experimental | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 11; `ORC-YBJAFCOK4E` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -49.2 kJ/mol-atom | 298.15 | experimental | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Kuntz 1997_ [doi](https://doi.org/10.1006/jssc.1997.7508) | Table 1, p. 2, row 15; `ORC-RNRZJL6SW7` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -49.06 kJ/mol-atom |  | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001 | Table 1, p. 2, row 19; `ORC-5J26SQTRMD` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -49.06 kJ/mol-atom | 298.15 | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 14; `ORC-EI3WZ5PTIE` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -47.723 kJ/mol-atom | 298.15 | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 13; `ORC-FTEXTWA77T` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -26.8 kJ/mol-atom |  | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Petersson 1982_ [doi](https://doi.org/10.1063/1.331319) | Table 1, p. 2, row 18; `ORC-5TLY4VVJZX` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -26.8 kJ/mol-atom |  | unspecified | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Mann 1995_ | Table 1, p. 2, row 16; `ORC-TWXXPBRTWJ` |  |
-| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -26 kJ/mol-atom |  | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 17; `ORC-XA6X4CDKZW` |  |
-| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -57.561 kJ/mol-atom |  | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [1] Liu 2001 | Table 1, p. 2, row 21; `ORC-3LBR6PH5WX` |  |
-| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -57.561 kJ/mol-atom | 298.15 | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 3; `ORC-MYXVPSSVDZ` |  |
-| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -55.011 kJ/mol-atom | 298.15 | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009 | Table 1, p. 2, row 4; `ORC-PY43W6C3Y7` |  |
-| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -47.788 kJ/mol-atom | 298.15 | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 2; `ORC-4WDIVRKJB7` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -49.2 kJ/mol-atom | 298.15 | experimental | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Kuntz 1997_ [doi](https://doi.org/10.1006/jssc.1997.7508) | Table 1, p. 2, row 15; `ORC-RNRZJL6SW7.40b5dd` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -49.06 kJ/mol-atom |  | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001 | Table 1, p. 2, row 19; `ORC-5J26SQTRMD.b128ff` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -49.06 kJ/mol-atom | 298.15 | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 14; `ORC-EI3WZ5PTIE.cee85e` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -47.723 kJ/mol-atom | 298.15 | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [2] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 13; `ORC-FTEXTWA77T.b1eebd` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -26.8 kJ/mol-atom |  | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Petersson 1982_ [doi](https://doi.org/10.1063/1.331319) | Table 1, p. 2, row 18; `ORC-5TLY4VVJZX.fbdd73` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -26.8 kJ/mol-atom |  | unspecified | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites Mann 1995_ | Table 1, p. 2, row 16; `ORC-TWXXPBRTWJ.42abbd` |  |
+| Ru2Si3 | [Ru2Si3](https://data.orchid-project.org/compounds/Ru2Si3.html) | -26 kJ/mol-atom |  | model | -61.195 (mp-aaaabgvo) | -60.271 (oqmd-2149) | [1] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 17; `ORC-XA6X4CDKZW.e3f1d4` |  |
+| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -57.561 kJ/mol-atom |  | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [1] Liu 2001 | Table 1, p. 2, row 21; `ORC-3LBR6PH5WX.86d95d` |  |
+| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -57.561 kJ/mol-atom | 298.15 | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 3; `ORC-MYXVPSSVDZ.0d7d1f` |  |
+| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -55.011 kJ/mol-atom | 298.15 | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009 | Table 1, p. 2, row 4; `ORC-PY43W6C3Y7.d06703` |  |
+| Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -47.788 kJ/mol-atom | 298.15 | model | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 2; `ORC-4WDIVRKJB7.01ff0a` |  |
 | Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -45.9 kJ/mol-atom ± 0.6 | 1505 | experimental | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [2] Long 2009; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 1; `ORC-X3RUJM5KUY` |  |
 | Ru4Si3 | [Ru4Si3](https://data.orchid-project.org/compounds/Ru4Si3.html) | -45.9 kJ/mol-atom ± 0.6 | 1505 | experimental | -53.041 (mp-aaabdbbg) | -52.175 (oqmd-5838) | [1] Liu 2001; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 20; `ORC-XDNFI45KOD` |  |
 | RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -58.3 kJ/mol-atom ± 2.1 | 298.15 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 1, p. 2, row 1; `ORC-C7UO2OD6VS` |  |
@@ -209,18 +209,18 @@ Table: Enthalpies of formation, Ru–Si system (40)
 | RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -58.1 kJ/mol-atom ± 3.7 | 298.15 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Topor 1988_ | Table 1, p. 2, row 4; `ORC-JB5BUJUOKL` |  |
 | RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -57.7 kJ/mol-atom ± 1.4 | 1505 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 5; `ORC-GZGM2OQUYO` |  |
 | RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -57.7 kJ/mol-atom ± 1.4 | 1505 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 2; `ORC-STGXWO3THX` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -57.641 kJ/mol-atom | 298.15 | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009 | Table 1, p. 2, row 10; `ORC-3IXLGVOQ6Z` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -56.5 kJ/mol-atom | 298.15 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Kuntz 1997_ [doi](https://doi.org/10.1006/jssc.1997.7508) | Table 1, p. 2, row 3; `ORC-YBNIV6Y7FX` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -56.454 kJ/mol-atom | 298.15 | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 9; `ORC-ICSUDGKIN5` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -56.454 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001 | Table 1, p. 2, row 12; `ORC-KQTZKB653I` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -52.988 kJ/mol-atom | 298.15 | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 8; `ORC-ZMCC6QMOKX` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -43.9 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Pasturel 1984_ | Table 1, p. 2, row 6; `ORC-RXKJTAQATI` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -42 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Chart 1973_ | Table 1, p. 2, row 10; `ORC-SUMEBNAEIC` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -39.2 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Machlin 1981_ [doi](https://doi.org/10.1016/0364-5916%2881%2990013-4) | Table 1, p. 2, row 8; `ORC-MELN6QBWZM` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -33.4 kJ/mol-atom | 298.15 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Pretorius 1978_ [doi](https://doi.org/10.1016/0038-1101%2878%2990335-0) | Table 1, p. 2, row 9; `ORC-I7HZ5XJOMT` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -33.4 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Searcy 1962_ | Table 1, p. 2, row 11; `ORC-XGFBWWXFXY` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -33.2 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Petersson 1982_ [doi](https://doi.org/10.1063/1.331319) | Table 1, p. 2, row 7; `ORC-KDF54H5FFX` |  |
-| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -32 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 5; `ORC-ASPW3P4MXT` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -57.641 kJ/mol-atom | 298.15 | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009 | Table 1, p. 2, row 10; `ORC-3IXLGVOQ6Z.63780a` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -56.5 kJ/mol-atom | 298.15 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Kuntz 1997_ [doi](https://doi.org/10.1006/jssc.1997.7508) | Table 1, p. 2, row 3; `ORC-YBNIV6Y7FX.807f8c` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -56.454 kJ/mol-atom | 298.15 | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 9; `ORC-ICSUDGKIN5.fbdf17` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -56.454 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001 | Table 1, p. 2, row 12; `ORC-KQTZKB653I.9d98db` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -52.988 kJ/mol-atom | 298.15 | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [2] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 8; `ORC-ZMCC6QMOKX.d8ae5c` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -43.9 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Pasturel 1984_ | Table 1, p. 2, row 6; `ORC-RXKJTAQATI.86786d` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -42 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Chart 1973_ | Table 1, p. 2, row 10; `ORC-SUMEBNAEIC.26a17f` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -39.2 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Machlin 1981_ [doi](https://doi.org/10.1016/0364-5916%2881%2990013-4) | Table 1, p. 2, row 8; `ORC-MELN6QBWZM.d4a630` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -33.4 kJ/mol-atom | 298.15 | experimental | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Pretorius 1978_ [doi](https://doi.org/10.1016/0038-1101%2878%2990335-0) | Table 1, p. 2, row 9; `ORC-I7HZ5XJOMT.8dbde8` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -33.4 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Searcy 1962_ | Table 1, p. 2, row 11; `ORC-XGFBWWXFXY.1c4609` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -33.2 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites Petersson 1982_ [doi](https://doi.org/10.1063/1.331319) | Table 1, p. 2, row 7; `ORC-KDF54H5FFX.f4c4a3` |  |
+| RuSi | [RuSi](https://data.orchid-project.org/compounds/RuSi.html) | -32 kJ/mol-atom |  | model | -62.629 (mp-aaaaaahh) | -61.662 (oqmd-14277) | [1] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 5; `ORC-ASPW3P4MXT.6d3951` |  |
 
 ## Other properties
 
@@ -241,10 +241,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -254,42 +254,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,10 +1,10 @@
 # Ni–Sb–Sn system
 
-> Ni–Sb–Sn system: 92 accepted literature values (phase equilibrium 50, phase transition 35, invariant reaction 7) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Ni–Sb–Sn system: 91 accepted literature values (phase equilibrium 49, phase transition 35, invariant reaction 7) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/NI-SB-SN.html · Markdown: https://data.orchid-project.org/systems/NI-SB-SN.md
 
-92 accepted literature values from 1 paper(s) (experimental 85, unspecified 7); 0 calculated phase diagram(s). 75 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+91 accepted literature values from 1 paper(s) (experimental 84, unspecified 7); 0 calculated phase diagram(s). 76 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/NI-SB-SN.json) · [CSV](https://data.orchid-project.org/systems/NI-SB-SN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#NI-SB-SN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/NI-SB-SN.html) · [Markdown](https://data.orchid-project.org/systems/NI-SB-SN.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 85 |
+| experimental | 84 |
 | unspecified | 7 |
 
 Table: Accepted values by property group
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 |---|---:|
 | invariant reaction | 7 |
 | phase transition | 35 |
-| phase equilibrium | 50 |
+| phase equilibrium | 49 |
 
 ## Invariant reactions (literature)
 
@@ -81,7 +81,7 @@ Table: Phase transition, Ni–Sb–Sn system
 | Phase transition | 1355.15 K | 1355.15 | other: Section Ni3Sn2–Sb, 35.0 (Liquidus, Cooling); _alloy: Sb 0.35_ | experimental | [1] Kroupa 2014 | Table 3, p. 9, row 44; `ORC-6UEDOMYGPM` |  |
 | Phase transition | 1361.15 K | 1361.15 | other: Section Ni3Sn2–Sb, 35.0 (Liquidus, Heating); _alloy: Sb 0.35_ | experimental | [1] Kroupa 2014 | Table 3, p. 9, row 43; `ORC-3S3XEFXN23` |  |
 
-### Phase equilibrium (50)
+### Phase equilibrium (49)
 
 Table: Phase equilibrium, Ni–Sb–Sn system
 
@@ -108,7 +108,6 @@ Table: Phase equilibrium, Ni–Sb–Sn system
 | Phase composition |  | 673.15 | T + ζ + NiSb2; _T: Ni 0.245, Sb 0.591, Sn 0.164; ζ: Ni 0.464, Sb 0.49, Sn 0.046; NiSb2: Ni 0.327, Sb 0.63, Sn 0.043_ | experimental | [1] Kroupa 2014 | Table 2, p. 5, row 5; `ORC-5O2GQYX3D7` |  |
 | Phase composition |  | 773.15 | (Ni) + δ-Ni3Sb; _(Ni): Ni 0.909, Sb 0.047, Sn 0.044; δ-Ni3Sb: Ni 0.755, Sb 0.121, Sn 0.124_ | experimental | [1] Kroupa 2014 | Table 2, p. 4, row 26; `ORC-RZJEXDRQWC` |  |
 | Phase composition |  | 773.15 | Ni3Sn LT + ζ; _Ni3Sn LT: Ni 0.75, Sb 0.004, Sn 0.246; ζ: Ni 0.615, Sb 0.007, Sn 0.378_ | experimental | [1] Kroupa 2014 | Table 2, p. 4, row 30; `ORC-K5ZFFIWEU2` |  |
-| Phase composition |  | 773.15 | δ-Ni3Sb + Unknown + ζ; _δ-Ni3Sb: Ni 0.746, Sb 0.179, Sn 0.075; Unknown: Ni 0.668, Sb 0.221, Sn 0.111; ζ: Ni 0.586, Sb 0.272, Sn 0.142_ | experimental | [1] Kroupa 2014 | Table 2, p. 4, row 27; `ORC-Y6EBYQ3H2N` |  |
 | Phase composition |  | 773.15 | δ-Ni3Sb + ζ; _δ-Ni3Sb: Ni 0.747, Sb 0.131, Sn 0.123; ζ: Ni 0.62, Sb 0.182, Sn 0.198_ | experimental | [1] Kroupa 2014 | Table 2, p. 4, row 28; `ORC-GJWE4TE4AQ` |  |
 | Phase composition |  | 773.15 | δ-Ni3Sb + ζ; _δ-Ni3Sb: Ni 0.748, Sb 0.08, Sn 0.172; ζ: Ni 0.616, Sb 0.115, Sn 0.268_ | experimental | [1] Kroupa 2014 | Table 2, p. 4, row 29; `ORC-VAPJOHQREN` |  |
 | Phase composition |  | 773.15 | δ-Ni3Sb + ζ + T; _δ-Ni3Sb: Ni 0.745, Sb 0.148, Sn 0.107; ζ: Ni 0.589, Sb 0.235, Sn 0.176; T: Ni 0.589, Sb 0.235, Sn 0.176_ | experimental | [1] Kroupa 2014 | Table 2, p. 4, row 31; `ORC-73II3KZF7A` |  |
@@ -146,8 +145,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -157,22 +156,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

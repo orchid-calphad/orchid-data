@@ -46,42 +46,42 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:BCC_A2, tdb:HfNi-08Zha.tdb:BCC_A2, tdb:HfNi-11Cac.t
 
 ### TDB models of BCC_A2 (6): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): BCC_A2, type code %B, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): BCC_A2, type code %B, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : HF% NI : VA : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): BCC_A2, type code %B, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): BCC_A2, type code %B, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : HF% NI : VA : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): BCC_A2, type code %B, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): BCC_A2, type code %B, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 35: PHASE BCC_A2 %B 2 1 3 !
 36: CONST BCC_A2 : HF% NI : VA : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): A2_BCC, type code %B, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): A2_BCC, type code %B, sha256 `24edb198273bee61…`
 
 ~~~~text
 53: PHASE A2_BCC %B 2 1 3 !
 54: CONST A2_BCC : HF% NI : VA : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): BCC_A2, type code %B, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): BCC_A2, type code %B, sha256 `24edb198273bee61…`
 
 ~~~~text
 48: PHASE BCC_A2 %B 2 1 3 !
 49: CONST BCC_A2 : HF% NI : VA : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): BCC_A2, type code %B, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): BCC_A2, type code %B, sha256 `899efd418770558a…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
@@ -118,7 +118,7 @@ _tdb: _tdb:HfNi-18Ros.tdb:B2_BCC
 
 ### TDB models of B2_BCC (1): PHASE and CONSTITUENT statements as written
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): B2_BCC, type code %BO, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): B2_BCC, type code %BO, sha256 `24edb198273bee61…`
 
 ~~~~text
 58: PHASE B2_BCC %BO 3 0.5 0.5 3 !
@@ -145,42 +145,42 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:FCC_A1, tdb:HfNi-08Zha.tdb:FCC_A1, tdb:HfNi-11Cac.t
 
 ### TDB models of FCC_A1 (6): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): FCC_A1, type code %A, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): FCC_A1, type code %A, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : HF NI% : VA : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): FCC_A1, type code %A, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): FCC_A1, type code %A, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : HF NI% : VA : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): FCC_A1, type code %A, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): FCC_A1, type code %A, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 30: PHASE FCC_A1 %A 2 1 1 !
 31: CONST FCC_A1 : HF NI% : VA : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): A1_FCC, type code %A, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): A1_FCC, type code %A, sha256 `24edb198273bee61…`
 
 ~~~~text
 38: PHASE A1_FCC %A 2 1 1 !
 39: CONST A1_FCC : HF NI% : VA : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): FCC_A1, type code %A, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): FCC_A1, type code %A, sha256 `24edb198273bee61…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : HF NI% : VA : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): FCC_A1, type code %A, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): FCC_A1, type code %A, sha256 `899efd418770558a…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
@@ -217,7 +217,7 @@ _tdb: _tdb:HfNi-18Ros.tdb:L12_FCC
 
 ### TDB models of L12_FCC (1): PHASE and CONSTITUENT statements as written
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): L12_FCC, type code %AY, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): L12_FCC, type code %AY, sha256 `24edb198273bee61…`
 
 ~~~~text
 43: PHASE L12_FCC %AY 3 0.75 0.25 1 !
@@ -244,35 +244,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HCP_A3, tdb:HfNi-08Zha.tdb:HCP_A3, tdb:HfNi-11Cac.t
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HCP_A3, type code %A, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HCP_A3, type code %A, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : HF% NI : VA : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HCP_A3, type code %A, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HCP_A3, type code %A, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : HF% NI : VA : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HCP_A3, type code %A, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HCP_A3, type code %A, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 40: PHASE HCP_A3 %A 2 1 0.5 !
 41: CONST HCP_A3 : HF% NI : VA : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HCP_A3, type code %A, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HCP_A3, type code %A, sha256 `24edb198273bee61…`
 
 ~~~~text
 63: PHASE HCP_A3 %A 2 1 0.5 !
 64: CONST HCP_A3 : HF% NI : VA : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HCP_A3, type code %A, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HCP_A3, type code %A, sha256 `899efd418770558a…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
@@ -309,35 +309,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HF2NI_C16, tdb:HfNi-08Zha.tdb:HF2NI_C16, tdb:HfNi-1
 
 ### TDB models of HF2NI_C16 (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF2NI_C16, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF2NI_C16, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 46: PHASE HF2NI_C16 % 2 2 1 !
 47: CONST HF2NI_C16 : HF : NI VA : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HF2NI_C16, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HF2NI_C16, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 44: PHASE HF2NI_C16 % 2 2 1 !
 45: CONST HF2NI_C16 : HF : NI VA : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HF2NI_C16, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HF2NI_C16, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 45: PHASE HF2NI_C16 % 2 2 1 !
 46: CONST HF2NI_C16 : HF : NI VA : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HF2NI_C16, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HF2NI_C16, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 68: PHASE HF2NI_C16 % 2 2 1 !
 69: CONST HF2NI_C16 : HF : NI VA : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HF2NI_C16, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HF2NI_C16, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 50: PHASE HF2NI_C16 % 2 2 1 !
@@ -373,7 +373,7 @@ _tdb: _tdb:HfNi-75Kau.tdb:HF2NI5
 
 ### TDB models of HF2NI5 (1): PHASE and CONSTITUENT statements as written
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HF2NI5, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HF2NI5, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 65: PHASE HF2NI5 % 2 2 5 !
@@ -402,35 +402,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HF2NI7, tdb:HfNi-08Zha.tdb:HF2NI7, tdb:HfNi-11Cac.t
 
 ### TDB models of HF2NI7 (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF2NI7, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF2NI7, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 91: PHASE HF2NI7 % 2 2 7 !
 92: CONST HF2NI7 : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HF2NI7, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HF2NI7, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 89: PHASE HF2NI7 % 2 2 7 !
 90: CONST HF2NI7 : HF% NI : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HF2NI7, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HF2NI7, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 90: PHASE HF2NI7 % 2 2 7 !
 91: CONST HF2NI7 : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HF2NI7, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HF2NI7, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 108: PHASE HF2NI7 % 2 2 7 !
 109: CONST HF2NI7 : HF% NI : NI : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HF2NI7, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HF2NI7, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 70: PHASE HF2NI7 % 2 2 7 !
@@ -470,28 +470,28 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HF3NI7, tdb:HfNi-08Zha.tdb:HF3NI7, tdb:HfNi-11Cac.t
 
 ### TDB models of HF3NI7 (4): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF3NI7, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF3NI7, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 71: PHASE HF3NI7 % 2 3 7 !
 72: CONST HF3NI7 : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HF3NI7, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HF3NI7, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 69: PHASE HF3NI7 % 2 3 7 !
 70: CONST HF3NI7 : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HF3NI7, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HF3NI7, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 70: PHASE HF3NI7 % 2 3 7 !
 71: CONST HF3NI7 : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HF3NI7, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HF3NI7, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 88: PHASE HF3NI7 % 2 3 7 !
@@ -529,35 +529,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HF7NI10, tdb:HfNi-08Zha.tdb:HF7NI10, tdb:HfNi-11Cac
 
 ### TDB models of HF7NI10 (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF7NI10, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF7NI10, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 66: PHASE HF7NI10 % 2 7 10 !
 67: CONST HF7NI10 : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HF7NI10, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HF7NI10, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 64: PHASE HF7NI10 % 2 7 10 !
 65: CONST HF7NI10 : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HF7NI10, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HF7NI10, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 65: PHASE HF7NI10 % 2 7 10 !
 66: CONST HF7NI10 : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HF7NI10, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HF7NI10, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 83: PHASE HF7NI10 % 2 7 10 !
 84: CONST HF7NI10 : HF : NI : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HF7NI10, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HF7NI10, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 60: PHASE HF7NI10 % 2 7 10 !
@@ -597,28 +597,28 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HF8NI21, tdb:HfNi-08Zha.tdb:HF8NI21, tdb:HfNi-11Cac
 
 ### TDB models of HF8NI21 (4): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF8NI21, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF8NI21, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 76: PHASE HF8NI21 % 2 8 21 !
 77: CONST HF8NI21 : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HF8NI21, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HF8NI21, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 74: PHASE HF8NI21 % 2 8 21 !
 75: CONST HF8NI21 : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HF8NI21, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HF8NI21, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 75: PHASE HF8NI21 % 2 8 21 !
 76: CONST HF8NI21 : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HF8NI21, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HF8NI21, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 93: PHASE HF8NI21 % 2 8 21 !
@@ -656,28 +656,28 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HF9NI11, tdb:HfNi-08Zha.tdb:HF9NI11, tdb:HfNi-11Cac
 
 ### TDB models of HF9NI11 (4): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF9NI11, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HF9NI11, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 61: PHASE HF9NI11 % 2 9 11 !
 62: CONST HF9NI11 : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HF9NI11, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HF9NI11, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 59: PHASE HF9NI11 % 2 9 11 !
 60: CONST HF9NI11 : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HF9NI11, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HF9NI11, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 60: PHASE HF9NI11 % 2 9 11 !
 61: CONST HF9NI11 : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HF9NI11, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HF9NI11, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 78: PHASE HF9NI11 % 2 9 11 !
@@ -717,21 +717,21 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HFNI_HT, tdb:HfNi-08Zha.tdb:HFNI_HT, tdb:HfNi-11Cac
 
 ### TDB models of HFNI_HT (3): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI_HT, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI_HT, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 56: PHASE HFNI_HT % 2 1 1 !
 57: CONST HFNI_HT : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HFNI_HT, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HFNI_HT, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 54: PHASE HFNI_HT % 2 1 1 !
 55: CONST HFNI_HT : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HFNI_HT, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HFNI_HT, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 55: PHASE HFNI_HT % 2 1 1 !
@@ -763,35 +763,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HFNI_B33, tdb:HfNi-08Zha.tdb:HFNI_B33, tdb:HfNi-11C
 
 ### TDB models of HFNI_B33 (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI_B33, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI_B33, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 51: PHASE HFNI_B33 % 2 1 1 !
 52: CONST HFNI_B33 : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HFNI_B33, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HFNI_B33, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 49: PHASE HFNI_B33 % 2 1 1 !
 50: CONST HFNI_B33 : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HFNI_B33, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HFNI_B33, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 50: PHASE HFNI_B33 % 2 1 1 !
 51: CONST HFNI_B33 : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HFNI_B33, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HFNI_B33, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 73: PHASE HFNI_B33 % 2 1 1 !
 74: CONST HFNI_B33 : HF : NI : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HFNI_B33, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HFNI_B33, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 55: PHASE HFNI_B33 % 2 1 1 !
@@ -830,28 +830,28 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HFNI3_HT, tdb:HfNi-08Zha.tdb:HFNI3_HT, tdb:HfNi-11C
 
 ### TDB models of HFNI3_HT (4): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI3_HT, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI3_HT, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 86: PHASE HFNI3_HT % 2 1 3 !
 87: CONST HFNI3_HT : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HFNI3_HT, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HFNI3_HT, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 84: PHASE HFNI3_HT % 2 1 3 !
 85: CONST HFNI3_HT : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HFNI3_HT, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HFNI3_HT, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 85: PHASE HFNI3_HT % 2 1 3 !
 86: CONST HFNI3_HT : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HFNI3_HT, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HFNI3_HT, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 103: PHASE HFNI3_HT % 2 1 3 !
@@ -886,28 +886,28 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HFNI3_RT, tdb:HfNi-08Zha.tdb:HFNI3_RT, tdb:HfNi-11C
 
 ### TDB models of HFNI3_RT (4): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI3_RT, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI3_RT, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 81: PHASE HFNI3_RT % 2 1 3 !
 82: CONST HFNI3_RT : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HFNI3_RT, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HFNI3_RT, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 79: PHASE HFNI3_RT % 2 1 3 !
 80: CONST HFNI3_RT : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HFNI3_RT, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HFNI3_RT, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 80: PHASE HFNI3_RT % 2 1 3 !
 81: CONST HFNI3_RT : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HFNI3_RT, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HFNI3_RT, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 98: PHASE HFNI3_RT % 2 1 3 !
@@ -941,35 +941,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:HFNI5_C15B, tdb:HfNi-08Zha.tdb:HFNI5_C15B, tdb:HfNi
 
 ### TDB models of HFNI5_C15B (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI5_C15B, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): HFNI5_C15B, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 96: PHASE HFNI5_C15B % 2 1 5 !
 97: CONST HFNI5_C15B : HF : NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): HFNI5_C15B, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): HFNI5_C15B, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 94: PHASE HFNI5_C15B % 2 1 5 !
 95: CONST HFNI5_C15B : HF : NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): HFNI5_C15B, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): HFNI5_C15B, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 95: PHASE HFNI5_C15B % 2 1 5 !
 96: CONST HFNI5_C15B : HF : NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): HFNI5_C15B, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): HFNI5_C15B, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 113: PHASE HFNI5_C15B % 2 1 5 !
 114: CONST HFNI5_C15B : HF : NI : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): HFNI5_C15B, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): HFNI5_C15B, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 75: PHASE HFNI5_C15B % 2 1 5 !
@@ -1006,35 +1006,35 @@ _tdb: _tdb:HfNi-01Wan-LB.tdb:LIQUID, tdb:HfNi-08Zha.tdb:LIQUID, tdb:HfNi-11Cac.t
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[HfNi-01Wan-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-01Wan-LB.tdb): LIQUID, type code %, sha256 `1e74d0865d1d85b9…`
+[HfNi-01Wan-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-01Wan-LB.tdb): LIQUID, type code %, sha256 `1e74d0865d1d85b9…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : HF NI : !
 ~~~~
 
-[HfNi-08Zha.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-08Zha.tdb): LIQUID, type code %, sha256 `d63ce8bd980b5800…`
+[HfNi-08Zha.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-08Zha.tdb): LIQUID, type code %, sha256 `d63ce8bd980b5800…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : HF NI : !
 ~~~~
 
-[HfNi-11Cac.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-11Cac.tdb): LIQUID, type code %, sha256 `e6cae16c4cced3c0…`
+[HfNi-11Cac.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-11Cac.tdb): LIQUID, type code %, sha256 `e6cae16c4cced3c0…`
 
 ~~~~text
 25: PHASE LIQUID:L % 1 1 !
 26: CONST LIQUID:L : HF NI : !
 ~~~~
 
-[HfNi-18Ros.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-18Ros.tdb): LIQUID, type code %, sha256 `24edb198273bee61…`
+[HfNi-18Ros.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-18Ros.tdb): LIQUID, type code %, sha256 `24edb198273bee61…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : HF NI : !
 ~~~~
 
-[HfNi-75Kau.tdb](https://orchid-project.org/data/databases/sgte-binary/HfNi-75Kau.tdb): LIQUID, type code %, sha256 `899efd418770558a…`
+[HfNi-75Kau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/HfNi-75Kau.tdb): LIQUID, type code %, sha256 `899efd418770558a…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
@@ -1058,8 +1058,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -1069,22 +1069,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

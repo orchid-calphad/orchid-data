@@ -69,28 +69,28 @@ Table: Enthalpies of formation, Na–Sb system (22)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Na3Sb |  | -1.786 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 20; `ORC-KKWPGCYOW6` |  |
-| Na3Sb |  | -1.784 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 19; `ORC-5YMH6CE4GG` |  |
-| Na3Sb(s) |  | -234 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.1c077d` |  |
-| Na3Sb(s) |  | -227 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.56e9c9` |  |
-| Na3Sb(s) |  | -226 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.50cfbf` |  |
-| Na3Sb(s) |  | -213 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Morozova 1959_ | Table 2, p. 4, row 4; `ORC-C4RJJYSSQ6.56bfa4` |  |
-| Na3Sb(s) |  | -197 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 5; `ORC-TJNKYZVPIG.c35d52` |  |
-| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -58.5 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.11e76e` |  |
-| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -56.75 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.c25a69` |  |
-| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -56.5 kJ/mol-atom |  | model | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.a7c5ca` |  |
-| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -53.25 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Morozova 1959_ | Table 2, p. 4, row 4; `ORC-C4RJJYSSQ6.9dc606` |  |
-| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -49.25 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 5; `ORC-TJNKYZVPIG.cde1fb` |  |
-| NaSb |  | -0.679 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 21; `ORC-Q554IN4K7G` |  |
-| NaSb |  | -0.663 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 22; `ORC-JLANE57MRZ` |  |
-| NaSb(s) |  | -75 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.167c5a` |  |
-| NaSb(s) |  | -72 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.268fff` |  |
-| NaSb(s) |  | -70 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.8b0e5f` |  |
-| NaSb(s) |  | -66 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 9; `ORC-2PS7PBSDCO.2aa15a` |  |
-| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -37.5 kJ/mol-atom |  | model | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.6827e9` |  |
-| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -36 kJ/mol-atom | 298.15 | experimental | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.8a3797` |  |
-| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -35 kJ/mol-atom | 298.15 | experimental | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.969e7f` |  |
-| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -33 kJ/mol-atom | 298.15 | experimental | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 9; `ORC-2PS7PBSDCO.3dc764` |  |
+| Na3Sb |  | -1.786 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 20; `ORC-KKWPGCYOW6.f55395` |  |
+| Na3Sb |  | -1.784 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 19; `ORC-5YMH6CE4GG.240907` |  |
+| Na3Sb(s) |  | -234 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.b126d7` |  |
+| Na3Sb(s) |  | -227 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.d61e64` |  |
+| Na3Sb(s) |  | -226 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.fd29be` |  |
+| Na3Sb(s) |  | -213 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Morozova 1959_ | Table 2, p. 4, row 4; `ORC-C4RJJYSSQ6.039cba` |  |
+| Na3Sb(s) |  | -197 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 5; `ORC-TJNKYZVPIG.2501d7` |  |
+| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -58.5 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.f6745f` |  |
+| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -56.75 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.9712ee` |  |
+| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -56.5 kJ/mol-atom |  | model | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.240344` |  |
+| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -53.25 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Morozova 1959_ | Table 2, p. 4, row 4; `ORC-C4RJJYSSQ6.b180df` |  |
+| Na3Sb(s) | [Na3Sb](https://data.orchid-project.org/compounds/Na3Sb.html) | -49.25 kJ/mol-atom | 298.15 | experimental | -45.951 (mp-aaaaalua) | -50.428 (oqmd-5156) | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 5; `ORC-TJNKYZVPIG.cee74b` |  |
+| NaSb |  | -0.679 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 21; `ORC-Q554IN4K7G.a04514` |  |
+| NaSb |  | -0.663 eV | 0 | DFT |  |  | [2] Dreval 2017 | Table 3, p. 7, row 22; `ORC-JLANE57MRZ.730e28` |  |
+| NaSb(s) |  | -75 kJ/mol (basis unstated) |  | model |  |  | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.7c5c8e` |  |
+| NaSb(s) |  | -72 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.5a588d` |  |
+| NaSb(s) |  | -70 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.bc621f` |  |
+| NaSb(s) |  | -66 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 9; `ORC-2PS7PBSDCO.4478f6` |  |
+| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -37.5 kJ/mol-atom |  | model | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.e20570` |  |
+| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -36 kJ/mol-atom | 298.15 | experimental | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.720baf` |  |
+| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -35 kJ/mol-atom | 298.15 | experimental | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.938974` |  |
+| NaSb(s) | [NaSb](https://data.orchid-project.org/compounds/NaSb.html) | -33 kJ/mol-atom | 298.15 | experimental | -40.415 (mp-aaaaalto) | -37.498 (oqmd-5018) | [1] Liu 2013; _cites Kubaschewski 1938_ | Table 2, p. 4, row 9; `ORC-2PS7PBSDCO.832db0` |  |
 
 ## Other properties
 
@@ -120,18 +120,18 @@ Table: Formation, Na–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: Entropies of formation_ | -9.775 J/mol-atom/K |  | Na3Sb(s); _alloy: Sb 0.25_ | model | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.22e266` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -39.1 J/mol (basis unstated)/K |  | Na3Sb(s) | model | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.a291bc` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -2.315 J/mol-atom/K |  | NaSb(s); _alloy: Sb 0.5_ | model | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.0522e8` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -4.63 J/mol (basis unstated)/K |  | NaSb(s) | model | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.353392` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -92 J/mol (basis unstated)/K | 298.15 | Na3Sb(s) | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.1aa2e4` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -23 J/mol-atom/K | 298.15 | Na3Sb(s); _alloy: Sb 0.25_ | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.2b063d` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -60 J/mol (basis unstated)/K | 298.15 | Na3Sb(s) | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.265823` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -15 J/mol-atom/K | 298.15 | Na3Sb(s); _alloy: Sb 0.25_ | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.faa6bc` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -8.5 J/mol-atom/K | 298.15 | NaSb(s); _alloy: Sb 0.5_ | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.c78448` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -17 J/mol (basis unstated)/K | 298.15 | NaSb(s) | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.eb8198` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -7 J/mol (basis unstated)/K | 298.15 | NaSb(s) | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.5665f6` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -3.5 J/mol-atom/K | 298.15 | NaSb(s); _alloy: Sb 0.5_ | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.6745a7` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -39.1 J/mol (basis unstated)/K |  | Na3Sb(s) | model | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.335db9` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -9.775 J/mol-atom/K |  | Na3Sb(s); _alloy: Sb 0.25_ | model | [1] Liu 2013 | Table 2, p. 4, row 1; `ORC-XHQKMYGYLV.f5a499` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -2.315 J/mol-atom/K |  | NaSb(s); _alloy: Sb 0.5_ | model | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.0a681e` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -4.63 J/mol (basis unstated)/K |  | NaSb(s) | model | [1] Liu 2013 | Table 2, p. 4, row 6; `ORC-6YTEU4I4S2.c0ce0a` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -92 J/mol (basis unstated)/K | 298.15 | Na3Sb(s) | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.43d78a` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -23 J/mol-atom/K | 298.15 | Na3Sb(s); _alloy: Sb 0.25_ | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 2; `ORC-223PF5O6OY.ce8ae2` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -60 J/mol (basis unstated)/K | 298.15 | Na3Sb(s) | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.66f6fa` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -15 J/mol-atom/K | 298.15 | Na3Sb(s); _alloy: Sb 0.25_ | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 3; `ORC-FV5NVFPNHC.7d95c9` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -17 J/mol (basis unstated)/K | 298.15 | NaSb(s) | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.720ec5` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -8.5 J/mol-atom/K | 298.15 | NaSb(s); _alloy: Sb 0.5_ | experimental | [1] Liu 2013; _cites Voronin 1987_ | Table 2, p. 4, row 8; `ORC-KVO7ORMPOA.face2e` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -7 J/mol (basis unstated)/K | 298.15 | NaSb(s) | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.861d34` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -3.5 J/mol-atom/K | 298.15 | NaSb(s); _alloy: Sb 0.5_ | experimental | [1] Liu 2013; _cites Voronin 1967_ | Table 2, p. 4, row 7; `ORC-XJW3GTXV3N.fede3d` |  |
 
 ### Heat capacity / entropy / enthalpy (12)
 
@@ -139,18 +139,18 @@ Table: Heat capacity / entropy / enthalpy, Na–Sb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Heat capacity; _printed: Cp_ | 51.9 J/mol (basis unstated)/K | 298.15 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 1; `ORC-V2EG24K2US` |  |
-| Heat capacity; _printed: Cp_ | 103.69 J/mol (basis unstated)/K | 298.15 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 7; `ORC-X2QV4SSD7Z` |  |
-| Heat capacity; _printed: Cp_ | 51.94 J/mol (basis unstated)/K | 300 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 2; `ORC-TEYZHOEHZS` |  |
-| Heat capacity; _printed: Cp_ | 53.94 J/mol (basis unstated)/K | 400 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 3; `ORC-2O7EBJHZR2` |  |
-| Heat capacity; _printed: Cp_ | 105.84 J/mol (basis unstated)/K | 400 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 8; `ORC-3MQ25YINHE` |  |
-| Heat capacity; _printed: Cp_ | 55.94 J/mol (basis unstated)/K | 500 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 4; `ORC-HN2ULAU3L6` |  |
-| Heat capacity; _printed: Cp_ | 57.94 J/mol (basis unstated)/K | 600 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 5; `ORC-NLMKBYLKNX` |  |
-| Heat capacity; _printed: Cp_ | 110.06 J/mol (basis unstated)/K | 600 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 9; `ORC-IWR5KQV4EN` |  |
-| Heat capacity; _printed: Cp_ | 59.94 J/mol (basis unstated)/K | 700 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 6; `ORC-63MQWCJFF7` |  |
-| Heat capacity; _printed: Cp_ | 114.27 J/mol (basis unstated)/K | 800 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 10; `ORC-ZDAWWLKKF7` |  |
-| Heat capacity; _printed: Cp_ | 118.49 J/mol (basis unstated)/K | 1000 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 11; `ORC-FGINXHYIUN` |  |
-| Heat capacity; _printed: Cp_ | 120.6 J/mol (basis unstated)/K | 1100 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 12; `ORC-LT7BRAC237` |  |
+| Heat capacity; _printed: Cp_ | 51.9 J/mol (basis unstated)/K | 298.15 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 1; `ORC-V2EG24K2US.315a95` |  |
+| Heat capacity; _printed: Cp_ | 103.69 J/mol (basis unstated)/K | 298.15 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 7; `ORC-X2QV4SSD7Z.e422a0` |  |
+| Heat capacity; _printed: Cp_ | 51.94 J/mol (basis unstated)/K | 300 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 2; `ORC-TEYZHOEHZS.64f6be` |  |
+| Heat capacity; _printed: Cp_ | 53.94 J/mol (basis unstated)/K | 400 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 3; `ORC-2O7EBJHZR2.88675c` |  |
+| Heat capacity; _printed: Cp_ | 105.84 J/mol (basis unstated)/K | 400 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 8; `ORC-3MQ25YINHE.bf9452` |  |
+| Heat capacity; _printed: Cp_ | 55.94 J/mol (basis unstated)/K | 500 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 4; `ORC-HN2ULAU3L6.55dba1` |  |
+| Heat capacity; _printed: Cp_ | 57.94 J/mol (basis unstated)/K | 600 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 5; `ORC-NLMKBYLKNX.037ef4` |  |
+| Heat capacity; _printed: Cp_ | 110.06 J/mol (basis unstated)/K | 600 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 9; `ORC-IWR5KQV4EN.1a3f9c` |  |
+| Heat capacity; _printed: Cp_ | 59.94 J/mol (basis unstated)/K | 700 | Na3Sb; _alloy: Sb 0.25_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 6; `ORC-63MQWCJFF7.1b4ce8` |  |
+| Heat capacity; _printed: Cp_ | 114.27 J/mol (basis unstated)/K | 800 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 10; `ORC-ZDAWWLKKF7.deb713` |  |
+| Heat capacity; _printed: Cp_ | 118.49 J/mol (basis unstated)/K | 1000 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 11; `ORC-FGINXHYIUN.62385d` |  |
+| Heat capacity; _printed: Cp_ | 120.6 J/mol (basis unstated)/K | 1100 | NaSb; _alloy: Sb 0.5_ | model | [2] Dreval 2017; _cites Thermo-calc 2015_ | Table 7, p. 11, row 12; `ORC-LT7BRAC237.d9c59c` |  |
 
 ## Sources
 
@@ -161,10 +161,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -174,42 +174,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

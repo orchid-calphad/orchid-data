@@ -1,10 +1,10 @@
 # La–Mg system
 
-> La–Mg system: 149 accepted literature values (invariant reaction 87, phase equilibrium 18, phase transition 16, formation 15) and 6 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> La–Mg system: 147 accepted literature values (invariant reaction 85, phase equilibrium 18, phase transition 16, formation 15) and 6 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/LA-MG.html · Markdown: https://data.orchid-project.org/systems/LA-MG.md
 
-149 accepted literature values from 6 paper(s) (experimental 89, model 38, unspecified 22); 6 calculated phase diagram(s). 19 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+147 accepted literature values from 6 paper(s) (experimental 87, model 38, unspecified 22); 6 calculated phase diagram(s). 21 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/LA-MG.json) · [CSV](https://data.orchid-project.org/systems/LA-MG.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#LA-MG) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#LA-MG/LaMg-04Guo-LB.json) · [phases (17)](https://data.orchid-project.org/phases/pages/LA-MG.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/LA-MG.html) · [Markdown](https://data.orchid-project.org/systems/LA-MG.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 89 |
+| experimental | 87 |
 | model | 38 |
 | unspecified | 22 |
 
@@ -20,7 +20,7 @@ Table: Accepted values by property group
 
 | Property group | Values |
 |---|---:|
-| invariant reaction | 87 |
+| invariant reaction | 85 |
 | phase transition | 16 |
 | phase equilibrium | 18 |
 | formation | 15 |
@@ -165,7 +165,7 @@ Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls
 
 ## Invariant reactions (literature)
 
-Table: Invariant reactions reported in the literature for the La–Mg system (87)
+Table: Invariant reactions reported in the literature for the La–Mg system (85)
 
 | T (K) | Reaction / phases | Compositions (mole fraction) | Class | Source | Location | Quote |
 |---:|---|---|---|---|---|---|
@@ -236,9 +236,7 @@ Table: Invariant reactions reported in the literature for the La–Mg system (87
 | 883.15 | eutectic: Liq -> (Mg)+LaMg12 | Liq: Mg 0.977; LaMg12: La 0.076923, Mg 0.923077 | experimental | [3] Zhang 2016; _cites Weibke 1940_ | Table 8, p. 9, row 1; `ORC-M4HYXOCOTV` |  |
 | 883.15 | eutectic: Liq -> (Mg)+LaMg12 | Liq: Mg 0.972; LaMg12: La 0.076923, Mg 0.923077 | experimental | [3] Zhang 2016 | Table 8, p. 9, row 4; `ORC-Y66LS3ULHB` |  |
 | 880.15 | eutectic: Liq -> (Mg)+LaMg12 | Liq: Mg 0.968; LaMg12: La 0.076923, Mg 0.923077 | unspecified | [3] Zhang 2016 | Table 8, p. 9, row 5; `ORC-QP4W54ANFY` |  |
-| 873.15 | eutectoid: La5Mg41 -> LaMg3+La2Mg17 | La5Mg41: La 0.108696, Mg 0.891304; LaMg3: La 0.25, Mg 0.75; La2Mg17: La 0.105263, Mg 0.894737 | experimental | [3] Zhang 2016; _cites Giovannini 1995_ [doi](https://doi.org/10.1007/bf02669789) | Table 8, p. 9, row 17; `ORC-V2WS5C7UE2` |  |
 | 866 | La5Mg41 = La2Mg17 + LaMg3 | La5Mg41: Mg 0.891; La2Mg17: Mg 0.895; LaMg3: Mg 0.774 | model | [1] Berche 2011 | Table 1, p. 3, row 16; `ORC-TMLXRDIYVL` |  |
-| 850.15 | eutectoid: La5Mg41 -> LaMg3+La2Mg17 | La5Mg41: La 0.108696, Mg 0.891304; LaMg3: La 0.25, Mg 0.75; La2Mg17: La 0.105263, Mg 0.894737 | experimental | [3] Zhang 2016; _cites Berche 2012_ | Table 8, p. 9, row 18; `ORC-T7WV3XMQRJ` |  |
 | 850 | La5Mg41 = La2Mg17 + LaMg3 | La5Mg41: Mg 0.891; La2Mg17: Mg 0.895; LaMg3: Mg 0.75 | model | [1] Berche 2011; _cites Berche 2011_ | Table 1, p. 3, row 15; `ORC-OSENXEYMRX` |  |
 | 821 | bcc-La = fcc-La + LaMg | bcc-La: Mg 0.183; fcc-La: Mg 0.079; LaMg: Mg 0.5 | model | [1] Berche 2011 | Table 1, p. 3, row 4; `ORC-625F36HE6G` |  |
 | 819.15 | eutectoid: (γLa) -> (βLa)+LaMg | (γLa): Mg 0.159; LaMg: La 0.5, Mg 0.5 | unspecified | [3] Zhang 2016 | Table 8, p. 9, row 40; `ORC-DUIYKP5ZKH` |  |
@@ -247,15 +245,15 @@ Table: Invariant reactions reported in the literature for the La–Mg system (87
 | 819 | bcc(La) -> LaMg + fcc(La) | bcc(La): Mg 0.1761; LaMg: La 0.5, Mg 0.5; fcc(La): Mg 0.0909 | model | [2] Guo 2004 | Table 2, p. 4, row 3; `ORC-OKVUBTZVVT` |  |
 | 819 | bcc-La = fcc-La + LaMg | bcc-La: Mg 0.184; fcc-La: Mg 0.08; LaMg: Mg 0.5 | model | [1] Berche 2011; _cites Berche 2011_ | Table 1, p. 3, row 3; `ORC-XNQULJ6X7N` |  |
 | 803.15 | eutectoid: (γLa) -> (βLa)+LaMg | (γLa): Mg 0.25; LaMg: La 0.5, Mg 0.5 | experimental | [3] Zhang 2016; _cites Vogel 1947_ | Table 8, p. 9, row 38; `ORC-IIGHUJC4HT` |  |
-| 773.15 | eutectoid: La5Mg41 -> LaMg3+La2Mg17 | La5Mg41: La 0.108696, Mg 0.891304; LaMg3: La 0.25, Mg 0.75; La2Mg17: La 0.105263, Mg 0.894737 | experimental | [3] Zhang 2016 | Table 8, p. 9, row 19; `ORC-FUHW73DAHN` |  |
 | 752.15 | eutectoid: La5Mg41 -> LaMg3+La2Mg17 | La5Mg41: La 0.108696, Mg 0.891304; LaMg3: La 0.25, Mg 0.75; La2Mg17: La 0.105263, Mg 0.894737 | unspecified | [3] Zhang 2016 | Table 8, p. 9, row 20; `ORC-JNV4FOA2I4` |  |
 | 661.15 | eutectoid: LaMg2 -> LaMg3+LaMg | LaMg2: La 0.333333, Mg 0.666667; LaMg3: La 0.25, Mg 0.75; LaMg: La 0.5, Mg 0.5 | unspecified | [3] Zhang 2016 | Table 8, p. 9, row 29; `ORC-VPU6EVZR35` |  |
-| 633.15 | eutectoid: LaMg2 -> LaMg3+LaMg | LaMg2: La 0.333333, Mg 0.666667; LaMg3: La 0.25, Mg 0.75; LaMg: La 0.5, Mg 0.5 | experimental | [3] Zhang 2016 | Table 8, p. 9, row 28; `ORC-77YIGMQWPM` |  |
 | 603.15 | peritectoid: (βLa)+LaMg -> (αLa) | LaMg: La 0.5, Mg 0.5 | experimental | [3] Zhang 2016; _cites Herchenroeder 1989_ [doi](https://doi.org/10.1007/bf02663191) | Table 8, p. 9, row 41; `ORC-52TU2HGHHX` |  |
 | 603.15 | peritectoid: (βLa)+LaMg -> (αLa) | LaMg: La 0.5, Mg 0.5 | unspecified | [3] Zhang 2016 | Table 8, p. 9, row 42; `ORC-GBPCOAF7S4` |  |
 | 583 | fcc(La) + LaMg -> dhcp(La) | fcc(La): Mg 0.0055; LaMg: La 0.5, Mg 0.5 | model | [2] Guo 2004 | Table 2, p. 4, row 5; `ORC-7O6RHGBMNM` |  |
 | 583 | fcc(La) + LaMg -> dhcp(La) | fcc(La): Mg 0.005; LaMg: La 0.5, Mg 0.5 | unspecified | [2] Guo 2004; _cites Nayeb-Hashemi 1988_ [doi](https://doi.org/10.1007/bf02890558) | Table 2, p. 4, row 6; `ORC-MMY74ZIV6D` |  |
 | 555 | fcc-La = dhcp-La + LaMg | fcc-La: Mg 0.01; LaMg: Mg 0.5 | model | [1] Berche 2011 | Table 1, p. 3, row 1; `ORC-5MVCVBCPB4` |  |
+|  | eutectoid: La5Mg41 -> LaMg3+La2Mg17 | La5Mg41: La 0.108696, Mg 0.891304; LaMg3: La 0.25, Mg 0.75; La2Mg17: La 0.105263, Mg 0.894737 | experimental | [3] Zhang 2016; _cites Berche 2012_ | Table 8, p. 9, row 18; `ORC-T7WV3XMQRJ.ce1e6b` |  |
+|  | eutectoid: La5Mg41 -> LaMg3+La2Mg17 | La5Mg41: La 0.108696, Mg 0.891304; LaMg3: La 0.25, Mg 0.75; La2Mg17: La 0.105263, Mg 0.894737 | experimental | [3] Zhang 2016; _cites Giovannini 1995_ [doi](https://doi.org/10.1007/bf02669789) | Table 8, p. 9, row 17; `ORC-V2WS5C7UE2.113125` |  |
 
 ## Formation enthalpies
 
@@ -265,21 +263,21 @@ Table: Enthalpies of formation, La–Mg system (15)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| LaMg | [LaMg](https://data.orchid-project.org/compounds/LaMg.html) | -3.7 kJ/mol-atom | 298.15 | experimental | -10.633 (mp-aaaaabqm) | -11.149 (oqmd-2035454) | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 2; `ORC-EQTOORKIKL.9c4590` |  |
-| LaMg3 | [LaMg3](https://data.orchid-project.org/compounds/LaMg3.html) | -13.5 kJ/mol-atom | 298.15 | experimental | -12.786 (mp-aaaaadks) | -13.107 (oqmd-17560) | [4] Hampl 2013; _cites ref. 1932Can_ | Table 6, p. 10, row 1; `ORC-JPTETL7ATM.a9a36a` |  |
-| R2Mg17 |  | -18 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.b14558` |  |
-| R2Mg17 |  | -7.8 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.505be4` |  |
-| RMg |  | -13 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.89596c` |  |
-| RMg |  | -12.1 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.92a0d5` |  |
-| RMg |  | -11.9 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1932Can_ | Table 6, p. 10, row 1; `ORC-JPTETL7ATM.25a83f` |  |
-| RMg |  | -3.7 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 2; `ORC-EQTOORKIKL.6dff71` |  |
-| RMg12 |  | -14 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.466617` |  |
-| RMg12 |  | -4.9 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.07053c` |  |
-| RMg2 |  | -15.8 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.61e7a0` |  |
-| RMg2 |  | -11.2 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.984085` |  |
-| RMg3 |  | -18.8 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.bf641b` |  |
-| RMg3 |  | -15.7 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.82c315` |  |
-| RMg3 |  | -13.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1932Can_ | Table 6, p. 10, row 1; `ORC-JPTETL7ATM.cc2b17` |  |
+| LaMg | [LaMg](https://data.orchid-project.org/compounds/LaMg.html) | -3.7 kJ/mol-atom | 298.15 | experimental | -10.633 (mp-aaaaabqm) | -11.149 (oqmd-2035454) | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 2; `ORC-EQTOORKIKL.be7d89` |  |
+| LaMg3 | [LaMg3](https://data.orchid-project.org/compounds/LaMg3.html) | -13.5 kJ/mol-atom | 298.15 | experimental | -12.786 (mp-aaaaadks) | -13.107 (oqmd-17560) | [4] Hampl 2013; _cites ref. 1932Can_ | Table 6, p. 10, row 1; `ORC-JPTETL7ATM.796485` |  |
+| R2Mg17 |  | -18 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.2bedc0` |  |
+| R2Mg17 |  | -7.8 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.93a86d` |  |
+| RMg |  | -13 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.7df60d` |  |
+| RMg |  | -12.1 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.9509ef` |  |
+| RMg |  | -11.9 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1932Can_ | Table 6, p. 10, row 1; `ORC-JPTETL7ATM.3b5b23` |  |
+| RMg |  | -3.7 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 2; `ORC-EQTOORKIKL.49d1a4` |  |
+| RMg12 |  | -14 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.69a4eb` |  |
+| RMg12 |  | -4.9 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.8fbd44` |  |
+| RMg2 |  | -15.8 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.5ad7ad` |  |
+| RMg2 |  | -11.2 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.50e958` |  |
+| RMg3 |  | -18.8 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 3; `ORC-JP4NH6QQI4.679a5d` |  |
+| RMg3 |  | -15.7 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 2010Ber_ | Table 6, p. 10, row 4; `ORC-7BQWZDNA26.191f60` |  |
+| RMg3 |  | -13.5 kJ/mol-atom | 298.15 | experimental |  |  | [4] Hampl 2013; _cites ref. 1932Can_ | Table 6, p. 10, row 1; `ORC-JPTETL7ATM.e5ff7e` |  |
 
 ## Other properties
 
@@ -364,10 +362,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -377,42 +375,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -14,14 +14,14 @@ Table: Enthalpy of formation of Nd3Ru reported in the literature (8)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -25.095 kJ/mol-atom | Nd3Ru |  | model | Miedema's model | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Debski 2014_ [doi](https://doi.org/10.2478/amm-2014-0228) | Table 2, p. 7, row 5; `ORC-DJAED4AUNY.07df5d` |  |
-| -21.846 kJ/mol-atom | Nd3Ru |  | model | Modified Miedema's model | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 2, p. 7, row 9; `ORC-CADCX3EABU.48d977` |  |
-| -16.974 kJ/mol-atom | Nd3Ru |  | model | OptimizationCM | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 4; `ORC-IGWVCPNB7T.10731e` |  |
-| -15.183 kJ/mol-atom | Nd3Ru |  | model | OptimizationEM | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 3; `ORC-LHSZRAXCWX.371224` |  |
-| -15.08 kJ/mol-atom | Nd3Ru |  | model | OptimizationQM | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 2; `ORC-WX5DFUPIPY.99c478` |  |
-| -21.451 kJ/mol-atom | Nd3Ru | 0 | DFT | Ab-initio | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 6; `ORC-6KFE7FLSRE.26bf19` |  |
-| -18.79 kJ/mol-atom | Nd3Ru | 0 | DFT | Ab-initio | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 7, row 7; `ORC-2KBA7NMGGX.1f473d` |  |
-| -18.117 kJ/mol-atom | Nd3Ru | 0 | DFT | Ab-initio | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 7, row 8; `ORC-N2B42IOD2X.1ce4aa` |  |
+| -25.095 kJ/mol-atom | Nd3Ru |  | model | Miedema's model | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Debski 2014_ [doi](https://doi.org/10.2478/amm-2014-0228) | Table 2, p. 7, row 5; `ORC-DJAED4AUNY.aa2097` |  |
+| -21.846 kJ/mol-atom | Nd3Ru |  | model | Modified Miedema's model | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Zhang 2007_ [doi](https://doi.org/10.1016/j.cplett.2007.06.031) | Table 2, p. 7, row 9; `ORC-CADCX3EABU.38ac86` |  |
+| -16.974 kJ/mol-atom | Nd3Ru |  | model | OptimizationCM | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 4; `ORC-IGWVCPNB7T.aa6ef3` |  |
+| -15.183 kJ/mol-atom | Nd3Ru |  | model | OptimizationEM | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 3; `ORC-LHSZRAXCWX.ba1f2c` |  |
+| -15.08 kJ/mol-atom | Nd3Ru |  | model | OptimizationQM | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 2; `ORC-WX5DFUPIPY.4b1463` |  |
+| -21.451 kJ/mol-atom | Nd3Ru | 0 | DFT | Ab-initio | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023 | Table 2, p. 7, row 6; `ORC-6KFE7FLSRE.0247b1` |  |
+| -18.79 kJ/mol-atom | Nd3Ru | 0 | DFT | Ab-initio | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 2, p. 7, row 7; `ORC-2KBA7NMGGX.a1522d` |  |
+| -18.117 kJ/mol-atom | Nd3Ru | 0 | DFT | Ab-initio | [Nd–Ru](https://data.orchid-project.org/systems/ND-RU.html) | [1] Kardellass 2023; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 2, p. 7, row 8; `ORC-N2B42IOD2X.d26bd1` |  |
 
 ### Uncertainty budget
 
@@ -59,9 +59,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -71,33 +71,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

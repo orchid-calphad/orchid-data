@@ -111,26 +111,26 @@ Table: Enthalpies of formation, B–Ce system (21)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B4Ce |  | -65.034 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017 | Table 6, p. 8, row 8; `ORC-XBERMTGZVT` |  |
-| B4Ce |  | -62.7 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017; _cites Persson 2016_ | Table 6, p. 8, row 6; `ORC-MQ3N5VT3XO` |  |
+| B4Ce |  | -65.034 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017 | Table 6, p. 8, row 8; `ORC-XBERMTGZVT.7466f3` |  |
+| B4Ce |  | -62.7 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017; _cites Persson 2016_ | Table 6, p. 8, row 6; `ORC-MQ3N5VT3XO.cc5045` |  |
 | B4Ce | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -53.5 kJ/mol-atom ± 1.5 | 298.15 | experimental | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [1] Premović 2017; _cites Samsonov 1956_ | Table 6, p. 8, row 2; `ORC-QCFZKOEYX3` |  |
-| B4Ce | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -51.339 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [1] Premović 2017 | Table 6, p. 8, row 4; `ORC-LUWIRZXFIS` |  |
-| B6Ce |  | -53.76 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017 | Table 6, p. 8, row 7; `ORC-JGIDKJM3EQ` |  |
-| B6Ce |  | -51.8 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017; _cites Persson 2016_ | Table 6, p. 8, row 5; `ORC-XJS2HXN6B6` |  |
+| B4Ce | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -51.339 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [1] Premović 2017 | Table 6, p. 8, row 4; `ORC-LUWIRZXFIS.bdab06` |  |
+| B6Ce |  | -53.76 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017 | Table 6, p. 8, row 7; `ORC-JGIDKJM3EQ.56cabb` |  |
+| B6Ce |  | -51.8 kJ/mol-atom |  | DFT |  |  | [1] Premović 2017; _cites Persson 2016_ | Table 6, p. 8, row 5; `ORC-XJS2HXN6B6.5cf7b9` |  |
 | B6Ce | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -48.4 kJ/mol-atom ± 9.6 | 298.15 | experimental | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [1] Premović 2017; _cites Samsonov 1956_ | Table 6, p. 8, row 1; `ORC-F6ZPQE7FEV` |  |
-| B6Ce | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -46.457 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [1] Premović 2017 | Table 6, p. 8, row 3; `ORC-VWSFL45LHF` |  |
-| CeB4 |  | -60.385 kJ/mol-atom |  | DFT |  |  | [3] Li 2020; _cites ref. 31_ | Table 2, p. 25, row 4; `ORC-GFLVH44A2I` |  |
-| CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -56.288 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020 | Table 2, p. 25, row 6; `ORC-V4BX7JUTBC` |  |
-| CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -53.62 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020; _cites ref. 21_ | Table 2, p. 25, row 1; `ORC-34KIRCKO2K` |  |
+| B6Ce | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -46.457 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [1] Premović 2017 | Table 6, p. 8, row 3; `ORC-VWSFL45LHF.96f2c8` |  |
+| CeB4 |  | -60.385 kJ/mol-atom |  | DFT |  |  | [3] Li 2020; _cites ref. 31_ | Table 2, p. 25, row 4; `ORC-GFLVH44A2I.ee4d0f` |  |
+| CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -56.288 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020 | Table 2, p. 25, row 6; `ORC-V4BX7JUTBC.4104ef` |  |
+| CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -53.62 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020; _cites ref. 21_ | Table 2, p. 25, row 1; `ORC-34KIRCKO2K.91c8a4` |  |
 | CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -53.5 kJ/mol-atom ± 1.5 |  | experimental | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020; _cites ref. 30_ | Table 2, p. 25, row 3; `ORC-SQH32E73M5` |  |
-| CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -51.339 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020; _cites ref. 22_ | Table 2, p. 25, row 2; `ORC-3GHGTQWAYY` |  |
-| CeB4 |  | -49.904 kJ/mol-atom | 298.15 | DFT |  |  | [3] Li 2020; _cites ref. 32_ | Table 2, p. 25, row 5; `ORC-XGTVCVN6TQ` |  |
-| CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -50.541 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020; _cites ref. 21_ | Table 2, p. 25, row 7; `ORC-IUGO57O337` |  |
-| CeB6 |  | -49.712 kJ/mol-atom |  | DFT |  |  | [3] Li 2020; _cites ref. 31_ | Table 2, p. 25, row 11; `ORC-UI2EPQXZ4K` |  |
-| CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -48.531 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020 | Table 2, p. 25, row 13; `ORC-LKEGXLTLTZ` |  |
+| CeB4 | [CeB4](https://data.orchid-project.org/compounds/CeB4.html) | -51.339 kJ/mol-atom |  | model | -60.568 (mp-aaaaacxy) | -50.107 (oqmd-4683) | [3] Li 2020; _cites ref. 22_ | Table 2, p. 25, row 2; `ORC-3GHGTQWAYY.dec5b5` |  |
+| CeB4 |  | -49.904 kJ/mol-atom | 298.15 | DFT |  |  | [3] Li 2020; _cites ref. 32_ | Table 2, p. 25, row 5; `ORC-XGTVCVN6TQ.bd9886` |  |
+| CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -50.541 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020; _cites ref. 21_ | Table 2, p. 25, row 7; `ORC-IUGO57O337.b01b02` |  |
+| CeB6 |  | -49.712 kJ/mol-atom |  | DFT |  |  | [3] Li 2020; _cites ref. 31_ | Table 2, p. 25, row 11; `ORC-UI2EPQXZ4K.a585d8` |  |
+| CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -48.531 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020 | Table 2, p. 25, row 13; `ORC-LKEGXLTLTZ.c13bfb` |  |
 | CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -48.4 kJ/mol-atom ± 9.6 | 298.15 | experimental | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020; _cites ref. 28_ | Table 2, p. 25, row 9; `ORC-F32LQZQFFN` |  |
-| CeB6 |  | -47.019 kJ/mol-atom |  | DFT |  |  | [3] Li 2020; _cites ref. 32_ | Table 2, p. 25, row 12; `ORC-KRUBROJEN2` |  |
-| CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -46.457 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020; _cites ref. 22_ | Table 2, p. 25, row 8; `ORC-222WNLFB7X` |  |
+| CeB6 |  | -47.019 kJ/mol-atom |  | DFT |  |  | [3] Li 2020; _cites ref. 32_ | Table 2, p. 25, row 12; `ORC-KRUBROJEN2.a332ba` |  |
+| CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -46.457 kJ/mol-atom |  | model | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020; _cites ref. 22_ | Table 2, p. 25, row 8; `ORC-222WNLFB7X.342b8d` |  |
 | CeB6 | [CeB6](https://data.orchid-project.org/compounds/CeB6.html) | -30.6 kJ/mol-atom ± 27 | 298.15 | experimental | -49.747 (mp-aaaabfox) | -47.134 (oqmd-655892) | [3] Li 2020; _cites ref. 29_ | Table 2, p. 25, row 10; `ORC-GMCIHR72HZ` |  |
 
 ## Other properties
@@ -204,9 +204,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -216,32 +216,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

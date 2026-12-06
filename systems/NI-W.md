@@ -94,10 +94,10 @@ Table: Formation, Ni–W system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -3.6797 kJ/mol-atom | 1173 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XIVo, p. 14, row 2; `ORC-CKDMGEK2QI` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -4.8137 kJ/mol-atom | 1173 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986; _cites Meshkov_ | Table XIVo, p. 14, row 1; `ORC-UJ7YP2K2PV` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -2.6795 kJ/mol-atom | 1173 | NiW; _alloy: W 0.5_ | model | [1] Guillermet 1986 | Table XIVo, p. 14, row 4; `ORC-DNA7QU3XLX` |  |
-| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -2.9152 kJ/mol-atom | 1173 | NiW; _alloy: W 0.5_ | model | [1] Guillermet 1986; _cites Meshkov_ | Table XIVo, p. 14, row 3; `ORC-G5PE3QBYBP` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -3.6797 kJ/mol-atom | 1173 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XIVo, p. 14, row 2; `ORC-CKDMGEK2QI.7c8178` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -4.8137 kJ/mol-atom | 1173 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986; _cites Meshkov_ | Table XIVo, p. 14, row 1; `ORC-UJ7YP2K2PV.4abb20` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -2.6795 kJ/mol-atom | 1173 | NiW; _alloy: W 0.5_ | model | [1] Guillermet 1986 | Table XIVo, p. 14, row 4; `ORC-DNA7QU3XLX.0a2dd6` |  |
+| Gibbs energy of formation; _printed: Gibbs Energy of Formation_ | -2.9152 kJ/mol-atom | 1173 | NiW; _alloy: W 0.5_ | model | [1] Guillermet 1986; _cites Meshkov_ | Table XIVo, p. 14, row 3; `ORC-G5PE3QBYBP.9c5cb1` |  |
 
 ### Heat capacity / entropy / enthalpy (12)
 
@@ -105,18 +105,18 @@ Table: Heat capacity / entropy / enthalpy, Ni–W system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Heat capacity; _printed: Mean Heat Capacity_ | 25.466 J/mol (basis unstated)/K | 580.1 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 1; `ORC-LLZV4R5F57` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 26.075 J/mol (basis unstated)/K | 580.1 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 2; `ORC-XHGXBIHPXO` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 25.782 J/mol (basis unstated)/K | 686.1 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 3; `ORC-FUF5GJB7A4` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 26.534 J/mol (basis unstated)/K | 686.1 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 4; `ORC-OLVR4W5CNE` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 26.951 J/mol (basis unstated)/K | 783.1 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 6; `ORC-I6XFZPI5L5` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 26.657 J/mol (basis unstated)/K | 783.1 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 5; `ORC-NZQYBW2STG` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 26.902 J/mol (basis unstated)/K | 882.5 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 7; `ORC-CC2CMJKPTC` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 27.376 J/mol (basis unstated)/K | 882.5 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 8; `ORC-ZGKR42V33S` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 27.113 J/mol (basis unstated)/K | 974.2 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 9; `ORC-MLICCMMHTJ` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 27.766 J/mol (basis unstated)/K | 974.2 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 10; `ORC-QVEZZACEJX` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 28.19 J/mol (basis unstated)/K | 1074 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 12; `ORC-4QKTXS2MCG` |  |
-| Heat capacity; _printed: Mean Heat Capacity_ | 27.813 J/mol (basis unstated)/K | 1074 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 11; `ORC-MPTFZS4ZZ5` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 25.466 J/mol (basis unstated)/K | 580.1 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 1; `ORC-LLZV4R5F57.2482ed` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 26.075 J/mol (basis unstated)/K | 580.1 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 2; `ORC-XHGXBIHPXO.010bcc` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 25.782 J/mol (basis unstated)/K | 686.1 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 3; `ORC-FUF5GJB7A4.e0ab1f` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 26.534 J/mol (basis unstated)/K | 686.1 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 4; `ORC-OLVR4W5CNE.fd2a7a` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 26.951 J/mol (basis unstated)/K | 783.1 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 6; `ORC-I6XFZPI5L5.8f8a7c` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 26.657 J/mol (basis unstated)/K | 783.1 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 5; `ORC-NZQYBW2STG.d03390` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 26.902 J/mol (basis unstated)/K | 882.5 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 7; `ORC-CC2CMJKPTC.a35ab2` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 27.376 J/mol (basis unstated)/K | 882.5 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 8; `ORC-ZGKR42V33S.e93053` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 27.113 J/mol (basis unstated)/K | 974.2 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 9; `ORC-MLICCMMHTJ.8ee771` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 27.766 J/mol (basis unstated)/K | 974.2 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 10; `ORC-QVEZZACEJX.b8f9a4` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 28.19 J/mol (basis unstated)/K | 1074 | Ni4W; _alloy: W 0.2_ | model | [1] Guillermet 1986 | Table XlII, p. 14, row 12; `ORC-4QKTXS2MCG.b0cf25` |  |
+| Heat capacity; _printed: Mean Heat Capacity_ | 27.813 J/mol (basis unstated)/K | 1074 | Ni4W; _alloy: W 0.2_ | experimental | [1] Guillermet 1986; _cites Proshina 1962_ | Table XlII, p. 14, row 11; `ORC-MPTFZS4ZZ5.5e9f71` |  |
 
 ## Sources
 
@@ -126,10 +126,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -139,42 +139,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

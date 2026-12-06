@@ -46,28 +46,38 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
+| CoTi-00Cac.tdb | 1492.13 | LIQUID (x(Ti) 0.29845) + C15_LAVES (x(Ti) 0.32457) + B2_BCC (x(Ti) 0.41494) |
 | CoTi-00Cac.tdb | 1492.12 | LIQUID (x(Ti) 0.29841) + C15_LAVES (x(Ti) 0.32456) + B2_BCC (x(Ti) 0.41482) |
 | CoTi-00Cac.tdb | 1483.52 | LIQUID (x(Ti) 0.28129) + C36_LAVES (x(Ti) 0.31368) + C15_LAVES (x(Ti) 0.32127) |
-| CoTi-00Cac.tdb | 1470.95 | FCC_A1#2 (x(Ti) 0.1329) + FCC_A1 (x(Ti) 0.13702) + LIQUID (x(Ti) 0.21226) |
 | CoTi-00Cac.tdb | 1470.95 | L12_FCC (x(Ti) 0.1329) + FCC_A1 (x(Ti) 0.13702) + LIQUID (x(Ti) 0.21226) |
+| CoTi-00Cac.tdb | 1470.95 | FCC_A1#2 (x(Ti) 0.1329) + FCC_A1 (x(Ti) 0.13702) + LIQUID (x(Ti) 0.21226) |
 | CoTi-00Cac.tdb | 1455.8 | FCC_A1 (x(Ti) 0.14354) + L12_FCC (x(Ti) 0.20989) + LIQUID (x(Ti) 0.22014) |
+| CoTi-00Cac.tdb | 1455.4 | FCC_A1 (x(Ti) 0.14372) + L12_FCC (x(Ti) 0.21011) + LIQUID (x(Ti) 0.22035) |
 | CoTi-00Cac.tdb | 1453.62 | L12_FCC (x(Ti) 0.23115) + LIQUID (x(Ti) 0.23762) + C36_LAVES (x(Ti) 0.2935) |
-| CoTi-00Cac.tdb | 1413.66 | FCC_A1 (x(Ti) 0.13253) + FCC_A1#2 (x(Ti) 0.13737) + L12_FCC (x(Ti) 0.20556) |
-| CoTi-00Cac.tdb | 1413.66 | L12_FCC#2 (x(Ti) 0.13253) + FCC_A1 (x(Ti) 0.13737) + L12_FCC (x(Ti) 0.20556) |
+| CoTi-00Cac.tdb | 1453.29 | L12_FCC (x(Ti) 0.23086) + LIQUID (x(Ti) 0.23724) + C36_LAVES (x(Ti) 0.29327) |
+| CoTi-00Cac.tdb | 1413.66 | FCC_A1#2 (x(Ti) 0.13253) + FCC_A1 (x(Ti) 0.13737) + L12_FCC (x(Ti) 0.20556) |
+| CoTi-00Cac.tdb | 1412.01 | L12_FCC#2 (x(Ti) 0.13252) + FCC_A1 (x(Ti) 0.13738) + L12_FCC (x(Ti) 0.20565) |
+| CoTi-00Cac.tdb | 1412.01 | FCC_A1#2 (x(Ti) 0.13252) + FCC_A1 (x(Ti) 0.13738) + L12_FCC (x(Ti) 0.20565) |
+| CoTi-00Cac.tdb | 1324.61 | B2_BCC (x(Ti) 0.52437) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.73414) |
 | CoTi-00Cac.tdb | 1324.6 | B2_BCC (x(Ti) 0.52436) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.73414) |
 | CoTi-00Cac.tdb | 1285.84 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76791) + B2_BCC (x(Ti) 0.8803) |
+| CoTi-00Cac.tdb | 1285.84 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76794) + B2_BCC (x(Ti) 0.88035) |
 | CoTi-00Cac.tdb | 945.84 | COTI2 (x(Ti) 0.66667) + B2_BCC (x(Ti) 0.92923) + HCP_A3 (x(Ti) 0.98681) |
 | CoTi-00Cac.tdb | 694.99 | HCP_A3 (x(Ti) 0) + FCC_A1 (x(Ti) 0) + L12_FCC (x(Ti) 0) |
 | CoTi-00Cac.tdb | 593.41 | HCP_A3 (x(Ti) 3.000e-5) + FCC_A1 (x(Ti) 0.01015) + L12_FCC (x(Ti) 0.24721) |
-| CoTi-00Cac.tdb | 593.41 | HCP_A3 (x(Ti) 3.000e-5) + L12_FCC (x(Ti) 0.01015) + L12_FCC#2 (x(Ti) 0.24721) |
 | CoTi-00Cac.tdb | 589.33 | L12_FCC (x(Ti) 0.24995) + C36_LAVES (x(Ti) 0.31737) + C15_LAVES (x(Ti) 0.33327) |
-| CoTi-01Dav-LB.tdb | 1509.3 | LIQUID (x(Ti) 0.28448) + C15_LAVES (x(Ti) 0.32591) + B2_BCC (x(Ti) 0.42946) |
+| CoTi-00Cac.tdb | 584.3 | HCP_A3 (x(Ti) 3.000e-5) + FCC_A1 (x(Ti) 0.011) + L12_FCC (x(Ti) 0.24808) |
+| CoTi-00Cac.tdb | 584.3 | HCP_A3 (x(Ti) 3.000e-5) + L12_FCC#2 (x(Ti) 0.011) + L12_FCC (x(Ti) 0.24808) |
+| CoTi-00Cac.tdb | 466.18 | L12_FCC (x(Ti) 0.24998) + C36_LAVES (x(Ti) 0.31555) + C15_LAVES (x(Ti) 0.33332) |
+| CoTi-01Dav-LB.tdb | 1509.34 | LIQUID (x(Ti) 0.28454) + C15_LAVES (x(Ti) 0.32592) + B2_BCC (x(Ti) 0.42965) |
 | CoTi-01Dav-LB.tdb | 1509.3 | LIQUID (x(Ti) 0.28448) + C15_LAVES (x(Ti) 0.32591) + B2_BCC (x(Ti) 0.42946) |
 | CoTi-01Dav-LB.tdb | 1474.68 | LIQUID (x(Ti) 0.25209) + C36_LAVES (x(Ti) 0.30945) + C15_LAVES (x(Ti) 0.32007) |
 | CoTi-01Dav-LB.tdb | 1460.56 | LIQUID (x(Ti) 0.24032) + L12_FCC (x(Ti) 0.24222) + C36_LAVES (x(Ti) 0.30413) |
+| CoTi-01Dav-LB.tdb | 1458.71 | LIQUID (x(Ti) 0.23887) + L12_FCC (x(Ti) 0.24197) + C36_LAVES (x(Ti) 0.30341) |
 | CoTi-01Dav-LB.tdb | 1458.33 | FCC_A1 (x(Ti) 0.15242) + L12_FCC (x(Ti) 0.19384) + LIQUID (x(Ti) 0.20005) |
-| CoTi-01Dav-LB.tdb | 1458.33 | L12_FCC#2 (x(Ti) 0.15242) + L12_FCC (x(Ti) 0.19384) + LIQUID (x(Ti) 0.20005) |
-| CoTi-01Dav-LB.tdb | 1333.02 | B2_BCC (x(Ti) 0.52326) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76195) |
+| CoTi-01Dav-LB.tdb | 1454.52 | FCC_A1 (x(Ti) 0.15377) + L12_FCC (x(Ti) 0.2002) + LIQUID (x(Ti) 0.20162) |
+| CoTi-01Dav-LB.tdb | 1454.52 | L12_FCC (x(Ti) 0.15377) + L12_FCC#2 (x(Ti) 0.2002) + LIQUID (x(Ti) 0.20162) |
+| CoTi-01Dav-LB.tdb | 1333.04 | B2_BCC (x(Ti) 0.52328) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76194) |
 | CoTi-01Dav-LB.tdb | 1333.02 | B2_BCC (x(Ti) 0.52326) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76195) |
 | CoTi-01Dav-LB.tdb | 1292.6 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.78651) + B2_BCC (x(Ti) 0.85464) |
 | CoTi-01Dav-LB.tdb | 1292.6 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.78656) + B2_BCC (x(Ti) 0.8547) |
@@ -76,28 +86,40 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | CoTi-01Dav-LB.tdb | 694.99 | HCP_A3 (x(Ti) 0) + FCC_A1 (x(Ti) 0) + L12_FCC (x(Ti) 0) |
 | CoTi-01Dav-LB.tdb | 674.51 | L12_FCC (x(Ti) 0.24998) + C36_LAVES (x(Ti) 0.32228) + C15_LAVES (x(Ti) 0.33306) |
 | CoTi-01Dav-LB.tdb | 668.99 | L12_FCC (x(Ti) 0.24998) + C15_LAVES (x(Ti) 0.33309) + B2_BCC (x(Ti) 0.49299) |
-| CoTi-01Dav-LB.tdb | 668.99 | L12_FCC (x(Ti) 0.24998) + C15_LAVES (x(Ti) 0.33309) + B2_BCC (x(Ti) 0.49299) |
 | CoTi-01Dav-LB.tdb | 652.65 | HCP_A3 (x(Ti) 1.900e-4) + FCC_A1 (x(Ti) 0.00471) + L12_FCC (x(Ti) 0.24951) |
-| CoTi-01Dav-LB.tdb | 652.65 | HCP_A3 (x(Ti) 1.900e-4) + L12_FCC (x(Ti) 0.00471) + L12_FCC#2 (x(Ti) 0.24951) |
-| CoTi-18Zho.tdb | 1507.01 | LIQUID (x(Ti) 0.28352) + C15_LAVES (x(Ti) 0.32578) + B2_BCC (x(Ti) 0.42852) |
+| CoTi-01Dav-LB.tdb | 640.45 | HCP_A3 (x(Ti) 2.500e-4) + FCC_A1 (x(Ti) 0.00607) + L12_FCC (x(Ti) 0.24994) |
+| CoTi-01Dav-LB.tdb | 640.45 | HCP_A3 (x(Ti) 2.500e-4) + L12_FCC#2 (x(Ti) 0.00607) + L12_FCC (x(Ti) 0.24994) |
+| CoTi-18Zho.tdb | 1507.05 | LIQUID (x(Ti) 0.28357) + C15_LAVES (x(Ti) 0.32578) + B2_BCC (x(Ti) 0.42871) |
 | CoTi-18Zho.tdb | 1507.01 | LIQUID (x(Ti) 0.28352) + C15_LAVES (x(Ti) 0.32578) + B2_BCC (x(Ti) 0.42852) |
 | CoTi-18Zho.tdb | 1474.7 | LIQUID (x(Ti) 0.2521) + C36_LAVES (x(Ti) 0.30945) + C15_LAVES (x(Ti) 0.32007) |
 | CoTi-18Zho.tdb | 1460.43 | LIQUID (x(Ti) 0.23959) + L12_FCC (x(Ti) 0.24164) + C36_LAVES (x(Ti) 0.30368) |
+| CoTi-18Zho.tdb | 1458.65 | LIQUID (x(Ti) 0.23812) + L12_FCC (x(Ti) 0.2414) + C36_LAVES (x(Ti) 0.30293) |
+| CoTi-18Zho.tdb | 1458.34 | L12_FCC#2 (x(Ti) 0.15242) + L12_FCC (x(Ti) 0.19384) + LIQUID (x(Ti) 0.20004) |
 | CoTi-18Zho.tdb | 1458.34 | FCC_A1 (x(Ti) 0.15242) + L12_FCC (x(Ti) 0.19384) + LIQUID (x(Ti) 0.20004) |
-| CoTi-18Zho.tdb | 1334.09 | B2_BCC (x(Ti) 0.52254) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76121) |
+| CoTi-18Zho.tdb | 1454.68 | FCC_A1 (x(Ti) 0.15372) + L12_FCC (x(Ti) 0.20017) + LIQUID (x(Ti) 0.20156) |
+| CoTi-18Zho.tdb | 1454.68 | L12_FCC (x(Ti) 0.15372) + L12_FCC#2 (x(Ti) 0.20017) + LIQUID (x(Ti) 0.20156) |
+| CoTi-18Zho.tdb | 1334.1 | B2_BCC (x(Ti) 0.52257) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.7612) |
 | CoTi-18Zho.tdb | 1334.09 | B2_BCC (x(Ti) 0.52254) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.76121) |
 | CoTi-18Zho.tdb | 1292.6 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.78651) + B2_BCC (x(Ti) 0.85464) |
 | CoTi-18Zho.tdb | 1292.6 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.78656) + B2_BCC (x(Ti) 0.8547) |
+| CoTi-18Zho.tdb | 958.96 | COTI2 (x(Ti) 0.66667) + B2_BCC (x(Ti) 0.93023) + HCP_A3 (x(Ti) 0.98059) |
 | CoTi-18Zho.tdb | 958.96 | COTI2 (x(Ti) 0.66667) + B2_BCC (x(Ti) 0.93032) + HCP_A3 (x(Ti) 0.98062) |
+| CoTi-18Zho.tdb | 694.99 | HCP_A3 (x(Ti) 0) + FCC_A1 (x(Ti) 0) + L12_FCC (x(Ti) 0) |
+| CoTi-18Zho.tdb | 663.32 | HCP_A3 (x(Ti) 1.500e-4) + L12_FCC (x(Ti) 0.00352) + L12_FCC#2 (x(Ti) 0.24964) |
 | CoTi-18Zho.tdb | 663.32 | HCP_A3 (x(Ti) 1.500e-4) + FCC_A1 (x(Ti) 0.00352) + L12_FCC (x(Ti) 0.24964) |
+| CoTi-18Zho.tdb | 654.4 | HCP_A3 (x(Ti) 1.800e-4) + FCC_A1 (x(Ti) 0.00452) + L12_FCC (x(Ti) 0.24995) |
+| CoTi-18Zho.tdb | 654.4 | HCP_A3 (x(Ti) 1.800e-4) + L12_FCC#2 (x(Ti) 0.00452) + L12_FCC (x(Ti) 0.24995) |
 | CoTi-18Zho.tdb | 638.32 | L12_FCC (x(Ti) 0.25) + C36_LAVES (x(Ti) 0.32272) + C15_LAVES (x(Ti) 0.33325) |
 | CoTi-18Zho.tdb | 602.07 | L12_FCC (x(Ti) 0.25) + C15_LAVES (x(Ti) 0.3333) + B2_BCC (x(Ti) 0.49568) |
-| CoTi-18Zho.tdb | 602.07 | L12_FCC (x(Ti) 0.25) + C15_LAVES (x(Ti) 0.3333) + B2_BCC (x(Ti) 0.49568) |
+| CoTi-20Wu.tdb | 1505.92 | LIQUID (x(Ti) 0.28631) + C15_LAVES (x(Ti) 0.32624) + B2_BCC (x(Ti) 0.43227) |
 | CoTi-20Wu.tdb | 1505.89 | LIQUID (x(Ti) 0.28626) + C15_LAVES (x(Ti) 0.32623) + B2_BCC (x(Ti) 0.4321) |
 | CoTi-20Wu.tdb | 1473.2 | LIQUID (x(Ti) 0.25047) + C36_LAVES (x(Ti) 0.30922) + C15_LAVES (x(Ti) 0.31983) |
 | CoTi-20Wu.tdb | 1442.68 | FCC_A1 (x(Ti) 0.15156) + L12_FCC (x(Ti) 0.19252) + LIQUID (x(Ti) 0.20587) |
 | CoTi-20Wu.tdb | 1442.68 | L12_FCC#2 (x(Ti) 0.15156) + L12_FCC (x(Ti) 0.19252) + LIQUID (x(Ti) 0.20587) |
 | CoTi-20Wu.tdb | 1439.81 | L12_FCC (x(Ti) 0.21799) + LIQUID (x(Ti) 0.22134) + C36_LAVES (x(Ti) 0.29442) |
+| CoTi-20Wu.tdb | 1438.91 | FCC_A1 (x(Ti) 0.15262) + L12_FCC (x(Ti) 0.19905) + LIQUID (x(Ti) 0.20724) |
+| CoTi-20Wu.tdb | 1437.57 | L12_FCC (x(Ti) 0.21793) + LIQUID (x(Ti) 0.21962) + C36_LAVES (x(Ti) 0.29335) |
+| CoTi-20Wu.tdb | 1333.51 | B2_BCC (x(Ti) 0.52133) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.75902) |
 | CoTi-20Wu.tdb | 1333.5 | B2_BCC (x(Ti) 0.52131) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.75903) |
 | CoTi-20Wu.tdb | 1282.88 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.78938) + B2_BCC (x(Ti) 0.85943) |
 | CoTi-20Wu.tdb | 1282.88 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.78943) + B2_BCC (x(Ti) 0.85948) |
@@ -106,6 +128,8 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | CoTi-20Wu.tdb | 762.02 | L12_FCC (x(Ti) 0.24998) + C36_LAVES (x(Ti) 0.32187) + C15_LAVES (x(Ti) 0.3328) |
 | CoTi-20Wu.tdb | 673.65 | HCP_A3 (x(Ti) 6.000e-5) + FCC_A1 (x(Ti) 0.00232) + L12_FCC (x(Ti) 0.24981) |
 | CoTi-20Wu.tdb | 673.65 | HCP_A3 (x(Ti) 6.000e-5) + L12_FCC#2 (x(Ti) 0.00232) + L12_FCC (x(Ti) 0.24981) |
+| CoTi-20Wu.tdb | 667.83 | HCP_A3 (x(Ti) 7.000e-5) + FCC_A1 (x(Ti) 0.00295) + L12_FCC (x(Ti) 0.24997) |
+| CoTi-20Wu.tdb | 638.6 | L12_FCC (x(Ti) 0.25) + C36_LAVES (x(Ti) 0.32244) + C15_LAVES (x(Ti) 0.33314) |
 | CoTi-20Wu.tdb | 378.69 | L12_FCC (x(Ti) 0.25) + C15_LAVES (x(Ti) 0.33333) + B2_BCC (x(Ti) 0.5) |
 | CoTi-22Yan.tdb | 1524.39 | LIQUID (x(Ti) 0.30204) + C15_LAVES (x(Ti) 0.34062) + B2_BCC (x(Ti) 0.43474) |
 | CoTi-22Yan.tdb | 1494.68 | LIQUID (x(Ti) 0.27052) + C36_LAVES (x(Ti) 0.32593) + C15_LAVES (x(Ti) 0.33429) |
@@ -122,17 +146,17 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | CoTi-24Tur.tdb | 1521.31 | LIQUID (x(Ti) 0.30194) + C15_LAVES (x(Ti) 0.34044) + B2_BCC (x(Ti) 0.43028) |
 | CoTi-24Tur.tdb | 1494.67 | LIQUID (x(Ti) 0.27768) + C36_LAVES (x(Ti) 0.32202) + C15_LAVES (x(Ti) 0.33308) |
 | CoTi-24Tur.tdb | 1435.12 | FCC_A1 (x(Ti) 0.1374) + L12_FCC (x(Ti) 0.20804) + LIQUID (x(Ti) 0.22473) |
-| CoTi-24Tur.tdb | 1435.12 | L12_FCC#2 (x(Ti) 0.1374) + L12_FCC (x(Ti) 0.20804) + LIQUID (x(Ti) 0.22473) |
+| CoTi-24Tur.tdb | 1434.18 | FCC_A1 (x(Ti) 0.13781) + L12_FCC (x(Ti) 0.21019) + LIQUID (x(Ti) 0.22522) |
 | CoTi-24Tur.tdb | 1433.94 | L12_FCC (x(Ti) 0.21367) + LIQUID (x(Ti) 0.22872) + C36_LAVES (x(Ti) 0.30212) |
+| CoTi-24Tur.tdb | 1433.35 | L12_FCC (x(Ti) 0.21423) + LIQUID (x(Ti) 0.2283) + C36_LAVES (x(Ti) 0.30187) |
 | CoTi-24Tur.tdb | 1321 | B2_BCC (x(Ti) 0.51854) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.72913) |
 | CoTi-24Tur.tdb | 1321 | B2_BCC (x(Ti) 0.51854) + COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.72913) |
 | CoTi-24Tur.tdb | 1304.65 | COTI2 (x(Ti) 0.66667) + LIQUID (x(Ti) 0.73964) + B2_BCC (x(Ti) 0.86093) |
 | CoTi-24Tur.tdb | 966.36 | COTI2 (x(Ti) 0.66667) + B2_BCC (x(Ti) 0.92554) + HCP_A3 (x(Ti) 0.97587) |
 | CoTi-24Tur.tdb | 966.35 | COTI2 (x(Ti) 0.66667) + B2_BCC (x(Ti) 0.9256) + HCP_A3 (x(Ti) 0.97589) |
-| CoTi-24Tur.tdb | 694.99 | HCP_A3 (x(Ti) 0) + FCC_A1 (x(Ti) 0) + L12_FCC (x(Ti) 0) |
 | CoTi-24Tur.tdb | 631.64 | HCP_A3 (x(Ti) 1.000e-5) + FCC_A1 (x(Ti) 0.00748) + L12_FCC (x(Ti) 0.24245) |
-| CoTi-24Tur.tdb | 631.64 | HCP_A3 (x(Ti) 1.000e-5) + L12_FCC (x(Ti) 0.00748) + L12_FCC#2 (x(Ti) 0.24245) |
-| CoTi-24Tur.tdb | 631.64 | HCP_A3 (x(Ti) 1.000e-5) + FCC_A1 (x(Ti) 0.00748) + L12_FCC (x(Ti) 0.24246) |
+| CoTi-24Tur.tdb | 627.46 | HCP_A3 (x(Ti) 1.000e-5) + FCC_A1 (x(Ti) 0.00803) + L12_FCC (x(Ti) 0.246) |
+| CoTi-24Tur.tdb | 627.46 | HCP_A3 (x(Ti) 1.000e-5) + FCC_A1 (x(Ti) 0.00803) + L12_FCC (x(Ti) 0.246) |
 | CoTi-24Tur.tdb | 372.78 | L12_FCC (x(Ti) 0.25) + C36_LAVES (x(Ti) 0.33259) + C15_LAVES (x(Ti) 0.33333) |
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/CO/CO-TI.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/CO/CO-TI.json) · [CALPHAD hull CoTi-00Cac](https://data.orchid-project.org/hulls/calphad-sgte/CO/CO-TI--CoTi-00Cac.json) · [CALPHAD hull CoTi-01Dav-LB](https://data.orchid-project.org/hulls/calphad-sgte/CO/CO-TI--CoTi-01Dav-LB.json) · [CALPHAD hull CoTi-18Zho](https://data.orchid-project.org/hulls/calphad-sgte/CO/CO-TI--CoTi-18Zho.json) · [CALPHAD hull CoTi-20Wu](https://data.orchid-project.org/hulls/calphad-sgte/CO/CO-TI--CoTi-20Wu.json) · [CALPHAD hull CoTi-22Yan](https://data.orchid-project.org/hulls/calphad-sgte/CO/CO-TI--CoTi-22Yan.json)
@@ -273,25 +297,25 @@ Table: Enthalpies of formation, Co–Ti system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B2 |  | -44.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wu 2020; _cites Gomozov 1986_ | Table 7, p. 9, row 8; `ORC-ATCMMFBKNQ` |  |
-| B2 |  | -44.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wu 2020; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 7, p. 9, row 6; `ORC-SF3KINKKPO` |  |
-| B2 |  | -43.1256 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 5; `ORC-V3SQZN2JED` |  |
-| B2 |  | -42.2 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table I, p. 2, row 7; `ORC-ONVFJ74CM4.632050` |  |
-| B2 |  | -42.2 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Kaufman 1975_ [doi](https://doi.org/10.1007/bf03161838) | Table I, p. 2, row 2; `ORC-YXDF4CM5JP.93ba3a` |  |
-| B2 |  | -42.177 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 4; `ORC-YFY7FGZI74.152cc9` |  |
+| B2 |  | -44.4 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wu 2020; _cites Gomozov 1986_ | Table 7, p. 9, row 8; `ORC-ATCMMFBKNQ.2172f9` |  |
+| B2 |  | -44.3 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wu 2020; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 7, p. 9, row 6; `ORC-SF3KINKKPO.ce6aa6` |  |
+| B2 |  | -43.1256 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 5; `ORC-V3SQZN2JED.df5841` |  |
+| B2 |  | -42.2 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table I, p. 2, row 7; `ORC-ONVFJ74CM4.5d6d71` |  |
+| B2 |  | -42.2 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Kaufman 1975_ [doi](https://doi.org/10.1007/bf03161838) | Table I, p. 2, row 2; `ORC-YXDF4CM5JP.e1fae8` |  |
+| B2 |  | -42.177 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 4; `ORC-YFY7FGZI74.89bf07` |  |
 | B2 |  | -41.3 kJ/mol (basis unstated) ± 0.9 | 298.15 | experimental |  |  | [1] Wu 2020; _cites Guo 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900246-1) | Table 7, p. 9, row 7; `ORC-YIUO235IL7.f5a495` |  |
-| B2 |  | -40.9 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Cacciamani 2001_ | Table I, p. 2, row 6; `ORC-MD7PSOS7LA.f8a3e9` |  |
-| B2 |  | -40.5 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Nash 1998_ [doi](https://doi.org/10.1023/a:1004478101233) | Table I, p. 2, row 5; `ORC-EZST37FRWY.1667d7` |  |
-| B2 |  | -33.3 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Murray 1987_ [doi](https://doi.org/10.1007/bf02873414) | Table I, p. 2, row 1; `ORC-QMTAWZ5EAQ` |  |
-| C15 |  | -28.219 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 3; `ORC-H5XJE3WQ3B.1ab033` |  |
-| C36 |  | -27.246 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 2; `ORC-4P6ZI6VCXK.b95f97` |  |
-| Co2Ti |  | -34.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wu 2020; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 7, p. 9, row 4; `ORC-S5A6CJIAXK` |  |
-| Co2Ti |  | -32.2062 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 3; `ORC-A4GL2URJTS` |  |
-| CoTi2 |  | -33.8676 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 9; `ORC-YH6KKIDY5E` |  |
-| CoTi2 | [CoTi2](https://data.orchid-project.org/compounds/CoTi2.html) | -33.763 kJ/mol-atom | 298.15 | model | -27.489 (mp-aaacpuil) | -32.436 (oqmd-1374887) | [4] Davydov 2001 | Table V, p. 10, row 5; `ORC-QJ72ZIOZW5.36d040` |  |
+| B2 |  | -40.9 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Cacciamani 2001_ | Table I, p. 2, row 6; `ORC-MD7PSOS7LA.814825` |  |
+| B2 |  | -40.5 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Nash 1998_ [doi](https://doi.org/10.1023/a:1004478101233) | Table I, p. 2, row 5; `ORC-EZST37FRWY.d544d7` |  |
+| B2 |  | -33.3 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001; _cites Murray 1987_ [doi](https://doi.org/10.1007/bf02873414) | Table I, p. 2, row 1; `ORC-QMTAWZ5EAQ.317a3c` |  |
+| C15 |  | -28.219 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 3; `ORC-H5XJE3WQ3B.2d61aa` |  |
+| C36 |  | -27.246 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 2; `ORC-4P6ZI6VCXK.104376` |  |
+| Co2Ti |  | -34.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wu 2020; _cites Gachon 1981_ [doi](https://doi.org/10.1016/0040-6031%2881%2987031-1) | Table 7, p. 9, row 4; `ORC-S5A6CJIAXK.f32cdd` |  |
+| Co2Ti |  | -32.2062 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 3; `ORC-A4GL2URJTS.144dfb` |  |
+| CoTi2 |  | -33.8676 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 9; `ORC-YH6KKIDY5E.080011` |  |
+| CoTi2 | [CoTi2](https://data.orchid-project.org/compounds/CoTi2.html) | -33.763 kJ/mol-atom | 298.15 | model | -27.489 (mp-aaacpuil) | -32.436 (oqmd-1374887) | [4] Davydov 2001 | Table V, p. 10, row 5; `ORC-QJ72ZIOZW5.fbd989` |  |
 | L12 |  | -26.1875 kJ/mol (basis unstated) ± 1.4 | 298.15 | experimental |  |  | [1] Wu 2020; _cites Balarin 1996_ [doi](https://doi.org/10.1002/zaac.19966220529) | Table 7, p. 9, row 2; `ORC-2EXED2CKIJ.66f514` |  |
-| L12 |  | -24.8211 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 1; `ORC-4HVCNPV4GW` |  |
-| L12 |  | -20.823 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 1; `ORC-BA3RFQJPHI.98f2cc` |  |
+| L12 |  | -24.8211 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wu 2020 | Table 7, p. 9, row 1; `ORC-4HVCNPV4GW.d4f124` |  |
+| L12 |  | -20.823 kJ/mol-atom | 298.15 | model |  |  | [4] Davydov 2001 | Table V, p. 10, row 1; `ORC-BA3RFQJPHI.410a32` |  |
 
 ## Other properties
 
@@ -406,11 +430,11 @@ Table: Formation, Co–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS298_ | -2.6 J/mol-atom/K | 298.15 | B2; _alloy: Co 0.5, Ti 0.5_ | model | [4] Davydov 2001 | Table V, p. 10, row 4; `ORC-YFY7FGZI74.74d6f3` |  |
-| Entropy of formation; _printed: ΔfS298_ | 1 J/mol-atom/K | 298.15 | C15; _alloy: Co 0.67, Ti 0.33_ | model | [4] Davydov 2001 | Table V, p. 10, row 3; `ORC-H5XJE3WQ3B.f61585` |  |
-| Entropy of formation; _printed: ΔfS298_ | 1.3 J/mol-atom/K | 298.15 | C36; _alloy: Co 0.69, Ti 0.31_ | model | [4] Davydov 2001 | Table V, p. 10, row 2; `ORC-4P6ZI6VCXK.35a900` |  |
-| Entropy of formation; _printed: ΔfS298_ | -4.7 J/mol-atom/K | 298.15 | CoTi2; _alloy: Co 0.33, Ti 0.67_ | model | [4] Davydov 2001 | Table V, p. 10, row 5; `ORC-QJ72ZIOZW5.0c0120` |  |
-| Entropy of formation; _printed: ΔfS298_ | 2.3 J/mol-atom/K | 298.15 | L12; _alloy: Co 0.76, Ti 0.24_ | model | [4] Davydov 2001 | Table V, p. 10, row 1; `ORC-BA3RFQJPHI.d6bcab` |  |
+| Entropy of formation; _printed: ΔfS298_ | -2.6 J/mol-atom/K | 298.15 | B2; _alloy: Co 0.5, Ti 0.5_ | model | [4] Davydov 2001 | Table V, p. 10, row 4; `ORC-YFY7FGZI74.f56b1a` |  |
+| Entropy of formation; _printed: ΔfS298_ | 1 J/mol-atom/K | 298.15 | C15; _alloy: Co 0.67, Ti 0.33_ | model | [4] Davydov 2001 | Table V, p. 10, row 3; `ORC-H5XJE3WQ3B.1382fa` |  |
+| Entropy of formation; _printed: ΔfS298_ | 1.3 J/mol-atom/K | 298.15 | C36; _alloy: Co 0.69, Ti 0.31_ | model | [4] Davydov 2001 | Table V, p. 10, row 2; `ORC-4P6ZI6VCXK.db99b2` |  |
+| Entropy of formation; _printed: ΔfS298_ | -4.7 J/mol-atom/K | 298.15 | CoTi2; _alloy: Co 0.33, Ti 0.67_ | model | [4] Davydov 2001 | Table V, p. 10, row 5; `ORC-QJ72ZIOZW5.39960c` |  |
+| Entropy of formation; _printed: ΔfS298_ | 2.3 J/mol-atom/K | 298.15 | L12; _alloy: Co 0.76, Ti 0.24_ | model | [4] Davydov 2001 | Table V, p. 10, row 1; `ORC-BA3RFQJPHI.bb6ce4` |  |
 
 ### Mixing / partial (2)
 
@@ -448,10 +472,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -461,42 +485,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

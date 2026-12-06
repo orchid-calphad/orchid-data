@@ -29,15 +29,15 @@ Table: Enthalpies of formation, Na–Sb–Sn system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| DyNa6WSb4AlSn43 |  | 1.66 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 5; `ORC-NCQWSHBLXC.ef10b1` |  |
-| KNa3SbSn3 |  | -2.066 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 3; `ORC-QWZMU6BVXE.7058e3` |  |
-| KNaSbSn |  | -0.741 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 1; `ORC-YIPPM67EA5.906a84` |  |
-| LiNaMgSb2ZnSn3 |  | -0.39 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 4; `ORC-FQAF474B74.7d5ef0` |  |
-| LiNaSbSn |  | -31 kJ/mol (basis unstated) | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 2; `ORC-7EDWNSYJ2S.e1f816` |  |
-| Na5Sb3Sn |  | -3.389 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 34; `ORC-VXDHKRIW42` |  |
-| Na5Sb3Sn |  | -3.366 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 35; `ORC-NYKIEJFDO2` |  |
-| Na8Sb4Sn |  | -5.245 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 32; `ORC-7F4SVJFHHU` |  |
-| Na8Sb4Sn |  | -5.227 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 33; `ORC-FWQ2LUN5DG` |  |
+| DyNa6WSb4AlSn43 |  | 1.66 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 5; `ORC-NCQWSHBLXC.72c303` |  |
+| KNa3SbSn3 |  | -2.066 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 3; `ORC-QWZMU6BVXE.cd0652` |  |
+| KNaSbSn |  | -0.741 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 1; `ORC-YIPPM67EA5.ad1108` |  |
+| LiNaMgSb2ZnSn3 |  | -0.39 eV | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 4; `ORC-FQAF474B74.aaa5f8` |  |
+| LiNaSbSn |  | -31 kJ/mol (basis unstated) | 0 | model |  |  | [1] Dreval 2017 | Table 4, p. 8, row 2; `ORC-7EDWNSYJ2S.059d49` |  |
+| Na5Sb3Sn |  | -3.389 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 34; `ORC-VXDHKRIW42.596a25` |  |
+| Na5Sb3Sn |  | -3.366 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 35; `ORC-NYKIEJFDO2.6d5a1b` |  |
+| Na8Sb4Sn |  | -5.245 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 32; `ORC-7F4SVJFHHU.c56592` |  |
+| Na8Sb4Sn |  | -5.227 eV | 0 | DFT |  |  | [1] Dreval 2017 | Table 3, p. 7, row 33; `ORC-FWQ2LUN5DG.38b0a8` |  |
 
 ## Sources
 
@@ -47,8 +47,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -58,22 +58,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

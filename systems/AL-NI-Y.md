@@ -83,35 +83,35 @@ Table: Enthalpies of formation, Al–Ni–Y system (30)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| τ1 Ni6Al23Y4 |  | -50.8 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 3; `ORC-Y2PNC2U53T.c21b7b` |  |
-| τ1 Ni6Al23Y4 |  | -50.752 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 1; `ORC-B7BKYSV45H.763b37` |  |
-| τ1 Ni6Al23Y4 |  | -50.6 kJ/mol-atom | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 2; `ORC-PIKWTIFFLT.28e733` |  |
-| τ10 Ni6Al2Y3 |  | -55.4 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 26; `ORC-ITIAKKCAYV.3f182a` |  |
-| τ10 Ni6Al2Y3 |  | -51.773 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 24; `ORC-AMAAIOYIXT.085453` |  |
+| τ1 Ni6Al23Y4 |  | -50.8 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 3; `ORC-Y2PNC2U53T.c690bf` |  |
+| τ1 Ni6Al23Y4 |  | -50.752 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 1; `ORC-B7BKYSV45H.b39b42` |  |
+| τ1 Ni6Al23Y4 |  | -50.6 kJ/mol-atom | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 2; `ORC-PIKWTIFFLT.5ddb4d` |  |
+| τ10 Ni6Al2Y3 |  | -55.4 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 26; `ORC-ITIAKKCAYV.14e758` |  |
+| τ10 Ni6Al2Y3 |  | -51.773 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 24; `ORC-AMAAIOYIXT.43140b` |  |
 | τ10 Ni6Al2Y3 |  | -48.5 kJ/mol-atom ± 1.5 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 25; `ORC-HPNGKBHL7Q.7e48ad` |  |
-| τ11 Ni3AlY2 |  | -52 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 27; `ORC-KF4MN32LPX.250c9c` |  |
-| τ12 Ni8AlY3 |  | -44.3 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 30; `ORC-6TRMSHZSPO.8c8249` |  |
-| τ12 Ni8AlY3 |  | -40.483 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 28; `ORC-4KB6GFOUUL.d2c77b` |  |
+| τ11 Ni3AlY2 |  | -52 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 27; `ORC-KF4MN32LPX.e25beb` |  |
+| τ12 Ni8AlY3 |  | -44.3 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 30; `ORC-6TRMSHZSPO.125b3c` |  |
+| τ12 Ni8AlY3 |  | -40.483 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 28; `ORC-4KB6GFOUUL.85b562` |  |
 | τ12 Ni8AlY3 |  | -37.9 kJ/mol-atom ± 2.5 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 29; `ORC-QBXP4WN4EH.1119f0` |  |
-| τ2 Ni3Al9Y |  | -55.3 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 6; `ORC-7QFNGIGWOU.9bb083` |  |
+| τ2 Ni3Al9Y |  | -55.3 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 6; `ORC-7QFNGIGWOU.443dc6` |  |
 | τ2 Ni3Al9Y |  | -54 kJ/mol-atom ± 0.8 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 5; `ORC-ERGDTKCCNO.dbe85d` |  |
-| τ2 Ni3Al9Y |  | -48.899 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 4; `ORC-DHLOLLCEX4.8ef961` |  |
-| τ3 NiAl4Y |  | -59.8 kJ/mol-atom | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 8; `ORC-SCXLN5PW5J.1fb030` |  |
-| τ3 NiAl4Y |  | -59.4 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 9; `ORC-7ZAKWZJKQI.81ac43` |  |
-| τ3 NiAl4Y |  | -54.8 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 7; `ORC-SES5BLP2FG.e2c526` |  |
-| τ4 NiAl3Y |  | -70.1 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 10; `ORC-GZBRKGJF7B.3af3c5` |  |
-| τ5 Ni3Al7Y2 |  | -50.517 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 11; `ORC-MHPRG6I4U6.f78530` |  |
+| τ2 Ni3Al9Y |  | -48.899 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 4; `ORC-DHLOLLCEX4.b6d3ee` |  |
+| τ3 NiAl4Y |  | -59.8 kJ/mol-atom | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 8; `ORC-SCXLN5PW5J.d257f8` |  |
+| τ3 NiAl4Y |  | -59.4 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 9; `ORC-7ZAKWZJKQI.08d016` |  |
+| τ3 NiAl4Y |  | -54.8 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 7; `ORC-SES5BLP2FG.93ba52` |  |
+| τ4 NiAl3Y |  | -70.1 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 10; `ORC-GZBRKGJF7B.2263c6` |  |
+| τ5 Ni3Al7Y2 |  | -50.517 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 11; `ORC-MHPRG6I4U6.25fc0e` |  |
 | τ6 Ni2Al3Y |  | -62.8 kJ/mol-atom ± 1.5 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 13; `ORC-UGHIJTFJXQ.d60bca` |  |
-| τ6 Ni2Al3Y |  | -62.6 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 14; `ORC-EGL3ADSAO7.6c0dc5` |  |
-| τ6 Ni2Al3Y |  | -61.683 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 12; `ORC-WSGDUORRBL.16553a` |  |
-| τ7 NiAl2Y |  | -65.6 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 17; `ORC-3F36TJWVZM.d90e70` |  |
-| τ7 NiAl2Y |  | -64.3 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 15; `ORC-O77PPQNUJY.f7e85c` |  |
+| τ6 Ni2Al3Y |  | -62.6 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 14; `ORC-EGL3ADSAO7.4a0ef4` |  |
+| τ6 Ni2Al3Y |  | -61.683 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 12; `ORC-WSGDUORRBL.b6c04d` |  |
+| τ7 NiAl2Y |  | -65.6 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 17; `ORC-3F36TJWVZM.418200` |  |
+| τ7 NiAl2Y |  | -64.3 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 15; `ORC-O77PPQNUJY.056bbf` |  |
 | τ7 NiAl2Y |  | -62.8 kJ/mol-atom ± 2.3 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 16; `ORC-BCJLH5QZP3.d8e17e` |  |
-| τ8 NiAlY |  | -60.967 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 18; `ORC-QLRQVWDSVU.5c2b26` |  |
-| τ8 NiAlY |  | -60.5 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 20; `ORC-NP3EJJFEUD.65c881` |  |
+| τ8 NiAlY |  | -60.967 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 18; `ORC-QLRQVWDSVU.d1fed2` |  |
+| τ8 NiAlY |  | -60.5 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 20; `ORC-NP3EJJFEUD.5c163d` |  |
 | τ8 NiAlY |  | -54.1 kJ/mol-atom ± 0.9 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 19; `ORC-UAONAY6USS.6eaf6c` |  |
-| τ9 Ni2AlY2 |  | -54.8 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 23; `ORC-WLBYLNEHT5.889901` |  |
-| τ9 Ni2AlY2 |  | -54.1 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 21; `ORC-7XU2L7SOH7.13a4ad` |  |
+| τ9 Ni2AlY2 |  | -54.8 kJ/mol-atom |  | model |  |  | [1] Huang 2015; _cites ref. 25_ | Table 3, p. 4, row 23; `ORC-WLBYLNEHT5.574c8e` |  |
+| τ9 Ni2AlY2 |  | -54.1 kJ/mol-atom |  | model |  |  | [1] Huang 2015 | Table 3, p. 4, row 21; `ORC-7XU2L7SOH7.cf967e` |  |
 | τ9 Ni2AlY2 |  | -54.1 kJ/mol-atom ± 0.9 | 298.15 | experimental |  |  | [1] Huang 2015; _cites ref. 27_ | Table 3, p. 4, row 22; `ORC-RIU6VQODTD.ff9f9c` |  |
 
 ## Sources
@@ -122,8 +122,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -133,22 +133,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

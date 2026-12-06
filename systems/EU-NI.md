@@ -93,19 +93,19 @@ Table: Enthalpies of formation, Eu–Ni system (14)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ni17Eu2 |  | -48 kJ/mol (basis unstated) ± 4 | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Cignini 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900155-9) | Table 7, p. 13, row 3; `ORC-MQJOYXSXAF.a82c93` |  |
-| Ni17Eu2 |  | -9.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 2; `ORC-OFQIU3EJTQ.af7938` |  |
-| Ni17Eu2 | [Eu2Ni17](https://data.orchid-project.org/compounds/Eu2Ni17.html) | -9 kJ/mol-atom | 298.15 | model | -6.408 (mp-aaacqixi) | -12.136 (oqmd-30108) | [1] Kardellass 2016 | Table 4, p. 7, row 3; `ORC-EVU6QOBHFX.35987c` |  |
-| Ni17Eu2 |  | -9 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 1; `ORC-UXZ7KE63PM.75b93e` |  |
-| Ni2Eu |  | -16.36 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 6; `ORC-A6KOMUBVA5.1ef03e` |  |
-| Ni2Eu | [EuNi2](https://data.orchid-project.org/compounds/EuNi2.html) | -16.36 kJ/mol-atom | 298.15 | model |  | -37.69 (oqmd-1591127) | [1] Kardellass 2016 | Table 4, p. 7, row 10; `ORC-K4PJKKIDRN.1a10a1` |  |
-| Ni2Eu |  | -16.22 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.66f9d0` |  |
-| Ni2Eu |  | -15.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 7; `ORC-OFI7V7CDNZ.5d72fe` |  |
-| Ni5Eu |  | -15.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 5; `ORC-ALJUMA5B62.aa752a` |  |
-| Ni5Eu | [EuNi5](https://data.orchid-project.org/compounds/EuNi5.html) | -14.47 kJ/mol-atom | 298.15 | model | -12.017 (mp-aaaabhad) | -21.135 (oqmd-30109) | [1] Kardellass 2016 | Table 4, p. 7, row 6; `ORC-7VZKE7XNKM.5d2b1f` |  |
-| Ni5Eu |  | -14.47 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 4; `ORC-AYACNSRBQF.74c238` |  |
-| NiEu |  | -16.22 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.7b0842` |  |
-| NiEu | [EuNi](https://data.orchid-project.org/compounds/EuNi.html) | -16.22 kJ/mol-atom | 298.15 | model |  | -30.347 (oqmd-1366256) | [1] Kardellass 2016 | Table 4, p. 7, row 14; `ORC-MGFXQXSL57.d2f173` |  |
-| NiEu |  | -13 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 9; `ORC-5MJRSHIRLY.2364d5` |  |
+| Ni17Eu2 |  | -9.9 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 2; `ORC-OFQIU3EJTQ.c5ff0e` |  |
+| Ni17Eu2 | [Eu2Ni17](https://data.orchid-project.org/compounds/Eu2Ni17.html) | -9 kJ/mol-atom | 298.15 | model | -6.408 (mp-aaacqixi) | -12.136 (oqmd-30108) | [1] Kardellass 2016 | Table 4, p. 7, row 3; `ORC-EVU6QOBHFX.c592dd` |  |
+| Ni17Eu2 |  | -9 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 1; `ORC-UXZ7KE63PM.53f05a` |  |
+| Ni2Eu |  | -16.36 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 6; `ORC-A6KOMUBVA5.ca12ad` |  |
+| Ni2Eu | [EuNi2](https://data.orchid-project.org/compounds/EuNi2.html) | -16.36 kJ/mol-atom | 298.15 | model |  | -37.69 (oqmd-1591127) | [1] Kardellass 2016 | Table 4, p. 7, row 10; `ORC-K4PJKKIDRN.111333` |  |
+| Ni2Eu |  | -16.22 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.789c44` |  |
+| Ni2Eu |  | -15.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 7; `ORC-OFI7V7CDNZ.41c1a3` |  |
+| Ni5Eu |  | -15.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 5; `ORC-ALJUMA5B62.7ca0ef` |  |
+| Ni5Eu | [EuNi5](https://data.orchid-project.org/compounds/EuNi5.html) | -14.47 kJ/mol-atom | 298.15 | model | -12.017 (mp-aaaabhad) | -21.135 (oqmd-30109) | [1] Kardellass 2016 | Table 4, p. 7, row 6; `ORC-7VZKE7XNKM.16c6a6` |  |
+| Ni5Eu |  | -14.47 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 4; `ORC-AYACNSRBQF.751a11` |  |
+| NiEu |  | -16.22 kJ/mol (basis unstated) |  | model |  |  | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.f943c1` |  |
+| NiEu | [EuNi](https://data.orchid-project.org/compounds/EuNi.html) | -16.22 kJ/mol-atom | 298.15 | model |  | -30.347 (oqmd-1366256) | [1] Kardellass 2016 | Table 4, p. 7, row 14; `ORC-MGFXQXSL57.e1a266` |  |
+| NiEu |  | -13 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 9; `ORC-5MJRSHIRLY.41dd35` |  |
 
 ## Other properties
 
@@ -116,10 +116,10 @@ Table: Formation, Eu–Ni system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Entropy of formation; _printed: Entropies of formation_ | 2 J/mol (basis unstated)/K ± 0.2 | 298.15 | Ni17Eu2; _alloy: Ni 0.894737_ | experimental | [1] Kardellass 2016; _cites Cignini 2003_ [doi](https://doi.org/10.1016/s0966-9795%2803%2900155-9) | Table 7, p. 13, row 3; `ORC-MQJOYXSXAF.b54a5c` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -0.1 J/mol (basis unstated)/K | 298.15 | Ni17Eu2; _alloy: Ni 0.894737_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 2; `ORC-OFQIU3EJTQ.b9704b` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -0.2 J/mol (basis unstated)/K | 298.15 | Ni2Eu; _alloy: Ni 0.666667_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 7; `ORC-OFI7V7CDNZ.1b3a5c` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -0.1 J/mol (basis unstated)/K | 298.15 | Ni5Eu; _alloy: Ni 0.833333_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 5; `ORC-ALJUMA5B62.57896c` |  |
-| Entropy of formation; _printed: Entropies of formation_ | -2 J/mol (basis unstated)/K | 298.15 | NiEu; _alloy: Ni 0.5_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 9; `ORC-5MJRSHIRLY.6ed7d7` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -0.1 J/mol (basis unstated)/K | 298.15 | Ni17Eu2; _alloy: Ni 0.894737_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 2; `ORC-OFQIU3EJTQ.c9e210` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -0.2 J/mol (basis unstated)/K | 298.15 | Ni2Eu; _alloy: Ni 0.666667_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 7; `ORC-OFI7V7CDNZ.8b089d` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -0.1 J/mol (basis unstated)/K | 298.15 | Ni5Eu; _alloy: Ni 0.833333_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 5; `ORC-ALJUMA5B62.f22e0b` |  |
+| Entropy of formation; _printed: Entropies of formation_ | -2 J/mol (basis unstated)/K | 298.15 | NiEu; _alloy: Ni 0.5_ | experimental | [1] Kardellass 2016; _cites Berezutskii 2014_ [doi](https://doi.org/10.1134/s0036024414090064) | Table 7, p. 13, row 9; `ORC-5MJRSHIRLY.febe1b` |  |
 
 ### Heat capacity / entropy / enthalpy (9)
 
@@ -127,15 +127,15 @@ Table: Heat capacity / entropy / enthalpy, Eu–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: Entropies of formation_ | 37.79 J/mol (basis unstated)/K |  | Ni17Eu2; _alloy: Ni 0.894737_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 1; `ORC-UXZ7KE63PM.045e19` |  |
-| Entropy; _printed: Entropies of formation_ | 57.74 J/mol (basis unstated)/K |  | Ni2Eu; _alloy: Eu 0.333333, Ni 0.666667_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.91623b` |  |
-| Entropy; _printed: Entropies of formation_ | 49.55 J/mol (basis unstated)/K |  | Ni2Eu; _alloy: Ni 0.666667_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 6; `ORC-A6KOMUBVA5.327710` |  |
-| Entropy; _printed: Entropies of formation_ | 41.19 J/mol (basis unstated)/K |  | Ni5Eu; _alloy: Ni 0.833333_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 4; `ORC-AYACNSRBQF.6b17b6` |  |
-| Entropy; _printed: Entropies of formation_ | 57.74 J/mol (basis unstated)/K |  | NiEu; _alloy: Ni 0.5_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.9ea394` |  |
-| Entropy; _printed: Entropies of formation_ | 37.78 J/mol-atom/K | 298.15 | Ni17Eu2; _alloy: Ni 0.894737_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 3; `ORC-EVU6QOBHFX.0bc32a` |  |
-| Entropy; _printed: Entropies of formation_ | 49.55 J/mol-atom/K | 298.15 | Ni2Eu; _alloy: Ni 0.666667_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 10; `ORC-K4PJKKIDRN.8f1322` |  |
-| Entropy; _printed: Entropies of formation_ | 41.19 J/mol-atom/K | 298.15 | Ni5Eu; _alloy: Ni 0.833333_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 6; `ORC-7VZKE7XNKM.6fbc38` |  |
-| Entropy; _printed: Entropies of formation_ | 57.74 J/mol-atom/K | 298.15 | NiEu; _alloy: Ni 0.5_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 14; `ORC-MGFXQXSL57.c2a181` |  |
+| Entropy; _printed: Entropies of formation_ | 37.79 J/mol (basis unstated)/K |  | Ni17Eu2; _alloy: Ni 0.894737_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 1; `ORC-UXZ7KE63PM.45a889` |  |
+| Entropy; _printed: Entropies of formation_ | 57.74 J/mol (basis unstated)/K |  | Ni2Eu; _alloy: Eu 0.333333, Ni 0.666667_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.c43946` |  |
+| Entropy; _printed: Entropies of formation_ | 49.55 J/mol (basis unstated)/K |  | Ni2Eu; _alloy: Ni 0.666667_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 6; `ORC-A6KOMUBVA5.66f8dc` |  |
+| Entropy; _printed: Entropies of formation_ | 41.19 J/mol (basis unstated)/K |  | Ni5Eu; _alloy: Ni 0.833333_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 4; `ORC-AYACNSRBQF.b60e03` |  |
+| Entropy; _printed: Entropies of formation_ | 57.74 J/mol (basis unstated)/K |  | NiEu; _alloy: Ni 0.5_ | model | [1] Kardellass 2016 | Table 7, p. 13, row 8; `ORC-4F2EYUKZH7.f998d6` |  |
+| Entropy; _printed: Entropies of formation_ | 37.78 J/mol-atom/K | 298.15 | Ni17Eu2; _alloy: Ni 0.894737_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 3; `ORC-EVU6QOBHFX.0e875f` |  |
+| Entropy; _printed: Entropies of formation_ | 49.55 J/mol-atom/K | 298.15 | Ni2Eu; _alloy: Ni 0.666667_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 10; `ORC-K4PJKKIDRN.64d01f` |  |
+| Entropy; _printed: Entropies of formation_ | 41.19 J/mol-atom/K | 298.15 | Ni5Eu; _alloy: Ni 0.833333_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 6; `ORC-7VZKE7XNKM.089168` |  |
+| Entropy; _printed: Entropies of formation_ | 57.74 J/mol-atom/K | 298.15 | NiEu; _alloy: Ni 0.5_ | model | [1] Kardellass 2016 | Table 4, p. 7, row 14; `ORC-MGFXQXSL57.ba38ba` |  |
 
 ## Sources
 
@@ -145,10 +145,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -158,42 +158,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -151,47 +151,47 @@ Table: Enthalpies of formation, Bi–Rb system (41)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Bi2Rb |  | -35.533 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 6; `ORC-Q55RWEY7ZE.2577aa` |  |
-| Bi2Rb |  | -35.5 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 2; `ORC-CFR5WXZQMW.07b7bd` |  |
-| Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -35.5 kJ/mol-atom |  | model | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 2; `ORC-O5IXZUV7WJ.e32f2b` |  |
-| Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -34.433 kJ/mol-atom |  | model | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 3; `ORC-2ZFB7HJER4.d5877b` |  |
-| Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -31.917 kJ/mol-atom |  | model | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022 | Table 4, p. 7, row 4; `ORC-63U5R4AK4D.f9cc78` |  |
-| Bi2Rb |  | -30.434 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 5; `ORC-CYOIAGTFBT.9a04c2` |  |
+| Bi2Rb |  | -35.533 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 6; `ORC-Q55RWEY7ZE.acebc4` |  |
+| Bi2Rb |  | -35.5 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 2; `ORC-CFR5WXZQMW.9c41bc` |  |
+| Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -35.5 kJ/mol-atom |  | model | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 2; `ORC-O5IXZUV7WJ.aaed03` |  |
+| Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -34.433 kJ/mol-atom |  | model | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 3; `ORC-2ZFB7HJER4.7e772d` |  |
+| Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -31.917 kJ/mol-atom |  | model | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022 | Table 4, p. 7, row 4; `ORC-63U5R4AK4D.ce3fd9` |  |
+| Bi2Rb |  | -30.434 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 5; `ORC-CYOIAGTFBT.0a3cd1` |  |
 | Bi2Rb | [Bi2Rb](https://data.orchid-project.org/compounds/Bi2Rb.html) | -25.9 kJ/mol-atom ± 2 | 298.15 | experimental | -31.18 (mp-aaaabikj) | -29.992 (oqmd-647552) | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 1; `ORC-6SOWRE2DF4.c8006f` |  |
 | Bi2Rb |  | -25.9 per mol-atom ± 2 | 298.15 | experimental |  |  | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 1; `ORC-FYYOWDSXY7.77a0bf` |  |
-| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -41.735 kJ/mol-atom |  | model | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 18; `ORC-ZGPPAQEKVC.424415` |  |
-| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -41.6 kJ/mol-atom |  | model | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 19; `ORC-G3FP27DYDX.c09902` |  |
-| Bi2Rb3 |  | -41.6 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 6; `ORC-J4LLNU7ANU.35ded9` |  |
-| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -40.5 kJ/mol-atom | 298.15 | experimental | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 20; `ORC-VJRN7UJYRI.3f1074` |  |
-| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -36.598 kJ/mol-atom |  | model | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022 | Table 4, p. 7, row 21; `ORC-KAOA5HTUDW.27e258` |  |
+| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -41.735 kJ/mol-atom |  | model | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 18; `ORC-ZGPPAQEKVC.d7ac7c` |  |
+| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -41.6 kJ/mol-atom |  | model | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 19; `ORC-G3FP27DYDX.c0ca24` |  |
+| Bi2Rb3 |  | -41.6 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 6; `ORC-J4LLNU7ANU.bebd1c` |  |
+| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -40.5 kJ/mol-atom | 298.15 | experimental | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 20; `ORC-VJRN7UJYRI.db5d9a` |  |
+| Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -36.598 kJ/mol-atom |  | model | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022 | Table 4, p. 7, row 21; `ORC-KAOA5HTUDW.5d6b07` |  |
 | Bi2Rb3 | [Bi2Rb3](https://data.orchid-project.org/compounds/Bi2Rb3.html) | -36.4 kJ/mol-atom ± 2 | 298.15 | experimental | -29.396 (mp-aaacqrwt) | -31.006 (oqmd-1435540) | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 17; `ORC-3JGPW3I75H.6b3fd3` |  |
 | Bi2Rb3 |  | -36.4 per mol-atom ± 2 | 298.15 | experimental |  |  | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 5; `ORC-ZLFZ4DAOH5.aa49ce` |  |
-| Bi2Rb3 |  | -35.709 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 23; `ORC-JJASL6SBZV.5f7b61` |  |
-| Bi2Rb3 |  | -34.913 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 22; `ORC-CICR2FUSVJ.bee58e` |  |
-| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -40.8 kJ/mol-atom |  | model | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 12; `ORC-BDSUCVGOOP.fef93a` |  |
-| Bi4Rb5 |  | -40.8 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 4; `ORC-WFUQ63K5LP.b823e0` |  |
-| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -39.866 kJ/mol-atom |  | model | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 13; `ORC-Q57AJUFOTK.cb903e` |  |
-| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -39.618 kJ/mol-atom | 298.15 | experimental | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 11; `ORC-5OEWEA7JA4.e247f4` |  |
-| Bi4Rb5 |  | -37.795 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 16; `ORC-EGCH5YBO5T.01dd0e` |  |
-| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -36.77 kJ/mol-atom |  | model | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022 | Table 4, p. 7, row 14; `ORC-3XRVX7XVMO.fc3243` |  |
+| Bi2Rb3 |  | -35.709 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 23; `ORC-JJASL6SBZV.18ca22` |  |
+| Bi2Rb3 |  | -34.913 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 22; `ORC-CICR2FUSVJ.030f9d` |  |
+| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -40.8 kJ/mol-atom |  | model | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 12; `ORC-BDSUCVGOOP.efb022` |  |
+| Bi4Rb5 |  | -40.8 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 4; `ORC-WFUQ63K5LP.eb9a57` |  |
+| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -39.866 kJ/mol-atom |  | model | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 13; `ORC-Q57AJUFOTK.028175` |  |
+| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -39.618 kJ/mol-atom | 298.15 | experimental | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 11; `ORC-5OEWEA7JA4.c06bbc` |  |
+| Bi4Rb5 |  | -37.795 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 16; `ORC-EGCH5YBO5T.1cb944` |  |
+| Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -36.77 kJ/mol-atom |  | model | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022 | Table 4, p. 7, row 14; `ORC-3XRVX7XVMO.89f828` |  |
 | Bi4Rb5 | [Bi4Rb5](https://data.orchid-project.org/compounds/Bi4Rb5.html) | -35.1 kJ/mol-atom ± 2 | 298.15 | experimental | -32.389 (mp-aaacrkdo) | -34.447 (oqmd-1914415) | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 10; `ORC-2MQEBRH4MW.774860` |  |
 | Bi4Rb5 |  | -35.1 per mol-atom ± 2 | 298.15 | experimental |  |  | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 3; `ORC-QY723YGZVX.a86502` |  |
-| Bi4Rb5 |  | -34.693 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 15; `ORC-NJQHVOUU4B.9aed68` |  |
-| BiRb |  | -38.131 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 9; `ORC-WDCIWRCJKL.0cdd4b` |  |
-| BiRb | [BiRb](https://data.orchid-project.org/compounds/BiRb.html) | -35.975 kJ/mol-atom |  | model | -32.944 (mp-aaaabuaj) | -34.733 (oqmd-1798865) | [1] Dziri 2022 | Table 4, p. 7, row 7; `ORC-S3JWROYH6H.28beb0` |  |
-| BiRb |  | -35.056 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 8; `ORC-ODSRRXR4DB.518c40` |  |
-| BiRb3 |  | -38.8 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 8; `ORC-J24K2UQDTW.8b462d` |  |
+| Bi4Rb5 |  | -34.693 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 15; `ORC-NJQHVOUU4B.35ffaa` |  |
+| BiRb |  | -38.131 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 9; `ORC-WDCIWRCJKL.4bb1b2` |  |
+| BiRb | [BiRb](https://data.orchid-project.org/compounds/BiRb.html) | -35.975 kJ/mol-atom |  | model | -32.944 (mp-aaaabuaj) | -34.733 (oqmd-1798865) | [1] Dziri 2022 | Table 4, p. 7, row 7; `ORC-S3JWROYH6H.9d2f53` |  |
+| BiRb |  | -35.056 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 8; `ORC-ODSRRXR4DB.219b7d` |  |
+| BiRb3 |  | -38.8 per mol-atom | 298.15 | model |  |  | [2] Liu 2013 | Table 3, p. 4, row 8; `ORC-J24K2UQDTW.6b03a0` |  |
 | BiRb3 |  | -37.2 per mol-atom ± 2 | 298.15 | experimental |  |  | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 7; `ORC-L2ABXXVCC4.a3fce3` |  |
-| ßBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -38.61 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 30; `ORC-74IBRYGVPL.0707bd` |  |
-| ßBiRb3 |  | -38.272 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 33; `ORC-V7JKB5ZQ5Q.2c27ee` |  |
-| ßBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -34.621 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022 | Table 4, p. 7, row 31; `ORC-W6MXWXSSQX.48ac50` |  |
-| ßBiRb3 |  | -30.218 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 32; `ORC-YVCSYC5JGI.8913b4` |  |
-| αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -41.875 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 26; `ORC-PWASQJLE5Z.b588b7` |  |
-| αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -38.8 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 25; `ORC-4G4WSLLF6V.ed8302` |  |
-| αBiRb3 |  | -38.661 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 29; `ORC-5Q5G5NGQUV.61e74c` |  |
+| ßBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -38.61 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 30; `ORC-74IBRYGVPL.07d370` |  |
+| ßBiRb3 |  | -38.272 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 33; `ORC-V7JKB5ZQ5Q.36033d` |  |
+| ßBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -34.621 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022 | Table 4, p. 7, row 31; `ORC-W6MXWXSSQX.e85935` |  |
+| ßBiRb3 |  | -30.218 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 32; `ORC-YVCSYC5JGI.e7eac2` |  |
+| αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -41.875 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 26; `ORC-PWASQJLE5Z.a48a7b` |  |
+| αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -38.8 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 25; `ORC-4G4WSLLF6V.fd44a8` |  |
+| αBiRb3 |  | -38.661 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 29; `ORC-5Q5G5NGQUV.a60a7b` |  |
 | αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -37.2 kJ/mol-atom ± 2 | 298.15 | experimental | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 24; `ORC-RZXTTI2S6E.218093` |  |
-| αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -34.746 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022 | Table 4, p. 7, row 27; `ORC-CXCBH3UHHB.2624bb` |  |
-| αBiRb3 |  | -32.963 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 28; `ORC-R23YOSUSUV.26edee` |  |
+| αBiRb3 | [BiRb3](https://data.orchid-project.org/compounds/BiRb3.html) | -34.746 kJ/mol-atom |  | model | -30.793 (mp-aaabgjwh) | -32.922 (oqmd-28765) | [1] Dziri 2022 | Table 4, p. 7, row 27; `ORC-CXCBH3UHHB.b7b33f` |  |
+| αBiRb3 |  | -32.963 kJ/mol-atom | 0 | DFT |  |  | [1] Dziri 2022 | Table 4, p. 7, row 28; `ORC-R23YOSUSUV.639718` |  |
 
 ## Other properties
 
@@ -201,33 +201,33 @@ Table: Formation, Bi–Rb system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | -1.883 J/mol-atom/K |  | Bi2Rb; _alloy: Rb 0.333333_ | model | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 3; `ORC-2ZFB7HJER4.53a0ed` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.455 J/mol-atom/K |  | Bi2Rb; _alloy: Rb 0.333333_ | model | [1] Dziri 2022 | Table 4, p. 7, row 4; `ORC-63U5R4AK4D.4fa11f` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.5 J/mol-atom/K |  | Bi2Rb; _alloy: Rb 0.333333_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 2; `ORC-O5IXZUV7WJ.561b33` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.6 J/mol-atom/K |  | Bi2Rb3; _alloy: Rb 0.6_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 19; `ORC-G3FP27DYDX.dab7a4` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.754 J/mol-atom/K |  | Bi2Rb3; _alloy: Rb 0.6_ | model | [1] Dziri 2022 | Table 4, p. 7, row 21; `ORC-KAOA5HTUDW.6f8a4c` |  |
-| Entropy of formation; _printed: ΔfS_ | 12.42 J/mol-atom/K |  | Bi2Rb3; _alloy: Rb 0.6_ | model | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 18; `ORC-ZGPPAQEKVC.06f200` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.399 J/mol-atom/K |  | Bi4Rb5; _alloy: Rb 0.555556_ | model | [1] Dziri 2022 | Table 4, p. 7, row 14; `ORC-3XRVX7XVMO.e49253` |  |
-| Entropy of formation; _printed: ΔfS_ | -4.9 J/mol-atom/K |  | Bi4Rb5; _alloy: Rb 0.555556_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 12; `ORC-BDSUCVGOOP.52b7ab` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.522 J/mol-atom/K |  | Bi4Rb5; _alloy: Rb 0.555556_ | model | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 13; `ORC-Q57AJUFOTK.257201` |  |
-| Entropy of formation; _printed: ΔfS_ | 0.396 J/mol-atom/K |  | BiRb; _alloy: Rb 0.5_ | model | [1] Dziri 2022 | Table 4, p. 7, row 7; `ORC-S3JWROYH6H.44ed7c` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.9 J/mol-atom/K |  | ßBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 30; `ORC-74IBRYGVPL.a36a3a` |  |
-| Entropy of formation; _printed: ΔfS_ | -1.152 J/mol-atom/K |  | ßBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022 | Table 4, p. 7, row 31; `ORC-W6MXWXSSQX.1b265b` |  |
-| Entropy of formation; _printed: ΔfS_ | -6.5 J/mol-atom/K |  | αBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 25; `ORC-4G4WSLLF6V.6c4b0a` |  |
-| Entropy of formation; _printed: ΔfS_ | -1.4 J/mol-atom/K |  | αBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022 | Table 4, p. 7, row 27; `ORC-CXCBH3UHHB.ecc447` |  |
-| Entropy of formation; _printed: ΔfS_ | -10.175 J/mol-atom/K |  | αBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 26; `ORC-PWASQJLE5Z.237956` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.883 J/mol-atom/K |  | Bi2Rb; _alloy: Rb 0.333333_ | model | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 3; `ORC-2ZFB7HJER4.487b77` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.455 J/mol-atom/K |  | Bi2Rb; _alloy: Rb 0.333333_ | model | [1] Dziri 2022 | Table 4, p. 7, row 4; `ORC-63U5R4AK4D.abf7b6` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.5 J/mol-atom/K |  | Bi2Rb; _alloy: Rb 0.333333_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 2; `ORC-O5IXZUV7WJ.9260bc` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.6 J/mol-atom/K |  | Bi2Rb3; _alloy: Rb 0.6_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 19; `ORC-G3FP27DYDX.288d46` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.754 J/mol-atom/K |  | Bi2Rb3; _alloy: Rb 0.6_ | model | [1] Dziri 2022 | Table 4, p. 7, row 21; `ORC-KAOA5HTUDW.3bd6fc` |  |
+| Entropy of formation; _printed: ΔfS_ | 12.42 J/mol-atom/K |  | Bi2Rb3; _alloy: Rb 0.6_ | model | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 18; `ORC-ZGPPAQEKVC.76bcd1` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.399 J/mol-atom/K |  | Bi4Rb5; _alloy: Rb 0.555556_ | model | [1] Dziri 2022 | Table 4, p. 7, row 14; `ORC-3XRVX7XVMO.3976f8` |  |
+| Entropy of formation; _printed: ΔfS_ | -4.9 J/mol-atom/K |  | Bi4Rb5; _alloy: Rb 0.555556_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 12; `ORC-BDSUCVGOOP.d039ef` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.522 J/mol-atom/K |  | Bi4Rb5; _alloy: Rb 0.555556_ | model | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 13; `ORC-Q57AJUFOTK.e6f480` |  |
+| Entropy of formation; _printed: ΔfS_ | 0.396 J/mol-atom/K |  | BiRb; _alloy: Rb 0.5_ | model | [1] Dziri 2022 | Table 4, p. 7, row 7; `ORC-S3JWROYH6H.3b69fe` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.9 J/mol-atom/K |  | ßBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 30; `ORC-74IBRYGVPL.9b2aec` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.152 J/mol-atom/K |  | ßBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022 | Table 4, p. 7, row 31; `ORC-W6MXWXSSQX.fbcbd4` |  |
+| Entropy of formation; _printed: ΔfS_ | -6.5 J/mol-atom/K |  | αBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022; _cites Liu 2013_ [doi](https://doi.org/10.1016/j.tca.2013.01.029) | Table 4, p. 7, row 25; `ORC-4G4WSLLF6V.4e4d81` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.4 J/mol-atom/K |  | αBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022 | Table 4, p. 7, row 27; `ORC-CXCBH3UHHB.1422e2` |  |
+| Entropy of formation; _printed: ΔfS_ | -10.175 J/mol-atom/K |  | αBiRb3; _alloy: Rb 0.75_ | model | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 26; `ORC-PWASQJLE5Z.241444` |  |
 | Entropy of formation; _printed: ΔfS_ | -2.9 J/mol-atom/K ± 5 | 298.15 | Bi2Rb; _alloy: Rb 0.333333_ | experimental | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 1; `ORC-6SOWRE2DF4.d74829` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.5 per mol-atom | 298.15 | Bi2Rb; _alloy: Rb 0.333333_ | model | [2] Liu 2013 | Table 3, p. 4, row 2; `ORC-CFR5WXZQMW.bb75ad` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.5 per mol-atom | 298.15 | Bi2Rb; _alloy: Rb 0.333333_ | model | [2] Liu 2013 | Table 3, p. 4, row 2; `ORC-CFR5WXZQMW.08d89a` |  |
 | Entropy of formation; _printed: ΔfS_ | -2.9 per mol-atom ± 5 | 298.15 | Bi2Rb; _alloy: Rb 0.333333_ | experimental | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 1; `ORC-FYYOWDSXY7.b5f9fa` |  |
 | Entropy of formation; _printed: ΔfS_ | -10 J/mol-atom/K ± 5.4 | 298.15 | Bi2Rb3; _alloy: Rb 0.6_ | experimental | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 17; `ORC-3JGPW3I75H.142dc2` |  |
-| Entropy of formation; _printed: ΔfS_ | -5.6 per mol-atom | 298.15 | Bi2Rb3; _alloy: Rb 0.6_ | model | [2] Liu 2013 | Table 3, p. 4, row 6; `ORC-J4LLNU7ANU.2dabea` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.88 J/mol-atom/K | 298.15 | Bi2Rb3; _alloy: Rb 0.6_ | experimental | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 20; `ORC-VJRN7UJYRI.b21475` |  |
+| Entropy of formation; _printed: ΔfS_ | -5.6 per mol-atom | 298.15 | Bi2Rb3; _alloy: Rb 0.6_ | model | [2] Liu 2013 | Table 3, p. 4, row 6; `ORC-J4LLNU7ANU.71da82` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.88 J/mol-atom/K | 298.15 | Bi2Rb3; _alloy: Rb 0.6_ | experimental | [1] Dziri 2022; _cites Cao 2014_ [doi](https://doi.org/10.1016/j.calphad.2014.04.001) | Table 4, p. 7, row 20; `ORC-VJRN7UJYRI.8cb3c0` |  |
 | Entropy of formation; _printed: ΔfS_ | -10 per mol-atom ± 5.4 | 298.15 | Bi2Rb3; _alloy: Rb 0.6_ | experimental | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 5; `ORC-ZLFZ4DAOH5.6398a7` |  |
 | Entropy of formation; _printed: ΔfS_ | -9.2 J/mol-atom/K ± 5.4 | 298.15 | Bi4Rb5; _alloy: Rb 0.555556_ | experimental | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 10; `ORC-2MQEBRH4MW.d9ca52` |  |
-| Entropy of formation; _printed: ΔfS_ | 12.97 J/mol-atom/K | 298.15 | Bi4Rb5; _alloy: Rb 0.555556_ | experimental | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 11; `ORC-5OEWEA7JA4.4457b0` |  |
+| Entropy of formation; _printed: ΔfS_ | 12.97 J/mol-atom/K | 298.15 | Bi4Rb5; _alloy: Rb 0.555556_ | experimental | [1] Dziri 2022; _cites Petric 1988_ [doi](https://doi.org/10.1149/1.2095424) | Table 4, p. 7, row 11; `ORC-5OEWEA7JA4.d6c2c7` |  |
 | Entropy of formation; _printed: ΔfS_ | -9.2 per mol-atom ± 5.4 | 298.15 | Bi4Rb5; _alloy: Rb 0.555556_ | experimental | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 3; `ORC-QY723YGZVX.35eeb0` |  |
-| Entropy of formation; _printed: ΔfS_ | -4.9 per mol-atom | 298.15 | Bi4Rb5; _alloy: Rb 0.555556_ | model | [2] Liu 2013 | Table 3, p. 4, row 4; `ORC-WFUQ63K5LP.7ad6e4` |  |
-| Entropy of formation; _printed: ΔfS_ | -6.5 per mol-atom | 298.15 | BiRb3; _alloy: Rb 0.75_ | model | [2] Liu 2013 | Table 3, p. 4, row 8; `ORC-J24K2UQDTW.f16af5` |  |
+| Entropy of formation; _printed: ΔfS_ | -4.9 per mol-atom | 298.15 | Bi4Rb5; _alloy: Rb 0.555556_ | model | [2] Liu 2013 | Table 3, p. 4, row 4; `ORC-WFUQ63K5LP.81a2be` |  |
+| Entropy of formation; _printed: ΔfS_ | -6.5 per mol-atom | 298.15 | BiRb3; _alloy: Rb 0.75_ | model | [2] Liu 2013 | Table 3, p. 4, row 8; `ORC-J24K2UQDTW.790e69` |  |
 | Entropy of formation; _printed: ΔfS_ | -9.6 per mol-atom ± 5.9 | 298.15 | BiRb3; _alloy: Rb 0.75_ | experimental | [2] Liu 2013; _cites Voronin 1974_ | Table 3, p. 4, row 7; `ORC-L2ABXXVCC4.9d94f6` |  |
 | Entropy of formation; _printed: ΔfS_ | -9.6 J/mol-atom/K ± 5.9 | 298.15 | αBiRb3; _alloy: Rb 0.75_ | experimental | [1] Dziri 2022; _cites Voronin 1974_ | Table 4, p. 7, row 24; `ORC-RZXTTI2S6E.2246b1` |  |
 
@@ -311,10 +311,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -324,42 +324,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

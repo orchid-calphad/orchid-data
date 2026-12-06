@@ -14,13 +14,13 @@ Table: Enthalpy of formation of Ge7Li12 reported in the literature (7)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -33.4 kJ/mol-atom | Ge7Li12 | 298.15 | experimental | calorimetry | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 4, p. 4, row 10; `ORC-2YJCXCGONJ` |  |
+| -33.4 kJ/mol-atom | Ge7Li12 | 298.15 | experimental | calorimetry | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 4, p. 4, row 10; `ORC-2YJCXCGONJ.ed1c01` |  |
 | -33.4 kJ/mol-atom ± 1.9 | Ge7Li12 | 298.15 | experimental | drop solution calorimetry (Sn bath) | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 4, p. 4, row 20; `ORC-JPAL3RXMNJ` |  |
-| -32.6 kJ/mol-atom | Ge7Li12 | 298.15 | experimental | calorimetry | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 4, p. 4, row 11; `ORC-WDHJHBOBOJ` |  |
+| -32.6 kJ/mol-atom | Ge7Li12 | 298.15 | experimental | calorimetry | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 4, p. 4, row 11; `ORC-WDHJHBOBOJ.cd3f1c` |  |
 | -32.2 kJ/mol-atom ± 1.9 | Ge7Li12 | 298.15 | experimental | experiment | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 10, p. 8, row 10; `ORC-WZQAODEBEC.5de7d8` |  |
-| -36.407 kJ/mol-atom | Ge7Li12 | 0 | model |  | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 12; `ORC-5QDKXML7TZ` |  |
-| -33.782 kJ/mol-atom | Ge7Li12 | 0 | model | Calphad | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 10, p. 8, row 11; `ORC-OP52P5KE4T` |  |
-| -32.131 kJ/mol-atom | Ge7Li12 | 0 | DFT | ab initio | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 10, p. 8, row 9; `ORC-FLYJ7UHGWF` |  |
+| -36.407 kJ/mol-atom | Ge7Li12 | 0 | model |  | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022; _cites modeled stoichiometry of the phases based on Gruttner \[23\] description whereas this work adopts ab initio findings_ | Table 10, p. 8, row 12; `ORC-5QDKXML7TZ.c022b8` |  |
+| -33.782 kJ/mol-atom | Ge7Li12 | 0 | model | Calphad | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 10, p. 8, row 11; `ORC-OP52P5KE4T.6a65b2` |  |
+| -32.131 kJ/mol-atom | Ge7Li12 | 0 | DFT | ab initio | [Ge–Li](https://data.orchid-project.org/systems/GE-LI.html) | [1] Gierlotka 2022 | Table 10, p. 8, row 9; `ORC-FLYJ7UHGWF.7131bb` |  |
 
 ### Uncertainty budget
 
@@ -56,9 +56,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -68,33 +68,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

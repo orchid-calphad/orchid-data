@@ -1,10 +1,10 @@
 # Fe system
 
-> Fe system: 58 accepted literature values (crystal structure 22, phase transition 18, formation 9, invariant reaction 6) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Fe system: 56 accepted literature values (crystal structure 22, phase transition 18, formation 9, invariant reaction 6) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/FE.html · Markdown: https://data.orchid-project.org/systems/FE.md
 
-58 accepted literature values from 18 paper(s) (experimental 14, model 18, DFT 13, unspecified 13); 0 calculated phase diagram(s). 5 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+56 accepted literature values from 17 paper(s) (experimental 14, model 17, DFT 12, unspecified 13); 0 calculated phase diagram(s). 7 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/FE.json) · [CSV](https://data.orchid-project.org/systems/FE.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#FE) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/FE.html) · [Markdown](https://data.orchid-project.org/systems/FE.md)
 
@@ -13,8 +13,8 @@ Table: Accepted values by evidence class
 | Evidence class | Values |
 |---|---:|
 | experimental | 14 |
-| model | 18 |
-| DFT | 13 |
+| model | 17 |
+| DFT | 12 |
 | unspecified | 13 |
 
 Table: Accepted values by property group
@@ -25,7 +25,6 @@ Table: Accepted values by property group
 | phase transition | 18 |
 | formation | 9 |
 | mixing / partial | 1 |
-| activity / EMF / Gibbs energy | 2 |
 | crystal structure | 22 |
 
 ## Invariant reactions (literature)
@@ -49,15 +48,15 @@ Table: Enthalpies of formation, Fe system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe |  | 0 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Witusiewicz 2011 | Table 4, p. 10, row 2; `ORC-QBOTFZWBG7.afbce8` |  |
-| Fe |  | 0 kJ/mol (basis unstated) |  | unspecified |  |  | [4] Ohtani 2004 | Table 2, p. 2, row 1; `ORC-XMBT23SIIA` |  |
-| Fe A1 |  | 9.3 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 2; `ORC-VSGLXAXM3J` |  |
-| Fe A1 |  | 16.3 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 3; `ORC-TAY7NPR32I` |  |
-| Fe A2 |  | 0 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 1; `ORC-TEB4Q3H7K5` |  |
-| Laves C14 |  | 28.3674 kJ/mol (basis unstated) |  | unspecified |  |  | [6] Liang 2024 | Table 6, p. 10, row 4; `ORC-CF7CK6NK4E` |  |
-| Laves C14 |  | 28.3674 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Liang 2024 | Table 6, p. 10, row 3; `ORC-TEAUP63CJH` |  |
-| σ |  | 17.3 kJ/mol-atom | 0 | DFT |  |  | [7] Jacob 2018; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 2, p. 5, row 8; `ORC-UXZ4TCJPOA` |  |
-| σ |  | 25.8 kJ/mol-atom | 0 | DFT |  |  | [7] Jacob 2018; _cites Pavlu 2010_ | Table 2, p. 5, row 9; `ORC-SGJBA3K63H` |  |
+| Fe |  | 0 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Witusiewicz 2011 | Table 4, p. 10, row 2; `ORC-QBOTFZWBG7.f99640` |  |
+| Fe |  | 0 kJ/mol (basis unstated) |  | unspecified |  |  | [4] Ohtani 2004 | Table 2, p. 2, row 1; `ORC-XMBT23SIIA.3ef9a9` |  |
+| Fe A1 |  | 9.3 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 2; `ORC-VSGLXAXM3J.00185a` |  |
+| Fe A1 |  | 16.3 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 3; `ORC-TAY7NPR32I.f3a9d4` |  |
+| Fe A2 |  | 0 kJ/mol-atom | 0 | DFT |  |  | [5] Cacciamani 2010 | Table 3, p. 7, row 1; `ORC-TEB4Q3H7K5.e9a0f3` |  |
+| Laves C14 |  | 28.3674 kJ/mol (basis unstated) |  | unspecified |  |  | [6] Liang 2024 | Table 6, p. 10, row 4; `ORC-CF7CK6NK4E.8c9b40` |  |
+| Laves C14 |  | 28.3674 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Liang 2024 | Table 6, p. 10, row 3; `ORC-TEAUP63CJH.024db2` |  |
+| σ |  | 17.3 kJ/mol-atom | 0 | DFT |  |  | [7] Jacob 2018; _cites Sluiter 2006_ [doi](https://doi.org/10.1016/j.calphad.2006.09.002) | Table 2, p. 5, row 8; `ORC-UXZ4TCJPOA.6b8e31` |  |
+| σ |  | 25.8 kJ/mol-atom | 0 | DFT |  |  | [7] Jacob 2018; _cites Pavlu 2010_ | Table 2, p. 5, row 9; `ORC-SGJBA3K63H.643844` |  |
 
 ## Other properties
 
@@ -92,16 +91,7 @@ Table: Mixing / partial, Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 1873 | liquid; _alloy: Fe 1_ | experimental | [11] Turchanin 2003 | Table 1, p. 3, row 14; `ORC-UAPYVGKOWO.f8ffe3` |  |
-
-### Activity / EMF / Gibbs energy (2)
-
-Table: Activity / EMF / Gibbs energy, Fe system
-
-| Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
-|---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: Gm(ω)-Gm(β)_ | 9962 J/mol | 0 | UNKNOWN; _alloy: Fe 1_ | model | [12] Yan 2016 | Table 4, p. 5, row 10; `ORC-EFKKAKGPQW` |  |
-| Gibbs energy; _printed: Gm(ω)-Gm(β)_ | 27904 J/mol | 0 | UNKNOWN; _alloy: Fe 1_ | DFT | [12] Yan 2016 | Table 4, p. 5, row 9; `ORC-T3UNHKLBFC` |  |
+| Enthalpy of mixing; _printed: ΔH_ | 0 kJ/mol (basis unstated) | 1873 | liquid; _alloy: Fe 1_ | experimental | [11] Turchanin 2003 | Table 1, p. 3, row 14; `ORC-UAPYVGKOWO.82f83d` |  |
 
 ### Crystal structure (22)
 
@@ -109,28 +99,28 @@ Table: Crystal structure, Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a | 2.8368 Å |  | bcc; _alloy: Fe 1_ | DFT | [13] Xiong 2011 | Table 1, p. 5, row 1; `ORC-ATSU46XDZK.342ce1` |  |
-| Lattice a | 3.448 Å |  | fcc; _alloy: Fe 1_ | model | [14] Kim 2011 | Table 1, p. 2, row 4; `ORC-HYGY2LT3JK` |  |
-| Lattice a | 3.647 Å |  | fcc; _alloy: Fe 1_ | model | [14] Kim 2011 | Table 1, p. 2, row 6; `ORC-OXF4LMWOQJ` |  |
-| Lattice a | 3.446 Å |  | fcc; _alloy: Fe 1_ | model | [14] Kim 2011 | Table 1, p. 2, row 5; `ORC-QZGSVGUAH2` |  |
-| Lattice a | 2.833 Å | 0 | αFe | DFT | [15] Fan 2021 | Table 1, p. 3, row 1; `ORC-775BLY4ACQ` |  |
-| Lattice a | 2.802 Å |  | αFe | model | [15] Fan 2021; _cites Yu 2009_ | Table 1, p. 3, row 3; `ORC-GHLVVOCORV` |  |
-| Lattice a | 2.827 Å |  | αFe; _alloy: Fe 1_ | DFT | [16] Ohno 2008 | Table 2, p. 3, row 40; `ORC-KFZ6ZJTYN5` |  |
-| Lattice a | 2.8665 Å | 298.15 | (αFe); _alloy: Fe 1_ | model | [17] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 9; `ORC-H4TYGHAYIY.e3886e` |  |
-| Lattice a | 3.6467 Å | 298.15 | (γFe); _alloy: Fe 1_ | model | [17] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 10; `ORC-XRHL5RRSJZ` |  |
-| Lattice a | 2.9793 Å | 298.15 | (δFe); _alloy: Fe 1_ | model | [17] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 11; `ORC-X7WH2WVX5M.de6ea8` |  |
-| Lattice a | 2.8665 Å | 298.15 | αFe | unspecified | [18] Chatain 2003; _cites David_ | Table 2, p. 3, row 1; `ORC-H6HZA2SSUW` |  |
-| Lattice a | 2.867 Å | 298.15 | αFe; _alloy: Fe 1_ | experimental | [16] Ohno 2008; _cites King 1981_ [doi](https://doi.org/10.1007/bf02868307) | Table 2, p. 3, row 39; `ORC-NUKKUS42UO` |  |
-| Lattice a | 2.842 Å | 298.15 | αFe | experimental | [15] Fan 2021; _cites Wilburn 1978_ | Table 1, p. 3, row 2; `ORC-YOKXOGFGJ4` |  |
-| Lattice a | 3.6467 Å | 298.15 | γFe | unspecified | [18] Chatain 2003; _cites David_ | Table 2, p. 3, row 2; `ORC-HBAYZZTBUC` |  |
-| Lattice a | 3.66 Å | 298.15 | γFe | experimental | [15] Fan 2021; _cites Braun 1965_ [doi](https://doi.org/10.1002/pssb.19650120142) | Table 1, p. 3, row 4; `ORC-Z6Q7DXNWDK` |  |
-| Lattice a | 2.9315 Å | 298.15 | δFe | unspecified | [18] Chatain 2003; _cites David_ | Table 2, p. 3, row 3; `ORC-7LLDCBIBVC` |  |
-| Lattice a | 2.932 Å | 298.15 | δFe | experimental | [15] Fan 2021; _cites Basinski 1955_ [doi](https://doi.org/10.1098/rspa.1955.0102) | Table 1, p. 3, row 5; `ORC-AKUMFQ4VHA` |  |
-| Lattice c | 4.947 Å | 298.15 | (αFe); _alloy: Fe 1_ | model | [17] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 9; `ORC-H4TYGHAYIY.90ba93` |  |
-| Lattice c | 5.6196 Å | 298.15 | (δFe); _alloy: Fe 1_ | model | [17] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 11; `ORC-X7WH2WVX5M.dfc2d9` |  |
-| lattice unspecified axis; _printed: a0_ | 3.7 Å | 0 | Fe A1; _alloy: Fe 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 3; `ORC-3LAIPUIHBU` |  |
-| lattice unspecified axis; _printed: a0_ | 3.5 Å | 0 | Fe A1; _alloy: Fe 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 2; `ORC-3V56MDS4HX` |  |
-| lattice unspecified axis; _printed: a0_ | 2.826 Å | 0 | Fe A2; _alloy: Fe 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 1; `ORC-D2LUX2VYXK` |  |
+| Lattice a | 2.8368 Å |  | bcc; _alloy: Fe 1_ | DFT | [12] Xiong 2011 | Table 1, p. 5, row 1; `ORC-ATSU46XDZK.342ce1` |  |
+| Lattice a | 3.448 Å |  | fcc; _alloy: Fe 1_ | model | [13] Kim 2011 | Table 1, p. 2, row 4; `ORC-HYGY2LT3JK` |  |
+| Lattice a | 3.647 Å |  | fcc; _alloy: Fe 1_ | model | [13] Kim 2011 | Table 1, p. 2, row 6; `ORC-OXF4LMWOQJ` |  |
+| Lattice a | 3.446 Å |  | fcc; _alloy: Fe 1_ | model | [13] Kim 2011 | Table 1, p. 2, row 5; `ORC-QZGSVGUAH2` |  |
+| Lattice a | 2.833 Å | 0 | αFe | DFT | [14] Fan 2021 | Table 1, p. 3, row 1; `ORC-775BLY4ACQ` |  |
+| Lattice a | 2.802 Å |  | αFe | model | [14] Fan 2021; _cites Yu 2009_ | Table 1, p. 3, row 3; `ORC-GHLVVOCORV` |  |
+| Lattice a | 2.827 Å |  | αFe; _alloy: Fe 1_ | DFT | [15] Ohno 2008 | Table 2, p. 3, row 40; `ORC-KFZ6ZJTYN5` |  |
+| Lattice a | 2.8665 Å | 298.15 | (αFe); _alloy: Fe 1_ | model | [16] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 9; `ORC-H4TYGHAYIY.e3886e` |  |
+| Lattice a | 3.6467 Å | 298.15 | (γFe); _alloy: Fe 1_ | model | [16] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 10; `ORC-XRHL5RRSJZ` |  |
+| Lattice a | 2.9793 Å | 298.15 | (δFe); _alloy: Fe 1_ | model | [16] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 11; `ORC-X7WH2WVX5M.de6ea8` |  |
+| Lattice a | 2.8665 Å | 298.15 | αFe | unspecified | [17] Chatain 2003; _cites David_ | Table 2, p. 3, row 1; `ORC-H6HZA2SSUW` |  |
+| Lattice a | 2.867 Å | 298.15 | αFe; _alloy: Fe 1_ | experimental | [15] Ohno 2008; _cites King 1981_ [doi](https://doi.org/10.1007/bf02868307) | Table 2, p. 3, row 39; `ORC-NUKKUS42UO` |  |
+| Lattice a | 2.842 Å | 298.15 | αFe | experimental | [14] Fan 2021; _cites Wilburn 1978_ | Table 1, p. 3, row 2; `ORC-YOKXOGFGJ4` |  |
+| Lattice a | 3.6467 Å | 298.15 | γFe | unspecified | [17] Chatain 2003; _cites David_ | Table 2, p. 3, row 2; `ORC-HBAYZZTBUC` |  |
+| Lattice a | 3.66 Å | 298.15 | γFe | experimental | [14] Fan 2021; _cites Braun 1965_ [doi](https://doi.org/10.1002/pssb.19650120142) | Table 1, p. 3, row 4; `ORC-Z6Q7DXNWDK` |  |
+| Lattice a | 2.9315 Å | 298.15 | δFe | unspecified | [17] Chatain 2003; _cites David_ | Table 2, p. 3, row 3; `ORC-7LLDCBIBVC` |  |
+| Lattice a | 2.932 Å | 298.15 | δFe | experimental | [14] Fan 2021; _cites Basinski 1955_ [doi](https://doi.org/10.1098/rspa.1955.0102) | Table 1, p. 3, row 5; `ORC-AKUMFQ4VHA` |  |
+| Lattice c | 4.947 Å | 298.15 | (αFe); _alloy: Fe 1_ | model | [16] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 9; `ORC-H4TYGHAYIY.90ba93` |  |
+| Lattice c | 5.6196 Å | 298.15 | (δFe); _alloy: Fe 1_ | model | [16] Qin 2014; _cites King 1981_ | Table 2, p. 3, row 11; `ORC-X7WH2WVX5M.dfc2d9` |  |
+| lattice unspecified axis; _printed: a0_ | 3.7 Å | 0 | Fe A1; _alloy: Fe 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 3; `ORC-3LAIPUIHBU.548fc7` |  |
+| lattice unspecified axis; _printed: a0_ | 3.5 Å | 0 | Fe A1; _alloy: Fe 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 2; `ORC-3V56MDS4HX.ebb9bd` |  |
+| lattice unspecified axis; _printed: a0_ | 2.826 Å | 0 | Fe A2; _alloy: Fe 1_ | DFT | [5] Cacciamani 2010 | Table 3, p. 7, row 1; `ORC-D2LUX2VYXK.0366d5` |  |
 
 ## Sources
 
@@ -147,18 +137,17 @@ Reporting papers the values were read from (a value cited from another work name
 9. S. Kardellass, C. Servant, N. Selhaoui, A. Iddaoudi, M. Ait Amar, L. Bouirden, A thermodynamic assessment of the Iron+Holmium phase diagram, The Journal of Chemical Thermodynamics 74, 78-84 (2014). [doi:10.1016/j.jct.2013.11.037](https://doi.org/10.1016/j.jct.2013.11.037)
 10. Zhangting He, Qing Chen, Malin Selleby, Third Generation Calphad for Key Elements, J. Phase Equilib. Diffus. 45, 1163-1181 (2024). [doi:10.1007/s11669-024-01166-z](https://doi.org/10.1007/s11669-024-01166-z)
 11. M. A. Turchanin, P. G. Agraval, I. V. Nikolaenko, Thermodynamics of alloys and phase equilibria in the copper-iron system, JPE 24, 307-319 (2003). [doi:10.1361/105497103770330280](https://doi.org/10.1361/105497103770330280)
-12. Jia-Yi Yan, G.B. Olson, Computational thermodynamics and kinetics of displacive transformations in titanium-based alloys, Journal of Alloys and Compounds 673, 441-454 (2016). [doi:10.1016/j.jallcom.2016.02.251](https://doi.org/10.1016/j.jallcom.2016.02.251)
-13. W. Xiong, H. Zhang, L. Vitos, M. Selleby, Magnetic phase diagram of the Fe–Ni system, Acta Materialia 59, 521-530 (2011). [doi:10.1016/j.actamat.2010.09.055](https://doi.org/10.1016/j.actamat.2010.09.055)
-14. DongEung Kim, James E. Saal, Liangcai Zhou, ShunLi Shang, Yong Du, Zi-Kui Liu, Thermodynamic modeling of fcc order/disorder transformations in the Co–Pt system, Calphad 35, 323-330 (2011). [doi:10.1016/j.calphad.2011.04.005](https://doi.org/10.1016/j.calphad.2011.04.005)
-15. Ling Fan, Chen Shen, Kun Hu, Huashan Liu, Hongbin Zhang, DFT Calculations and Thermodynamic Re-Assessment of the Fe-Y Binary System, J. Phase Equilib. Diffus. 42, 348-362 (2021). [doi:10.1007/s11669-021-00887-9](https://doi.org/10.1007/s11669-021-00887-9)
-16. Munekazu Ohno, Kanji Yoh, Thermodynamic modeling of the system As–Fe combined with first-principles total energy calculations, Journal of Crystal Growth 310, 2751-2759 (2008). [doi:10.1016/j.jcrysgro.2008.02.017](https://doi.org/10.1016/j.jcrysgro.2008.02.017)
-17. Aning Qin, Rong Wang, Yaru Wang, Jiong Wang, Shuhong Liu, Kaiming Cheng et al., Thermodynamic assessment of the Cd–X (X=Sn, Mn, Fe) systems, Calphad 47, 83-91 (2014). [doi:10.1016/j.calphad.2014.06.006](https://doi.org/10.1016/j.calphad.2014.06.006)
-18. S. Chatain, C. Guéneau, D. Labroche, O. Dugne, J. Rogez, Thermodynamic assessment of the Fe-U binary system, JPE 24, 122-131 (2003). [doi:10.1361/105497103770330730](https://doi.org/10.1361/105497103770330730)
+12. W. Xiong, H. Zhang, L. Vitos, M. Selleby, Magnetic phase diagram of the Fe–Ni system, Acta Materialia 59, 521-530 (2011). [doi:10.1016/j.actamat.2010.09.055](https://doi.org/10.1016/j.actamat.2010.09.055)
+13. DongEung Kim, James E. Saal, Liangcai Zhou, ShunLi Shang, Yong Du, Zi-Kui Liu, Thermodynamic modeling of fcc order/disorder transformations in the Co–Pt system, Calphad 35, 323-330 (2011). [doi:10.1016/j.calphad.2011.04.005](https://doi.org/10.1016/j.calphad.2011.04.005)
+14. Ling Fan, Chen Shen, Kun Hu, Huashan Liu, Hongbin Zhang, DFT Calculations and Thermodynamic Re-Assessment of the Fe-Y Binary System, J. Phase Equilib. Diffus. 42, 348-362 (2021). [doi:10.1007/s11669-021-00887-9](https://doi.org/10.1007/s11669-021-00887-9)
+15. Munekazu Ohno, Kanji Yoh, Thermodynamic modeling of the system As–Fe combined with first-principles total energy calculations, Journal of Crystal Growth 310, 2751-2759 (2008). [doi:10.1016/j.jcrysgro.2008.02.017](https://doi.org/10.1016/j.jcrysgro.2008.02.017)
+16. Aning Qin, Rong Wang, Yaru Wang, Jiong Wang, Shuhong Liu, Kaiming Cheng et al., Thermodynamic assessment of the Cd–X (X=Sn, Mn, Fe) systems, Calphad 47, 83-91 (2014). [doi:10.1016/j.calphad.2014.06.006](https://doi.org/10.1016/j.calphad.2014.06.006)
+17. S. Chatain, C. Guéneau, D. Labroche, O. Dugne, J. Rogez, Thermodynamic assessment of the Fe-U binary system, JPE 24, 122-131 (2003). [doi:10.1361/105497103770330730](https://doi.org/10.1361/105497103770330730)
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -168,22 +157,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

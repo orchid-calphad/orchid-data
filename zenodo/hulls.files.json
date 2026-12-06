@@ -1,8 +1,8 @@
 {
  "record": "hulls",
  "title": "ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)",
- "version": "2026.10",
- "bundle": "orchid-hulls-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-hulls-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -19,12 +19,12 @@
  ],
  "exclude": [],
  "n_files": 18202,
- "total_bytes": 129711348,
+ "total_bytes": 129713138,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "hulls/CITATION.cff",
@@ -91028,8 +91028,8 @@
   },
   {
    "path": "zenodo/hulls.metadata.json",
-   "bytes": 12375,
-   "sha256": "2c0d9b904760f28fed607aacc5eadab5c45fcce4d1cd0ebda5b3b19a3d32496e"
+   "bytes": 13210,
+   "sha256": "9ffbd9f2798f9306ab0ca2d443253848bd8db0c2689c750f272a9d1275ca7693"
   }
  ]
 }

@@ -12,16 +12,16 @@ Table: Phases of the Ag–Ca system (10)
 
 | Phase | Structure | Basis | Stability (calculated) | Literature values | TDB models |
 |---|---|---|---|---:|---:|
-| [AG2CA](#phase-ag-ca-ag2ca); _phase:ag-ca:ag2ca_ | Hg2K · oI12 · Imma (74) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 3 of 3 calculated diagram(s): 300–870.07 K, x(Ca) 0.33333–0.33333 | 9 | 3 |
+| [AG2CA](#phase-ag-ca-ag2ca); _phase:ag-ca:ag2ca_ | Hg2K · oI12 · Imma (74) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 3 of 3 calculated diagram(s): 300–870.07 K, x(Ca) 0.33333–0.33333 | 12 | 3 |
 | [AG3CA5_D8L](#phase-ag-ca-ag3ca5-d8l); _phase:ag-ca:ag3ca5-d8l_ | Cr5B3 · D8_l · tI32 · I4/mcm (140) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 300–831.47 K, x(Ca) 0.625–0.625 | 14 | 3 |
-| [AG7CA2](#phase-ag-ca-ag7ca2); _phase:ag-ca:ag7ca2_ | Ag7Yb2 · oC36 · Cmcm (63) | tier B: DFT-supported (unique MP + OQMD match) | stable in 3 of 3 calculated diagram(s): 300–1003.95 K, x(Ca) 0.22222–0.22222 | 13 | 3 |
+| [AG7CA2](#phase-ag-ca-ag7ca2); _phase:ag-ca:ag7ca2_ | Ag7Yb2 · oC36 · Cmcm (63) | tier B: DFT-supported (unique MP + OQMD match) | stable in 3 of 3 calculated diagram(s): 300–1003.95 K, x(Ca) 0.22222–0.22222 | 21 | 3 |
 | [AG9CA2_C15B](#phase-ag-ca-ag9ca2-c15b); _phase:ag-ca:ag9ca2-c15b_ |  | needs_review | stable in 3 of 3 calculated diagram(s): 300–961.37 K, x(Ca) 0.18182–0.18182 | 14 | 3 |
 | [AGCA_B33](#phase-ag-ca-agca-b33); _phase:ag-ca:agca-b33_ | CrB · B33 · oC8 · Cmcm (63) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 300–938.26 K, x(Ca) 0.5–0.5 | 15 | 3 |
-| [AGCA3](#phase-ag-ca-agca3); _phase:ag-ca:agca3_ | (AgCa3) · oC16 · Cmcm (63) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 3 of 3 calculated diagram(s): 300–756.75 K, x(Ca) 0.75–0.75 | 16 | 3 |
+| [AGCA3](#phase-ag-ca-agca3); _phase:ag-ca:agca3_ | (AgCa3) · oC16 · Cmcm (63) | tier C: assessor-stated (Hallstedt 2025 crystallographic table) | stable in 3 of 3 calculated diagram(s): 300–756.75 K, x(Ca) 0.75–0.75 | 21 | 3 |
 | [BCC_A2](#phase-ag-ca-bcc-a2); _phase:ag-ca:bcc-a2_ | W · A2 · cI2 · Im-3m (229) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 301.06–2500 K, x(Ca) 0.99993–1 | 6 | 3 |
 | [FCC_A1](#phase-ag-ca-fcc-a1); _phase:ag-ca:fcc-a1_ | Cu · A1 · cF4 · Fm-3m (225) | tier A: standard phase name | stable in 3 of 3 calculated diagram(s): 300–1296.82 K, x(Ca) 0–1 | 5 | 3 |
 | [HCP_A3](#phase-ag-ca-hcp-a3); _phase:ag-ca:hcp-a3_ | Mg · A3 · hP2 · P6_3/mmc (194) | tier A: standard phase name | not stable in 3 calculated diagram(s) | 0 | 3 |
-| [LIQUID](#phase-ag-ca-liquid); _phase:ag-ca:liquid_ | liquid | liquid | stable in 3 of 3 calculated diagram(s): 736.72–2500 K, x(Ca) 0–1 | 49 | 3 |
+| [LIQUID](#phase-ag-ca-liquid); _phase:ag-ca:liquid_ | liquid | liquid | stable in 3 of 3 calculated diagram(s): 736.72–2500 K, x(Ca) 0–1 | 77 | 3 |
 
 ## AG2CA (Ag–Ca)
 
@@ -31,7 +31,7 @@ Table: Phases of the Ag–Ca system (10)
 - Caveat: not certain from the name or DFT alone (dft_space_group_74_matches_2_structure_types, no_structure_token); structure as stated in the SGTE crystallographic table for this phase name and system
 - Stoichiometry: Ag 0.6667, Ca 0.3333
 - Stability: stable in 3 of 3 calculated diagram(s): 300–870.07 K, x(Ca) 0.33333–0.33333
-- Literature: 9 values (9 accepted) from 2 papers
+- Literature: 12 values (12 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ag-ca:ag2ca)
 
 Names (7): _corpus: _corpus:phase:ag-ca:ag2ca  
@@ -41,21 +41,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:AG2CA, tdb:AgCa-14Bra.tdb:AG2CA, tdb:AgCa-96Che-LB.tdb
 
 ### TDB models of AG2CA (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): AG2CA, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): AG2CA, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 53: PHASE AG2CA % 2 2 1 !
 54: CONST AG2CA : AG : CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): AG2CA, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): AG2CA, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 50: PHASE AG2CA % 2 2 1 !
 51: CONST AG2CA : AG : CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): AG2CA, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): AG2CA, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 55: PHASE AG2CA % 2 2 1 !
@@ -89,21 +89,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:AG3CA5_D8L, tdb:AgCa-14Bra.tdb:AG3CA5_D8L, tdb:AgCa-96
 
 ### TDB models of AG3CA5_D8L (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): AG3CA5_D8L, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): AG3CA5_D8L, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 63: PHASE AG3CA5_D8L % 2 3 5 !
 64: CONST AG3CA5_D8L : AG : CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): AG3CA5_D8L, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): AG3CA5_D8L, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 60: PHASE AG3CA5_D8L % 2 3 5 !
 61: CONST AG3CA5_D8L : AG : CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): AG3CA5_D8L, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): AG3CA5_D8L, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 65: PHASE AG3CA5_D8L % 2 3 5 !
@@ -127,7 +127,7 @@ _cited as the source of values for this phase_
 - Structure: Ag7Yb2 · oC36 · Cmcm (63); type `st:ag7yb2-oc36`; tier B: DFT-supported (unique MP + OQMD match); confidence high
 - Stoichiometry: Ag 0.7778, Ca 0.2222
 - Stability: stable in 3 of 3 calculated diagram(s): 300–1003.95 K, x(Ca) 0.22222–0.22222
-- Literature: 13 values (11 accepted) from 2 papers
+- Literature: 21 values (19 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ag-ca:ag7ca2)
 
 Names (8): _corpus: _corpus:phase:ag-ca:ag7ca2  
@@ -139,21 +139,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:AG7CA2, tdb:AgCa-14Bra.tdb:AG7CA2, tdb:AgCa-96Che-LB.t
 
 ### TDB models of AG7CA2 (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): AG7CA2, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): AG7CA2, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 48: PHASE AG7CA2 % 2 7 2 !
 49: CONST AG7CA2 : AG : CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): AG7CA2, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): AG7CA2, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 45: PHASE AG7CA2 % 2 7 2 !
 46: CONST AG7CA2 : AG : CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): AG7CA2, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): AG7CA2, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 50: PHASE AG7CA2 % 2 7 2 !
@@ -193,21 +193,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:AG9CA2_C15B, tdb:AgCa-14Bra.tdb:AG9CA2_C15B, tdb:AgCa-
 
 ### TDB models of AG9CA2_C15B (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): AG9CA2_C15B, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): AG9CA2_C15B, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 43: PHASE AG9CA2_C15B % 2 9 2 !
 44: CONST AG9CA2_C15B : AG : CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): AG9CA2_C15B, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): AG9CA2_C15B, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 40: PHASE AG9CA2_C15B % 2 9 2 !
 41: CONST AG9CA2_C15B : AG : CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): AG9CA2_C15B, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): AG9CA2_C15B, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 44: PHASE AG9CA2_C15B % 2 9 2 !
@@ -241,21 +241,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:AGCA_B33, tdb:AgCa-14Bra.tdb:AGCA_B33, tdb:AgCa-96Che-
 
 ### TDB models of AGCA_B33 (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): AGCA_B33, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): AGCA_B33, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 58: PHASE AGCA_B33 % 2 1 1 !
 59: CONST AGCA_B33 : AG : CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): AGCA_B33, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): AGCA_B33, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 55: PHASE AGCA_B33 % 2 1 1 !
 56: CONST AGCA_B33 : AG : CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): AGCA_B33, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): AGCA_B33, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 60: PHASE AGCA_B33 % 2 1 1 !
@@ -281,7 +281,7 @@ _cited as the source of values for this phase_
 - Caveat: not certain from the name or DFT alone (no_on_hull_entry_in_mp, no_structure_token); structure as stated in the SGTE crystallographic table for this phase name and system
 - Stoichiometry: Ag 0.2500, Ca 0.7500
 - Stability: stable in 3 of 3 calculated diagram(s): 300–756.75 K, x(Ca) 0.75–0.75
-- Literature: 16 values (16 accepted) from 2 papers
+- Literature: 21 values (21 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ag-ca:agca3)
 
 Names (6): _corpus: _corpus:phase:ag-ca:agca3  
@@ -291,21 +291,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:AGCA3, tdb:AgCa-14Bra.tdb:AGCA3, tdb:AgCa-96Che-LB.tdb
 
 ### TDB models of AGCA3 (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): AGCA3, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): AGCA3, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 68: PHASE AGCA3 % 2 1 3 !
 69: CONST AGCA3 : AG : CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): AGCA3, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): AGCA3, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 65: PHASE AGCA3 % 2 1 3 !
 66: CONST AGCA3 : AG : CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): AGCA3, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): AGCA3, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 70: PHASE AGCA3 % 2 1 3 !
@@ -338,21 +338,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:BCC_A2, tdb:AgCa-14Bra.tdb:BCC_A2, tdb:AgCa-96Che-LB.t
 
 ### TDB models of BCC_A2 (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): BCC_A2, type code %B, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): BCC_A2, type code %B, sha256 `426decd914817145…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : AG CA% : VA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): BCC_A2, type code %B, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): BCC_A2, type code %B, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 30: PHASE BCC_A2 %B 2 1 3 !
 31: CONST BCC_A2 : AG CA% : VA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): BCC_A2, type code %B, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): BCC_A2, type code %B, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
@@ -383,21 +383,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:FCC_A1, tdb:AgCa-14Bra.tdb:FCC_A1, tdb:AgCa-96Che-LB.t
 
 ### TDB models of FCC_A1 (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): FCC_A1, type code %A, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): FCC_A1, type code %A, sha256 `426decd914817145…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : AG% CA% : VA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): FCC_A1, type code %A, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): FCC_A1, type code %A, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 25: PHASE FCC_A1 %A 2 1 1 !
 26: CONST FCC_A1 : AG% CA% : VA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): FCC_A1, type code %A, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): FCC_A1, type code %A, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
@@ -429,21 +429,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:HCP_A3, tdb:AgCa-14Bra.tdb:HCP_A3, tdb:AgCa-96Che-LB.t
 
 ### TDB models of HCP_A3 (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): HCP_A3, type code %A, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): HCP_A3, type code %A, sha256 `426decd914817145…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : AG CA : VA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): HCP_A3, type code %A, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): HCP_A3, type code %A, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 35: PHASE HCP_A3 %A 2 1 0.5 !
 36: CONST HCP_A3 : AG CA : VA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): HCP_A3, type code %A, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): HCP_A3, type code %A, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
@@ -462,7 +462,7 @@ _assessment that models this phase_
 - Id: `phase:ag-ca:liquid`; status `assigned`
 - Structure: liquid; type `st:liquid`; liquid; confidence high
 - Stability: stable in 3 of 3 calculated diagram(s): 736.72–2500 K, x(Ca) 0–1
-- Literature: 49 values (47 accepted) from 2 papers
+- Literature: 77 values (75 accepted) from 2 papers
 - Interactive: [phase registry entry](https://orchid-project.org/phases/#phase:ag-ca:liquid)
 
 Names (6): _corpus: _corpus:phase:ag-ca:liquid  
@@ -472,21 +472,21 @@ _tdb: _tdb:AgCa-08Hua.tdb:LIQUID, tdb:AgCa-14Bra.tdb:LIQUID, tdb:AgCa-96Che-LB.t
 
 ### TDB models of LIQUID (3): PHASE and CONSTITUENT statements as written
 
-[AgCa-08Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-08Hua.tdb): LIQUID, type code %, sha256 `426decd914817145…`
+[AgCa-08Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-08Hua.tdb): LIQUID, type code %, sha256 `426decd914817145…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : AG CA : !
 ~~~~
 
-[AgCa-14Bra.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-14Bra.tdb): LIQUID, type code %, sha256 `2e7a57eb5f5fff2b…`
+[AgCa-14Bra.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-14Bra.tdb): LIQUID, type code %, sha256 `2e7a57eb5f5fff2b…`
 
 ~~~~text
 20: PHASE LIQUID:L % 1 1 !
 21: CONST LIQUID:L : AG CA : !
 ~~~~
 
-[AgCa-96Che-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/AgCa-96Che-LB.tdb): LIQUID, type code %, sha256 `9a265c0f2167061b…`
+[AgCa-96Che-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/AgCa-96Che-LB.tdb): LIQUID, type code %, sha256 `9a265c0f2167061b…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
@@ -506,8 +506,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -517,22 +517,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

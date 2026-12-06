@@ -126,25 +126,25 @@ Table: Enthalpies of formation, Ce–Ga system (20)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Ce0.21Ga0.79 |  | -51.5 kJ/mol-atom ± 1.4 | 298.15 | experimental |  |  | [1] Idbenali 2013; _cites F 1998_ | Table 4, p. 6, row 8; `ORC-377G72NYL5.16f26c` |  |
-| Ce0.21Ga0.79 |  | -46.1 kJ/mol-atom | 298.15 | model |  |  | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 7; `ORC-PPWUOCEIXE.cb8335` |  |
+| Ce0.21Ga0.79 |  | -46.1 kJ/mol-atom | 298.15 | model |  |  | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 7; `ORC-PPWUOCEIXE.0f4633` |  |
 | Ce0.21Ga0.79 |  | -36.7 kJ/mol-atom ± 2.9 | 298.15 | experimental |  |  | [1] Idbenali 2013; _cites F 1998_ | Table 4, p. 6, row 6; `ORC-P74KIVIPMK.138e01` |  |
-| Ce3Ga | [Ce3Ga](https://data.orchid-project.org/compounds/Ce3Ga.html) | -50.727 kJ/mol-atom | 298.15 | model | -24.233 (mp-aaaabdme) | -21.97 (oqmd-17084) | [1] Idbenali 2013 | Table 4, p. 6, row 20; `ORC-37LPJAG4ZJ.937fc4` |  |
-| Ce3Ga2 | [Ce3Ga2](https://data.orchid-project.org/compounds/Ce3Ga2.html) | -69.036 kJ/mol-atom | 298.15 | model | -35.389 (mp-aaackyfv) | -44.021 (oqmd-1450840) | [1] Idbenali 2013 | Table 4, p. 6, row 19; `ORC-WI2T4P6TEC.3da4eb` |  |
-| Ce3Ga2 | [Ce3Ga2](https://data.orchid-project.org/compounds/Ce3Ga2.html) | -64.6 kJ/mol-atom | 298.15 | model | -35.389 (mp-aaackyfv) | -44.021 (oqmd-1450840) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 18; `ORC-KJJBW3VXNQ.23db3f` |  |
+| Ce3Ga | [Ce3Ga](https://data.orchid-project.org/compounds/Ce3Ga.html) | -50.727 kJ/mol-atom | 298.15 | model | -24.233 (mp-aaaabdme) | -21.97 (oqmd-17084) | [1] Idbenali 2013 | Table 4, p. 6, row 20; `ORC-37LPJAG4ZJ.937bff` |  |
+| Ce3Ga2 | [Ce3Ga2](https://data.orchid-project.org/compounds/Ce3Ga2.html) | -69.036 kJ/mol-atom | 298.15 | model | -35.389 (mp-aaackyfv) | -44.021 (oqmd-1450840) | [1] Idbenali 2013 | Table 4, p. 6, row 19; `ORC-WI2T4P6TEC.e46011` |  |
+| Ce3Ga2 | [Ce3Ga2](https://data.orchid-project.org/compounds/Ce3Ga2.html) | -64.6 kJ/mol-atom | 298.15 | model | -35.389 (mp-aaackyfv) | -44.021 (oqmd-1450840) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 18; `ORC-KJJBW3VXNQ.37a8bc` |  |
 | CeGa | [CeGa](https://data.orchid-project.org/compounds/CeGa.html) | -71.1 kJ/mol-atom ± 2.7 | 298.15 | experimental | -45.635 (mp-aaacfyim) | -55.036 (oqmd-29083) | [1] Idbenali 2013; _cites F 1998_ | Table 4, p. 6, row 17; `ORC-WAK6DH7EG3.0397c2` |  |
-| CeGa | [CeGa](https://data.orchid-project.org/compounds/CeGa.html) | -70.212 kJ/mol-atom | 298.15 | model | -45.635 (mp-aaacfyim) | -55.036 (oqmd-29083) | [1] Idbenali 2013 | Table 4, p. 6, row 16; `ORC-CZWVHOXBDH.769d07` |  |
-| CeGa | [CeGa](https://data.orchid-project.org/compounds/CeGa.html) | -64.6 kJ/mol-atom | 298.15 | model | -45.635 (mp-aaacfyim) | -55.036 (oqmd-29083) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 15; `ORC-U3MDT2FWU5.312a9b` |  |
+| CeGa | [CeGa](https://data.orchid-project.org/compounds/CeGa.html) | -70.212 kJ/mol-atom | 298.15 | model | -45.635 (mp-aaacfyim) | -55.036 (oqmd-29083) | [1] Idbenali 2013 | Table 4, p. 6, row 16; `ORC-CZWVHOXBDH.500ddc` |  |
+| CeGa | [CeGa](https://data.orchid-project.org/compounds/CeGa.html) | -64.6 kJ/mol-atom | 298.15 | model | -45.635 (mp-aaacfyim) | -55.036 (oqmd-29083) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 15; `ORC-U3MDT2FWU5.83c24d` |  |
 | CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -102.6 kJ/mol-atom ± 0.1 | 298.15 | experimental | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013; _cites Yatsenko 1972_ | Table 4, p. 6, row 9; `ORC-2LFWDBVXDS.10da99` |  |
 | CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -88.9 kJ/mol-atom ± 0.8 | 298.15 | experimental | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013; _cites Vnuchkova 1971_ | Table 4, p. 6, row 10; `ORC-RU5ZAH5SZ4.a45335` |  |
 | CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -84.1 kJ/mol-atom ± 1.9 | 298.15 | experimental | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013; _cites F 1998_ | Table 4, p. 6, row 14; `ORC-KVCKXHNYOJ.5e3d1d` |  |
-| CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -72.036 kJ/mol-atom | 298.15 | model | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013 | Table 4, p. 6, row 12; `ORC-B2ABHRFCI6.381ccf` |  |
-| CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -66.6 kJ/mol-atom | 298.15 | model | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 11; `ORC-FCSAKHB33K.253715` |  |
-| CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -57.382 kJ/mol-atom | 298.15 | model | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013 | Table 4, p. 6, row 13; `ORC-ZRZDG6UDAH.79d7f8` |  |
+| CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -72.036 kJ/mol-atom | 298.15 | model | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013 | Table 4, p. 6, row 12; `ORC-B2ABHRFCI6.df68b6` |  |
+| CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -66.6 kJ/mol-atom | 298.15 | model | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 11; `ORC-FCSAKHB33K.84ab70` |  |
+| CeGa2 | [CeGa2](https://data.orchid-project.org/compounds/CeGa2.html) | -57.382 kJ/mol-atom | 298.15 | model | -56.989 (mp-aaaaadgz) | -66.477 (oqmd-662528) | [1] Idbenali 2013 | Table 4, p. 6, row 13; `ORC-ZRZDG6UDAH.b2f30c` |  |
 | CeGa6_HT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -52.8 kJ/mol-atom ± 3 | 298.15 | experimental | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013; _cites F 1998_ | Table 4, p. 6, row 2; `ORC-3DZQD5VPJE.4e94d2` |  |
-| CeGa6_HT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -51.364 kJ/mol-atom | 298.15 | model | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013 | Table 4, p. 6, row 3; `ORC-I2EZZJHMZT.434fb9` |  |
+| CeGa6_HT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -51.364 kJ/mol-atom | 298.15 | model | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013 | Table 4, p. 6, row 3; `ORC-I2EZZJHMZT.a9fff9` |  |
 | CeGa6_HT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -48.2 kJ/mol-atom ± 3.7 | 298.15 | experimental | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013; _cites F 1998_ | Table 4, p. 6, row 1; `ORC-LUZGT5ZL7C.458ada` |  |
-| CeGa6_LT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -51.56 kJ/mol-atom | 298.15 | model | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013 | Table 4, p. 6, row 4; `ORC-UBPCCC4VRK.44e827` |  |
-| CeGa6_LT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -30.9 kJ/mol-atom | 298.15 | model | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 5; `ORC-IFQYSR23SP.0ad264` |  |
+| CeGa6_LT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -51.56 kJ/mol-atom | 298.15 | model | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013 | Table 4, p. 6, row 4; `ORC-UBPCCC4VRK.1ad160` |  |
+| CeGa6_LT | [CeGa6](https://data.orchid-project.org/compounds/CeGa6.html) | -30.9 kJ/mol-atom | 298.15 | model | -31.098 (mp-aaaaabbj) | -34.197 (oqmd-19608) | [1] Idbenali 2013; _cites Chkhikvadze 1977_ | Table 4, p. 6, row 5; `ORC-IFQYSR23SP.299f49` |  |
 
 ## Other properties
 
@@ -172,10 +172,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -185,42 +185,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

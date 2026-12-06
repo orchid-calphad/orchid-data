@@ -104,39 +104,39 @@ Table: Enthalpies of formation, B–Ti system (33)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ti3B4 |  | -94.3 kJ/mol (basis unstated) |  | model |  |  | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 3, p. 6, row 4; `ORC-KVRM7NJ4EW.340254` |  |
-| Ti3B4 |  | -85.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 3; `ORC-XE5WL7KQBS.58c4fe` |  |
-| TiB |  | -160.247 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Schissel 1962_ [doi](https://doi.org/10.1021/j100814a027) | Table 3, p. 4, row 5; `ORC-ZTR7ID22BV.05fe67` |  |
-| TiB |  | -83 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 1; `ORC-4POSDLSGAJ.844407` |  |
-| TiB |  | -83 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 28; `ORC-N3YFVM7YFG.9eacc9` |  |
-| TiB |  | -82.9 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 26; `ORC-3M5ZMARNTY.1756d8` |  |
-| TiB |  | -82.7 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 25; `ORC-IA7FZJZHY3.0fd3bc` |  |
-| TiB | [TiB](https://data.orchid-project.org/compounds/TiB.html) | -82.5 kJ/mol-atom |  | model | -80.281 (mp-aaaaalqf) | -82.177 (oqmd-28621) | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 29; `ORC-S2SIA7TXDA.4e3392` |  |
-| TiB |  | -82.5 kJ/mol (basis unstated) |  | model |  |  | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 3, p. 6, row 2; `ORC-W35PXIC447.61e21d` |  |
-| TiB |  | -82 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 24; `ORC-3RAC37UJEL.3de74e` |  |
-| TiB |  | -80.1 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 23; `ORC-Y75WZBY7HI.9d5adc` |  |
-| TiB |  | -78.7 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 21; `ORC-GSTJZW4TCT.1b308d` |  |
-| TiB | [TiB](https://data.orchid-project.org/compounds/TiB.html) | -69.3 kJ/mol-atom |  | model | -80.281 (mp-aaaaalqf) | -82.177 (oqmd-28621) | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 22; `ORC-4JLAHREL2Q.f9232e` |  |
-| TiB2 |  | -323.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Guzman 1995_ [doi](https://doi.org/10.1016/0042-207x%2895%2900080-1) | Table 3, p. 4, row 8; `ORC-QPG6PXYTBW.13beb3` |  |
-| TiB2 |  | -319.788 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Akhachinskij 1975_ | Table 3, p. 4, row 12; `ORC-HNJGZWKT7M.4f020f` |  |
+| Ti3B4 |  | -94.3 kJ/mol (basis unstated) |  | model |  |  | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 3, p. 6, row 4; `ORC-KVRM7NJ4EW.f04352` |  |
+| Ti3B4 |  | -85.5 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 3; `ORC-XE5WL7KQBS.a2e2ed` |  |
+| TiB |  | -160.247 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Schissel 1962_ [doi](https://doi.org/10.1021/j100814a027) | Table 3, p. 4, row 5; `ORC-ZTR7ID22BV.bf92ee` |  |
+| TiB |  | -83 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 1; `ORC-4POSDLSGAJ.9a1d87` |  |
+| TiB |  | -83 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 28; `ORC-N3YFVM7YFG.95d46b` |  |
+| TiB |  | -82.9 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 26; `ORC-3M5ZMARNTY.8a5672` |  |
+| TiB |  | -82.7 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 25; `ORC-IA7FZJZHY3.902cda` |  |
+| TiB | [TiB](https://data.orchid-project.org/compounds/TiB.html) | -82.5 kJ/mol-atom |  | model | -80.281 (mp-aaaaalqf) | -82.177 (oqmd-28621) | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 29; `ORC-S2SIA7TXDA.5abafb` |  |
+| TiB |  | -82.5 kJ/mol (basis unstated) |  | model |  |  | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 3, p. 6, row 2; `ORC-W35PXIC447.0bbb0b` |  |
+| TiB |  | -82 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 24; `ORC-3RAC37UJEL.bfae0e` |  |
+| TiB |  | -80.1 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 23; `ORC-Y75WZBY7HI.197d4c` |  |
+| TiB |  | -78.7 kJ/mol-atom | 0 | DFT |  |  | [7] Nakama 2009 | Table 4, p. 7, row 21; `ORC-GSTJZW4TCT.9b7ac8` |  |
+| TiB | [TiB](https://data.orchid-project.org/compounds/TiB.html) | -69.3 kJ/mol-atom |  | model | -80.281 (mp-aaaaalqf) | -82.177 (oqmd-28621) | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 4, p. 7, row 22; `ORC-4JLAHREL2Q.26ca74` |  |
+| TiB2 |  | -323.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Guzman 1995_ [doi](https://doi.org/10.1016/0042-207x%2895%2900080-1) | Table 3, p. 4, row 8; `ORC-QPG6PXYTBW.5ff2a1` |  |
+| TiB2 |  | -319.788 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Akhachinskij 1975_ | Table 3, p. 4, row 12; `ORC-HNJGZWKT7M.2a9e51` |  |
 | TiB2 |  | -314.754 kJ/mol (basis unstated) ± 17.556 | 298.15 | experimental |  |  | [3] Ma 2004; _cites Yurick 1980_ | Table 3, p. 4, row 6; `ORC-UTFN4L7VVT.88d3de` |  |
 | TiB2 |  | -305.34 kJ/mol (basis unstated) ± 6.72 | 298.15 | experimental |  |  | [3] Ma 2004; _cites Yurick 1980_ | Table 3, p. 4, row 7; `ORC-QAIEJY5PLE.87500e` |  |
-| TiB2 |  | -300.96 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Schissel 1959_ | Table 3, p. 4, row 13; `ORC-QPEG3L2UE6.826383` |  |
-| TiB2 |  | -298.2 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Brewer 1955_ [doi](https://doi.org/10.1149/1.2430108) | Table 3, p. 4, row 9; `ORC-GDEHMERE2N.5ceeec` |  |
-| TiB2 |  | -292.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Williams 1961_ [doi](https://doi.org/10.1021/j100829a025) | Table 3, p. 4, row 11; `ORC-LRSVCUE2OP.0741f6` |  |
-| TiB2 |  | -217.32 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Schissel 1962_ [doi](https://doi.org/10.1021/j100814a027) | Table 3, p. 4, row 10; `ORC-GFIVUOES6R.43fb3d` |  |
-| TiB2 |  | -109.7 kJ/mol (basis unstated) |  | model |  |  | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 3, p. 6, row 10; `ORC-KY5I2XDXKX.14565f` |  |
-| TiB2 |  | -105.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 9; `ORC-UB7DRKET3L.371556` |  |
-| TiB2 |  | -83.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 8; `ORC-UI5E6TR7KM.1ef761` |  |
-| TiB2 |  | -78.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 11; `ORC-LTAEBAXAWN.5f65c5` |  |
-| TiB2 |  | -68.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 12; `ORC-UU5R7M4IN3.9997ab` |  |
-| TiB2 |  | -68.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 7; `ORC-4ULIDESGEF.1b9e6e` |  |
-| TiB2 |  | -56.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 13; `ORC-PKGEULRMEB.314450` |  |
-| TiB2 |  | -46.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 14; `ORC-JLUPVVRQUU.ecc2a4` |  |
-| TiB2 |  | -32.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 6; `ORC-YGN43ZTDKN.e65f5a` |  |
-| TiB2 |  | -21.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 15; `ORC-OAP5KRTSD6.2f3b9b` |  |
-| TiB2 |  | 35 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 5; `ORC-56Q6CELU3R.5c5328` |  |
-| TiB2 |  | 68.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 16; `ORC-MSD3PBGDPM.ac36b6` |  |
+| TiB2 |  | -300.96 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Schissel 1959_ | Table 3, p. 4, row 13; `ORC-QPEG3L2UE6.390305` |  |
+| TiB2 |  | -298.2 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Brewer 1955_ [doi](https://doi.org/10.1149/1.2430108) | Table 3, p. 4, row 9; `ORC-GDEHMERE2N.555a7a` |  |
+| TiB2 |  | -292.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Williams 1961_ [doi](https://doi.org/10.1021/j100829a025) | Table 3, p. 4, row 11; `ORC-LRSVCUE2OP.614465` |  |
+| TiB2 |  | -217.32 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] Ma 2004; _cites Schissel 1962_ [doi](https://doi.org/10.1021/j100814a027) | Table 3, p. 4, row 10; `ORC-GFIVUOES6R.dda41a` |  |
+| TiB2 |  | -109.7 kJ/mol (basis unstated) |  | model |  |  | [7] Nakama 2009; _cites Witusiewicz 2008_ [doi](https://doi.org/10.1016/j.jallcom.2007.02.030) | Table 3, p. 6, row 10; `ORC-KY5I2XDXKX.a41dc1` |  |
+| TiB2 |  | -105.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 9; `ORC-UB7DRKET3L.5b8ba7` |  |
+| TiB2 |  | -83.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 8; `ORC-UI5E6TR7KM.94c5ee` |  |
+| TiB2 |  | -78.9 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 11; `ORC-LTAEBAXAWN.6fba05` |  |
+| TiB2 |  | -68.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 12; `ORC-UU5R7M4IN3.e0358b` |  |
+| TiB2 |  | -68.2 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 7; `ORC-4ULIDESGEF.db1df3` |  |
+| TiB2 |  | -56.6 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 13; `ORC-PKGEULRMEB.3612b3` |  |
+| TiB2 |  | -46.4 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 14; `ORC-JLUPVVRQUU.0864ac` |  |
+| TiB2 |  | -32.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 6; `ORC-YGN43ZTDKN.713db0` |  |
+| TiB2 |  | -21.7 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 15; `ORC-OAP5KRTSD6.ee474a` |  |
+| TiB2 |  | 35 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 5; `ORC-56Q6CELU3R.a1e4cf` |  |
+| TiB2 |  | 68.1 kJ/mol (basis unstated) | 0 | DFT |  |  | [7] Nakama 2009 | Table 3, p. 6, row 16; `ORC-MSD3PBGDPM.c55b4c` |  |
 
 ## Other properties
 
@@ -297,9 +297,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -309,32 +309,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

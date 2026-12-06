@@ -60,17 +60,17 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | FeSi-23Wit.tdb | 1487 | MSI_B20 (x(Si) 0.5122) + LIQUID (x(Si) 0.68967) + FESI2_H (x(Si) 0.69809) |
 | FeSi-23Wit.tdb | 1485.85 | FESI2_H (x(Si) 0.71468) + LIQUID (x(Si) 0.73219) + DIAMOND_A4 (x(Si) 1) |
 | FeSi-23Wit.tdb | 1478.35 | B2_BCC (x(Si) 0.30775) + LIQUID (x(Si) 0.3242) + FE2SI (x(Si) 0.3344) |
-| FeSi-23Wit.tdb | 1478.35 | B2_BCC (x(Si) 0.30775) + LIQUID (x(Si) 0.3242) + FE2SI (x(Si) 0.3344) |
+| FeSi-23Wit.tdb | 1477.86 | B2_BCC (x(Si) 0.30641) + LIQUID (x(Si) 0.32307) + FE2SI (x(Si) 0.33421) |
 | FeSi-23Wit.tdb | 1476.2 | FE2SI (x(Si) 0.33872) + LIQUID (x(Si) 0.35296) + MSI_B20 (x(Si) 0.49178) |
 | FeSi-23Wit.tdb | 1353.13 | FE2SI (x(Si) 0.3392) + M5SI3_D88 (x(Si) 0.375) + MSI_B20 (x(Si) 0.49031) |
 | FeSi-23Wit.tdb | 1323.35 | B2_BCC (x(Si) 0.31807) + FE2SI (x(Si) 0.33912) + M5SI3_D88 (x(Si) 0.375) |
-| FeSi-23Wit.tdb | 1323.35 | B2_BCC (x(Si) 0.31807) + FE2SI (x(Si) 0.33912) + M5SI3_D88 (x(Si) 0.375) |
+| FeSi-23Wit.tdb | 1313.31 | B2_BCC (x(Si) 0.31609) + FE2SI (x(Si) 0.33908) + M5SI3_D88 (x(Si) 0.375) |
 | FeSi-23Wit.tdb | 1255 | MSI_B20 (x(Si) 0.50644) + FESI2_L (x(Si) 0.66667) + FESI2_H (x(Si) 0.70096) |
 | FeSi-23Wit.tdb | 1209.55 | FESI2_L (x(Si) 0.66667) + FESI2_H (x(Si) 0.71045) + DIAMOND_A4 (x(Si) 1) |
 | FeSi-23Wit.tdb | 1209.55 | FESI2_L (x(Si) 0.66667) + FESI2_H (x(Si) 0.71045) + DIAMOND_A4 (x(Si) 1) |
 | FeSi-23Wit.tdb | 1209.55 | FESI2_L (x(Si) 0.66667) + FESI2_H (x(Si) 0.71051) + DIAMOND_A4 (x(Si) 1) |
 | FeSi-23Wit.tdb | 1194.55 | B2_BCC (x(Si) 0.30523) + M5SI3_D88 (x(Si) 0.375) + MSI_B20 (x(Si) 0.48891) |
-| FeSi-23Wit.tdb | 1194.55 | B2_BCC (x(Si) 0.30523) + M5SI3_D88 (x(Si) 0.375) + MSI_B20 (x(Si) 0.48891) |
+| FeSi-23Wit.tdb | 1098.49 | B2_BCC (x(Si) 0.29448) + M5SI3_D88 (x(Si) 0.375) + MSI_B20 (x(Si) 0.48816) |
 | FeSi-91Lac-LB.tdb | 1667.47 | FCC_A1 (x(Si) 0) + B2_BCC (x(Si) 0) + BCC_A2 (x(Si) 0) |
 | FeSi-91Lac-LB.tdb | 1549.1 | B2_BCC (x(Si) 0.20458) + B2_BCC#2 (x(Si) 0.20458) + LIQUID (x(Si) 0.23868) |
 | FeSi-91Lac-LB.tdb | 1477.85 | FESI2_H (x(Si) 0.7) + LIQUID (x(Si) 0.72588) + DIAMOND_A4 (x(Si) 1) |
@@ -159,10 +159,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -172,42 +172,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

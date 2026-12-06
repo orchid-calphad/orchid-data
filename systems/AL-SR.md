@@ -182,49 +182,49 @@ Table: Enthalpies of formation, Al–Sr system (43)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| "SQS-16" |  | -12.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 30; `ORC-6COIHL4TJJ.e33525` |  |
-| "SQS-16" |  | -11.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 3; `ORC-RCDACG7ZVZ.0f3b83` |  |
-| Al10V-type |  | 8.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 24; `ORC-KSB2SUN753.095656` |  |
-| Al13Ba7-type |  | -27.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 37; `ORC-V2X4HHW66P.2b4753` |  |
-| Al13Ba7-type |  | -27.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 38; `ORC-GZWB6RPPIB.9b0285` |  |
-| Al14Ca13-type |  | -22.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 19; `ORC-EOMV7HCPYP.5f6414` |  |
-| Al2Sr C14 |  | -28.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 7; `ORC-X7UDDPRXTK.90a116` |  |
-| Al2Sr C15 |  | -30.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 36; `ORC-6DZ4YRCL2I.d02e4f` |  |
-| Al2Sr C15 |  | -27.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 17; `ORC-O2IODHVZER.bb8855` |  |
-| Al2Sr C16 |  | 0.5 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 11; `ORC-IHQ3ILNKFZ.1a04f2` |  |
-| Al2Sr C32 |  | -23 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 9; `ORC-CECNGUBOXZ.0a7dfb` |  |
-| Al2Sr C36 |  | -29.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 8; `ORC-4S35WXHLET.5a7b4d` |  |
-| Al2Sr CaF2-type |  | 55.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 14; `ORC-SUJPEYUGWH.641812` |  |
-| Al2Sr CaIn2-type |  | -26 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 10; `ORC-O6GGHPQNEI.5f7123` |  |
-| Al2Sr CeCu2-type |  | -29.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 31; `ORC-HUIVJDU35E.28bb13` |  |
-| Al2Sr CeCu2-type |  | -29 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 34; `ORC-R7VVSCK6M5.da105b` |  |
-| Al2Sr CeCu2-type |  | -28.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 35; `ORC-FKLHNK44UV.0c8390` |  |
-| Al2Sr CeCu2-type |  | -27.9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 33; `ORC-UGMDR7N475.30e293` |  |
-| Al2Sr CeCu2-type |  | -27.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 32; `ORC-5LR2J676UV.a8cc62` |  |
-| Al2Sr MoPt2-type |  | -8.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 13; `ORC-JFLCHIBCLM.f5a3db` |  |
-| Al3Sr L12 |  | -5.5 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 4; `ORC-SOET5LN2C7.54c9f9` |  |
-| Al3Sr “SQS-16” |  | -12.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 30; `ORC-6COIHL4TJJ.983189` |  |
-| Al3Sr “SQS-16” |  | -11.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 3; `ORC-RCDACG7ZVZ.342f18` |  |
-| Al3Sr8 Ca8In3-type |  | -10.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 46; `ORC-7VRYI6VETF.f046ca` |  |
-| Al3Sr8 Ca8In3-type |  | -10.1 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 23; `ORC-QOP6TQLYSY.c98d4a` |  |
-| Al4Ba-type |  | -26.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 29; `ORC-I2L2NQ7XFN.6c5bf2` |  |
-| Al4Ba-type |  | -25.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 28; `ORC-UJDW4F542Q.8b95a8` |  |
-| Al4Ba-type |  | -24.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 25; `ORC-4QLINLIEEG.9567af` |  |
-| Al4Ba-type |  | -23.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 26; `ORC-A4HAISTUSA.d1b8b2` |  |
-| Al4Ba-type |  | -22.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 27; `ORC-GVNQVZSEKK.446f78` |  |
-| Al5Ba3-type |  | -27.5 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 41; `ORC-424RFS6NQE.405446` |  |
-| Al5Ba3-type |  | -27.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 17; `ORC-O2IODHVZER.b8f612` |  |
-| Al5Ba4-type |  | -26.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 42; `ORC-QLTVXKJ2WC.ac71d5` |  |
-| Al7Sr8 |  | -21.9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 44; `ORC-N57J72G3CN.e7469b` |  |
-| Al7Sr8 |  | -21.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 45; `ORC-QFTGMTKHEN.a1cfbb` |  |
-| Al7Sr8 |  | -18.9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 43; `ORC-O2YD2RYYWK.052d79` |  |
-| Al9Sr5 |  | -29.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 39; `ORC-RKTP2OSUYU.a9b3dd` |  |
-| Al9Sr5 |  | -27.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 40; `ORC-D6CT4TEMOD.f4884b` |  |
-| AlSr B2 |  | -12.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 21; `ORC-BPWQH6BEGW.8cc7ee` |  |
-| AlSr Bf |  | -17.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 20; `ORC-2XA25I4GQQ.cb1ebf` |  |
-| Ni3Sn-type |  | -18.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 2; `ORC-RLKMHJCHUE.20dbdc` |  |
-| Si2Sr-type |  | -9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 12; `ORC-F6FALIBT4P.bfdb34` |  |
-| ‘‘SQS-16’’ |  | -11.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 3; `ORC-RCDACG7ZVZ.7913a6` |  |
+| "SQS-16" |  | -12.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 30; `ORC-6COIHL4TJJ.d872ce` |  |
+| "SQS-16" |  | -11.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 3; `ORC-RCDACG7ZVZ.bd963d` |  |
+| Al10V-type |  | 8.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 24; `ORC-KSB2SUN753.4dfd9c` |  |
+| Al13Ba7-type |  | -27.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 37; `ORC-V2X4HHW66P.136ee8` |  |
+| Al13Ba7-type |  | -27.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 38; `ORC-GZWB6RPPIB.b6958f` |  |
+| Al14Ca13-type |  | -22.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 19; `ORC-EOMV7HCPYP.6fea4e` |  |
+| Al2Sr C14 |  | -28.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 7; `ORC-X7UDDPRXTK.5c6f06` |  |
+| Al2Sr C15 |  | -30.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 36; `ORC-6DZ4YRCL2I.520c25` |  |
+| Al2Sr C15 |  | -27.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 17; `ORC-O2IODHVZER.61a224` |  |
+| Al2Sr C16 |  | 0.5 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 11; `ORC-IHQ3ILNKFZ.b0ef2a` |  |
+| Al2Sr C32 |  | -23 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 9; `ORC-CECNGUBOXZ.4e7fa6` |  |
+| Al2Sr C36 |  | -29.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 8; `ORC-4S35WXHLET.296011` |  |
+| Al2Sr CaF2-type |  | 55.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 14; `ORC-SUJPEYUGWH.5ffec2` |  |
+| Al2Sr CaIn2-type |  | -26 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 10; `ORC-O6GGHPQNEI.c9e177` |  |
+| Al2Sr CeCu2-type |  | -29.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 31; `ORC-HUIVJDU35E.8b81ce` |  |
+| Al2Sr CeCu2-type |  | -29 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 34; `ORC-R7VVSCK6M5.1066b2` |  |
+| Al2Sr CeCu2-type |  | -28.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 35; `ORC-FKLHNK44UV.4e7da6` |  |
+| Al2Sr CeCu2-type |  | -27.9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 33; `ORC-UGMDR7N475.cb4474` |  |
+| Al2Sr CeCu2-type |  | -27.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 32; `ORC-5LR2J676UV.a1815a` |  |
+| Al2Sr MoPt2-type |  | -8.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 13; `ORC-JFLCHIBCLM.54a693` |  |
+| Al3Sr L12 |  | -5.5 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 4; `ORC-SOET5LN2C7.ba324a` |  |
+| Al3Sr “SQS-16” |  | -12.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 30; `ORC-6COIHL4TJJ.dbef57` |  |
+| Al3Sr “SQS-16” |  | -11.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 3; `ORC-RCDACG7ZVZ.4d7fe1` |  |
+| Al3Sr8 Ca8In3-type |  | -10.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 46; `ORC-7VRYI6VETF.1c96dc` |  |
+| Al3Sr8 Ca8In3-type |  | -10.1 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 23; `ORC-QOP6TQLYSY.1c10e7` |  |
+| Al4Ba-type |  | -26.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 29; `ORC-I2L2NQ7XFN.7892f8` |  |
+| Al4Ba-type |  | -25.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 28; `ORC-UJDW4F542Q.973ac3` |  |
+| Al4Ba-type |  | -24.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 25; `ORC-4QLINLIEEG.fab77c` |  |
+| Al4Ba-type |  | -23.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 26; `ORC-A4HAISTUSA.5347d6` |  |
+| Al4Ba-type |  | -22.8 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 27; `ORC-GVNQVZSEKK.070ea0` |  |
+| Al5Ba3-type |  | -27.5 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 41; `ORC-424RFS6NQE.94a515` |  |
+| Al5Ba3-type |  | -27.2 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 17; `ORC-O2IODHVZER.40075a` |  |
+| Al5Ba4-type |  | -26.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 42; `ORC-QLTVXKJ2WC.d2a024` |  |
+| Al7Sr8 |  | -21.9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 44; `ORC-N57J72G3CN.550b9e` |  |
+| Al7Sr8 |  | -21.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 45; `ORC-QFTGMTKHEN.a18762` |  |
+| Al7Sr8 |  | -18.9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 43; `ORC-O2YD2RYYWK.1dbefb` |  |
+| Al9Sr5 |  | -29.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 39; `ORC-RKTP2OSUYU.779a80` |  |
+| Al9Sr5 |  | -27.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 40; `ORC-D6CT4TEMOD.5c18c1` |  |
+| AlSr B2 |  | -12.7 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 21; `ORC-BPWQH6BEGW.a28216` |  |
+| AlSr Bf |  | -17.3 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 20; `ORC-2XA25I4GQQ.ae5381` |  |
+| Ni3Sn-type |  | -18.4 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 2; `ORC-RLKMHJCHUE.8ec406` |  |
+| Si2Sr-type |  | -9 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 12; `ORC-F6FALIBT4P.df3547` |  |
+| ‘‘SQS-16’’ |  | -11.6 kJ/mol-atom | 0 | DFT |  |  | [3] Zhong 2004 | Table 3, p. 6, row 3; `ORC-RCDACG7ZVZ.89d78a` |  |
 
 ## Other properties
 
@@ -256,10 +256,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -269,42 +269,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

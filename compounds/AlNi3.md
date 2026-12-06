@@ -15,7 +15,7 @@ Table: Enthalpy of formation of AlNi3 reported in the literature (29)
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
 | -49.6 kJ/mol (basis unstated) ± 1.3 | γ′ (Ni3Al) | 980 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997; _cites Es'kov 1974_ | Table 5, p. 9, row 4; `ORC-25MIGDXTKP.53b742` |  |
-| -47 kJ/mol-atom | γ'-L12 |  | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 85_ | Table 4, p. 38, row 23; `ORC-VTB72Y5OXM.0759bb` |  |
+| -47 kJ/mol-atom | γ'-L12 |  | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 85_ | Table 4, p. 38, row 23; `ORC-VTB72Y5OXM.6c60ad` |  |
 | -45.6 kJ/mol-atom ± 1.1 | γ'-L12 | 298.15 | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 87_ | Table 4, p. 38, row 24; `ORC-M2X72TAQEQ.c95868` |  |
 | -42.3 per mol-atom ± 1.6 | Ni3Al | 1123 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 9; `ORC-SVR4ZVLLBD.bfffec` |  |
 | -42.2 per mol-atom ± 1.2 | Ni3Al | 947 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998; _cites Rzyman 1996_ [doi](https://doi.org/10.1007/bf02648485) | Table 3, p. 9, row 7; `ORC-NLAZMM7VLP.76e32f` |  |
@@ -27,22 +27,22 @@ Table: Enthalpy of formation of AlNi3 reported in the literature (29)
 | -40.6 kJ/mol-atom ± 1 | γ'-L12 | 298.15 | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 25_ | Table 4, p. 38, row 21; `ORC-COMWLLIR2L.4ebb85` |  |
 | -40.6 kJ/mol (basis unstated) ± 1 | γ′ (Ni3Al) | 298.15 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997; _cites Kek 1990_ | Table 5, p. 9, row 6; `ORC-OENQKUFWLN` |  |
 | -40.6 kJ/mol-atom ± 1 | γ'-L12 |  | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 85_ | Table 4, p. 38, row 23; `ORC-VTB72Y5OXM.690228` |  |
-| -40.1 kJ/mol (basis unstated) | γ′ (Ni3Al) | 298.15 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997; _cites \\V 1937_ | Table 5, p. 9, row 8; `ORC-5NEBCHHGXU` |  |
+| -40.1 kJ/mol (basis unstated) | γ′ (Ni3Al) | 298.15 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997; _cites \\V 1937_ | Table 5, p. 9, row 8; `ORC-5NEBCHHGXU.cde853` |  |
 | -38.2 kJ/mol-atom ± 5 | γ'-L12 |  | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 85_ | Table 4, p. 38, row 23; `ORC-VTB72Y5OXM.6dd106` |  |
 | -37.6 kJ/mol-atom ± 4.2 | γ'-L12 |  | experimental |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 85_ | Table 4, p. 38, row 23; `ORC-VTB72Y5OXM.d37d98` |  |
 | -29.2 kJ/mol (basis unstated) ± 7 | γ′ (Ni3Al) | 298.15 | experimental |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997; _cites Santandrea 1987_ | Table 5, p. 9, row 7; `ORC-JT5LSOZER2` |  |
-| -46.39 kJ/mol-atom | γ'-L12 | 298.15 | model |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 84_ | Table 4, p. 38, row 25; `ORC-G47W2O6YVC.c159cd` |  |
-| -44.8 kJ/mol (basis unstated) | γ′ (Ni3Al) | 980 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.556491` |  |
-| -43.338 kJ/mol (basis unstated) | L12-AlNi3 |  | model | CALPHAD | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [4] Yang 2022 | Table 3, p. 5, row 5; `ORC-6NIF4TY2DU` |  |
-| -43.2 per mol-atom | Ni3Al | 756 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 6; `ORC-2MP4MCUG7V.ec9611` |  |
-| -43.2 per mol-atom | Ni3Al | 947 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 8; `ORC-KPRJ3LE7OJ.5cc4eb` |  |
-| -42.9 per mol-atom | Ni3Al | 1123 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 10; `ORC-4LEVKOVO63.0e7b4d` |  |
-| -42.38 kJ/mol-atom | γ'-L12 | 298.15 | model |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 86_ | Table 4, p. 38, row 26; `ORC-W2ORY4WT4W.8fc6c4` |  |
-| -42.3 per mol-atom | Ni3Al | 521 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 4; `ORC-QGU6KXRRJ5.9ed92b` |  |
-| -42 per mol-atom | Ni3Al | 300 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 2; `ORC-KUPM7HOVHD.72785e` |  |
-| -41.7 kJ/mol (basis unstated) | γ′ (Ni3Al) | 1600 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.d46bfa` |  |
-| -40.6 kJ/mol (basis unstated) | γ′ (Ni3Al) | 298.15 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.01ec29` |  |
-| -43.45 kJ/mol (basis unstated) | L12-AlNi3 |  | DFT | DFT (OQMD) | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [4] Yang 2022 | Table 3, p. 5, row 6; `ORC-UHQVXXCWJ4` |  |
+| -46.39 kJ/mol-atom | γ'-L12 | 298.15 | model |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 84_ | Table 4, p. 38, row 25; `ORC-G47W2O6YVC.4f7e49` |  |
+| -44.8 kJ/mol (basis unstated) | γ′ (Ni3Al) | 980 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997 | Table 5, p. 9, row 3; `ORC-OXEFQ45EKY.1f4915` |  |
+| -43.338 kJ/mol (basis unstated) | L12-AlNi3 |  | model | CALPHAD | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [4] Yang 2022 | Table 3, p. 5, row 5; `ORC-6NIF4TY2DU.3e62bf` |  |
+| -43.2 per mol-atom | Ni3Al | 756 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 6; `ORC-2MP4MCUG7V.489d1b` |  |
+| -43.2 per mol-atom | Ni3Al | 947 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 8; `ORC-KPRJ3LE7OJ.7032c6` |  |
+| -42.9 per mol-atom | Ni3Al | 1123 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 10; `ORC-4LEVKOVO63.12c4c9` |  |
+| -42.38 kJ/mol-atom | γ'-L12 | 298.15 | model |  | [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.html) | [2] Liu 2016; _cites ref. 86_ | Table 4, p. 38, row 26; `ORC-W2ORY4WT4W.ad655e` |  |
+| -42.3 per mol-atom | Ni3Al | 521 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 4; `ORC-QGU6KXRRJ5.fb2146` |  |
+| -42 per mol-atom | Ni3Al | 300 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [3] Huang 1998 | Table 3, p. 9, row 2; `ORC-KUPM7HOVHD.c7e2f3` |  |
+| -41.7 kJ/mol (basis unstated) | γ′ (Ni3Al) | 1600 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997 | Table 5, p. 9, row 1; `ORC-XALLY2TC5Z.e6c46b` |  |
+| -40.6 kJ/mol (basis unstated) | γ′ (Ni3Al) | 298.15 | model |  | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [1] Ansara 1997 | Table 5, p. 9, row 5; `ORC-G7EJRHY3WP.408324` |  |
+| -43.45 kJ/mol (basis unstated) | L12-AlNi3 |  | DFT | DFT (OQMD) | [Al–Ni](https://data.orchid-project.org/systems/AL-NI.html) | [4] Yang 2022 | Table 3, p. 5, row 6; `ORC-UHQVXXCWJ4.3bed10` |  |
 
 ### Uncertainty budget
 
@@ -104,9 +104,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -116,33 +116,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

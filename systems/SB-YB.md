@@ -128,19 +128,19 @@ Table: Enthalpies of formation, Sb–Yb system (13)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Yb11Sb10 |  | -96.7 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 14; `ORC-APX5ADQVBX.1aa0ed` |  |
-| Yb11Sb10 |  | -96.7 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 14; `ORC-APX5ADQVBX.ba1ca9` |  |
-| Yb16Sb11 |  | -101.94 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 12; `ORC-5VGWYV4G3W.044fcb` |  |
-| Yb16Sb11 |  | -101.94 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 12; `ORC-5VGWYV4G3W.bdb86f` |  |
-| Yb4Sb3 |  | -100.24 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 13; `ORC-LMMVXQFEXL.bb2d53` |  |
-| Yb4Sb3 |  | -100.24 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 13; `ORC-LMMVXQFEXL.f2edfa` |  |
-| Yb5Sb3 |  | -98.48 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 11; `ORC-HWLIUSGHL7.0926ff` |  |
-| Yb5Sb3 |  | -98.48 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 11; `ORC-HWLIUSGHL7.8c7b92` |  |
-| YbSb |  | -64.03 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 16; `ORC-IWLICLBEU2.32b9b2` |  |
-| YbSb |  | -64.03 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 16; `ORC-IWLICLBEU2.e3462b` |  |
-| YbSb | [SbYb](https://data.orchid-project.org/compounds/SbYb.html) | -62 kJ/mol-atom | 298.15 | experimental |  | -77.662 (oqmd-336040) | [2] Palma 2023; _cites Pratt 1970_ | Table 1, p. 27, row 15; `ORC-MBFNTRXGAI.905300` |  |
-| YbSb2 |  | -68.29 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 17; `ORC-3PDFQ2IDQQ.9c3fef` |  |
-| YbSb2 |  | -68.29 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 17; `ORC-3PDFQ2IDQQ.d8f4c8` |  |
+| Yb11Sb10 |  | -96.7 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 14; `ORC-APX5ADQVBX.506d2b` |  |
+| Yb11Sb10 |  | -96.7 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 14; `ORC-APX5ADQVBX.7ce937` |  |
+| Yb16Sb11 |  | -101.94 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 12; `ORC-5VGWYV4G3W.2faea8` |  |
+| Yb16Sb11 |  | -101.94 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 12; `ORC-5VGWYV4G3W.de626b` |  |
+| Yb4Sb3 |  | -100.24 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 13; `ORC-LMMVXQFEXL.442536` |  |
+| Yb4Sb3 |  | -100.24 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 13; `ORC-LMMVXQFEXL.5f8370` |  |
+| Yb5Sb3 |  | -98.48 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 11; `ORC-HWLIUSGHL7.04f08a` |  |
+| Yb5Sb3 |  | -98.48 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 11; `ORC-HWLIUSGHL7.a6a956` |  |
+| YbSb |  | -64.03 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 16; `ORC-IWLICLBEU2.d0eacf` |  |
+| YbSb |  | -64.03 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 16; `ORC-IWLICLBEU2.df9f67` |  |
+| YbSb | [SbYb](https://data.orchid-project.org/compounds/SbYb.html) | -62 kJ/mol-atom | 298.15 | experimental |  | -77.662 (oqmd-336040) | [2] Palma 2023; _cites Pratt 1970_ | Table 1, p. 27, row 15; `ORC-MBFNTRXGAI.cab1fa` |  |
+| YbSb2 |  | -68.29 kJ/mol-atom | 0 | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 17; `ORC-3PDFQ2IDQQ.801be5` |  |
+| YbSb2 |  | -68.29 kJ/mol-atom |  | DFT |  |  | [2] Palma 2023; _cites Chong 2021_ [doi](https://doi.org/10.1016/j.actamat.2021.117169) | Table 1, p. 27, row 17; `ORC-3PDFQ2IDQQ.80f670` |  |
 
 ## Other properties
 
@@ -161,10 +161,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -174,42 +174,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

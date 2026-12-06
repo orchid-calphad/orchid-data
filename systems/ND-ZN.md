@@ -175,7 +175,7 @@ Table: Invariant reactions reported in the literature for the Nd–Zn system (86
 | 1141.15 | eutectic: L -> NdZn + NdZn2 | L: Zn 0.575; NdZn: Zn 0.5; NdZn2: Zn 0.667 | experimental | [3] Liu 2009; _cites Mason 1972_ [doi](https://doi.org/10.1007/bf02652852) | Table 7, p. 6, row 3; `ORC-MBC7DDTAUH` |  |
 | 1141 | L + Nd13Zn58 -> Nd3Zn11 | L: Zn 0.769; Nd13Zn58: Nd 0.183099, Zn 0.816901; Nd3Zn11: Nd 0.214286, Zn 0.785714 | model | [2] Qi 2011 | Table 3, p. 5, row 8; `ORC-E6CH4UQSVW` |  |
 | 1141 | peritectic: L + Nd13Zn58 -> Nd3Zn11 | L: Zn 0.768; Nd13Zn58: Nd 0.183099, Zn 0.816901; Nd3Zn11: Nd 0.214286, Zn 0.785714 | model | [1] Qi 2008 | Table 2, p. 3, row 15; `ORC-JP2MX47FKD` |  |
-| 1141 | eutectic: Liq. → NdZn + NdZn2 |  | experimental | [4] Li 2008; _cites Chiotti 1972_ [doi](https://doi.org/10.1007/bf02652860) | p. 2; `ORC-M5QNKPA4DA` | “The eutectic reaction, Liq. → NdZn + NdZn2 , occurs at 1141 K, 57.5 at.% Zn.” |
+| 1141 | eutectic: Liq. → NdZn + NdZn2 | Liq: Zn 0.575 | experimental | [4] Li 2008; _cites Chiotti 1972_ [doi](https://doi.org/10.1007/bf02652860) | p. 2; `ORC-M5QNKPA4DA.df5fb5` | “The eutectic reaction, Liq. → NdZn + NdZn2 , occurs at 1141 K, 57.5 at.% Zn.” |
 | 1141 | eutectic: L -> NdZn + NdZn2 | L: Zn 0.575; NdZn: Nd 0.5, Zn 0.5; NdZn2: Nd 0.333333, Zn 0.666667 | experimental | [1] Qi 2008; _cites Mason 1972_ [doi](https://doi.org/10.1007/bf02652852) | Table 2, p. 3, row 8; `ORC-MJFPZIVIQR` |  |
 | 1141 | eutectic: L -> NdZn + NdZn2 | L: Zn 0.581; NdZn: Nd 0.5, Zn 0.5; NdZn2: Nd 0.333333, Zn 0.666667 | model | [1] Qi 2008 | Table 2, p. 3, row 7; `ORC-NY6IRCD4YS` |  |
 | 1141 | eutectic: L -> NdZn(B2) + NdZn2 | L: Zn 0.575; NdZn2: Nd 0.333333, Zn 0.666667 | experimental | [2] Qi 2011; _cites Mason 1972_ [doi](https://doi.org/10.1007/bf02652852) | Table 3, p. 5, row 5; `ORC-OWWLCKAQ6W` |  |
@@ -259,54 +259,54 @@ Table: Formation, Nd–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.17 kJ/mol-atom | 773.15 | Nd13Zn58; _alloy: Zn 0.816901_ | model | [3] Liu 2009 | Table 8, p. 6, row 25; `ORC-34NJ7IVMGM` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.44 kJ/mol-atom | 773.15 | Nd13Zn58; _alloy: Zn 0.816901_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 26; `ORC-K2QCSVOTRD` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.74 kJ/mol-atom | 773.15 | Nd2Zn17; _alloy: Zn 0.894737_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 38; `ORC-CKSZCOWR27` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.97 kJ/mol-atom | 773.15 | Nd2Zn17; _alloy: Zn 0.894737_ | model | [3] Liu 2009 | Table 8, p. 6, row 37; `ORC-QIP7XNAVL6` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.01 kJ/mol-atom | 773.15 | Nd3Zn11; _alloy: Zn 0.785714_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 20; `ORC-IAC6RDXQYL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.63 kJ/mol-atom | 773.15 | Nd3Zn11; _alloy: Zn 0.785714_ | model | [3] Liu 2009 | Table 8, p. 6, row 19; `ORC-YE63CMSAZ3` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.43 kJ/mol-atom | 773.15 | Nd3Zn22; _alloy: Zn 0.88_ | model | [3] Liu 2009 | Table 8, p. 6, row 31; `ORC-7SSZSPJAR7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.45 kJ/mol-atom | 773.15 | Nd3Zn22; _alloy: Zn 0.88_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 32; `ORC-W4A6Z3CVZQ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.93 kJ/mol-atom | 773.15 | NdZn; _alloy: Zn 0.5_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 2; `ORC-DHFHJXYE6K` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.93 kJ/mol-atom | 773.15 | NdZn; _alloy: Zn 0.5_ | model | [3] Liu 2009 | Table 8, p. 6, row 1; `ORC-VMM3CWR5TY` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.98 kJ/mol-atom | 773.15 | NdZn11; _alloy: Zn 0.916667_ | model | [3] Liu 2009 | Table 8, p. 6, row 43; `ORC-5FRBQPDSHV` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.44 kJ/mol-atom | 773.15 | NdZn11; _alloy: Zn 0.916667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 44; `ORC-KDVU6VQ47C` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -33.26 kJ/mol-atom | 773.15 | NdZn2; _alloy: Zn 0.666667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 8; `ORC-3JVNQE5B23` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -33.21 kJ/mol-atom | 773.15 | NdZn2; _alloy: Zn 0.666667_ | model | [3] Liu 2009 | Table 8, p. 6, row 7; `ORC-IN3LKQCHCS` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.72 kJ/mol-atom | 773.15 | NdZn3; _alloy: Zn 0.75_ | model | [3] Liu 2009 | Table 8, p. 6, row 13; `ORC-NDH2KNQ5XV` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31.11 kJ/mol-atom | 773.15 | NdZn3; _alloy: Zn 0.75_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 14; `ORC-SGI7ACYPEG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.66 kJ/mol-atom | 973.15 | Nd13Zn58; _alloy: Zn 0.816901_ | model | [3] Liu 2009 | Table 8, p. 6, row 27; `ORC-3EM5GAF3DL` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.98 kJ/mol-atom | 973.15 | Nd13Zn58; _alloy: Zn 0.816901_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 28; `ORC-VUJTPRAOJY` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.11 kJ/mol-atom | 973.15 | Nd2Zn17; _alloy: Zn 0.894737_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 40; `ORC-7BIOCWCKPS` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.39 kJ/mol-atom | 973.15 | Nd2Zn17; _alloy: Zn 0.894737_ | model | [3] Liu 2009 | Table 8, p. 6, row 39; `ORC-XJO7ADYMXJ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.55 kJ/mol-atom | 973.15 | Nd3Zn11; _alloy: Zn 0.785714_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 22; `ORC-KWF4CVF4JV` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.11 kJ/mol-atom | 973.15 | Nd3Zn11; _alloy: Zn 0.785714_ | model | [3] Liu 2009 | Table 8, p. 6, row 21; `ORC-RUPNO3JE5V` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.73 kJ/mol-atom | 973.15 | Nd3Zn22; _alloy: Zn 0.88_ | model | [3] Liu 2009 | Table 8, p. 6, row 33; `ORC-LE3JCRIOAG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.69 kJ/mol-atom | 973.15 | Nd3Zn22; _alloy: Zn 0.88_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 34; `ORC-QCPK3FIRBC` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.8 kJ/mol-atom | 973.15 | NdZn; _alloy: Zn 0.5_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 4; `ORC-MZ5UATJ747` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.79 kJ/mol-atom | 973.15 | NdZn; _alloy: Zn 0.5_ | model | [3] Liu 2009 | Table 8, p. 6, row 3; `ORC-XLXFVSOO42` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -14.91 kJ/mol-atom | 973.15 | NdZn11; _alloy: Zn 0.916667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 46; `ORC-BXJ4QZGWMU` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.11 kJ/mol-atom | 973.15 | NdZn11; _alloy: Zn 0.916667_ | model | [3] Liu 2009 | Table 8, p. 6, row 45; `ORC-X3OH7OCIZG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.36 kJ/mol-atom | 973.15 | NdZn2; _alloy: Zn 0.666667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 10; `ORC-6CSAUODHKB` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.29 kJ/mol-atom | 973.15 | NdZn2; _alloy: Zn 0.666667_ | model | [3] Liu 2009 | Table 8, p. 6, row 9; `ORC-ZLTOSWZMJA` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.38 kJ/mol-atom | 973.15 | NdZn3; _alloy: Zn 0.75_ | model | [3] Liu 2009 | Table 8, p. 6, row 15; `ORC-KLSUSL76QD` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.81 kJ/mol-atom | 973.15 | NdZn3; _alloy: Zn 0.75_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 16; `ORC-X464TN5H34` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.51 kJ/mol-atom | 1173.15 | Nd13Zn58; _alloy: Zn 0.816901_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 30; `ORC-5S524GOI3E` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.14 kJ/mol-atom | 1173.15 | Nd13Zn58; _alloy: Zn 0.816901_ | model | [3] Liu 2009 | Table 8, p. 6, row 29; `ORC-VYSSNJYYW4` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.48 kJ/mol-atom | 1173.15 | Nd2Zn17; _alloy: Zn 0.894737_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 42; `ORC-B2EKXUYWTF` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.8 kJ/mol-atom | 1173.15 | Nd2Zn17; _alloy: Zn 0.894737_ | model | [3] Liu 2009 | Table 8, p. 6, row 41; `ORC-P46RZFQ4HM` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.09 kJ/mol-atom | 1173.15 | Nd3Zn11; _alloy: Zn 0.785714_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 24; `ORC-NAJNSOPOZH` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.6 kJ/mol-atom | 1173.15 | Nd3Zn11; _alloy: Zn 0.785714_ | model | [3] Liu 2009 | Table 8, p. 6, row 23; `ORC-XSUORKUHC6` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -17.02 kJ/mol-atom | 1173.15 | Nd3Zn22; _alloy: Zn 0.88_ | model | [3] Liu 2009 | Table 8, p. 6, row 35; `ORC-SB3O3IPYK3` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.93 kJ/mol-atom | 1173.15 | Nd3Zn22; _alloy: Zn 0.88_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 36; `ORC-TQ7SUM7POQ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.66 kJ/mol-atom | 1173.15 | NdZn; _alloy: Zn 0.5_ | model | [3] Liu 2009 | Table 8, p. 6, row 5; `ORC-5ZGK4MQEM7` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.67 kJ/mol-atom | 1173.15 | NdZn; _alloy: Zn 0.5_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 6; `ORC-PXOL3HMSSA` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.16 kJ/mol-atom | 1173.15 | NdZn11; _alloy: Zn 0.916667_ | model | [3] Liu 2009 | Table 8, p. 6, row 47; `ORC-3CBE4D6CRQ` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -11.38 kJ/mol-atom | 1173.15 | NdZn11; _alloy: Zn 0.916667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 48; `ORC-NHAXCP7Q64` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.45 kJ/mol-atom | 1173.15 | NdZn2; _alloy: Zn 0.666667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 12; `ORC-2ATZQOQRCH` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.37 kJ/mol-atom | 1173.15 | NdZn2; _alloy: Zn 0.666667_ | model | [3] Liu 2009 | Table 8, p. 6, row 11; `ORC-2W4GMUGTX6` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.51 kJ/mol-atom | 1173.15 | NdZn3; _alloy: Zn 0.75_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 18; `ORC-B4M5M7NQAG` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.03 kJ/mol-atom | 1173.15 | NdZn3; _alloy: Zn 0.75_ | model | [3] Liu 2009 | Table 8, p. 6, row 17; `ORC-MEFO4N6ZIO` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.17 kJ/mol-atom | 773.15 | Nd13Zn58; _alloy: Zn 0.816901_ | model | [3] Liu 2009 | Table 8, p. 6, row 25; `ORC-34NJ7IVMGM.dd9d95` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.44 kJ/mol-atom | 773.15 | Nd13Zn58; _alloy: Zn 0.816901_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 26; `ORC-K2QCSVOTRD.489e71` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.74 kJ/mol-atom | 773.15 | Nd2Zn17; _alloy: Zn 0.894737_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 38; `ORC-CKSZCOWR27.a5746a` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.97 kJ/mol-atom | 773.15 | Nd2Zn17; _alloy: Zn 0.894737_ | model | [3] Liu 2009 | Table 8, p. 6, row 37; `ORC-QIP7XNAVL6.c4aba9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.01 kJ/mol-atom | 773.15 | Nd3Zn11; _alloy: Zn 0.785714_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 20; `ORC-IAC6RDXQYL.ffe7b2` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -29.63 kJ/mol-atom | 773.15 | Nd3Zn11; _alloy: Zn 0.785714_ | model | [3] Liu 2009 | Table 8, p. 6, row 19; `ORC-YE63CMSAZ3.987a14` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.43 kJ/mol-atom | 773.15 | Nd3Zn22; _alloy: Zn 0.88_ | model | [3] Liu 2009 | Table 8, p. 6, row 31; `ORC-7SSZSPJAR7.324864` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.45 kJ/mol-atom | 773.15 | Nd3Zn22; _alloy: Zn 0.88_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 32; `ORC-W4A6Z3CVZQ.54462d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.93 kJ/mol-atom | 773.15 | NdZn; _alloy: Zn 0.5_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 2; `ORC-DHFHJXYE6K.e4f47d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.93 kJ/mol-atom | 773.15 | NdZn; _alloy: Zn 0.5_ | model | [3] Liu 2009 | Table 8, p. 6, row 1; `ORC-VMM3CWR5TY.d8258b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.98 kJ/mol-atom | 773.15 | NdZn11; _alloy: Zn 0.916667_ | model | [3] Liu 2009 | Table 8, p. 6, row 43; `ORC-5FRBQPDSHV.acd47a` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -18.44 kJ/mol-atom | 773.15 | NdZn11; _alloy: Zn 0.916667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 44; `ORC-KDVU6VQ47C.340d7b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -33.26 kJ/mol-atom | 773.15 | NdZn2; _alloy: Zn 0.666667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 8; `ORC-3JVNQE5B23.6214b8` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -33.21 kJ/mol-atom | 773.15 | NdZn2; _alloy: Zn 0.666667_ | model | [3] Liu 2009 | Table 8, p. 6, row 7; `ORC-IN3LKQCHCS.8cd5e7` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.72 kJ/mol-atom | 773.15 | NdZn3; _alloy: Zn 0.75_ | model | [3] Liu 2009 | Table 8, p. 6, row 13; `ORC-NDH2KNQ5XV.07aee7` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -31.11 kJ/mol-atom | 773.15 | NdZn3; _alloy: Zn 0.75_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 14; `ORC-SGI7ACYPEG.66fcd9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.66 kJ/mol-atom | 973.15 | Nd13Zn58; _alloy: Zn 0.816901_ | model | [3] Liu 2009 | Table 8, p. 6, row 27; `ORC-3EM5GAF3DL.f02d5b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.98 kJ/mol-atom | 973.15 | Nd13Zn58; _alloy: Zn 0.816901_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 28; `ORC-VUJTPRAOJY.0d24af` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.11 kJ/mol-atom | 973.15 | Nd2Zn17; _alloy: Zn 0.894737_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 40; `ORC-7BIOCWCKPS.28ed88` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -19.39 kJ/mol-atom | 973.15 | Nd2Zn17; _alloy: Zn 0.894737_ | model | [3] Liu 2009 | Table 8, p. 6, row 39; `ORC-XJO7ADYMXJ.b83ee5` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.55 kJ/mol-atom | 973.15 | Nd3Zn11; _alloy: Zn 0.785714_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 22; `ORC-KWF4CVF4JV.a7098f` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.11 kJ/mol-atom | 973.15 | Nd3Zn11; _alloy: Zn 0.785714_ | model | [3] Liu 2009 | Table 8, p. 6, row 21; `ORC-RUPNO3JE5V.420faa` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.73 kJ/mol-atom | 973.15 | Nd3Zn22; _alloy: Zn 0.88_ | model | [3] Liu 2009 | Table 8, p. 6, row 33; `ORC-LE3JCRIOAG.60eb5b` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -20.69 kJ/mol-atom | 973.15 | Nd3Zn22; _alloy: Zn 0.88_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 34; `ORC-QCPK3FIRBC.4c585d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.8 kJ/mol-atom | 973.15 | NdZn; _alloy: Zn 0.5_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 4; `ORC-MZ5UATJ747.021ac6` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -28.79 kJ/mol-atom | 973.15 | NdZn; _alloy: Zn 0.5_ | model | [3] Liu 2009 | Table 8, p. 6, row 3; `ORC-XLXFVSOO42.e0b1c2` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -14.91 kJ/mol-atom | 973.15 | NdZn11; _alloy: Zn 0.916667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 46; `ORC-BXJ4QZGWMU.02bdc9` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.11 kJ/mol-atom | 973.15 | NdZn11; _alloy: Zn 0.916667_ | model | [3] Liu 2009 | Table 8, p. 6, row 45; `ORC-X3OH7OCIZG.054aa3` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.36 kJ/mol-atom | 973.15 | NdZn2; _alloy: Zn 0.666667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 10; `ORC-6CSAUODHKB.c584a0` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -30.29 kJ/mol-atom | 973.15 | NdZn2; _alloy: Zn 0.666667_ | model | [3] Liu 2009 | Table 8, p. 6, row 9; `ORC-ZLTOSWZMJA.9ce416` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.38 kJ/mol-atom | 973.15 | NdZn3; _alloy: Zn 0.75_ | model | [3] Liu 2009 | Table 8, p. 6, row 15; `ORC-KLSUSL76QD.cf4351` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.81 kJ/mol-atom | 973.15 | NdZn3; _alloy: Zn 0.75_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 16; `ORC-X464TN5H34.3c0f83` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.51 kJ/mol-atom | 1173.15 | Nd13Zn58; _alloy: Zn 0.816901_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 30; `ORC-5S524GOI3E.dc05c1` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -21.14 kJ/mol-atom | 1173.15 | Nd13Zn58; _alloy: Zn 0.816901_ | model | [3] Liu 2009 | Table 8, p. 6, row 29; `ORC-VYSSNJYYW4.9208df` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.48 kJ/mol-atom | 1173.15 | Nd2Zn17; _alloy: Zn 0.894737_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 42; `ORC-B2EKXUYWTF.1f6cab` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -15.8 kJ/mol-atom | 1173.15 | Nd2Zn17; _alloy: Zn 0.894737_ | model | [3] Liu 2009 | Table 8, p. 6, row 41; `ORC-P46RZFQ4HM.7ed4e4` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -23.09 kJ/mol-atom | 1173.15 | Nd3Zn11; _alloy: Zn 0.785714_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 24; `ORC-NAJNSOPOZH.2cff49` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -22.6 kJ/mol-atom | 1173.15 | Nd3Zn11; _alloy: Zn 0.785714_ | model | [3] Liu 2009 | Table 8, p. 6, row 23; `ORC-XSUORKUHC6.212e65` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -17.02 kJ/mol-atom | 1173.15 | Nd3Zn22; _alloy: Zn 0.88_ | model | [3] Liu 2009 | Table 8, p. 6, row 35; `ORC-SB3O3IPYK3.ecfdd6` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -16.93 kJ/mol-atom | 1173.15 | Nd3Zn22; _alloy: Zn 0.88_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 36; `ORC-TQ7SUM7POQ.26de0d` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.66 kJ/mol-atom | 1173.15 | NdZn; _alloy: Zn 0.5_ | model | [3] Liu 2009 | Table 8, p. 6, row 5; `ORC-5ZGK4MQEM7.2263c4` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -26.67 kJ/mol-atom | 1173.15 | NdZn; _alloy: Zn 0.5_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 6; `ORC-PXOL3HMSSA.1e9603` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -12.16 kJ/mol-atom | 1173.15 | NdZn11; _alloy: Zn 0.916667_ | model | [3] Liu 2009 | Table 8, p. 6, row 47; `ORC-3CBE4D6CRQ.59dcb2` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -11.38 kJ/mol-atom | 1173.15 | NdZn11; _alloy: Zn 0.916667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 48; `ORC-NHAXCP7Q64.04a94e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.45 kJ/mol-atom | 1173.15 | NdZn2; _alloy: Zn 0.666667_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 12; `ORC-2ATZQOQRCH.21d89c` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -27.37 kJ/mol-atom | 1173.15 | NdZn2; _alloy: Zn 0.666667_ | model | [3] Liu 2009 | Table 8, p. 6, row 11; `ORC-2W4GMUGTX6.c664b0` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.51 kJ/mol-atom | 1173.15 | NdZn3; _alloy: Zn 0.75_ | experimental | [3] Liu 2009; _cites Chiotti 1973_ [doi](https://doi.org/10.1007/bf02668004) | Table 8, p. 6, row 18; `ORC-B4M5M7NQAG.b6304e` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -24.03 kJ/mol-atom | 1173.15 | NdZn3; _alloy: Zn 0.75_ | model | [3] Liu 2009 | Table 8, p. 6, row 17; `ORC-MEFO4N6ZIO.f895c4` |  |
 
 ## Sources
 
@@ -319,10 +319,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -332,42 +332,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

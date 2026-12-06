@@ -36,14 +36,14 @@ _tdb: _tdb:RhO-18Gos.tdb:BCC_A2, tdb:RhO-22Lau.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): BCC_A2, type code %B, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): BCC_A2, type code %B, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 46: PHASE BCC_A2 %B 2 1 3 !
 47: CONST BCC_A2 : RH : VA : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): BCC_A2, type code %B, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): BCC_A2, type code %B, sha256 `901d58a456a36a21…`
 
 ~~~~text
 47: PHASE BCC_A2 %B 2 1 3 !
@@ -71,14 +71,14 @@ _tdb: _tdb:RhO-18Gos.tdb:FCC_A1, tdb:RhO-22Lau.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): FCC_A1, type code %A, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): FCC_A1, type code %A, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 41: PHASE FCC_A1 %A 2 1 1 !
 42: CONST FCC_A1 : RH : VA : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): FCC_A1, type code %A, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): FCC_A1, type code %A, sha256 `901d58a456a36a21…`
 
 ~~~~text
 42: PHASE FCC_A1 %A 2 1 1 !
@@ -107,14 +107,14 @@ _tdb: _tdb:RhO-18Gos.tdb:GAS, tdb:RhO-22Lau.tdb:GAS
 
 ### TDB models of GAS (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): GAS, type code %, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): GAS, type code %, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 67: PHASE GAS:G % 1 1 !
 68: CONST GAS:G : O O2 O3 RH RHO RHO2 : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): GAS, type code %, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): GAS, type code %, sha256 `901d58a456a36a21…`
 
 ~~~~text
 68: PHASE GAS:G % 1 1 !
@@ -147,14 +147,14 @@ _tdb: _tdb:RhO-18Gos.tdb:HCP_A3, tdb:RhO-22Lau.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): HCP_A3, type code %A, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): HCP_A3, type code %A, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 51: PHASE HCP_A3 %A 2 1 0.5 !
 52: CONST HCP_A3 : RH : VA : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): HCP_A3, type code %A, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): HCP_A3, type code %A, sha256 `901d58a456a36a21…`
 
 ~~~~text
 52: PHASE HCP_A3 %A 2 1 0.5 !
@@ -182,14 +182,14 @@ _tdb: _tdb:RhO-18Gos.tdb:ION, tdb:RhO-22Lau.tdb:ION
 
 ### TDB models of ION (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): ION, type code %, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): ION, type code %, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 36: PHASE ION:Y % 2 1 1 !
 37: CONST ION:Y : RH+3 : O-2 VA : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): ION, type code %, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): ION, type code %, sha256 `901d58a456a36a21…`
 
 ~~~~text
 37: PHASE ION:Y % 2 1 1 !
@@ -217,14 +217,14 @@ _tdb: _tdb:RhO-18Gos.tdb:O2GAS, tdb:RhO-22Lau.tdb:O2GAS
 
 ### TDB models of O2GAS (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): O2GAS, type code %, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): O2GAS, type code %, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 64: PHASE O2GAS % 1 1 !
 65: CONST O2GAS : O2 :!
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): O2GAS, type code %, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): O2GAS, type code %, sha256 `901d58a456a36a21…`
 
 ~~~~text
 65: PHASE O2GAS % 1 1 !
@@ -253,14 +253,14 @@ _tdb: _tdb:RhO-18Gos.tdb:RH2O3_D51, tdb:RhO-22Lau.tdb:RH2O3_D51
 
 ### TDB models of RH2O3_D51 (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): RH2O3_D51, type code %, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): RH2O3_D51, type code %, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 56: PHASE RH2O3_D51:I % 2 2 3 !
 57: CONST RH2O3_D51:I : RH+3 : O-2 : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): RH2O3_D51, type code %, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): RH2O3_D51, type code %, sha256 `901d58a456a36a21…`
 
 ~~~~text
 57: PHASE RH2O3_D51:I % 2 2 3 !
@@ -302,14 +302,14 @@ _tdb: _tdb:RhO-18Gos.tdb:RHO2_C4, tdb:RhO-22Lau.tdb:RHO2_C4
 
 ### TDB models of RHO2_C4 (2): PHASE and CONSTITUENT statements as written
 
-[RhO-18Gos.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-18Gos.tdb): RHO2_C4, type code %, sha256 `bd914914bb3156cf…`
+[RhO-18Gos.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-18Gos.tdb): RHO2_C4, type code %, sha256 `bd914914bb3156cf…`
 
 ~~~~text
 61: PHASE RHO2_C4:I % 2 1 2 !
 62: CONST RHO2_C4:I : RH+4 : O-2 : !
 ~~~~
 
-[RhO-22Lau.tdb](https://orchid-project.org/data/databases/sgte-binary/RhO-22Lau.tdb): RHO2_C4, type code %, sha256 `901d58a456a36a21…`
+[RhO-22Lau.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/RhO-22Lau.tdb): RHO2_C4, type code %, sha256 `901d58a456a36a21…`
 
 ~~~~text
 62: PHASE RHO2_C4:I % 2 1 2 !
@@ -325,8 +325,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -336,22 +336,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

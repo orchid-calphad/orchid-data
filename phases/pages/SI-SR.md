@@ -38,35 +38,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:DIAMOND_A4, tdb:SiSr-09Gar-sub.tdb:DIAMOND_A4, tdb
 
 ### TDB models of DIAMOND_A4 (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): DIAMOND_A4, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): DIAMOND_A4, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 50: PHASE DIAMOND_A4 % 1 1 !
 51: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): DIAMOND_A4, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): DIAMOND_A4, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 47: PHASE DIAMOND_A4 % 1 1 !
 48: CONST DIAMOND_A4 : SI : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): DIAMOND_A4, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): DIAMOND_A4, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 48: PHASE DIAMOND_A4 % 1 1 !
 49: CONST DIAMOND_A4 : SI% SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): DIAMOND_A4, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): DIAMOND_A4, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 44: PHASE DIAMOND_A4 % 1 1 !
 45: CONST DIAMOND_A4 : SI% SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): DIAMOND_A4, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): DIAMOND_A4, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 43: PHASE DIAMOND_A4 % 1 1 !
@@ -105,35 +105,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:BCC_A2, tdb:SiSr-09Gar-sub.tdb:BCC_A2, tdb:SiSr-11
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): BCC_A2, type code %B, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): BCC_A2, type code %B, sha256 `e825df829ea13daa…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
 41: CONST BCC_A2 : SI SR% : VA : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): BCC_A2, type code %B, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): BCC_A2, type code %B, sha256 `c18609c145d86a66…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : SI SR% : VA : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): BCC_A2, type code %B, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): BCC_A2, type code %B, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : SI SR% : VA : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): BCC_A2, type code %B, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): BCC_A2, type code %B, sha256 `284219837343eb28…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : SI SR% : VA : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): BCC_A2, type code %B, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): BCC_A2, type code %B, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
@@ -167,35 +167,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:FCC_A1, tdb:SiSr-09Gar-sub.tdb:FCC_A1, tdb:SiSr-11
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): FCC_A1, type code %A, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): FCC_A1, type code %A, sha256 `e825df829ea13daa…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
 36: CONST FCC_A1 : SI SR% : VA : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): FCC_A1, type code %A, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): FCC_A1, type code %A, sha256 `c18609c145d86a66…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : SI SR% : VA : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): FCC_A1, type code %A, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): FCC_A1, type code %A, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : SI SR% : VA : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): FCC_A1, type code %A, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): FCC_A1, type code %A, sha256 `284219837343eb28…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : SI SR% : VA : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): FCC_A1, type code %A, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): FCC_A1, type code %A, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
@@ -225,35 +225,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:HCP_A3, tdb:SiSr-09Gar-sub.tdb:HCP_A3, tdb:SiSr-11
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): HCP_A3, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): HCP_A3, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 45: PHASE HCP_A3 % 2 1 0.5 !
 46: CONST HCP_A3 : SI SR : VA : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): HCP_A3, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): HCP_A3, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 42: PHASE HCP_A3 % 2 1 0.5 !
 43: CONST HCP_A3 : SI SR : VA : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): HCP_A3, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): HCP_A3, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 43: PHASE HCP_A3 % 2 1 0.5 !
 44: CONST HCP_A3 : SI SR : VA : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): HCP_A3, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): HCP_A3, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 39: PHASE HCP_A3 % 2 1 0.5 !
 40: CONST HCP_A3 : SI SR : VA : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): HCP_A3, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): HCP_A3, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 38: PHASE HCP_A3 % 2 1 0.5 !
@@ -284,35 +284,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:LIQUID, tdb:SiSr-09Gar-sub.tdb:LIQUID, tdb:SiSr-11
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): LIQUID, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): LIQUID, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
 31: CONST LIQUID:L : SI SISR SR : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): LIQUID, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): LIQUID, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : SI SR : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): LIQUID, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): LIQUID, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : SI SISR SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): LIQUID, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): LIQUID, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : SI SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): LIQUID, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): LIQUID, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
@@ -358,35 +358,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:SI2SR_ALPHA, tdb:SiSr-09Gar-sub.tdb:SI2SR_ALPHA, t
 
 ### TDB models of SI2SR_ALPHA (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): SI2SR_ALPHA, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): SI2SR_ALPHA, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 55: PHASE SI2SR_ALPHA % 2 2 1 !
 56: CONST SI2SR_ALPHA : SI : SR : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): SI2SR_ALPHA, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): SI2SR_ALPHA, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 52: PHASE SI2SR_ALPHA % 2 2 1 !
 53: CONST SI2SR_ALPHA : SI : SR : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): SI2SR_ALPHA, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): SI2SR_ALPHA, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 53: PHASE SI2SR_ALPHA % 2 2 1 !
 54: CONST SI2SR_ALPHA : SI : SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): SI2SR_ALPHA, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): SI2SR_ALPHA, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 49: PHASE SI2SR_ALPHA % 2 2 1 !
 50: CONST SI2SR_ALPHA : SI : SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): SI2SR_ALPHA, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): SI2SR_ALPHA, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 48: PHASE SI2SR_ALPHA % 2 2 1 !
@@ -425,35 +425,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:SI2SR_CC, tdb:SiSr-09Gar-sub.tdb:SI2SR_CC, tdb:SiS
 
 ### TDB models of SI2SR_CC (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): SI2SR_CC, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): SI2SR_CC, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 60: PHASE SI2SR_CC % 2 2 1 !
 61: CONST SI2SR_CC : SI% VA : SR : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): SI2SR_CC, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): SI2SR_CC, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 57: PHASE SI2SR_CC % 2 2 1 !
 58: CONST SI2SR_CC : SI% VA : SR : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): SI2SR_CC, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): SI2SR_CC, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 58: PHASE SI2SR_CC % 2 2 1 !
 59: CONST SI2SR_CC : SI% VA : SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): SI2SR_CC, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): SI2SR_CC, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 54: PHASE SI2SR_CC % 2 2 1 !
 55: CONST SI2SR_CC : SI% VA : SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): SI2SR_CC, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): SI2SR_CC, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 53: PHASE SI2SR_CC % 2 2 1 !
@@ -500,35 +500,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:SI3SR5_D8L, tdb:SiSr-09Gar-sub.tdb:SI3SR5_D8L, tdb
 
 ### TDB models of SI3SR5_D8L (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): SI3SR5_D8L, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): SI3SR5_D8L, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 70: PHASE SI3SR5_D8L % 2 3 5 !
 71: CONST SI3SR5_D8L : SI : SR : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): SI3SR5_D8L, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): SI3SR5_D8L, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 67: PHASE SI3SR5_D8L % 2 3 5 !
 68: CONST SI3SR5_D8L : SI : SR : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): SI3SR5_D8L, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): SI3SR5_D8L, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 68: PHASE SI3SR5_D8L % 2 3 5 !
 69: CONST SI3SR5_D8L : SI : SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): SI3SR5_D8L, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): SI3SR5_D8L, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 64: PHASE SI3SR5_D8L % 2 3 5 !
 65: CONST SI3SR5_D8L : SI : SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): SI3SR5_D8L, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): SI3SR5_D8L, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 63: PHASE SI3SR5_D8L % 2 3 5 !
@@ -569,35 +569,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:SISR_B33, tdb:SiSr-09Gar-sub.tdb:SISR_B33, tdb:SiS
 
 ### TDB models of SISR_B33 (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): SISR_B33, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): SISR_B33, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 65: PHASE SISR_B33 % 2 1 1 !
 66: CONST SISR_B33 : SI : SR : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): SISR_B33, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): SISR_B33, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 62: PHASE SISR_B33 % 2 1 1 !
 63: CONST SISR_B33 : SI : SR : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): SISR_B33, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): SISR_B33, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 63: PHASE SISR_B33 % 2 1 1 !
 64: CONST SISR_B33 : SI : SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): SISR_B33, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): SISR_B33, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 59: PHASE SISR_B33 % 2 1 1 !
 60: CONST SISR_B33 : SI : SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): SISR_B33, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): SISR_B33, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 58: PHASE SISR_B33 % 2 1 1 !
@@ -642,35 +642,35 @@ _tdb: _tdb:SiSr-09Gar-ass.tdb:SISR2_C37, tdb:SiSr-09Gar-sub.tdb:SISR2_C37, tdb:S
 
 ### TDB models of SISR2_C37 (5): PHASE and CONSTITUENT statements as written
 
-[SiSr-09Gar-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-ass.tdb): SISR2_C37, type code %, sha256 `e825df829ea13daa…`
+[SiSr-09Gar-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-ass.tdb): SISR2_C37, type code %, sha256 `e825df829ea13daa…`
 
 ~~~~text
 75: PHASE SISR2_C37 % 2 1 2 !
 76: CONST SISR2_C37 : SI : SR : !
 ~~~~
 
-[SiSr-09Gar-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-09Gar-sub.tdb): SISR2_C37, type code %, sha256 `c18609c145d86a66…`
+[SiSr-09Gar-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-09Gar-sub.tdb): SISR2_C37, type code %, sha256 `c18609c145d86a66…`
 
 ~~~~text
 72: PHASE SISR2_C37 % 2 1 2 !
 73: CONST SISR2_C37 : SI : SR : !
 ~~~~
 
-[SiSr-11Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-ass.tdb): SISR2_C37, type code %, sha256 `c699e96af0535a4c…`
+[SiSr-11Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-ass.tdb): SISR2_C37, type code %, sha256 `c699e96af0535a4c…`
 
 ~~~~text
 73: PHASE SISR2_C37 % 2 1 2 !
 74: CONST SISR2_C37 : SI : SR : !
 ~~~~
 
-[SiSr-11Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-11Li-sub.tdb): SISR2_C37, type code %, sha256 `284219837343eb28…`
+[SiSr-11Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-11Li-sub.tdb): SISR2_C37, type code %, sha256 `284219837343eb28…`
 
 ~~~~text
 69: PHASE SISR2_C37 % 2 1 2 !
 70: CONST SISR2_C37 : SI : SR : !
 ~~~~
 
-[SiSr-20Yi.tdb](https://orchid-project.org/data/databases/sgte-binary/SiSr-20Yi.tdb): SISR2_C37, type code %, sha256 `bd62e207cf2b9861…`
+[SiSr-20Yi.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/SiSr-20Yi.tdb): SISR2_C37, type code %, sha256 `bd62e207cf2b9861…`
 
 ~~~~text
 68: PHASE SISR2_C37 % 2 1 2 !
@@ -696,8 +696,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -707,22 +707,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

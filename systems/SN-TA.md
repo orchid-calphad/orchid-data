@@ -75,16 +75,16 @@ Table: Crystal structure, Sn–Ta system
 | Lattice c | 3.18 Å | 298.15 | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 37_ | Table 1, p. 12, row 9; `ORC-LHIK2GVWBX.33396b` |  |
 | Lattice c | 3.236 Å | 298.15 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 1, p. 12, row 7; `ORC-SR7QCN4G5S.0c2732` |  |
 | Lattice c | 3.222 Å | 298.15 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 1, p. 12, row 8; `ORC-WTF4GGTE6Y.71fd8f` |  |
-| Molar volume; _printed: V_ | 18.668 Å³/atom | 0 | Ta3Sn; _alloy: Ta 0.75_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 8; `ORC-USWGFJNZ2P.8fba1a` |  |
-| Molar volume; _printed: V_ | 22.631 Å³/atom | 0 | TaSn2; _alloy: Ta 0.333333_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 7; `ORC-6XMOUMYGS2.f5060a` |  |
-| Molar volume; _printed: V_ | 27.055 Å³/atom |  | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 5; `ORC-7CXUBZBPME.bc67a3` |  |
-| Molar volume; _printed: V_ | 28.431 Å³/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 4; `ORC-E2QQN3GKPY.30b2f5` |  |
-| Molar volume; _printed: V_ | 28.396 Å³/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 6; `ORC-ZYKLRORBIZ.709634` |  |
-| volume; _printed: V_ | 18.668 Å3/atom | 0 | Ta3Sn; _alloy: Ta 0.75_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 8; `ORC-USWGFJNZ2P.b8a2e3` |  |
-| volume; _printed: V_ | 22.631 Å3/atom | 0 | TaSn2; _alloy: Ta 0.333333_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 7; `ORC-6XMOUMYGS2.d7c2f1` |  |
-| volume; _printed: V_ | 27.055 Å3/atom |  | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 5; `ORC-7CXUBZBPME.3f3fb5` |  |
-| volume; _printed: V_ | 28.431 Å3/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 4; `ORC-E2QQN3GKPY.2d31e8` |  |
-| volume; _printed: V_ | 28.396 Å3/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 6; `ORC-ZYKLRORBIZ.a654cd` |  |
+| Molar volume; _printed: V_ | 18.668 Å³/atom | 0 | Ta3Sn; _alloy: Ta 0.75_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 8; `ORC-USWGFJNZ2P.ace2be` |  |
+| Molar volume; _printed: V_ | 22.631 Å³/atom | 0 | TaSn2; _alloy: Ta 0.333333_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 7; `ORC-6XMOUMYGS2.e90364` |  |
+| Molar volume; _printed: V_ | 27.055 Å³/atom |  | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 5; `ORC-7CXUBZBPME.332ad3` |  |
+| Molar volume; _printed: V_ | 28.431 Å³/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 4; `ORC-E2QQN3GKPY.e67aab` |  |
+| Molar volume; _printed: V_ | 28.396 Å³/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 6; `ORC-ZYKLRORBIZ.b9e225` |  |
+| volume; _printed: V_ | 18.668 Å3/atom | 0 | Ta3Sn; _alloy: Ta 0.75_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 8; `ORC-USWGFJNZ2P.8deb3c` |  |
+| volume; _printed: V_ | 22.631 Å3/atom | 0 | TaSn2; _alloy: Ta 0.333333_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 7; `ORC-6XMOUMYGS2.b22ade` |  |
+| volume; _printed: V_ | 27.055 Å3/atom |  | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 5; `ORC-7CXUBZBPME.7a1cce` |  |
+| volume; _printed: V_ | 28.431 Å3/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 4; `ORC-E2QQN3GKPY.dbfe94` |  |
+| volume; _printed: V_ | 28.396 Å3/atom | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 6; `ORC-ZYKLRORBIZ.4d54bb` |  |
 
 ### Other property (5)
 
@@ -92,11 +92,11 @@ Table: Other property, Sn–Ta system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| bulk modulus; _printed: B_ | 182.4 GPa | 0 | Ta3Sn; _alloy: Ta 0.75_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 8; `ORC-USWGFJNZ2P.67b0f0` |  |
-| bulk modulus; _printed: B_ | 104.3 GPa | 0 | TaSn2; _alloy: Ta 0.333333_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 7; `ORC-6XMOUMYGS2.484b4a` |  |
-| bulk modulus; _printed: B_ | 58 GPa |  | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 5; `ORC-7CXUBZBPME.cf8ffa` |  |
-| bulk modulus; _printed: B_ | 47.7 GPa | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 4; `ORC-E2QQN3GKPY.b56ff8` |  |
-| bulk modulus; _printed: B_ | 54 GPa | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 6; `ORC-ZYKLRORBIZ.c3f9fe` |  |
+| bulk modulus; _printed: B_ | 182.4 GPa | 0 | Ta3Sn; _alloy: Ta 0.75_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 8; `ORC-USWGFJNZ2P.96c4c9` |  |
+| bulk modulus; _printed: B_ | 104.3 GPa | 0 | TaSn2; _alloy: Ta 0.333333_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 7; `ORC-6XMOUMYGS2.3c6a83` |  |
+| bulk modulus; _printed: B_ | 58 GPa |  | bct-Sn; _alloy: Ta 0_ | experimental | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 5; `ORC-7CXUBZBPME.c171ea` |  |
+| bulk modulus; _printed: B_ | 47.7 GPa | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017 | Table 2, p. 13, row 4; `ORC-E2QQN3GKPY.34d143` |  |
+| bulk modulus; _printed: B_ | 54 GPa | 0 | bct-Sn; _alloy: Ta 0_ | DFT | [1] Marker 2017; _cites ref. 40_ | Table 2, p. 13, row 6; `ORC-ZYKLRORBIZ.23e8ba` |  |
 
 ## Sources
 
@@ -106,10 +106,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -119,42 +119,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

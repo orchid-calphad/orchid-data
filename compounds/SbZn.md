@@ -14,33 +14,33 @@ Table: Enthalpy of formation of SbZn reported in the literature (27)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -20.011 kJ/mol-atom | SbZn | 804 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.0a3b52` |  |
-| -20.011 kJ/mol-atom | SbZn | 804.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 11; `ORC-KGYH6LY3EJ.84a3f9` |  |
-| -15.052 kJ/mol-atom | SbZn | 298.15 | experimental | Calorimetry | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Oelsen 1937_ | Table 4, p. 4, row 12; `ORC-27XO4HPAOZ.560330` |  |
-| -15.052 kJ/mol-atom | SbZn | 298.15 | experimental | Calorimetry | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Oelsen 1937_ | Table 8, p. 14, row 2; `ORC-VZTUEMSCRU` |  |
-| -14.853 kJ/mol-atom | SbZn | 298.15 | experimental | Vapor | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 4, p. 4, row 6; `ORC-2MDAMARU3A.3ab478` |  |
-| -14.853 kJ/mol-atom | SbZn | 298.15 | experimental | Vapor | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 8, p. 14, row 3; `ORC-7EXHM5F5PH` |  |
-| -12.845 kJ/mol-atom | SbZn | 298.15 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 8; `ORC-5FM66R6W4S.2b6a0c` |  |
-| -12.845 kJ/mol-atom | SbZn | 298.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 1; `ORC-O5PVWPM5VG` |  |
-| -11.89 kJ/mol-atom | SbZn | 750.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 9; `ORC-UN32LPDZOH.9644de` |  |
-| -11.89 kJ/mol-atom | SbZn | 750 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.4f3489` |  |
-| -11.89 kJ/mol-atom | β(SbZn) | 723.15 | experimental |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [3] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 11; `ORC-WYL2GD26DJ.21e8e6` |  |
-| -10.9 kJ/mol-atom | SbZn | 420.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 5; `ORC-QB7KEQZ7NP.753ee0` |  |
-| -10.9 kJ/mol-atom | SbZn | 420 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.2cc9d4` |  |
+| -20.011 kJ/mol-atom | SbZn | 804 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 10; `ORC-6KZI7KX5JB.88d406` |  |
+| -20.011 kJ/mol-atom | SbZn | 804.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 11; `ORC-KGYH6LY3EJ.5cbdd8` |  |
+| -15.052 kJ/mol-atom | SbZn | 298.15 | experimental | Calorimetry | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Oelsen 1937_ | Table 4, p. 4, row 12; `ORC-27XO4HPAOZ.f1a6d3` |  |
+| -15.052 kJ/mol-atom | SbZn | 298.15 | experimental | Calorimetry | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Oelsen 1937_ | Table 8, p. 14, row 2; `ORC-VZTUEMSCRU.d5534c` |  |
+| -14.853 kJ/mol-atom | SbZn | 298.15 | experimental | Vapor | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 4, p. 4, row 6; `ORC-2MDAMARU3A.4c97f2` |  |
+| -14.853 kJ/mol-atom | SbZn | 298.15 | experimental | Vapor | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Hirayama 1963_ [doi](https://doi.org/10.1149/1.2425680) | Table 8, p. 14, row 3; `ORC-7EXHM5F5PH.a3e3d2` |  |
+| -12.845 kJ/mol-atom | SbZn | 298.15 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites DeWitt 1939_ [doi](https://doi.org/10.1021/ja01266a055) | Table 4, p. 4, row 8; `ORC-5FM66R6W4S.24884b` |  |
+| -12.845 kJ/mol-atom | SbZn | 298.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Seltz 1940_ [doi](https://doi.org/10.1149/1.3521200) | Table 8, p. 14, row 1; `ORC-O5PVWPM5VG.44d935` |  |
+| -11.89 kJ/mol-atom | SbZn | 750.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Zabdyr 1981_ | Table 8, p. 14, row 9; `ORC-UN32LPDZOH.d106c9` |  |
+| -11.89 kJ/mol-atom | SbZn | 750 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Zabdyr 1981_ | Table 4, p. 4, row 14; `ORC-UZ5GR3NBH7.8d8a10` |  |
+| -11.89 kJ/mol-atom | β(SbZn) | 723.15 | experimental |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [3] Liu 2000; _cites Zabdyr 1981_ | Table 2, p. 3, row 11; `ORC-WYL2GD26DJ.ff0e9a` |  |
+| -10.9 kJ/mol-atom | SbZn | 420.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Goryacheva 1997_ | Table 8, p. 14, row 5; `ORC-QB7KEQZ7NP.2ad704` |  |
+| -10.9 kJ/mol-atom | SbZn | 420 | experimental | emf | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Goryacheva 1997_ | Table 4, p. 4, row 2; `ORC-YVLBOQ5WZM.d1074e` |  |
 | -9.517 kJ/mol-atom ± 0.627 | β(SbZn) | 700.15 | experimental |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [3] Liu 2000; _cites Hultgren 1973_ | Table 2, p. 3, row 12; `ORC-LXX7M4I7II.8ceaee` |  |
-| -9.517 kJ/mol-atom | SbZn | 700.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Hultgren 1978_ | Table 8, p. 14, row 7; `ORC-WP35MO5EGA.5dfe3e` |  |
-| -25.086 kJ/mol-atom | SbZn | 804 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.c040bc` |  |
-| -24.9572 kJ/mol-atom | SbZn | 804.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 12; `ORC-LUMCSKWV67.d3c06c` |  |
-| -15.149 kJ/mol-atom | SbZn | 750 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.1812cf` |  |
-| -15.102 kJ/mol-atom | SbZn | 750.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 10; `ORC-KRTUSQP322.d2235c` |  |
-| -11.541 kJ/mol-atom | β(SbZn) |  | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [3] Liu 2000 | Table 2, p. 3, row 10; `ORC-CFKGQIIWYF.4e66c7` |  |
-| -11.4879 kJ/mol-atom | SbZn | 298.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 4; `ORC-L5MAOTGUXB.e42c9a` |  |
-| -11.4875 kJ/mol-atom | SbZn | 420.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 6; `ORC-ZFD2AE7PNV.b37398` |  |
-| -11.459 kJ/mol-atom | SbZn | 298.15 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 7; `ORC-UBYA6L7PJN.34975c` |  |
-| -11.455 kJ/mol-atom | SbZn | 420 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.a8b5fd` |  |
-| -11.455 kJ/mol-atom | SbZn | 700 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 3; `ORC-N4ABGBP2DJ.0ae061` |  |
-| -11.4395 kJ/mol-atom | SbZn | 700.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 8; `ORC-ZF4IE5PFSW.0ba69c` |  |
-| -9.517 kJ/mol-atom | SbZn | 700 | model | Evaluated | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.0b26c2` |  |
+| -9.517 kJ/mol-atom | SbZn | 700.15 | experimental | EMF | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022; _cites Hultgren 1978_ | Table 8, p. 14, row 7; `ORC-WP35MO5EGA.3eb501` |  |
+| -25.086 kJ/mol-atom | SbZn | 804 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 9; `ORC-GJR4EUMWYF.b74d13` |  |
+| -24.9572 kJ/mol-atom | SbZn | 804.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 12; `ORC-LUMCSKWV67.4b74f8` |  |
+| -15.149 kJ/mol-atom | SbZn | 750 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 13; `ORC-K7LVIQZ7M5.aee834` |  |
+| -15.102 kJ/mol-atom | SbZn | 750.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 10; `ORC-KRTUSQP322.8bc1f0` |  |
+| -11.541 kJ/mol-atom | β(SbZn) |  | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [3] Liu 2000 | Table 2, p. 3, row 10; `ORC-CFKGQIIWYF.0039b9` |  |
+| -11.4879 kJ/mol-atom | SbZn | 298.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 4; `ORC-L5MAOTGUXB.e13e4d` |  |
+| -11.4875 kJ/mol-atom | SbZn | 420.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 6; `ORC-ZFD2AE7PNV.c3b542` |  |
+| -11.459 kJ/mol-atom | SbZn | 298.15 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 7; `ORC-UBYA6L7PJN.412000` |  |
+| -11.455 kJ/mol-atom | SbZn | 420 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 1; `ORC-LAENHZK3Y6.2f4acd` |  |
+| -11.455 kJ/mol-atom | SbZn | 700 | model |  | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007 | Table 4, p. 4, row 3; `ORC-N4ABGBP2DJ.b93ef8` |  |
+| -11.4395 kJ/mol-atom | SbZn | 700.15 | model | Calculation | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [2] Zhang 2022 | Table 8, p. 14, row 8; `ORC-ZF4IE5PFSW.e6b76d` |  |
+| -9.517 kJ/mol-atom | SbZn | 700 | model | Evaluated | [Sb–Zn](https://data.orchid-project.org/systems/SB-ZN.html) | [1] Li 2007; _cites Hulgren 1973_ | Table 4, p. 4, row 4; `ORC-ZHI4RONI5E.0ada2d` |  |
 
 ### Uncertainty budget
 
@@ -99,9 +99,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -111,33 +111,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

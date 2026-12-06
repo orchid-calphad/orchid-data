@@ -1,10 +1,10 @@
 # Mg–Si system
 
-> Mg–Si system: 217 accepted literature values (invariant reaction 78, heat capacity / entropy / enthalpy 62, formation 49, mixing / partial 24) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Mg–Si system: 216 accepted literature values (invariant reaction 78, heat capacity / entropy / enthalpy 62, formation 49, mixing / partial 23) and 7 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/MG-SI.html · Markdown: https://data.orchid-project.org/systems/MG-SI.md
 
-217 accepted literature values from 6 paper(s) (experimental 169, model 38, DFT 7, unspecified 3); 7 calculated phase diagram(s). 12 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+216 accepted literature values from 6 paper(s) (experimental 168, model 38, DFT 7, unspecified 3); 7 calculated phase diagram(s). 13 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/MG-SI.json) · [CSV](https://data.orchid-project.org/systems/MG-SI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#MG-SI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#MG-SI/MgSi-00Yan-LB.json) · [phases (6)](https://data.orchid-project.org/phases/pages/MG-SI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/MG-SI.html) · [Markdown](https://data.orchid-project.org/systems/MG-SI.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 169 |
+| experimental | 168 |
 | model | 38 |
 | DFT | 7 |
 | unspecified | 3 |
@@ -24,7 +24,7 @@ Table: Accepted values by property group
 | invariant reaction | 78 |
 | phase transition | 2 |
 | formation | 49 |
-| mixing / partial | 24 |
+| mixing / partial | 23 |
 | heat capacity / entropy / enthalpy | 62 |
 | crystal structure | 1 |
 | other property | 1 |
@@ -180,38 +180,38 @@ Table: Enthalpies of formation, Mg–Si system (32)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -61.9 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1966Cau_ | Table 3, p. 3, row 6; `ORC-TVHTHUHXFG` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -29.7 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1971Bla_ | Table 3, p. 3, row 8; `ORC-E56JCQJWKX` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -29.7 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Blachnik 1971_ | Table 3, p. 7, row 3; `ORC-TGU3PMLBRI` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -29.7 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Chakraborti 1992_ [doi](https://doi.org/10.1016/0364-5916%2892%2990041-u) | Table 2, p. 4, row 8; `ORC-YAOI6N6R5H` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -27.9 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1963Rya_ | Table 3, p. 3, row 3; `ORC-6WSWRP4O2O` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -27.1 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1967Ger_ | Table 3, p. 3, row 7; `ORC-NAZH3V3DPB.bd04ab` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.67 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Lukashenko 1964_ | Table 2, p. 4, row 4; `ORC-BQMOVUXMWI` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.47 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Ludecke 1986_ | Table 2, p. 4, row 9; `ORC-N7FIHVHMXU` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.4 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1964Luk_ | Table 3, p. 3, row 4; `ORC-FMNPCEPMA2.5cc81c` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.4 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Caulfield 1962_ | Table 3, p. 7, row 2; `ORC-NQ3FCXRLOR` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.37 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Caulfield 1962_ | Table 2, p. 4, row 3; `ORC-WGV2LZGFYW` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.3 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Kubaschewski 1949_ | Table 2, p. 4, row 1; `ORC-RRLRFVBSPR` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Kubaschewski 1949_ | Table 3, p. 7, row 1; `ORC-CR5XFWSRX4` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -25.9 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1949Kub_ | Table 3, p. 3, row 1; `ORC-K5PA43HKL6` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -22.99 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Eldridge 1967_ | Table 2, p. 4, row 5; `ORC-IT4ZCWCHUS` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -22.2 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1981Rao_ | Table 3, p. 3, row 9; `ORC-PNANYQB5BW.8c73dd` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -22.16 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Rao 1981_ | Table 2, p. 4, row 6; `ORC-XT23ZMENP2` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.74 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 2, p. 4, row 11; `ORC-7UMSNJ5ULE` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.37 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000 | Table 2, p. 4, row 12; `ORC-4P7GS3EMYE` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 2, p. 4, row 7; `ORC-4NIT2EUNUZ` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | unspecified | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012 | Table 3, p. 7, row 10; `ORC-OXJBML6GVQ.768fd4` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | unspecified | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 3, p. 7, row 4; `ORC-QWF4L54JOC` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1997Feu_ | Table 3, p. 3, row 10; `ORC-VU6QT2S3YK` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.01 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Lukas 1994_ | Table 2, p. 4, row 10; `ORC-XE6ZN6IYQS` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21 kJ/mol-atom |  | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009 | Table 3, p. 3, row 13; `ORC-VOMZWQPFCW.1cdbae` |  |
-| Mg2Si |  | -18.2 kJ/mol-atom | 0 | DFT |  |  | [3] Yuan 2009 | Table 3, p. 3, row 12; `ORC-5VIZ44FGIK` |  |
-| Mg2Si |  | -17.7 kJ/mol-atom |  | DFT |  |  | [3] Yuan 2009; _cites ref. 2009Zha_ | Table 3, p. 3, row 11; `ORC-AP4XHDIAMA` |  |
-| Mg2Si |  | -17.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Schick 2012; _cites Zhang 2009_ [doi](https://doi.org/10.1016/j.intermet.2009.03.017) | Table 3, p. 7, row 5; `ORC-FYZFTH4VM6` |  |
-| Mg2Si |  | -16.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Schick 2012 | Table 3, p. 7, row 8; `ORC-3EP2RAVNHP.c91b91` |  |
-| Mg2Si |  | -15.4 kJ/mol-atom | 298.15 | DFT |  |  | [2] Schick 2012 | Table 3, p. 7, row 9; `ORC-TKZQ4AI54G.9dc254` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -14.21 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Grjotheim 1962_ | Table 2, p. 4, row 2; `ORC-I7FSVUPWML` |  |
-| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -14.2 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1962Grj_ | Table 3, p. 3, row 2; `ORC-QYTOKDYFUF.56456d` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -61.9 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1966Cau_ | Table 3, p. 3, row 6; `ORC-TVHTHUHXFG.f4773a` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -29.7 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1971Bla_ | Table 3, p. 3, row 8; `ORC-E56JCQJWKX.630eef` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -29.7 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Blachnik 1971_ | Table 3, p. 7, row 3; `ORC-TGU3PMLBRI.d5f9b9` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -29.7 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Chakraborti 1992_ [doi](https://doi.org/10.1016/0364-5916%2892%2990041-u) | Table 2, p. 4, row 8; `ORC-YAOI6N6R5H.e76d9f` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -27.9 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1963Rya_ | Table 3, p. 3, row 3; `ORC-6WSWRP4O2O.b66d27` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -27.1 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1967Ger_ | Table 3, p. 3, row 7; `ORC-NAZH3V3DPB.9f50d7` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.67 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Lukashenko 1964_ | Table 2, p. 4, row 4; `ORC-BQMOVUXMWI.15a712` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.47 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Ludecke 1986_ | Table 2, p. 4, row 9; `ORC-N7FIHVHMXU.348065` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.4 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1964Luk_ | Table 3, p. 3, row 4; `ORC-FMNPCEPMA2.1b637d` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.4 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Caulfield 1962_ | Table 3, p. 7, row 2; `ORC-NQ3FCXRLOR.0fb310` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.37 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Caulfield 1962_ | Table 2, p. 4, row 3; `ORC-WGV2LZGFYW.66ae36` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26.3 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Kubaschewski 1949_ | Table 2, p. 4, row 1; `ORC-RRLRFVBSPR.c046b0` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -26 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Kubaschewski 1949_ | Table 3, p. 7, row 1; `ORC-CR5XFWSRX4.9c9f85` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -25.9 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1949Kub_ | Table 3, p. 3, row 1; `ORC-K5PA43HKL6.cefb75` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -22.99 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Eldridge 1967_ | Table 2, p. 4, row 5; `ORC-IT4ZCWCHUS.c63b29` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -22.2 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1981Rao_ | Table 3, p. 3, row 9; `ORC-PNANYQB5BW.38c132` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -22.16 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Rao 1981_ | Table 2, p. 4, row 6; `ORC-XT23ZMENP2.498970` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.74 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 2, p. 4, row 11; `ORC-7UMSNJ5ULE.935fd3` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.37 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000 | Table 2, p. 4, row 12; `ORC-4P7GS3EMYE.f5c442` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 2, p. 4, row 7; `ORC-4NIT2EUNUZ.03ce4e` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | unspecified | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012 | Table 3, p. 7, row 10; `ORC-OXJBML6GVQ.32f3c0` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | unspecified | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [2] Schick 2012; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 3, p. 7, row 4; `ORC-QWF4L54JOC.a437f9` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.1 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1997Feu_ | Table 3, p. 3, row 10; `ORC-VU6QT2S3YK.a7fccc` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21.01 kJ/mol-atom | 298.15 | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Lukas 1994_ | Table 2, p. 4, row 10; `ORC-XE6ZN6IYQS.c9310e` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -21 kJ/mol-atom |  | model | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009 | Table 3, p. 3, row 13; `ORC-VOMZWQPFCW.3cb1c0` |  |
+| Mg2Si |  | -18.2 kJ/mol-atom | 0 | DFT |  |  | [3] Yuan 2009 | Table 3, p. 3, row 12; `ORC-5VIZ44FGIK.ffe103` |  |
+| Mg2Si |  | -17.7 kJ/mol-atom |  | DFT |  |  | [3] Yuan 2009; _cites ref. 2009Zha_ | Table 3, p. 3, row 11; `ORC-AP4XHDIAMA.f00c5b` |  |
+| Mg2Si |  | -17.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Schick 2012; _cites Zhang 2009_ [doi](https://doi.org/10.1016/j.intermet.2009.03.017) | Table 3, p. 7, row 5; `ORC-FYZFTH4VM6.37911b` |  |
+| Mg2Si |  | -16.7 kJ/mol-atom | 298.15 | DFT |  |  | [2] Schick 2012 | Table 3, p. 7, row 8; `ORC-3EP2RAVNHP.5604be` |  |
+| Mg2Si |  | -15.4 kJ/mol-atom | 298.15 | DFT |  |  | [2] Schick 2012 | Table 3, p. 7, row 9; `ORC-TKZQ4AI54G.b460d6` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -14.21 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [1] Yan 2000; _cites Grjotheim 1962_ | Table 2, p. 4, row 2; `ORC-I7FSVUPWML.aee298` |  |
+| Mg2Si | [Mg2Si](https://data.orchid-project.org/compounds/Mg2Si.html) | -14.2 kJ/mol-atom | 298.15 | experimental | -12.42 (mp-aaaaacap) | -15.603 (oqmd-17649) | [3] Yuan 2009; _cites ref. 1962Grj_ | Table 3, p. 3, row 2; `ORC-QYTOKDYFUF.a5cff9` |  |
 
 ## Other properties
 
@@ -230,54 +230,53 @@ Table: Formation, Mg–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔSf_ | -1.7 J/mol-atom/K |  | Mg2Si; _alloy: Si 0.333333_ | model | [3] Yuan 2009 | Table 3, p. 3, row 13; `ORC-VOMZWQPFCW.01a556` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -20.58 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Chakraborti 1992_ [doi](https://doi.org/10.1016/0364-5916%2892%2990041-u) | Table 3, p. 4, row 7; `ORC-4L57WAPZZ7` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -9.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Lukashenko 1964_ | Table 3, p. 4, row 2; `ORC-564E5BCVDZ` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -9 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Grjotheim 1962_ | Table 3, p. 4, row 1; `ORC-AOMGU2Q2AT` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -2.68 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Geffken 1968_ | Table 3, p. 4, row 3; `ORC-CFJHPHYCDK` |  |
-| Entropy of formation; _printed: ΔSf_ | -7.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1964Luk_ | Table 3, p. 3, row 4; `ORC-FMNPCEPMA2.f27526` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -2.7 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Lukas 1994_ | Table 3, p. 4, row 9; `ORC-G2THO5YWJI` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -5.37 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Barin 1973_ | Table 3, p. 4, row 4; `ORC-J5DRCQJ734` |  |
-| Entropy of formation; _printed: ΔSf_ | -2.7 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1967Ger_ | Table 3, p. 3, row 7; `ORC-NAZH3V3DPB.7006ec` |  |
-| Entropy of formation; _printed: ΔSf_ | -4.7 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1981Rao_ | Table 3, p. 3, row 9; `ORC-PNANYQB5BW.9bc305` |  |
-| Entropy of formation; _printed: ΔSf_ | 3.1 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1962Grj_ | Table 3, p. 3, row 2; `ORC-QYTOKDYFUF.66cf18` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -6.81 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Kubaschewski 1979_ | Table 3, p. 4, row 5; `ORC-VZ7AMLGNXS` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -6.66667 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Ludecke 1986_ | Table 3, p. 4, row 8; `ORC-XFE2SU6O6U` |  |
-| Entropy of formation; _printed: ΔSf_ | -0.5 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1965Man_ | Table 3, p. 3, row 5; `ORC-YOAQKOG2OX` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -2.68 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 3, p. 4, row 10; `ORC-ZAQDJ3LAM2` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -4.95667 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000 | Table 3, p. 4, row 11; `ORC-ZXD4I5KM3X` |  |
-| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -4.72667 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Rao 1981_ | Table 3, p. 4, row 6; `ORC-ZXJQFJJWA5` |  |
+| Entropy of formation; _printed: ΔSf_ | -1.7 J/mol-atom/K |  | Mg2Si; _alloy: Si 0.333333_ | model | [3] Yuan 2009 | Table 3, p. 3, row 13; `ORC-VOMZWQPFCW.15b0bd` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -20.58 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Chakraborti 1992_ [doi](https://doi.org/10.1016/0364-5916%2892%2990041-u) | Table 3, p. 4, row 7; `ORC-4L57WAPZZ7.310c3b` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -9.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Lukashenko 1964_ | Table 3, p. 4, row 2; `ORC-564E5BCVDZ.d1d69d` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -9 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Grjotheim 1962_ | Table 3, p. 4, row 1; `ORC-AOMGU2Q2AT.1155e8` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -2.68 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Geffken 1968_ | Table 3, p. 4, row 3; `ORC-CFJHPHYCDK.6e8682` |  |
+| Entropy of formation; _printed: ΔSf_ | -7.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1964Luk_ | Table 3, p. 3, row 4; `ORC-FMNPCEPMA2.1ee554` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -2.7 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Lukas 1994_ | Table 3, p. 4, row 9; `ORC-G2THO5YWJI.770f5c` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -5.37 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Barin 1973_ | Table 3, p. 4, row 4; `ORC-J5DRCQJ734.fd6563` |  |
+| Entropy of formation; _printed: ΔSf_ | -2.7 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1967Ger_ | Table 3, p. 3, row 7; `ORC-NAZH3V3DPB.b5025d` |  |
+| Entropy of formation; _printed: ΔSf_ | -4.7 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1981Rao_ | Table 3, p. 3, row 9; `ORC-PNANYQB5BW.37220a` |  |
+| Entropy of formation; _printed: ΔSf_ | 3.1 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1962Grj_ | Table 3, p. 3, row 2; `ORC-QYTOKDYFUF.958986` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -6.81 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Kubaschewski 1979_ | Table 3, p. 4, row 5; `ORC-VZ7AMLGNXS.bff3c5` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -6.66667 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Ludecke 1986_ | Table 3, p. 4, row 8; `ORC-XFE2SU6O6U.e555e4` |  |
+| Entropy of formation; _printed: ΔSf_ | -0.5 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [3] Yuan 2009; _cites ref. 1965Man_ | Table 3, p. 3, row 5; `ORC-YOAQKOG2OX.f9c396` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -2.68 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000; _cites Feufel 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902655-2) | Table 3, p. 4, row 10; `ORC-ZAQDJ3LAM2.ce3f3a` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -4.95667 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | model | [1] Yan 2000 | Table 3, p. 4, row 11; `ORC-ZXD4I5KM3X.1f8e78` |  |
+| Entropy of formation; _printed: ΔS_f,Mg2Si^298_ | -4.72667 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [1] Yan 2000; _cites Rao 1981_ | Table 3, p. 4, row 6; `ORC-ZXJQFJJWA5.8af2be` |  |
 
-### Mixing / partial (24)
+### Mixing / partial (23)
 
 Table: Mixing / partial, Mg–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Enthalpy of mixing; _printed: Δ^{E,0}H\_{Mg+Si}_ | 19.64 kJ/mol (basis unstated) ± 1.18 | 1000 | liquid | experimental | [5] Feufel 1997 | Table 3, p. 3, row 12; `ORC-CVVTUJTZZ7.dc1ee0` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 23.84 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 9; `ORC-DD5UK6AI2N.5ee5f2` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 21.71 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 2; `ORC-EZOJ54UTJL.13bace` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 21.02 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 3; `ORC-EZXA3AOMX6.d5c4df` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 22.15 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.989, Si 0.011_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 4; `ORC-FEWFJ26CW3.5dd48d` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 22.67 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.983, Si 0.017_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 6; `ORC-FKLR6ZOIAM.12852c` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 19.72 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 8; `ORC-GUQUGAGYIH.ce5c2e` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 20.62 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.996, Si 0.004_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 1; `ORC-H7ENJQDUJ6.99b80a` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 21.05 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.986, Si 0.014_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 5; `ORC-KZ4NUZIU52.c1915b` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 22.55 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.987, Si 0.013_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 10; `ORC-N7L5QACI4E.857ed3` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 19.27 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.997, Si 0.003_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 7; `ORC-TUGV4SW2TT.547377` |  |
-| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 23.26 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.984, Si 0.016_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 11; `ORC-X4SKYZSGBZ.13a479` |  |
-| Partial enthalpy; _printed: ΔE,0 H Mg+Si (infinite dilution)_ | 19.64 kJ/mol (basis unstated) ± 1.18 | 1000 | UNKNOWN | experimental | [5] Feufel 1997 | Table 3, p. 3, row 12; `ORC-CVVTUJTZZ7.63a900` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 23.84 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 9; `ORC-DD5UK6AI2N.e98814` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 21.71 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 2; `ORC-EZOJ54UTJL.ea1581` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 21.02 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 3; `ORC-EZXA3AOMX6.e96819` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 22.15 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.989, Si 0.011_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 4; `ORC-FEWFJ26CW3.9ee490` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 22.67 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.983, Si 0.017_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 6; `ORC-FKLR6ZOIAM.635798` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 19.72 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 8; `ORC-GUQUGAGYIH.1e6b94` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 20.62 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.996, Si 0.004_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 1; `ORC-H7ENJQDUJ6.0982e9` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 21.05 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.986, Si 0.014_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 5; `ORC-KZ4NUZIU52.958b29` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 22.55 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.987, Si 0.013_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 10; `ORC-N7L5QACI4E.8e53e5` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 19.27 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.997, Si 0.003_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 7; `ORC-TUGV4SW2TT.dac134` |  |
-| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 23.26 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.984, Si 0.016_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 11; `ORC-X4SKYZSGBZ.91cd35` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 23.84 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 9; `ORC-DD5UK6AI2N.0dc656` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 21.71 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 2; `ORC-EZOJ54UTJL.fa66a2` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 21.02 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 3; `ORC-EZXA3AOMX6.5a952d` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 22.15 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.989, Si 0.011_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 4; `ORC-FEWFJ26CW3.7771b5` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 22.67 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.983, Si 0.017_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 6; `ORC-FKLR6ZOIAM.9d3129` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 19.72 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 8; `ORC-GUQUGAGYIH.3cfcb0` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 20.62 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.996, Si 0.004_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 1; `ORC-H7ENJQDUJ6.ade7e1` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 21.05 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.986, Si 0.014_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 5; `ORC-KZ4NUZIU52.1856c4` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 22.55 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.987, Si 0.013_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 10; `ORC-N7L5QACI4E.ee7c20` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 19.27 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.997, Si 0.003_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 7; `ORC-TUGV4SW2TT.b27670` |  |
+| Enthalpy of mixing; _printed: Δ\*H\_{Mg+Si}_ | 23.26 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.984, Si 0.016_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 11; `ORC-X4SKYZSGBZ.b24b89` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 23.84 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 9; `ORC-DD5UK6AI2N.7427e6` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 21.71 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 2; `ORC-EZOJ54UTJL.e72a45` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 21.02 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.991, Si 0.009_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 3; `ORC-EZXA3AOMX6.4914a5` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 22.15 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.989, Si 0.011_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 4; `ORC-FEWFJ26CW3.1ba418` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 22.67 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.983, Si 0.017_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 6; `ORC-FKLR6ZOIAM.495546` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 19.72 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.994, Si 0.006_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 8; `ORC-GUQUGAGYIH.f720be` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 20.62 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.996, Si 0.004_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 1; `ORC-H7ENJQDUJ6.63c948` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 21.05 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.986, Si 0.014_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 5; `ORC-KZ4NUZIU52.f57021` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 22.55 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.987, Si 0.013_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 10; `ORC-N7L5QACI4E.9c53b3` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 19.27 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.997, Si 0.003_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 7; `ORC-TUGV4SW2TT.72acc4` |  |
+| Partial enthalpy; _printed: Enthalpy of solution ΔE H Mg+Si_ | 23.26 kJ/mol (basis unstated) | 1000 | liquid; _alloy: Mg 0.984, Si 0.016_ | experimental | [5] Feufel 1997 | Table 3, p. 3, row 11; `ORC-X4SKYZSGBZ.f29f56` |  |
 
 ### Heat capacity / entropy / enthalpy (62)
 
@@ -285,67 +284,67 @@ Table: Heat capacity / entropy / enthalpy, Mg–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: °S298_ | 25.5 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | DFT | [2] Schick 2012 | Table 3, p. 7, row 8; `ORC-3EP2RAVNHP.48e3a8` |  |
-| Entropy; _printed: °S298_ | 27.6 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012; _cites Mannchen 1965_ [doi](https://doi.org/10.1515/znb-1965-0218) | Table 3, p. 7, row 6; `ORC-FLICYKGIIJ` |  |
-| Entropy; _printed: °S298_ | 25.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | unspecified | [2] Schick 2012 | Table 3, p. 7, row 10; `ORC-OXJBML6GVQ.ffe75c` |  |
-| Entropy; _printed: °S298_ | 26.4 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | DFT | [2] Schick 2012 | Table 3, p. 7, row 9; `ORC-TKZQ4AI54G.d24650` |  |
-| Entropy; _printed: °S298_ | 25.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012; _cites Gerstein 1967_ [doi](https://doi.org/10.1063/1.1712243) | Table 3, p. 7, row 7; `ORC-UJBRTZBL7N` |  |
+| Entropy; _printed: °S298_ | 25.5 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | DFT | [2] Schick 2012 | Table 3, p. 7, row 8; `ORC-3EP2RAVNHP.4b6203` |  |
+| Entropy; _printed: °S298_ | 27.6 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012; _cites Mannchen 1965_ [doi](https://doi.org/10.1515/znb-1965-0218) | Table 3, p. 7, row 6; `ORC-FLICYKGIIJ.6f6445` |  |
+| Entropy; _printed: °S298_ | 25.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | unspecified | [2] Schick 2012 | Table 3, p. 7, row 10; `ORC-OXJBML6GVQ.2dd8ff` |  |
+| Entropy; _printed: °S298_ | 26.4 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | DFT | [2] Schick 2012 | Table 3, p. 7, row 9; `ORC-TKZQ4AI54G.c3febd` |  |
+| Entropy; _printed: °S298_ | 25.3 J/mol-atom/K | 298.15 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012; _cites Gerstein 1967_ [doi](https://doi.org/10.1063/1.1712243) | Table 3, p. 7, row 7; `ORC-UJBRTZBL7N.bfe306` |  |
 | Heat capacity; _printed: Cp_ | 23.2 J/mol-atom/K ± 0.5 | 363 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 1; `ORC-GH7U4XTBVB` |  |
 | Heat capacity; _printed: Cp_ | 23.35 J/mol-atom/K ± 0.5 | 383 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 2; `ORC-45PCIV5J5E` |  |
 | Heat capacity; _printed: Cp_ | 23.5 J/mol-atom/K ± 0.5 | 403 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 3; `ORC-E3RXDXORFP` |  |
 | Heat capacity; _printed: Cp_ | 23.65 J/mol-atom/K ± 0.5 | 423 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 4; `ORC-N5ELPG3PEA` |  |
 | Heat capacity; _printed: Cp_ | 23.7 J/mol-atom/K ± 0.5 | 443 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 5; `ORC-BKHQDGCW7O` |  |
 | Heat capacity; _printed: Cp_ | 23.8 J/mol-atom/K ± 0.5 | 463 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 6; `ORC-VTFFMX56E5` |  |
-| Heat capacity; _printed: Cp_ | 25.12 J/mol-atom/K | 473 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 1; `ORC-SZ27UHTPAP.732a05` |  |
-| Heat capacity; _printed: Cp_ | 23.45 J/mol-atom/K | 473 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 1; `ORC-SZ27UHTPAP.774d35` |  |
+| Heat capacity; _printed: Cp_ | 23.45 J/mol-atom/K | 473 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 1; `ORC-SZ27UHTPAP.4131be` |  |
+| Heat capacity; _printed: Cp_ | 25.12 J/mol-atom/K | 473 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 1; `ORC-SZ27UHTPAP.487cd1` |  |
 | Heat capacity; _printed: Cp_ | 23.9 J/mol-atom/K ± 0.5 | 483 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 7; `ORC-SRXWDOPAEK` |  |
-| Heat capacity; _printed: Cp_ | 23.63 J/mol-atom/K | 493 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 2; `ORC-MMLUA4KJMN.52348e` |  |
-| Heat capacity; _printed: Cp_ | 25.26 J/mol-atom/K | 493 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 2; `ORC-MMLUA4KJMN.67a5ad` |  |
+| Heat capacity; _printed: Cp_ | 25.26 J/mol-atom/K | 493 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 2; `ORC-MMLUA4KJMN.6260b5` |  |
+| Heat capacity; _printed: Cp_ | 23.63 J/mol-atom/K | 493 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 2; `ORC-MMLUA4KJMN.bb47bd` |  |
 | Heat capacity; _printed: Cp_ | 24 J/mol-atom/K ± 0.5 | 503 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 8; `ORC-CN5CHCIBKV` |  |
-| Heat capacity; _printed: Cp_ | 23.8 J/mol-atom/K | 513 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 3; `ORC-4YXFQ4ZRYX.6d85ee` |  |
-| Heat capacity; _printed: Cp_ | 25.41 J/mol-atom/K | 513 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 3; `ORC-4YXFQ4ZRYX.994b18` |  |
+| Heat capacity; _printed: Cp_ | 23.8 J/mol-atom/K | 513 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 3; `ORC-4YXFQ4ZRYX.00fb6b` |  |
+| Heat capacity; _printed: Cp_ | 25.41 J/mol-atom/K | 513 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 3; `ORC-4YXFQ4ZRYX.b66d8b` |  |
 | Heat capacity; _printed: Cp_ | 24.1 J/mol-atom/K ± 0.5 | 523 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 9; `ORC-NZ7AR4A2I3` |  |
-| Heat capacity; _printed: Cp_ | 23.98 J/mol-atom/K | 533 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 4; `ORC-QMZJEX7BHD.50cf55` |  |
-| Heat capacity; _printed: Cp_ | 25.54 J/mol-atom/K | 533 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 4; `ORC-QMZJEX7BHD.6ecd7a` |  |
+| Heat capacity; _printed: Cp_ | 25.54 J/mol-atom/K | 533 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 4; `ORC-QMZJEX7BHD.5929be` |  |
+| Heat capacity; _printed: Cp_ | 23.98 J/mol-atom/K | 533 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 4; `ORC-QMZJEX7BHD.e3376a` |  |
 | Heat capacity; _printed: Cp_ | 24.2 J/mol-atom/K ± 0.5 | 543 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 10; `ORC-6UMIRMG7DS` |  |
-| Heat capacity; _printed: Cp_ | 24.12 J/mol-atom/K | 553 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 5; `ORC-7G23CBNW46.74a375` |  |
-| Heat capacity; _printed: Cp_ | 25.7 J/mol-atom/K | 553 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 5; `ORC-7G23CBNW46.88f04f` |  |
+| Heat capacity; _printed: Cp_ | 24.12 J/mol-atom/K | 553 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 5; `ORC-7G23CBNW46.9a4423` |  |
+| Heat capacity; _printed: Cp_ | 25.7 J/mol-atom/K | 553 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 5; `ORC-7G23CBNW46.c881d4` |  |
 | Heat capacity; _printed: Cp_ | 24.25 J/mol-atom/K ± 0.5 | 563 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 11; `ORC-GYI2XSQTVH` |  |
-| Heat capacity; _printed: Cp_ | 25.88 J/mol-atom/K | 573 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 6; `ORC-JXU7RLOV22.589a41` |  |
-| Heat capacity; _printed: Cp_ | 24.32 J/mol-atom/K | 573 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 6; `ORC-JXU7RLOV22.ab8442` |  |
+| Heat capacity; _printed: Cp_ | 24.32 J/mol-atom/K | 573 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 6; `ORC-JXU7RLOV22.e8bf2f` |  |
+| Heat capacity; _printed: Cp_ | 25.88 J/mol-atom/K | 573 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 6; `ORC-JXU7RLOV22.f4c7ef` |  |
 | Heat capacity; _printed: Cp_ | 24.3 J/mol-atom/K ± 0.5 | 583 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 12; `ORC-5FLUIEC3GZ` |  |
-| Heat capacity; _printed: Cp_ | 26.07 J/mol-atom/K | 593 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 7; `ORC-IIVLC4GRG6.2749fa` |  |
-| Heat capacity; _printed: Cp_ | 24.53 J/mol-atom/K | 593 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 7; `ORC-IIVLC4GRG6.c0a300` |  |
+| Heat capacity; _printed: Cp_ | 24.53 J/mol-atom/K | 593 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 7; `ORC-IIVLC4GRG6.540810` |  |
+| Heat capacity; _printed: Cp_ | 26.07 J/mol-atom/K | 593 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 7; `ORC-IIVLC4GRG6.6c79e2` |  |
 | Heat capacity; _printed: Cp_ | 24.3 J/mol-atom/K ± 0.5 | 603 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 13; `ORC-UYNHHAUDDP` |  |
-| Heat capacity; _printed: Cp_ | 26.27 J/mol-atom/K | 613 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 8; `ORC-NDS7G2BINE.878f28` |  |
-| Heat capacity; _printed: Cp_ | 24.74 J/mol-atom/K | 613 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 8; `ORC-NDS7G2BINE.e8d779` |  |
+| Heat capacity; _printed: Cp_ | 24.74 J/mol-atom/K | 613 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 8; `ORC-NDS7G2BINE.539955` |  |
+| Heat capacity; _printed: Cp_ | 26.27 J/mol-atom/K | 613 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 8; `ORC-NDS7G2BINE.ce58c3` |  |
 | Heat capacity; _printed: Cp_ | 24.45 J/mol-atom/K ± 0.5 | 623 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 14; `ORC-5EZRJRQ5V6` |  |
-| Heat capacity; _printed: Cp_ | 24.95 J/mol-atom/K | 633 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 9; `ORC-U32QJAYGET.07f50e` |  |
-| Heat capacity; _printed: Cp_ | 26.46 J/mol-atom/K | 633 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 9; `ORC-U32QJAYGET.ace621` |  |
+| Heat capacity; _printed: Cp_ | 26.46 J/mol-atom/K | 633 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 9; `ORC-U32QJAYGET.090beb` |  |
+| Heat capacity; _printed: Cp_ | 24.95 J/mol-atom/K | 633 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 9; `ORC-U32QJAYGET.23df39` |  |
 | Heat capacity; _printed: Cp_ | 24.7 J/mol-atom/K ± 0.5 | 643 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 15; `ORC-XWHBO6WRRY` |  |
-| Heat capacity; _printed: Cp_ | 25.14 J/mol-atom/K | 653 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 10; `ORC-C7M3WPNJL3.6d0e35` |  |
-| Heat capacity; _printed: Cp_ | 26.65 J/mol-atom/K | 653 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 10; `ORC-C7M3WPNJL3.f34470` |  |
+| Heat capacity; _printed: Cp_ | 25.14 J/mol-atom/K | 653 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 10; `ORC-C7M3WPNJL3.87e225` |  |
+| Heat capacity; _printed: Cp_ | 26.65 J/mol-atom/K | 653 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 10; `ORC-C7M3WPNJL3.cbec81` |  |
 | Heat capacity; _printed: Cp_ | 24.95 J/mol-atom/K ± 0.5 | 663 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 16; `ORC-X2BVFNH6ZV` |  |
-| Heat capacity; _printed: Cp_ | 26.81 J/mol-atom/K | 673 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 11; `ORC-C5WUQTGSIS.40195d` |  |
-| Heat capacity; _printed: Cp_ | 25.3 J/mol-atom/K | 673 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 11; `ORC-C5WUQTGSIS.495b52` |  |
+| Heat capacity; _printed: Cp_ | 25.3 J/mol-atom/K | 673 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 11; `ORC-C5WUQTGSIS.353b22` |  |
+| Heat capacity; _printed: Cp_ | 26.81 J/mol-atom/K | 673 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 11; `ORC-C5WUQTGSIS.920b77` |  |
 | Heat capacity; _printed: Cp_ | 25.3 J/mol-atom/K ± 0.5 | 683 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 17; `ORC-IYSRVYIFHF` |  |
-| Heat capacity; _printed: Cp_ | 25.43 J/mol-atom/K | 693 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 12; `ORC-JAXMQJWGAZ.56716d` |  |
-| Heat capacity; _printed: Cp_ | 26.94 J/mol-atom/K | 693 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 12; `ORC-JAXMQJWGAZ.ff4911` |  |
+| Heat capacity; _printed: Cp_ | 25.43 J/mol-atom/K | 693 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 12; `ORC-JAXMQJWGAZ.60edf6` |  |
+| Heat capacity; _printed: Cp_ | 26.94 J/mol-atom/K | 693 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 12; `ORC-JAXMQJWGAZ.63df0e` |  |
 | Heat capacity; _printed: Cp_ | 25.5 J/mol-atom/K ± 0.5 | 703 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 18; `ORC-LD55S7QAMA` |  |
-| Heat capacity; _printed: Cp_ | 27.04 J/mol-atom/K | 713 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 13; `ORC-XJ7UZ36IHH.567998` |  |
-| Heat capacity; _printed: Cp_ | 25.52 J/mol-atom/K | 713 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 13; `ORC-XJ7UZ36IHH.917efb` |  |
+| Heat capacity; _printed: Cp_ | 27.04 J/mol-atom/K | 713 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 13; `ORC-XJ7UZ36IHH.8d3039` |  |
+| Heat capacity; _printed: Cp_ | 25.52 J/mol-atom/K | 713 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 13; `ORC-XJ7UZ36IHH.9f82a8` |  |
 | Heat capacity; _printed: Cp_ | 25.7 J/mol-atom/K ± 0.5 | 723 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 19; `ORC-ZIUDPR7GD4` |  |
-| Heat capacity; _printed: Cp_ | 25.55 J/mol-atom/K | 733 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 14; `ORC-MNDEPH4I7O.c7dc1e` |  |
-| Heat capacity; _printed: Cp_ | 27.08 J/mol-atom/K | 733 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 14; `ORC-MNDEPH4I7O.ea2d17` |  |
+| Heat capacity; _printed: Cp_ | 27.08 J/mol-atom/K | 733 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 14; `ORC-MNDEPH4I7O.0b197e` |  |
+| Heat capacity; _printed: Cp_ | 25.55 J/mol-atom/K | 733 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 14; `ORC-MNDEPH4I7O.3cef3b` |  |
 | Heat capacity; _printed: Cp_ | 25.9 J/mol-atom/K ± 0.5 | 743 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 20; `ORC-KNODUZ7WM7` |  |
-| Heat capacity; _printed: Cp_ | 25.53 J/mol-atom/K | 753 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 15; `ORC-XSTB7FDDSL.65d38c` |  |
-| Heat capacity; _printed: Cp_ | 27.07 J/mol-atom/K | 753 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 15; `ORC-XSTB7FDDSL.771649` |  |
+| Heat capacity; _printed: Cp_ | 25.53 J/mol-atom/K | 753 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 15; `ORC-XSTB7FDDSL.047e75` |  |
+| Heat capacity; _printed: Cp_ | 27.07 J/mol-atom/K | 753 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 15; `ORC-XSTB7FDDSL.5b9c62` |  |
 | Heat capacity; _printed: Cp_ | 26.05 J/mol-atom/K ± 0.5 | 763 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 21; `ORC-XUN66SPZKV` |  |
-| Heat capacity; _printed: Cp_ | 25.43 J/mol-atom/K | 773 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 16; `ORC-7UNHT7Y5ZC.004be0` |  |
-| Heat capacity; _printed: Cp_ | 27 J/mol-atom/K | 773 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 16; `ORC-7UNHT7Y5ZC.d952a0` |  |
+| Heat capacity; _printed: Cp_ | 25.43 J/mol-atom/K | 773 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 16; `ORC-7UNHT7Y5ZC.424603` |  |
+| Heat capacity; _printed: Cp_ | 27 J/mol-atom/K | 773 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 16; `ORC-7UNHT7Y5ZC.54cb0f` |  |
 | Heat capacity; _printed: Cp_ | 25.8 J/mol-atom/K ± 0.5 | 783 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 22; `ORC-A3CSOQESVH` |  |
-| Heat capacity; _printed: Cp_ | 26.85 J/mol-atom/K | 793 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 17; `ORC-UZZUDONX6Y.c8049b` |  |
-| Heat capacity; _printed: Cp_ | 25.25 J/mol-atom/K | 793 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 17; `ORC-UZZUDONX6Y.c96a13` |  |
+| Heat capacity; _printed: Cp_ | 25.25 J/mol-atom/K | 793 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 17; `ORC-UZZUDONX6Y.096bec` |  |
+| Heat capacity; _printed: Cp_ | 26.85 J/mol-atom/K | 793 | Mg2Si; _alloy: Si 0.333333_ | experimental | [2] Schick 2012 | Table 2, p. 7, row 17; `ORC-UZZUDONX6Y.5bd53e` |  |
 | Heat capacity; _printed: Cp_ | 25.65 J/mol-atom/K ± 0.5 | 803 | Mg2Si; _alloy: Si 0.333333_ | experimental | [5] Feufel 1997 | Table 5, p. 4, row 23; `ORC-IBSFAEN5EH` |  |
 
 ### Crystal structure (1)
@@ -377,10 +376,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -390,42 +389,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

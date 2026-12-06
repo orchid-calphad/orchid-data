@@ -17,30 +17,30 @@ Table: Enthalpy of formation of Fe2Y reported in the literature (27)
 | -7.09 per mol-atom ± 0.61 | Fe2Y | 973 | experimental | EMF | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014; _cites Subramanian 1984_ [doi](https://doi.org/10.1016/0364-5916%2884%2990033-6) | Table 4, p. 4, row 17; `ORC-BEEAYLWP3O` |  |
 | -7.09 kJ/mol-atom ± 0.61 | Fe2Y | 973 | experimental | EMF | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Subramanian 1984_ [doi](https://doi.org/10.1016/0364-5916%2884%2990033-6) | Table 5, p. 12, row 36; `ORC-GEMURZ4OVE.ca6909` |  |
 | -7.09 kJ/mol-atom ± 0.61 | Fe2Y | 973 | experimental | Exp | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Subramanian 1984_ [doi](https://doi.org/10.1016/0364-5916%2884%2990033-6) | Table 3, p. 5, row 31; `ORC-UHXW4YPOCV.939d85` |  |
-| -12.55 kJ/mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 38; `ORC-33JL3ZUQM7.754f89` |  |
-| -12.55 per mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 18; `ORC-F5SMMIEDU4` |  |
-| -12.47 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Conclusions_ | Table 3, p. 5, row 36; `ORC-6RCHFVZJ2Z.4588c6` |  |
-| -12.47 kJ/mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 35; `ORC-D6GSRMF6MC.ffc1f6` |  |
-| -12.47 per mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 22; `ORC-HG2JB5G6F2` |  |
-| -11.8 kJ/mol-atom | Fe2Y | 973 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Conclusions_ | Table 3, p. 5, row 36; `ORC-6RCHFVZJ2Z.03b85b` |  |
-| -11.8 per mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 19; `ORC-Q4TW5LVKBZ` |  |
-| -11.8 kJ/mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 39; `ORC-T272B37D6L.f61fe0` |  |
-| -9.99 per mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 21; `ORC-6AHKUWDA5U` |  |
-| -9.99 kJ/mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 34; `ORC-KLUKXTEPAT.9ca263` |  |
-| -9.99 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Conclusions_ | Table 3, p. 5, row 35; `ORC-UWN7R3ZEJ3` |  |
-| -7.77 kJ/mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017 | Table 5, p. 12, row 37; `ORC-5DSPYMO2OC.cd9ab9` |  |
-| -7.77 kJ/mol-atom | Fe2Y | 973 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Saenko 2017_ [doi](https://doi.org/10.1007/s11669-017-0574-3) | Table 3, p. 5, row 33; `ORC-RDZHW3OXV4.e7fcd6` |  |
-| -6.825 kJ/mol-atom | Fe2Y | 973 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021 | Table 3, p. 5, row 29; `ORC-WOQAOIBMWH.5f3c9e` |  |
-| -6.412 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021 | Table 3, p. 5, row 29; `ORC-WOQAOIBMWH.fcd23a` |  |
-| -6.3 kJ/mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017 | Table 5, p. 12, row 33; `ORC-DCZID2USGD.73c5a5` |  |
-| -6.3 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Saenko 2017_ [doi](https://doi.org/10.1007/s11669-017-0574-3) | Table 3, p. 5, row 33; `ORC-RDZHW3OXV4.55500a` |  |
-| -2 per mol-atom | Fe2Y | 298.15 | model | Prediction | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014; _cites Miedema 1976_ [doi](https://doi.org/10.1016/0022-5088%2876%2990180-6) | Table 4, p. 4, row 20; `ORC-QBAB5YFOMG` |  |
-| -1 kJ/mol-atom | Fe2Y | 298.15 | model | Prediction (a) | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 5, p. 12, row 32; `ORC-RMW2GCQC4M.9288b2` |  |
-| -7.87 kJ/mol-atom | Fe2Y | 0 | DFT | Ab initio | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Mihalkovic 2004_ [doi](https://doi.org/10.1103/physrevb.70.144107) | Table 5, p. 12, row 31; `ORC-TRGBPRJC3Q.7968ed` |  |
-| -7.646 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Mihalkovic 2004_ [doi](https://doi.org/10.1103/physrevb.70.144107) | Table 3, p. 5, row 34; `ORC-VZGTM7TYQ3.057816` |  |
-| -6.24 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 32; `ORC-5JJXMMJME6.30cd3e` |  |
-| -6.048 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 5, row 30; `ORC-UOYPT6HQR5.907958` |  |
-| -5.92 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021 | Table 3, p. 5, row 28; `ORC-PCQ2OGESUG.aba3eb` |  |
+| -12.55 kJ/mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 38; `ORC-33JL3ZUQM7.2c7885` |  |
+| -12.55 per mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 18; `ORC-F5SMMIEDU4.3e0a49` |  |
+| -12.47 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Conclusions_ | Table 3, p. 5, row 36; `ORC-6RCHFVZJ2Z.4e0b9d` |  |
+| -12.47 kJ/mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 35; `ORC-D6GSRMF6MC.dbbfe7` |  |
+| -12.47 per mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 22; `ORC-HG2JB5G6F2.a54958` |  |
+| -11.8 kJ/mol-atom | Fe2Y | 973 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Conclusions_ | Table 3, p. 5, row 36; `ORC-6RCHFVZJ2Z.36260b` |  |
+| -11.8 per mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 19; `ORC-Q4TW5LVKBZ.29945d` |  |
+| -11.8 kJ/mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 39; `ORC-T272B37D6L.2d9340` |  |
+| -9.99 per mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014 | Table 4, p. 4, row 21; `ORC-6AHKUWDA5U.f44ae5` |  |
+| -9.99 kJ/mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Kardellass 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.07.010) | Table 5, p. 12, row 34; `ORC-KLUKXTEPAT.34e83e` |  |
+| -9.99 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Conclusions_ | Table 3, p. 5, row 35; `ORC-UWN7R3ZEJ3.5694dd` |  |
+| -7.77 kJ/mol-atom | Fe2Y | 973 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017 | Table 5, p. 12, row 37; `ORC-5DSPYMO2OC.cb7f99` |  |
+| -7.77 kJ/mol-atom | Fe2Y | 973 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Saenko 2017_ [doi](https://doi.org/10.1007/s11669-017-0574-3) | Table 3, p. 5, row 33; `ORC-RDZHW3OXV4.c87f1b` |  |
+| -6.825 kJ/mol-atom | Fe2Y | 973 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021 | Table 3, p. 5, row 29; `ORC-WOQAOIBMWH.f23800` |  |
+| -6.412 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021 | Table 3, p. 5, row 29; `ORC-WOQAOIBMWH.abdfae` |  |
+| -6.3 kJ/mol-atom | Fe2Y | 298.15 | model | Optimization | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017 | Table 5, p. 12, row 33; `ORC-DCZID2USGD.6e0392` |  |
+| -6.3 kJ/mol-atom | Fe2Y | 298.15 | model | Opt | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Saenko 2017_ [doi](https://doi.org/10.1007/s11669-017-0574-3) | Table 3, p. 5, row 33; `ORC-RDZHW3OXV4.b7890b` |  |
+| -2 per mol-atom | Fe2Y | 298.15 | model | Prediction | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [1] Kardellass 2014; _cites Miedema 1976_ [doi](https://doi.org/10.1016/0022-5088%2876%2990180-6) | Table 4, p. 4, row 20; `ORC-QBAB5YFOMG.15bfe3` |  |
+| -1 kJ/mol-atom | Fe2Y | 298.15 | model | Prediction (a) | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 5, p. 12, row 32; `ORC-RMW2GCQC4M.1a6450` |  |
+| -7.87 kJ/mol-atom | Fe2Y | 0 | DFT | Ab initio | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [2] Saenko 2017; _cites Mihalkovic 2004_ [doi](https://doi.org/10.1103/physrevb.70.144107) | Table 5, p. 12, row 31; `ORC-TRGBPRJC3Q.72dab1` |  |
+| -7.646 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Mihalkovic 2004_ [doi](https://doi.org/10.1103/physrevb.70.144107) | Table 3, p. 5, row 34; `ORC-VZGTM7TYQ3.347f23` |  |
+| -6.24 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Jain 2013_ [doi](https://doi.org/10.1063/1.4812323) | Table 3, p. 5, row 32; `ORC-5JJXMMJME6.42a129` |  |
+| -6.048 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021; _cites Kirklin 2015_ [doi](https://doi.org/10.1038/npjcompumats.2015.10) | Table 3, p. 5, row 30; `ORC-UOYPT6HQR5.671d58` |  |
+| -5.92 kJ/mol-atom | Fe2Y | 0 | DFT | DFT | [Fe–Y](https://data.orchid-project.org/systems/FE-Y.html) | [3] Fan 2021 | Table 3, p. 5, row 28; `ORC-PCQ2OGESUG.0a33d9` |  |
 
 ### Uncertainty budget
 
@@ -99,9 +99,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -111,33 +111,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

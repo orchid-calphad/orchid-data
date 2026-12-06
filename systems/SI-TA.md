@@ -157,56 +157,56 @@ Table: Enthalpies of formation, Si–Ta system (52)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Si0.25Ta0.75 | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43.332 kJ/mol-atom | 2087.5 | experimental | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 26; `ORC-K6GMSBONRZ.72bc9b` |  |
-| Si0.25Ta0.75 | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -42.2237 kJ/mol-atom | 298.15 | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [3] Drouelle 2013 | Table 2, p. 2, row 25; `ORC-GDYQLC5AAG.09c37e` |  |
-| Si0.25Ta0.75 | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -39 kJ/mol-atom | 298.15 | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 24; `ORC-LQUEJVU6EZ.09a473` |  |
-| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -55.969 kJ/mol-atom | 1027 | experimental | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 23; `ORC-GIH62I4VZW.4af807` |  |
-| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.117 kJ/mol-atom | 2045 | experimental | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 21; `ORC-345NTR6DDL.069d3c` |  |
-| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.0086 kJ/mol-atom | 298.15 | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013 | Table 2, p. 2, row 22; `ORC-RHDBHMGIWB.818d06` |  |
-| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -51 kJ/mol-atom | 298.15 | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 20; `ORC-N2WMARA5B6.1878a5` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -54.937 kJ/mol-atom | 1027 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 19; `ORC-OVSTHRO2TO.ad70dc` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.423 kJ/mol-atom | 1900 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 17; `ORC-WLRX6KX33K.5fec23` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.42 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Tao 2009_ [doi](https://doi.org/10.1103/physrevb.80.104103) | Table 2, p. 2, row 18; `ORC-3ANFKCW2B4.2bb240` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.3815 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013 | Table 2, p. 2, row 16; `ORC-WJ5E2FLXGU.099d9d` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -41.9 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 15; `ORC-GCYCOHJVMK.b0dbf6` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 2, row 14; `ORC-OEWHAHTIO4.06dce4` |  |
+| Si0.25Ta0.75 | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43.332 kJ/mol-atom | 2087.5 | experimental | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 26; `ORC-K6GMSBONRZ.650fd1` |  |
+| Si0.25Ta0.75 | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -42.2237 kJ/mol-atom | 298.15 | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [3] Drouelle 2013 | Table 2, p. 2, row 25; `ORC-GDYQLC5AAG.c7f2b2` |  |
+| Si0.25Ta0.75 | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -39 kJ/mol-atom | 298.15 | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 24; `ORC-LQUEJVU6EZ.cb497e` |  |
+| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -55.969 kJ/mol-atom | 1027 | experimental | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 23; `ORC-GIH62I4VZW.afaf33` |  |
+| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.117 kJ/mol-atom | 2045 | experimental | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 21; `ORC-345NTR6DDL.bb5995` |  |
+| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.0086 kJ/mol-atom | 298.15 | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013 | Table 2, p. 2, row 22; `ORC-RHDBHMGIWB.94cf31` |  |
+| Si0.3333Ta0.6667 | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -51 kJ/mol-atom | 298.15 | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 20; `ORC-N2WMARA5B6.8251d6` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -54.937 kJ/mol-atom | 1027 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 19; `ORC-OVSTHRO2TO.6cb734` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.423 kJ/mol-atom | 1900 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 17; `ORC-WLRX6KX33K.7c8bb7` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.42 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Tao 2009_ [doi](https://doi.org/10.1103/physrevb.80.104103) | Table 2, p. 2, row 18; `ORC-3ANFKCW2B4.f7513c` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.3815 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013 | Table 2, p. 2, row 16; `ORC-WJ5E2FLXGU.243452` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -41.9 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 15; `ORC-GCYCOHJVMK.d916a1` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 2, row 14; `ORC-OEWHAHTIO4.d1af09` |  |
 | Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -38.1 kJ/mol-atom ± 1.7 | 1473 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900747-6) | Table 2, p. 2, row 12; `ORC-5O7BBL2ZS5.6cd718` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -38.1 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Nowotny 1956_ [doi](https://doi.org/10.1007/bf00902640) | Table 2, p. 2, row 13; `ORC-HO7JT6JFYO.6095fb` |  |
-| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -37.7 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 11; `ORC-RBNDQYDXRA.5f2d77` |  |
-| Si0.375Ta0.625_LT |  | -56.15 kJ/mol-atom | 298.15 | DFT |  |  | [3] Drouelle 2013; _cites Tao 2009_ [doi](https://doi.org/10.1103/physrevb.80.104103) | Table 2, p. 2, row 10; `ORC-QE5SERQE3W.95bb29` |  |
-| Si0.375Ta0.625_LT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -55 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 9; `ORC-U5TSDHNECV.80bc75` |  |
-| Si0.375Ta0.625_LT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.3807 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013 | Table 2, p. 2, row 8; `ORC-25XRJVWZGZ.60d870` |  |
-| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -46.0991 kJ/mol-atom | 298.15 | model | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.c154c6` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -38.1 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Nowotny 1956_ [doi](https://doi.org/10.1007/bf00902640) | Table 2, p. 2, row 13; `ORC-HO7JT6JFYO.98b403` |  |
+| Si0.375Ta0.625_HT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -37.7 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 11; `ORC-RBNDQYDXRA.451ac9` |  |
+| Si0.375Ta0.625_LT |  | -56.15 kJ/mol-atom | 298.15 | DFT |  |  | [3] Drouelle 2013; _cites Tao 2009_ [doi](https://doi.org/10.1103/physrevb.80.104103) | Table 2, p. 2, row 10; `ORC-QE5SERQE3W.419688` |  |
+| Si0.375Ta0.625_LT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -55 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 9; `ORC-U5TSDHNECV.658cf3` |  |
+| Si0.375Ta0.625_LT | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.3807 kJ/mol-atom | 298.15 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [3] Drouelle 2013 | Table 2, p. 2, row 8; `ORC-25XRJVWZGZ.3c8697` |  |
+| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -46.0991 kJ/mol-atom | 298.15 | model | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.3084be` |  |
 | Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -46 kJ/mol-atom ± 2.5 | 1473 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900747-6) | Table 2, p. 2, row 7; `ORC-M3FHPP37LD.5251f4` |  |
-| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -44 kJ/mol-atom | 298.15 | model | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 5; `ORC-KHEAR6YM4N.2832a2` |  |
-| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -43.332 kJ/mol-atom | 1760.5 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 4; `ORC-OLNLWPIRLP.a9a6fd` |  |
-| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Kubaschewski 1968_ | Table 2, p. 2, row 3; `ORC-GBN3NM56LI.8ae575` |  |
-| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -38.8 kJ/mol-atom | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 2, row 2; `ORC-IT2F53DXDU.3e331b` |  |
-| Si0.75Ta0.25 | [Si3Ta](https://data.orchid-project.org/compounds/Si3Ta.html) | -39 kJ/mol-atom | 298.15 | model |  | 4.527 (oqmd-2031407) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 1; `ORC-2KKFN2CQ4A.44744c` |  |
-| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -56 kJ/mol-atom |  | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Storms 1985_ | Table 2, p. 6, row 67; `ORC-NKFHDZU4WA.bf548e` |  |
-| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -54.3 kJ/mol-atom | 0 | unspecified | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013 | Table 2, p. 6, row 64; `ORC-FBLO4KTD2S.899757` |  |
-| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.8 kJ/mol-atom | 0 | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 68; `ORC-BDQ65JI24R.883df6` |  |
-| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.1 kJ/mol-atom |  | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 65; `ORC-VW4YXFKTFU.2997f1` |  |
-| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -51 kJ/mol-atom |  | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 66; `ORC-Z6JDBW2ROQ.ccd689` |  |
-| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43.3 kJ/mol-atom |  | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 61; `ORC-PP5SXB5CBX.b2c03b` |  |
-| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43 kJ/mol-atom | 0 | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 63; `ORC-AHNZHZ5XAC.fed5e5` |  |
-| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43 kJ/mol-atom | 0 | unspecified | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013 | Table 2, p. 6, row 60; `ORC-E5WTKSCT4X.d92315` |  |
-| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -39 kJ/mol-atom |  | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 62; `ORC-7ELL3ZKUDM.ed0e6a` |  |
-| Ta5Si3 | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -48.1 kJ/mol-atom | 0 | unspecified | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013 | Table 2, p. 6, row 59; `ORC-MDKPE47QNG.e6c13e` |  |
-| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -59.8 kJ/mol-atom | 0 | unspecified | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013 | Table 2, p. 6, row 49; `ORC-DMFUOBURV7.4359f0` |  |
-| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -56.2 kJ/mol-atom |  | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Tao 2011_ | Table 2, p. 6, row 54; `ORC-OI7T2D7Y7O.2deb22` |  |
-| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.3 kJ/mol-atom | 0 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 55; `ORC-RN4HQWB5IY.49c929` |  |
+| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -44 kJ/mol-atom | 298.15 | model | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 5; `ORC-KHEAR6YM4N.21289f` |  |
+| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -43.332 kJ/mol-atom | 1760.5 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 4; `ORC-OLNLWPIRLP.6886c7` |  |
+| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Kubaschewski 1968_ | Table 2, p. 2, row 3; `ORC-GBN3NM56LI.7eef35` |  |
+| Si0.6667Ta0.3333 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -38.8 kJ/mol-atom | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [3] Drouelle 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 2, row 2; `ORC-IT2F53DXDU.9c9113` |  |
+| Si0.75Ta0.25 | [Si3Ta](https://data.orchid-project.org/compounds/Si3Ta.html) | -39 kJ/mol-atom | 298.15 | model |  | 4.527 (oqmd-2031407) | [3] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 1; `ORC-2KKFN2CQ4A.015fe1` |  |
+| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -56 kJ/mol-atom |  | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Storms 1985_ | Table 2, p. 6, row 67; `ORC-NKFHDZU4WA.f4c0e9` |  |
+| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -54.3 kJ/mol-atom | 0 | unspecified | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013 | Table 2, p. 6, row 64; `ORC-FBLO4KTD2S.0414d8` |  |
+| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.8 kJ/mol-atom | 0 | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 68; `ORC-BDQ65JI24R.c458d8` |  |
+| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -52.1 kJ/mol-atom |  | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 65; `ORC-VW4YXFKTFU.e56a0d` |  |
+| Ta2Si | [SiTa2](https://data.orchid-project.org/compounds/SiTa2.html) | -51 kJ/mol-atom |  | model | -51.407 (mp-aaaaaedb) | -53.99 (oqmd-7796) | [4] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 66; `ORC-Z6JDBW2ROQ.9b2601` |  |
+| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43.3 kJ/mol-atom |  | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013; _cites Gorelkin 1971_ | Table 2, p. 6, row 61; `ORC-PP5SXB5CBX.c47343` |  |
+| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43 kJ/mol-atom | 0 | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 63; `ORC-AHNZHZ5XAC.8cace5` |  |
+| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -43 kJ/mol-atom | 0 | unspecified | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013 | Table 2, p. 6, row 60; `ORC-E5WTKSCT4X.231beb` |  |
+| Ta3Si | [SiTa3](https://data.orchid-project.org/compounds/SiTa3.html) | -39 kJ/mol-atom |  | model | -40.609 (mp-aaabgjfa) | -42.591 (oqmd-18906) | [4] Broz 2013; _cites Eremenko 1975_ | Table 2, p. 6, row 62; `ORC-7ELL3ZKUDM.f82822` |  |
+| Ta5Si3 | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -48.1 kJ/mol-atom | 0 | unspecified | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013 | Table 2, p. 6, row 59; `ORC-MDKPE47QNG.a440a4` |  |
+| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -59.8 kJ/mol-atom | 0 | unspecified | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013 | Table 2, p. 6, row 49; `ORC-DMFUOBURV7.251857` |  |
+| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -56.2 kJ/mol-atom |  | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Tao 2011_ | Table 2, p. 6, row 54; `ORC-OI7T2D7Y7O.4b2e19` |  |
+| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.3 kJ/mol-atom | 0 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 55; `ORC-RN4HQWB5IY.30c675` |  |
 | Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -41.8 kJ/mol-atom ± 7.8 | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Myers 1957_ | Table 2, p. 6, row 50; `ORC-4J2HNEG4DB.1a0a5b` |  |
-| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 6, row 53; `ORC-JBVJE5KUUC.f70741` |  |
+| Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -39.7 kJ/mol-atom | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 6, row 53; `ORC-JBVJE5KUUC.264f6d` |  |
 | Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -38.1 kJ/mol-atom ± 1.7 | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 6, row 51; `ORC-EUEZJLRZNK.6cc9e0` |  |
 | Ta5Si3 (α) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -37.7 kJ/mol-atom ± 4.7 | 298.15 | experimental | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 6, row 52; `ORC-J3HRWCLONB.545108` |  |
-| Ta5Si3 (β) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -55.4 kJ/mol-atom | 0 | unspecified | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013 | Table 2, p. 6, row 56; `ORC-GKGRS2OYTE.4e030c` |  |
-| Ta5Si3 (β) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.4 kJ/mol-atom |  | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Tao 2011_ | Table 2, p. 6, row 57; `ORC-PTF73ZC5H2.14f247` |  |
-| Ta5Si3 (β) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -51.6 kJ/mol-atom | 0 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 58; `ORC-L67DIR5REA.e05599` |  |
-| TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -46.7 kJ/mol-atom | 0 | unspecified | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013 | Table 2, p. 6, row 43; `ORC-CGEXAEJBAB.859092` |  |
+| Ta5Si3 (β) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -55.4 kJ/mol-atom | 0 | unspecified | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013 | Table 2, p. 6, row 56; `ORC-GKGRS2OYTE.44b946` |  |
+| Ta5Si3 (β) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -52.4 kJ/mol-atom |  | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Tao 2011_ | Table 2, p. 6, row 57; `ORC-PTF73ZC5H2.097acb` |  |
+| Ta5Si3 (β) | [Si3Ta5](https://data.orchid-project.org/compounds/Si3Ta5.html) | -51.6 kJ/mol-atom | 0 | model | -57.039 (mp-aaaaacyn) | -59.481 (oqmd-3573) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 58; `ORC-L67DIR5REA.38e9a7` |  |
+| TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -46.7 kJ/mol-atom | 0 | unspecified | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013 | Table 2, p. 6, row 43; `ORC-CGEXAEJBAB.810d4e` |  |
 | TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -46 kJ/mol-atom ± 2.5 | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 6, row 45; `ORC-CSRPNY5H5K.b67f6d` |  |
-| TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -41.1 kJ/mol-atom | 0 | model | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 48; `ORC-PPNMZ3C2DK.0bc9ac` |  |
-| TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -38.8 kJ/mol-atom | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 6, row 47; `ORC-KKXKQQTQYQ.01cdd0` |  |
+| TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -41.1 kJ/mol-atom | 0 | model | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 48; `ORC-PPNMZ3C2DK.d5e1a8` |  |
+| TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -38.8 kJ/mol-atom | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 6, row 47; `ORC-KKXKQQTQYQ.6485fa` |  |
 | TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -32.4 kJ/mol-atom ± 14 | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Myers 1957_ | Table 2, p. 6, row 44; `ORC-BWMYBQKAXC.7f8664` |  |
 | TaSi2 | [Si2Ta](https://data.orchid-project.org/compounds/Si2Ta.html) | -22.6 kJ/mol-atom ± 7.8 | 298.15 | experimental | -41.496 (mp-aaaaaqom) | -46.105 (oqmd-8153) | [4] Broz 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 6, row 46; `ORC-5NFY4V4SRX.e93013` |  |
 
@@ -246,25 +246,25 @@ Table: Formation, Si–Ta system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: s_ | 0.10907 J/mol-atom/K |  | Si0.25Ta0.75; _alloy: Ta 0.75_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 42; `ORC-WLPPQCN343` |  |
-| Entropy of formation; _printed: s_ | -1.03482 J/mol-atom/K |  | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 41; `ORC-6KK6LN4TWX` |  |
-| Entropy of formation; _printed: s_ | 0.556494 J/mol-atom/K |  | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 40; `ORC-PMUBQT5DO6` |  |
-| Entropy of formation; _printed: s_ | 0.276595 J/mol-atom/K |  | Si0.375Ta0.625_LT; _alloy: Ta 0.625_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 35; `ORC-Y5HTSFMF6Q` |  |
-| Entropy of formation; _printed: s_ | 3.86421 J/mol-atom/K |  | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 34; `ORC-6B525IKFU2` |  |
-| Entropy of formation; _printed: s (Redlich–Kister)_ | 0.10907 J/mol-atom/K | 298.15 | Si0.25Ta0.75; _alloy: Ta 0.75_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 25; `ORC-GDYQLC5AAG.70774e` |  |
-| Entropy of formation; _printed: s (Kaptay)_ | -0.422237 J/mol-atom/K | 298.15 | Si0.25Ta0.75; _alloy: Ta 0.75_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 25; `ORC-GDYQLC5AAG.abe02a` |  |
-| Entropy of formation; _printed: s (Kaptay)_ | 0.581966 J/mol-atom/K | 298.15 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 22; `ORC-RHDBHMGIWB.0b02d4` |  |
-| Entropy of formation; _printed: s (Redlich–Kister)_ | -1.03482 J/mol-atom/K | 298.15 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 22; `ORC-RHDBHMGIWB.f9ad42` |  |
-| Entropy of formation; _printed: s (Redlich–Kister)_ | 0.556494 J/mol-atom/K | 298.15 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 16; `ORC-WJ5E2FLXGU.a7d892` |  |
-| Entropy of formation; _printed: s (Redlich–Kister)_ | 0.276595 J/mol-atom/K | 298.15 | Si0.375Ta0.625_LT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 8; `ORC-25XRJVWZGZ.4d903d` |  |
-| Entropy of formation; _printed: s (Kaptay)_ | -0.777086 J/mol-atom/K | 298.15 | Si0.375Ta0.625_LT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 8; `ORC-25XRJVWZGZ.d7e6d4` |  |
-| Entropy of formation; _printed: s (Redlich–Kister)_ | 3.86421 J/mol-atom/K | 298.15 | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.4797d4` |  |
-| Entropy of formation; _printed: s_ | -13.95 J/mol-atom/K | 1027 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | experimental | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 23; `ORC-GIH62I4VZW.20f2dc` |  |
-| Entropy of formation; _printed: s_ | -13.34 J/mol-atom/K | 1027 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | experimental | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 19; `ORC-OVSTHRO2TO.cff80a` |  |
-| Entropy of formation; _printed: s_ | 13.57 J/mol-atom/K | 1760.5 | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 4; `ORC-OLNLWPIRLP.c37eb0` |  |
-| Entropy of formation; _printed: s_ | -0.339 J/mol-atom/K | 1900 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 17; `ORC-WLRX6KX33K.3c6241` |  |
-| Entropy of formation; _printed: s_ | -1.6 J/mol-atom/K | 2045 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 21; `ORC-345NTR6DDL.0c5f20` |  |
-| Entropy of formation; _printed: s_ | -2.17 J/mol-atom/K | 2087.5 | Si0.25Ta0.75; _alloy: Ta 0.75_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 26; `ORC-K6GMSBONRZ.3fe8b5` |  |
+| Entropy of formation; _printed: s_ | 0.10907 J/mol-atom/K |  | Si0.25Ta0.75; _alloy: Ta 0.75_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 42; `ORC-WLPPQCN343.0cc0ac` |  |
+| Entropy of formation; _printed: s_ | -1.03482 J/mol-atom/K |  | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 41; `ORC-6KK6LN4TWX.ca63ed` |  |
+| Entropy of formation; _printed: s_ | 0.556494 J/mol-atom/K |  | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 40; `ORC-PMUBQT5DO6.f80bf0` |  |
+| Entropy of formation; _printed: s_ | 0.276595 J/mol-atom/K |  | Si0.375Ta0.625_LT; _alloy: Ta 0.625_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 35; `ORC-Y5HTSFMF6Q.ad66d5` |  |
+| Entropy of formation; _printed: s_ | 3.86421 J/mol-atom/K |  | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | unspecified | [3] Drouelle 2013 | Table 2, p. 2, row 34; `ORC-6B525IKFU2.0b9196` |  |
+| Entropy of formation; _printed: s (Redlich–Kister)_ | 0.10907 J/mol-atom/K | 298.15 | Si0.25Ta0.75; _alloy: Ta 0.75_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 25; `ORC-GDYQLC5AAG.2f709f` |  |
+| Entropy of formation; _printed: s (Kaptay)_ | -0.422237 J/mol-atom/K | 298.15 | Si0.25Ta0.75; _alloy: Ta 0.75_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 25; `ORC-GDYQLC5AAG.d88d67` |  |
+| Entropy of formation; _printed: s (Redlich–Kister)_ | -1.03482 J/mol-atom/K | 298.15 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 22; `ORC-RHDBHMGIWB.244847` |  |
+| Entropy of formation; _printed: s (Kaptay)_ | 0.581966 J/mol-atom/K | 298.15 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 22; `ORC-RHDBHMGIWB.45f75e` |  |
+| Entropy of formation; _printed: s (Redlich–Kister)_ | 0.556494 J/mol-atom/K | 298.15 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 16; `ORC-WJ5E2FLXGU.d60ef5` |  |
+| Entropy of formation; _printed: s (Redlich–Kister)_ | 0.276595 J/mol-atom/K | 298.15 | Si0.375Ta0.625_LT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 8; `ORC-25XRJVWZGZ.0b2628` |  |
+| Entropy of formation; _printed: s (Kaptay)_ | -0.777086 J/mol-atom/K | 298.15 | Si0.375Ta0.625_LT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 8; `ORC-25XRJVWZGZ.4ce20e` |  |
+| Entropy of formation; _printed: s (Redlich–Kister)_ | 3.86421 J/mol-atom/K | 298.15 | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.cf222e` |  |
+| Entropy of formation; _printed: s_ | -13.95 J/mol-atom/K | 1027 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | experimental | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 23; `ORC-GIH62I4VZW.55344a` |  |
+| Entropy of formation; _printed: s_ | -13.34 J/mol-atom/K | 1027 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | experimental | [3] Drouelle 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 2, row 19; `ORC-OVSTHRO2TO.001950` |  |
+| Entropy of formation; _printed: s_ | 13.57 J/mol-atom/K | 1760.5 | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 4; `ORC-OLNLWPIRLP.cba80a` |  |
+| Entropy of formation; _printed: s_ | -0.339 J/mol-atom/K | 1900 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 17; `ORC-WLRX6KX33K.7e4540` |  |
+| Entropy of formation; _printed: s_ | -1.6 J/mol-atom/K | 2045 | Si0.3333Ta0.6667; _alloy: Ta 0.6667_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 21; `ORC-345NTR6DDL.1df0fd` |  |
+| Entropy of formation; _printed: s_ | -2.17 J/mol-atom/K | 2087.5 | Si0.25Ta0.75; _alloy: Ta 0.75_ | experimental | [3] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 26; `ORC-K6GMSBONRZ.e40c1a` |  |
 
 ### Heat capacity / entropy / enthalpy (2)
 
@@ -272,8 +272,8 @@ Table: Heat capacity / entropy / enthalpy, Si–Ta system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: s = b_ | -0.776768 J/mol-atom/K | 298.15 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 16; `ORC-WJ5E2FLXGU.514a85` |  |
-| Entropy; _printed: s = b_ | 0.024162 J/mol-atom/K | 298.15 | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.7bf4cd` |  |
+| Entropy; _printed: s = b_ | -0.776768 J/mol-atom/K | 298.15 | Si0.375Ta0.625_HT; _alloy: Ta 0.625_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 16; `ORC-WJ5E2FLXGU.9bfd9e` |  |
+| Entropy; _printed: s = b_ | 0.024162 J/mol-atom/K | 298.15 | Si0.6667Ta0.3333; _alloy: Ta 0.3333_ | model | [3] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.240f4f` |  |
 
 ### Crystal structure (20)
 
@@ -313,10 +313,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -326,42 +326,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

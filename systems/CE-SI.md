@@ -4,7 +4,7 @@
 
 HTML: https://data.orchid-project.org/systems/CE-SI.html · Markdown: https://data.orchid-project.org/systems/CE-SI.md
 
-159 accepted literature values from 2 paper(s) (experimental 75, model 56, unspecified 28); 2 calculated phase diagram(s). 16 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+159 accepted literature values from 2 paper(s) (experimental 75, model 60, unspecified 24); 2 calculated phase diagram(s). 16 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/CE-SI.json) · [CSV](https://data.orchid-project.org/systems/CE-SI.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#CE-SI) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#CE-SI/CeSi-04Gro.json) · [phases (13)](https://data.orchid-project.org/phases/pages/CE-SI.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/CE-SI.html) · [Markdown](https://data.orchid-project.org/systems/CE-SI.md)
 
@@ -13,8 +13,8 @@ Table: Accepted values by evidence class
 | Evidence class | Values |
 |---|---:|
 | experimental | 75 |
-| model | 56 |
-| unspecified | 28 |
+| model | 60 |
+| unspecified | 24 |
 
 Table: Accepted values by property group
 
@@ -147,45 +147,45 @@ Table: Enthalpies of formation, Ce–Si system (39)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -66.239 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.94322d` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -66.239 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 24; `ORC-RV2HS3SYEF` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65.6 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 17; `ORC-BRUAXVRQQV` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65.6 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.951d1a` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.a3d2c9` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 5; `ORC-H6CPG6DJWV` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -60.9 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.4c3391` |  |
-| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -60.9 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 11; `ORC-RD7ELS4ZSR` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -64.31 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.0da1c6` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -64.31 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 23; `ORC-PAGFYZKPGO` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -63.44 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.844dd4` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -63.44 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 16; `ORC-YGUW7GTLL7` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -61 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.263e05` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -61 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 4; `ORC-W4XMN74QB3` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -57.225 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.fa878d` |  |
-| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -57.225 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 10; `ORC-NE6QP223MZ` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -66.239 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.3c63f4` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -66.239 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 24; `ORC-RV2HS3SYEF.8f57a7` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65.6 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 17; `ORC-BRUAXVRQQV.23ca28` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65.6 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Kim 2015_ | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.60bd5a` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.4b3ad3` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -65 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 5; `ORC-H6CPG6DJWV.d24f1b` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -60.9 kJ/mol-atom | 298.15 | unspecified | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.52dffc` |  |
+| Ce3Si2 | [Ce3Si2](https://data.orchid-project.org/compounds/Ce3Si2.html) | -60.9 kJ/mol-atom | 298.15 | model | -52.537 (mp-aaacjkeh) | -57.374 (oqmd-29190) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 11; `ORC-RD7ELS4ZSR.9c184d` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -64.31 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.c38175` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -64.31 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 23; `ORC-PAGFYZKPGO.92b655` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -63.44 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Kim 2015_ | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.93a247` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -63.44 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 16; `ORC-YGUW7GTLL7.143356` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -61 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.40e519` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -61 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 4; `ORC-W4XMN74QB3.aa3229` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -57.225 kJ/mol-atom | 298.15 | unspecified | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.d8aa8c` |  |
+| Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -57.225 kJ/mol-atom | 298.15 | model | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 10; `ORC-NE6QP223MZ.c0811e` |  |
 | Ce5Si3 | [Ce5Si3](https://data.orchid-project.org/compounds/Ce5Si3.html) | -52.8 kJ/mol-atom ± 0.6 | 298.15 | experimental | -51.113 (mp-aaabgllv) | -53.612 (oqmd-29191) | [1] Huang 2016; _cites Meschel 1996_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902400-0) | Table 8, p. 9, row 3; `ORC-OEYNFRKYXY` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -69 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.493c69` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -69 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 6; `ORC-ZX4DTFXQHS` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -68.985 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.f9fdb6` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -68.985 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 25; `ORC-XIGZNQXWHZ` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -67.78 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 18; `ORC-KWSYHLKRM2` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -67.78 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.c37c29` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -65.689 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.e10fc2` |  |
-| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -65.689 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 12; `ORC-VB5V4ZATKA` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -69 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.ba7a22` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -69 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 6; `ORC-ZX4DTFXQHS.48aa2e` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -68.985 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.54864f` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -68.985 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 25; `ORC-XIGZNQXWHZ.4a2ab6` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -67.78 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 18; `ORC-KWSYHLKRM2.fa393c` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -67.78 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Kim 2015_ | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.deecfe` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -65.689 kJ/mol-atom | 298.15 | unspecified | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.2a10f7` |  |
+| Ce5Si4 | [Ce5Si4](https://data.orchid-project.org/compounds/Ce5Si4.html) | -65.689 kJ/mol-atom | 298.15 | model | -55.383 (mp-aaacqclx) | -62.628 (oqmd-107477) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 12; `ORC-VB5V4ZATKA.130053` |  |
 | CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -71.1 kJ/mol-atom ± 3.3 | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 30; `ORC-3OKCPBA3ES` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -71.1 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.1c5296` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -71.1 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 7; `ORC-AR26SH6NYA` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -71.1 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.46e26a` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -71.1 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 7; `ORC-AR26SH6NYA.d1a2a5` |  |
 | CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -71.1 kJ/mol-atom ± 3.3 | 298.15 | experimental | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Meschel 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906009-6) | Table 8, p. 9, row 1; `ORC-MRFXCOQHIK` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.5 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.e0ddda` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.5 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 13; `ORC-SYHPZ5QQGO` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.082 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.f8fb39` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.082 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 26; `ORC-OGT5OIQOGU` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 19; `ORC-752KEUNSON.a4dad6` |  |
-| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.06e05a` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.5 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 32; `ORC-GDQDWANVDJ.b750d8` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.5 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Shukla 2009_ [doi](https://doi.org/10.3139/146.110003) | Table 8, p. 9, row 13; `ORC-SYHPZ5QQGO.137120` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.082 kJ/mol-atom | 298.15 | unspecified | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 34; `ORC-ASGDLUKUY6.cd699f` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70.082 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016 | Table 8, p. 9, row 26; `ORC-OGT5OIQOGU.f8d079` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 19; `ORC-752KEUNSON.361567` |  |
+| CeSi | [CeSi](https://data.orchid-project.org/compounds/CeSi.html) | -70 kJ/mol-atom | 298.15 | model | -59.9 (mp-aaaabfgd) | -69.324 (oqmd-18278) | [1] Huang 2016; _cites Kim 2015_ | Table 8, p. 9, row 33; `ORC-QA2GU6QNKT.ecf3c4` |  |
 | CeSi1.68 |  | -70 kJ/mol-atom ± 6 | 1373 | experimental |  |  | [1] Huang 2016 | Table 8, p. 9, row 22; `ORC-4JYDJKOVWL` |  |
 | CeSi1.68 |  | -70 kJ/mol-atom ± 6 | 298.15 | model |  |  | [1] Huang 2016; _cites Kim 2015_ [doi](https://doi.org/10.1016/j.jct.2014.08.015) | Table 8, p. 9, row 19; `ORC-752KEUNSON.da078b` |  |
-| CeSi1.68 |  | -65 kJ/mol-atom | 298.15 | unspecified |  |  | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.b396e3` |  |
-| CeSi1.68 |  | -65 kJ/mol-atom | 298.15 | model |  |  | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 8; `ORC-A2ZEKFPD6K` |  |
+| CeSi1.68 |  | -65 kJ/mol-atom | 298.15 | unspecified |  |  | [1] Huang 2016 | Table 8, p. 9, row 31; `ORC-6DPSRE2VIG.b72dff` |  |
+| CeSi1.68 |  | -65 kJ/mol-atom | 298.15 | model |  |  | [1] Huang 2016; _cites Grobner 2004_ [doi](https://doi.org/10.1007/s11661-004-0172-y) | Table 8, p. 9, row 8; `ORC-A2ZEKFPD6K.625302` |  |
 
 ## Other properties
 
@@ -240,50 +240,50 @@ Table: Mixing / partial, Ce–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔH_ | -11 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.05, Si 0.95_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 45; `ORC-2GY2WPLP5O.7dcb92` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -35 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.15, Si 0.85_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 39; `ORC-DUUH5E5WYV.f7952a` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -45 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.2, Si 0.8_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 36; `ORC-I24SFUVJ7N.928c41` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -23 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.1, Si 0.9_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 42; `ORC-K5BB5SKJGL.36020b` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -15.7 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.3, Si 0.7_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 32; `ORC-3FEKBGTQDG.ba344f` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -13.6 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.9, Si 0.1_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 6; `ORC-3KZ7CXWTIN.0cfc73` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -22.1 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.8, Si 0.2_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 10; `ORC-3YFBHRXVXT.2e7db3` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -43.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.2, Si 0.8_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 35; `ORC-47GIDRCAIY.25d926` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -23.2 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.45, Si 0.55_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 26; `ORC-4JISTRC7KB.d22e70` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -33.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.15, Si 0.85_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 38; `ORC-5OZUNE57VC.439fb3` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -20.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.4, Si 0.6_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 28; `ORC-6KRFX3QKF7.2cf362` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -72 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.55, Si 0.45_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 19; `ORC-6WTVTZV5WW.067771` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -26.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.55, Si 0.45_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 20; `ORC-A4IL4QZU5T.4124be` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -11.65 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.05, Si 0.95_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 44; `ORC-BJUR3AAGDL.0ab99e` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -71.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.4, Si 0.6_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 27; `ORC-DMUEGPCIHE.188403` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -73.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.5, Si 0.5_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 21; `ORC-DMZBBXUC7I.ab0471` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -24.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.5, Si 0.5_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 22; `ORC-F4LLL3VMUO.1aa105` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -56.6 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.7, Si 0.3_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 13; `ORC-FFTUE5RXFA.6a7fd2` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -24.7 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.75, Si 0.25_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 12; `ORC-GYEUU662WB.41e3c6` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -7.1 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.15, Si 0.85_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 40; `ORC-IBP6PUFL7L.8213ff` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -27.1 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.65, Si 0.35_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 16; `ORC-IVZDCJNU66.fcf6cd` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -30.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.85, Si 0.15_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 7; `ORC-JYDIQHVZJY.f37290` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -63.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.65, Si 0.35_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 15; `ORC-KIXZE5BPYE.59471c` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -27.04 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.6, Si 0.4_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 18; `ORC-MDVKI5CEM2.834c02` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -73.75 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.45, Si 0.55_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 25; `ORC-MFOH2OTVBL.636837` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -2 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.05, Si 0.95_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 46; `ORC-NJ7MIM3AKA.07836a` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -68.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.6, Si 0.4_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 17; `ORC-NYIK7ROSS3.95f086` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -52.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.25, Si 0.75_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 33; `ORC-O6T27EECUR.ffd08b` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -20.5 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.9, Si 0.1_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 5; `ORC-OD5K4D3P6X.130eed` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -60.2 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.3, Si 0.7_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 31; `ORC-OMOESPRYC6.94d9f9` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -12.8 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.25, Si 0.75_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 34; `ORC-P6BUQGUDCD.542181` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -9.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.2, Si 0.8_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 37; `ORC-PQ42CIC557.c0550e` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -48.6 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.75, Si 0.25_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 11; `ORC-PQZF6Q43FE.d97fd0` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -18.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.85, Si 0.15_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 8; `ORC-QHUP23G423.74d7e8` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -10.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.95, Si 0.05_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 3; `ORC-QN4HS7ABC5.c2b9e4` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -7.5 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.95, Si 0.05_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 4; `ORC-SRCS7D3CLK.abcf12` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -66.7 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.35, Si 0.65_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 29; `ORC-TLCMGKP5PW.64b35b` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -74 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.48, Si 0.52_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 23; `ORC-TQ3PMQLINS.473bdc` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -22.8 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.1, Si 0.9_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 41; `ORC-W7QKNYCF5B.516144` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -4.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.1, Si 0.9_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 43; `ORC-WB3ZUG3WTP.f56ed1` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -24.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.48, Si 0.52_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 24; `ORC-WWLIGUWMYR.941944` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -18.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.35, Si 0.65_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 30; `ORC-XE3MV4GHUI.3ae41d` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -26.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.7, Si 0.3_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 14; `ORC-XWQGCKTD5H.2926fb` |  |
-| Enthalpy of mixing; _printed: ΔH_ | -39.8 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.8, Si 0.2_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 9; `ORC-YBDLHBNMS7.a9afbb` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -11 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.05, Si 0.95_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 45; `ORC-2GY2WPLP5O.d29014` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -35 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.15, Si 0.85_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 39; `ORC-DUUH5E5WYV.e769e5` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -45 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.2, Si 0.8_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 36; `ORC-I24SFUVJ7N.609159` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -23 kJ/mol-atom | 1890.15 | liquid; _alloy: Ce 0.1, Si 0.9_ | experimental | [2] Gröbner 2004; _cites Sudavtsova 1988_ | Table VIII, p. 11, row 42; `ORC-K5BB5SKJGL.18437c` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -15.7 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.3, Si 0.7_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 32; `ORC-3FEKBGTQDG.fd487b` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -13.6 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.9, Si 0.1_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 6; `ORC-3KZ7CXWTIN.95b439` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -22.1 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.8, Si 0.2_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 10; `ORC-3YFBHRXVXT.d56edf` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -43.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.2, Si 0.8_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 35; `ORC-47GIDRCAIY.effd18` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -23.2 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.45, Si 0.55_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 26; `ORC-4JISTRC7KB.2e18dd` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -33.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.15, Si 0.85_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 38; `ORC-5OZUNE57VC.6093fc` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -20.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.4, Si 0.6_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 28; `ORC-6KRFX3QKF7.750fc2` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -72 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.55, Si 0.45_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 19; `ORC-6WTVTZV5WW.e79c27` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -26.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.55, Si 0.45_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 20; `ORC-A4IL4QZU5T.77ad77` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -11.65 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.05, Si 0.95_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 44; `ORC-BJUR3AAGDL.b5e8ec` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -71.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.4, Si 0.6_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 27; `ORC-DMUEGPCIHE.a76bdb` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -73.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.5, Si 0.5_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 21; `ORC-DMZBBXUC7I.1ea80a` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -24.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.5, Si 0.5_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 22; `ORC-F4LLL3VMUO.5c4553` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -56.6 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.7, Si 0.3_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 13; `ORC-FFTUE5RXFA.c3c2b2` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -24.7 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.75, Si 0.25_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 12; `ORC-GYEUU662WB.6c601f` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -7.1 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.15, Si 0.85_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 40; `ORC-IBP6PUFL7L.e5aa36` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -27.1 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.65, Si 0.35_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 16; `ORC-IVZDCJNU66.dc15d6` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -30.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.85, Si 0.15_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 7; `ORC-JYDIQHVZJY.6b1fc8` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -63.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.65, Si 0.35_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 15; `ORC-KIXZE5BPYE.ad8996` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -27.04 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.6, Si 0.4_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 18; `ORC-MDVKI5CEM2.848f52` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -73.75 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.45, Si 0.55_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 25; `ORC-MFOH2OTVBL.1ea8cf` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -2 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.05, Si 0.95_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 46; `ORC-NJ7MIM3AKA.47ed29` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -68.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.6, Si 0.4_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 17; `ORC-NYIK7ROSS3.b535a5` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -52.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.25, Si 0.75_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 33; `ORC-O6T27EECUR.3beaaf` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -20.5 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.9, Si 0.1_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 5; `ORC-OD5K4D3P6X.9fa43a` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -60.2 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.3, Si 0.7_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 31; `ORC-OMOESPRYC6.98e065` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -12.8 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.25, Si 0.75_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 34; `ORC-P6BUQGUDCD.5138ae` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -9.9 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.2, Si 0.8_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 37; `ORC-PQ42CIC557.95159e` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -48.6 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.75, Si 0.25_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 11; `ORC-PQZF6Q43FE.9ea981` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -18.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.85, Si 0.15_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 8; `ORC-QHUP23G423.a35f25` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -10.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.95, Si 0.05_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 3; `ORC-QN4HS7ABC5.8e390c` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -7.5 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.95, Si 0.05_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 4; `ORC-SRCS7D3CLK.ca70a6` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -66.7 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.35, Si 0.65_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 29; `ORC-TLCMGKP5PW.9c9174` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -74 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.48, Si 0.52_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 23; `ORC-TQ3PMQLINS.1a3083` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -22.8 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.1, Si 0.9_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 41; `ORC-W7QKNYCF5B.bf3fd1` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -4.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.1, Si 0.9_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 43; `ORC-WB3ZUG3WTP.f9e878` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -24.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.48, Si 0.52_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 24; `ORC-WWLIGUWMYR.23d501` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -18.4 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.35, Si 0.65_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 30; `ORC-XE3MV4GHUI.625c8f` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -26.3 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.7, Si 0.3_ | model | [2] Gröbner 2004 | Table VIII, p. 11, row 14; `ORC-XWQGCKTD5H.9f0bee` |  |
+| Enthalpy of mixing; _printed: ΔH_ | -39.8 kJ/mol-atom | 1923.15 | liquid; _alloy: Ce 0.8, Si 0.2_ | experimental | [2] Gröbner 2004; _cites Ryss 1977_ | Table VIII, p. 11, row 9; `ORC-YBDLHBNMS7.d836e6` |  |
 
 ## Sources
 
@@ -294,10 +294,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -307,42 +307,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

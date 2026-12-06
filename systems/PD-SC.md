@@ -60,9 +60,9 @@ Table: Enthalpies of formation, Pd–Sc system (3)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd2Sc | [Pd2Sc](https://data.orchid-project.org/compounds/Pd2Sc.html) | -84.788 kJ/mol-atom | 298.15 | model |  | -85.935 (oqmd-1339201) | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 59; `ORC-SOFT6TG2IB.394726` |  |
-| Pd3Sc | [Pd3Sc](https://data.orchid-project.org/compounds/Pd3Sc.html) | -82.174 kJ/mol-atom | 298.15 | model | -82.551 (mp-aaaaadyz) | -82.436 (oqmd-17945) | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 1; `ORC-EGYHIUQGCT.70c09b` |  |
-| PdSc | [PdSc](https://data.orchid-project.org/compounds/PdSc.html) | -89.25 kJ/mol-atom | 298.15 | model | -87.586 (mp-aaaaaecz) | -87.551 (oqmd-17944) | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 21; `ORC-7KZ3MPNZND.80afe6` |  |
+| Pd2Sc | [Pd2Sc](https://data.orchid-project.org/compounds/Pd2Sc.html) | -84.788 kJ/mol-atom | 298.15 | model |  | -85.935 (oqmd-1339201) | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 59; `ORC-SOFT6TG2IB.69be27` |  |
+| Pd3Sc | [Pd3Sc](https://data.orchid-project.org/compounds/Pd3Sc.html) | -82.174 kJ/mol-atom | 298.15 | model | -82.551 (mp-aaaaadyz) | -82.436 (oqmd-17945) | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 1; `ORC-EGYHIUQGCT.cdda8c` |  |
+| PdSc | [PdSc](https://data.orchid-project.org/compounds/PdSc.html) | -89.25 kJ/mol-atom | 298.15 | model | -87.586 (mp-aaaaaecz) | -87.551 (oqmd-17944) | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 21; `ORC-7KZ3MPNZND.0eb7d8` |  |
 
 ## Other properties
 
@@ -72,10 +72,10 @@ Table: Formation, Pd–Sc system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation | 13.61 J/mol-atom/K | 298.15 | PdSc; _alloy: Pd 0.5, Sc 0.5_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 21; `ORC-7KZ3MPNZND.aef6d4` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -89.6106 kJ/mol-atom | 298.15 | Pd2Sc; _alloy: Pd 0.666667, Sc 0.333333_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 59; `ORC-SOFT6TG2IB.13af41` |  |
-| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -87.5794 kJ/mol-atom | 298.15 | Pd3Sc; _alloy: Pd 0.75, Sc 0.25_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 1; `ORC-EGYHIUQGCT.61f570` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -93.3078 kJ/mol-atom | 298.15 | PdSc; _alloy: Pd 0.5, Sc 0.5_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 21; `ORC-7KZ3MPNZND.74d024` |  |
+| Entropy of formation | 13.61 J/mol-atom/K | 298.15 | PdSc; _alloy: Pd 0.5, Sc 0.5_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 21; `ORC-7KZ3MPNZND.897ac0` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -89.6106 kJ/mol-atom | 298.15 | Pd2Sc; _alloy: Pd 0.666667, Sc 0.333333_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 59; `ORC-SOFT6TG2IB.8ede42` |  |
+| Gibbs energy of formation; _printed: Gibbs free energy of formation_ | -87.5794 kJ/mol-atom | 298.15 | Pd3Sc; _alloy: Pd 0.75, Sc 0.25_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 1; `ORC-EGYHIUQGCT.4e4e25` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -93.3078 kJ/mol-atom | 298.15 | PdSc; _alloy: Pd 0.5, Sc 0.5_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 21; `ORC-7KZ3MPNZND.c776c9` |  |
 
 ### Heat capacity / entropy / enthalpy (2)
 
@@ -83,8 +83,8 @@ Table: Heat capacity / entropy / enthalpy, Pd–Sc system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔfS_ | 16.175 J/mol-atom/K | 298.15 | Pd2Sc; _alloy: Pd 0.666667, Sc 0.333333_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 59; `ORC-SOFT6TG2IB.c2a796` |  |
-| Entropy; _printed: Entropy of formation_ | 18.13 J/mol-atom/K | 298.15 | Pd3Sc; _alloy: Pd 0.75, Sc 0.25_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 1; `ORC-EGYHIUQGCT.60d469` |  |
+| Entropy; _printed: ΔfS_ | 16.175 J/mol-atom/K | 298.15 | Pd2Sc; _alloy: Pd 0.666667, Sc 0.333333_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 59; `ORC-SOFT6TG2IB.af6487` |  |
+| Entropy; _printed: Entropy of formation_ | 18.13 J/mol-atom/K | 298.15 | Pd3Sc; _alloy: Pd 0.75, Sc 0.25_ | model | [1] Kardellass 2020; _cites Du 2002_ | Table 3, p. 5, row 1; `ORC-EGYHIUQGCT.4194b7` |  |
 
 ## Sources
 
@@ -94,10 +94,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -107,42 +107,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

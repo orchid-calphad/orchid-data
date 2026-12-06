@@ -103,19 +103,19 @@ Table: Enthalpies of formation, Ba–Ge system (13)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ba2Ge | [Ba2Ge](https://data.orchid-project.org/compounds/Ba2Ge.html) | -51.13 kJ/mol-atom |  | model | -47.487 (mp-aaaaaupm) | -47.179 (oqmd-1343651) | [1] Benhafid 2019 | Table 3, p. 4, row 20; `ORC-AD7FKKDWDQ.2cb5ae` |  |
-| Ba2Ge |  | -50.129 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 19; `ORC-E4PRNYQU4G.0ba88b` |  |
-| Ba5Ge3 |  | -56.88 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 21; `ORC-3FKAOF775C.2d17d3` |  |
-| Ba5Ge3 | [Ba5Ge3](https://data.orchid-project.org/compounds/Ba5Ge3.html) | -56.88 kJ/mol-atom |  | model | -48.356 (mp-aaaabfwk) | -48.567 (oqmd-24996) | [1] Benhafid 2019 | Table 3, p. 4, row 22; `ORC-6L3XPUMAAO.a223b2` |  |
-| Ba6Ge25 | [Ba6Ge25](https://data.orchid-project.org/compounds/Ba6Ge25.html) | -31.819 kJ/mol-atom |  | model | -27.482 (mp-aaabgldt) |  | [1] Benhafid 2019 | Table 3, p. 4, row 30; `ORC-LA3ZLBCVUE.d6fe91` |  |
-| Ba8Ge43 | [Ba8Ge43](https://data.orchid-project.org/compounds/Ba8Ge43.html) | -21.198 kJ/mol-atom |  | model | -20.97 (mp-aaacqgxf) |  | [1] Benhafid 2019 | Table 3, p. 4, row 31; `ORC-TKN3H7ZIST.91cea5` |  |
-| BaGe |  | -60.314 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 23; `ORC-XXNRUIHWKM.c5e50b` |  |
-| BaGe | [BaGe](https://data.orchid-project.org/compounds/BaGe.html) | -60.062 kJ/mol-atom |  | model | -57.527 (mp-aaaaacoo) | -57.177 (oqmd-646985) | [1] Benhafid 2019 | Table 3, p. 4, row 24; `ORC-KIC7HKFFM3.954d25` |  |
-| BaGe2 |  | -54.015 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 28; `ORC-CZAAGGQUO7.52f124` |  |
-| BaGe2 | [BaGe2](https://data.orchid-project.org/compounds/BaGe2.html) | -54.015 kJ/mol-atom |  | model | -51.162 (mp-aaaaadeh) | -50.892 (oqmd-20095) | [1] Benhafid 2019 | Table 3, p. 4, row 29; `ORC-QED7ELYR7R.9a7453` |  |
-| α- Ba3Ge4 | [Ba3Ge4](https://data.orchid-project.org/compounds/Ba3Ge4.html) | -59.09 kJ/mol-atom |  | model | -54.983 (mp-aaaaaope) | -54.784 (oqmd-24528) | [1] Benhafid 2019 | Table 3, p. 4, row 25; `ORC-K5N5YTUW44.3bce1e` |  |
-| β- Ba3Ge4 | [Ba3Ge4](https://data.orchid-project.org/compounds/Ba3Ge4.html) | -58.599 kJ/mol-atom |  | model | -54.983 (mp-aaaaaope) | -54.784 (oqmd-24528) | [1] Benhafid 2019 | Table 3, p. 4, row 27; `ORC-72LFN7QHIT.701dea` |  |
-| β- Ba3Ge4 |  | -58.317 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 26; `ORC-UF4U7QDZNF.fb4051` |  |
+| Ba2Ge | [Ba2Ge](https://data.orchid-project.org/compounds/Ba2Ge.html) | -51.13 kJ/mol-atom |  | model | -47.487 (mp-aaaaaupm) | -47.179 (oqmd-1343651) | [1] Benhafid 2019 | Table 3, p. 4, row 20; `ORC-AD7FKKDWDQ.564ef4` |  |
+| Ba2Ge |  | -50.129 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 19; `ORC-E4PRNYQU4G.45723f` |  |
+| Ba5Ge3 |  | -56.88 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 21; `ORC-3FKAOF775C.5fa27b` |  |
+| Ba5Ge3 | [Ba5Ge3](https://data.orchid-project.org/compounds/Ba5Ge3.html) | -56.88 kJ/mol-atom |  | model | -48.356 (mp-aaaabfwk) | -48.567 (oqmd-24996) | [1] Benhafid 2019 | Table 3, p. 4, row 22; `ORC-6L3XPUMAAO.8e1cc8` |  |
+| Ba6Ge25 | [Ba6Ge25](https://data.orchid-project.org/compounds/Ba6Ge25.html) | -31.819 kJ/mol-atom |  | model | -27.482 (mp-aaabgldt) |  | [1] Benhafid 2019 | Table 3, p. 4, row 30; `ORC-LA3ZLBCVUE.ed09e8` |  |
+| Ba8Ge43 | [Ba8Ge43](https://data.orchid-project.org/compounds/Ba8Ge43.html) | -21.198 kJ/mol-atom |  | model | -20.97 (mp-aaacqgxf) |  | [1] Benhafid 2019 | Table 3, p. 4, row 31; `ORC-TKN3H7ZIST.a84395` |  |
+| BaGe |  | -60.314 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 23; `ORC-XXNRUIHWKM.e34c7b` |  |
+| BaGe | [BaGe](https://data.orchid-project.org/compounds/BaGe.html) | -60.062 kJ/mol-atom |  | model | -57.527 (mp-aaaaacoo) | -57.177 (oqmd-646985) | [1] Benhafid 2019 | Table 3, p. 4, row 24; `ORC-KIC7HKFFM3.d0cc80` |  |
+| BaGe2 |  | -54.015 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 28; `ORC-CZAAGGQUO7.ba63fd` |  |
+| BaGe2 | [BaGe2](https://data.orchid-project.org/compounds/BaGe2.html) | -54.015 kJ/mol-atom |  | model | -51.162 (mp-aaaaadeh) | -50.892 (oqmd-20095) | [1] Benhafid 2019 | Table 3, p. 4, row 29; `ORC-QED7ELYR7R.3ed944` |  |
+| α- Ba3Ge4 | [Ba3Ge4](https://data.orchid-project.org/compounds/Ba3Ge4.html) | -59.09 kJ/mol-atom |  | model | -54.983 (mp-aaaaaope) | -54.784 (oqmd-24528) | [1] Benhafid 2019 | Table 3, p. 4, row 25; `ORC-K5N5YTUW44.8e1f0f` |  |
+| β- Ba3Ge4 | [Ba3Ge4](https://data.orchid-project.org/compounds/Ba3Ge4.html) | -58.599 kJ/mol-atom |  | model | -54.983 (mp-aaaaaope) | -54.784 (oqmd-24528) | [1] Benhafid 2019 | Table 3, p. 4, row 27; `ORC-72LFN7QHIT.977f14` |  |
+| β- Ba3Ge4 |  | -58.317 kJ/mol-atom | 0 | DFT |  |  | [1] Benhafid 2019 | Table 3, p. 4, row 26; `ORC-UF4U7QDZNF.cf896b` |  |
 
 ## Other properties
 
@@ -144,14 +144,14 @@ Table: Formation, Ba–Ge system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy of formation; _printed: ΔfS_ | -1.362 J/mol-atom/K |  | Ba2Ge; _alloy: Ba 0.666667, Ge 0.333333_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 20; `ORC-AD7FKKDWDQ.95ee60` |  |
-| Entropy of formation; _printed: ΔfS_ | -4.319 J/mol-atom/K |  | Ba5Ge3; _alloy: Ba 0.625, Ge 0.375_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 22; `ORC-6L3XPUMAAO.5ffb03` |  |
-| Entropy of formation; _printed: ΔfS_ | -0.939 J/mol-atom/K |  | Ba6Ge25; _alloy: Ba 0.193548, Ge 0.806452_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 30; `ORC-LA3ZLBCVUE.873a10` |  |
-| Entropy of formation; _printed: ΔfS_ | 3.553 J/mol-atom/K |  | Ba8Ge43; _alloy: Ba 0.156863, Ge 0.843137_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 31; `ORC-TKN3H7ZIST.72dabb` |  |
-| Entropy of formation; _printed: ΔfS_ | -2.606 J/mol-atom/K |  | BaGe; _alloy: Ba 0.5, Ge 0.5_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 24; `ORC-KIC7HKFFM3.a1d326` |  |
-| Entropy of formation; _printed: ΔfS_ | -1.626 J/mol-atom/K |  | BaGe2; _alloy: Ba 0.333333, Ge 0.666667_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 29; `ORC-QED7ELYR7R.b6ac3d` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.8419 J/mol-atom/K |  | α- Ba3Ge4; _alloy: Ba 0.428571, Ge 0.571429_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 25; `ORC-K5N5YTUW44.7e1acb` |  |
-| Entropy of formation; _printed: ΔfS_ | -3.041 J/mol-atom/K |  | β- Ba3Ge4; _alloy: Ba 0.428571, Ge 0.571429_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 27; `ORC-72LFN7QHIT.e2217e` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.362 J/mol-atom/K |  | Ba2Ge; _alloy: Ba 0.666667, Ge 0.333333_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 20; `ORC-AD7FKKDWDQ.eff521` |  |
+| Entropy of formation; _printed: ΔfS_ | -4.319 J/mol-atom/K |  | Ba5Ge3; _alloy: Ba 0.625, Ge 0.375_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 22; `ORC-6L3XPUMAAO.faaf08` |  |
+| Entropy of formation; _printed: ΔfS_ | -0.939 J/mol-atom/K |  | Ba6Ge25; _alloy: Ba 0.193548, Ge 0.806452_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 30; `ORC-LA3ZLBCVUE.0ffe11` |  |
+| Entropy of formation; _printed: ΔfS_ | 3.553 J/mol-atom/K |  | Ba8Ge43; _alloy: Ba 0.156863, Ge 0.843137_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 31; `ORC-TKN3H7ZIST.76a6d9` |  |
+| Entropy of formation; _printed: ΔfS_ | -2.606 J/mol-atom/K |  | BaGe; _alloy: Ba 0.5, Ge 0.5_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 24; `ORC-KIC7HKFFM3.5b2d2f` |  |
+| Entropy of formation; _printed: ΔfS_ | -1.626 J/mol-atom/K |  | BaGe2; _alloy: Ba 0.333333, Ge 0.666667_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 29; `ORC-QED7ELYR7R.3c1de1` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.8419 J/mol-atom/K |  | α- Ba3Ge4; _alloy: Ba 0.428571, Ge 0.571429_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 25; `ORC-K5N5YTUW44.ac2d2d` |  |
+| Entropy of formation; _printed: ΔfS_ | -3.041 J/mol-atom/K |  | β- Ba3Ge4; _alloy: Ba 0.428571, Ge 0.571429_ | model | [1] Benhafid 2019 | Table 3, p. 4, row 27; `ORC-72LFN7QHIT.5ea7c1` |  |
 
 ### Crystal structure (66)
 
@@ -234,10 +234,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -247,42 +247,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

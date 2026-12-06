@@ -79,13 +79,13 @@ Table: Enthalpies of formation, Ru–Sn system (9)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ru0.3Sn0.7 |  | -25.4 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 4; `ORC-6ZJGUKHPOS.464136` |  |
+| Ru0.3Sn0.7 |  | -25.4 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 4; `ORC-6ZJGUKHPOS.a92f17` |  |
 | Ru0.3Sn0.7 |  | -25.4 kJ/mol (basis unstated) ± 0.8 |  | model |  |  | [2] Charles 1999 | Table 1, p. 1, row 4; `ORC-KSJBYKFNUU.bd118c` |  |
 | Ru0.3Sn0.7 |  | -23.7 kJ/mol (basis unstated) ± 1.6 | 298.15 | experimental |  |  | [2] Charles 1999; _cites Perring 1997_ | Table 1, p. 1, row 6; `ORC-QGO4OBOZLW` |  |
 | Ru0.3Sn0.7 |  | -20.8 kJ/mol (basis unstated) ± 2.9 | 298.15 | experimental |  |  | [2] Charles 1999; _cites Ciccioli 1998_ [doi](https://doi.org/10.1002/bbpc.19981020936) | Table 1, p. 1, row 8; `ORC-HWSUV2O4DC` |  |
-| Ru0.3Sn0.7 |  | -18.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Charles 1999; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900467-x) | Table 1, p. 1, row 9; `ORC-Y4W432IHKA` |  |
+| Ru0.3Sn0.7 |  | -18.7 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [2] Charles 1999; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900467-x) | Table 1, p. 1, row 9; `ORC-Y4W432IHKA.6e98d3` |  |
 | Ru0.4Sn0.6 |  | -24.3 kJ/mol (basis unstated) ± 1.6 |  | model |  |  | [2] Charles 1999 | Table 1, p. 1, row 3; `ORC-UDAKF7I4HN.fb1dcd` |  |
-| Ru0.4Sn0.6 |  | -24.3 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 3; `ORC-W6NT6WY62S.6e0efd` |  |
+| Ru0.4Sn0.6 |  | -24.3 kJ/mol (basis unstated) |  | unspecified |  |  | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 3; `ORC-W6NT6WY62S.33f8d5` |  |
 | Ru0.4Sn0.6 |  | -21.6 kJ/mol (basis unstated) ± 3 | 298.15 | experimental |  |  | [2] Charles 1999; _cites Perring 1997_ | Table 1, p. 1, row 5; `ORC-K47VZTXFQO` |  |
 | Ru0.4Sn0.6 |  | -21.1 kJ/mol (basis unstated) ± 2.5 | 298.15 | experimental |  |  | [2] Charles 1999; _cites Ciccioli 1998_ [doi](https://doi.org/10.1002/bbpc.19981020936) | Table 1, p. 1, row 7; `ORC-WRCG5F65ZG` |  |
 
@@ -114,153 +114,153 @@ Table: Mixing / partial, Ru–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.882 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 8; `ORC-7WFWVB42KW.4b6883` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.03 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 7; `ORC-BJV75EA6LD.f0d58d` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.61 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 43; `ORC-BOTUX572DN.33e576` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.033 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 35; `ORC-H7P55QLDIK.427f32` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.748 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 14; `ORC-HGIP5554Y4.27ffa4` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.955 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 36; `ORC-HSMAMXFYAA.359078` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.154 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 21; `ORC-KWG2VZMSN3.cd4115` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.055 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 29; `ORC-OLRMME44VK.59ac97` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.505 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 42; `ORC-UK4H4S3D4P.c7c1c7` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.666 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 49; `ORC-VYQNFCZUOH.5ee60c` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.018 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 50; `ORC-WNJTNZMTID.8c0bf7` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.25 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 28; `ORC-YAEVGFRNCV.9ea576` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.519 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 15; `ORC-YV57UR3WCK.a7a558` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.91 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 22; `ORC-ZQNBTIAQTV.ec5c25` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.666 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 51; `ORC-5GEA2ZOCWP.cfd258` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.804 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 10; `ORC-A3UTR5GIFO.cdaab1` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -12.6 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 48; `ORC-BCPSU3ESJ6.e0b6d9` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.564 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 38; `ORC-CYEO4XVC6T.3fb5be` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.505 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 44; `ORC-E6LEOLQ5RY.7b4918` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.14 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 45; `ORC-F4GJAYF62E.0338d5` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.675 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 24; `ORC-HRDR6EXIGK.731493` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.154 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 23; `ORC-HSQ53JW7WB.b2ffc6` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -11.7 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 34; `ORC-JBCYG24EA4.5a167b` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.743 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 31; `ORC-JJHPDJWRND.01a0b3` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -10.2 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 27; `ORC-KDLBVIGYVP.0f0e60` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.033 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 37; `ORC-NXUEMLPYV6.0582f4` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.362 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 17; `ORC-NZQLWO2G4H.2d684f` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -8.07 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 20; `ORC-OEHH2V5I2R.d0434a` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -12.5 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 41; `ORC-S74PHK2MGM.a8fa42` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -5.32 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 13; `ORC-TLT5NH2HST.d11674` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.748 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 16; `ORC-USIINLI6T3.d5c59a` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.25 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 30; `ORC-VHCQQF4SQF.867902` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.47 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 52; `ORC-WKD62Y7JY3.51ae66` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.03 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 9; `ORC-YUDVXPKJ7S.b8eaeb` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.03 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 11; `ORC-5ERP2ZE3EO.07c1c8` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.666 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 53; `ORC-64IVVRR2NH.f2651e` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.175 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 19; `ORC-7YWR6IFS44.4d4b33` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.578 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 47; `ORC-ATK5OXPQZN.1f9321` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.033 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 39; `ORC-GXUAFZFNJK.cc402e` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.154 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 25; `ORC-H46O2BTYE4.9dce5d` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.505 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 46; `ORC-KJNOO7SPWU.c891a4` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.367 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 33; `ORC-LEQOUHGDUC.083067` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.394 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 26; `ORC-LTFAST23HH.b1c1f1` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.25 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 32; `ORC-OSAXC3OUQH.87df9b` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | 0.186 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 54; `ORC-PYCUO2UVXK.bb042a` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.71 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 12; `ORC-V6RA3MWPZ6.139903` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.095 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 40; `ORC-VRVFVNNLIK.19c457` |  |
-| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.748 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 18; `ORC-WFKR27PEJ5.b38c38` |  |
-| Entropy of mixing; _printed: ΔSmelt_ | 20 J/mol (basis unstated)/K |  | Ru0.3Sn0.7; _alloy: Sn 0.7_ | unspecified | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 4; `ORC-6ZJGUKHPOS.376d5e` |  |
-| Entropy of mixing; _printed: ΔSmelt_ | 18 J/mol (basis unstated)/K |  | Ru0.4Sn0.6; _alloy: Sn 0.6_ | unspecified | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 3; `ORC-W6NT6WY62S.88c20b` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.665 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 8; `ORC-7WFWVB42KW.594d5f` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.642 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 7; `ORC-BJV75EA6LD.7671b9` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.482 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 43; `ORC-BOTUX572DN.72737d` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.473 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 35; `ORC-H7P55QLDIK.6cf08d` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.87 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 14; `ORC-HGIP5554Y4.e09275` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.292 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 36; `ORC-HSMAMXFYAA.bead82` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.041 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 21; `ORC-KWG2VZMSN3.49c793` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.143 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 29; `ORC-OLRMME44VK.dee2b9` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.789 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 42; `ORC-UK4H4S3D4P.00719c` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.189 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 49; `ORC-VYQNFCZUOH.8ec852` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.729 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 50; `ORC-WNJTNZMTID.2e90df` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.231 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 28; `ORC-YAEVGFRNCV.81ffee` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.885 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 15; `ORC-YV57UR3WCK.a5a55b` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.02 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 22; `ORC-ZQNBTIAQTV.80f96a` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.189 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 51; `ORC-5GEA2ZOCWP.50d5c4` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.718 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 10; `ORC-A3UTR5GIFO.de5258` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | -5.24 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 48; `ORC-BCPSU3ESJ6.b8b00a` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.557 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 38; `ORC-CYEO4XVC6T.11e46b` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.789 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 44; `ORC-E6LEOLQ5RY.0ae396` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.8 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 45; `ORC-F4GJAYF62E.54e742` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.179 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 24; `ORC-HRDR6EXIGK.f76c8d` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.041 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 23; `ORC-HSQ53JW7WB.83a4af` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | -4.65 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 34; `ORC-JBCYG24EA4.c485cd` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.355 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 31; `ORC-JJHPDJWRND.976d06` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | -3.81 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 27; `ORC-KDLBVIGYVP.c55035` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.473 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 37; `ORC-NXUEMLPYV6.df2a9c` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.991 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 17; `ORC-NZQLWO2G4H.3c160b` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | -2.69 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 20; `ORC-OEHH2V5I2R.9b7fcd` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | -5.13 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 41; `ORC-S74PHK2MGM.3f4696` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | -1.35 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 13; `ORC-TLT5NH2HST.a9641a` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.87 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 16; `ORC-USIINLI6T3.d3197b` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.231 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 30; `ORC-VHCQQF4SQF.e3a7db` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.1 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 52; `ORC-WKD62Y7JY3.1fe98d` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.642 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 9; `ORC-YUDVXPKJ7S.dbb600` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.642 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 11; `ORC-5ERP2ZE3EO.cf2173` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.189 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 53; `ORC-64IVVRR2NH.c2eaa8` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.103 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 19; `ORC-7YWR6IFS44.a30be6` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.136 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 47; `ORC-ATK5OXPQZN.82f729` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.473 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 39; `ORC-GXUAFZFNJK.4beb47` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.041 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 25; `ORC-H46O2BTYE4.1011b5` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.789 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 46; `ORC-KJNOO7SPWU.adbfeb` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.58 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 33; `ORC-LEQOUHGDUC.af2210` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.347 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 26; `ORC-LTFAST23HH.16251a` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.231 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 32; `ORC-OSAXC3OUQH.68529d` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.492 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 54; `ORC-PYCUO2UVXK.c06ae1` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.774 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 12; `ORC-V6RA3MWPZ6.f78e5e` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.837 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 40; `ORC-VRVFVNNLIK.64b578` |  |
-| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.87 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 18; `ORC-WFKR27PEJ5.7a67f5` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -1.794 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 8; `ORC-7WFWVB42KW.ebc134` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -1.911 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 7; `ORC-BJV75EA6LD.549c2e` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.645 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 43; `ORC-BOTUX572DN.0c5b90` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.057 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 35; `ORC-H7P55QLDIK.6f9244` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.942 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 14; `ORC-HGIP5554Y4.62f0b8` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.729 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 36; `ORC-HSMAMXFYAA.f4e428` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.584 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 21; `ORC-KWG2VZMSN3.54071d` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.626 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 29; `ORC-OLRMME44VK.66b6ba` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.962 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 42; `ORC-UK4H4S3D4P.741500` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.672 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 49; `ORC-VYQNFCZUOH.884db1` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.392 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 50; `ORC-WNJTNZMTID.346ad5` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.94 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 28; `ORC-YAEVGFRNCV.5e9012` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.734 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 15; `ORC-YV57UR3WCK.7b49d2` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.31 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 22; `ORC-ZQNBTIAQTV.7a0cc8` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.11 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 51; `ORC-5GEA2ZOCWP.cbf83f` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -1.932 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 10; `ORC-A3UTR5GIFO.3d5c92` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.3 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 48; `ORC-BCPSU3ESJ6.36c887` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.013 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 38; `ORC-CYEO4XVC6T.9ecd27` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.32 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 44; `ORC-E6LEOLQ5RY.1e3468` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.973 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 45; `ORC-F4GJAYF62E.5346ef` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.53 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 24; `ORC-HRDR6EXIGK.f1fe1d` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.793 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 23; `ORC-HSQ53JW7WB.c37150` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.41 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 34; `ORC-JBCYG24EA4.8111dd` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.875 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 31; `ORC-JJHPDJWRND.d0bc04` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.23 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 27; `ORC-KDLBVIGYVP.edb524` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.352 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 37; `ORC-NXUEMLPYV6.8af6fc` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.921 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 17; `ORC-NZQLWO2G4H.113f98` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.84 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 20; `ORC-OEHH2V5I2R.7cdc70` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.45 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 41; `ORC-S74PHK2MGM.c95cdd` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.2 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 13; `ORC-TLT5NH2HST.71ae57` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.116 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 16; `ORC-USIINLI6T3.7721b2` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.186 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 30; `ORC-VHCQQF4SQF.4cb3e4` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.774 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 52; `ORC-WKD62Y7JY3.d05530` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.04 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 9; `ORC-YUDVXPKJ7S.87cc54` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.168 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 11; `ORC-5ERP2ZE3EO.f807de` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.548 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 53; `ORC-64IVVRR2NH.5e902e` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.131 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 19; `ORC-7YWR6IFS44.d985ab` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.366 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 47; `ORC-ATK5OXPQZN.d66297` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.646 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 39; `ORC-GXUAFZFNJK.cfb959` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.001 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 25; `ORC-H46O2BTYE4.ecdbd5` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.678 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 46; `ORC-KJNOO7SPWU.28f5ee` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.169 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 33; `ORC-LEQOUHGDUC.4a0abd` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.782 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 26; `ORC-LTFAST23HH.8cc2dd` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.432 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 32; `ORC-OSAXC3OUQH.1bc6e4` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.234 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 54; `ORC-PYCUO2UVXK.2c5113` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.081 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 12; `ORC-V6RA3MWPZ6.ee90af` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.352 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 40; `ORC-VRVFVNNLIK.345cb2` |  |
-| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.29 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 18; `ORC-WFKR27PEJ5.d006d5` |  |
-| sm fusion; _printed: ΔSmelt_ | 14.8 J/mol (basis unstated)/K | 2607 | UNKNOWN; _alloy: Sn 0_ | model | [2] Charles 1999; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 4, row 1; `ORC-N7AVZDCEWQ` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.882 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 8; `ORC-7WFWVB42KW.4fc2d6` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.03 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 7; `ORC-BJV75EA6LD.67047f` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.61 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 43; `ORC-BOTUX572DN.29e408` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.033 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 35; `ORC-H7P55QLDIK.19bf58` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.748 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 14; `ORC-HGIP5554Y4.e05430` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.955 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 36; `ORC-HSMAMXFYAA.4f5dd5` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.154 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 21; `ORC-KWG2VZMSN3.19cba6` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.055 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 29; `ORC-OLRMME44VK.2e6e26` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.505 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 42; `ORC-UK4H4S3D4P.acb5fd` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.666 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 49; `ORC-VYQNFCZUOH.000da3` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.018 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 50; `ORC-WNJTNZMTID.ee8c90` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.25 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 28; `ORC-YAEVGFRNCV.68ce37` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.519 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 15; `ORC-YV57UR3WCK.5dacf8` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.91 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 22; `ORC-ZQNBTIAQTV.b016ab` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.666 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 51; `ORC-5GEA2ZOCWP.fcfada` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.804 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 10; `ORC-A3UTR5GIFO.afc334` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -12.6 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 48; `ORC-BCPSU3ESJ6.61a102` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.564 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 38; `ORC-CYEO4XVC6T.e9211e` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.505 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 44; `ORC-E6LEOLQ5RY.7c4c79` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.14 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 45; `ORC-F4GJAYF62E.6050d1` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.675 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 24; `ORC-HRDR6EXIGK.884d6a` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.154 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 23; `ORC-HSQ53JW7WB.420102` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -11.7 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 34; `ORC-JBCYG24EA4.5604d5` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.743 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 31; `ORC-JJHPDJWRND.46a392` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -10.2 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 27; `ORC-KDLBVIGYVP.48fd2b` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.033 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 37; `ORC-NXUEMLPYV6.fbf440` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.362 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 17; `ORC-NZQLWO2G4H.f40ecc` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -8.07 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 20; `ORC-OEHH2V5I2R.1aad9f` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -12.5 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 41; `ORC-S74PHK2MGM.44ed95` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -5.32 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 13; `ORC-TLT5NH2HST.59a60f` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.748 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 16; `ORC-USIINLI6T3.bd0c5f` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.25 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 30; `ORC-VHCQQF4SQF.e5accd` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.47 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 52; `ORC-WKD62Y7JY3.94d538` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.03 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 9; `ORC-YUDVXPKJ7S.6d846f` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.03 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 11; `ORC-5ERP2ZE3EO.eeb0f6` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.666 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 53; `ORC-64IVVRR2NH.60cf24` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.175 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 19; `ORC-7YWR6IFS44.b181e6` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.578 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 47; `ORC-ATK5OXPQZN.0c317b` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.033 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 39; `ORC-GXUAFZFNJK.56438d` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.154 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 25; `ORC-H46O2BTYE4.029952` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.505 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 46; `ORC-KJNOO7SPWU.4a5ed8` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.367 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 33; `ORC-LEQOUHGDUC.5dadd6` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.394 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 26; `ORC-LTFAST23HH.947bb8` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -2.25 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 32; `ORC-OSAXC3OUQH.194ad1` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | 0.186 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 54; `ORC-PYCUO2UVXK.8a6d17` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -0.71 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 12; `ORC-V6RA3MWPZ6.924fd1` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.095 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 40; `ORC-VRVFVNNLIK.50b467` |  |
+| Enthalpy of mixing; _printed: Integral enthalpy of mixing_ | -1.748 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 18; `ORC-WFKR27PEJ5.f8c1d2` |  |
+| Entropy of mixing; _printed: ΔSmelt_ | 20 J/mol (basis unstated)/K |  | Ru0.3Sn0.7; _alloy: Sn 0.7_ | unspecified | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 4; `ORC-6ZJGUKHPOS.f4e877` |  |
+| Entropy of mixing; _printed: ΔSmelt_ | 18 J/mol (basis unstated)/K |  | Ru0.4Sn0.6; _alloy: Sn 0.6_ | unspecified | [2] Charles 1999; _cites Perring 1997_ | Table 4, p. 4, row 3; `ORC-W6NT6WY62S.f9cfd4` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.665 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 8; `ORC-7WFWVB42KW.79fa09` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.642 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 7; `ORC-BJV75EA6LD.549af4` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.482 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 43; `ORC-BOTUX572DN.42948a` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.473 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 35; `ORC-H7P55QLDIK.21077c` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.87 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 14; `ORC-HGIP5554Y4.4d5b97` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.292 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 36; `ORC-HSMAMXFYAA.8d58bc` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.041 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 21; `ORC-KWG2VZMSN3.4e58a8` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.143 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 29; `ORC-OLRMME44VK.fb7cbb` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.789 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 42; `ORC-UK4H4S3D4P.cc61fc` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.189 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 49; `ORC-VYQNFCZUOH.d9fc7c` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.729 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 50; `ORC-WNJTNZMTID.f475c1` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.231 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 28; `ORC-YAEVGFRNCV.972232` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.885 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 15; `ORC-YV57UR3WCK.082baf` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.02 J/mol (basis unstated)/K | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 22; `ORC-ZQNBTIAQTV.352583` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.189 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 51; `ORC-5GEA2ZOCWP.345101` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.718 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 10; `ORC-A3UTR5GIFO.9660ff` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | -5.24 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 48; `ORC-BCPSU3ESJ6.0e8b97` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.557 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 38; `ORC-CYEO4XVC6T.5aeb7b` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.789 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 44; `ORC-E6LEOLQ5RY.31591f` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.8 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 45; `ORC-F4GJAYF62E.90a981` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.179 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 24; `ORC-HRDR6EXIGK.6ef78a` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.041 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 23; `ORC-HSQ53JW7WB.b7675b` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | -4.65 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 34; `ORC-JBCYG24EA4.b6481e` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.355 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 31; `ORC-JJHPDJWRND.f7d8fa` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | -3.81 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 27; `ORC-KDLBVIGYVP.18a4eb` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.473 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 37; `ORC-NXUEMLPYV6.5c7cee` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.991 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 17; `ORC-NZQLWO2G4H.da7c74` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | -2.69 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 20; `ORC-OEHH2V5I2R.203160` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | -5.13 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 41; `ORC-S74PHK2MGM.7e1d83` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | -1.35 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 13; `ORC-TLT5NH2HST.e6e87b` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.87 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 16; `ORC-USIINLI6T3.cb72ab` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.231 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 30; `ORC-VHCQQF4SQF.945fc9` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.1 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 52; `ORC-WKD62Y7JY3.9c6d11` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.642 J/mol (basis unstated)/K | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 9; `ORC-YUDVXPKJ7S.437be1` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.642 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 11; `ORC-5ERP2ZE3EO.6f407a` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.189 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 53; `ORC-64IVVRR2NH.3bc4fd` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.103 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 19; `ORC-7YWR6IFS44.fb4bd4` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.136 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 47; `ORC-ATK5OXPQZN.63a3da` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.473 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 39; `ORC-GXUAFZFNJK.24175f` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.041 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 25; `ORC-H46O2BTYE4.7f9f76` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.789 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 46; `ORC-KJNOO7SPWU.25802c` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.58 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 33; `ORC-LEQOUHGDUC.376f16` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.347 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 26; `ORC-LTFAST23HH.2e1ced` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.231 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 32; `ORC-OSAXC3OUQH.ea978d` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 2.492 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 54; `ORC-PYCUO2UVXK.1c2113` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.774 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 12; `ORC-V6RA3MWPZ6.20831d` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 1.837 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 40; `ORC-VRVFVNNLIK.c9c0b6` |  |
+| Entropy of mixing; _printed: Integral entropy of mixing_ | 0.87 J/mol (basis unstated)/K | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 18; `ORC-WFKR27PEJ5.105c32` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -1.794 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 8; `ORC-7WFWVB42KW.871805` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -1.911 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 7; `ORC-BJV75EA6LD.2208a1` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.645 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 43; `ORC-BOTUX572DN.ec2501` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.057 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 35; `ORC-H7P55QLDIK.b3cf44` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.942 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 14; `ORC-HGIP5554Y4.ddea4b` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.729 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 36; `ORC-HSMAMXFYAA.4e54ef` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.584 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 21; `ORC-KWG2VZMSN3.003e34` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.626 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 29; `ORC-OLRMME44VK.ef76d2` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.962 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 42; `ORC-UK4H4S3D4P.300db1` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.672 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 49; `ORC-VYQNFCZUOH.8ae314` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.392 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 50; `ORC-WNJTNZMTID.a59633` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.94 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 28; `ORC-YAEVGFRNCV.61cb50` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.734 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 15; `ORC-YV57UR3WCK.c081ef` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.31 kJ/mol (basis unstated) | 1373 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 22; `ORC-ZQNBTIAQTV.9cdb0b` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.11 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 51; `ORC-5GEA2ZOCWP.664b9f` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -1.932 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 10; `ORC-A3UTR5GIFO.18c4be` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.3 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 48; `ORC-BCPSU3ESJ6.db8abd` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.013 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 38; `ORC-CYEO4XVC6T.445fa7` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.32 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 44; `ORC-E6LEOLQ5RY.90a5ca` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.973 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 45; `ORC-F4GJAYF62E.f1178e` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.53 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 24; `ORC-HRDR6EXIGK.446677` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.793 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 23; `ORC-HSQ53JW7WB.c1320e` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.41 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 34; `ORC-JBCYG24EA4.c71775` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.875 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 31; `ORC-JJHPDJWRND.ca1654` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.23 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 27; `ORC-KDLBVIGYVP.cfd302` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.352 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 37; `ORC-NXUEMLPYV6.abd39d` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.921 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 17; `ORC-NZQLWO2G4H.f4d163` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.84 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 20; `ORC-OEHH2V5I2R.5511f3` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.45 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 41; `ORC-S74PHK2MGM.550273` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.2 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 7, p. 8, row 13; `ORC-TLT5NH2HST.32d544` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.116 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 16; `ORC-USIINLI6T3.66580f` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.186 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 30; `ORC-VHCQQF4SQF.acae48` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.774 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 52; `ORC-WKD62Y7JY3.0ca41f` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.04 kJ/mol (basis unstated) | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 9; `ORC-YUDVXPKJ7S.2db37a` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.168 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 11; `ORC-5ERP2ZE3EO.6c5ff3` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.548 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 53; `ORC-64IVVRR2NH.6f51b9` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.131 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 19; `ORC-7YWR6IFS44.08517c` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.366 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 47; `ORC-ATK5OXPQZN.4dc5d4` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.646 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 39; `ORC-GXUAFZFNJK.d1cf96` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.001 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 25; `ORC-H46O2BTYE4.4fc462` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.678 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 7, p. 8, row 46; `ORC-KJNOO7SPWU.ef4bc8` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.169 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 33; `ORC-LEQOUHGDUC.47fc56` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.782 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 7, p. 8, row 26; `ORC-LTFAST23HH.2a6ad7` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.432 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 7, p. 8, row 32; `ORC-OSAXC3OUQH.21e872` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.234 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 7, p. 8, row 54; `ORC-PYCUO2UVXK.bb59d4` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -2.081 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 7, p. 8, row 12; `ORC-V6RA3MWPZ6.0001c2` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -4.352 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 7, p. 8, row 40; `ORC-VRVFVNNLIK.f139b0` |  |
+| Gibbs energy of mixing; _printed: Integral Gibbs energies of mixing_ | -3.29 kJ/mol (basis unstated) | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 7, p. 8, row 18; `ORC-WFKR27PEJ5.4156b0` |  |
+| sm fusion; _printed: ΔSmelt_ | 14.8 J/mol (basis unstated)/K | 2607 | Ru cph + liquid; _alloy: Sn 0_ | model | [2] Charles 1999; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 2, p. 4, row 1; `ORC-N7AVZDCEWQ.361c1d` |  |
 
 ### Activity / EMF / Gibbs energy (67)
 
@@ -268,73 +268,73 @@ Table: Activity / EMF / Gibbs energy, Ru–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Activity Sn; _printed: a(Sn)_ | 0.922 1 | 1373 | liquid; _alloy: Ru 0.075, Sn 0.925_ | model | [2] Charles 1999 | Table 6, p. 6, row 23; `ORC-5T44VSO6VD` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.92 1 | 1373 | liquid; _alloy: Ru 0.075, Sn 0.925_ | model | [2] Charles 1999 | Table 6, p. 6, row 22; `ORC-Q2SKXYKZYE` |  |
-| Activity Sn; _printed: a(Sn)_ | 1 1 | 1373 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 11; `ORC-QMPSYZN5P6` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.948 1 | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 20; `ORC-XM4E4HPWDK` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.949 1 | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 21; `ORC-XV5C7BM2WE` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.837 1 | 1473 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 40; `ORC-6CRXOKQNME` |  |
-| Activity Sn; _printed: a(Sn)_ | 1 1 | 1473 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 9; `ORC-J6TWMDI67K` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.897 1 | 1473 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 32; `ORC-JC43P3LA4K` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.948 1 | 1473 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 18; `ORC-LAZGXOQJ73` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.949 1 | 1473 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 19; `ORC-OTFDNZ35MC` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.894 1 | 1473 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 31; `ORC-PEHIKJEIUO` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.844 1 | 1473 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 41; `ORC-XMLY7Q2ZNQ` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.799 1 | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 48; `ORC-2FY3K77GVZ` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.698 1 | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 62; `ORC-4K3FGVHUN6` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.703 1 | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 56; `ORC-4VONR5K7CO` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.895 1 | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 24; `ORC-4YTM5B36ZH` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.849 1 | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 39; `ORC-AH2E7ZKFSJ` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.95 1 | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 17; `ORC-E246CPDIOM` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.65 1 | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 63; `ORC-E4PWA5BPP4` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.647 1 | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 69; `ORC-FOPLXUGCFF` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.791 1 | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 42; `ORC-GABTIEWR63` |  |
-| Activity Sn; _printed: a(Sn)_ | 1 1 | 1573 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 6; `ORC-KK45R4KIXN` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.897 1 | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 29; `ORC-LKJLP4WMA6` |  |
-| Activity Sn; _printed: a(Sn)_ | 1 1 | 1573 | liquid; _alloy: Ru 0, Sn 1_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 1; `ORC-LNJDTIWECS` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.734 1 | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 54; `ORC-N2Q6E45EIX` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.679 1 | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 61; `ORC-NUDJUMSGTQ` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.844 1 | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 38; `ORC-O5XVKYFQKR` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.748 1 | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 55; `ORC-OJG5SGEC3V` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.624 1 | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 68; `ORC-PQJHFRGF2J` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.789 1 | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 47; `ORC-QSZQXR7JSI` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.9 1 | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 30; `ORC-R2QP3ECV6F` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.743 1 | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 49; `ORC-RHT26HJVZD` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.949 1 | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 16; `ORC-UMQDC52DTG` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.836 1 | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 33; `ORC-W772GTHAN4` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.748 1 | 1673 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 52; `ORC-2IN7HNCHS3` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.712 1 | 1673 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 60; `ORC-5FCNPIJLVI` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.902 1 | 1673 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 28; `ORC-6YDTAY7S2H` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.806 1 | 1673 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 46; `ORC-7MCJCD7M43` |  |
-| Activity Sn; _printed: a(Sn)_ | 1 1 | 1673 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 5; `ORC-CCFBTYIMPC` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.9 1 | 1673 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 27; `ORC-GMWIRIM2AI` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.759 1 | 1673 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 53; `ORC-GNPW462MZQ` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.646 1 | 1673 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 66; `ORC-KARXD3TNSS` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.854 1 | 1673 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 37; `ORC-KHO3PQIJXE` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.849 1 | 1673 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 36; `ORC-RNCZ4Z66R7` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.95 1 | 1673 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 15; `ORC-SVO3XRGO74` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.62 1 | 1673 | liquid; _alloy: Ru 0.375, Sn 0.625_ | model | [2] Charles 1999 | Table 6, p. 6, row 70; `ORC-TBA755RI44` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.665 1 | 1673 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 67; `ORC-UHMKNTII7X` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.697 1 | 1673 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 59; `ORC-XOUOH76XNX` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.642 1 | 1673 | liquid; _alloy: Ru 0.375, Sn 0.625_ | model | [2] Charles 1999 | Table 6, p. 6, row 71; `ORC-YOIQ234HEY` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.798 1 | 1673 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 45; `ORC-Z2DLXDI3A4` |  |
-| Activity Sn; _printed: a(Sn)_ | 1 1 | 1773 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 2; `ORC-6D3YNJQGHK` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.813 1 | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 44; `ORC-6D72K2IDDD` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.904 1 | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 26; `ORC-6PQFGNHXNV` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.759 1 | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 50; `ORC-CRGNJGQXW5` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.857 1 | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 35; `ORC-CUGEPOPL3O` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.713 1 | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 57; `ORC-JYGGLA2K7S` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.951 1 | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 13; `ORC-KY6ERIJYJE` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.902 1 | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 25; `ORC-LHCDRYOF6X` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.682 1 | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 65; `ORC-OIS2LBRYIA` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.806 1 | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 43; `ORC-PNPLF5FPV2` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.619 1 | 1773 | liquid; _alloy: Ru 0.4, Sn 0.6_ | model | [2] Charles 1999 | Table 6, p. 6, row 72; `ORC-ROLMHRYQLY` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.666 1 | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 64; `ORC-SVHSAPUE5Q` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.725 1 | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 58; `ORC-T2U2J3D6LX` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.639 1 | 1773 | liquid; _alloy: Ru 0.4, Sn 0.6_ | model | [2] Charles 1999 | Table 6, p. 6, row 73; `ORC-UQEQJ63PTM` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.769 1 | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 51; `ORC-Y3FVUIRH65` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.95 1 | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 12; `ORC-Z2655OKF2H` |  |
-| Activity Sn; _printed: a(Sn)_ | 0.854 1 | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 34; `ORC-ZLRYEXYLZA` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.922 1 | 1373 | liquid; _alloy: Ru 0.075, Sn 0.925_ | model | [2] Charles 1999 | Table 6, p. 6, row 23; `ORC-5T44VSO6VD.107939` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.92 1 | 1373 | liquid; _alloy: Ru 0.075, Sn 0.925_ | model | [2] Charles 1999 | Table 6, p. 6, row 22; `ORC-Q2SKXYKZYE.d500bf` |  |
+| Activity Sn; _printed: a(Sn)_ | 1 1 | 1373 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 11; `ORC-QMPSYZN5P6.3c9af7` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.948 1 | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 20; `ORC-XM4E4HPWDK.1d48bf` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.949 1 | 1373 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 21; `ORC-XV5C7BM2WE.fdef1b` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.837 1 | 1473 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 40; `ORC-6CRXOKQNME.ac2003` |  |
+| Activity Sn; _printed: a(Sn)_ | 1 1 | 1473 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 9; `ORC-J6TWMDI67K.073ae2` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.897 1 | 1473 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 32; `ORC-JC43P3LA4K.9a5610` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.948 1 | 1473 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 18; `ORC-LAZGXOQJ73.eaa79b` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.949 1 | 1473 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 19; `ORC-OTFDNZ35MC.016fea` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.894 1 | 1473 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 31; `ORC-PEHIKJEIUO.79e22f` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.844 1 | 1473 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 41; `ORC-XMLY7Q2ZNQ.34b67e` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.799 1 | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 48; `ORC-2FY3K77GVZ.fc4524` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.698 1 | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 62; `ORC-4K3FGVHUN6.5b3648` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.703 1 | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 56; `ORC-4VONR5K7CO.d653e3` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.895 1 | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 24; `ORC-4YTM5B36ZH.4616af` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.849 1 | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 39; `ORC-AH2E7ZKFSJ.fe1655` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.95 1 | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 17; `ORC-E246CPDIOM.36cfa7` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.65 1 | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 63; `ORC-E4PWA5BPP4.b83906` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.647 1 | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 69; `ORC-FOPLXUGCFF.521d03` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.791 1 | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 42; `ORC-GABTIEWR63.f20829` |  |
+| Activity Sn; _printed: a(Sn)_ | 1 1 | 1573 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 6; `ORC-KK45R4KIXN.15e3b2` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.897 1 | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 29; `ORC-LKJLP4WMA6.f054fd` |  |
+| Activity Sn; _printed: a(Sn)_ | 1 1 | 1573 | liquid; _alloy: Ru 0, Sn 1_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 1; `ORC-LNJDTIWECS.926009` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.734 1 | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 54; `ORC-N2Q6E45EIX.db27bb` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.679 1 | 1573 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 61; `ORC-NUDJUMSGTQ.d29fb7` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.844 1 | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 38; `ORC-O5XVKYFQKR.53cf85` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.748 1 | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 55; `ORC-OJG5SGEC3V.ffedee` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.624 1 | 1573 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 68; `ORC-PQJHFRGF2J.6ea23a` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.789 1 | 1573 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 47; `ORC-QSZQXR7JSI.f8e86f` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.9 1 | 1573 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 30; `ORC-R2QP3ECV6F.3608e7` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.743 1 | 1573 | liquid; _alloy: Ru 0.25, Sn 0.75_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 49; `ORC-RHT26HJVZD.67f1cb` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.949 1 | 1573 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 16; `ORC-UMQDC52DTG.90e7e6` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.836 1 | 1573 | liquid; _alloy: Ru 0.15, Sn 0.85_ | experimental | [2] Charles 1999; _cites Kawabata 1998_ [doi](https://doi.org/10.1007/s11663-998-0092-0) | Table 6, p. 6, row 33; `ORC-W772GTHAN4.7a39b0` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.748 1 | 1673 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 52; `ORC-2IN7HNCHS3.b5ce97` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.712 1 | 1673 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 60; `ORC-5FCNPIJLVI.5e2df4` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.902 1 | 1673 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 28; `ORC-6YDTAY7S2H.56a095` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.806 1 | 1673 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 46; `ORC-7MCJCD7M43.a2b9ff` |  |
+| Activity Sn; _printed: a(Sn)_ | 1 1 | 1673 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 5; `ORC-CCFBTYIMPC.c0f524` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.9 1 | 1673 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 27; `ORC-GMWIRIM2AI.fa659c` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.759 1 | 1673 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 53; `ORC-GNPW462MZQ.441658` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.646 1 | 1673 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 66; `ORC-KARXD3TNSS.668bac` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.854 1 | 1673 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 37; `ORC-KHO3PQIJXE.c52276` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.849 1 | 1673 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 36; `ORC-RNCZ4Z66R7.5e8acb` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.95 1 | 1673 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 15; `ORC-SVO3XRGO74.1fcd8a` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.62 1 | 1673 | liquid; _alloy: Ru 0.375, Sn 0.625_ | model | [2] Charles 1999 | Table 6, p. 6, row 70; `ORC-TBA755RI44.0d3982` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.665 1 | 1673 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 67; `ORC-UHMKNTII7X.b1fbd2` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.697 1 | 1673 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 59; `ORC-XOUOH76XNX.49f991` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.642 1 | 1673 | liquid; _alloy: Ru 0.375, Sn 0.625_ | model | [2] Charles 1999 | Table 6, p. 6, row 71; `ORC-YOIQ234HEY.5fef50` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.798 1 | 1673 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 45; `ORC-Z2DLXDI3A4.5f5bb8` |  |
+| Activity Sn; _printed: a(Sn)_ | 1 1 | 1773 | liquid; _alloy: Ru 0, Sn 1_ | model | [2] Charles 1999 | Table 6, p. 6, row 2; `ORC-6D3YNJQGHK.35e117` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.813 1 | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 44; `ORC-6D72K2IDDD.45b5cf` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.904 1 | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 26; `ORC-6PQFGNHXNV.ce9d43` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.759 1 | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 50; `ORC-CRGNJGQXW5.3230ea` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.857 1 | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 35; `ORC-CUGEPOPL3O.3e6d5b` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.713 1 | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 57; `ORC-JYGGLA2K7S.4ccfbc` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.951 1 | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 13; `ORC-KY6ERIJYJE.f53b9d` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.902 1 | 1773 | liquid; _alloy: Ru 0.1, Sn 0.9_ | model | [2] Charles 1999 | Table 6, p. 6, row 25; `ORC-LHCDRYOF6X.e96264` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.682 1 | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 65; `ORC-OIS2LBRYIA.9a8a28` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.806 1 | 1773 | liquid; _alloy: Ru 0.2, Sn 0.8_ | model | [2] Charles 1999 | Table 6, p. 6, row 43; `ORC-PNPLF5FPV2.4a9620` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.619 1 | 1773 | liquid; _alloy: Ru 0.4, Sn 0.6_ | model | [2] Charles 1999 | Table 6, p. 6, row 72; `ORC-ROLMHRYQLY.b6c076` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.666 1 | 1773 | liquid; _alloy: Ru 0.35, Sn 0.65_ | model | [2] Charles 1999 | Table 6, p. 6, row 64; `ORC-SVHSAPUE5Q.d04974` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.725 1 | 1773 | liquid; _alloy: Ru 0.3, Sn 0.7_ | model | [2] Charles 1999 | Table 6, p. 6, row 58; `ORC-T2U2J3D6LX.400671` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.639 1 | 1773 | liquid; _alloy: Ru 0.4, Sn 0.6_ | model | [2] Charles 1999 | Table 6, p. 6, row 73; `ORC-UQEQJ63PTM.774bf6` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.769 1 | 1773 | liquid; _alloy: Ru 0.25, Sn 0.75_ | model | [2] Charles 1999 | Table 6, p. 6, row 51; `ORC-Y3FVUIRH65.8f0ebf` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.95 1 | 1773 | liquid; _alloy: Ru 0.05, Sn 0.95_ | model | [2] Charles 1999 | Table 6, p. 6, row 12; `ORC-Z2655OKF2H.0d254d` |  |
+| Activity Sn; _printed: a(Sn)_ | 0.854 1 | 1773 | liquid; _alloy: Ru 0.15, Sn 0.85_ | model | [2] Charles 1999 | Table 6, p. 6, row 34; `ORC-ZLRYEXYLZA.99b597` |  |
 
 ## Sources
 
@@ -345,10 +345,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -358,42 +358,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -416,59 +416,59 @@ Table: Enthalpies of formation, Ni–Si system (53)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| (Ni) |  | -32.385 kJ/mol-atom | 0 | unspecified |  |  | [4] Yuan 2012 | Table 1, p. 4, row 2; `ORC-56PXGMJ557` |  |
-| (Ni) |  | -27.841 kJ/mol-atom | 0 | unspecified |  |  | [4] Yuan 2012 | Table 2, p. 4, row 1; `ORC-BGZ4EKGCFE` |  |
-| (Ni) |  | 5.94 kJ/mol-atom | 0 | unspecified |  |  | [4] Yuan 2012 | Table 1, p. 4, row 3; `ORC-J26D4U7QN4` |  |
-| L12 |  | -40.1 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 2; `ORC-6G6XJAOHR5.307f8c` |  |
-| L12 |  | -37.7 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 1; `ORC-DJW67EF4ZM.2ce8e3` |  |
-| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -50.6 kJ/mol-atom | 298.15 | experimental | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 7, row 3; `ORC-ATSWCPLHI3.ae4c69` |  |
-| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -47.6 kJ/mol-atom |  | model | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.ebb93b` |  |
-| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -46.9 kJ/mol-atom | 298.15 | experimental | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.730676` |  |
-| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -41.7 kJ/mol-atom |  | model | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.c6799f` |  |
-| Ni3Si(D024) |  | -40.02 kJ/mol-atom | 0 | DFT |  |  | [6] Tokunaga 2004 | Table 2, p. 3, row 10; `ORC-6IYS4R6IRD.a7f7f7` |  |
-| Ni3Si(β1) |  | -49.2 kJ/mol-atom | 0 | DFT |  |  | [1] Tokunaga 2003 | Table 4, p. 7, row 4; `ORC-FJRLQYIRZB` |  |
-| Ni3Si(β1) | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -47.1 kJ/mol-atom |  | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.7e2ec7` |  |
-| Ni3Si(β1) | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -40.1 kJ/mol-atom |  | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.2ad9ed` |  |
-| Ni3Si(β1) | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -37.2 kJ/mol-atom | 298.15 | experimental | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.17e4c5` |  |
-| Ni3Si2(ε) | [Ni3Si2](https://data.orchid-project.org/compounds/Ni3Si2.html) | -45.5 kJ/mol-atom |  | model | -50.491 (mp-aaaabrxb) | -51.144 (oqmd-8128) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.4421b9` |  |
-| Ni3Si2(ε) | [Ni3Si2](https://data.orchid-project.org/compounds/Ni3Si2.html) | -45.2 kJ/mol-atom | 298.15 | experimental | -50.491 (mp-aaaabrxb) | -51.144 (oqmd-8128) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.d24349` |  |
-| Ni3Si2(ε) | [Ni3Si2](https://data.orchid-project.org/compounds/Ni3Si2.html) | -42.8 kJ/mol-atom |  | model | -50.491 (mp-aaaabrxb) | -51.144 (oqmd-8128) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.236138` |  |
-| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -44.672 kJ/mol-atom | 0 | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 1, p. 4, row 5; `ORC-AHN6VPVJEQ` |  |
-| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -44.671 kJ/mol-atom | 0 | unspecified | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012 | Table 1, p. 4, row 4; `ORC-3NECAPMFMN` |  |
-| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -40.582 kJ/mol-atom | 0 | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 2, p. 4, row 6; `ORC-AXMCO7JSGC` |  |
-| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -37.7 kJ/mol-atom | 298.15 | experimental | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012; _cites Oelsen 1936_ | Table 1, p. 4, row 7; `ORC-IKHN5DAX3E` |  |
-| Ni5Si2(γ) |  | -48.8 kJ/mol-atom |  | model |  |  | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.96e103` |  |
-| Ni5Si2(γ) |  | -45.1 kJ/mol-atom | 298.15 | experimental |  |  | [1] Tokunaga 2003; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 7, row 3; `ORC-ATSWCPLHI3.21019e` |  |
-| Ni5Si2(γ) |  | -43.5 kJ/mol-atom |  | model |  |  | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.8d8afb` |  |
-| Ni5Si2(γ) |  | -42.3 kJ/mol-atom | 298.15 | experimental |  |  | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.adbac0` |  |
-| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -43.1 kJ/mol-atom | 298.15 | experimental | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 12; `ORC-23VAE3URZS.63e02f` |  |
-| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -43.1 kJ/mol-atom | 298.15 | experimental | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.50f636` |  |
-| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -42.4 kJ/mol-atom | 298.15 | experimental | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003; _cites Topor 1986_ | Table 4, p. 7, row 2; `ORC-Z2VICYTCCX` |  |
-| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -41.9 kJ/mol-atom |  | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.388d19` |  |
-| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -38.7 kJ/mol-atom |  | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.4115b8` |  |
-| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -38.7 kJ/mol-atom | 298.15 | unspecified | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [5] Lindholm 1996 | Table I, p. 2, row 13; `ORC-UF2P5FN4CJ.1c98ed` |  |
-| NiSi(B2) |  | -25.99 kJ/mol-atom | 0 | DFT |  |  | [6] Tokunaga 2004 | Table 2, p. 3, row 1; `ORC-KCUQRF4EAO.96a041` |  |
-| NiSi2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -34 kJ/mol-atom |  | model | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.357357` |  |
-| NiSi2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -30.7 kJ/mol-atom |  | model | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.df9ff6` |  |
-| NiSi2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -29.3 kJ/mol-atom | 298.15 | experimental | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.879c78` |  |
-| NiSi3–L12 | [NiSi3](https://data.orchid-project.org/compounds/NiSi3.html) | -8.61 kJ/mol-atom | 0 | model |  | 19.223 (oqmd-298337) | [4] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 2, p. 4, row 10; `ORC-CRSOXW3NYP` |  |
-| NiSi3–L12 | [NiSi3](https://data.orchid-project.org/compounds/NiSi3.html) | 22.867 kJ/mol-atom | 0 | model |  | 19.223 (oqmd-298337) | [4] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 1, p. 4, row 9; `ORC-5I3O2KIKI2` |  |
-| NiSi3–L12 | [NiSi3](https://data.orchid-project.org/compounds/NiSi3.html) | 22.881 kJ/mol-atom | 0 | unspecified |  | 19.223 (oqmd-298337) | [4] Yuan 2012 | Table 1, p. 4, row 8; `ORC-4T6VX6QXBT` |  |
-| NiSi–L10 | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -40.169 kJ/mol-atom | 0 | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [4] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 1, p. 4, row 13; `ORC-5PAGD6Z62N` |  |
-| NiSi–L10 | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -28.028 kJ/mol-atom | 0 | unspecified | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [4] Yuan 2012 | Table 2, p. 4, row 11; `ORC-I6X23ADHXM` |  |
-| NiSi–L10 | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -27.981 kJ/mol-atom | 0 | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [4] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 2, p. 4, row 12; `ORC-6TJWCGXADM` |  |
-| Si3Ni(L12) |  | 20.6 kJ/mol-atom | 0 | DFT |  |  | [6] Tokunaga 2004; _cites Tokunaga 2003_ [doi](https://doi.org/10.1016/s0364-5916%2803%2900049-x) | Table 2, p. 3, row 5; `ORC-XDWJDYUZTW.10c24e` |  |
-| αNiSi_2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -34 kJ/mol-atom | 298.15 | unspecified | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [5] Lindholm 1996 | Table I, p. 2, row 15; `ORC-ULF64CTNTN.1cadad` |  |
-| αNiSi_2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -29.3 kJ/mol-atom | 298.15 | experimental | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 14; `ORC-K3LQZVOONG.cc5000` |  |
-| β2 |  | -36.7 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 3; `ORC-AQDMHGQHNY.496a19` |  |
-| β\_3 |  | -36.6 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 4; `ORC-RYBPSJREHO.9a7ba5` |  |
-| γ |  | -43.5 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 6; `ORC-MG232UA54E.7ca61d` |  |
-| γ |  | -42.3 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 5; `ORC-BNYYHWWIJ2.6526c5` |  |
-| δ |  | -46.9 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 7; `ORC-XJLRGU3HQQ.9dfc81` |  |
-| δ |  | -41.7 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 8; `ORC-QYPIPNEXJV.23da20` |  |
-| ε |  | -45.6 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 10; `ORC-GD6EKDN36L.0c78bd` |  |
-| ε |  | -42.8 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 11; `ORC-PAE4M5DO2Q.187d3a` |  |
-| θ |  | -39.8 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 9; `ORC-K5VBES2UVR.09832c` |  |
+| (Ni) |  | -32.385 kJ/mol-atom | 0 | unspecified |  |  | [4] Yuan 2012 | Table 1, p. 4, row 2; `ORC-56PXGMJ557.deda5e` |  |
+| (Ni) |  | -27.841 kJ/mol-atom | 0 | unspecified |  |  | [4] Yuan 2012 | Table 2, p. 4, row 1; `ORC-BGZ4EKGCFE.d7ca99` |  |
+| (Ni) |  | 5.94 kJ/mol-atom | 0 | unspecified |  |  | [4] Yuan 2012 | Table 1, p. 4, row 3; `ORC-J26D4U7QN4.5e9e30` |  |
+| L12 |  | -40.1 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 2; `ORC-6G6XJAOHR5.5c5bd9` |  |
+| L12 |  | -37.7 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 1; `ORC-DJW67EF4ZM.75a17d` |  |
+| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -50.6 kJ/mol-atom | 298.15 | experimental | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 7, row 3; `ORC-ATSWCPLHI3.b340ff` |  |
+| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -47.6 kJ/mol-atom |  | model | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.1671a0` |  |
+| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -46.9 kJ/mol-atom | 298.15 | experimental | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.24fb0c` |  |
+| Ni2Si(δ) | [Ni2Si](https://data.orchid-project.org/compounds/Ni2Si.html) | -41.7 kJ/mol-atom |  | model | -53.015 (mp-aaaaabra) | -53.941 (oqmd-4675) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.2292c6` |  |
+| Ni3Si(D024) |  | -40.02 kJ/mol-atom | 0 | DFT |  |  | [6] Tokunaga 2004 | Table 2, p. 3, row 10; `ORC-6IYS4R6IRD.2d9d2e` |  |
+| Ni3Si(β1) |  | -49.2 kJ/mol-atom | 0 | DFT |  |  | [1] Tokunaga 2003 | Table 4, p. 7, row 4; `ORC-FJRLQYIRZB.5a92e2` |  |
+| Ni3Si(β1) | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -47.1 kJ/mol-atom |  | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.097892` |  |
+| Ni3Si(β1) | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -40.1 kJ/mol-atom |  | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.880c72` |  |
+| Ni3Si(β1) | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -37.2 kJ/mol-atom | 298.15 | experimental | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.32e0f0` |  |
+| Ni3Si2(ε) | [Ni3Si2](https://data.orchid-project.org/compounds/Ni3Si2.html) | -45.5 kJ/mol-atom |  | model | -50.491 (mp-aaaabrxb) | -51.144 (oqmd-8128) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.0a70ca` |  |
+| Ni3Si2(ε) | [Ni3Si2](https://data.orchid-project.org/compounds/Ni3Si2.html) | -45.2 kJ/mol-atom | 298.15 | experimental | -50.491 (mp-aaaabrxb) | -51.144 (oqmd-8128) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.233f10` |  |
+| Ni3Si2(ε) | [Ni3Si2](https://data.orchid-project.org/compounds/Ni3Si2.html) | -42.8 kJ/mol-atom |  | model | -50.491 (mp-aaaabrxb) | -51.144 (oqmd-8128) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.ad914c` |  |
+| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -44.672 kJ/mol-atom | 0 | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 1, p. 4, row 5; `ORC-AHN6VPVJEQ.193197` |  |
+| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -44.671 kJ/mol-atom | 0 | unspecified | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012 | Table 1, p. 4, row 4; `ORC-3NECAPMFMN.b07131` |  |
+| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -40.582 kJ/mol-atom | 0 | model | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 2, p. 4, row 6; `ORC-AXMCO7JSGC.54ab75` |  |
+| Ni3Si–L12 | [Ni3Si](https://data.orchid-project.org/compounds/Ni3Si.html) | -37.7 kJ/mol-atom | 298.15 | experimental | -44.25 (mp-aaaaabfw) | -44.834 (oqmd-17803) | [4] Yuan 2012; _cites Oelsen 1936_ | Table 1, p. 4, row 7; `ORC-IKHN5DAX3E.b0b9ef` |  |
+| Ni5Si2(γ) |  | -48.8 kJ/mol-atom |  | model |  |  | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.3cdbc0` |  |
+| Ni5Si2(γ) |  | -45.1 kJ/mol-atom | 298.15 | experimental |  |  | [1] Tokunaga 2003; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 4, p. 7, row 3; `ORC-ATSWCPLHI3.4a5523` |  |
+| Ni5Si2(γ) |  | -43.5 kJ/mol-atom |  | model |  |  | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.b060a3` |  |
+| Ni5Si2(γ) |  | -42.3 kJ/mol-atom | 298.15 | experimental |  |  | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.04837c` |  |
+| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -43.1 kJ/mol-atom | 298.15 | experimental | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 12; `ORC-23VAE3URZS.cb8739` |  |
+| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -43.1 kJ/mol-atom | 298.15 | experimental | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.6dd509` |  |
+| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -42.4 kJ/mol-atom | 298.15 | experimental | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003; _cites Topor 1986_ | Table 4, p. 7, row 2; `ORC-Z2VICYTCCX.d059fd` |  |
+| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -41.9 kJ/mol-atom |  | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.3951eb` |  |
+| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -38.7 kJ/mol-atom |  | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.f81a53` |  |
+| NiSi | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -38.7 kJ/mol-atom | 298.15 | unspecified | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [5] Lindholm 1996 | Table I, p. 2, row 13; `ORC-UF2P5FN4CJ.7f9e52` |  |
+| NiSi(B2) |  | -25.99 kJ/mol-atom | 0 | DFT |  |  | [6] Tokunaga 2004 | Table 2, p. 3, row 1; `ORC-KCUQRF4EAO.9120a6` |  |
+| NiSi2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -34 kJ/mol-atom |  | model | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [1] Tokunaga 2003; _cites Lindholm 1996_ [doi](https://doi.org/10.1007/bf02663838) | Table 4, p. 7, row 6; `ORC-CRPUQ55THO.a247de` |  |
+| NiSi2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -30.7 kJ/mol-atom |  | model | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [1] Tokunaga 2003 | Table 4, p. 7, row 5; `ORC-ZNDNRTOJKZ.c50c04` |  |
+| NiSi2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -29.3 kJ/mol-atom | 298.15 | experimental | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [1] Tokunaga 2003; _cites Oelson 1936_ | Table 4, p. 7, row 1; `ORC-DYBIVMPQDE.b2780a` |  |
+| NiSi3–L12 | [NiSi3](https://data.orchid-project.org/compounds/NiSi3.html) | -8.61 kJ/mol-atom | 0 | model |  | 19.223 (oqmd-298337) | [4] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 2, p. 4, row 10; `ORC-CRSOXW3NYP.f0bd8f` |  |
+| NiSi3–L12 | [NiSi3](https://data.orchid-project.org/compounds/NiSi3.html) | 22.867 kJ/mol-atom | 0 | model |  | 19.223 (oqmd-298337) | [4] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 1, p. 4, row 9; `ORC-5I3O2KIKI2.39763e` |  |
+| NiSi3–L12 | [NiSi3](https://data.orchid-project.org/compounds/NiSi3.html) | 22.881 kJ/mol-atom | 0 | unspecified |  | 19.223 (oqmd-298337) | [4] Yuan 2012 | Table 1, p. 4, row 8; `ORC-4T6VX6QXBT.6589f7` |  |
+| NiSi–L10 | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -40.169 kJ/mol-atom | 0 | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [4] Yuan 2012; _cites Du 1999_ [doi](https://doi.org/10.1007/s11661-999-0249-8) | Table 1, p. 4, row 13; `ORC-5PAGD6Z62N.3bb6d4` |  |
+| NiSi–L10 | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -28.028 kJ/mol-atom | 0 | unspecified | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [4] Yuan 2012 | Table 2, p. 4, row 11; `ORC-I6X23ADHXM.c425b3` |  |
+| NiSi–L10 | [NiSi](https://data.orchid-project.org/compounds/NiSi.html) | -27.981 kJ/mol-atom | 0 | model | -48.213 (mp-aaaaaann) | -48.61 (oqmd-5883) | [4] Yuan 2012; _cites Connetable 2011_ [doi](https://doi.org/10.1016/j.jallcom.2010.10.118) | Table 2, p. 4, row 12; `ORC-6TJWCGXADM.52b672` |  |
+| Si3Ni(L12) |  | 20.6 kJ/mol-atom | 0 | DFT |  |  | [6] Tokunaga 2004; _cites Tokunaga 2003_ [doi](https://doi.org/10.1016/s0364-5916%2803%2900049-x) | Table 2, p. 3, row 5; `ORC-XDWJDYUZTW.76a4bd` |  |
+| αNiSi_2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -34 kJ/mol-atom | 298.15 | unspecified | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [5] Lindholm 1996 | Table I, p. 2, row 15; `ORC-ULF64CTNTN.c362bd` |  |
+| αNiSi_2 | [NiSi2](https://data.orchid-project.org/compounds/NiSi2.html) | -29.3 kJ/mol-atom | 298.15 | experimental | -34.03 (mp-aaaaadkd) | -33.712 (oqmd-20679) | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 14; `ORC-K3LQZVOONG.67371e` |  |
+| β2 |  | -36.7 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 3; `ORC-AQDMHGQHNY.ee212e` |  |
+| β\_3 |  | -36.6 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 4; `ORC-RYBPSJREHO.780c7a` |  |
+| γ |  | -43.5 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 6; `ORC-MG232UA54E.ac7fb1` |  |
+| γ |  | -42.3 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 5; `ORC-BNYYHWWIJ2.b881fe` |  |
+| δ |  | -46.9 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 7; `ORC-XJLRGU3HQQ.6c0185` |  |
+| δ |  | -41.7 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 8; `ORC-QYPIPNEXJV.d33d84` |  |
+| ε |  | -45.6 kJ/mol-atom | 298.15 | experimental |  |  | [5] Lindholm 1996; _cites Oelsen 1936_ | Table I, p. 2, row 10; `ORC-GD6EKDN36L.298e37` |  |
+| ε |  | -42.8 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 11; `ORC-PAE4M5DO2Q.98b804` |  |
+| θ |  | -39.8 kJ/mol-atom | 298.15 | unspecified |  |  | [5] Lindholm 1996 | Table I, p. 2, row 9; `ORC-K5VBES2UVR.cdf75a` |  |
 
 ## Other properties
 
@@ -523,10 +523,10 @@ Table: Crystal structure, Ni–Si system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 4.9641 Å | 0 | Ni3Si(D024); _alloy: Si 0.25_ | DFT | [6] Tokunaga 2004 | Table 2, p. 3, row 10; `ORC-VOPHCFJLOU.83c9b3` |  |
-| Lattice a; _printed: a_ | 2.8541 Å | 0 | NiSi(B2); _alloy: Si 0.5_ | DFT | [6] Tokunaga 2004 | Table 2, p. 3, row 1; `ORC-PTYBWGDU26.154022` |  |
-| Lattice a; _printed: a_ | 3.7446 Å | 0 | Si3Ni(L12); _alloy: Si 0.75_ | DFT | [6] Tokunaga 2004; _cites Tokunaga 2003_ [doi](https://doi.org/10.1016/s0364-5916%2803%2900049-x) | Table 2, p. 3, row 5; `ORC-KA56SS5NIY.3da71e` |  |
-| Lattice c; _printed: c_ | 8.1908 Å | 0 | Ni3Si(D024); _alloy: Si 0.25_ | DFT | [6] Tokunaga 2004 | Table 2, p. 3, row 10; `ORC-VOPHCFJLOU.9a4388` |  |
+| Lattice a; _printed: a_ | 4.9641 Å | 0 | Ni3Si(D024); _alloy: Si 0.25_ | DFT | [6] Tokunaga 2004 | Table 2, p. 3, row 10; `ORC-VOPHCFJLOU.69d3cb` |  |
+| Lattice a; _printed: a_ | 2.8541 Å | 0 | NiSi(B2); _alloy: Si 0.5_ | DFT | [6] Tokunaga 2004 | Table 2, p. 3, row 1; `ORC-PTYBWGDU26.7a8085` |  |
+| Lattice a; _printed: a_ | 3.7446 Å | 0 | Si3Ni(L12); _alloy: Si 0.75_ | DFT | [6] Tokunaga 2004; _cites Tokunaga 2003_ [doi](https://doi.org/10.1016/s0364-5916%2803%2900049-x) | Table 2, p. 3, row 5; `ORC-KA56SS5NIY.1b63f6` |  |
+| Lattice c; _printed: c_ | 8.1908 Å | 0 | Ni3Si(D024); _alloy: Si 0.25_ | DFT | [6] Tokunaga 2004 | Table 2, p. 3, row 10; `ORC-VOPHCFJLOU.3a60d0` |  |
 
 ## Sources
 
@@ -541,10 +541,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -554,42 +554,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

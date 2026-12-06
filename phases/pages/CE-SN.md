@@ -43,14 +43,14 @@ _tdb: _tdb:CeSn-13Don.tdb:DIAMOND_A4, tdb:CeSn-13Li.tdb:DIAMOND_A4
 
 ### TDB models of DIAMOND_A4 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): DIAMOND_A4, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): DIAMOND_A4, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 48: PHASE DIAMOND_A4 % 1 1 !
 49: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): DIAMOND_A4, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): DIAMOND_A4, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 55: PHASE DIAMOND_A4 % 1 1 !
@@ -80,14 +80,14 @@ _tdb: _tdb:CeSn-13Don.tdb:BCT_A5, tdb:CeSn-13Li.tdb:BCT_A5
 
 ### TDB models of BCT_A5 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): BCT_A5, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): BCT_A5, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 53: PHASE BCT_A5 % 1 1 !
 54: CONST BCT_A5 : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): BCT_A5, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): BCT_A5, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 60: PHASE BCT_A5 % 1 1 !
@@ -120,14 +120,14 @@ _tdb: _tdb:CeSn-13Don.tdb:BCC_A2, tdb:CeSn-13Li.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): BCC_A2, type code %B, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): BCC_A2, type code %B, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 33: PHASE BCC_A2 %B 2 1 3 !
 34: CONST BCC_A2 : CE SN : VA : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): BCC_A2, type code %B, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): BCC_A2, type code %B, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
@@ -162,14 +162,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE11SN10, tdb:CeSn-13Li.tdb:CE11SN10
 
 ### TDB models of CE11SN10 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE11SN10, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE11SN10, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 74: PHASE CE11SN10 % 2 11 10 !
 75: CONST CE11SN10 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE11SN10, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE11SN10, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 81: PHASE CE11SN10 % 3 9 9 3 !
@@ -207,14 +207,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE2SN5, tdb:CeSn-13Li.tdb:CE2SN5
 
 ### TDB models of CE2SN5 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE2SN5, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE2SN5, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 89: PHASE CE2SN5 % 2 2 5 !
 90: CONST CE2SN5 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE2SN5, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE2SN5, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 96: PHASE CE2SN5 % 2 2 5 !
@@ -250,14 +250,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE3SN_L12, tdb:CeSn-13Li.tdb:CE3SN_L12
 
 ### TDB models of CE3SN_L12 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE3SN_L12, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE3SN_L12, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 58: PHASE CE3SN_L12 % 2 3 1 !
 59: CONST CE3SN_L12 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE3SN_L12, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE3SN_L12, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 65: PHASE CE3SN_L12 % 2 3 1 !
@@ -293,14 +293,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE3SN5, tdb:CeSn-13Li.tdb:CE3SN5
 
 ### TDB models of CE3SN5 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE3SN5, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE3SN5, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 79: PHASE CE3SN5 % 2 3 5 !
 80: CONST CE3SN5 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE3SN5, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE3SN5, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 86: PHASE CE3SN5 % 2 3 5 !
@@ -342,14 +342,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE3SN7, tdb:CeSn-13Li.tdb:CE3SN7
 
 ### TDB models of CE3SN7 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE3SN7, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE3SN7, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 84: PHASE CE3SN7 % 2 3 7 !
 85: CONST CE3SN7 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE3SN7, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE3SN7, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 91: PHASE CE3SN7 % 2 3 7 !
@@ -393,14 +393,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE5SN3, tdb:CeSn-13Li.tdb:CE5SN3
 
 ### TDB models of CE5SN3 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE5SN3, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE5SN3, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 64: PHASE CE5SN3 % 2 5 3 !
 65: CONST CE5SN3 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE5SN3, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE5SN3, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 71: PHASE CE5SN3 % 2 5 3 !
@@ -436,14 +436,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CE5SN4, tdb:CeSn-13Li.tdb:CE5SN4
 
 ### TDB models of CE5SN4 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CE5SN4, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CE5SN4, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 69: PHASE CE5SN4 % 2 5 4 !
 70: CONST CE5SN4 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CE5SN4, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CE5SN4, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 76: PHASE CE5SN4 % 2 5 4 !
@@ -482,14 +482,14 @@ _tdb: _tdb:CeSn-13Don.tdb:CESN3_L12, tdb:CeSn-13Li.tdb:CESN3_L12
 
 ### TDB models of CESN3_L12 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): CESN3_L12, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): CESN3_L12, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 94: PHASE CESN3_L12 % 2 1 3 !
 95: CONST CESN3_L12 : CE : SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): CESN3_L12, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): CESN3_L12, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 101: PHASE CESN3_L12 % 2 1 3 !
@@ -521,14 +521,14 @@ _tdb: _tdb:CeSn-13Don.tdb:DHCP, tdb:CeSn-13Li.tdb:DHCP
 
 ### TDB models of DHCP (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): DHCP, type code %A, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): DHCP, type code %A, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 43: PHASE DHCP %A 1 1 !
 44: CONST DHCP : CE SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): DHCP, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): DHCP, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 50: PHASE DHCP % 1 1 !
@@ -557,14 +557,14 @@ _tdb: _tdb:CeSn-13Don.tdb:FCC_A1, tdb:CeSn-13Li.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): FCC_A1, type code %A, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): FCC_A1, type code %A, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 28: PHASE FCC_A1 %A 2 1 1 !
 29: CONST FCC_A1 : CE% SN : VA : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): FCC_A1, type code %A, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): FCC_A1, type code %A, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
@@ -594,14 +594,14 @@ _tdb: _tdb:CeSn-13Don.tdb:HCP_A3, tdb:CeSn-13Li.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): HCP_A3, type code %A, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): HCP_A3, type code %A, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 38: PHASE HCP_A3 %A 2 1 0.5 !
 39: CONST HCP_A3 : CE SN : VA : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): HCP_A3, type code %A, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): HCP_A3, type code %A, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
@@ -630,14 +630,14 @@ _tdb: _tdb:CeSn-13Don.tdb:LIQUID, tdb:CeSn-13Li.tdb:LIQUID
 
 ### TDB models of LIQUID (2): PHASE and CONSTITUENT statements as written
 
-[CeSn-13Don.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Don.tdb): LIQUID, type code %, sha256 `4896eafd0f5f0751…`
+[CeSn-13Don.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Don.tdb): LIQUID, type code %, sha256 `4896eafd0f5f0751…`
 
 ~~~~text
 23: PHASE LIQUID:L % 1 1 !
 24: CONST LIQUID:L : CE SN : !
 ~~~~
 
-[CeSn-13Li.tdb](https://orchid-project.org/data/databases/sgte-binary/CeSn-13Li.tdb): LIQUID, type code %, sha256 `e904f6ebf1c00608…`
+[CeSn-13Li.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CeSn-13Li.tdb): LIQUID, type code %, sha256 `e904f6ebf1c00608…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
@@ -657,8 +657,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -668,22 +668,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -14,20 +14,20 @@ Table: Enthalpy of formation of TiH2 reported in the literature (14)
 
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
-| -179 kJ/mol (basis unstated) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Dantzer 1983_ [doi](https://doi.org/10.1016/0022-3697%2883%2990130-0) | Table 3, p. 4, row 1; `ORC-B7ZDHYYC66.131f4f` |  |
+| -179 kJ/mol (basis unstated) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Dantzer 1983_ [doi](https://doi.org/10.1016/0022-3697%2883%2990130-0) | Table 3, p. 4, row 1; `ORC-B7ZDHYYC66.a2cf47` |  |
 | -151.2 kJ/mol (basis unstated) (range -179 to -123.4) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [2] Königsberger 2000; _cites San-Martin 1987_ | Table 2, p. 2, row 11; `ORC-AVILYADHHF` |  |
-| -137 kJ/mol (basis unstated) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Takeuchi 1966_ | Table 3, p. 4, row 2; `ORC-HLNQPCCOG6` |  |
-| -136.95 kJ/mol (basis unstated) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [2] Königsberger 2000; _cites Dantzer 1983_ | Table 2, p. 2, row 10; `ORC-APHJ6TNAWH` |  |
-| -146 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Caian 2008_ | Table 3, p. 4, row 9; `ORC-MWDKOVX35W.89abc2` |  |
-| -142 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010 | Table 3, p. 4, row 10; `ORC-HBDSM5SQGI.c2bd6e` |  |
-| -139 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites E Konigsberger 2000_ | Table 3, p. 4, row 7; `ORC-XLCEHCSWXG.2ba4ec` |  |
-| -133.2 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [2] Königsberger 2000 | Table 2, p. 2, row 9; `ORC-PP72ZRSTTA` |  |
-| -129 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Kivilahti 1987_ [doi](https://doi.org/10.1016/0364-5916%2887%2990014-9) | Table 3, p. 4, row 6; `ORC-VW3TKZHTCV.5a1c3d` |  |
-| -47.3 kJ/mol (basis unstated) | ε-TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [3] Ukita 2007 | Table 2, p. 5, row 3; `ORC-ESYL73AMOA.45a783` |  |
-| -47.1 kJ/mol (basis unstated) | δ-TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [3] Ukita 2007 | Table 2, p. 5, row 2; `ORC-I5RSTY64YX.43c6bd` |  |
-| -165 kJ/mol (basis unstated) | TiH2 |  | unspecified |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Wang 1996_ | Table 3, p. 4, row 4; `ORC-GMPGOLQNGO.d8d306` |  |
-| -148 kJ/mol (basis unstated) | TiH2 |  | unspecified |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Tokujiro 2001_ | Table 3, p. 4, row 5; `ORC-WFU6AXC6RE.b2cbb6` |  |
-| -134 kJ/mol (basis unstated) | TiH2 |  | unspecified |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Shusuke 2007_ | Table 3, p. 4, row 8; `ORC-QGCRTRSQFA.80195d` |  |
+| -137 kJ/mol (basis unstated) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Takeuchi 1966_ | Table 3, p. 4, row 2; `ORC-HLNQPCCOG6.c63382` |  |
+| -136.95 kJ/mol (basis unstated) | TiH2 | 298.15 | experimental |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [2] Königsberger 2000; _cites Dantzer 1983_ | Table 2, p. 2, row 10; `ORC-APHJ6TNAWH.c23a57` |  |
+| -146 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Caian 2008_ | Table 3, p. 4, row 9; `ORC-MWDKOVX35W.9fcf65` |  |
+| -142 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010 | Table 3, p. 4, row 10; `ORC-HBDSM5SQGI.d34b8f` |  |
+| -139 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites E Konigsberger 2000_ | Table 3, p. 4, row 7; `ORC-XLCEHCSWXG.8463f5` |  |
+| -133.2 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [2] Königsberger 2000 | Table 2, p. 2, row 9; `ORC-PP72ZRSTTA.6ccf85` |  |
+| -129 kJ/mol (basis unstated) | TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Kivilahti 1987_ [doi](https://doi.org/10.1016/0364-5916%2887%2990014-9) | Table 3, p. 4, row 6; `ORC-VW3TKZHTCV.b62b53` |  |
+| -47.3 kJ/mol (basis unstated) | ε-TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [3] Ukita 2007 | Table 2, p. 5, row 3; `ORC-ESYL73AMOA.9a9acb` |  |
+| -47.1 kJ/mol (basis unstated) | δ-TiH2 |  | model |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [3] Ukita 2007 | Table 2, p. 5, row 2; `ORC-I5RSTY64YX.ec13e5` |  |
+| -165 kJ/mol (basis unstated) | TiH2 |  | unspecified |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Wang 1996_ | Table 3, p. 4, row 4; `ORC-GMPGOLQNGO.cf88bc` |  |
+| -148 kJ/mol (basis unstated) | TiH2 |  | unspecified |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Tokujiro 2001_ | Table 3, p. 4, row 5; `ORC-WFU6AXC6RE.a41f4e` |  |
+| -134 kJ/mol (basis unstated) | TiH2 |  | unspecified |  | [H–Ti](https://data.orchid-project.org/systems/H-TI.html) | [1] Wang 2010; _cites Shusuke 2007_ | Table 3, p. 4, row 8; `ORC-QGCRTRSQFA.c61cc8` |  |
 
 ### Uncertainty budget
 
@@ -60,9 +60,9 @@ Table: Uncertainty budget of the literature values of TiH2
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -72,33 +72,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

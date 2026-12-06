@@ -168,10 +168,10 @@ Table: Enthalpies of formation, Si–Ti system (4)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Si3Ti(L12) |  | -4.51 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 8; `ORC-SOKHHML3PI.507b54` |  |
-| SiTi(B2) |  | -26.67 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 4; `ORC-M5DL2QNBRM.ddb5f2` |  |
-| Ti3Si(D024) |  | -42.33 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 14; `ORC-NMWC42EVHN.abd518` |  |
-| Ti3Si(L12) |  | -41.57 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 9; `ORC-NWFK2YKKAF.1b95a6` |  |
+| Si3Ti(L12) |  | -4.51 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 8; `ORC-SOKHHML3PI.4a457c` |  |
+| SiTi(B2) |  | -26.67 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 4; `ORC-M5DL2QNBRM.e78f8d` |  |
+| Ti3Si(D024) |  | -42.33 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 14; `ORC-NMWC42EVHN.9520bc` |  |
+| Ti3Si(L12) |  | -41.57 kJ/mol-atom | 0 | DFT |  |  | [2] Tokunaga 2004 | Table 2, p. 3, row 9; `ORC-NWFK2YKKAF.bef1a4` |  |
 
 ## Other properties
 
@@ -190,10 +190,10 @@ Table: Crystal structure, Si–Ti system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 3.8409 Å | 0 | Si3Ti(L12); _alloy: Si 0.75, Ti 0.25_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 8; `ORC-OFBN2BBTOG.8eb8a0` |  |
-| Lattice a; _printed: a_ | 3.1161 Å | 0 | SiTi(B2); _alloy: Si 0.5, Ti 0.5_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 4; `ORC-5CY2SJP2BB.357d4a` |  |
-| Lattice a; _printed: a_ | 5.6223 Å | 0 | Ti3Si(D024); _alloy: Si 0.25, Ti 0.75_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 14; `ORC-DFRE7YPWVK.05a571` |  |
-| Lattice c; _printed: c_ | 9.1503 Å | 0 | Ti3Si(D024); _alloy: Si 0.25, Ti 0.75_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 14; `ORC-DFRE7YPWVK.4dd438` |  |
+| Lattice a; _printed: a_ | 3.8409 Å | 0 | Si3Ti(L12); _alloy: Si 0.75, Ti 0.25_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 8; `ORC-OFBN2BBTOG.dac550` |  |
+| Lattice a; _printed: a_ | 3.1161 Å | 0 | SiTi(B2); _alloy: Si 0.5, Ti 0.5_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 4; `ORC-5CY2SJP2BB.70ff2e` |  |
+| Lattice a; _printed: a_ | 5.6223 Å | 0 | Ti3Si(D024); _alloy: Si 0.25, Ti 0.75_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 14; `ORC-DFRE7YPWVK.23839b` |  |
+| Lattice c; _printed: c_ | 9.1503 Å | 0 | Ti3Si(D024); _alloy: Si 0.25, Ti 0.75_ | DFT | [2] Tokunaga 2004 | Table 2, p. 3, row 14; `ORC-DFRE7YPWVK.99af62` |  |
 
 ## Sources
 
@@ -204,10 +204,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -217,42 +217,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

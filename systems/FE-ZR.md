@@ -411,77 +411,77 @@ Table: Enthalpies of formation, Fe–Zr system (71)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe0.75Zr0.25 | [Fe3Zr](https://data.orchid-project.org/compounds/Fe3Zr.html) | -25.9 kJ/mol-atom | 1573.15 | experimental |  | -19.722 (oqmd-2170545) | [6] Lu 2017; _cites Mahdouk 1996_ [doi](https://doi.org/10.1007/bf02648490) | p. 2; `ORC-SH4II4OXHW` | “Mahdouk and Gachon \[16\] investigated the Fe-rich part of the Fe-Zr system and presented the formation enthalpy of Fe0.75Zr0.25 at 1300 °C as -25.9 kJ/mol-atom.” |
-| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -30.164 kJ/mol-atom | 1573.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 5; `ORC-Y4K4XQ7EQW.625097` |  |
-| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -23.2862 kJ/mol-atom |  | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [1] Servant 1995 | Table 2, p. 3, row 1; `ORC-CYI2ZNTTLZ` |  |
-| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -23.286 kJ/mol-atom | 298.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 6; `ORC-JGAWRXHC6A.0afdd2` |  |
-| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -19 kJ/mol-atom |  | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 32; `ORC-EQLZR4YULA.d68aea` |  |
-| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -16.705 kJ/mol-atom | 298.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001 | Table 2, p. 5, row 8; `ORC-K2R2CJFFUM.8993a2` |  |
-| Fe23Zr6 |  | -16.21 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 50; `ORC-RAWTDDAO64` |  |
-| Fe23Zr6 |  | -16 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 49; `ORC-ZXO53ADMXP` |  |
-| Fe23Zr6 |  | 19 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 52; `ORC-6NJTFLUYPK` |  |
-| Fe23Zr6 |  | 34.71 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 51; `ORC-IW6BVPLJX6` |  |
-| Fe23Zr6 |  | 45.12 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 53; `ORC-27AGHPNFYE` |  |
+| Fe0.75Zr0.25 | [Fe3Zr](https://data.orchid-project.org/compounds/Fe3Zr.html) | -25.9 kJ/mol-atom | 1573.15 | experimental |  | -19.722 (oqmd-2170545) | [6] Lu 2017; _cites Mahdouk 1996_ [doi](https://doi.org/10.1007/bf02648490) | p. 2; `ORC-SH4II4OXHW.a9a42f` | “Mahdouk and Gachon \[16\] investigated the Fe-rich part of the Fe-Zr system and presented the formation enthalpy of Fe0.75Zr0.25 at 1300 °C as -25.9 kJ/mol-atom.” |
+| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -30.164 kJ/mol-atom | 1573.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 5; `ORC-Y4K4XQ7EQW.755ef2` |  |
+| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -23.2862 kJ/mol-atom |  | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [1] Servant 1995 | Table 2, p. 3, row 1; `ORC-CYI2ZNTTLZ.d3072b` |  |
+| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -23.286 kJ/mol-atom | 298.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 6; `ORC-JGAWRXHC6A.2ff808` |  |
+| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -19 kJ/mol-atom |  | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 32; `ORC-EQLZR4YULA.535406` |  |
+| Fe23Zr6 | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -16.705 kJ/mol-atom | 298.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001 | Table 2, p. 5, row 8; `ORC-K2R2CJFFUM.cde922` |  |
+| Fe23Zr6 |  | -16.21 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 50; `ORC-RAWTDDAO64.b84d8a` |  |
+| Fe23Zr6 |  | -16 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 49; `ORC-ZXO53ADMXP.5d90be` |  |
+| Fe23Zr6 |  | 19 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 52; `ORC-6NJTFLUYPK.2019e9` |  |
+| Fe23Zr6 |  | 34.71 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 51; `ORC-IW6BVPLJX6.27d543` |  |
+| Fe23Zr6 |  | 45.12 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 53; `ORC-27AGHPNFYE.b967d2` |  |
 | Fe23Zr6 + Fe2Zr |  | -25.9 kJ/mol-atom ± 1.1 | 1573.15 | experimental |  |  | [3] Jiang 2001; _cites Mahdouk 1996_ [doi](https://doi.org/10.1007/bf02648490) | Table 2, p. 5, row 1; `ORC-AHPTQWMRMG.c7837e` |  |
-| Fe23Zr6 + Fe2Zr |  | -25.105 kJ/mol-atom | 1573.15 | model |  |  | [3] Jiang 2001 | Table 2, p. 5, row 2; `ORC-ZWVAJGVCR7.6ca7cc` |  |
-| Fe23Zr6 + γ | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -22.364 kJ/mol-atom | 1573.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001 | Table 2, p. 5, row 4; `ORC-E6AXYRUMC7.61128a` |  |
+| Fe23Zr6 + Fe2Zr |  | -25.105 kJ/mol-atom | 1573.15 | model |  |  | [3] Jiang 2001 | Table 2, p. 5, row 2; `ORC-ZWVAJGVCR7.2f6e41` |  |
+| Fe23Zr6 + γ | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -22.364 kJ/mol-atom | 1573.15 | model | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001 | Table 2, p. 5, row 4; `ORC-E6AXYRUMC7.48dbb1` |  |
 | Fe23Zr6 + γ | [Fe23Zr6](https://data.orchid-project.org/compounds/Fe23Zr6.html) | -21.8 kJ/mol-atom ± 0.7 | 1573.15 | experimental | -16.072 (mp-aaabheie) | -16.029 (oqmd-30272) | [3] Jiang 2001; _cites Mahdouk 1996_ [doi](https://doi.org/10.1007/bf02648490) | Table 2, p. 5, row 3; `ORC-VDN6MXRL2P.4d25f4` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -40.7 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 15; `ORC-7747WJLPQX` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -37.2667 kJ/mol-atom | 1023 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 11; `ORC-LVZNEMHVOK` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -37 kJ/mol-atom | 1760 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 4; `ORC-SUX7NEH5BZ` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -34 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites F 1988_ | Table 2, p. 3, row 13; `ORC-EJBJA6CSTF.ebc778` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -34 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 5, row 33; `ORC-JRQ4ST6VFA.1d1154` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -33.7333 kJ/mol-atom | 1673 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 8; `ORC-NKDSP6HSRG` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -32.43 kJ/mol-atom | 1673.15 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Fleming 1985_ | Table 2, p. 5, row 13; `ORC-H3XNSQ3CFR.06a412` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -32.43 kJ/mol-atom | 1673 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Fleming 1985_ | Table 2, p. 3, row 6; `ORC-YAVVAWQ4FQ` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.93 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites ref. 1995_ | Table 2, p. 5, row 19; `ORC-X2DJAVDVFR.85d140` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.632 kJ/mol-atom | 1673 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [2] Guo 2008 | p. 12; `ORC-V55WN735HR.751838` | “The calculated enthalpies of formation of Fe2 Zr are -31.135 kJ/mol of atoms at 1760 K and -31.632 kJ/mol of atoms at 1673 K, which are in good agreement with the experimental data -29.7 kJ/mol of atoms \[50\] and -30.63/-32.43 kJ/mol of atoms \[48\] respectively.” |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.197 kJ/mol-atom | 1673.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 15; `ORC-4YWPNV5PQJ.05e0b3` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.135 kJ/mol-atom | 1760 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [2] Guo 2008 | p. 12; `ORC-V55WN735HR.f74c34` | “The calculated enthalpies of formation of Fe2 Zr are -31.135 kJ/mol of atoms at 1760 K and -31.632 kJ/mol of atoms at 1673 K, which are in good agreement with the experimental data -29.7 kJ/mol of atoms \[50\] and -30.63/-32.43 kJ/mol of atoms \[48\] respectively.” |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.846 kJ/mol-atom | 1760.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 11; `ORC-53MJNDGMQW.1ea7eb` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.65 kJ/mol-atom | 1673 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 7; `ORC-WZSOFV53W4` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.65 kJ/mol-atom | 1673.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 14; `ORC-X3N3H6KUF4.361048` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.63 kJ/mol-atom | 1673 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Fleming 1985_ | Table 2, p. 3, row 5; `ORC-BJXSOTJDUN` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.63 kJ/mol-atom | 1673.15 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Fleming 1985_ | Table 2, p. 5, row 12; `ORC-I2FHVEFTS5.419230` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.559 kJ/mol-atom | 1023.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 18; `ORC-JV2VJFBL3S.6533a6` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.3333 kJ/mol-atom | 1760 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 3; `ORC-TPZEDJZB2F` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.333 kJ/mol-atom | 1760.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 10; `ORC-FSL5GLNZ4I.0b3d70` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -40.7 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 15; `ORC-7747WJLPQX.2d77e6` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -37.2667 kJ/mol-atom | 1023 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 11; `ORC-LVZNEMHVOK.e652ed` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -37 kJ/mol-atom | 1760 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 4; `ORC-SUX7NEH5BZ.03416b` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -34 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites F 1988_ | Table 2, p. 3, row 13; `ORC-EJBJA6CSTF.8a6549` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -34 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 5, row 33; `ORC-JRQ4ST6VFA.217f42` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -33.7333 kJ/mol-atom | 1673 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 8; `ORC-NKDSP6HSRG.d16e0f` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -32.43 kJ/mol-atom | 1673.15 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Fleming 1985_ | Table 2, p. 5, row 13; `ORC-H3XNSQ3CFR.a4cffa` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -32.43 kJ/mol-atom | 1673 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Fleming 1985_ | Table 2, p. 3, row 6; `ORC-YAVVAWQ4FQ.bd2a4a` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.93 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites ref. 1995_ | Table 2, p. 5, row 19; `ORC-X2DJAVDVFR.6267ba` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.632 kJ/mol-atom | 1673 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [2] Guo 2008 | p. 12; `ORC-V55WN735HR.2386f7` | “The calculated enthalpies of formation of Fe2 Zr are -31.135 kJ/mol of atoms at 1760 K and -31.632 kJ/mol of atoms at 1673 K, which are in good agreement with the experimental data -29.7 kJ/mol of atoms \[50\] and -30.63/-32.43 kJ/mol of atoms \[48\] respectively.” |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.197 kJ/mol-atom | 1673.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 15; `ORC-4YWPNV5PQJ.962184` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -31.135 kJ/mol-atom | 1760 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [2] Guo 2008 | p. 12; `ORC-V55WN735HR.a50a7d` | “The calculated enthalpies of formation of Fe2 Zr are -31.135 kJ/mol of atoms at 1760 K and -31.632 kJ/mol of atoms at 1673 K, which are in good agreement with the experimental data -29.7 kJ/mol of atoms \[50\] and -30.63/-32.43 kJ/mol of atoms \[48\] respectively.” |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.846 kJ/mol-atom | 1760.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 11; `ORC-53MJNDGMQW.fbbe3c` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.65 kJ/mol-atom | 1673 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 7; `ORC-WZSOFV53W4.6e949d` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.65 kJ/mol-atom | 1673.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 14; `ORC-X3N3H6KUF4.368362` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.63 kJ/mol-atom | 1673 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Fleming 1985_ | Table 2, p. 3, row 5; `ORC-BJXSOTJDUN.362423` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.63 kJ/mol-atom | 1673.15 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Fleming 1985_ | Table 2, p. 5, row 12; `ORC-I2FHVEFTS5.9deee2` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.559 kJ/mol-atom | 1023.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 18; `ORC-JV2VJFBL3S.543a21` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.3333 kJ/mol-atom | 1760 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 3; `ORC-TPZEDJZB2F.f06cf4` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -30.333 kJ/mol-atom | 1760.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 10; `ORC-FSL5GLNZ4I.e2223e` |  |
 | Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -29.7 kJ/mol-atom ± 1.7 | 1760 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 2, p. 3, row 2; `ORC-NETNWIDKUE.ae5ce6` |  |
 | Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -29.7 kJ/mol-atom ± 1.7 | 1760.15 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Gachon 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990024-x) | Table 2, p. 5, row 9; `ORC-T52NJRR2N6.748c1c` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -28.2333 kJ/mol-atom | 1023 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 10; `ORC-Q6P7HWSCTY` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -28.233 kJ/mol-atom | 1023.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 17; `ORC-H63XNL5AX2.5c0cc0` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -25.317 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 23; `ORC-2M3KDJJRA5.283feb` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -28.2333 kJ/mol-atom | 1023 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 10; `ORC-Q6P7HWSCTY.ff2a41` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -28.233 kJ/mol-atom | 1023.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 17; `ORC-H63XNL5AX2.ca4911` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -25.317 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001 | Table 2, p. 5, row 23; `ORC-2M3KDJJRA5.c09bdc` |  |
 | Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -24.7 kJ/mol-atom ± 3.5 | 1023.15 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Schneider 1961_ [doi](https://doi.org/10.1351/pac196102010013) | Table 2, p. 5, row 16; `ORC-JP3VP34BEY.468507` |  |
 | Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -24.7 kJ/mol-atom ± 3.5 | 1023 | experimental | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Schneider 1961_ [doi](https://doi.org/10.1351/pac196102010013) | Table 2, p. 3, row 9; `ORC-RRX24TAHOT.d2d1bc` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -24.667 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 22; `ORC-BVDXJTMVTC.0c5691` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -24.6667 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 14; `ORC-TZFGPGG2K6` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -23 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Colinet 1982_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 12; `ORC-H2KEOQZZCH.7f4f8d` |  |
-| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -23 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 34; `ORC-R2SAFTTZQK.fce78d` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -27 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [1] Servant 1995; _cites F 1988_ | Table 2, p. 3, row 17; `ORC-2ELZ6NSETB.6fa337` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -27 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 5, row 35; `ORC-P5V2HZXBN7.bec5c7` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -20.44 kJ/mol-atom | 298.15 | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001 | Table 2, p. 5, row 27; `ORC-BOYXLMIMQD.2d4c30` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -20 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [1] Servant 1995; _cites Colinet 1982_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 16; `ORC-SZLDOP4D6T.b8dad4` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -20 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 36; `ORC-UZV2OUGZ6N.5b60e5` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -17.6167 kJ/mol-atom | 298.15 | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [1] Servant 1995 | Table 2, p. 3, row 18; `ORC-EY6DBC7MAE` |  |
-| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -17.6 kJ/mol-atom | 298.15 | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 26; `ORC-TOIB376JUA.73a101` |  |
-| FeZr2 |  | -16.88 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 41; `ORC-X5ZFEGDWCW` |  |
-| FeZr2 |  | -13.51 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 42; `ORC-FRQ624EFNI` |  |
-| FeZr2 |  | 8.86 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 43; `ORC-HJLDCZFDTR` |  |
-| FeZr2 |  | 26.3 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 39; `ORC-F767IG3PH4` |  |
-| FeZr2 |  | 28.13 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 40; `ORC-5ZTYHGHDYX` |  |
-| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -20 kJ/mol-atom |  | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [1] Servant 1995; _cites F 1988_ | Table 2, p. 3, row 20; `ORC-6G22PBBN7N.30844d` |  |
-| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -17 kJ/mol-atom |  | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [1] Servant 1995; _cites Colinet 1982_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 19; `ORC-VFXLATQOYE.92adcc` |  |
-| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -16.5 kJ/mol-atom |  | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 37; `ORC-X6ZLPOQC3O.99592b` |  |
-| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -16.121 kJ/mol-atom | 298.15 | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [3] Jiang 2001 | Table 2, p. 5, row 31; `ORC-UWT3TX7S54.416cfd` |  |
-| FeZr3 |  | -14.23 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-2Y5XHZT4HH` |  |
-| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -13.1575 kJ/mol-atom | 298.15 | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [1] Servant 1995 | Table 2, p. 3, row 21; `ORC-CWI5SHCAHH` |  |
-| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -13.157 kJ/mol-atom | 298.15 | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 30; `ORC-CIKN6GBTXS.945c7e` |  |
-| FeZr3 |  | -11.77 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-QF7MY66R7N` |  |
-| FeZr3 |  | 1.26 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-JM3RKMKYMO` |  |
-| FeZr3 |  | 8.14 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-2IQNXWDS74` |  |
-| FeZr3 |  | 11.61 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-NBPYPJKFJE` |  |
-| FeZr3 |  | 13158 not printed | 298.15 | model |  |  | [5] Yang 2013; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 3, p. 4, row 8; `ORC-4MUCIW75MD` |  |
-| FeZr3 |  | 13158 not printed | 298.15 | model |  |  | [5] Yang 2013; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 3, p. 4, row 24; `ORC-SUYJ6IDQMR` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -24.667 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 22; `ORC-BVDXJTMVTC.1a1af9` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -24.6667 kJ/mol-atom | 298.15 | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995 | Table 2, p. 3, row 14; `ORC-TZFGPGG2K6.fcb667` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -23 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [1] Servant 1995; _cites Colinet 1982_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 12; `ORC-H2KEOQZZCH.995d6e` |  |
+| Fe2Zr | [Fe2Zr](https://data.orchid-project.org/compounds/Fe2Zr.html) | -23 kJ/mol-atom |  | model | -27.082 (mp-aaaaacoc) | -26.998 (oqmd-18350) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 34; `ORC-R2SAFTTZQK.37915f` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -27 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [1] Servant 1995; _cites F 1988_ | Table 2, p. 3, row 17; `ORC-2ELZ6NSETB.c7d732` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -27 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001; _cites Niessen 1983_ [doi](https://doi.org/10.1016/0364-5916%2883%2990030-5) | Table 2, p. 5, row 35; `ORC-P5V2HZXBN7.afbbab` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -20.44 kJ/mol-atom | 298.15 | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001 | Table 2, p. 5, row 27; `ORC-BOYXLMIMQD.83d8f1` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -20 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [1] Servant 1995; _cites Colinet 1982_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 16; `ORC-SZLDOP4D6T.34aafc` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -20 kJ/mol-atom |  | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 36; `ORC-UZV2OUGZ6N.06db3f` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -17.6167 kJ/mol-atom | 298.15 | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [1] Servant 1995 | Table 2, p. 3, row 18; `ORC-EY6DBC7MAE.85e2e0` |  |
+| FeZr2 | [FeZr2](https://data.orchid-project.org/compounds/FeZr2.html) | -17.6 kJ/mol-atom | 298.15 | model | -13.424 (mp-aaaaabsp) | -13.55 (oqmd-30271) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 26; `ORC-TOIB376JUA.834f4a` |  |
+| FeZr2 |  | -16.88 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 41; `ORC-X5ZFEGDWCW.45ea93` |  |
+| FeZr2 |  | -13.51 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 42; `ORC-FRQ624EFNI.c7f620` |  |
+| FeZr2 |  | 8.86 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 43; `ORC-HJLDCZFDTR.d80d56` |  |
+| FeZr2 |  | 26.3 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 39; `ORC-F767IG3PH4.56d9c4` |  |
+| FeZr2 |  | 28.13 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 40; `ORC-5ZTYHGHDYX.a234cf` |  |
+| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -20 kJ/mol-atom |  | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [1] Servant 1995; _cites F 1988_ | Table 2, p. 3, row 20; `ORC-6G22PBBN7N.8657b4` |  |
+| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -17 kJ/mol-atom |  | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [1] Servant 1995; _cites Colinet 1982_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 3, row 19; `ORC-VFXLATQOYE.9cfcbd` |  |
+| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -16.5 kJ/mol-atom |  | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [3] Jiang 2001; _cites Colinet 1985_ [doi](https://doi.org/10.1016/0364-5916%2885%2990032-x) | Table 2, p. 5, row 37; `ORC-X6ZLPOQC3O.1fff39` |  |
+| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -16.121 kJ/mol-atom | 298.15 | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [3] Jiang 2001 | Table 2, p. 5, row 31; `ORC-UWT3TX7S54.6bc0b5` |  |
+| FeZr3 |  | -14.23 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-2Y5XHZT4HH.123ee7` |  |
+| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -13.1575 kJ/mol-atom | 298.15 | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [1] Servant 1995 | Table 2, p. 3, row 21; `ORC-CWI5SHCAHH.f5f8ca` |  |
+| FeZr3 | [FeZr3](https://data.orchid-project.org/compounds/FeZr3.html) | -13.157 kJ/mol-atom | 298.15 | model | -10.562 (mp-aaaabuef) | -11.724 (oqmd-18349) | [3] Jiang 2001; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 2, p. 5, row 30; `ORC-CIKN6GBTXS.a49979` |  |
+| FeZr3 |  | -11.77 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-QF7MY66R7N.4e2099` |  |
+| FeZr3 |  | 1.26 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-JM3RKMKYMO.a91374` |  |
+| FeZr3 |  | 8.14 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-2IQNXWDS74.cddd5c` |  |
+| FeZr3 |  | 11.61 kJ/mol (basis unstated) | 0 | DFT |  |  | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-NBPYPJKFJE.9acd6c` |  |
+| FeZr3 |  | 13158 not printed | 298.15 | model |  |  | [5] Yang 2013; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 3, p. 4, row 8; `ORC-4MUCIW75MD.fef1a8` |  |
+| FeZr3 |  | 13158 not printed | 298.15 | model |  |  | [5] Yang 2013; _cites Servant 1995_ [doi](https://doi.org/10.1016/0925-8388%2894%2906036-3) | Table 3, p. 4, row 24; `ORC-SUYJ6IDQMR.9d72aa` |  |
 
 ## Other properties
 
@@ -559,36 +559,36 @@ Table: Crystal structure, Fe–Zr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 11.49 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 49; `ORC-BJII27WUS6` |  |
-| Lattice a; _printed: a_ | 11.66 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 50; `ORC-P47ZP674WT` |  |
-| Lattice a; _printed: a_ | 11.17 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 51; `ORC-WAOGUMXLAV` |  |
-| Lattice a; _printed: a_ | 14.07 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 52; `ORC-XKM7JNYGNN` |  |
-| Lattice a; _printed: a_ | 13.93 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 53; `ORC-XSSV4AB6IU` |  |
-| Lattice a; _printed: a_ | 6.26 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 41; `ORC-7V3Z4ACZEG.4d71c5` |  |
-| Lattice a; _printed: a_ | 6.82 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 40; `ORC-DTELQYLG5Q.fb6b10` |  |
-| Lattice a; _printed: a_ | 5.46 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 39; `ORC-JLRJIBEW5C.faa85d` |  |
-| Lattice a; _printed: a_ | 4.66 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 43; `ORC-KD46GHNU7E.6bb6bb` |  |
-| Lattice a; _printed: a_ | 6.28 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 42; `ORC-ZQ67BOEUUH.6924ca` |  |
-| Lattice a; _printed: a_ | 2.45 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-3PLQGXVKLM.b37be4` |  |
-| Lattice a; _printed: a_ | 3.29 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-K5IBUTCI2N.f71177` |  |
-| Lattice a; _printed: a_ | 2.96 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-PXZUEVUS3B.8a1492` |  |
-| Lattice a; _printed: a_ | 3.31 Å | 0 | FeZr3; _alloy: Zr 0.75_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-R5PB3AABNS.74720d` |  |
-| Lattice a; _printed: a_ | 3.15 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-YQYMIM7TMH.12aa20` |  |
-| Lattice b; _printed: b_ | 8.88 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-3PLQGXVKLM.0c1e23` |  |
-| Lattice b; _printed: b_ | 10.87 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-K5IBUTCI2N.ae4edb` |  |
-| Lattice b; _printed: b_ | 12.65 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-PXZUEVUS3B.284589` |  |
-| Lattice b; _printed: b_ | 10.9 Å | 0 | FeZr3; _alloy: Zr 0.75_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-R5PB3AABNS.338d24` |  |
-| Lattice b; _printed: b_ | 11.92 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-YQYMIM7TMH.c93178` |  |
-| Lattice c; _printed: c_ | 5.74 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 41; `ORC-7V3Z4ACZEG.ef8d4d` |  |
-| Lattice c; _printed: c_ | 6.17 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 40; `ORC-DTELQYLG5Q.caf7d3` |  |
-| Lattice c; _printed: c_ | 4.49 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 39; `ORC-JLRJIBEW5C.304126` |  |
-| Lattice c; _printed: c_ | 8.56 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 43; `ORC-KD46GHNU7E.c465d6` |  |
-| Lattice c; _printed: c_ | 5.74 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 42; `ORC-ZQ67BOEUUH.58bb32` |  |
-| Lattice c; _printed: c_ | 7.56 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-3PLQGXVKLM.816c29` |  |
-| Lattice c; _printed: c_ | 8.93 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-K5IBUTCI2N.3c75dd` |  |
-| Lattice c; _printed: c_ | 5.99 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-PXZUEVUS3B.e9a647` |  |
-| Lattice c; _printed: c_ | 8.94 Å | 0 | FeZr3; _alloy: Zr 0.75_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-R5PB3AABNS.3c05d6` |  |
-| Lattice c; _printed: c_ | 9.91 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-YQYMIM7TMH.d75681` |  |
+| Lattice a; _printed: a_ | 11.49 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 49; `ORC-BJII27WUS6.29647b` |  |
+| Lattice a; _printed: a_ | 11.66 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 50; `ORC-P47ZP674WT.84187e` |  |
+| Lattice a; _printed: a_ | 11.17 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 51; `ORC-WAOGUMXLAV.33b85a` |  |
+| Lattice a; _printed: a_ | 14.07 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 52; `ORC-XKM7JNYGNN.c78783` |  |
+| Lattice a; _printed: a_ | 13.93 Å | 0 | Fe23Zr6; _alloy: Zr 0.206897_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 53; `ORC-XSSV4AB6IU.6b1216` |  |
+| Lattice a; _printed: a_ | 6.26 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 41; `ORC-7V3Z4ACZEG.a5ab60` |  |
+| Lattice a; _printed: a_ | 6.82 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 40; `ORC-DTELQYLG5Q.85811f` |  |
+| Lattice a; _printed: a_ | 5.46 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 39; `ORC-JLRJIBEW5C.07a20d` |  |
+| Lattice a; _printed: a_ | 4.66 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 43; `ORC-KD46GHNU7E.1d9acc` |  |
+| Lattice a; _printed: a_ | 6.28 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 42; `ORC-ZQ67BOEUUH.fe982e` |  |
+| Lattice a; _printed: a_ | 2.45 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-3PLQGXVKLM.8e4410` |  |
+| Lattice a; _printed: a_ | 3.29 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-K5IBUTCI2N.3b85ca` |  |
+| Lattice a; _printed: a_ | 2.96 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-PXZUEVUS3B.08cb35` |  |
+| Lattice a; _printed: a_ | 3.31 Å | 0 | FeZr3; _alloy: Zr 0.75_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-R5PB3AABNS.0b6e43` |  |
+| Lattice a; _printed: a_ | 3.15 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-YQYMIM7TMH.4251af` |  |
+| Lattice b; _printed: b_ | 8.88 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-3PLQGXVKLM.dec428` |  |
+| Lattice b; _printed: b_ | 10.87 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-K5IBUTCI2N.edf31a` |  |
+| Lattice b; _printed: b_ | 12.65 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-PXZUEVUS3B.e5b9b5` |  |
+| Lattice b; _printed: b_ | 10.9 Å | 0 | FeZr3; _alloy: Zr 0.75_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-R5PB3AABNS.49d1e3` |  |
+| Lattice b; _printed: b_ | 11.92 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-YQYMIM7TMH.179f49` |  |
+| Lattice c; _printed: c_ | 5.74 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 41; `ORC-7V3Z4ACZEG.cba7ef` |  |
+| Lattice c; _printed: c_ | 6.17 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 40; `ORC-DTELQYLG5Q.f5451c` |  |
+| Lattice c; _printed: c_ | 4.49 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 39; `ORC-JLRJIBEW5C.9d5f1b` |  |
+| Lattice c; _printed: c_ | 8.56 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 43; `ORC-KD46GHNU7E.95c211` |  |
+| Lattice c; _printed: c_ | 5.74 Å | 0 | FeZr2; _alloy: Zr 0.666667_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 42; `ORC-ZQ67BOEUUH.408f41` |  |
+| Lattice c; _printed: c_ | 7.56 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 44; `ORC-3PLQGXVKLM.88cd7c` |  |
+| Lattice c; _printed: c_ | 8.93 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 46; `ORC-K5IBUTCI2N.d8a7ed` |  |
+| Lattice c; _printed: c_ | 5.99 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 48; `ORC-PXZUEVUS3B.bbce50` |  |
+| Lattice c; _printed: c_ | 8.94 Å | 0 | FeZr3; _alloy: Zr 0.75_ | model | [6] Lu 2017; _cites Kawsar 2016_ | Table 2, p. 3, row 47; `ORC-R5PB3AABNS.4c6a5c` |  |
+| Lattice c; _printed: c_ | 9.91 Å | 0 | FeZr3; _alloy: Zr 0.75_ | DFT | [6] Lu 2017 | Table 2, p. 3, row 45; `ORC-YQYMIM7TMH.3b2a81` |  |
 
 ### Other property (1)
 
@@ -612,10 +612,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -625,42 +625,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,10 +1,10 @@
 # Gd–Mg–Zn system
 
-> Gd–Mg–Zn system: 164 accepted literature values (phase transition 88, invariant reaction 32, phase equilibrium 28, crystal structure 16) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Gd–Mg–Zn system: 178 accepted literature values (phase transition 102, invariant reaction 32, phase equilibrium 28, crystal structure 16) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/GD-MG-ZN.html · Markdown: https://data.orchid-project.org/systems/GD-MG-ZN.md
 
-164 accepted literature values from 1 paper(s) (experimental 64, model 100); 0 calculated phase diagram(s). 62 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+178 accepted literature values from 1 paper(s) (experimental 78, model 100); 0 calculated phase diagram(s). 48 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/GD-MG-ZN.json) · [CSV](https://data.orchid-project.org/systems/GD-MG-ZN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#GD-MG-ZN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/GD-MG-ZN.html) · [Markdown](https://data.orchid-project.org/systems/GD-MG-ZN.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 64 |
+| experimental | 78 |
 | model | 100 |
 
 Table: Accepted values by property group
@@ -20,7 +20,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 32 |
-| phase transition | 88 |
+| phase transition | 102 |
 | phase equilibrium | 28 |
 | crystal structure | 16 |
 
@@ -65,13 +65,18 @@ Table: Invariant reactions reported in the literature for the Gd–Mg–Zn syste
 
 ## Other properties
 
-### Phase transition (88)
+### Phase transition (102)
 
 Table: Phase transition, Gd–Mg–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Phase transition | 604.15 K | 604.15 | /(Mg) + 14H + GdMg5; _alloy: Gd 0.027, Mg 0.96, Zn 0.013_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 9; `ORC-5NUSMA6IOY` |  |
+| Phase transition | 609.15 K | 609.15 | invariant_class_II_U: U18: L + (Mg) -> H1 + Mg5Zn2; _alloy: Gd 0.01, Mg 0.8, Zn 0.19_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 32; `ORC-4ORXG62G65.df3018` |  |
+| Phase transition | 609.15 K | 609.15 | invariant_class_II_U: U18: L + (Mg) -> H1 + Mg5Zn2; _alloy: Gd 0.025, Mg 0.8, Zn 0.175_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 47; `ORC-NZLVAADOUL.e4e779` |  |
+| Phase transition | 613.15 K | 613.15 | invariant_class_II_U: U18: L + (Mg) -> H1 + Mg5Zn2; _alloy: Gd 0.025, Mg 0.8, Zn 0.175_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 49; `ORC-H3WAMVORUM.10a282` |  |
+| Phase transition | 616.15 K | 616.15 | invariant_class_II_U: U18: L + (Mg) -> H1 + Mg5Zn2; _alloy: Gd 0.025, Mg 0.8, Zn 0.175_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 46; `ORC-GMOLKXIDCA.37ee96` |  |
+| Phase transition | 617.15 K | 617.15 | invariant_class_II_U: U18: L + (Mg) -> H1 + Mg5Zn2; _alloy: Gd 0.01, Mg 0.8, Zn 0.19_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 31; `ORC-ZR47AIGN2E.f02e87` |  |
 | Phase transition | 617.15 K | 617.15 | other: /L + H1 + (Mg); _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 11; `ORC-SGRMTHGKHU` |  |
 | Phase transition | 620.15 K | 620.15 | other: /L + H1 + (Mg); _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 12; `ORC-EEFQSCZ53B` |  |
 | Phase transition | 629.15 K | 629.15 | /GdMg5 + 14H + GdMg3; _alloy: Gd 0.15, Mg 0.8, Zn 0.05_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 107; `ORC-TOQPCBMETN` |  |
@@ -80,6 +85,8 @@ Table: Phase transition, Gd–Mg–Zn system
 | Phase transition | 657.15 K | 657.15 | other: /L + H1; _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 9; `ORC-HMTDZ4IDF6` |  |
 | Phase transition | 671.15 K | 671.15 | other: /L + F + H1; _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 6; `ORC-U4WCNFUATW` |  |
 | Phase transition | 674.15 K | 674.15 | other: /L + F + H1; _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 5; `ORC-2FWLVCUYYR` |  |
+| Phase transition | 704.15 K | 704.15 | invariant_class_II_U: U14: L + F -> (Mg) + H1; _alloy: Gd 0.025, Mg 0.8, Zn 0.175_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 44; `ORC-JDSEGW6QS5.9f5534` |  |
+| Phase transition | 705.15 K | 705.15 | invariant_class_II_U: U14: L + F -> (Mg) + H1; _alloy: Gd 0.025, Mg 0.8, Zn 0.175_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 43; `ORC-JZX5VCJUGI.d3ab79` |  |
 | Phase transition | 729.15 K | 729.15 | /GdMg5 + 14H; _alloy: Gd 0.15, Mg 0.8, Zn 0.05_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 106; `ORC-2CJWHKACSU` |  |
 | Phase transition | 736.15 K | 736.15 | other: /14H + GdMg3 + W; _alloy: Gd 0.2, Mg 0.6, Zn 0.2_ | model | [1] Gröbner 2015 | Table 7, p. 14, row 29; `ORC-KMZOW2CKCS` |  |
 | Phase transition | 745.15 K | 745.15 | /L + F + (Mg); _alloy: Gd 0.01, Mg 0.8, Zn 0.19_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 26; `ORC-FNUMGJJNJX` |  |
@@ -88,13 +95,20 @@ Table: Phase transition, Gd–Mg–Zn system
 | Phase transition | 759.15 K | 759.15 | /GdMg5 + (Mg) + 14H; _alloy: Gd 0.15, Mg 0.8, Zn 0.05_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 105; `ORC-WOQTFIS4BC` |  |
 | Phase transition | 764.15 K | 764.15 | /L + F + (Mg); _alloy: Gd 0.01, Mg 0.8, Zn 0.19_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 27; `ORC-27D7L6MCL7` |  |
 | Phase transition | 774.15 K | 774.15 | other: /L + F; _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 3; `ORC-D72P6OLD3A` |  |
+| Phase transition | 776.15 K | 776.15 | invariant_class_II_U: U11: L + W -> F + (Mg); _alloy: Gd 0.04, Mg 0.8, Zn 0.16_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 55; `ORC-XMIW2LDKGJ.e5e012` |  |
+| Phase transition | 777.15 K | 777.15 | invariant_class_II_U: U11: L + W -> F + (Mg); _alloy: Gd 0.04, Mg 0.8, Zn 0.16_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 54; `ORC-FKBJS3TZKD.5f6739` |  |
 | Phase transition | 783.15 K | 783.15 | /L + W + (Mg); _alloy: Gd 0.025, Mg 0.8, Zn 0.175_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 37; `ORC-AAMEIOOV5N` |  |
 | Phase transition | 783.15 K | 783.15 | /L + W + (Mg); _alloy: Gd 0.04, Mg 0.8, Zn 0.16_ | model | [1] Gröbner 2015 | Table 7, p. 13, row 53; `ORC-URIJ26H7UX` |  |
+| Phase transition | 786.15 K | 786.15 | invariant_class_II_U: U11: L + W -> F + (Mg); _alloy: Gd 0.06, Mg 0.8, Zn 0.14_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 70; `ORC-35RRNJXR3D.df5fe5` |  |
 | Phase transition | 789.15 K | 789.15 | /(Mg) + 14H; _alloy: Gd 0.027, Mg 0.96, Zn 0.013_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 6; `ORC-V6F53PYHYY` |  |
 | Phase transition | 790.15 K | 790.15 | other: /L + F + H1; _alloy: Gd 0.03, Mg 0.6, Zn 0.37_ | model | [1] Gröbner 2015 | Table 7, p. 14, row 7; `ORC-X4BSAACDRZ` |  |
 | Phase transition | 791.15 K | 791.15 | /(Mg) + 14H; _alloy: Gd 0.027, Mg 0.96, Zn 0.013_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 7; `ORC-3DCB64YEXE` |  |
 | Phase transition | 792.15 K | 792.15 | other: /14H + GdMg3; _alloy: Gd 0.2, Mg 0.6, Zn 0.2_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 26; `ORC-4AIBL2AFYE` |  |
 | Phase transition | 792.15 K | 792.15 | other: /14H + GdMg3; _alloy: Gd 0.2, Mg 0.6, Zn 0.2_ | experimental | [1] Gröbner 2015 | Table 7, p. 14, row 27; `ORC-6BAWWYV63S` |  |
+| Phase transition | 793.15 K | 793.15 | invariant_class_II_U: U8: (Mg) + GdMg5 -> 14H + W; _alloy: Gd 0.09, Mg 0.8, Zn 0.11_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 92; `ORC-G4KH3PDRDQ.1d3407` |  |
+| Phase transition | 794.15 K | 794.15 | invariant_class_II_U: U8: (Mg) + GdMg5 -> 14H + W; _alloy: Gd 0.071, Mg 0.858, Zn 0.071_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 22; `ORC-SO6XFUTDYT.1ec1e8` |  |
+| Phase transition | 794.15 K | 794.15 | invariant_class_II_U: U8: (Mg) + GdMg5 -> 14H + W; _alloy: Gd 0.09, Mg 0.8, Zn 0.11_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 93; `ORC-U6LTVTOVOH.88ba4e` |  |
+| Phase transition | 795.15 K | 795.15 | invariant_class_II_U: U8: (Mg) + GdMg5 -> 14H + W; _alloy: Gd 0.071, Mg 0.858, Zn 0.071_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 21; `ORC-SGINOG7Q4B.f6c123` |  |
 | Phase transition | 798.15 K | 798.15 | /(Mg) + GdMg5 + 14H; _alloy: Gd 0.071, Mg 0.858, Zn 0.071_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 19; `ORC-RBN3XXTWU7` |  |
 | Phase transition | 798.15 K | 798.15 | other: /14H + GdMg3; _alloy: Gd 0.2, Mg 0.6, Zn 0.2_ | model | [1] Gröbner 2015 | Table 7, p. 14, row 28; `ORC-BVRD6ZRNSI` |  |
 | Phase transition | 799.15 K | 799.15 | /L + GdMg5 + (Mg); _alloy: Gd 0.15, Mg 0.8, Zn 0.05_ | experimental | [1] Gröbner 2015 | Table 7, p. 13, row 102; `ORC-7P7U6MCORZ` |  |
@@ -226,8 +240,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -237,22 +251,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

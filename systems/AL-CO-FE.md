@@ -31,23 +31,23 @@ Table: Enthalpies of formation, Al–Co–Fe system (17)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| B2 |  | -48.26 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 5, p. 5, row 3; `ORC-QNUMKGZ7LV` |  |
-| B2 |  | -46.43 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 5, p. 5, row 2; `ORC-E7IBSAUYM2` |  |
-| B2 |  | -45.27 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 5, p. 5, row 1; `ORC-EVPW4FA53A` |  |
-| B2 |  | -36.39 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites Breuer 2001_ [doi](https://doi.org/10.1007/s11663-001-0077-8) | Table 3, p. 3, row 12; `ORC-5WU45JPQVL` |  |
-| B2 |  | -35.42 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 5, p. 5, row 5; `ORC-T5NIRDKAQ3` |  |
-| B2 |  | -34.94 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 10; `ORC-KBJOMGSNDF` |  |
-| B2 |  | -34.26 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 5, p. 5, row 4; `ORC-5R3OQNIOKY` |  |
-| B2 |  | -33.3 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 5, p. 5, row 6; `ORC-3MYUYBWOGX` |  |
-| B2 |  | -32.04 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 3, p. 3, row 9; `ORC-SINY4PBMNX` |  |
-| B2 |  | -31.85 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 11; `ORC-2UMRNSAYZA` |  |
-| B2 |  | -31.85 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 8; `ORC-D2EAHORLG3` |  |
-| B2 |  | -6.27 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 4, p. 4, row 2; `ORC-AJYPCURNRY` |  |
-| B2 |  | -5.79 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 4, p. 4, row 1; `ORC-B4XWAFKFZL` |  |
-| B2 |  | -5.79 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites AFLOW_ | Table 4, p. 4, row 4; `ORC-Z3SKRNAAGP` |  |
-| B2 |  | -2.61 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 4, p. 4, row 3; `ORC-A2ZOHYWEMM` |  |
-| m-(Co,Fe)4Al13 |  | -16.22 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 2; `ORC-U6R2MU4PLH` |  |
-| m-(Co,Fe)4Al13 |  | -14.77 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 1; `ORC-BZXFTEF2RW` |  |
+| B2 |  | -48.26 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 5, p. 5, row 3; `ORC-QNUMKGZ7LV.14065b` |  |
+| B2 |  | -46.43 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 5, p. 5, row 2; `ORC-E7IBSAUYM2.4e7f49` |  |
+| B2 |  | -45.27 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 5, p. 5, row 1; `ORC-EVPW4FA53A.711e15` |  |
+| B2 |  | -36.39 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites Breuer 2001_ [doi](https://doi.org/10.1007/s11663-001-0077-8) | Table 3, p. 3, row 12; `ORC-5WU45JPQVL.7baea1` |  |
+| B2 |  | -35.42 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 5, p. 5, row 5; `ORC-T5NIRDKAQ3.ded3ba` |  |
+| B2 |  | -34.94 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 10; `ORC-KBJOMGSNDF.0155b5` |  |
+| B2 |  | -34.26 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 5, p. 5, row 4; `ORC-5R3OQNIOKY.c7c39d` |  |
+| B2 |  | -33.3 kJ/mol (basis unstated) |  | model |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 5, p. 5, row 6; `ORC-3MYUYBWOGX.42be4d` |  |
+| B2 |  | -32.04 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 3, p. 3, row 9; `ORC-SINY4PBMNX.058927` |  |
+| B2 |  | -31.85 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites AFLOW_ | Table 3, p. 3, row 11; `ORC-2UMRNSAYZA.1a0c2e` |  |
+| B2 |  | -31.85 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 8; `ORC-D2EAHORLG3.7ec2c8` |  |
+| B2 |  | -6.27 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites OQMD_ | Table 4, p. 4, row 2; `ORC-AJYPCURNRY.a5b411` |  |
+| B2 |  | -5.79 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 4, p. 4, row 1; `ORC-B4XWAFKFZL.62c376` |  |
+| B2 |  | -5.79 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites AFLOW_ | Table 4, p. 4, row 4; `ORC-Z3SKRNAAGP.191d64` |  |
+| B2 |  | -2.61 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 4, p. 4, row 3; `ORC-A2ZOHYWEMM.a005d4` |  |
+| m-(Co,Fe)4Al13 |  | -16.22 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites NIST_ | Table 3, p. 3, row 2; `ORC-U6R2MU4PLH.4c706b` |  |
+| m-(Co,Fe)4Al13 |  | -14.77 kJ/mol (basis unstated) |  | DFT |  |  | [1] Ostrowska 2019; _cites materialsproject_ | Table 3, p. 3, row 1; `ORC-BZXFTEF2RW.f36763` |  |
 
 ## Other properties
 
@@ -97,8 +97,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -108,22 +108,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

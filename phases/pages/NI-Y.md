@@ -40,35 +40,35 @@ _tdb: _tdb:NiY-05Du.tdb:BCC_A2, tdb:NiY-15Hua.tdb:BCC_A2, tdb:NiY-21Wan.tdb:BCC_
 
 ### TDB models of BCC_A2 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): BCC_A2, type code %B, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): BCC_A2, type code %B, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
 39: CONST BCC_A2 : NI Y% : VA : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): BCC_A2, type code %B, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): BCC_A2, type code %B, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
 37: CONST BCC_A2 : NI Y% : VA : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): BCC_A2, type code %B, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): BCC_A2, type code %B, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 37: PHASE BCC_A2 %B 2 1 3 !
 38: CONST BCC_A2 : NI Y% : VA : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): BCC_A2, type code %B, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): BCC_A2, type code %B, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 41: PHASE BCC_A2 %B 2 1 3 !
 42: CONST BCC_A2 : NI Y% : VA : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): BCC_A2, type code %B, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): BCC_A2, type code %B, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 42: PHASE BCC_A2 %B 2 1 3 !
@@ -98,35 +98,35 @@ _tdb: _tdb:NiY-05Du.tdb:FCC_A1, tdb:NiY-15Hua.tdb:FCC_A1, tdb:NiY-21Wan.tdb:FCC_
 
 ### TDB models of FCC_A1 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): FCC_A1, type code %A, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): FCC_A1, type code %A, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
 34: CONST FCC_A1 : NI% Y : VA : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): FCC_A1, type code %A, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): FCC_A1, type code %A, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
 32: CONST FCC_A1 : NI% Y : VA : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): FCC_A1, type code %A, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): FCC_A1, type code %A, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 32: PHASE FCC_A1 %A 2 1 1 !
 33: CONST FCC_A1 : NI% Y : VA : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): FCC_A1, type code %A, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): FCC_A1, type code %A, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 36: PHASE FCC_A1 %A 2 1 1 !
 37: CONST FCC_A1 : NI% Y : VA : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): FCC_A1, type code %A, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): FCC_A1, type code %A, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 37: PHASE FCC_A1 %A 2 1 1 !
@@ -156,35 +156,35 @@ _tdb: _tdb:NiY-05Du.tdb:HCP_A3, tdb:NiY-15Hua.tdb:HCP_A3, tdb:NiY-21Wan.tdb:HCP_
 
 ### TDB models of HCP_A3 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): HCP_A3, type code %A, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): HCP_A3, type code %A, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
 44: CONST HCP_A3 : NI Y% : VA : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): HCP_A3, type code %A, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): HCP_A3, type code %A, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
 42: CONST HCP_A3 : NI Y% : VA : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): HCP_A3, type code %A, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): HCP_A3, type code %A, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 42: PHASE HCP_A3 %A 2 1 0.5 !
 43: CONST HCP_A3 : NI Y% : VA : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): HCP_A3, type code %A, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): HCP_A3, type code %A, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 46: PHASE HCP_A3 %A 2 1 0.5 !
 47: CONST HCP_A3 : NI Y% : VA : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): HCP_A3, type code %A, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): HCP_A3, type code %A, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 47: PHASE HCP_A3 %A 2 1 0.5 !
@@ -214,35 +214,35 @@ _tdb: _tdb:NiY-05Du.tdb:LIQUID, tdb:NiY-15Hua.tdb:LIQUID, tdb:NiY-21Wan.tdb:LIQU
 
 ### TDB models of LIQUID (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): LIQUID, type code %, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): LIQUID, type code %, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
 29: CONST LIQUID:L : NI Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): LIQUID, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): LIQUID, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
 27: CONST LIQUID:L : NI Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): LIQUID, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): LIQUID, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 27: PHASE LIQUID:L % 1 1 !
 28: CONST LIQUID:L : NI Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): LIQUID, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): LIQUID, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 31: PHASE LIQUID:L % 1 1 !
 32: CONST LIQUID:L : NI Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): LIQUID, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): LIQUID, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 32: PHASE LIQUID:L % 1 1 !
@@ -280,35 +280,35 @@ _tdb: _tdb:NiY-05Du.tdb:NI17Y2, tdb:NiY-15Hua.tdb:NI17Y2, tdb:NiY-21Wan.tdb:NI17
 
 ### TDB models of NI17Y2 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NI17Y2, type code %A, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NI17Y2, type code %A, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 49: PHASE NI17Y2 %A 3 1 2 15 !
 50: CONST NI17Y2 : NI2 Y : Y : NI : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI17Y2, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI17Y2, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 46: PHASE NI17Y2 % 2 17 2 !
 47: CONST NI17Y2 : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI17Y2, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI17Y2, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 47: PHASE NI17Y2 % 3 1 2 15 !
 48: CONST NI17Y2 : NI2 Y : Y : NI : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI17Y2, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI17Y2, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 51: PHASE NI17Y2 % 2 17 2 !
 52: CONST NI17Y2 : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI17Y2, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI17Y2, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 52: PHASE NI17Y2 % 2 17 2 !
@@ -341,35 +341,35 @@ _tdb: _tdb:NiY-05Du.tdb:NI2Y, tdb:NiY-15Hua.tdb:NI2Y, tdb:NiY-21Wan.tdb:NI2Y, td
 
 ### TDB models of NI2Y (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NI2Y, type code %, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NI2Y, type code %, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 69: PHASE NI2Y % 2 2 1 !
 70: CONST NI2Y : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI2Y, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI2Y, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 71: PHASE NI2Y % 2 2 1 !
 72: CONST NI2Y : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI2Y, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI2Y, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 72: PHASE NI2Y % 2 2 1 !
 73: CONST NI2Y : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI2Y, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI2Y, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 76: PHASE NI2Y % 2 2 1 !
 77: CONST NI2Y : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI2Y, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI2Y, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 77: PHASE NI2Y % 2 2 1 !
@@ -402,35 +402,35 @@ _tdb: _tdb:NiY-05Du.tdb:NI2Y3, tdb:NiY-15Hua.tdb:NI2Y3, tdb:NiY-21Wan.tdb:NI2Y3,
 
 ### TDB models of NI2Y3 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NI2Y3, type code %, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NI2Y3, type code %, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 79: PHASE NI2Y3 % 2 2 3 !
 80: CONST NI2Y3 : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI2Y3, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI2Y3, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 81: PHASE NI2Y3 % 2 2 3 !
 82: CONST NI2Y3 : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI2Y3, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI2Y3, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 82: PHASE NI2Y3 % 2 2 3 !
 83: CONST NI2Y3 : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI2Y3, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI2Y3, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 86: PHASE NI2Y3 % 2 2 3 !
 87: CONST NI2Y3 : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI2Y3, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI2Y3, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 87: PHASE NI2Y3 % 2 2 3 !
@@ -463,35 +463,35 @@ _tdb: _tdb:NiY-05Du.tdb:NI3Y, tdb:NiY-15Hua.tdb:NI3Y, tdb:NiY-21Wan.tdb:NI3Y, td
 
 ### TDB models of NI3Y (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NI3Y, type code %A, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NI3Y, type code %A, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 64: PHASE NI3Y %A 2 3 1 !
 65: CONST NI3Y : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI3Y, type code %A, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI3Y, type code %A, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 66: PHASE NI3Y %A 2 3 1 !
 67: CONST NI3Y : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI3Y, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI3Y, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 67: PHASE NI3Y % 2 3 1 !
 68: CONST NI3Y : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI3Y, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI3Y, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 71: PHASE NI3Y % 2 3 1 !
 72: CONST NI3Y : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI3Y, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI3Y, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 72: PHASE NI3Y % 2 3 1 !
@@ -523,35 +523,35 @@ _tdb: _tdb:NiY-05Du.tdb:NI4Y, tdb:NiY-15Hua.tdb:NI4Y, tdb:NiY-21Wan.tdb:NI4Y, td
 
 ### TDB models of NI4Y (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NI4Y, type code %, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NI4Y, type code %, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 54: PHASE NI4Y % 2 4 1 !
 55: CONST NI4Y : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI4Y, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI4Y, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 56: PHASE NI4Y % 2 4 1 !
 57: CONST NI4Y : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI4Y, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI4Y, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 57: PHASE NI4Y % 2 4 1 !
 58: CONST NI4Y : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI4Y, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI4Y, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 61: PHASE NI4Y % 2 4 1 !
 62: CONST NI4Y : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI4Y, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI4Y, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 62: PHASE NI4Y % 2 4 1 !
@@ -581,28 +581,28 @@ _tdb: _tdb:NiY-15Hua.tdb:NI5Y_D2D, tdb:NiY-21Wan.tdb:NI5Y_D2D, tdb:NiY-96Du-LB.t
 
 ### TDB models of NI5Y_D2D (4): PHASE and CONSTITUENT statements as written
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI5Y_D2D, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI5Y_D2D, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 51: PHASE NI5Y_D2D % 2 5 1 !
 52: CONST NI5Y_D2D : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI5Y_D2D, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI5Y_D2D, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 52: PHASE NI5Y_D2D % 3 1 4 1 !
 53: CONST NI5Y_D2D : Y : NI : NI VA : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI5Y_D2D, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI5Y_D2D, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 56: PHASE NI5Y_D2D % 2 5 1 !
 57: CONST NI5Y_D2D : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI5Y_D2D, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI5Y_D2D, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 57: PHASE NI5Y_D2D % 2 5 1 !
@@ -635,35 +635,35 @@ _tdb: _tdb:NiY-05Du.tdb:NI7Y2, tdb:NiY-15Hua.tdb:NI7Y2, tdb:NiY-21Wan.tdb:NI7Y2,
 
 ### TDB models of NI7Y2 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NI7Y2, type code %A, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NI7Y2, type code %A, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 59: PHASE NI7Y2 %A 2 7 2 !
 60: CONST NI7Y2 : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NI7Y2, type code %A, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NI7Y2, type code %A, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 61: PHASE NI7Y2 %A 2 7 2 !
 62: CONST NI7Y2 : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NI7Y2, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NI7Y2, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 62: PHASE NI7Y2 % 2 7 2 !
 63: CONST NI7Y2 : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NI7Y2, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NI7Y2, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 66: PHASE NI7Y2 % 2 7 2 !
 67: CONST NI7Y2 : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NI7Y2, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NI7Y2, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 67: PHASE NI7Y2 % 2 7 2 !
@@ -697,35 +697,35 @@ _tdb: _tdb:NiY-05Du.tdb:NIY_B27, tdb:NiY-15Hua.tdb:NIY_B27, tdb:NiY-21Wan.tdb:NI
 
 ### TDB models of NIY_B27 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NIY_B27, type code %, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NIY_B27, type code %, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 74: PHASE NIY_B27 % 2 1 1 !
 75: CONST NIY_B27 : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NIY_B27, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NIY_B27, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 76: PHASE NIY_B27 % 2 1 1 !
 77: CONST NIY_B27 : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NIY_B27, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NIY_B27, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 77: PHASE NIY_B27 % 2 1 1 !
 78: CONST NIY_B27 : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NIY_B27, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NIY_B27, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 81: PHASE NIY_B27 % 2 1 1 !
 82: CONST NIY_B27 : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NIY_B27, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NIY_B27, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 82: PHASE NIY_B27 % 2 1 1 !
@@ -759,35 +759,35 @@ _tdb: _tdb:NiY-05Du.tdb:NIY3_D011, tdb:NiY-15Hua.tdb:NIY3_D011, tdb:NiY-21Wan.td
 
 ### TDB models of NIY3_D011 (5): PHASE and CONSTITUENT statements as written
 
-[NiY-05Du.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-05Du.tdb): NIY3_D011, type code %, sha256 `bbdd62ff4a5e36e0…`
+[NiY-05Du.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-05Du.tdb): NIY3_D011, type code %, sha256 `bbdd62ff4a5e36e0…`
 
 ~~~~text
 84: PHASE NIY3_D011 % 2 1 3 !
 85: CONST NIY3_D011 : NI : Y : !
 ~~~~
 
-[NiY-15Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-15Hua.tdb): NIY3_D011, type code %, sha256 `dc9a8bc028e96db6…`
+[NiY-15Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-15Hua.tdb): NIY3_D011, type code %, sha256 `dc9a8bc028e96db6…`
 
 ~~~~text
 86: PHASE NIY3_D011 % 2 1 3 !
 87: CONST NIY3_D011 : NI : Y : !
 ~~~~
 
-[NiY-21Wan.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-21Wan.tdb): NIY3_D011, type code %, sha256 `e22ecaca9278345e…`
+[NiY-21Wan.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-21Wan.tdb): NIY3_D011, type code %, sha256 `e22ecaca9278345e…`
 
 ~~~~text
 87: PHASE NIY3_D011 % 2 1 3 !
 88: CONST NIY3_D011 : NI : Y : !
 ~~~~
 
-[NiY-96Du-LB.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-LB.tdb): NIY3_D011, type code %, sha256 `72e391ce92b82a89…`
+[NiY-96Du-LB.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-LB.tdb): NIY3_D011, type code %, sha256 `72e391ce92b82a89…`
 
 ~~~~text
 91: PHASE NIY3_D011 % 2 1 3 !
 92: CONST NIY3_D011 : NI : Y : !
 ~~~~
 
-[NiY-96Du-orig.tdb](https://orchid-project.org/data/databases/sgte-binary/NiY-96Du-orig.tdb): NIY3_D011, type code %, sha256 `60a9de8a7a15712d…`
+[NiY-96Du-orig.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/NiY-96Du-orig.tdb): NIY3_D011, type code %, sha256 `60a9de8a7a15712d…`
 
 ~~~~text
 92: PHASE NIY3_D011 % 2 1 3 !
@@ -805,8 +805,8 @@ _assessment that models this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -816,22 +816,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

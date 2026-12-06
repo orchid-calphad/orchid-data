@@ -113,12 +113,12 @@ Table: Enthalpies of formation, Mg–Sr system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Mg17Sr2 | [Mg17Sr2](https://data.orchid-project.org/compounds/Mg17Sr2.html) | -4.7963 kJ/mol-atom | 0 | unspecified | -2.741 (mp-aaaaabqy) | -4.846 (oqmd-90157) | [1] Zhong 2006 | Table 2, p. 4, row 2; `ORC-IUACYKCWZO.702541` |  |
-| Mg23Sr6 | [Mg23Sr6](https://data.orchid-project.org/compounds/Mg23Sr6.html) | -7.7392 kJ/mol-atom | 0 | unspecified | -6.786 (mp-aaaabtny) | -7.661 (oqmd-17656) | [1] Zhong 2006 | Table 2, p. 4, row 4; `ORC-COIHR6CHDK.0ccd76` |  |
-| Mg2Sr-C14 | [Mg2Sr](https://data.orchid-project.org/compounds/Mg2Sr.html) | -10.6189 kJ/mol-atom | 0 | unspecified | -7.73 (mp-aaaaaduy) | -10.194 (oqmd-30729) | [1] Zhong 2006 | Table 2, p. 4, row 14; `ORC-5MBMUIYGMG.35491a` |  |
-| Mg2Sr-C14 | [Mg2Sr](https://data.orchid-project.org/compounds/Mg2Sr.html) | -7.117 kJ/mol-atom | 298.15 | experimental | -7.73 (mp-aaaaaduy) | -10.194 (oqmd-30729) | [1] Zhong 2006; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 2, p. 4, row 15; `ORC-X6RKWWBHUK.a2b5b9` |  |
-| Mg38Sr9 | [Mg38Sr9](https://data.orchid-project.org/compounds/Mg38Sr9.html) | -6.2742 kJ/mol-atom | 0 | unspecified | -5.716 (mp-aaaabtnz) | -6.185 (oqmd-684928) | [1] Zhong 2006 | Table 2, p. 4, row 3; `ORC-7FWS62Q6L4.772f26` |  |
-| Sr2Mg-C14 | [MgSr2](https://data.orchid-project.org/compounds/MgSr2.html) | 36.4176 kJ/mol-atom | 0 | unspecified | 9.104 (mp-aaackgug) | 7.951 (oqmd-290200) | [1] Zhong 2006 | Table 2, p. 4, row 19; `ORC-J4C54RBMBL.c06885` |  |
+| Mg17Sr2 | [Mg17Sr2](https://data.orchid-project.org/compounds/Mg17Sr2.html) | -4.7963 kJ/mol-atom | 0 | unspecified | -2.741 (mp-aaaaabqy) | -4.846 (oqmd-90157) | [1] Zhong 2006 | Table 2, p. 4, row 2; `ORC-IUACYKCWZO.5fedfd` |  |
+| Mg23Sr6 | [Mg23Sr6](https://data.orchid-project.org/compounds/Mg23Sr6.html) | -7.7392 kJ/mol-atom | 0 | unspecified | -6.786 (mp-aaaabtny) | -7.661 (oqmd-17656) | [1] Zhong 2006 | Table 2, p. 4, row 4; `ORC-COIHR6CHDK.679d78` |  |
+| Mg2Sr-C14 | [Mg2Sr](https://data.orchid-project.org/compounds/Mg2Sr.html) | -10.6189 kJ/mol-atom | 0 | unspecified | -7.73 (mp-aaaaaduy) | -10.194 (oqmd-30729) | [1] Zhong 2006 | Table 2, p. 4, row 14; `ORC-5MBMUIYGMG.48dd8e` |  |
+| Mg2Sr-C14 | [Mg2Sr](https://data.orchid-project.org/compounds/Mg2Sr.html) | -7.117 kJ/mol-atom | 298.15 | experimental | -7.73 (mp-aaaaaduy) | -10.194 (oqmd-30729) | [1] Zhong 2006; _cites King 1964_ [doi](https://doi.org/10.1016/0001-6160%2864%2990056-2) | Table 2, p. 4, row 15; `ORC-X6RKWWBHUK.cfdee7` |  |
+| Mg38Sr9 | [Mg38Sr9](https://data.orchid-project.org/compounds/Mg38Sr9.html) | -6.2742 kJ/mol-atom | 0 | unspecified | -5.716 (mp-aaaabtnz) | -6.185 (oqmd-684928) | [1] Zhong 2006 | Table 2, p. 4, row 3; `ORC-7FWS62Q6L4.e457bf` |  |
+| Sr2Mg-C14 | [MgSr2](https://data.orchid-project.org/compounds/MgSr2.html) | 36.4176 kJ/mol-atom | 0 | unspecified | 9.104 (mp-aaackgug) | 7.951 (oqmd-290200) | [1] Zhong 2006 | Table 2, p. 4, row 19; `ORC-J4C54RBMBL.aa014c` |  |
 
 ## Other properties
 
@@ -128,15 +128,15 @@ Table: Crystal structure, Mg–Sr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a (=b)_ | 10.469 Å | 0 | Mg17Sr2; _alloy: Mg 0.894737, Sr 0.105263_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 2; `ORC-CWLUNU7G6V.6e372c` |  |
-| Lattice a; _printed: a_ | 14.869 Å | 0 | Mg23Sr6; _alloy: Mg 0.793103, Sr 0.206897_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 4; `ORC-G4TV2772HL.9a93be` |  |
-| Lattice a; _printed: a_ | 6.465 Å | 0 | Mg2Sr-C14; _alloy: Mg 0.666667, Sr 0.333333_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 14; `ORC-O5EAOHGYAG.67647a` |  |
-| Lattice a; _printed: a (=b)_ | 10.506 Å | 0 | Mg38Sr9; _alloy: Mg 0.808511, Sr 0.191489_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 3; `ORC-DTOF6T5AQO.732aa5` |  |
-| Lattice a; _printed: a (=b)_ | 7.424 Å | 0 | Sr2Mg-C14; _alloy: Mg 0.333333, Sr 0.666667_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 19; `ORC-2WOR57XGWY.359c60` |  |
-| Lattice c; _printed: c_ | 10.3 Å | 0 | Mg17Sr2; _alloy: Mg 0.894737, Sr 0.105263_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 2; `ORC-CWLUNU7G6V.390b33` |  |
-| Lattice c; _printed: c_ | 10.387 Å | 0 | Mg2Sr-C14; _alloy: Mg 0.666667, Sr 0.333333_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 14; `ORC-O5EAOHGYAG.5f1b2d` |  |
-| Lattice c; _printed: c_ | 27.882 Å | 0 | Mg38Sr9; _alloy: Mg 0.808511, Sr 0.191489_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 3; `ORC-DTOF6T5AQO.ab01ca` |  |
-| Lattice c; _printed: c_ | 11.635 Å | 0 | Sr2Mg-C14; _alloy: Mg 0.333333, Sr 0.666667_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 19; `ORC-2WOR57XGWY.416465` |  |
+| Lattice a; _printed: a (=b)_ | 10.469 Å | 0 | Mg17Sr2; _alloy: Mg 0.894737, Sr 0.105263_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 2; `ORC-CWLUNU7G6V.ca8e83` |  |
+| Lattice a; _printed: a_ | 14.869 Å | 0 | Mg23Sr6; _alloy: Mg 0.793103, Sr 0.206897_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 4; `ORC-G4TV2772HL.332db0` |  |
+| Lattice a; _printed: a_ | 6.465 Å | 0 | Mg2Sr-C14; _alloy: Mg 0.666667, Sr 0.333333_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 14; `ORC-O5EAOHGYAG.d46473` |  |
+| Lattice a; _printed: a (=b)_ | 10.506 Å | 0 | Mg38Sr9; _alloy: Mg 0.808511, Sr 0.191489_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 3; `ORC-DTOF6T5AQO.04448e` |  |
+| Lattice a; _printed: a (=b)_ | 7.424 Å | 0 | Sr2Mg-C14; _alloy: Mg 0.333333, Sr 0.666667_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 19; `ORC-2WOR57XGWY.c49573` |  |
+| Lattice c; _printed: c_ | 10.3 Å | 0 | Mg17Sr2; _alloy: Mg 0.894737, Sr 0.105263_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 2; `ORC-CWLUNU7G6V.dee3f3` |  |
+| Lattice c; _printed: c_ | 10.387 Å | 0 | Mg2Sr-C14; _alloy: Mg 0.666667, Sr 0.333333_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 14; `ORC-O5EAOHGYAG.394baf` |  |
+| Lattice c; _printed: c_ | 27.882 Å | 0 | Mg38Sr9; _alloy: Mg 0.808511, Sr 0.191489_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 3; `ORC-DTOF6T5AQO.a108f4` |  |
+| Lattice c; _printed: c_ | 11.635 Å | 0 | Sr2Mg-C14; _alloy: Mg 0.333333, Sr 0.666667_ | unspecified | [1] Zhong 2006 | Table 2, p. 4, row 19; `ORC-2WOR57XGWY.0b12f8` |  |
 
 ## Sources
 
@@ -146,10 +146,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -159,42 +159,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -173,51 +173,51 @@ Table: Enthalpies of formation, Nb–Ni system (45)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| D0_22 |  | -62.279 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 18; `ORC-SY7Q6SEEPP.926343` |  |
-| D0_22 |  | -62 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 18; `ORC-SY7Q6SEEPP.a8df24` |  |
-| D0_22 |  | -55.726 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 18; `ORC-SY7Q6SEEPP.0e1748` |  |
-| D0_22 |  | 5.84 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 21; `ORC-MGBULPOR2J.a2cbec` |  |
-| D0_22 |  | 8.025 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 21; `ORC-MGBULPOR2J.a025c3` |  |
-| D0_22 |  | 102 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 21; `ORC-MGBULPOR2J.0f2aef` |  |
-| D0_a |  | -141.202 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 9; `ORC-GJ7D7EX7R4.ebfb18` |  |
-| D0_a |  | -127.831 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 9; `ORC-GJ7D7EX7R4.c60d12` |  |
-| D0_a |  | -121.261 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 9; `ORC-GJ7D7EX7R4.30d461` |  |
-| D0_a |  | 5.627 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 12; `ORC-AG5VOVX6O7.9e3b9a` |  |
-| D0_a |  | 7.811 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 12; `ORC-AG5VOVX6O7.48a279` |  |
-| D0_a |  | 181.202 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 12; `ORC-AG5VOVX6O7.99b732` |  |
-| D8_5 |  | -312.098 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 3; `ORC-PNE2DCCEBG.c1a28e` |  |
-| D8_5 |  | -295.532 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 3; `ORC-PNE2DCCEBG.83938f` |  |
-| D8_5 |  | -280.241 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 3; `ORC-PNE2DCCEBG.18296f` |  |
-| Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -23 kJ/mol-atom | 298.15 | experimental | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [7] Santhy 2015; _cites Hultgren 1973_ | Table 6, p. 4, row 3; `ORC-GUSR4DRJTM.dce290` |  |
+| D0_22 |  | -62.279 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 18; `ORC-SY7Q6SEEPP.774dc4` |  |
+| D0_22 |  | -62 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 18; `ORC-SY7Q6SEEPP.6e8926` |  |
+| D0_22 |  | -55.726 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 18; `ORC-SY7Q6SEEPP.8ff40b` |  |
+| D0_22 |  | 5.84 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 21; `ORC-MGBULPOR2J.06b249` |  |
+| D0_22 |  | 8.025 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 21; `ORC-MGBULPOR2J.1f8b8a` |  |
+| D0_22 |  | 102 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 21; `ORC-MGBULPOR2J.013aec` |  |
+| D0_a |  | -141.202 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 9; `ORC-GJ7D7EX7R4.26d687` |  |
+| D0_a |  | -127.831 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 9; `ORC-GJ7D7EX7R4.643017` |  |
+| D0_a |  | -121.261 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 9; `ORC-GJ7D7EX7R4.84c775` |  |
+| D0_a |  | 5.627 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 12; `ORC-AG5VOVX6O7.4d5ced` |  |
+| D0_a |  | 7.811 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 12; `ORC-AG5VOVX6O7.7971b8` |  |
+| D0_a |  | 181.202 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 12; `ORC-AG5VOVX6O7.2ce633` |  |
+| D8_5 |  | -312.098 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 3; `ORC-PNE2DCCEBG.daf497` |  |
+| D8_5 |  | -295.532 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 3; `ORC-PNE2DCCEBG.48822c` |  |
+| D8_5 |  | -280.241 kJ/mol (basis unstated) | 0 | unspecified |  |  | [6] Mathon 2009 | Table 2, p. 10, row 3; `ORC-PNE2DCCEBG.250e38` |  |
+| Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -23 kJ/mol-atom | 298.15 | experimental | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [7] Santhy 2015; _cites Hultgren 1973_ | Table 6, p. 4, row 3; `ORC-GUSR4DRJTM.a6aaf3` |  |
 | Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -23 kJ/mol-atom ± 3 | 600.15 | experimental | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [7] Santhy 2015; _cites Kubaschewski 2015_ | Table 6, p. 4, row 2; `ORC-V6DVVRGG5E.11e0a4` |  |
-| Nb7Ni6 |  | -22.5 kJ/mol-atom | 0 | DFT |  |  | [7] Santhy 2015 | Table 6, p. 4, row 5; `ORC-LFR5XFEABG.91d157` |  |
+| Nb7Ni6 |  | -22.5 kJ/mol-atom | 0 | DFT |  |  | [7] Santhy 2015 | Table 6, p. 4, row 5; `ORC-LFR5XFEABG.6b6e58` |  |
 | Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -22.47 kJ/mol-atom ± 2.2 | 298.15 | experimental | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [7] Santhy 2015; _cites Argent 1959_ | Table 6, p. 4, row 1; `ORC-KNMXYXBOEW.6c652d` |  |
-| Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -20.76 kJ/mol-atom | 298.15 | model | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [7] Santhy 2015; _cites Niessen 1988_ [doi](https://doi.org/10.1016/0921-4526%2888%2990002-6) | Table 6, p. 4, row 4; `ORC-KD3FJ3WKW4.84d5f6` |  |
-| NbNi3 |  | -33.41 kJ/mol-atom |  | DFT |  |  | [7] Santhy 2015; _cites Ravindran 1996_ [doi](https://doi.org/10.1103/physrevb.53.1129) | Table 6, p. 4, row 10; `ORC-CROOJNHYVK.52c640` |  |
-| NbNi3 |  | -33.409 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [5] Joubert 2004; _cites Ravindran 1996_ [doi](https://doi.org/10.1103/physrevb.53.1129) | Table 4, p. 5, row 5; `ORC-PHZMG7MKWH` |  |
-| NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -32 kJ/mol-atom | 298.15 | model | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [7] Santhy 2015; _cites Niessen 1988_ [doi](https://doi.org/10.1016/0921-4526%2888%2990002-6) | Table 6, p. 4, row 9; `ORC-24DNL2BNUS.80c931` |  |
+| Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -20.76 kJ/mol-atom | 298.15 | model | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [7] Santhy 2015; _cites Niessen 1988_ [doi](https://doi.org/10.1016/0921-4526%2888%2990002-6) | Table 6, p. 4, row 4; `ORC-KD3FJ3WKW4.02f545` |  |
+| NbNi3 |  | -33.41 kJ/mol-atom |  | DFT |  |  | [7] Santhy 2015; _cites Ravindran 1996_ [doi](https://doi.org/10.1103/physrevb.53.1129) | Table 6, p. 4, row 10; `ORC-CROOJNHYVK.e88a5e` |  |
+| NbNi3 |  | -33.409 kJ/mol (basis unstated) | 298.15 | DFT |  |  | [5] Joubert 2004; _cites Ravindran 1996_ [doi](https://doi.org/10.1103/physrevb.53.1129) | Table 4, p. 5, row 5; `ORC-PHZMG7MKWH.f8f160` |  |
+| NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -32 kJ/mol-atom | 298.15 | model | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [7] Santhy 2015; _cites Niessen 1988_ [doi](https://doi.org/10.1016/0921-4526%2888%2990002-6) | Table 6, p. 4, row 9; `ORC-24DNL2BNUS.4662c5` |  |
 | NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -32 kJ/mol-atom ± 2 | 600.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [7] Santhy 2015; _cites Kubaschewski 2015_ | Table 6, p. 4, row 7; `ORC-VJ2BC6W776.4be015` |  |
-| NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -32 kJ/mol-atom | 298.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [7] Santhy 2015; _cites Hultgren 1973_ | Table 6, p. 4, row 8; `ORC-ZI3WR77ALH.34226d` |  |
+| NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -32 kJ/mol-atom | 298.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [7] Santhy 2015; _cites Hultgren 1973_ | Table 6, p. 4, row 8; `ORC-ZI3WR77ALH.fd9fe2` |  |
 | NbNi3 |  | -31.714 kJ/mol (basis unstated) ± 2.552 | 298.15 | experimental |  |  | [5] Joubert 2004; _cites Argent 1959_ | Table 4, p. 5, row 4; `ORC-7VHDIGEALK.c13b02` |  |
 | NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -31.71 kJ/mol-atom ± 2.5 | 298.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [7] Santhy 2015; _cites Argent 1959_ | Table 6, p. 4, row 6; `ORC-33IFFGWUUH.08e033` |  |
-| NbNi3 |  | -31.2 kJ/mol-atom | 0 | DFT |  |  | [7] Santhy 2015 | Table 6, p. 4, row 11; `ORC-UWMR7VIUSG.009e3a` |  |
-| NbNi3 |  | -30.645 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004 | Table 4, p. 5, row 3; `ORC-JHUFEIXRVQ` |  |
-| NbNi8 |  | -14.49 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004; _cites F 1988_ | Table 4, p. 5, row 2; `ORC-C5JB7OIUD2` |  |
-| NbNi8 |  | -14.488 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004 | Table 4, p. 5, row 1; `ORC-XP5DVI4YZF` |  |
-| Ni3Nb | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -33.925 kJ/mol-atom | 298.15 | model | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [2] Bolcavage 1996 | Table 4, p. 8, row 1; `ORC-L6HBAFL7TT` |  |
+| NbNi3 |  | -31.2 kJ/mol-atom | 0 | DFT |  |  | [7] Santhy 2015 | Table 6, p. 4, row 11; `ORC-UWMR7VIUSG.054252` |  |
+| NbNi3 |  | -30.645 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004 | Table 4, p. 5, row 3; `ORC-JHUFEIXRVQ.12ae17` |  |
+| NbNi8 |  | -14.49 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004; _cites F 1988_ | Table 4, p. 5, row 2; `ORC-C5JB7OIUD2.f2e987` |  |
+| NbNi8 |  | -14.488 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004 | Table 4, p. 5, row 1; `ORC-XP5DVI4YZF.7aba88` |  |
+| Ni3Nb | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -33.925 kJ/mol-atom | 298.15 | model | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [2] Bolcavage 1996 | Table 4, p. 8, row 1; `ORC-L6HBAFL7TT.e11d3b` |  |
 | Ni3Nb | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -31.715 kJ/mol-atom ± 2.218 | 298.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [2] Bolcavage 1996; _cites Argent 1959_ | Table 4, p. 8, row 2; `ORC-H6CHGHX5XI` |  |
-| δ-NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -31.71 kJ/mol-atom | 298.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [4] Sun 2023; _cites Argent 1959_ | Table 6, p. 33, row 2; `ORC-MP75CMWX4X.7e46f8` |  |
-| δ-NbNi3 |  | -28.51 kJ/mol-atom | 298.15 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 1; `ORC-IOGJOZ7AOF.caffcc` |  |
-| δ-NbNi3 |  | -28.38 kJ/mol-atom | 0 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 1; `ORC-IOGJOZ7AOF.bba44e` |  |
+| δ-NbNi3 | [NbNi3](https://data.orchid-project.org/compounds/NbNi3.html) | -31.71 kJ/mol-atom | 298.15 | experimental | -28.233 (mp-aaaaacdv) | -28.755 (oqmd-30781) | [4] Sun 2023; _cites Argent 1959_ | Table 6, p. 33, row 2; `ORC-MP75CMWX4X.5ac6a7` |  |
+| δ-NbNi3 |  | -28.51 kJ/mol-atom | 298.15 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 1; `ORC-IOGJOZ7AOF.820a1b` |  |
+| δ-NbNi3 |  | -28.38 kJ/mol-atom | 0 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 1; `ORC-IOGJOZ7AOF.13bc95` |  |
 | μ |  | -22.468 kJ/mol (basis unstated) ± 2.218 | 298.15 | experimental |  |  | [5] Joubert 2004; _cites Argent 1959_ | Table 4, p. 5, row 7; `ORC-ANQNYSIMPU.f40d80` |  |
-| μ |  | -20.761 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004 | Table 4, p. 5, row 6; `ORC-LN3GRFSO4P` |  |
-| μ-Nb7Ni6 + µ-Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -22.45 kJ/mol-atom | 298.15 | experimental | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [4] Sun 2023; _cites Argent 1959_ | Table 6, p. 33, row 5; `ORC-J7U4WVA25P.53a2b3` |  |
-| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.63 kJ/mol-atom | 0 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 3; `ORC-KDDHYBPV3V.1f1c2c` |  |
-| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.5 kJ/mol-atom | 0 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 4; `ORC-UZM6JPBUE2.c22fe6` |  |
-| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.43 kJ/mol-atom | 298.15 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 4; `ORC-UZM6JPBUE2.b2325a` |  |
-| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.38 kJ/mol-atom | 298.15 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 3; `ORC-KDDHYBPV3V.9e54ef` |  |
+| μ |  | -20.761 kJ/mol (basis unstated) | 298.15 | model |  |  | [5] Joubert 2004 | Table 4, p. 5, row 6; `ORC-LN3GRFSO4P.c201e4` |  |
+| μ-Nb7Ni6 + µ-Nb7Ni6 | [Nb7Ni6](https://data.orchid-project.org/compounds/Nb7Ni6.html) | -22.45 kJ/mol-atom | 298.15 | experimental | -19.894 (mp-aaackvmr) | -19.955 (oqmd-30782) | [4] Sun 2023; _cites Argent 1959_ | Table 6, p. 33, row 5; `ORC-J7U4WVA25P.1f2341` |  |
+| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.63 kJ/mol-atom | 0 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 3; `ORC-KDDHYBPV3V.42568a` |  |
+| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.5 kJ/mol-atom | 0 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 4; `ORC-UZM6JPBUE2.ec51e9` |  |
+| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.43 kJ/mol-atom | 298.15 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 4; `ORC-UZM6JPBUE2.aa07d0` |  |
+| μ-Nb7Ni6 + µ-Nb7Ni6 |  | -20.38 kJ/mol-atom | 298.15 | DFT |  |  | [4] Sun 2023 | Table 6, p. 33, row 3; `ORC-KDDHYBPV3V.8aaba3` |  |
 | μNi7Nb6 | [Nb6Ni7](https://data.orchid-project.org/compounds/Nb6Ni7.html) | -22.468 kJ/mol-atom ± 2.552 | 298.15 | experimental | -20.338 (mp-aaackwrs) | -20.518 (oqmd-1791808) | [2] Bolcavage 1996; _cites Argent 1959_ | Table 4, p. 8, row 4; `ORC-U452T4WI3O` |  |
-| μNi7Nb6 | [Nb6Ni7](https://data.orchid-project.org/compounds/Nb6Ni7.html) | -21.596 kJ/mol-atom | 298.15 | model | -20.338 (mp-aaackwrs) | -20.518 (oqmd-1791808) | [2] Bolcavage 1996 | Table 4, p. 8, row 3; `ORC-2CIIM2LOVO` |  |
+| μNi7Nb6 | [Nb6Ni7](https://data.orchid-project.org/compounds/Nb6Ni7.html) | -21.596 kJ/mol-atom | 298.15 | model | -20.338 (mp-aaackwrs) | -20.518 (oqmd-1791808) | [2] Bolcavage 1996 | Table 4, p. 8, row 3; `ORC-2CIIM2LOVO.14a629` |  |
 
 ## Other properties
 
@@ -258,13 +258,13 @@ Table: Crystal structure, Nb–Ni system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Molar volume; _printed: V0_ | 13.91 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.461538, Ni 0.538462_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 17; `ORC-24E4DH4W56` |  |
-| Molar volume; _printed: V0_ | 13.6 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.384615, Ni 0.615385_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 16; `ORC-3EMJ6CDNOS` |  |
-| Molar volume; _printed: V0_ | 14.51 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.538462, Ni 0.461538_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 18; `ORC-4WYXHUXBKE` |  |
-| Molar volume; _printed: V0_ | 12.92 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.307692, Ni 0.692308_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 15; `ORC-7ONHFWL6ZB` |  |
-| Molar volume; _printed: V0_ | 12.39 Å3/atom | 0 | Ni3Nb; _alloy: Nb 0.25, Ni 0.75_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 10; `ORC-OUQ3UE6244` |  |
-| Molar volume; _printed: V0_ | 12.4 Å3/atom | 0 | Ni3Nb; _alloy: Nb 0.25, Ni 0.75_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 9; `ORC-ZNQ5UXUN3L` |  |
-| Molar volume; _printed: V0_ | 11.53 Å3/atom | 0 | Ni8Nb; _alloy: Nb 0.111111, Ni 0.888889_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 8; `ORC-XD7WZF2NYH` |  |
+| Molar volume; _printed: V0_ | 13.91 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.461538, Ni 0.538462_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 17; `ORC-24E4DH4W56.bdfb02` |  |
+| Molar volume; _printed: V0_ | 13.6 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.384615, Ni 0.615385_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 16; `ORC-3EMJ6CDNOS.7021fb` |  |
+| Molar volume; _printed: V0_ | 14.51 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.538462, Ni 0.461538_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 18; `ORC-4WYXHUXBKE.21fba1` |  |
+| Molar volume; _printed: V0_ | 12.92 Å3/atom | 0 | (Co,Ni)Nb; _alloy: Nb 0.307692, Ni 0.692308_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 15; `ORC-7ONHFWL6ZB.6c647d` |  |
+| Molar volume; _printed: V0_ | 12.39 Å3/atom | 0 | Ni3Nb; _alloy: Nb 0.25, Ni 0.75_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 10; `ORC-OUQ3UE6244.85e3eb` |  |
+| Molar volume; _printed: V0_ | 12.4 Å3/atom | 0 | Ni3Nb; _alloy: Nb 0.25, Ni 0.75_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 9; `ORC-ZNQ5UXUN3L.37251f` |  |
+| Molar volume; _printed: V0_ | 11.53 Å3/atom | 0 | Ni8Nb; _alloy: Nb 0.111111, Ni 0.888889_ | DFT | [1] Zhou 2020 | Table V, p. 12, row 8; `ORC-XD7WZF2NYH.79735a` |  |
 
 ## Sources
 
@@ -280,10 +280,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -293,42 +293,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

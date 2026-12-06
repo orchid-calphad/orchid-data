@@ -1,8 +1,8 @@
 {
  "record": "bibliography",
  "title": "ORCHID-Bibliography: papers and typed citation relations",
- "version": "2026.10",
- "bundle": "orchid-bibliography-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-bibliography-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -19,12 +19,12 @@
   "bibliography/pages/**"
  ],
  "n_files": 13751,
- "total_bytes": 232126045,
+ "total_bytes": 232127889,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "bibliography/CITATION.cff",
@@ -68773,8 +68773,8 @@
   },
   {
    "path": "zenodo/bibliography.metadata.json",
-   "bytes": 13599,
-   "sha256": "d996428542f73a06744277485bc8c9aefdae6f3fff250814605fd03194b24034"
+   "bytes": 14488,
+   "sha256": "5d09f819dbf8da76142747c61c1cf6ba9bfb7a48ac85350ff3cf03d500c540ce"
   }
  ]
 }

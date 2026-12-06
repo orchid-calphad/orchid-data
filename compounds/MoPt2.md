@@ -15,14 +15,14 @@ Table: Enthalpy of formation of MoPt2 reported in the literature (9)
 | Value | Phase as printed | T (K) | Class | Method | System | Source | Location | Quote |
 |---:|---|---:|---|---|---|---|---|---|
 | -36.9 kJ/mol (basis unstated) ± 1.8 | MoPt2 | 298.15 | experimental | high temperature direct reaction calorimetry | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites My 2009_ | Table 4, p. 20, row 4; `ORC-XCPAW7JWPV.4acb9f` |  |
-| -34.639 kJ/mol (basis unstated) | MoPt2 | 0 | model | CALPHAD | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 4; `ORC-BGP3AMEMF7` |  |
-| -32.8 kJ/mol (basis unstated) | MoPt2 | 298.15 | model |  | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 4, p. 20, row 9; `ORC-DVNUG26LLC.2acbec` |  |
-| -4.053 kJ/mol (basis unstated) | MoPt2 | 0 | model | CALPHAD | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 2; `ORC-FWJ35QJEE4` |  |
-| -37.6 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites Curtarolo 2005_ [doi](https://doi.org/10.1016/j.calphad.2005.01.002) | Table 5, p. 21, row 6; `ORC-EG3YLFFPFT` |  |
-| -37.6 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites Lu 1994_ [doi](https://doi.org/10.1103/physrevb.50.5962) | Table 5, p. 21, row 5; `ORC-QG5YOAORUT` |  |
-| -37.6 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites Stojkovic 2008_ [doi](https://doi.org/10.1103/physrevb.77.193111) | Table 5, p. 21, row 7; `ORC-UMNLX7ZOXL` |  |
-| -34.707 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 3; `ORC-UFFA4FS7BJ` |  |
-| -4.049 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 1; `ORC-J34TXAXP7C` |  |
+| -34.639 kJ/mol (basis unstated) | MoPt2 | 0 | model | CALPHAD | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 4; `ORC-BGP3AMEMF7.ae89c7` |  |
+| -32.8 kJ/mol (basis unstated) | MoPt2 | 298.15 | model |  | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 4, p. 20, row 9; `ORC-DVNUG26LLC.4298ee` |  |
+| -4.053 kJ/mol (basis unstated) | MoPt2 | 0 | model | CALPHAD | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 2; `ORC-FWJ35QJEE4.73cc52` |  |
+| -37.6 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites Curtarolo 2005_ [doi](https://doi.org/10.1016/j.calphad.2005.01.002) | Table 5, p. 21, row 6; `ORC-EG3YLFFPFT.8cd9e2` |  |
+| -37.6 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites Lu 1994_ [doi](https://doi.org/10.1103/physrevb.50.5962) | Table 5, p. 21, row 5; `ORC-QG5YOAORUT.aec361` |  |
+| -37.6 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024; _cites Stojkovic 2008_ [doi](https://doi.org/10.1103/physrevb.77.193111) | Table 5, p. 21, row 7; `ORC-UMNLX7ZOXL.a999f5` |  |
+| -34.707 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 3; `ORC-UFFA4FS7BJ.154f20` |  |
+| -4.049 kJ/mol (basis unstated) | MoPt2 | 0 | DFT | DFT | [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.html) | [1] Fiorani 2024 | Table 5, p. 21, row 1; `ORC-J34TXAXP7C.7b8228` |  |
 
 ### Uncertainty budget
 
@@ -48,9 +48,9 @@ Table: Uncertainty budget of the literature values of MoPt2
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -60,33 +60,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,12 +1,12 @@
 # Al–Pt system
 
-> Al–Pt system: 44 accepted literature values (crystal structure 23, invariant reaction 15, phase transition 6) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Al–Pt system: 44 accepted literature values (crystal structure 23, invariant reaction 15, phase transition 6) and 1 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AL-PT.html · Markdown: https://data.orchid-project.org/systems/AL-PT.md
 
-44 accepted literature values from 1 paper(s) (experimental 10, model 34); 2 calculated phase diagram(s). 33 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+44 accepted literature values from 1 paper(s) (experimental 10, model 34); 1 calculated phase diagram(s). 33 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
-Data: [JSON](https://data.orchid-project.org/literature/systems/AL-PT.json) · [CSV](https://data.orchid-project.org/systems/AL-PT.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-PT) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AL-PT/AlPt-00Wu.json) · [phases (14)](https://data.orchid-project.org/phases/pages/AL-PT.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-PT.html) · [Markdown](https://data.orchid-project.org/systems/AL-PT.md)
+Data: [JSON](https://data.orchid-project.org/literature/systems/AL-PT.json) · [CSV](https://data.orchid-project.org/systems/AL-PT.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-PT) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AL-PT/AlPt-16Liu.json) · [phases (14)](https://data.orchid-project.org/phases/pages/AL-PT.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-PT.html) · [Markdown](https://data.orchid-project.org/systems/AL-PT.md)
 
 Table: Accepted values by evidence class
 
@@ -31,30 +31,12 @@ Table: Assessments with a calculated phase diagram
 
 | TDB file | Assessment | SHA-256 | Links |
 |---|---|---|---|
-| AlPt-00Wu.tdb | K. Wu, Z. Jin, J. Phase Equilib., 21, 221-26(2000). [doi:10.1361/105497100770340011](https://doi.org/10.1361/105497100770340011) | `ff7e2a521050dadbd49c60beb539c345c2e43ccec440c7dfb4d82f331b890d40` | [viewer](https://orchid-project.org/phase-diagrams/#AL-PT/AlPt-00Wu.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/AlPt-00Wu.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/AlPt-00Wu.json) |
 | AlPt-16Liu.tdb | X.L. Liu, G. Lindwall, R. Otis, H.Kim, Z.-K. Liu, Calphad, 55, 88-102(2016). [doi:10.1016/j.calphad.2016.08.002](https://doi.org/10.1016/j.calphad.2016.08.002) | `98460d9947af8257d6bbb5cc65eb642767b26b2dc42544ab8cd8fd73b752e833` | [viewer](https://orchid-project.org/phase-diagrams/#AL-PT/AlPt-16Liu.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/AlPt-16Liu.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/AlPt-16Liu.json) |
 
 Table: Calculated three-phase invariants (model, mole fraction of the second component)
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
-| AlPt-00Wu.tdb | 1766.41 | AL3PT2_D513 (x(Pt) 0.4) + LIQUID (x(Pt) 0.44062) + ALPT_B20 (x(Pt) 0.5) |
-| AlPt-00Wu.tdb | 1766.41 | AL3PT2_D513 (x(Pt) 0.4) + LIQUID (x(Pt) 0.44047) + ALPT_B20 (x(Pt) 0.5) |
-| AlPt-00Wu.tdb | 1766.41 | AL3PT2_D513 (x(Pt) 0.4) + LIQUID (x(Pt) 0.44069) + ALPT_B20 (x(Pt) 0.5) |
-| AlPt-00Wu.tdb | 1764.92 | ALPT3_L12 (x(Pt) 0.75) + LIQUID (x(Pt) 0.79645) + FCC_A1 (x(Pt) 0.81759) |
-| AlPt-00Wu.tdb | 1764.92 | ALPT3_L12 (x(Pt) 0.75) + LIQUID (x(Pt) 0.79656) + FCC_A1 (x(Pt) 0.81769) |
-| AlPt-00Wu.tdb | 1695.72 | ALPT_B20 (x(Pt) 0.5) + LIQUID (x(Pt) 0.58188) + AL3PT5 (x(Pt) 0.625) |
-| AlPt-00Wu.tdb | 1679.96 | AL3PT5 (x(Pt) 0.625) + LIQUID (x(Pt) 0.67388) + ALPT3_L12 (x(Pt) 0.74983) |
-| AlPt-00Wu.tdb | 1677.09 | LIQUID (x(Pt) 0.31238) + AL2PT_C1 (x(Pt) 0.33333) + AL3PT2_D513 (x(Pt) 0.4) |
-| AlPt-00Wu.tdb | 1677.09 | LIQUID (x(Pt) 0.31259) + AL2PT_C1 (x(Pt) 0.33333) + AL3PT2_D513 (x(Pt) 0.4) |
-| AlPt-00Wu.tdb | 1400.12 | LIQUID (x(Pt) 0.17564) + AL21PT8 (x(Pt) 0.27586) + AL2PT_C1 (x(Pt) 0.33333) |
-| AlPt-00Wu.tdb | 1400.12 | LIQUID (x(Pt) 0.17586) + AL21PT8 (x(Pt) 0.27586) + AL2PT_C1 (x(Pt) 0.33333) |
-| AlPt-00Wu.tdb | 1400.11 | LIQUID (x(Pt) 0.17572) + AL21PT8 (x(Pt) 0.27586) + AL2PT_C1 (x(Pt) 0.33333) |
-| AlPt-00Wu.tdb | 1082.2 | LIQUID (x(Pt) 0.0471) + AL21PT5 (x(Pt) 0.19231) + AL21PT8 (x(Pt) 0.27586) |
-| AlPt-00Wu.tdb | 1082.2 | LIQUID (x(Pt) 0.04711) + AL21PT5 (x(Pt) 0.19231) + AL21PT8 (x(Pt) 0.27586) |
-| AlPt-00Wu.tdb | 1082.2 | LIQUID (x(Pt) 0.04703) + AL21PT5 (x(Pt) 0.19231) + AL21PT8 (x(Pt) 0.27586) |
-| AlPt-00Wu.tdb | 928.07 | FCC_A1 (x(Pt) 7.000e-5) + LIQUID (x(Pt) 0.00767) + AL21PT5 (x(Pt) 0.19231) |
-| AlPt-00Wu.tdb | 928.07 | FCC_A1 (x(Pt) 7.000e-5) + LIQUID (x(Pt) 0.00761) + AL21PT5 (x(Pt) 0.19231) |
 | AlPt-16Liu.tdb | 1820.68 | FCC_4SL#2 (x(Pt) 0.7633) + LIQUID (x(Pt) 0.81515) + FCC_4SL (x(Pt) 0.87074) |
 | AlPt-16Liu.tdb | 1820.68 | FCC_4SL (x(Pt) 0.7633) + LIQUID (x(Pt) 0.81515) + FCC_4SL#2 (x(Pt) 0.87074) |
 | AlPt-16Liu.tdb | 1820.68 | FCC_4SL (x(Pt) 0.7633) + LIQUID (x(Pt) 0.81515) + FCC_4SL#2 (x(Pt) 0.87074) |
@@ -157,10 +139,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -170,42 +152,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

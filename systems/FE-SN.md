@@ -162,8 +162,8 @@ Table: Enthalpies of formation, Fe–Sn system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe5Sn3 | [Fe5Sn3](https://data.orchid-project.org/compounds/Fe5Sn3.html) | 2.79 kJ/mol-atom |  | model |  | 18.263 (oqmd-1277778) | [2] Lafaye 2020 | Table 2, p. 4, row 8; `ORC-PWHXDJDPFF` |  |
-| Fe5Sn3 |  | 2.79 kJ/mol-atom | 0 | DFT |  |  | [2] Lafaye 2020 | Table 2, p. 4, row 7; `ORC-XBP6ZIX4UV` |  |
+| Fe5Sn3 | [Fe5Sn3](https://data.orchid-project.org/compounds/Fe5Sn3.html) | 2.79 kJ/mol-atom |  | model |  | 18.263 (oqmd-1277778) | [2] Lafaye 2020 | Table 2, p. 4, row 8; `ORC-PWHXDJDPFF.f52a9d` |  |
+| Fe5Sn3 |  | 2.79 kJ/mol-atom | 0 | DFT |  |  | [2] Lafaye 2020 | Table 2, p. 4, row 7; `ORC-XBP6ZIX4UV.ee2fa8` |  |
 
 ## Other properties
 
@@ -173,18 +173,18 @@ Table: Activity / EMF / Gibbs energy, Fe–Sn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy; _printed: Gibbs energy (const)_ | -27790 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 3; `ORC-KMP2SZ5CUU.28d04e` |  |
-| Gibbs energy; _printed: Gibbs energy (T)_ | 23.65 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 3; `ORC-KMP2SZ5CUU.9a525b` |  |
-| Gibbs energy; _printed: Gibbs energy (T)_ | 20.334 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 2; `ORC-L2XQNXFHWI.9e8422` |  |
-| Gibbs energy; _printed: Gibbs energy (const)_ | -21142 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 2; `ORC-L2XQNXFHWI.bb3fe9` |  |
-| Gibbs energy; _printed: Gibbs energy (const)_ | -23013 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | model | [3] Kumar 1996 | Table 4, p. 7, row 1; `ORC-STIDF6SN6I.0cefc6` |  |
-| Gibbs energy; _printed: Gibbs energy (T)_ | 19.702 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | model | [3] Kumar 1996 | Table 4, p. 7, row 1; `ORC-STIDF6SN6I.30549f` |  |
-| Gibbs energy; _printed: Gibbs energy (const)_ | -27624 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | model | [3] Kumar 1996 | Table 4, p. 7, row 4; `ORC-AVQJPIZEIW.035cf5` |  |
-| Gibbs energy; _printed: Gibbs energy (T)_ | 28.803 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | model | [3] Kumar 1996 | Table 4, p. 7, row 4; `ORC-AVQJPIZEIW.e9f8d1` |  |
-| Gibbs energy; _printed: Gibbs energy (T)_ | 30.52 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 6; `ORC-GUBXGHAJKS.0d7d39` |  |
-| Gibbs energy; _printed: Gibbs energy (const)_ | -24140 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 6; `ORC-GUBXGHAJKS.889d22` |  |
-| Gibbs energy; _printed: Gibbs energy (T)_ | 28.368 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 5; `ORC-RGO66BRZOJ.a4637d` |  |
-| Gibbs energy; _printed: Gibbs energy (const)_ | -27916 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 5; `ORC-RGO66BRZOJ.fdac72` |  |
+| Gibbs energy; _printed: Gibbs energy (const)_ | -27790 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 3; `ORC-KMP2SZ5CUU.271de6` |  |
+| Gibbs energy; _printed: Gibbs energy (T)_ | 23.65 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 3; `ORC-KMP2SZ5CUU.95e0b1` |  |
+| Gibbs energy; _printed: Gibbs energy (const)_ | -21142 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 2; `ORC-L2XQNXFHWI.563d5c` |  |
+| Gibbs energy; _printed: Gibbs energy (T)_ | 20.334 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 2; `ORC-L2XQNXFHWI.c671d5` |  |
+| Gibbs energy; _printed: Gibbs energy (const)_ | -23013 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | model | [3] Kumar 1996 | Table 4, p. 7, row 1; `ORC-STIDF6SN6I.a06971` |  |
+| Gibbs energy; _printed: Gibbs energy (T)_ | 19.702 J/ mole of atoms |  | FeSn; _alloy: Sn 0.5_ | model | [3] Kumar 1996 | Table 4, p. 7, row 1; `ORC-STIDF6SN6I.b9b3c0` |  |
+| Gibbs energy; _printed: Gibbs energy (T)_ | 28.803 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | model | [3] Kumar 1996 | Table 4, p. 7, row 4; `ORC-AVQJPIZEIW.63d9d6` |  |
+| Gibbs energy; _printed: Gibbs energy (const)_ | -27624 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | model | [3] Kumar 1996 | Table 4, p. 7, row 4; `ORC-AVQJPIZEIW.85d81f` |  |
+| Gibbs energy; _printed: Gibbs energy (const)_ | -24140 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 6; `ORC-GUBXGHAJKS.a2d484` |  |
+| Gibbs energy; _printed: Gibbs energy (T)_ | 30.52 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites ref. 78Ere_ | Table 4, p. 7, row 6; `ORC-GUBXGHAJKS.ecb5d6` |  |
+| Gibbs energy; _printed: Gibbs energy (const)_ | -27916 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 5; `ORC-RGO66BRZOJ.a29b6c` |  |
+| Gibbs energy; _printed: Gibbs energy (T)_ | 28.368 J/ mole of atoms |  | FeSn2; _alloy: Sn 0.666667_ | experimental | [3] Kumar 1996; _cites Zabyr 1984_ | Table 4, p. 7, row 5; `ORC-RGO66BRZOJ.a901e1` |  |
 
 ## Sources
 
@@ -196,10 +196,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -209,42 +209,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

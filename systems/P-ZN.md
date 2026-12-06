@@ -60,26 +60,26 @@ Table: Enthalpies of formation, P–Zn system (20)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Zn3P2 |  | -181.78 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 2; `ORC-5QGOL6UF5I.bc2a85` |  |
-| Zn3P2 |  | -151.839 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 1; `ORC-YVXEYCTMZN.2d2913` |  |
+| Zn3P2 |  | -181.78 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 2; `ORC-5QGOL6UF5I.267a91` |  |
+| Zn3P2 |  | -151.839 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 1; `ORC-YVXEYCTMZN.e8a5b6` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -46.06 kJ/mol-atom ± 6300 | 298.15 | experimental | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016; _cites Karvelis 1959_ | Table 4, p. 6, row 4; `ORC-6G5UCN3PYT` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -46.06 kJ/mol-atom ± 1.26 | 298.15 | experimental | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [3] Tu 2009; _cites Karvelis 1959_ | Table 3, p. 4, row 8; `ORC-MWD4MEQCQL` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -44.66 kJ/mol-atom ± 1500 | 298.15 | unspecified | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016; _cites Karvelis 1959_ | Table 4, p. 6, row 5; `ORC-H6HJEGQSCS` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -44.66 kJ/mol-atom ± 0.3 | 298.15 | experimental | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [3] Tu 2009; _cites Karvelis 1959_ | Table 3, p. 4, row 9; `ORC-NFWOS5535K` |  |
-| Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -36.356 kJ/mol-atom | 298.15 | model | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [3] Tu 2009 | Table 3, p. 4, row 10; `ORC-4NHSU4IPIC.488e37` |  |
-| Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -36.356 kJ/mol-atom | 298.15 | model | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 6; `ORC-V67L7I2OM7.4baa15` |  |
+| Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -36.356 kJ/mol-atom | 298.15 | model | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [3] Tu 2009 | Table 3, p. 4, row 10; `ORC-4NHSU4IPIC.627a86` |  |
+| Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -36.356 kJ/mol-atom | 298.15 | model | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 6; `ORC-V67L7I2OM7.322fe4` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -34.64 kJ/mol-atom ± 10400 | 298.15 | unspecified | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016; _cites Sirota 2016_ | Table 4, p. 6, row 2; `ORC-7KX4AFY722.74dbf0` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -34.64 kJ/mol-atom ± 2.08 | 298.15 | experimental | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [3] Tu 2009; _cites Sirota 1975_ | Table 3, p. 4, row 6; `ORC-LWXR2TG7QI.334c1f` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -33.06 kJ/mol-atom ± 4.18 | 298.15 | experimental | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [3] Tu 2009; _cites Schoonmaker 1967_ [doi](https://doi.org/10.1021/j100867a043) | Table 3, p. 4, row 7; `ORC-3W2FGGUKTH` |  |
 | Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -33.06 kJ/mol-atom ± 20900 | 298.15 | experimental | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016; _cites Schoonmaker 1967_ [doi](https://doi.org/10.1021/j100867a043) | Table 4, p. 6, row 3; `ORC-CIWTGTH2YD` |  |
-| Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -30.3678 kJ/mol-atom | 298.15 | model | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016 | Table 4, p. 6, row 1; `ORC-24MG5TAEG6.73186d` |  |
+| Zn3P2 | [Zn3P2](https://data.orchid-project.org/compounds/Zn3P2.html) | -30.3678 kJ/mol-atom | 298.15 | model | -18.169 (mp-aaaaadbr) | -27.768 (oqmd-14030) | [1] Liu 2016 | Table 4, p. 6, row 1; `ORC-24MG5TAEG6.de74e8` |  |
 | ZnP2 |  | -127.4 kJ/mol (basis unstated) ± 7.5 | 298.15 | unspecified |  |  | [1] Liu 2016; _cites Sirota 2016_ | Table 4, p. 6, row 8; `ORC-JYRTJOGZSD.e1dffe` |  |
-| ZnP2 |  | -126.85 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 12; `ORC-ESKOWRUNAQ.709e33` |  |
-| ZnP2 |  | -126.85 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 9; `ORC-RLYENHSAFJ.3d5e89` |  |
-| ZnP2 |  | -92.9282 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 11; `ORC-7KEWLE76DK.bca2c5` |  |
-| ZnP2 |  | -92.9282 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Liu 2016 | Table 4, p. 6, row 7; `ORC-X6TLIXEJC7.7cb926` |  |
+| ZnP2 |  | -126.85 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 12; `ORC-ESKOWRUNAQ.177c4c` |  |
+| ZnP2 |  | -126.85 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 9; `ORC-RLYENHSAFJ.7dcc74` |  |
+| ZnP2 |  | -92.9282 kJ/mol (basis unstated) | 298.15 | model |  |  | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 11; `ORC-7KEWLE76DK.3efa3f` |  |
+| ZnP2 |  | -92.9282 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Liu 2016 | Table 4, p. 6, row 7; `ORC-X6TLIXEJC7.5de92b` |  |
 | ZnP2 | [ZnP2](https://data.orchid-project.org/compounds/ZnP2.html) | -42.4667 kJ/mol-atom ± 2.5 | 298.15 | experimental | -23.975 (mp-aaaaaqib) | -40.016 (oqmd-31359) | [3] Tu 2009; _cites Sirota 1975_ | Table 3, p. 4, row 11; `ORC-4SHUHIJJW6.377490` |  |
-| ZnP2 | [ZnP2](https://data.orchid-project.org/compounds/ZnP2.html) | -42.2833 kJ/mol-atom | 298.15 | model | -23.975 (mp-aaaaaqib) | -40.016 (oqmd-31359) | [3] Tu 2009 | Table 3, p. 4, row 12; `ORC-VFY4NS7T2I.e4abf5` |  |
+| ZnP2 | [ZnP2](https://data.orchid-project.org/compounds/ZnP2.html) | -42.2833 kJ/mol-atom | 298.15 | model | -23.975 (mp-aaaaaqib) | -40.016 (oqmd-31359) | [3] Tu 2009 | Table 3, p. 4, row 12; `ORC-VFY4NS7T2I.c87a09` |  |
 
 ## Other properties
 
@@ -121,20 +121,20 @@ Table: Formation, P–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: ΔfG298_ | -31.7414 kJ/mol-atom | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [1] Liu 2016 | Table 4, p. 6, row 1; `ORC-24MG5TAEG6.fe12a0` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -33.762 kJ/mol-atom | 298.15 | Zn3P2; _alloy: P 0.4, Zn 0.6_ | model | [3] Tu 2009 | Table 3, p. 4, row 10; `ORC-4NHSU4IPIC.cb129b` |  |
-| Gibbs energy of formation; _printed: ΔfG°298_ | -168.81 kJ/mol (basis unstated) | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 2; `ORC-5QGOL6UF5I.edb5a0` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -31.7414 kJ/mol-atom | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [1] Liu 2016 | Table 4, p. 6, row 1; `ORC-24MG5TAEG6.58762a` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -33.762 kJ/mol-atom | 298.15 | Zn3P2; _alloy: P 0.4, Zn 0.6_ | model | [3] Tu 2009 | Table 3, p. 4, row 10; `ORC-4NHSU4IPIC.a30998` |  |
+| Gibbs energy of formation; _printed: ΔfG°298_ | -168.81 kJ/mol (basis unstated) | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 2; `ORC-5QGOL6UF5I.03d6a0` |  |
 | Gibbs energy of formation; _printed: ΔfG298_ | -36.02 kJ/mol-atom ± 13000 | 298.15 | Zn3P2; _alloy: Zn 0.6_ | unspecified | [1] Liu 2016; _cites Sirota 2016_ | Table 4, p. 6, row 2; `ORC-7KX4AFY722.349486` |  |
 | Gibbs energy of formation; _printed: ΔfG298_ | -36.02 kJ/mol-atom ± 2.6 | 298.15 | Zn3P2; _alloy: P 0.4, Zn 0.6_ | experimental | [3] Tu 2009; _cites Sirota 1975_ | Table 3, p. 4, row 6; `ORC-LWXR2TG7QI.ce2112` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -33.762 kJ/mol-atom | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 6; `ORC-V67L7I2OM7.6366f7` |  |
-| Gibbs energy of formation; _printed: ΔfG°298_ | -158.707 kJ/mol (basis unstated) | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 1; `ORC-YVXEYCTMZN.d7d49c` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -33.762 kJ/mol-atom | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 6; `ORC-V67L7I2OM7.803ec1` |  |
+| Gibbs energy of formation; _printed: ΔfG°298_ | -158.707 kJ/mol (basis unstated) | 298.15 | Zn3P2; _alloy: Zn 0.6_ | model | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 1; `ORC-YVXEYCTMZN.d94f7b` |  |
 | Gibbs energy of formation; _printed: ΔfG298_ | -40.9667 kJ/mol-atom ± 1.83333 | 298.15 | ZnP2; _alloy: P 0.666667, Zn 0.333333_ | experimental | [3] Tu 2009; _cites Sirota 1975_ | Table 3, p. 4, row 11; `ORC-4SHUHIJJW6.9698a3` |  |
-| Gibbs energy of formation; _printed: ΔfG°298_ | -118.032 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 11; `ORC-7KEWLE76DK.8b7c6b` |  |
-| Gibbs energy of formation; _printed: ΔfG°298_ | -126.2 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 12; `ORC-ESKOWRUNAQ.b934c3` |  |
+| Gibbs energy of formation; _printed: ΔfG°298_ | -118.032 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [2] Ghasemi 2019; _cites Liu 2016_ [doi](https://doi.org/10.1016/j.surfcoat.2016.01.016) | Table 2, p. 3, row 11; `ORC-7KEWLE76DK.4b035b` |  |
+| Gibbs energy of formation; _printed: ΔfG°298_ | -126.2 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [2] Ghasemi 2019; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 2, p. 3, row 12; `ORC-ESKOWRUNAQ.ff0fbe` |  |
 | Gibbs energy of formation; _printed: ΔfG298_ | -122.9 kJ/mol (basis unstated) ± 5.5 | 298.15 | ZnP2; _alloy: Zn 0.333333_ | unspecified | [1] Liu 2016; _cites Sirota 2016_ | Table 4, p. 6, row 8; `ORC-JYRTJOGZSD.3fb416` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -126.2 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 9; `ORC-RLYENHSAFJ.441e28` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -42.0667 kJ/mol-atom | 298.15 | ZnP2; _alloy: P 0.666667, Zn 0.333333_ | model | [3] Tu 2009 | Table 3, p. 4, row 12; `ORC-VFY4NS7T2I.e39cad` |  |
-| Gibbs energy of formation; _printed: ΔfG298_ | -118.032 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [1] Liu 2016 | Table 4, p. 6, row 7; `ORC-X6TLIXEJC7.77f890` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -126.2 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [1] Liu 2016; _cites Tu 2009_ [doi](https://doi.org/10.1016/j.calphad.2009.10.003) | Table 4, p. 6, row 9; `ORC-RLYENHSAFJ.913db2` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -42.0667 kJ/mol-atom | 298.15 | ZnP2; _alloy: P 0.666667, Zn 0.333333_ | model | [3] Tu 2009 | Table 3, p. 4, row 12; `ORC-VFY4NS7T2I.2f6cea` |  |
+| Gibbs energy of formation; _printed: ΔfG298_ | -118.032 kJ/mol (basis unstated) | 298.15 | ZnP2; _alloy: Zn 0.333333_ | model | [1] Liu 2016 | Table 4, p. 6, row 7; `ORC-X6TLIXEJC7.bef039` |  |
 
 ### Crystal structure (8)
 
@@ -161,9 +161,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -173,32 +173,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

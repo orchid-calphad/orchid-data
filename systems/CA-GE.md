@@ -86,25 +86,25 @@ Table: Enthalpies of formation, Ca–Ge system (19)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ca2Ge |  | -58.9 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 2; `ORC-4J47CMHRZC.770a03` |  |
-| Ca2Ge | [Ca2Ge](https://data.orchid-project.org/compounds/Ca2Ge.html) | -56.14 kJ/mol-atom | 1000 | model | -59.236 (mp-aaaaaals) | -60.522 (oqmd-7763) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 3; `ORC-CQEQLRJEQN.30e3fb` |  |
-| Ca2Ge | [Ca2Ge](https://data.orchid-project.org/compounds/Ca2Ge.html) | -55.1 kJ/mol-atom | 1000 | model | -59.236 (mp-aaaaaals) | -60.522 (oqmd-7763) | [1] Djaballah 2010 | Table 3, p. 5, row 4; `ORC-VLRJXEGURG.2e558e` |  |
+| Ca2Ge |  | -58.9 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 2; `ORC-4J47CMHRZC.ea9686` |  |
+| Ca2Ge | [Ca2Ge](https://data.orchid-project.org/compounds/Ca2Ge.html) | -56.14 kJ/mol-atom | 1000 | model | -59.236 (mp-aaaaaals) | -60.522 (oqmd-7763) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 3; `ORC-CQEQLRJEQN.fb90de` |  |
+| Ca2Ge | [Ca2Ge](https://data.orchid-project.org/compounds/Ca2Ge.html) | -55.1 kJ/mol-atom | 1000 | model | -59.236 (mp-aaaaaals) | -60.522 (oqmd-7763) | [1] Djaballah 2010 | Table 3, p. 5, row 4; `ORC-VLRJXEGURG.ac78c8` |  |
 | Ca5Ge3 | [Ca5Ge3](https://data.orchid-project.org/compounds/Ca5Ge3.html) | -65.3 kJ/mol-atom ± 5.7 | 1000 | experimental | -60.591 (mp-aaaaacum) | -61.726 (oqmd-7694) | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 5; `ORC-CQ22GU36LI.039803` |  |
-| Ca5Ge3 | [Ca5Ge3](https://data.orchid-project.org/compounds/Ca5Ge3.html) | -62.59 kJ/mol-atom | 1000 | model | -60.591 (mp-aaaaacum) | -61.726 (oqmd-7694) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 7; `ORC-GEUGE7XHS2.4fef32` |  |
-| Ca5Ge3 |  | -60.4 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 6; `ORC-IIT6KF7JMN.27bb5e` |  |
-| Ca5Ge3 | [Ca5Ge3](https://data.orchid-project.org/compounds/Ca5Ge3.html) | -59.8 kJ/mol-atom | 1000 | model | -60.591 (mp-aaaaacum) | -61.726 (oqmd-7694) | [1] Djaballah 2010 | Table 3, p. 5, row 8; `ORC-LXLW2SQDWE.12cf58` |  |
-| Ca7Ge6 | [Ca7Ge6](https://data.orchid-project.org/compounds/Ca7Ge6.html) | -73.34 kJ/mol-atom | 1000 | model | -61.36 (mp-aaaaaynj) | -62.5 (oqmd-83101) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 10; `ORC-I3TB5D6IMA.796c3c` |  |
-| Ca7Ge6 | [Ca7Ge6](https://data.orchid-project.org/compounds/Ca7Ge6.html) | -66.9 kJ/mol-atom | 1000 | model | -61.36 (mp-aaaaaynj) | -62.5 (oqmd-83101) | [1] Djaballah 2010 | Table 3, p. 5, row 11; `ORC-DCWEGUBHZF.cf736d` |  |
-| Ca7Ge6 |  | -61.4 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 9; `ORC-RWVAV7HYLK.57f200` |  |
-| CaGe | [CaGe](https://data.orchid-project.org/compounds/CaGe.html) | -76.3627 kJ/mol-atom | 1000 | model | -63.815 (mp-aaaaadmu) | -64.906 (oqmd-7940) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 21; `ORC-TJY24Q5HKH` |  |
+| Ca5Ge3 | [Ca5Ge3](https://data.orchid-project.org/compounds/Ca5Ge3.html) | -62.59 kJ/mol-atom | 1000 | model | -60.591 (mp-aaaaacum) | -61.726 (oqmd-7694) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 7; `ORC-GEUGE7XHS2.d45597` |  |
+| Ca5Ge3 |  | -60.4 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 6; `ORC-IIT6KF7JMN.d1fd3b` |  |
+| Ca5Ge3 | [Ca5Ge3](https://data.orchid-project.org/compounds/Ca5Ge3.html) | -59.8 kJ/mol-atom | 1000 | model | -60.591 (mp-aaaaacum) | -61.726 (oqmd-7694) | [1] Djaballah 2010 | Table 3, p. 5, row 8; `ORC-LXLW2SQDWE.d5e5f1` |  |
+| Ca7Ge6 | [Ca7Ge6](https://data.orchid-project.org/compounds/Ca7Ge6.html) | -73.34 kJ/mol-atom | 1000 | model | -61.36 (mp-aaaaaynj) | -62.5 (oqmd-83101) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 10; `ORC-I3TB5D6IMA.47a06f` |  |
+| Ca7Ge6 | [Ca7Ge6](https://data.orchid-project.org/compounds/Ca7Ge6.html) | -66.9 kJ/mol-atom | 1000 | model | -61.36 (mp-aaaaaynj) | -62.5 (oqmd-83101) | [1] Djaballah 2010 | Table 3, p. 5, row 11; `ORC-DCWEGUBHZF.fb953b` |  |
+| Ca7Ge6 |  | -61.4 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 9; `ORC-RWVAV7HYLK.3b648e` |  |
+| CaGe | [CaGe](https://data.orchid-project.org/compounds/CaGe.html) | -76.3627 kJ/mol-atom | 1000 | model | -63.815 (mp-aaaaadmu) | -64.906 (oqmd-7940) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 21; `ORC-TJY24Q5HKH.f17177` |  |
 | CaGe | [CaGe](https://data.orchid-project.org/compounds/CaGe.html) | -67.8 kJ/mol-atom ± 2.8 | 1000 | experimental | -63.815 (mp-aaaaadmu) | -64.906 (oqmd-7940) | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 12; `ORC-4AWU77RDY6.8a28e1` |  |
-| CaGe |  | -64.3 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 14; `ORC-K426BH4XRY.36722f` |  |
-| CaGe | [CaGe](https://data.orchid-project.org/compounds/CaGe.html) | -63.9 kJ/mol-atom | 1000 | model | -63.815 (mp-aaaaadmu) | -64.906 (oqmd-7940) | [1] Djaballah 2010 | Table 3, p. 5, row 16; `ORC-ZYIRYGIEJZ.58b0f8` |  |
+| CaGe |  | -64.3 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 14; `ORC-K426BH4XRY.2287d9` |  |
+| CaGe | [CaGe](https://data.orchid-project.org/compounds/CaGe.html) | -63.9 kJ/mol-atom | 1000 | model | -63.815 (mp-aaaaadmu) | -64.906 (oqmd-7940) | [1] Djaballah 2010 | Table 3, p. 5, row 16; `ORC-ZYIRYGIEJZ.ea300a` |  |
 | CaGe | [CaGe](https://data.orchid-project.org/compounds/CaGe.html) | -57.5 kJ/mol-atom ± 10 | 1000 | experimental | -63.815 (mp-aaaaadmu) | -64.906 (oqmd-7940) | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 13; `ORC-JANYTACZLZ.6ff909` |  |
-| CaGe2 | [CaGe2](https://data.orchid-project.org/compounds/CaGe2.html) | -70.11 kJ/mol-atom | 1000 | model | -46.529 (mp-aaabghlg) | -47.72 (oqmd-13940) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 19; `ORC-DRCJHHHYBW.574fa4` |  |
+| CaGe2 | [CaGe2](https://data.orchid-project.org/compounds/CaGe2.html) | -70.11 kJ/mol-atom | 1000 | model | -46.529 (mp-aaabghlg) | -47.72 (oqmd-13940) | [1] Djaballah 2010; _cites F 1988_ | Table 3, p. 5, row 19; `ORC-DRCJHHHYBW.a82c4f` |  |
 | CaGe2 | [CaGe2](https://data.orchid-project.org/compounds/CaGe2.html) | -49.7 kJ/mol-atom ± 1.9 | 1000 | experimental | -46.529 (mp-aaabghlg) | -47.72 (oqmd-13940) | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 17; `ORC-PIKG6SPBNM.9def52` |  |
-| CaGe2 | [CaGe2](https://data.orchid-project.org/compounds/CaGe2.html) | -48.5 kJ/mol-atom | 1000 | model | -46.529 (mp-aaabghlg) | -47.72 (oqmd-13940) | [1] Djaballah 2010 | Table 3, p. 5, row 20; `ORC-44IQ3WWXJ4.7dc601` |  |
-| CaGe2 |  | -46.8 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 18; `ORC-A357ENM7FE.09123e` |  |
+| CaGe2 | [CaGe2](https://data.orchid-project.org/compounds/CaGe2.html) | -48.5 kJ/mol-atom | 1000 | model | -46.529 (mp-aaabghlg) | -47.72 (oqmd-13940) | [1] Djaballah 2010 | Table 3, p. 5, row 20; `ORC-44IQ3WWXJ4.ee6346` |  |
+| CaGe2 |  | -46.8 kJ/mol-atom | 1000 | DFT |  |  | [1] Djaballah 2010; _cites Yang 2010_ [doi](https://doi.org/10.1016/j.jssc.2009.11.007) | Table 3, p. 5, row 18; `ORC-A357ENM7FE.f6e2b1` |  |
 
 ## Other properties
 
@@ -129,13 +129,13 @@ Table: Activity / EMF / Gibbs energy, Ca–Ge system
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Gibbs energy | -60.5 kJ/mol ± 3.6 | 1000 | Ca2Ge; _alloy: Ge 0.333333_ | experimental | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 1; `ORC-JYK7VLQ3DM.2f9540` |  |
-| Gibbs energy | -57.93 kJ/mol | 1000 | Ca2Ge; _alloy: Ge 0.333333_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 4; `ORC-VLRJXEGURG.19da49` |  |
+| Gibbs energy | -57.93 kJ/mol | 1000 | Ca2Ge; _alloy: Ge 0.333333_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 4; `ORC-VLRJXEGURG.5b5669` |  |
 | Gibbs energy | -62.6 kJ/mol ± 2.7 | 1000 | Ca5Ge3; _alloy: Ge 0.375_ | experimental | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 5; `ORC-CQ22GU36LI.03379c` |  |
-| Gibbs energy | -59.61 kJ/mol | 1000 | Ca5Ge3; _alloy: Ge 0.375_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 8; `ORC-LXLW2SQDWE.4a6bd0` |  |
-| Gibbs energy | -61.13 kJ/mol | 1000 | Ca7Ge6; _alloy: Ge 0.461538_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 11; `ORC-DCWEGUBHZF.311902` |  |
+| Gibbs energy | -59.61 kJ/mol | 1000 | Ca5Ge3; _alloy: Ge 0.375_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 8; `ORC-LXLW2SQDWE.205882` |  |
+| Gibbs energy | -61.13 kJ/mol | 1000 | Ca7Ge6; _alloy: Ge 0.461538_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 11; `ORC-DCWEGUBHZF.267647` |  |
 | Gibbs energy | -62.8 kJ/mol ± 1 | 1000 | CaGe; _alloy: Ge 0.5_ | experimental | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 12; `ORC-4AWU77RDY6.719a92` |  |
-| Gibbs energy | -59.83 kJ/mol | 1000 | CaGe; _alloy: Ge 0.5_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 16; `ORC-ZYIRYGIEJZ.424341` |  |
-| Gibbs energy | -44.02 kJ/mol | 1000 | CaGe2; _alloy: Ge 0.666667_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 20; `ORC-44IQ3WWXJ4.52d6de` |  |
+| Gibbs energy | -59.83 kJ/mol | 1000 | CaGe; _alloy: Ge 0.5_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 16; `ORC-ZYIRYGIEJZ.739bad` |  |
+| Gibbs energy | -44.02 kJ/mol | 1000 | CaGe2; _alloy: Ge 0.666667_ | model | [1] Djaballah 2010 | Table 3, p. 5, row 20; `ORC-44IQ3WWXJ4.6e9fdf` |  |
 | Gibbs energy | -47.2 kJ/mol ± 0.7 | 1000 | CaGe2; _alloy: Ge 0.666667_ | experimental | [1] Djaballah 2010; _cites Mejbar 1993_ | Table 3, p. 5, row 17; `ORC-PIKG6SPBNM.41a532` |  |
 
 ## Sources
@@ -146,10 +146,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -159,42 +159,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

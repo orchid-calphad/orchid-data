@@ -170,14 +170,14 @@ Table: Enthalpies of formation, Gd–Mg system (8)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| GdMg | [GdMg](https://data.orchid-project.org/compounds/GdMg.html) | -15.5 kJ/mol-atom | 298.15 | experimental | -10.248 (mp-aaaaadxk) | -8.947 (oqmd-20466) | [1] Hampl 2013; _cites ref. 2003Cac_ | Table 6, p. 10, row 17; `ORC-V5MBZXEJM6.f42d1e` |  |
-| GdMg | [GdMg](https://data.orchid-project.org/compounds/GdMg.html) | -7.3 kJ/mol-atom | 298.15 | experimental | -10.248 (mp-aaaaadxk) | -8.947 (oqmd-20466) | [1] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 15; `ORC-JTEHNOY3U4.01f934` |  |
-| RMg |  | -17 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.a93218` |  |
-| RMg |  | -15.5 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 2003Cac_ | Table 6, p. 10, row 17; `ORC-V5MBZXEJM6.c9345c` |  |
-| RMg |  | -7.3 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 15; `ORC-JTEHNOY3U4.a650ec` |  |
-| RMg2 |  | -19.8 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.759645` |  |
-| RMg3 |  | -19 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.76d058` |  |
-| RMg5 |  | -17 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.b50294` |  |
+| GdMg | [GdMg](https://data.orchid-project.org/compounds/GdMg.html) | -15.5 kJ/mol-atom | 298.15 | experimental | -10.248 (mp-aaaaadxk) | -8.947 (oqmd-20466) | [1] Hampl 2013; _cites ref. 2003Cac_ | Table 6, p. 10, row 17; `ORC-V5MBZXEJM6.ebed87` |  |
+| GdMg | [GdMg](https://data.orchid-project.org/compounds/GdMg.html) | -7.3 kJ/mol-atom | 298.15 | experimental | -10.248 (mp-aaaaadxk) | -8.947 (oqmd-20466) | [1] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 15; `ORC-JTEHNOY3U4.1867eb` |  |
+| RMg |  | -17 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.689ae0` |  |
+| RMg |  | -15.5 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 2003Cac_ | Table 6, p. 10, row 17; `ORC-V5MBZXEJM6.9c95a7` |  |
+| RMg |  | -7.3 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1967Ogr_ | Table 6, p. 10, row 15; `ORC-JTEHNOY3U4.a4be43` |  |
+| RMg2 |  | -19.8 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.79b025` |  |
+| RMg3 |  | -19 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.c6b45d` |  |
+| RMg5 |  | -17 kJ/mol-atom | 298.15 | experimental |  |  | [1] Hampl 2013; _cites ref. 1972Pah_ | Table 6, p. 10, row 16; `ORC-JPTAUTJIFP.c03518` |  |
 
 ## Other properties
 
@@ -212,10 +212,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -225,42 +225,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

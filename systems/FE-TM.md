@@ -111,30 +111,30 @@ Table: Enthalpies of formation, Fe–Tm system (25)
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
 | Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -4.17 kJ/mol-atom ± 0.04 | 959 | experimental | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites Gozzi 2007_ [doi](https://doi.org/10.1021/je7003353) | Table 3, p. 4, row 2; `ORC-TF32XM44CY.465c75` |  |
-| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -2.35 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 4; `ORC-V2RQFASPYZ.cdf845` |  |
-| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -2.22 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 1; `ORC-VYOR75JX5X.184713` |  |
-| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -2 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites De 1988_ | Table 3, p. 4, row 3; `ORC-XUFQXPK4YJ.334d59` |  |
-| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -0.113 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014 | Table 3, p. 4, row 6; `ORC-KVZPQN4KHH.a611a9` |  |
-| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | 0.2 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014 | Table 3, p. 4, row 5; `ORC-H4NKUXML7D.b09f14` |  |
-| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -6.38 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 8; `ORC-JP5XRFTHM7.97fd78` |  |
-| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -4.33 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 7; `ORC-PJB2QNLY32.d40d6e` |  |
-| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -2.85 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014 | Table 3, p. 4, row 9; `ORC-FJFK6YCWPH.271d7b` |  |
-| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -1.515 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014 | Table 3, p. 4, row 10; `ORC-PV2TBSQX43.822ba6` |  |
-| Fe2Tm |  | -13.4 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2014; _cites Meschel 2013_ [doi](https://doi.org/10.1016/j.jallcom.2012.11.035) | Table 3, p. 4, row 19; `ORC-ZP36O53ECO.a79bab` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -11.53 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 23; `ORC-7V2FGD2V5U.2b67d4` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -6.7 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Dariel 1974_ [doi](https://doi.org/10.1016/0022-5088%2874%2990175-1) | Table 3, p. 4, row 18; `ORC-NN5ZZH6VCS.8920a3` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -6.5 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 17; `ORC-5Q6F5EA3XX.75ddb1` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -6.19 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 16; `ORC-D7MS5DAV4X.687fb2` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -5.98 kJ/mol-atom | 300 | experimental | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 22; `ORC-NUHO6HHWO3.48b29d` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -5.7 kJ/mol-atom | 290 | experimental | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 21; `ORC-3DFCHE5IR2.552874` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -5.042 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014 | Table 3, p. 4, row 24; `ORC-R3WXFRC5LR.8068cd` |  |
-| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -2.46 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014 | Table 3, p. 4, row 25; `ORC-WPCS2KBO5J.ff88ae` |  |
+| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -2.35 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 4; `ORC-V2RQFASPYZ.4665ac` |  |
+| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -2.22 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 1; `ORC-VYOR75JX5X.af54eb` |  |
+| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -2 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014; _cites De 1988_ | Table 3, p. 4, row 3; `ORC-XUFQXPK4YJ.ac7f46` |  |
+| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | -0.113 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014 | Table 3, p. 4, row 6; `ORC-KVZPQN4KHH.9bb3f7` |  |
+| Fe17Tm2 | [Fe17Tm2](https://data.orchid-project.org/compounds/Fe17Tm2.html) | 0.2 kJ/mol-atom | 298.15 | model | -2.217 (mp-aaaabtim) | -2.548 (oqmd-89408) | [1] Kardellass 2014 | Table 3, p. 4, row 5; `ORC-H4NKUXML7D.4c17ed` |  |
+| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -6.38 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 8; `ORC-JP5XRFTHM7.53d769` |  |
+| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -4.33 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 7; `ORC-PJB2QNLY32.bb06bd` |  |
+| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -2.85 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014 | Table 3, p. 4, row 9; `ORC-FJFK6YCWPH.02eb4f` |  |
+| Fe23Tm6 | [Fe23Tm6](https://data.orchid-project.org/compounds/Fe23Tm6.html) | -1.515 kJ/mol-atom | 298.15 | model | -8.309 (mp-aaacpxgm) | -7.986 (oqmd-30263) | [1] Kardellass 2014 | Table 3, p. 4, row 10; `ORC-PV2TBSQX43.9a0694` |  |
+| Fe2Tm |  | -13.4 kJ/mol-atom | 298.15 | DFT |  |  | [1] Kardellass 2014; _cites Meschel 2013_ [doi](https://doi.org/10.1016/j.jallcom.2012.11.035) | Table 3, p. 4, row 19; `ORC-ZP36O53ECO.4ff462` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -11.53 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 23; `ORC-7V2FGD2V5U.8a480f` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -6.7 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Dariel 1974_ [doi](https://doi.org/10.1016/0022-5088%2874%2990175-1) | Table 3, p. 4, row 18; `ORC-NN5ZZH6VCS.220a47` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -6.5 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 17; `ORC-5Q6F5EA3XX.0ad61d` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -6.19 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 16; `ORC-D7MS5DAV4X.8ef618` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -5.98 kJ/mol-atom | 300 | experimental | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 22; `ORC-NUHO6HHWO3.922848` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -5.7 kJ/mol-atom | 290 | experimental | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 21; `ORC-3DFCHE5IR2.c4285c` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -5.042 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014 | Table 3, p. 4, row 24; `ORC-R3WXFRC5LR.78cc1b` |  |
+| Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -2.46 kJ/mol-atom | 298.15 | model | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014 | Table 3, p. 4, row 25; `ORC-WPCS2KBO5J.b3c6d7` |  |
 | Fe2Tm | [Fe2Tm](https://data.orchid-project.org/compounds/Fe2Tm.html) | -2.2 kJ/mol-atom ± 2.8 | 298.15 | experimental | -13.808 (mp-aaabgmyp) | -13.506 (oqmd-17236) | [1] Kardellass 2014; _cites Meschel 2013_ [doi](https://doi.org/10.1016/j.jallcom.2012.11.035) | Table 3, p. 4, row 20; `ORC-F35LRX32BU` |  |
-| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -8.41 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 13; `ORC-ADCPLVYY3L.77bea2` |  |
-| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -5.1 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 11; `ORC-JXPWITTG5L.5d1d80` |  |
-| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -5 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014; _cites De 1988_ | Table 3, p. 4, row 12; `ORC-UH7SCJEUB5.3c6ccc` |  |
-| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -3.366 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014 | Table 3, p. 4, row 14; `ORC-IAH3PPW35K.e1d15a` |  |
-| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -2.148 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014 | Table 3, p. 4, row 15; `ORC-RTODDWTW2Z.80388c` |  |
+| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -8.41 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 13; `ORC-ADCPLVYY3L.2d3b4b` |  |
+| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -5.1 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014; _cites Kardellass 2013_ | Table 3, p. 4, row 11; `ORC-JXPWITTG5L.41d9cf` |  |
+| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -5 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014; _cites De 1988_ | Table 3, p. 4, row 12; `ORC-UH7SCJEUB5.f7bdf1` |  |
+| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -3.366 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014 | Table 3, p. 4, row 14; `ORC-IAH3PPW35K.bb4fc6` |  |
+| Fe3Tm | [Fe3Tm](https://data.orchid-project.org/compounds/Fe3Tm.html) | -2.148 kJ/mol-atom | 298.15 | model | -11.021 (mp-aaacktrr) | -11.055 (oqmd-30262) | [1] Kardellass 2014 | Table 3, p. 4, row 15; `ORC-RTODDWTW2Z.8cac52` |  |
 
 ## Other properties
 
@@ -164,47 +164,47 @@ Table: Heat capacity / entropy / enthalpy, Fe–Tm system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: ΔfS_ | 41.776 J/mol-atom/K | 290 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 21; `ORC-3DFCHE5IR2.0d65b1` |  |
-| Entropy; _printed: ΔfS_ | 37.44 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 5; `ORC-H4NKUXML7D.963479` |  |
-| Entropy; _printed: ΔfS_ | 37.87 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 6; `ORC-KVZPQN4KHH.8a056a` |  |
-| Entropy; _printed: ΔfS_ | 38.1 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 4; `ORC-V2RQFASPYZ.e723e3` |  |
-| Entropy; _printed: ΔfS_ | 39.69 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 9; `ORC-FJFK6YCWPH.9a2e46` |  |
-| Entropy; _printed: ΔfS_ | 42.34 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 8; `ORC-JP5XRFTHM7.16774f` |  |
-| Entropy; _printed: ΔfS_ | 42.92 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 10; `ORC-PV2TBSQX43.565cc0` |  |
-| Entropy; _printed: ΔfS_ | 42.67 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 23; `ORC-7V2FGD2V5U.6e8efa` |  |
-| Entropy; _printed: ΔfS (▼ experimental data)_ | 42.52 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014 | Table 3, p. 4, row 26; `ORC-QI2OQCE5ZB` |  |
-| Entropy; _printed: ΔfS_ | 44.61 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 24; `ORC-R3WXFRC5LR.ed093c` |  |
-| Entropy; _printed: ΔfS_ | 49.37 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 25; `ORC-WPCS2KBO5J.d7ea67` |  |
-| Entropy; _printed: ΔfS_ | 42.75 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 13; `ORC-ADCPLVYY3L.137aea` |  |
-| Entropy; _printed: ΔfS_ | 42.57 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 14; `ORC-IAH3PPW35K.bd3d91` |  |
-| Entropy; _printed: ΔfS_ | 45.03 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 15; `ORC-RTODDWTW2Z.60c4e6` |  |
-| Entropy; _printed: ΔfS_ | 42.72 J/mol-atom/K | 300 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 22; `ORC-NUHO6HHWO3.8dcb77` |  |
-| Heat capacity; _printed: Cp_ | 27.77 J/mol-atom/K | 290 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 21; `ORC-3DFCHE5IR2.11713e` |  |
-| Heat capacity; _printed: Cp_ | 29.36 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 5; `ORC-H4NKUXML7D.669e30` |  |
-| Heat capacity; _printed: Cp_ | 24.7 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 6; `ORC-KVZPQN4KHH.60972e` |  |
-| Heat capacity; _printed: Cp_ | 27.08 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 9; `ORC-FJFK6YCWPH.78a7cc` |  |
-| Heat capacity; _printed: Cp_ | 24.96 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 10; `ORC-PV2TBSQX43.0e1a95` |  |
-| Heat capacity; _printed: Cp_ | 26.64 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 24; `ORC-R3WXFRC5LR.bd106c` |  |
-| Heat capacity; _printed: Cp_ | 25.29 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 25; `ORC-WPCS2KBO5J.88df97` |  |
-| Heat capacity; _printed: Cp_ | 26.09 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 14; `ORC-IAH3PPW35K.01ae08` |  |
-| Heat capacity; _printed: Cp_ | 25.07 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 15; `ORC-RTODDWTW2Z.531fa1` |  |
-| Heat capacity; _printed: Cp_ | 28.07 J/mol-atom/K | 300 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 22; `ORC-NUHO6HHWO3.b76be8` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 4.88 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 12; `ORC-D45F3HMZDK.edcd13` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 4.66 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 11; `ORC-YZ6SXWRMVS.47cf3d` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 2.12 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 13; `ORC-5LVOXXRZEE.ba16da` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 2.07 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 14; `ORC-IPOZDFKGUU.b3d4dd` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 1.36 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 18; `ORC-HXYWUWZTXW.630f53` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 1.35 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 17; `ORC-XWHBMO527K.e07c3e` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 0.97 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 16; `ORC-CWGB64NWWM.142750` |  |
-| cpm contribution; _printed: 0C298.15 p mag_ | 1.02 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 15; `ORC-UEKBFOMXT5.d10ad5` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -0.89 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 12; `ORC-D45F3HMZDK.b01e39` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -0.43 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 11; `ORC-YZ6SXWRMVS.a7936e` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -3.23 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 13; `ORC-5LVOXXRZEE.d1c92c` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -3.31 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 14; `ORC-IPOZDFKGUU.7fa045` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -4.74 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 18; `ORC-HXYWUWZTXW.1a4fe1` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -4.75 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 17; `ORC-XWHBMO527K.986a0a` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -2.46 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 16; `ORC-CWGB64NWWM.34cbda` |  |
-| sm magnetic; _printed: 0S298.15 mag_ | -2.46 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 15; `ORC-UEKBFOMXT5.6b49a2` |  |
+| Entropy; _printed: ΔfS_ | 41.776 J/mol-atom/K | 290 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 21; `ORC-3DFCHE5IR2.044977` |  |
+| Entropy; _printed: ΔfS_ | 37.44 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 5; `ORC-H4NKUXML7D.ccf889` |  |
+| Entropy; _printed: ΔfS_ | 37.87 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 6; `ORC-KVZPQN4KHH.2cb34c` |  |
+| Entropy; _printed: ΔfS_ | 38.1 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 4; `ORC-V2RQFASPYZ.f1a589` |  |
+| Entropy; _printed: ΔfS_ | 39.69 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 9; `ORC-FJFK6YCWPH.bec085` |  |
+| Entropy; _printed: ΔfS_ | 42.34 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 8; `ORC-JP5XRFTHM7.fd9d14` |  |
+| Entropy; _printed: ΔfS_ | 42.92 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 10; `ORC-PV2TBSQX43.cf23dd` |  |
+| Entropy; _printed: ΔfS_ | 42.67 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 23; `ORC-7V2FGD2V5U.2eb11c` |  |
+| Entropy; _printed: ΔfS (▼ experimental data)_ | 42.52 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014 | Table 3, p. 4, row 26; `ORC-QI2OQCE5ZB.598e49` |  |
+| Entropy; _printed: ΔfS_ | 44.61 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 24; `ORC-R3WXFRC5LR.b646e3` |  |
+| Entropy; _printed: ΔfS_ | 49.37 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 25; `ORC-WPCS2KBO5J.a2f5c4` |  |
+| Entropy; _printed: ΔfS_ | 42.75 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014; _cites Konar 2012_ | Table 3, p. 4, row 13; `ORC-ADCPLVYY3L.e56c86` |  |
+| Entropy; _printed: ΔfS_ | 42.57 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 14; `ORC-IAH3PPW35K.d09b82` |  |
+| Entropy; _printed: ΔfS_ | 45.03 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 15; `ORC-RTODDWTW2Z.c6dccd` |  |
+| Entropy; _printed: ΔfS_ | 42.72 J/mol-atom/K | 300 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 22; `ORC-NUHO6HHWO3.65de78` |  |
+| Heat capacity; _printed: Cp_ | 27.77 J/mol-atom/K | 290 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 21; `ORC-3DFCHE5IR2.1f47a6` |  |
+| Heat capacity; _printed: Cp_ | 29.36 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 5; `ORC-H4NKUXML7D.385078` |  |
+| Heat capacity; _printed: Cp_ | 24.7 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 6; `ORC-KVZPQN4KHH.4ece5b` |  |
+| Heat capacity; _printed: Cp_ | 27.08 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 9; `ORC-FJFK6YCWPH.477257` |  |
+| Heat capacity; _printed: Cp_ | 24.96 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 10; `ORC-PV2TBSQX43.241b38` |  |
+| Heat capacity; _printed: Cp_ | 26.64 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 24; `ORC-R3WXFRC5LR.8c2950` |  |
+| Heat capacity; _printed: Cp_ | 25.29 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 25; `ORC-WPCS2KBO5J.cd8bd5` |  |
+| Heat capacity; _printed: Cp_ | 26.09 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 14; `ORC-IAH3PPW35K.a23f35` |  |
+| Heat capacity; _printed: Cp_ | 25.07 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 3, p. 4, row 15; `ORC-RTODDWTW2Z.3a912e` |  |
+| Heat capacity; _printed: Cp_ | 28.07 J/mol-atom/K | 300 | Fe2Tm; _alloy: Tm 0.333333_ | experimental | [1] Kardellass 2014; _cites Germano 1981_ [doi](https://doi.org/10.1103/physrevb.24.3912) | Table 3, p. 4, row 22; `ORC-NUHO6HHWO3.a6afd8` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 4.88 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 12; `ORC-D45F3HMZDK.810bdb` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 4.66 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 11; `ORC-YZ6SXWRMVS.466dc9` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 2.12 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 13; `ORC-5LVOXXRZEE.ce18bf` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 2.07 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 14; `ORC-IPOZDFKGUU.f04f6b` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 1.36 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 18; `ORC-HXYWUWZTXW.aa41b7` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 1.35 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 17; `ORC-XWHBMO527K.392623` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 0.97 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 16; `ORC-CWGB64NWWM.b4b29e` |  |
+| cpm contribution; _printed: 0C298.15 p mag_ | 1.02 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 15; `ORC-UEKBFOMXT5.48b172` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -0.89 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 12; `ORC-D45F3HMZDK.100b86` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -0.43 J/mol-atom/K | 298.15 | Fe17Tm2; _alloy: Tm 0.105263_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 11; `ORC-YZ6SXWRMVS.2c79ec` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -3.23 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 13; `ORC-5LVOXXRZEE.98d5ad` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -3.31 J/mol-atom/K | 298.15 | Fe23Tm6; _alloy: Tm 0.206897_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 14; `ORC-IPOZDFKGUU.b35161` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -4.74 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 18; `ORC-HXYWUWZTXW.ee4082` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -4.75 J/mol-atom/K | 298.15 | Fe2Tm; _alloy: Tm 0.333333_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 17; `ORC-XWHBMO527K.6a830f` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -2.46 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014; _cites Dinsdale 1991_ [doi](https://doi.org/10.1016/0364-5916%2891%2990030-n) | Table 9, p. 11, row 16; `ORC-CWGB64NWWM.4a5d86` |  |
+| sm magnetic; _printed: 0S298.15 mag_ | -2.46 J/mol-atom/K | 298.15 | Fe3Tm; _alloy: Tm 0.25_ | model | [1] Kardellass 2014 | Table 9, p. 11, row 15; `ORC-UEKBFOMXT5.f7915f` |  |
 
 ## Sources
 
@@ -214,10 +214,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -227,42 +227,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

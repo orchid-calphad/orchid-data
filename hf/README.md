@@ -1116,9 +1116,9 @@ describes the Parquet tables in `parquet/` and `phases/`. They are derived from 
 `phase-diagrams/`, `hulls/` and `phases/` of the same release and add nothing to them; the JSON stays the reference
 format.
 
-- Release: **v2026.10** (version 2026.10; literature record store `orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v2.1.19r, text+context fixup-20261022)`)
+- Release: **v2026.10.1** (version 2026.10; literature record store `orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v2.1.19r, text+context fixup-20261022)`)
 - Status: **Version 1, machine-extracted: values were read from papers by language-model readers constrained to quote their source and checked automatically (quote verification, field-placement rule, printed-page sign checks, DFT and Kim et al. 2017 cross-checks); a hand-checked precision sample is in progress.**
-- Zenodo: eight citable datasets plus the umbrella record *ORCHID data* (doi:10.5281/zenodo.23736065), and a software record for the runnable examples (doi:10.5281/zenodo.23736043). Datasets: ORCHID-Values (doi:10.5281/zenodo.23735569), ORCHID-Values ESPEI datasets (doi:10.5281/zenodo.23735788), ORCHID-Diagrams (doi:10.5281/zenodo.23735859), ORCHID-Hulls (doi:10.5281/zenodo.23735891), ORCHID-Parity (doi:10.5281/zenodo.23735943), ORCHID-Registry (doi:10.5281/zenodo.23735970), ORCHID-Assemblages (doi:10.5281/zenodo.23735996), ORCHID-Bibliography (doi:10.5281/zenodo.23736021)
+- Zenodo: eight citable datasets plus the umbrella record *ORCHID data* (doi:10.5281/zenodo.PENDING-orchid-data), and a software record for the runnable examples (doi:10.5281/zenodo.23736043). Datasets: ORCHID-Values (doi:10.5281/zenodo.PENDING-literature), ORCHID-Values ESPEI datasets (doi:10.5281/zenodo.PENDING-espei), ORCHID-Diagrams (doi:10.5281/zenodo.PENDING-phase-diagrams), ORCHID-Hulls (doi:10.5281/zenodo.PENDING-hulls), ORCHID-Parity (doi:10.5281/zenodo.PENDING-dft-benchmark), ORCHID-Registry (doi:10.5281/zenodo.PENDING-phase-registry), ORCHID-Assemblages (doi:10.5281/zenodo.PENDING-assessed-phase-assemblages), ORCHID-Bibliography (doi:10.5281/zenodo.PENDING-bibliography)
 - Homepage: <https://orchid-project.org> · data: <https://data.orchid-project.org>
 - Field reference: `literature/SCHEMA.md`, hull format: `hulls/` (interval schema v1)
 - Builder: `tools/build_parquet.py` in the `orchid-project.org` repository (deterministic, `--check`); the
@@ -1262,8 +1262,8 @@ D. Shin (Oak Ridge National Laboratory), as part of the ORCHID project.
 equilibrium state: a quantity (`property`, e.g. `INVARIANT_TEMPERATURE`, `TRANSITION_TEMPERATURE`,
 `PHASE_COMPOSITION`, `HM_FORM`, `CPM`, `LATTICE_A`) of a chemical `system`, with the phases involved, the
 temperature and pressure at which it holds, phase compositions (`compositions`, a list of
-`{phase, element, value, basis, source}`), and the reaction for invariants. There are 73,542 values from 1,321
-papers covering 1,474 chemical systems (by number of elements: 2,770 unary, 58,050 binary, 11,853 ternary and
+`{phase, element, value, basis, source}`), and the reaction for invariants. There are 73,543 values from 1,321
+papers covering 1,474 chemical systems (by number of elements: 2,772 unary, 58,048 binary, 11,854 ternary and
 869 higher-order values), after merging 3,550 exact duplicates and 4,002 cosmetic duplicates (an UNKNOWN or
 missing phase beside a named one, the liquid printed as L or liquid, glyph variants; `merged_ids`; see
 `literature/QUALITY_FIXES.md` sections 1 and 7). 66,247 values are accepted. The literature-level consistency gates
@@ -1351,7 +1351,7 @@ formula with the experimental compilation of Kim, Meschel, Nash and Chen (Scient
 differing by more than 10 kJ/mol-atom (listed with record ids in `literature/kim2017_crosscheck.md`).
 
 **Timeframe.** Corpus papers published 1975–2025 (cited works back to the 19th century); reading done in 2026;
-release v2026.10 built 2026-10-22.
+release v2026.10.1 built 2026-10-22.
 
 ## Preprocessing
 
@@ -1398,7 +1398,7 @@ is a review verdict.
 
 ## Distribution
 
-Served at <https://data.orchid-project.org> from the `orchid-data` repository. Release v2026.10 is archived on
+Served at <https://data.orchid-project.org> from the `orchid-data` repository. Release v2026.10.1 is archived on
 Zenodo as eight datasets, each its own record and DOI, linked by the umbrella record *ORCHID data* (DataCite
 `isPartOf` / `hasPart`), and a software record (orchid-examples) for the runnable workflows; the deposition metadata and file manifests are in `zenodo/`, changes in `CHANGELOG.md`.
 A Hugging Face mirror is planned (`hf/README.md` is this card in mirror form).
@@ -1492,15 +1492,15 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
 
 | dataset | Parquet tables | DOI |
 |---|---|---|
-| ORCHID-Values | `literature_values`, `papers`, `experimental_context` | 10.5281/zenodo.23735569 |
-| ORCHID-Diagrams | `phase_diagram_index`, `phase_diagram_invariants` | 10.5281/zenodo.23735859 |
-| ORCHID-Hulls | `hull_vertices` | 10.5281/zenodo.23735891 |
-| ORCHID-Parity | `dft_parity` | 10.5281/zenodo.23735943 |
-| ORCHID-Registry | `phases`, `structure_types` | 10.5281/zenodo.23735970 |
-| ORCHID-Assemblages | `assessed_phase_assemblages` | 10.5281/zenodo.23735996 |
-| ORCHID-Values ESPEI datasets | (ESPEI JSON in `espei/`; no Parquet table) | 10.5281/zenodo.23735788 |
-| ORCHID-Bibliography | `bibliography_papers`, `bibliography_edges` | 10.5281/zenodo.23736021 |
-| ORCHID data (umbrella) | all | 10.5281/zenodo.23736065 |
+| ORCHID-Values | `literature_values`, `papers`, `experimental_context` | 10.5281/zenodo.PENDING-literature |
+| ORCHID-Diagrams | `phase_diagram_index`, `phase_diagram_invariants` | 10.5281/zenodo.PENDING-phase-diagrams |
+| ORCHID-Hulls | `hull_vertices` | 10.5281/zenodo.PENDING-hulls |
+| ORCHID-Parity | `dft_parity` | 10.5281/zenodo.PENDING-dft-benchmark |
+| ORCHID-Registry | `phases`, `structure_types` | 10.5281/zenodo.PENDING-phase-registry |
+| ORCHID-Assemblages | `assessed_phase_assemblages` | 10.5281/zenodo.PENDING-assessed-phase-assemblages |
+| ORCHID-Values ESPEI datasets | (ESPEI JSON in `espei/`; no Parquet table) | 10.5281/zenodo.PENDING-espei |
+| ORCHID-Bibliography | `bibliography_papers`, `bibliography_edges` | 10.5281/zenodo.PENDING-bibliography |
+| ORCHID data (umbrella) | all | 10.5281/zenodo.PENDING-orchid-data |
 
 ```bibtex
 @misc{orchid_literature_2026,
@@ -1509,8 +1509,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
@@ -1520,8 +1520,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
@@ -1530,8 +1530,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_dft_benchmark_2026,
@@ -1540,8 +1540,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
@@ -1551,8 +1551,8 @@ Parquet file; `literature/CITATION.txt` beside the CSV; `CITATION.cff` at the to
   version   = {2026.10},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```
@@ -1607,4 +1607,6 @@ WHERE v.system = 'CU-ZN' LIMIT 20;
 
 
 
-This is the local December correction review package for v2026.10. It contains 73,543 literature observations, 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,790 datasets and 29,206 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.
+ORCHID v2026.10.1 is a corrected version of v2026.10 with the same reporting papers. It contains 73,543 literature observations: 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified. The ESPEI bundle contains 8,790 datasets and 29,206 values; likelihood evaluation of all 8,790 datasets is finite. Every change is listed in CHANGES_v2026.10-corrected.csv. The published v2026.10 remains available at its original DOIs.
+
+The frozen October umbrella is available at https://doi.org/10.5281/zenodo.23736065; its component DOIs remain unchanged.

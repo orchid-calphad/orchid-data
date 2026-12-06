@@ -1,10 +1,10 @@
 # Al–Mg–Zn system
 
-> Al–Mg–Zn system: 161 accepted literature values (phase equilibrium 78, invariant reaction 76, phase transition 7) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Al–Mg–Zn system: 165 accepted literature values (phase equilibrium 78, invariant reaction 76, phase transition 11) and 0 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AL-MG-ZN.html · Markdown: https://data.orchid-project.org/systems/AL-MG-ZN.md
 
-161 accepted literature values from 3 paper(s) (experimental 94, model 46, unspecified 21); 0 calculated phase diagram(s). 29 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+165 accepted literature values from 3 paper(s) (experimental 98, model 46, unspecified 21); 0 calculated phase diagram(s). 25 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
 Data: [JSON](https://data.orchid-project.org/literature/systems/AL-MG-ZN.json) · [CSV](https://data.orchid-project.org/systems/AL-MG-ZN.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-MG-ZN) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-MG-ZN.html) · [Markdown](https://data.orchid-project.org/systems/AL-MG-ZN.md)
 
@@ -12,7 +12,7 @@ Table: Accepted values by evidence class
 
 | Evidence class | Values |
 |---|---:|
-| experimental | 94 |
+| experimental | 98 |
 | model | 46 |
 | unspecified | 21 |
 
@@ -21,7 +21,7 @@ Table: Accepted values by property group
 | Property group | Values |
 |---|---:|
 | invariant reaction | 76 |
-| phase transition | 7 |
+| phase transition | 11 |
 | phase equilibrium | 78 |
 
 ## Invariant reactions (literature)
@@ -109,16 +109,20 @@ Table: Invariant reactions reported in the literature for the Al–Mg–Zn syste
 
 ## Other properties
 
-### Phase transition (7)
+### Phase transition (11)
 
 Table: Phase transition, Al–Mg–Zn system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
 | Phase transition | 633 K | 633 | L + γ + (Mg) + Φ; _alloy: Al 0.25, Mg 0.55, Zn 0.2_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 12; `ORC-UZ35QLJQOA` |  |
+| Phase transition | 634 K | 634 | τ + Φ + L; _alloy: Al 0.2, Mg 0.48, Zn 0.32_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 15; `ORC-BGGP4OWJ4Z.351e13` |  |
+| Phase transition | 649 K | 649 | L + τ + Φ; _alloy: Al 0.2, Mg 0.54, Zn 0.26_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 14; `ORC-ANUW53AA3I.14069c` |  |
 | Phase transition | 663 K | 663 | L + γ + τ + Φ; _alloy: Al 0.28, Mg 0.54, Zn 0.18_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 10; `ORC-M7KEIFUAW5` |  |
 | Phase transition | 663 K | 663 | L + γ + τ + Φ; _alloy: Al 0.28, Mg 0.52, Zn 0.2_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 11; `ORC-T3UNHHQNQS` |  |
 | Phase transition | 665 K | 665 | L + γ + τ + Φ; _alloy: Al 0.3, Mg 0.48, Zn 0.22_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 6; `ORC-RSBWX6IWOK` |  |
+| Phase transition | 748 K | 748 | τ + L; _alloy: Al 0.2, Mg 0.4, Zn 0.4_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 17; `ORC-UXCJR4O5QA.6649a6` |  |
+| Phase transition | 752 K | 752 | L + τ + (Al) + MgZn2; _alloy: Al 0.2, Mg 0.32, Zn 0.48_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 19; `ORC-OUVLFC364W.850c18` |  |
 | Phase transition | 756 K | 756 | L + (Al) + τ; _alloy: Al 0.3, Mg 0.32, Zn 0.38_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 9; `ORC-RV3PRLD2WD` |  |
 | Phase transition | 799 K | 799 | L + MgZn2 + τ; _alloy: Al 0.2, Mg 0.36, Zn 0.44_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 18; `ORC-HKN7ZBOXGB` |  |
 | Phase transition | 800 K | 800 | L + MgZn2 + τ; _alloy: Al 0.18, Mg 0.36, Zn 0.46_ | experimental | [1] Liang 1998 | Table 3, p. 6, row 21; `ORC-YPECYAAWPS` |  |
@@ -218,8 +222,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -229,22 +233,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

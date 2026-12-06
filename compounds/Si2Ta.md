@@ -16,16 +16,16 @@ Table: Enthalpy of formation of Si2Ta reported in the literature (12)
 |---:|---|---:|---|---|---|---|---|---|
 | -46 kJ/mol-atom ± 2.5 | TaSi2 | 298.15 | experimental |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2897%2900528-8) | Table 2, p. 6, row 45; `ORC-CSRPNY5H5K.b67f6d` |  |
 | -46 kJ/mol-atom ± 2.5 | Si0.6667Ta0.3333 | 1473 | experimental | DSC. | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900747-6) | Table 2, p. 2, row 7; `ORC-M3FHPP37LD.5251f4` |  |
-| -43.332 kJ/mol-atom | Si0.6667Ta0.3333 | 1760.5 | experimental | Kundsen eff. Method | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 4; `ORC-OLNLWPIRLP.a9a6fd` |  |
-| -39.7 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | experimental | Method unknown | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Kubaschewski 1968_ | Table 2, p. 2, row 3; `ORC-GBN3NM56LI.8ae575` |  |
-| -38.8 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | experimental | Calorimetric method | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 2, row 2; `ORC-IT2F53DXDU.3e331b` |  |
-| -38.8 kJ/mol-atom | TaSi2 | 298.15 | experimental |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 6, row 47; `ORC-KKXKQQTQYQ.01cdd0` |  |
+| -43.332 kJ/mol-atom | Si0.6667Ta0.3333 | 1760.5 | experimental | Kundsen eff. Method | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Myers 1957_ [doi](https://doi.org/10.1021/ja01560a007) | Table 2, p. 2, row 4; `ORC-OLNLWPIRLP.6886c7` |  |
+| -39.7 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | experimental | Method unknown | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Kubaschewski 1968_ | Table 2, p. 2, row 3; `ORC-GBN3NM56LI.7eef35` |  |
+| -38.8 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | experimental | Calorimetric method | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 2, row 2; `ORC-IT2F53DXDU.9c9113` |  |
+| -38.8 kJ/mol-atom | TaSi2 | 298.15 | experimental |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Robins 1955_ [doi](https://doi.org/10.1016/0001-6160%2855%2990120-6) | Table 2, p. 6, row 47; `ORC-KKXKQQTQYQ.6485fa` |  |
 | -32.4 kJ/mol-atom ± 14 | TaSi2 | 298.15 | experimental |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Myers 1957_ | Table 2, p. 6, row 44; `ORC-BWMYBQKAXC.7f8664` |  |
 | -22.6 kJ/mol-atom ± 7.8 | TaSi2 | 298.15 | experimental |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Levine 1969_ [doi](https://doi.org/10.1149/1.2411545) | Table 2, p. 6, row 46; `ORC-5NFY4V4SRX.e93013` |  |
-| -46.0991 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | model | Optimization | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.c154c6` |  |
-| -44 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | model | Prediction | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 5; `ORC-KHEAR6YM4N.2832a2` |  |
-| -41.1 kJ/mol-atom | TaSi2 | 0 | model |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 48; `ORC-PPNMZ3C2DK.0bc9ac` |  |
-| -46.7 kJ/mol-atom | TaSi2 | 0 | unspecified |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013 | Table 2, p. 6, row 43; `ORC-CGEXAEJBAB.859092` |  |
+| -46.0991 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | model | Optimization | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013 | Table 2, p. 2, row 6; `ORC-52ICL23NCF.3084be` |  |
+| -44 kJ/mol-atom | Si0.6667Ta0.3333 | 298.15 | model | Prediction | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [2] Drouelle 2013; _cites F 1988_ | Table 2, p. 2, row 5; `ORC-KHEAR6YM4N.21289f` |  |
+| -41.1 kJ/mol-atom | TaSi2 | 0 | model |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013; _cites Guo 2009_ [doi](https://doi.org/10.1007/s11669-009-9579-x) | Table 2, p. 6, row 48; `ORC-PPNMZ3C2DK.d5e1a8` |  |
+| -46.7 kJ/mol-atom | TaSi2 | 0 | unspecified |  | [Si–Ta](https://data.orchid-project.org/systems/SI-TA.html) | [1] Broz 2013 | Table 2, p. 6, row 43; `ORC-CGEXAEJBAB.810d4e` |  |
 
 ### Uncertainty budget
 
@@ -68,9 +68,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -80,33 +80,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -131,40 +131,40 @@ Table: Mixing / partial, Ag–Mg system
 | Enthalpy of mixing; _printed: ΔmixH_ | -6.898 kJ/mol (basis unstated) ± 0.052 | 1272 | liquid; _alloy: Ag 0.8527, Mg 0.1473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 26; `ORC-HYMXJTRFFF.b91ff3` |  |
 | Enthalpy of mixing; _printed: ΔmixH_ | -2.573 kJ/mol (basis unstated) ± 0.029 | 1272 | liquid; _alloy: Ag 0.9527, Mg 0.0473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 24; `ORC-OQHUT4VFEO.69ba60` |  |
 | Enthalpy of mixing; _printed: ΔmixH_ | -8.696 kJ/mol (basis unstated) ± 0.058 | 1272 | liquid; _alloy: Ag 0.8075, Mg 0.1925_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 27; `ORC-TUJST44ZEI.1513aa` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -3.216 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2057, Mg 0.7943_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 4; `ORC-5FROBP7ARD.c6acfa` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -0.787 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.1134, Mg 0.8866_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 7; `ORC-BAO6SHD72G.b421ca` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -0.049 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.0934, Mg 0.9066_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 8; `ORC-CKTKVWFYZH.015197` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -0.289 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.0762, Mg 0.9238_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 9; `ORC-DC7O5HN2WM.540c4b` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -7.051 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2332, Mg 0.7668_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 2; `ORC-DH2IGAU4R4.c35531` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -1.382 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.1655, Mg 0.8345_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 5; `ORC-KYWYSQIVUH.30df62` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -1.708 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.1378, Mg 0.8622_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 6; `ORC-LRHV5MAEZO.137a57` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -12.73 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2484, Mg 0.7516_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 1; `ORC-UPOYVTUV5Y.408e23` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -3.499 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2197, Mg 0.7803_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 3; `ORC-XZQIWMFZYL.50983a` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -12.02 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5345, Mg 0.4655_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 20; `ORC-4DGGWXUTZP.5383fe` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -28.278 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.3333, Mg 0.6667_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 11; `ORC-4W6T3ICZIG.f0cdde` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -27.239 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.366, Mg 0.634_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 12; `ORC-5BZY5GRORQ.04095a` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -24 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4053, Mg 0.5947_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 14; `ORC-6HHKAQX3T5.404f08` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -9.973 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.516, Mg 0.484_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 19; `ORC-CEU7U6V4GF.494459` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -19.359 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4548, Mg 0.5452_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 16; `ORC-GB5GW42HLU.ac0164` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -14.526 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.2968, Mg 0.7032_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 10; `ORC-LYUSMKZDEB.c16f84` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -13.209 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5522, Mg 0.4478_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 21; `ORC-OIYJ2ORV6Q.26cc03` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -6.428 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5645, Mg 0.4355_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 22; `ORC-RNGVKEETAU.9814f3` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -8.096 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4981, Mg 0.5019_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 18; `ORC-TN3WLU6ZLT.b44a62` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -22.96 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4311, Mg 0.5689_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 15; `ORC-TUCLD4GVW5.b73136` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -25.851 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.3878, Mg 0.6122_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 13; `ORC-U2PCO2SDRR.84ee2b` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -10.127 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5777, Mg 0.4223_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 23; `ORC-YC6IQIAXZC.1c644f` |  |
-| Partial enthalpy; _printed: ΔH̄\_Ag_ | -15.688 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4782, Mg 0.5218_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 17; `ORC-YDXV67V7T2.2848eb` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -45.183 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.9012, Mg 0.0988_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 25; `ORC-2IC6G65Y5M.01b774` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -15.722 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.5919, Mg 0.4081_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 34; `ORC-2MH7Y6VAKB.70cc85` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -33.364 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.7707, Mg 0.2293_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 28; `ORC-4QWARINJIL.c701e8` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -30.577 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.7309, Mg 0.2691_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 29; `ORC-5BADYO5PR6.e406ea` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -32.182 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6979, Mg 0.3021_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 30; `ORC-CHEJLXLDTE.35536e` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -20.159 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6156, Mg 0.3844_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 33; `ORC-D2OAPRRNBX.365f88` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -27.481 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6696, Mg 0.3304_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 31; `ORC-E2ONQJJDH2.480a0e` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -19.364 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6418, Mg 0.3582_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 32; `ORC-G3F2LU73LA.ea12cd` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -42.411 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.8527, Mg 0.1473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 26; `ORC-HYMXJTRFFF.0f2870` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -54.443 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.9527, Mg 0.0473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 24; `ORC-OQHUT4VFEO.16de75` |  |
-| Partial enthalpy; _printed: ΔH̄\_Mg_ | -40.854 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.8075, Mg 0.1925_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 27; `ORC-TUJST44ZEI.32cd28` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -3.216 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2057, Mg 0.7943_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 4; `ORC-5FROBP7ARD.2f6eee` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -0.787 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.1134, Mg 0.8866_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 7; `ORC-BAO6SHD72G.fb93b2` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -0.049 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.0934, Mg 0.9066_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 8; `ORC-CKTKVWFYZH.ccceff` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -0.289 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.0762, Mg 0.9238_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 9; `ORC-DC7O5HN2WM.e53157` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -7.051 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2332, Mg 0.7668_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 2; `ORC-DH2IGAU4R4.60daa4` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -1.382 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.1655, Mg 0.8345_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 5; `ORC-KYWYSQIVUH.5919ff` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -1.708 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.1378, Mg 0.8622_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 6; `ORC-LRHV5MAEZO.935a5c` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -12.73 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2484, Mg 0.7516_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 1; `ORC-UPOYVTUV5Y.6332cd` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -3.499 kJ/mol (basis unstated) | 991 | liquid; _alloy: Ag 0.2197, Mg 0.7803_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 3; `ORC-XZQIWMFZYL.2ebbf2` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -12.02 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5345, Mg 0.4655_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 20; `ORC-4DGGWXUTZP.fc3b0b` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -28.278 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.3333, Mg 0.6667_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 11; `ORC-4W6T3ICZIG.5a8904` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -27.239 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.366, Mg 0.634_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 12; `ORC-5BZY5GRORQ.7cce69` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -24 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4053, Mg 0.5947_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 14; `ORC-6HHKAQX3T5.76510e` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -9.973 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.516, Mg 0.484_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 19; `ORC-CEU7U6V4GF.9eea64` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -19.359 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4548, Mg 0.5452_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 16; `ORC-GB5GW42HLU.4f08be` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -14.526 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.2968, Mg 0.7032_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 10; `ORC-LYUSMKZDEB.bdb4e9` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -13.209 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5522, Mg 0.4478_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 21; `ORC-OIYJ2ORV6Q.0ca437` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -6.428 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5645, Mg 0.4355_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 22; `ORC-RNGVKEETAU.babd55` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -8.096 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4981, Mg 0.5019_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 18; `ORC-TN3WLU6ZLT.f4c2a2` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -22.96 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4311, Mg 0.5689_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 15; `ORC-TUCLD4GVW5.6326bc` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -25.851 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.3878, Mg 0.6122_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 13; `ORC-U2PCO2SDRR.d14b40` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -10.127 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.5777, Mg 0.4223_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 23; `ORC-YC6IQIAXZC.4b36c7` |  |
+| Partial enthalpy; _printed: ΔH̄\_Ag_ | -15.688 kJ/mol (basis unstated) | 1141 | liquid; _alloy: Ag 0.4782, Mg 0.5218_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 17; `ORC-YDXV67V7T2.ef769b` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -45.183 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.9012, Mg 0.0988_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 25; `ORC-2IC6G65Y5M.1190bf` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -15.722 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.5919, Mg 0.4081_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 34; `ORC-2MH7Y6VAKB.dbcea6` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -33.364 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.7707, Mg 0.2293_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 28; `ORC-4QWARINJIL.9713d0` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -30.577 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.7309, Mg 0.2691_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 29; `ORC-5BADYO5PR6.01107d` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -32.182 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6979, Mg 0.3021_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 30; `ORC-CHEJLXLDTE.54ec57` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -20.159 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6156, Mg 0.3844_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 33; `ORC-D2OAPRRNBX.a2dd84` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -27.481 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6696, Mg 0.3304_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 31; `ORC-E2ONQJJDH2.f6a29a` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -19.364 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.6418, Mg 0.3582_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 32; `ORC-G3F2LU73LA.e9f70a` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -42.411 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.8527, Mg 0.1473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 26; `ORC-HYMXJTRFFF.e085ac` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -54.443 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.9527, Mg 0.0473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 24; `ORC-OQHUT4VFEO.cd8317` |  |
+| Partial enthalpy; _printed: ΔH̄\_Mg_ | -40.854 kJ/mol (basis unstated) | 1272 | liquid; _alloy: Ag 0.8075, Mg 0.1925_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 27; `ORC-TUJST44ZEI.ab3175` |  |
 
 ### Heat capacity / entropy / enthalpy (27)
 
@@ -172,33 +172,33 @@ Table: Heat capacity / entropy / enthalpy, Ag–Mg system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Heat content; _printed: H_DISS-Mg_ | -11 J | 991 | liquid; _alloy: Ag 0.2332, Mg 0.7668_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 2; `ORC-DH2IGAU4R4.dc1328` |  |
-| Heat content; _printed: H_DISS-Mg_ | -10 J | 991 | liquid; _alloy: Ag 0.1655, Mg 0.8345_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 5; `ORC-KYWYSQIVUH.cfe34b` |  |
-| Heat content; _printed: H_DISS-Mg_ | -12 J | 991 | liquid; _alloy: Ag 0.1378, Mg 0.8622_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 6; `ORC-LRHV5MAEZO.a30620` |  |
-| Heat content; _printed: H_DISS-Mg_ | -225 J | 991 | liquid; _alloy: Ag 0.2484, Mg 0.7516_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 1; `ORC-UPOYVTUV5Y.8956d7` |  |
-| Heat content; _printed: H_DISS-Ag_ | -17 J | 1141 | liquid; _alloy: Ag 0.5345, Mg 0.4655_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 20; `ORC-4DGGWXUTZP.5e6533` |  |
-| Heat content; _printed: H_DISS-Ag_ | -37 J | 1141 | liquid; _alloy: Ag 0.3333, Mg 0.6667_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 11; `ORC-4W6T3ICZIG.c89893` |  |
-| Heat content; _printed: H_DISS-Ag_ | -36 J | 1141 | liquid; _alloy: Ag 0.366, Mg 0.634_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 12; `ORC-5BZY5GRORQ.a63565` |  |
-| Heat content; _printed: H_DISS-Ag_ | -20 J | 1141 | liquid; _alloy: Ag 0.4053, Mg 0.5947_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 14; `ORC-6HHKAQX3T5.945bc9` |  |
-| Heat content; _printed: H_DISS-Ag_ | -12 J | 1141 | liquid; _alloy: Ag 0.516, Mg 0.484_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 19; `ORC-CEU7U6V4GF.6d8b6e` |  |
-| Heat content; _printed: H_DISS-Ag_ | -25 J | 1141 | liquid; _alloy: Ag 0.4548, Mg 0.5452_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 16; `ORC-GB5GW42HLU.2fb707` |  |
-| Heat content; _printed: H_DISS-Ag_ | -19 J | 1141 | liquid; _alloy: Ag 0.5522, Mg 0.4478_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 21; `ORC-OIYJ2ORV6Q.5f109a` |  |
-| Heat content; _printed: H_DISS-Ag_ | -10 J | 1141 | liquid; _alloy: Ag 0.4981, Mg 0.5019_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 18; `ORC-TN3WLU6ZLT.7488a2` |  |
-| Heat content; _printed: H_DISS-Ag_ | -30 J | 1141 | liquid; _alloy: Ag 0.4311, Mg 0.5689_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 15; `ORC-TUCLD4GVW5.b73fc7` |  |
-| Heat content; _printed: H_DISS-Ag_ | -25 J | 1141 | liquid; _alloy: Ag 0.3878, Mg 0.6122_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 13; `ORC-U2PCO2SDRR.0b9a3f` |  |
-| Heat content; _printed: H_DISS-Ag_ | -12 J | 1141 | liquid; _alloy: Ag 0.5777, Mg 0.4223_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 23; `ORC-YC6IQIAXZC.b7a64a` |  |
-| Heat content; _printed: H_DISS-Ag_ | -22 J | 1141 | liquid; _alloy: Ag 0.4782, Mg 0.5218_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 17; `ORC-YDXV67V7T2.ae2359` |  |
-| Heat content; _printed: H_DISS-Mg_ | -73 J | 1272 | liquid; _alloy: Ag 0.9012, Mg 0.0988_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 25; `ORC-2IC6G65Y5M.794833` |  |
-| Heat content; _printed: H_DISS-Mg_ | -27 J | 1272 | liquid; _alloy: Ag 0.5919, Mg 0.4081_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 34; `ORC-2MH7Y6VAKB.640de0` |  |
-| Heat content; _printed: H_DISS-Mg_ | -53 J | 1272 | liquid; _alloy: Ag 0.7707, Mg 0.2293_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 28; `ORC-4QWARINJIL.f39684` |  |
-| Heat content; _printed: H_DISS-Mg_ | -58 J | 1272 | liquid; _alloy: Ag 0.7309, Mg 0.2691_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 29; `ORC-5BADYO5PR6.f9f817` |  |
-| Heat content; _printed: H_DISS-Mg_ | -56 J | 1272 | liquid; _alloy: Ag 0.6979, Mg 0.3021_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 30; `ORC-CHEJLXLDTE.8d317c` |  |
-| Heat content; _printed: H_DISS-Mg_ | -36 J | 1272 | liquid; _alloy: Ag 0.6156, Mg 0.3844_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 33; `ORC-D2OAPRRNBX.569205` |  |
-| Heat content; _printed: H_DISS-Mg_ | -45 J | 1272 | liquid; _alloy: Ag 0.6696, Mg 0.3304_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 31; `ORC-E2ONQJJDH2.bb5337` |  |
-| Heat content; _printed: H_DISS-Mg_ | -34 J | 1272 | liquid; _alloy: Ag 0.6418, Mg 0.3582_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 32; `ORC-G3F2LU73LA.d9b650` |  |
-| Heat content; _printed: H_DISS-Mg_ | -72 J | 1272 | liquid; _alloy: Ag 0.8527, Mg 0.1473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 26; `ORC-HYMXJTRFFF.cccdd4` |  |
-| Heat content; _printed: H_DISS-Mg_ | -72 J | 1272 | liquid; _alloy: Ag 0.9527, Mg 0.0473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 24; `ORC-OQHUT4VFEO.40cd36` |  |
-| Heat content; _printed: H_DISS-Mg_ | -72 J | 1272 | liquid; _alloy: Ag 0.8075, Mg 0.1925_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 27; `ORC-TUJST44ZEI.3a50b8` |  |
+| Heat content; _printed: H_DISS-Mg_ | -11 J | 991 | liquid; _alloy: Ag 0.2332, Mg 0.7668_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 2; `ORC-DH2IGAU4R4.f82f81` |  |
+| Heat content; _printed: H_DISS-Mg_ | -10 J | 991 | liquid; _alloy: Ag 0.1655, Mg 0.8345_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 5; `ORC-KYWYSQIVUH.5c0aa5` |  |
+| Heat content; _printed: H_DISS-Mg_ | -12 J | 991 | liquid; _alloy: Ag 0.1378, Mg 0.8622_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 6; `ORC-LRHV5MAEZO.b3d435` |  |
+| Heat content; _printed: H_DISS-Mg_ | -225 J | 991 | liquid; _alloy: Ag 0.2484, Mg 0.7516_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 1; `ORC-UPOYVTUV5Y.d6b41d` |  |
+| Heat content; _printed: H_DISS-Ag_ | -17 J | 1141 | liquid; _alloy: Ag 0.5345, Mg 0.4655_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 20; `ORC-4DGGWXUTZP.665aa6` |  |
+| Heat content; _printed: H_DISS-Ag_ | -37 J | 1141 | liquid; _alloy: Ag 0.3333, Mg 0.6667_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 11; `ORC-4W6T3ICZIG.613862` |  |
+| Heat content; _printed: H_DISS-Ag_ | -36 J | 1141 | liquid; _alloy: Ag 0.366, Mg 0.634_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 12; `ORC-5BZY5GRORQ.70a013` |  |
+| Heat content; _printed: H_DISS-Ag_ | -20 J | 1141 | liquid; _alloy: Ag 0.4053, Mg 0.5947_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 14; `ORC-6HHKAQX3T5.2349bb` |  |
+| Heat content; _printed: H_DISS-Ag_ | -12 J | 1141 | liquid; _alloy: Ag 0.516, Mg 0.484_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 19; `ORC-CEU7U6V4GF.e4732f` |  |
+| Heat content; _printed: H_DISS-Ag_ | -25 J | 1141 | liquid; _alloy: Ag 0.4548, Mg 0.5452_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 16; `ORC-GB5GW42HLU.67ed7d` |  |
+| Heat content; _printed: H_DISS-Ag_ | -19 J | 1141 | liquid; _alloy: Ag 0.5522, Mg 0.4478_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 21; `ORC-OIYJ2ORV6Q.ecfff0` |  |
+| Heat content; _printed: H_DISS-Ag_ | -10 J | 1141 | liquid; _alloy: Ag 0.4981, Mg 0.5019_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 18; `ORC-TN3WLU6ZLT.c27ca2` |  |
+| Heat content; _printed: H_DISS-Ag_ | -30 J | 1141 | liquid; _alloy: Ag 0.4311, Mg 0.5689_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 15; `ORC-TUCLD4GVW5.ed1c3d` |  |
+| Heat content; _printed: H_DISS-Ag_ | -25 J | 1141 | liquid; _alloy: Ag 0.3878, Mg 0.6122_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 13; `ORC-U2PCO2SDRR.92f9a2` |  |
+| Heat content; _printed: H_DISS-Ag_ | -12 J | 1141 | liquid; _alloy: Ag 0.5777, Mg 0.4223_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 23; `ORC-YC6IQIAXZC.ad66ef` |  |
+| Heat content; _printed: H_DISS-Ag_ | -22 J | 1141 | liquid; _alloy: Ag 0.4782, Mg 0.5218_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 17; `ORC-YDXV67V7T2.3acf43` |  |
+| Heat content; _printed: H_DISS-Mg_ | -73 J | 1272 | liquid; _alloy: Ag 0.9012, Mg 0.0988_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 25; `ORC-2IC6G65Y5M.f44c60` |  |
+| Heat content; _printed: H_DISS-Mg_ | -27 J | 1272 | liquid; _alloy: Ag 0.5919, Mg 0.4081_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 34; `ORC-2MH7Y6VAKB.a49fb4` |  |
+| Heat content; _printed: H_DISS-Mg_ | -53 J | 1272 | liquid; _alloy: Ag 0.7707, Mg 0.2293_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 28; `ORC-4QWARINJIL.a9242c` |  |
+| Heat content; _printed: H_DISS-Mg_ | -58 J | 1272 | liquid; _alloy: Ag 0.7309, Mg 0.2691_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 29; `ORC-5BADYO5PR6.1d6149` |  |
+| Heat content; _printed: H_DISS-Mg_ | -56 J | 1272 | liquid; _alloy: Ag 0.6979, Mg 0.3021_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 30; `ORC-CHEJLXLDTE.481aba` |  |
+| Heat content; _printed: H_DISS-Mg_ | -36 J | 1272 | liquid; _alloy: Ag 0.6156, Mg 0.3844_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 33; `ORC-D2OAPRRNBX.2d32b2` |  |
+| Heat content; _printed: H_DISS-Mg_ | -45 J | 1272 | liquid; _alloy: Ag 0.6696, Mg 0.3304_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 31; `ORC-E2ONQJJDH2.a39d67` |  |
+| Heat content; _printed: H_DISS-Mg_ | -34 J | 1272 | liquid; _alloy: Ag 0.6418, Mg 0.3582_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 32; `ORC-G3F2LU73LA.e2174f` |  |
+| Heat content; _printed: H_DISS-Mg_ | -72 J | 1272 | liquid; _alloy: Ag 0.8527, Mg 0.1473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 26; `ORC-HYMXJTRFFF.fbc745` |  |
+| Heat content; _printed: H_DISS-Mg_ | -72 J | 1272 | liquid; _alloy: Ag 0.9527, Mg 0.0473_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 24; `ORC-OQHUT4VFEO.6a3571` |  |
+| Heat content; _printed: H_DISS-Mg_ | -72 J | 1272 | liquid; _alloy: Ag 0.8075, Mg 0.1925_ | experimental | [1] Dębski 2022 | Table 2, p. 5, row 27; `ORC-TUJST44ZEI.f9e868` |  |
 
 ### Crystal structure (9)
 
@@ -238,10 +238,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -251,42 +251,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

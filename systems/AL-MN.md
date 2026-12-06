@@ -253,26 +253,26 @@ Table: Enthalpies of formation, Al–Mn system (21)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -23.65 kJ/mol-atom |  | model | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 8; `ORC-ELF7OC3R5S` |  |
-| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -23.65 kJ/mol-atom |  | model | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [3] Jansson 1992 | Table II, p. 4, row 14; `ORC-LS7J7G65TO` |  |
-| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -22.75 kJ/mol-atom |  | model | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [2] Liu 1999 | Table 4, p. 12, row 7; `ORC-MTRPLBUOLY` |  |
+| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -23.65 kJ/mol-atom |  | model | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 8; `ORC-ELF7OC3R5S.74210d` |  |
+| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -23.65 kJ/mol-atom |  | model | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [3] Jansson 1992 | Table II, p. 4, row 14; `ORC-LS7J7G65TO.ebeaf7` |  |
+| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -22.75 kJ/mol-atom |  | model | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [2] Liu 1999 | Table 4, p. 12, row 7; `ORC-MTRPLBUOLY.05fe8a` |  |
 | Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -21.21 kJ/mol-atom ± 1.05 | 298.15 | experimental | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [2] Liu 1999; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table 4, p. 12, row 9; `ORC-B526IZJXFO` |  |
-| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -21.21 kJ/mol-atom | 298.15 | experimental | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 15; `ORC-W2L2RQ4JHH` |  |
-| Al4Mn |  | -21.67 kJ/mol-atom | 298.15 | experimental |  |  | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 13; `ORC-OSPAOF2OZO` |  |
+| Al11Mn4 | [Al11Mn4](https://data.orchid-project.org/compounds/Al11Mn4.html) | -21.21 kJ/mol-atom | 298.15 | experimental | -26.725 (mp-aaaaaefw) | -26.617 (oqmd-2782) | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 15; `ORC-W2L2RQ4JHH.a7216b` |  |
+| Al4Mn |  | -21.67 kJ/mol-atom | 298.15 | experimental |  |  | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 13; `ORC-OSPAOF2OZO.1fa99c` |  |
 | Al4Mn |  | -21.67 kJ/mol-atom ± 1.05 | 298.15 | experimental |  |  | [2] Liu 1999; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table 4, p. 12, row 6; `ORC-U7OZ5EQM2Y` |  |
-| Al4Mn |  | -21.23 kJ/mol-atom |  | model |  |  | [2] Liu 1999 | Table 4, p. 12, row 4; `ORC-MT4ZQQEXS3` |  |
-| Al4Mn |  | -21.13 kJ/mol-atom |  | model |  |  | [3] Jansson 1992 | Table II, p. 4, row 12; `ORC-AO23WJEWFQ` |  |
-| Al4Mn |  | -21.13 kJ/mol-atom |  | model |  |  | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 5; `ORC-N6QSSBU3JL` |  |
-| Al6Mn | [Al6Mn](https://data.orchid-project.org/compounds/Al6Mn.html) | -15.06 kJ/mol-atom |  | model | -16.759 (mp-aaaaaagr) | -16.648 (oqmd-10498) | [2] Liu 1999 | Table 4, p. 12, row 1; `ORC-QJSXLCRDV4` |  |
-| Al6Mn | [Al6Mn](https://data.orchid-project.org/compounds/Al6Mn.html) | -15 kJ/mol-atom |  | model | -16.759 (mp-aaaaaagr) | -16.648 (oqmd-10498) | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 2; `ORC-KQ7Q7QZPV2` |  |
+| Al4Mn |  | -21.23 kJ/mol-atom |  | model |  |  | [2] Liu 1999 | Table 4, p. 12, row 4; `ORC-MT4ZQQEXS3.c5bf53` |  |
+| Al4Mn |  | -21.13 kJ/mol-atom |  | model |  |  | [3] Jansson 1992 | Table II, p. 4, row 12; `ORC-AO23WJEWFQ.3570e8` |  |
+| Al4Mn |  | -21.13 kJ/mol-atom |  | model |  |  | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 5; `ORC-N6QSSBU3JL.83bbc7` |  |
+| Al6Mn | [Al6Mn](https://data.orchid-project.org/compounds/Al6Mn.html) | -15.06 kJ/mol-atom |  | model | -16.759 (mp-aaaaaagr) | -16.648 (oqmd-10498) | [2] Liu 1999 | Table 4, p. 12, row 1; `ORC-QJSXLCRDV4.0a64d7` |  |
+| Al6Mn | [Al6Mn](https://data.orchid-project.org/compounds/Al6Mn.html) | -15 kJ/mol-atom |  | model | -16.759 (mp-aaaaaagr) | -16.648 (oqmd-10498) | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 2; `ORC-KQ7Q7QZPV2.0f52c6` |  |
 | Al6Mn | [Al6Mn](https://data.orchid-project.org/compounds/Al6Mn.html) | -12.38 kJ/mol-atom ± 1.05 | 298.15 | experimental | -16.759 (mp-aaaaaagr) | -16.648 (oqmd-10498) | [2] Liu 1999; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table 4, p. 12, row 3; `ORC-RTETZ3U2OE` |  |
-| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -25.82 kJ/mol-atom |  | model | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999 | Table 4, p. 12, row 10; `ORC-AZYZCOIVQU.40a18a` |  |
-| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -23.74 kJ/mol-atom |  | model | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [3] Jansson 1992 | Table II, p. 4, row 16; `ORC-4NFWTMJ6RL` |  |
-| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -23.74 kJ/mol-atom |  | model | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 11; `ORC-GFWBDW2EDT.26ec24` |  |
+| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -25.82 kJ/mol-atom |  | model | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999 | Table 4, p. 12, row 10; `ORC-AZYZCOIVQU.917109` |  |
+| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -23.74 kJ/mol-atom |  | model | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [3] Jansson 1992 | Table II, p. 4, row 16; `ORC-4NFWTMJ6RL.adbf82` |  |
+| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -23.74 kJ/mol-atom |  | model | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999; _cites Jansson 1992_ [doi](https://doi.org/10.1007/bf02646113) | Table 4, p. 12, row 11; `ORC-GFWBDW2EDT.5c760b` |  |
 | Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -22.01 kJ/mol-atom ± 1.05 | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table 4, p. 12, row 12; `ORC-GW6JIXCRKE.4493dc` |  |
-| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -22.01 kJ/mol-atom | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 8; `ORC-VWD37FHGVB` |  |
+| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -22.01 kJ/mol-atom | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 8; `ORC-VWD37FHGVB.1a766d` |  |
 | Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -20.71 kJ/mol-atom ± 1.05 | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table 4, p. 12, row 12; `ORC-GW6JIXCRKE.fdd407` |  |
-| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -20.71 kJ/mol-atom | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 9; `ORC-MD7EO45O5I` |  |
+| Al8Mn5 | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -20.71 kJ/mol-atom | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [3] Jansson 1992; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table II, p. 4, row 9; `ORC-MD7EO45O5I.8577d5` |  |
 | Al8Mn5(b) | [Al8Mn5](https://data.orchid-project.org/compounds/Al8Mn5.html) | -20.71 kJ/mol-atom ± 1.05 | 298.15 | experimental | -19.01 (mp-aaacpyiq) | -18.934 (oqmd-2052217) | [2] Liu 1999; _cites Kubaschewski 1960_ [doi](https://doi.org/10.1039/tf9605600473) | Table 4, p. 12, row 13; `ORC-QIFWUAYUXL` |  |
 
 ## Other properties
@@ -302,10 +302,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -315,42 +315,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -43,28 +43,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:DIAMOND_A4, tdb:LaSn-09Idb.tdb:DIAMOND_A4, tdb:LaSn-19
 
 ### TDB models of DIAMOND_A4 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): DIAMOND_A4, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): DIAMOND_A4, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 49: PHASE DIAMOND_A4 % 1 1 !
 50: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): DIAMOND_A4, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): DIAMOND_A4, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 54: PHASE DIAMOND_A4 % 1 1 !
 55: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): DIAMOND_A4, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): DIAMOND_A4, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 55: PHASE DIAMOND_A4 % 1 1 !
 56: CONST DIAMOND_A4 : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): DIAMOND_A4, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): DIAMOND_A4, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 51: PHASE DIAMOND_A4 % 1 1 !
@@ -96,28 +96,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:BCT_A5, tdb:LaSn-09Idb.tdb:BCT_A5, tdb:LaSn-19Li-ass.t
 
 ### TDB models of BCT_A5 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): BCT_A5, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): BCT_A5, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 54: PHASE BCT_A5 % 1 1 !
 55: CONST BCT_A5 : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): BCT_A5, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): BCT_A5, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 59: PHASE BCT_A5 % 1 1 !
 60: CONST BCT_A5 : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): BCT_A5, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): BCT_A5, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 60: PHASE BCT_A5 % 1 1 !
 61: CONST BCT_A5 : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): BCT_A5, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): BCT_A5, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 56: PHASE BCT_A5 % 1 1 !
@@ -152,28 +152,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:BCC_A2, tdb:LaSn-09Idb.tdb:BCC_A2, tdb:LaSn-19Li-ass.t
 
 ### TDB models of BCC_A2 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): BCC_A2, type code %B, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): BCC_A2, type code %B, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 34: PHASE BCC_A2 %B 2 1 3 !
 35: CONST BCC_A2 : LA% SN : VA : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): BCC_A2, type code %B, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): BCC_A2, type code %B, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 39: PHASE BCC_A2 %B 2 1 3 !
 40: CONST BCC_A2 : LA% SN : VA : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): BCC_A2, type code %B, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): BCC_A2, type code %B, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 40: PHASE BCC_A2 %B 2 1 3 !
 41: CONST BCC_A2 : LA% SN : VA : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): BCC_A2, type code %B, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): BCC_A2, type code %B, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 36: PHASE BCC_A2 %B 2 1 3 !
@@ -205,28 +205,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:DHCP, tdb:LaSn-09Idb.tdb:DHCP, tdb:LaSn-19Li-ass.tdb:D
 
 ### TDB models of DHCP (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): DHCP, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): DHCP, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 44: PHASE DHCP % 1 1 !
 45: CONST DHCP : LA% SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): DHCP, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): DHCP, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 49: PHASE DHCP % 1 1 !
 50: CONST DHCP : LA% SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): DHCP, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): DHCP, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 50: PHASE DHCP % 1 1 !
 51: CONST DHCP : LA% SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): DHCP, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): DHCP, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 46: PHASE DHCP % 1 1 !
@@ -257,28 +257,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:FCC_A1, tdb:LaSn-09Idb.tdb:FCC_A1, tdb:LaSn-19Li-ass.t
 
 ### TDB models of FCC_A1 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): FCC_A1, type code %A, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): FCC_A1, type code %A, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 29: PHASE FCC_A1 %A 2 1 1 !
 30: CONST FCC_A1 : LA% SN : VA : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): FCC_A1, type code %A, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): FCC_A1, type code %A, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 34: PHASE FCC_A1 %A 2 1 1 !
 35: CONST FCC_A1 : LA% SN : VA : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): FCC_A1, type code %A, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): FCC_A1, type code %A, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 35: PHASE FCC_A1 %A 2 1 1 !
 36: CONST FCC_A1 : LA% SN : VA : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): FCC_A1, type code %A, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): FCC_A1, type code %A, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 31: PHASE FCC_A1 %A 2 1 1 !
@@ -311,28 +311,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:HCP_A3, tdb:LaSn-09Idb.tdb:HCP_A3, tdb:LaSn-19Li-ass.t
 
 ### TDB models of HCP_A3 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): HCP_A3, type code %A, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): HCP_A3, type code %A, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 39: PHASE HCP_A3 %A 2 1 0.5 !
 40: CONST HCP_A3 : SN : VA : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): HCP_A3, type code %A, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): HCP_A3, type code %A, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 44: PHASE HCP_A3 %A 2 1 0.5 !
 45: CONST HCP_A3 : SN : VA : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): HCP_A3, type code %A, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): HCP_A3, type code %A, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 45: PHASE HCP_A3 %A 2 1 0.5 !
 46: CONST HCP_A3 : SN : VA : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): HCP_A3, type code %A, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): HCP_A3, type code %A, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 41: PHASE HCP_A3 %A 2 1 0.5 !
@@ -369,28 +369,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LA11SN10, tdb:LaSn-09Idb.tdb:LA11SN10, tdb:LaSn-19Li-a
 
 ### TDB models of LA11SN10 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LA11SN10, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LA11SN10, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 70: PHASE LA11SN10 % 2 11 10 !
 71: CONST LA11SN10 : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LA11SN10, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LA11SN10, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 79: PHASE LA11SN10 % 2 0.524 0.476 !
 80: CONST LA11SN10 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LA11SN10, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LA11SN10, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 76: PHASE LA11SN10 % 2 11 10 !
 77: CONST LA11SN10 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LA11SN10, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LA11SN10, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 72: PHASE LA11SN10 % 2 11 10 !
@@ -430,28 +430,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LA2SN3, tdb:LaSn-09Idb.tdb:LA2SN3, tdb:LaSn-19Li-ass.t
 
 ### TDB models of LA2SN3 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LA2SN3, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LA2SN3, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 80: PHASE LA2SN3 % 2 2 3 !
 81: CONST LA2SN3 : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LA2SN3, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LA2SN3, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 89: PHASE LA2SN3 % 2 0.4 0.6 !
 90: CONST LA2SN3 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LA2SN3, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LA2SN3, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 86: PHASE LA2SN3 % 2 2 3 !
 87: CONST LA2SN3 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LA2SN3, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LA2SN3, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 82: PHASE LA2SN3 % 2 2 3 !
@@ -491,28 +491,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LA3SN5, tdb:LaSn-09Idb.tdb:LA3SN5, tdb:LaSn-19Li-ass.t
 
 ### TDB models of LA3SN5 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LA3SN5, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LA3SN5, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 85: PHASE LA3SN5 % 2 3 5 !
 86: CONST LA3SN5 : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LA3SN5, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LA3SN5, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 94: PHASE LA3SN5 % 2 0.375 0.625 !
 95: CONST LA3SN5 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LA3SN5, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LA3SN5, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 91: PHASE LA3SN5 % 2 3 5 !
 92: CONST LA3SN5 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LA3SN5, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LA3SN5, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 87: PHASE LA3SN5 % 2 3 5 !
@@ -550,7 +550,7 @@ _tdb: _tdb:LaSn-09Idb.tdb:LA5SN3_D88
 
 ### TDB models of LA5SN3_D88 (1): PHASE and CONSTITUENT statements as written
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LA5SN3_D88, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LA5SN3_D88, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 69: PHASE LA5SN3_D88 % 2 0.625 0.375 !
@@ -580,28 +580,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LA5SN3_D8M, tdb:LaSn-09Idb.tdb:LA5SN3_D8M, tdb:LaSn-19
 
 ### TDB models of LA5SN3_D8M (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LA5SN3_D8M, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LA5SN3_D8M, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 60: PHASE LA5SN3_D8M % 2 5 3 !
 61: CONST LA5SN3_D8M : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LA5SN3_D8M, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LA5SN3_D8M, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 64: PHASE LA5SN3_D8M % 2 0.625 0.375 !
 65: CONST LA5SN3_D8M : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LA5SN3_D8M, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LA5SN3_D8M, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 66: PHASE LA5SN3_D8M % 2 5 3 !
 67: CONST LA5SN3_D8M : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LA5SN3_D8M, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LA5SN3_D8M, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 62: PHASE LA5SN3_D8M % 2 5 3 !
@@ -642,28 +642,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LA5SN4, tdb:LaSn-09Idb.tdb:LA5SN4, tdb:LaSn-19Li-ass.t
 
 ### TDB models of LA5SN4 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LA5SN4, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LA5SN4, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 65: PHASE LA5SN4 % 2 5 4 !
 66: CONST LA5SN4 : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LA5SN4, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LA5SN4, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 74: PHASE LA5SN4 % 2 0.555 0.445 !
 75: CONST LA5SN4 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LA5SN4, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LA5SN4, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 71: PHASE LA5SN4 % 2 5 4 !
 72: CONST LA5SN4 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LA5SN4, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LA5SN4, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 67: PHASE LA5SN4 % 2 5 4 !
@@ -702,28 +702,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LASN_B33, tdb:LaSn-09Idb.tdb:LASN_B33, tdb:LaSn-19Li-a
 
 ### TDB models of LASN_B33 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LASN_B33, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LASN_B33, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 75: PHASE LASN_B33 % 2 1 1 !
 76: CONST LASN_B33 : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LASN_B33, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LASN_B33, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 84: PHASE LASN_B33 % 2 0.5 0.5 !
 85: CONST LASN_B33 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LASN_B33, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LASN_B33, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 81: PHASE LASN_B33 % 2 1 1 !
 82: CONST LASN_B33 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LASN_B33, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LASN_B33, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 77: PHASE LASN_B33 % 2 1 1 !
@@ -762,28 +762,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LASN3_L12, tdb:LaSn-09Idb.tdb:LASN3_L12, tdb:LaSn-19Li
 
 ### TDB models of LASN3_L12 (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LASN3_L12, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LASN3_L12, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 90: PHASE LASN3_L12 % 2 1 3 !
 91: CONST LASN3_L12 : LA : SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LASN3_L12, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LASN3_L12, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 99: PHASE LASN3_L12 % 2 0.25 0.75 !
 100: CONST LASN3_L12 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LASN3_L12, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LASN3_L12, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 96: PHASE LASN3_L12 % 2 1 3 !
 97: CONST LASN3_L12 : LA : SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LASN3_L12, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LASN3_L12, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 92: PHASE LASN3_L12 % 2 1 3 !
@@ -820,28 +820,28 @@ _tdb: _tdb:LaSn-00Hua.tdb:LIQUID, tdb:LaSn-09Idb.tdb:LIQUID, tdb:LaSn-19Li-ass.t
 
 ### TDB models of LIQUID (4): PHASE and CONSTITUENT statements as written
 
-[LaSn-00Hua.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-00Hua.tdb): LIQUID, type code %, sha256 `6d19dc319f4242fc…`
+[LaSn-00Hua.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-00Hua.tdb): LIQUID, type code %, sha256 `6d19dc319f4242fc…`
 
 ~~~~text
 24: PHASE LIQUID:L % 1 1 !
 25: CONST LIQUID:L : LA SN : !
 ~~~~
 
-[LaSn-09Idb.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-09Idb.tdb): LIQUID, type code %, sha256 `c160ccb92eeed473…`
+[LaSn-09Idb.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-09Idb.tdb): LIQUID, type code %, sha256 `c160ccb92eeed473…`
 
 ~~~~text
 29: PHASE LIQUID:L % 1 1 !
 30: CONST LIQUID:L : LA LASN SN : !
 ~~~~
 
-[LaSn-19Li-ass.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-ass.tdb): LIQUID, type code %, sha256 `69d495c9f2d45735…`
+[LaSn-19Li-ass.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-ass.tdb): LIQUID, type code %, sha256 `69d495c9f2d45735…`
 
 ~~~~text
 30: PHASE LIQUID:L % 1 1 !
 31: CONST LIQUID:L : LA LASN SN : !
 ~~~~
 
-[LaSn-19Li-sub.tdb](https://orchid-project.org/data/databases/sgte-binary/LaSn-19Li-sub.tdb): LIQUID, type code %, sha256 `fc06c1ddd8fbb979…`
+[LaSn-19Li-sub.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/LaSn-19Li-sub.tdb): LIQUID, type code %, sha256 `fc06c1ddd8fbb979…`
 
 ~~~~text
 26: PHASE LIQUID:L % 1 1 !
@@ -867,8 +867,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -878,22 +878,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

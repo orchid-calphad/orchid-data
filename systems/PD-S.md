@@ -81,25 +81,25 @@ Table: Enthalpies of formation, Pd–S system (20)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Pd16S7 |  | -36.601 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 10; `ORC-Z3W5WOHWDU.4acce0` |  |
-| Pd16S7 |  | -29.5 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 11; `ORC-RHOWFS3F7V.844a75` |  |
+| Pd16S7 |  | -36.601 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 10; `ORC-Z3W5WOHWDU.2b2507` |  |
+| Pd16S7 |  | -29.5 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 11; `ORC-RHOWFS3F7V.035ba8` |  |
 | Pd16S7 |  | -25.221 per mol-atom ± 1.574 | 298.15 | experimental |  |  | [1] Hu 2010; _cites Zubkov 1998_ [doi](https://doi.org/10.1006/jcht.1997.0328) | Table 2, p. 2, row 9; `ORC-YK6DLRDXGP.3056d9` |  |
-| Pd3S |  | -27.317 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 7; `ORC-G7ARZFL2LR.52039a` |  |
-| Pd3S |  | -25.4 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 8; `ORC-CNWAO6MNIZ.a55c5e` |  |
+| Pd3S |  | -27.317 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 7; `ORC-G7ARZFL2LR.0579f5` |  |
+| Pd3S |  | -25.4 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 8; `ORC-CNWAO6MNIZ.5e78bb` |  |
 | Pd3S |  | -24.125 per mol-atom ± 2.625 | 298.15 | experimental |  |  | [1] Hu 2010; _cites Zubkov 1998_ [doi](https://doi.org/10.1006/jcht.1997.0328) | Table 2, p. 2, row 6; `ORC-OVVEBYDVFJ.3102a7` |  |
-| Pd4S |  | -25.74 per mol-atom | 716.5 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 3; `ORC-C2W6JISBMP.163b5f` |  |
-| Pd4S |  | -24.328 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 2; `ORC-2QKM5XN75S.80269d` |  |
-| Pd4S |  | -22.8 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 5; `ORC-IRZ5YG6JCN.552710` |  |
+| Pd4S |  | -25.74 per mol-atom | 716.5 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 3; `ORC-C2W6JISBMP.fb2b86` |  |
+| Pd4S |  | -24.328 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 2; `ORC-2QKM5XN75S.03d7a5` |  |
+| Pd4S |  | -22.8 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 5; `ORC-IRZ5YG6JCN.03a686` |  |
 | Pd4S |  | -19.84 per mol-atom ± 2.24 | 298.15 | experimental |  |  | [1] Hu 2010; _cites Zubkov 1998_ [doi](https://doi.org/10.1006/jcht.1997.0328) | Table 2, p. 2, row 1; `ORC-KKIH2OYVOY.015691` |  |
-| Pd4S |  | -12.7 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 4; `ORC-PEXVKXTPIT.a450ed` |  |
-| PdS |  | -68.55 per mol-atom | 716.5 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 14; `ORC-Q7SRXO4G6D.8eba8c` |  |
-| PdS |  | -43.175 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 13; `ORC-HZULIYPWWO.8a0f5e` |  |
-| PdS |  | -40.3 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 16; `ORC-TSZ726KY4W.76161f` |  |
+| Pd4S |  | -12.7 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 4; `ORC-PEXVKXTPIT.47ecad` |  |
+| PdS |  | -68.55 per mol-atom | 716.5 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 14; `ORC-Q7SRXO4G6D.827e5f` |  |
+| PdS |  | -43.175 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Taylor 1985_ [doi](https://doi.org/10.1007/bf02657499) | Table 2, p. 2, row 13; `ORC-HZULIYPWWO.21c32e` |  |
+| PdS |  | -40.3 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 16; `ORC-TSZ726KY4W.a56035` |  |
 | PdS |  | -39.05 per mol-atom ± 5.5 | 298.15 | experimental |  |  | [1] Hu 2010; _cites Zubkov 1998_ [doi](https://doi.org/10.1006/jcht.1997.0328) | Table 2, p. 2, row 12; `ORC-EHUXDC47HG.026a37` |  |
-| PdS |  | -37.55 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 15; `ORC-K73IND4BFP.038398` |  |
-| PdS2 |  | -69.24 per mol-atom | 716.5 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 18; `ORC-56FPVAVGZK.01f29b` |  |
-| PdS2 |  | -30.8 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 20; `ORC-Y3E6I2YQJD.395e5f` |  |
-| PdS2 |  | -29.24 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 19; `ORC-TYZC36BY2E.22a319` |  |
+| PdS |  | -37.55 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 15; `ORC-K73IND4BFP.9e2ea4` |  |
+| PdS2 |  | -69.24 per mol-atom | 716.5 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 18; `ORC-56FPVAVGZK.420ca2` |  |
+| PdS2 |  | -30.8 per mol-atom | 0 | DFT |  |  | [1] Hu 2010 | Table 2, p. 2, row 20; `ORC-Y3E6I2YQJD.842539` |  |
+| PdS2 |  | -29.24 per mol-atom | 298.15 | experimental |  |  | [1] Hu 2010; _cites Niwa 1962_ [doi](https://doi.org/10.1246/bcsj.35.1543) | Table 2, p. 2, row 19; `ORC-TYZC36BY2E.7ebddb` |  |
 | PdS2 |  | -26.067 per mol-atom ± 4.2 | 298.15 | experimental |  |  | [1] Hu 2010; _cites Kubaschewski 1993_ | Table 2, p. 2, row 17; `ORC-6BHOH4BL6E.2d6e06` |  |
 
 ## Sources
@@ -110,10 +110,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -123,42 +123,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

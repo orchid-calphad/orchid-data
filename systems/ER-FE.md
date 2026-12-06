@@ -212,12 +212,12 @@ Table: Enthalpies of formation, Er–Fe system (6)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Fe17Er2 | [Er2Fe17](https://data.orchid-project.org/compounds/Er2Fe17.html) | -9.85 kJ/mol-atom | 298.15 | model | -1.801 (mp-aaaaacoi) | -2.176 (oqmd-91107) | [4] Zhou 2010 | Table 4, p. 3, row 1; `ORC-QNMNNIFCBL` |  |
-| Fe23Er6 | [Er6Fe23](https://data.orchid-project.org/compounds/Er6Fe23.html) | -11.1 kJ/mol-atom | 298.15 | model | -6.997 (mp-aaaaadfe) | -6.957 (oqmd-29960) | [4] Zhou 2010 | Table 4, p. 3, row 2; `ORC-W6REV2RMC4` |  |
-| Fe2Er | [ErFe2](https://data.orchid-project.org/compounds/ErFe2.html) | -12.5 kJ/mol-atom | 298.15 | model | -11.663 (mp-aaaaaasg) | -11.54 (oqmd-20826) | [4] Zhou 2010 | Table 4, p. 3, row 6; `ORC-COGLJF23S6` |  |
-| Fe2Er | [ErFe2](https://data.orchid-project.org/compounds/ErFe2.html) | -12.5 kJ/mol-atom | 298.15 | experimental | -11.663 (mp-aaaaaasg) | -11.54 (oqmd-20826) | [4] Zhou 2010; _cites Norgren 1998_ [doi](https://doi.org/10.1007/s11661-998-0351-3) | Table 4, p. 3, row 5; `ORC-H5OLRJ7EH6` |  |
-| Fe3Er | [ErFe3](https://data.orchid-project.org/compounds/ErFe3.html) | -11.6 kJ/mol-atom | 298.15 | model | -9.581 (mp-aaabgkwt) | -9.688 (oqmd-29959) | [4] Zhou 2010 | Table 4, p. 3, row 4; `ORC-COS2QTPNWM` |  |
-| Fe3Er | [ErFe3](https://data.orchid-project.org/compounds/ErFe3.html) | -7.9 kJ/mol-atom | 298.15 | experimental | -9.581 (mp-aaabgkwt) | -9.688 (oqmd-29959) | [4] Zhou 2010; _cites Norgren 1998_ [doi](https://doi.org/10.1007/s11661-998-0351-3) | Table 4, p. 3, row 3; `ORC-PHIWWIFZIB` |  |
+| Fe17Er2 | [Er2Fe17](https://data.orchid-project.org/compounds/Er2Fe17.html) | -9.85 kJ/mol-atom | 298.15 | model | -1.801 (mp-aaaaacoi) | -2.176 (oqmd-91107) | [4] Zhou 2010 | Table 4, p. 3, row 1; `ORC-QNMNNIFCBL.0f9e6a` |  |
+| Fe23Er6 | [Er6Fe23](https://data.orchid-project.org/compounds/Er6Fe23.html) | -11.1 kJ/mol-atom | 298.15 | model | -6.997 (mp-aaaaadfe) | -6.957 (oqmd-29960) | [4] Zhou 2010 | Table 4, p. 3, row 2; `ORC-W6REV2RMC4.20b0bd` |  |
+| Fe2Er | [ErFe2](https://data.orchid-project.org/compounds/ErFe2.html) | -12.5 kJ/mol-atom | 298.15 | model | -11.663 (mp-aaaaaasg) | -11.54 (oqmd-20826) | [4] Zhou 2010 | Table 4, p. 3, row 6; `ORC-COGLJF23S6.1398dd` |  |
+| Fe2Er | [ErFe2](https://data.orchid-project.org/compounds/ErFe2.html) | -12.5 kJ/mol-atom | 298.15 | experimental | -11.663 (mp-aaaaaasg) | -11.54 (oqmd-20826) | [4] Zhou 2010; _cites Norgren 1998_ [doi](https://doi.org/10.1007/s11661-998-0351-3) | Table 4, p. 3, row 5; `ORC-H5OLRJ7EH6.7a06ef` |  |
+| Fe3Er | [ErFe3](https://data.orchid-project.org/compounds/ErFe3.html) | -11.6 kJ/mol-atom | 298.15 | model | -9.581 (mp-aaabgkwt) | -9.688 (oqmd-29959) | [4] Zhou 2010 | Table 4, p. 3, row 4; `ORC-COS2QTPNWM.d91603` |  |
+| Fe3Er | [ErFe3](https://data.orchid-project.org/compounds/ErFe3.html) | -7.9 kJ/mol-atom | 298.15 | experimental | -9.581 (mp-aaabgkwt) | -9.688 (oqmd-29959) | [4] Zhou 2010; _cites Norgren 1998_ [doi](https://doi.org/10.1007/s11661-998-0351-3) | Table 4, p. 3, row 3; `ORC-PHIWWIFZIB.23bb57` |  |
 
 ## Other properties
 
@@ -248,24 +248,24 @@ Table: Mixing / partial, Er–Fe system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Enthalpy of mixing; _printed: ΔmixH_ | -6.43448 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.007_ | model | [4] Zhou 2010 | Table 5, p. 4, row 14; `ORC-2LFIJUI3RQ` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -2.86302 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.002_ | model | [4] Zhou 2010 | Table 5, p. 4, row 3; `ORC-4JLJXEF4E7` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -1.47969 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.001_ | model | [4] Zhou 2010 | Table 5, p. 4, row 1; `ORC-ADBOPGFSC6` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -8.14493 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.006_ | model | [4] Zhou 2010 | Table 5, p. 4, row 12; `ORC-CD4SG6RMBA` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -6.08152 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.005_ | model | [4] Zhou 2010 | Table 5, p. 4, row 9; `ORC-CKJ4ZXQOMQ` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -4.66667 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.001_ | model | [4] Zhou 2010 | Table 5, p. 4, row 2; `ORC-G5VBTIBU5X` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -2.05797 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.009_ | model | [4] Zhou 2010 | Table 5, p. 4, row 18; `ORC-I4CBT2DEUR` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -2.1508 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.009_ | model | [4] Zhou 2010 | Table 5, p. 4, row 17; `ORC-IGKKTLLXH2` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -4.4058 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.008_ | model | [4] Zhou 2010 | Table 5, p. 4, row 16; `ORC-ISG255IQIJ` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -7.3913 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.002_ | model | [4] Zhou 2010 | Table 5, p. 4, row 4; `ORC-JC2OEM4UH7` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -6.14653 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.006_ | model | [4] Zhou 2010 | Table 5, p. 4, row 11; `ORC-OA42MC4NBW` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -5.29093 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.004_ | model | [4] Zhou 2010 | Table 5, p. 4, row 7; `ORC-PCKEKHUA5U` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -9.15421 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.003_ | model | [4] Zhou 2010 | Table 5, p. 4, row 6; `ORC-QOGUR4EZ2A` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -5.48 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.007_ | model | [4] Zhou 2010 | Table 5, p. 4, row 13; `ORC-SEKBE6UGGV` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -9.30435 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.005_ | model | [4] Zhou 2010 | Table 5, p. 4, row 10; `ORC-V4M4VMCIXE` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -4.1664 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.003_ | model | [4] Zhou 2010 | Table 5, p. 4, row 5; `ORC-XSW6T4XHQZ` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -4.06706 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.008_ | model | [4] Zhou 2010 | Table 5, p. 4, row 15; `ORC-YUQIPNSQWU` |  |
-| Enthalpy of mixing; _printed: ΔmixH_ | -9.62319 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.004_ | model | [4] Zhou 2010 | Table 5, p. 4, row 8; `ORC-YVTGWNYORK` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -6.43448 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.007_ | model | [4] Zhou 2010 | Table 5, p. 4, row 14; `ORC-2LFIJUI3RQ.ac989c` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -2.86302 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.002_ | model | [4] Zhou 2010 | Table 5, p. 4, row 3; `ORC-4JLJXEF4E7.780688` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -1.47969 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.001_ | model | [4] Zhou 2010 | Table 5, p. 4, row 1; `ORC-ADBOPGFSC6.b0c0c0` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -8.14493 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.006_ | model | [4] Zhou 2010 | Table 5, p. 4, row 12; `ORC-CD4SG6RMBA.4adb2f` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -6.08152 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.005_ | model | [4] Zhou 2010 | Table 5, p. 4, row 9; `ORC-CKJ4ZXQOMQ.c3c307` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -4.66667 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.001_ | model | [4] Zhou 2010 | Table 5, p. 4, row 2; `ORC-G5VBTIBU5X.7ac59e` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -2.05797 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.009_ | model | [4] Zhou 2010 | Table 5, p. 4, row 18; `ORC-I4CBT2DEUR.2d05d9` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -2.1508 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.009_ | model | [4] Zhou 2010 | Table 5, p. 4, row 17; `ORC-IGKKTLLXH2.6ff2c9` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -4.4058 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.008_ | model | [4] Zhou 2010 | Table 5, p. 4, row 16; `ORC-ISG255IQIJ.9c5c08` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -7.3913 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.002_ | model | [4] Zhou 2010 | Table 5, p. 4, row 4; `ORC-JC2OEM4UH7.4aa089` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -6.14653 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.006_ | model | [4] Zhou 2010 | Table 5, p. 4, row 11; `ORC-OA42MC4NBW.4ed544` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -5.29093 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.004_ | model | [4] Zhou 2010 | Table 5, p. 4, row 7; `ORC-PCKEKHUA5U.696ce6` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -9.15421 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.003_ | model | [4] Zhou 2010 | Table 5, p. 4, row 6; `ORC-QOGUR4EZ2A.32b39d` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -5.48 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.007_ | model | [4] Zhou 2010 | Table 5, p. 4, row 13; `ORC-SEKBE6UGGV.5f4c50` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -9.30435 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.005_ | model | [4] Zhou 2010 | Table 5, p. 4, row 10; `ORC-V4M4VMCIXE.be0f84` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -4.1664 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.003_ | model | [4] Zhou 2010 | Table 5, p. 4, row 5; `ORC-XSW6T4XHQZ.1be194` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -4.06706 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.008_ | model | [4] Zhou 2010 | Table 5, p. 4, row 15; `ORC-YUQIPNSQWU.e8af50` |  |
+| Enthalpy of mixing; _printed: ΔmixH_ | -9.62319 kJ/mol-atom | 1573 | liquid; _alloy: Fe 0.004_ | model | [4] Zhou 2010 | Table 5, p. 4, row 8; `ORC-YVTGWNYORK.5e6e23` |  |
 
 ## Sources
 
@@ -278,10 +278,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -291,42 +291,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

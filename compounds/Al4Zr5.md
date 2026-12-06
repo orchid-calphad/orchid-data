@@ -16,43 +16,43 @@ Table: Enthalpy of formation of Al4Zr5 reported in the literature (39)
 |---:|---|---:|---|---|---|---|---|---|
 | -52 kJ/mol-atom ± 4 | Al4Zr5 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Kematick 1984_ [doi](https://doi.org/10.1016/0022-4596%2884%2990150-6) | Table 4, p. 7, row 61; `ORC-DQDZRZ4GOQ.95bb34` |  |
 | -52 unknown ± 4 | Al4Zr5 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Kematick 1984_ [doi](https://doi.org/10.1016/0022-4596%2884%2990150-6) | Table 3, p. 9, row 46; `ORC-FVV2CVTZMV.3e34f4` |  |
-| -52 kJ/mol-atom | Zr5Al4 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [3] T 2001; _cites Kematick 1984_ | Table 2, p. 2, row 12; `ORC-X2TETG443P` |  |
-| -43.6 kJ/mol-atom | Al4Zr5 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [4] Saunders 1986; _cites ref. 36_ | Table 2, p. 5, row 9; `ORC-BU2ZTSUJSD.32445a` |  |
-| -43.59 kJ/mol-atom | Al4Zr5 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Kematick 1984_ [doi](https://doi.org/10.1016/0022-4596%2884%2990150-6) | Table 2, p. 4, row 58; `ORC-WQTAQURWL4` |  |
-| -55.424 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Wang 2001_ [doi](https://doi.org/10.1007/s11669-001-0072-4) | Table 4, p. 7, row 65; `ORC-6I27RAZYQT.f649e7` |  |
-| -55.4 kJ/mol-atom | Zr5Al4 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [3] T 2001 | Table 2, p. 2, row 14; `ORC-OCXHXSL6CF` |  |
-| -55.4 unknown | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Wang 2001_ [doi](https://doi.org/10.1007/s11669-001-0072-4) | Table 3, p. 9, row 49; `ORC-PCQIH2NBY7.8ee3f5` |  |
-| -55.4 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Wang 2001_ [doi](https://doi.org/10.1007/s11669-001-0072-4) | Table 2, p. 4, row 61; `ORC-VGW3OFPGYP` |  |
-| -49.419 kJ/mol-atom | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020 | Table 4, p. 7, row 56; `ORC-Z6AJBYOYU5.daed4d` |  |
-| -45.597 kJ/mol-atom | Al4Zr5 | 1 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [4] Saunders 1986 | Table 4, p. 8, row 12; `ORC-AFGM23IING.249116` |  |
-| -45.597 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Saunders 1986_ [doi](https://doi.org/10.1179/mst.1986.2.6.520) | Table 4, p. 7, row 62; `ORC-ODX4GDB7R3.6fe02f` |  |
-| -43.717 unknown | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018 | Table 3, p. 9, row 41; `ORC-KNV3N2MOGH.184c82` |  |
-| -43.2 kJ/mol-atom | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [4] Saunders 1986 | Table 2, p. 5, row 10; `ORC-CKQZQDTLMY.0773d4` |  |
-| -43.13 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Murray 1992_ [doi](https://doi.org/10.1007/bf02667556) | Table 2, p. 4, row 59; `ORC-OWP44KS3G3` |  |
-| -43.127 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Murray 1992_ [doi](https://doi.org/10.1007/bf02667556) | Table 4, p. 7, row 64; `ORC-BPKATMZZCU.ba4155` |  |
-| -43.127 unknown | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Murray 1992_ [doi](https://doi.org/10.1007/bf02667556) | Table 3, p. 9, row 48; `ORC-U2LKZ4OW5K.247725` |  |
-| -42 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 4, row 63; `ORC-INRLQVB7LQ` |  |
-| -41.371 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Tamim 2018_ [doi](https://doi.org/10.1007/s10973-017-6635-3) | Table 4, p. 7, row 67; `ORC-7NDOGSOXV2.3244a6` |  |
-| -41.371 unknown | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018 | Table 3, p. 9, row 42; `ORC-F43Y63LJSJ.037d2d` |  |
-| -41 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Saunders 1989_ | Table 2, p. 4, row 60; `ORC-37NST376ZO` |  |
-| -41 kJ/mol-atom | Zr5Al4 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [3] T 2001; _cites Saunders 1989_ | Table 2, p. 2, row 13; `ORC-DJIEX4AQ5I` |  |
-| -41 unknown | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Saunders 1988_ | Table 3, p. 9, row 47; `ORC-U5BQYPZDS3.0defad` |  |
-| -41 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Saunders 1989_ | Table 4, p. 7, row 63; `ORC-W5BM7AVUOQ.4acb47` |  |
-| -40.5 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Mihalkovic 2011_ | Table 2, p. 4, row 65; `ORC-4PBOSYJ7ZW` |  |
-| -40.43 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 2, p. 4, row 68; `ORC-45QAZT7RRC` |  |
-| -40.35 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Colinet 2013_ [doi](https://doi.org/10.1016/j.jssc.2013.07.017) | Table 2, p. 4, row 67; `ORC-ODFMV6VCWD` |  |
-| -40.18 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Duan 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.12.079) | Table 2, p. 4, row 69; `ORC-7OG3JRTGMY` |  |
-| -40.06 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Wang 2011_ [doi](https://doi.org/10.1016/j.calphad.2011.09.009) | Table 2, p. 4, row 66; `ORC-N5LKWTFRYP` |  |
-| -38.725 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Fischer 2015_ [doi](https://doi.org/10.1007/s11669-015-0398-y) | Table 4, p. 7, row 66; `ORC-MDUCBVVRVT.9e3784` |  |
-| -38.66 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015 | Table 2, p. 4, row 62; `ORC-JRH2U4L74M` |  |
-| -35.21 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Zhang 2010_ [doi](https://doi.org/10.1557/jmr.2010.0227) | Table 2, p. 4, row 64; `ORC-D7OJIE2H5Z` |  |
-| -42.002 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 4, p. 7, row 59; `ORC-OCFFCVSJRV.626abf` |  |
-| -42.002 unknown | Al4Zr5 |  | DFT | ab initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 3, p. 9, row 45; `ORC-VKGPHQA2HS.0633d9` |  |
-| -40.175 unknown | Al4Zr5 |  | DFT | ab initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Duan 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.12.079) | Table 3, p. 9, row 43; `ORC-A3HIUE2OZ5.25e550` |  |
-| -40.175 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Duan 2013_ | Table 4, p. 7, row 57; `ORC-BZSWUXUC6A.c13832` |  |
-| -40.06 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Wang 2011_ [doi](https://doi.org/10.1016/j.calphad.2011.09.009) | Table 4, p. 7, row 58; `ORC-BTVDPU6MOD.4617c9` |  |
-| -40.06 unknown | Al4Zr5 |  | DFT | ab initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Wang 2011_ [doi](https://doi.org/10.1016/j.calphad.2011.09.009) | Table 3, p. 9, row 44; `ORC-EPCFBGN5VQ.14df98` |  |
-| -35.208 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Zhang 2010_ [doi](https://doi.org/10.1557/jmr.2010.0227) | Table 4, p. 7, row 60; `ORC-UBMLEPFSK6.257cd3` |  |
+| -52 kJ/mol-atom | Zr5Al4 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [3] T 2001; _cites Kematick 1984_ | Table 2, p. 2, row 12; `ORC-X2TETG443P.6c3153` |  |
+| -43.6 kJ/mol-atom | Al4Zr5 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [4] Saunders 1986; _cites ref. 36_ | Table 2, p. 5, row 9; `ORC-BU2ZTSUJSD.679b51` |  |
+| -43.59 kJ/mol-atom | Al4Zr5 | 298.15 | experimental |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Kematick 1984_ [doi](https://doi.org/10.1016/0022-4596%2884%2990150-6) | Table 2, p. 4, row 58; `ORC-WQTAQURWL4.f1fad5` |  |
+| -55.424 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Wang 2001_ [doi](https://doi.org/10.1007/s11669-001-0072-4) | Table 4, p. 7, row 65; `ORC-6I27RAZYQT.9a6810` |  |
+| -55.4 kJ/mol-atom | Zr5Al4 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [3] T 2001 | Table 2, p. 2, row 14; `ORC-OCXHXSL6CF.f3a4db` |  |
+| -55.4 unknown | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Wang 2001_ [doi](https://doi.org/10.1007/s11669-001-0072-4) | Table 3, p. 9, row 49; `ORC-PCQIH2NBY7.fdc053` |  |
+| -55.4 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Wang 2001_ [doi](https://doi.org/10.1007/s11669-001-0072-4) | Table 2, p. 4, row 61; `ORC-VGW3OFPGYP.b10c4f` |  |
+| -49.419 kJ/mol-atom | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020 | Table 4, p. 7, row 56; `ORC-Z6AJBYOYU5.e1ae76` |  |
+| -45.597 kJ/mol-atom | Al4Zr5 | 1 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [4] Saunders 1986 | Table 4, p. 8, row 12; `ORC-AFGM23IING.71cb0e` |  |
+| -45.597 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Saunders 1986_ [doi](https://doi.org/10.1179/mst.1986.2.6.520) | Table 4, p. 7, row 62; `ORC-ODX4GDB7R3.8f9497` |  |
+| -43.717 unknown | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018 | Table 3, p. 9, row 41; `ORC-KNV3N2MOGH.332126` |  |
+| -43.2 kJ/mol-atom | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [4] Saunders 1986 | Table 2, p. 5, row 10; `ORC-CKQZQDTLMY.fdcb6c` |  |
+| -43.13 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Murray 1992_ [doi](https://doi.org/10.1007/bf02667556) | Table 2, p. 4, row 59; `ORC-OWP44KS3G3.ac0571` |  |
+| -43.127 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Murray 1992_ [doi](https://doi.org/10.1007/bf02667556) | Table 4, p. 7, row 64; `ORC-BPKATMZZCU.99d108` |  |
+| -43.127 unknown | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Murray 1992_ [doi](https://doi.org/10.1007/bf02667556) | Table 3, p. 9, row 48; `ORC-U2LKZ4OW5K.23d129` |  |
+| -42 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 2, p. 4, row 63; `ORC-INRLQVB7LQ.19b113` |  |
+| -41.371 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Tamim 2018_ [doi](https://doi.org/10.1007/s10973-017-6635-3) | Table 4, p. 7, row 67; `ORC-7NDOGSOXV2.3f40e7` |  |
+| -41.371 unknown | Al4Zr5 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018 | Table 3, p. 9, row 42; `ORC-F43Y63LJSJ.5eb3be` |  |
+| -41 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Saunders 1989_ | Table 2, p. 4, row 60; `ORC-37NST376ZO.77347e` |  |
+| -41 kJ/mol-atom | Zr5Al4 |  | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [3] T 2001; _cites Saunders 1989_ | Table 2, p. 2, row 13; `ORC-DJIEX4AQ5I.24f087` |  |
+| -41 unknown | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Saunders 1988_ | Table 3, p. 9, row 47; `ORC-U5BQYPZDS3.b96c3a` |  |
+| -41 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Saunders 1989_ | Table 4, p. 7, row 63; `ORC-W5BM7AVUOQ.b20c83` |  |
+| -40.5 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Mihalkovic 2011_ | Table 2, p. 4, row 65; `ORC-4PBOSYJ7ZW.e4d4aa` |  |
+| -40.43 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Saal 2013_ [doi](https://doi.org/10.1007/s11837-013-0755-4) | Table 2, p. 4, row 68; `ORC-45QAZT7RRC.b3f390` |  |
+| -40.35 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Colinet 2013_ [doi](https://doi.org/10.1016/j.jssc.2013.07.017) | Table 2, p. 4, row 67; `ORC-ODFMV6VCWD.bd058a` |  |
+| -40.18 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Duan 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.12.079) | Table 2, p. 4, row 69; `ORC-7OG3JRTGMY.0c7ee4` |  |
+| -40.06 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Wang 2011_ [doi](https://doi.org/10.1016/j.calphad.2011.09.009) | Table 2, p. 4, row 66; `ORC-N5LKWTFRYP.c0e354` |  |
+| -38.725 kJ/mol-atom | Al4Zr5 |  | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Fischer 2015_ [doi](https://doi.org/10.1007/s11669-015-0398-y) | Table 4, p. 7, row 66; `ORC-MDUCBVVRVT.780908` |  |
+| -38.66 kJ/mol-atom | Al4Zr5 | 298.15 | model | CALPHAD | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015 | Table 2, p. 4, row 62; `ORC-JRH2U4L74M.888259` |  |
+| -35.21 kJ/mol-atom | Al4Zr5 | 298.15 | model |  | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [5] Fischer 2015; _cites Zhang 2010_ [doi](https://doi.org/10.1557/jmr.2010.0227) | Table 2, p. 4, row 64; `ORC-D7OJIE2H5Z.fa1032` |  |
+| -42.002 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 4, p. 7, row 59; `ORC-OCFFCVSJRV.6ba5ff` |  |
+| -42.002 unknown | Al4Zr5 |  | DFT | ab initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Ghosh 2005_ [doi](https://doi.org/10.1016/j.actamat.2005.03.028) | Table 3, p. 9, row 45; `ORC-VKGPHQA2HS.e9e633` |  |
+| -40.175 unknown | Al4Zr5 |  | DFT | ab initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Duan 2014_ [doi](https://doi.org/10.1016/j.jallcom.2013.12.079) | Table 3, p. 9, row 43; `ORC-A3HIUE2OZ5.489361` |  |
+| -40.175 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Duan 2013_ | Table 4, p. 7, row 57; `ORC-BZSWUXUC6A.2c1631` |  |
+| -40.06 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Wang 2011_ [doi](https://doi.org/10.1016/j.calphad.2011.09.009) | Table 4, p. 7, row 58; `ORC-BTVDPU6MOD.640311` |  |
+| -40.06 unknown | Al4Zr5 |  | DFT | ab initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [2] Tamim 2018; _cites Wang 2011_ [doi](https://doi.org/10.1016/j.calphad.2011.09.009) | Table 3, p. 9, row 44; `ORC-EPCFBGN5VQ.b7701f` |  |
+| -35.208 kJ/mol-atom | Al4Zr5 |  | DFT | Ab-initio | [Al–Zr](https://data.orchid-project.org/systems/AL-ZR.html) | [1] Long 2020; _cites Zhang 2010_ [doi](https://doi.org/10.1557/jmr.2010.0227) | Table 4, p. 7, row 60; `ORC-UBMLEPFSK6.1a04cd` |  |
 
 ### Uncertainty budget
 
@@ -125,9 +125,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -137,33 +137,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

@@ -1,8 +1,8 @@
 {
  "record": "phase-diagrams",
  "title": "ORCHID-Diagrams: calculated binary phase diagrams",
- "version": "2026.10",
- "bundle": "orchid-phase-diagrams-v2026.10.zip",
+ "version": "2026.10.1",
+ "bundle": "orchid-phase-diagrams-v2026.10.1.zip",
  "include": [
   "README.md",
   "CHANGELOG.md",
@@ -20,12 +20,12 @@
  ],
  "exclude": [],
  "n_files": 2792,
- "total_bytes": 137991584,
+ "total_bytes": 137993410,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 56849,
-   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
+   "bytes": 57357,
+   "sha256": "24eb58c2db93e86941c8f7917fcd29b8a2c1de0db9461f66a8e79897e2268d13"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
@@ -59,8 +59,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9415,
-   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
+   "bytes": 9862,
+   "sha256": "bc8fb8a19aaf25db920b909413fc845ffeed6699704b632c3f49bbf665db4cc1"
   },
   {
    "path": "parquet/MANIFEST.json",
@@ -13979,8 +13979,8 @@
   },
   {
    "path": "zenodo/phase-diagrams.metadata.json",
-   "bytes": 11755,
-   "sha256": "8899f897db2e1bd9b21b3c4ebb0474a361d748bd87c7a1a49681847ec18cd401"
+   "bytes": 12626,
+   "sha256": "7d91264f0a0763cb87177adf6f6f04b685236cae07988dad9ec79f1454b7a307"
   }
  ]
 }

@@ -81,36 +81,36 @@ Table: Enthalpies of formation, Cr–Re system (30)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| sigma CrCrCrCrRe |  | 11.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 2; `ORC-SVCJWLU7O4.425a26` |  |
-| sigma CrCrCrReCr |  | 12.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 3; `ORC-6C6U4O32PW.7a5458` |  |
-| sigma CrCrCrReRe |  | 14.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 4; `ORC-HHWZQT4ZRW.389d7e` |  |
-| sigma CrCrReCrCr |  | 4.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 5; `ORC-MWAOBM7KVD.fd6509` |  |
-| sigma CrCrReCrRe |  | 3.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 6; `ORC-CPDKPV5EPK.fb522a` |  |
-| sigma CrCrReReCr |  | 7.5 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 7; `ORC-RT5WBW3IRF.ba4c68` |  |
-| sigma CrCrReReRe |  | 7.5 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 8; `ORC-SQ3Z2MJJCO.391690` |  |
-| sigma CrReCrCrCr |  | 5.7 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 9; `ORC-2G5X7WUZNV.f3ad86` |  |
-| sigma CrReCrCrRe |  | 5.4 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 10; `ORC-XCCOLQZ2PE.1f3f90` |  |
-| sigma CrReCrReCr |  | 6.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 11; `ORC-NXV5MZWYVZ.40e4df` |  |
-| sigma CrReCrReRe |  | 8.9 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 12; `ORC-2DC2JED7OP.95d3f8` |  |
-| sigma CrReReCrCr |  | 1 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 13; `ORC-THGOOTZYOQ.a5c0dd` |  |
-| sigma CrReReCrRe |  | 1.3 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 14; `ORC-IUFI6L23AQ.4e3220` |  |
-| sigma CrReReReCr |  | 3.7 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 15; `ORC-XVKAXI6VI3.611a81` |  |
-| sigma CrReReReRe |  | 6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 16; `ORC-WCPWMTQK3N.910b1c` |  |
-| sigma ReCrCrCrCr |  | 13.9 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 17; `ORC-LYRS4S5UV4.9c501c` |  |
-| sigma ReCrCrCrRe |  | 13.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 18; `ORC-7U3QE7COIV.262b3f` |  |
-| sigma ReCrCrReCr |  | 15 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 19; `ORC-PQJLJRX26T.8fc573` |  |
-| sigma ReCrCrReRe |  | 16.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 20; `ORC-3BBKXWFDLX.db9632` |  |
-| sigma ReCrReCrCr |  | 5.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 21; `ORC-G7JPHP6Q3Y.11a3a0` |  |
-| sigma ReCrReCrRe |  | 5.1 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 22; `ORC-HJCE7FJDVI.a9cde8` |  |
-| sigma ReCrReReCr |  | 10 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 23; `ORC-ABAFGO6RFJ.fb2ccd` |  |
-| sigma ReCrReReRe |  | 10.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 24; `ORC-XL547PLTFS.060120` |  |
-| sigma ReReCrCrCr |  | 8.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 25; `ORC-ERTEHM4ZHT.a27526` |  |
-| sigma ReReCrCrRe |  | 8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 26; `ORC-7Q67Y5AAUP.c0b705` |  |
-| sigma ReReCrReCr |  | 9.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 27; `ORC-ECFNA3MRAU.17b53d` |  |
-| sigma ReReCrReRe |  | 11.7 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 28; `ORC-OUHRIRWERS.0cb1fb` |  |
-| sigma ReReReCrCr |  | 2.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 29; `ORC-MTKKNK4CPD.d27d84` |  |
-| sigma ReReReCrRe |  | 3.4 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 30; `ORC-TKEA3B5XJN.ffffff` |  |
-| sigma ReReReReCr |  | 6.3 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 31; `ORC-ZTNMA6TSUQ.418ae0` |  |
+| sigma CrCrCrCrRe |  | 11.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 2; `ORC-SVCJWLU7O4.b83887` |  |
+| sigma CrCrCrReCr |  | 12.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 3; `ORC-6C6U4O32PW.134b60` |  |
+| sigma CrCrCrReRe |  | 14.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 4; `ORC-HHWZQT4ZRW.1e9f3d` |  |
+| sigma CrCrReCrCr |  | 4.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 5; `ORC-MWAOBM7KVD.0ae17a` |  |
+| sigma CrCrReCrRe |  | 3.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 6; `ORC-CPDKPV5EPK.2bd764` |  |
+| sigma CrCrReReCr |  | 7.5 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 7; `ORC-RT5WBW3IRF.9589a0` |  |
+| sigma CrCrReReRe |  | 7.5 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 8; `ORC-SQ3Z2MJJCO.15a06a` |  |
+| sigma CrReCrCrCr |  | 5.7 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 9; `ORC-2G5X7WUZNV.744006` |  |
+| sigma CrReCrCrRe |  | 5.4 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 10; `ORC-XCCOLQZ2PE.fc54f0` |  |
+| sigma CrReCrReCr |  | 6.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 11; `ORC-NXV5MZWYVZ.96c47d` |  |
+| sigma CrReCrReRe |  | 8.9 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 12; `ORC-2DC2JED7OP.fb4b42` |  |
+| sigma CrReReCrCr |  | 1 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 13; `ORC-THGOOTZYOQ.629b9e` |  |
+| sigma CrReReCrRe |  | 1.3 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 14; `ORC-IUFI6L23AQ.409005` |  |
+| sigma CrReReReCr |  | 3.7 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 15; `ORC-XVKAXI6VI3.10a409` |  |
+| sigma CrReReReRe |  | 6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 16; `ORC-WCPWMTQK3N.ea4a2a` |  |
+| sigma ReCrCrCrCr |  | 13.9 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 17; `ORC-LYRS4S5UV4.a94434` |  |
+| sigma ReCrCrCrRe |  | 13.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 18; `ORC-7U3QE7COIV.becf7c` |  |
+| sigma ReCrCrReCr |  | 15 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 19; `ORC-PQJLJRX26T.487bf4` |  |
+| sigma ReCrCrReRe |  | 16.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 20; `ORC-3BBKXWFDLX.bfeb1c` |  |
+| sigma ReCrReCrCr |  | 5.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 21; `ORC-G7JPHP6Q3Y.feab04` |  |
+| sigma ReCrReCrRe |  | 5.1 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 22; `ORC-HJCE7FJDVI.27a012` |  |
+| sigma ReCrReReCr |  | 10 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 23; `ORC-ABAFGO6RFJ.871fe5` |  |
+| sigma ReCrReReRe |  | 10.8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 24; `ORC-XL547PLTFS.0d4c4a` |  |
+| sigma ReReCrCrCr |  | 8.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 25; `ORC-ERTEHM4ZHT.ffc25b` |  |
+| sigma ReReCrCrRe |  | 8 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 26; `ORC-7Q67Y5AAUP.c76f94` |  |
+| sigma ReReCrReCr |  | 9.6 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 27; `ORC-ECFNA3MRAU.33300e` |  |
+| sigma ReReCrReRe |  | 11.7 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 28; `ORC-OUHRIRWERS.c02ad8` |  |
+| sigma ReReReCrCr |  | 2.2 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 29; `ORC-MTKKNK4CPD.a8d10a` |  |
+| sigma ReReReCrRe |  | 3.4 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 30; `ORC-TKEA3B5XJN.85f2b7` |  |
+| sigma ReReReReCr |  | 6.3 kJ/mol-atom | 0 | DFT |  |  | [1] Palumbo 2010 | Table 1, p. 4, row 31; `ORC-ZTNMA6TSUQ.7b68e3` |  |
 
 ## Other properties
 
@@ -120,66 +120,66 @@ Table: Crystal structure, Cr–Re system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Lattice a; _printed: a_ | 8.835 Å | 0 | sigma CrCrCrCrRe; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 2; `ORC-J3FSULJBIW.fbff8b` |  |
-| Lattice a; _printed: a_ | 9.112 Å | 0 | sigma CrCrCrReCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 3; `ORC-GBUJ3U3ZLX.4ede89` |  |
-| Lattice a; _printed: a_ | 9.183 Å | 0 | sigma CrCrCrReRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 4; `ORC-HPKIE4MOZB.a39046` |  |
-| Lattice a; _printed: a_ | 9.019 Å | 0 | sigma CrCrReCrCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 5; `ORC-3PS2GFNCHS.115995` |  |
-| Lattice a; _printed: a_ | 9.075 Å | 0 | sigma CrCrReCrRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 6; `ORC-4BGILY3U4F.beffef` |  |
-| Lattice a; _printed: a_ | 9.347 Å | 0 | sigma CrCrReReCr; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 7; `ORC-7X5RYIUSI6.a14363` |  |
-| Lattice a; _printed: a_ | 9.389 Å | 0 | sigma CrCrReReRe; _alloy: Cr 0.2, Re 0.8_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 8; `ORC-NEYDW7OYPR.050e71` |  |
-| Lattice a; _printed: a_ | 8.855 Å | 0 | sigma CrReCrCrCr; _alloy: Cr 0.867, Re 0.133_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 9; `ORC-LR4PZEHJUI.126650` |  |
-| Lattice a; _printed: a_ | 8.932 Å | 0 | sigma CrReCrCrRe; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 10; `ORC-EQEFFZQ5BD.851786` |  |
-| Lattice a; _printed: a_ | 9.175 Å | 0 | sigma CrReCrReCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 11; `ORC-FELHYZMZAH.c60833` |  |
-| Lattice a; _printed: a_ | 9.234 Å | 0 | sigma CrReCrReRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 12; `ORC-M5LDQQSQJ5.eaa39d` |  |
-| Lattice a; _printed: a_ | 9.171 Å | 0 | sigma CrReReCrCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 13; `ORC-Y4QK4H5K7M.cd4e44` |  |
-| Lattice a; _printed: a_ | 9.206 Å | 0 | sigma CrReReCrRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 14; `ORC-PY4NEBWYT2.bab482` |  |
-| Lattice a; _printed: a_ | 9.435 Å | 0 | sigma CrReReReCr; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 15; `ORC-RTQXLEHLU6.94cbdc` |  |
-| Lattice a; _printed: a_ | 9.469 Å | 0 | sigma CrReReReRe; _alloy: Cr 0.067, Re 0.933_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 16; `ORC-VJO6LRU7NK.7a4de3` |  |
-| Lattice a; _printed: a_ | 8.856 Å | 0 | sigma ReCrCrCrCr; _alloy: Cr 0.933, Re 0.067_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 17; `ORC-JC4MTMELH3.5653e1` |  |
-| Lattice a; _printed: a_ | 8.942 Å | 0 | sigma ReCrCrCrRe; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 18; `ORC-MXMW3XDFZN.4bfd37` |  |
-| Lattice a; _printed: a_ | 9.222 Å | 0 | sigma ReCrCrReCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 19; `ORC-LF3UIZMZXG.b9ce01` |  |
-| Lattice a; _printed: a_ | 9.268 Å | 0 | sigma ReCrCrReRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 20; `ORC-RF4OGLHJRB.5e3de4` |  |
-| Lattice a; _printed: a_ | 9.116 Å | 0 | sigma ReCrReCrCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 21; `ORC-4Q46OBSXD6.91af5e` |  |
-| Lattice a; _printed: a_ | 9.164 Å | 0 | sigma ReCrReCrRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 22; `ORC-KTXYVHKSLL.d76f7a` |  |
-| Lattice a; _printed: a_ | 9.442 Å | 0 | sigma ReCrReReCr; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 23; `ORC-XHJ3K2ULJD.38f5f2` |  |
-| Lattice a; _printed: a_ | 9.478 Å | 0 | sigma ReCrReReRe; _alloy: Cr 0.133, Re 0.867_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 24; `ORC-XD4VUI4RIM.cbf106` |  |
-| Lattice a; _printed: a_ | 8.951 Å | 0 | sigma ReReCrCrCr; _alloy: Cr 0.8, Re 0.2_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 25; `ORC-ZWYLCU2KKX.db3e88` |  |
-| Lattice a; _printed: a_ | 9.019 Å | 0 | sigma ReReCrCrRe; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 26; `ORC-KEKTBAM25W.eaa5d1` |  |
-| Lattice a; _printed: a_ | 9.265 Å | 0 | sigma ReReCrReCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 27; `ORC-JTBZCTTR6U.196f7a` |  |
-| Lattice a; _printed: a_ | 9.333 Å | 0 | sigma ReReCrReRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 28; `ORC-LWPS76S3UH.98091f` |  |
-| Lattice a; _printed: a_ | 9.252 Å | 0 | sigma ReReReCrCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 29; `ORC-ZTP5TQH5VE.dc1b94` |  |
-| Lattice a; _printed: a_ | 9.284 Å | 0 | sigma ReReReCrRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 30; `ORC-FBGXDX2YMW.188e94` |  |
-| Lattice a; _printed: a_ | 9.527 Å | 0 | sigma ReReReReCr; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 31; `ORC-YZ2HX744FY.082473` |  |
-| Lattice c; _printed: c_ | 4.904 Å | 0 | sigma CrCrCrCrRe; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 2; `ORC-J3FSULJBIW.d46421` |  |
-| Lattice c; _printed: c_ | 4.644 Å | 0 | sigma CrCrCrReCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 3; `ORC-GBUJ3U3ZLX.323d7e` |  |
-| Lattice c; _printed: c_ | 4.934 Å | 0 | sigma CrCrCrReRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 4; `ORC-HPKIE4MOZB.1dbbf4` |  |
-| Lattice c; _printed: c_ | 4.641 Å | 0 | sigma CrCrReCrCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 5; `ORC-3PS2GFNCHS.cf8af7` |  |
-| Lattice c; _printed: c_ | 4.934 Å | 0 | sigma CrCrReCrRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 6; `ORC-4BGILY3U4F.e5ec0c` |  |
-| Lattice c; _printed: c_ | 4.734 Å | 0 | sigma CrCrReReCr; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 7; `ORC-7X5RYIUSI6.d1a3df` |  |
-| Lattice c; _printed: c_ | 4.99 Å | 0 | sigma CrCrReReRe; _alloy: Cr 0.2, Re 0.8_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 8; `ORC-NEYDW7OYPR.3bfee2` |  |
-| Lattice c; _printed: c_ | 4.611 Å | 0 | sigma CrReCrCrCr; _alloy: Cr 0.867, Re 0.133_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 9; `ORC-LR4PZEHJUI.078354` |  |
-| Lattice c; _printed: c_ | 4.918 Å | 0 | sigma CrReCrCrRe; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 10; `ORC-EQEFFZQ5BD.dd5805` |  |
-| Lattice c; _printed: c_ | 4.695 Å | 0 | sigma CrReCrReCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 11; `ORC-FELHYZMZAH.85c7a6` |  |
-| Lattice c; _printed: c_ | 4.97 Å | 0 | sigma CrReCrReRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 12; `ORC-M5LDQQSQJ5.c35ca8` |  |
-| Lattice c; _printed: c_ | 4.654 Å | 0 | sigma CrReReCrCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 13; `ORC-Y4QK4H5K7M.cfdddb` |  |
-| Lattice c; _printed: c_ | 4.931 Å | 0 | sigma CrReReCrRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 14; `ORC-PY4NEBWYT2.8185f2` |  |
-| Lattice c; _printed: c_ | 4.771 Å | 0 | sigma CrReReReCr; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 15; `ORC-RTQXLEHLU6.e8206e` |  |
-| Lattice c; _printed: c_ | 5.006 Å | 0 | sigma CrReReReRe; _alloy: Cr 0.067, Re 0.933_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 16; `ORC-VJO6LRU7NK.6cedad` |  |
-| Lattice c; _printed: c_ | 4.578 Å | 0 | sigma ReCrCrCrCr; _alloy: Cr 0.933, Re 0.067_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 17; `ORC-JC4MTMELH3.5630e0` |  |
-| Lattice c; _printed: c_ | 4.907 Å | 0 | sigma ReCrCrCrRe; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 18; `ORC-MXMW3XDFZN.bc95b9` |  |
-| Lattice c; _printed: c_ | 4.643 Å | 0 | sigma ReCrCrReCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 19; `ORC-LF3UIZMZXG.fa18f3` |  |
-| Lattice c; _printed: c_ | 4.956 Å | 0 | sigma ReCrCrReRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 20; `ORC-RF4OGLHJRB.4b3203` |  |
-| Lattice c; _printed: c_ | 4.651 Å | 0 | sigma ReCrReCrCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 21; `ORC-4Q46OBSXD6.6f5274` |  |
-| Lattice c; _printed: c_ | 4.939 Å | 0 | sigma ReCrReCrRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 22; `ORC-KTXYVHKSLL.64e3cd` |  |
-| Lattice c; _printed: c_ | 4.748 Å | 0 | sigma ReCrReReCr; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 23; `ORC-XHJ3K2ULJD.b179a0` |  |
-| Lattice c; _printed: c_ | 4.993 Å | 0 | sigma ReCrReReRe; _alloy: Cr 0.133, Re 0.867_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 24; `ORC-XD4VUI4RIM.0cfdfe` |  |
-| Lattice c; _printed: c_ | 4.636 Å | 0 | sigma ReReCrCrCr; _alloy: Cr 0.8, Re 0.2_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 25; `ORC-ZWYLCU2KKX.ab5365` |  |
-| Lattice c; _printed: c_ | 4.924 Å | 0 | sigma ReReCrCrRe; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 26; `ORC-KEKTBAM25W.75ee0e` |  |
-| Lattice c; _printed: c_ | 4.71 Å | 0 | sigma ReReCrReCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 27; `ORC-JTBZCTTR6U.e5e882` |  |
-| Lattice c; _printed: c_ | 4.962 Å | 0 | sigma ReReCrReRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 28; `ORC-LWPS76S3UH.deeebb` |  |
-| Lattice c; _printed: c_ | 4.676 Å | 0 | sigma ReReReCrCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 29; `ORC-ZTP5TQH5VE.0eaada` |  |
-| Lattice c; _printed: c_ | 4.939 Å | 0 | sigma ReReReCrRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 30; `ORC-FBGXDX2YMW.f63cc6` |  |
-| Lattice c; _printed: c_ | 4.777 Å | 0 | sigma ReReReReCr; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 31; `ORC-YZ2HX744FY.b21e2e` |  |
+| Lattice a; _printed: a_ | 8.835 Å | 0 | sigma CrCrCrCrRe; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 2; `ORC-J3FSULJBIW.2914ac` |  |
+| Lattice a; _printed: a_ | 9.112 Å | 0 | sigma CrCrCrReCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 3; `ORC-GBUJ3U3ZLX.ac0120` |  |
+| Lattice a; _printed: a_ | 9.183 Å | 0 | sigma CrCrCrReRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 4; `ORC-HPKIE4MOZB.12fef9` |  |
+| Lattice a; _printed: a_ | 9.019 Å | 0 | sigma CrCrReCrCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 5; `ORC-3PS2GFNCHS.2c3354` |  |
+| Lattice a; _printed: a_ | 9.075 Å | 0 | sigma CrCrReCrRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 6; `ORC-4BGILY3U4F.1e50f9` |  |
+| Lattice a; _printed: a_ | 9.347 Å | 0 | sigma CrCrReReCr; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 7; `ORC-7X5RYIUSI6.66955a` |  |
+| Lattice a; _printed: a_ | 9.389 Å | 0 | sigma CrCrReReRe; _alloy: Cr 0.2, Re 0.8_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 8; `ORC-NEYDW7OYPR.eaf6ef` |  |
+| Lattice a; _printed: a_ | 8.855 Å | 0 | sigma CrReCrCrCr; _alloy: Cr 0.867, Re 0.133_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 9; `ORC-LR4PZEHJUI.7f3bde` |  |
+| Lattice a; _printed: a_ | 8.932 Å | 0 | sigma CrReCrCrRe; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 10; `ORC-EQEFFZQ5BD.bd88df` |  |
+| Lattice a; _printed: a_ | 9.175 Å | 0 | sigma CrReCrReCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 11; `ORC-FELHYZMZAH.264f27` |  |
+| Lattice a; _printed: a_ | 9.234 Å | 0 | sigma CrReCrReRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 12; `ORC-M5LDQQSQJ5.5bc528` |  |
+| Lattice a; _printed: a_ | 9.171 Å | 0 | sigma CrReReCrCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 13; `ORC-Y4QK4H5K7M.c41ee2` |  |
+| Lattice a; _printed: a_ | 9.206 Å | 0 | sigma CrReReCrRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 14; `ORC-PY4NEBWYT2.5e8a42` |  |
+| Lattice a; _printed: a_ | 9.435 Å | 0 | sigma CrReReReCr; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 15; `ORC-RTQXLEHLU6.bba9a7` |  |
+| Lattice a; _printed: a_ | 9.469 Å | 0 | sigma CrReReReRe; _alloy: Cr 0.067, Re 0.933_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 16; `ORC-VJO6LRU7NK.b10086` |  |
+| Lattice a; _printed: a_ | 8.856 Å | 0 | sigma ReCrCrCrCr; _alloy: Cr 0.933, Re 0.067_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 17; `ORC-JC4MTMELH3.3d4ec8` |  |
+| Lattice a; _printed: a_ | 8.942 Å | 0 | sigma ReCrCrCrRe; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 18; `ORC-MXMW3XDFZN.0cfc7b` |  |
+| Lattice a; _printed: a_ | 9.222 Å | 0 | sigma ReCrCrReCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 19; `ORC-LF3UIZMZXG.c2bdfe` |  |
+| Lattice a; _printed: a_ | 9.268 Å | 0 | sigma ReCrCrReRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 20; `ORC-RF4OGLHJRB.8cddbf` |  |
+| Lattice a; _printed: a_ | 9.116 Å | 0 | sigma ReCrReCrCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 21; `ORC-4Q46OBSXD6.32d84a` |  |
+| Lattice a; _printed: a_ | 9.164 Å | 0 | sigma ReCrReCrRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 22; `ORC-KTXYVHKSLL.dcb81c` |  |
+| Lattice a; _printed: a_ | 9.442 Å | 0 | sigma ReCrReReCr; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 23; `ORC-XHJ3K2ULJD.1e2c36` |  |
+| Lattice a; _printed: a_ | 9.478 Å | 0 | sigma ReCrReReRe; _alloy: Cr 0.133, Re 0.867_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 24; `ORC-XD4VUI4RIM.ab184f` |  |
+| Lattice a; _printed: a_ | 8.951 Å | 0 | sigma ReReCrCrCr; _alloy: Cr 0.8, Re 0.2_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 25; `ORC-ZWYLCU2KKX.9ac395` |  |
+| Lattice a; _printed: a_ | 9.019 Å | 0 | sigma ReReCrCrRe; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 26; `ORC-KEKTBAM25W.e06ef3` |  |
+| Lattice a; _printed: a_ | 9.265 Å | 0 | sigma ReReCrReCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 27; `ORC-JTBZCTTR6U.0324ed` |  |
+| Lattice a; _printed: a_ | 9.333 Å | 0 | sigma ReReCrReRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 28; `ORC-LWPS76S3UH.ee3ed9` |  |
+| Lattice a; _printed: a_ | 9.252 Å | 0 | sigma ReReReCrCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 29; `ORC-ZTP5TQH5VE.d3cc73` |  |
+| Lattice a; _printed: a_ | 9.284 Å | 0 | sigma ReReReCrRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 30; `ORC-FBGXDX2YMW.df0ade` |  |
+| Lattice a; _printed: a_ | 9.527 Å | 0 | sigma ReReReReCr; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 31; `ORC-YZ2HX744FY.2c5dc0` |  |
+| Lattice c; _printed: c_ | 4.904 Å | 0 | sigma CrCrCrCrRe; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 2; `ORC-J3FSULJBIW.2c5d68` |  |
+| Lattice c; _printed: c_ | 4.644 Å | 0 | sigma CrCrCrReCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 3; `ORC-GBUJ3U3ZLX.3addaf` |  |
+| Lattice c; _printed: c_ | 4.934 Å | 0 | sigma CrCrCrReRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 4; `ORC-HPKIE4MOZB.8030ca` |  |
+| Lattice c; _printed: c_ | 4.641 Å | 0 | sigma CrCrReCrCr; _alloy: Cr 0.733, Re 0.267_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 5; `ORC-3PS2GFNCHS.d0c6dd` |  |
+| Lattice c; _printed: c_ | 4.934 Å | 0 | sigma CrCrReCrRe; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 6; `ORC-4BGILY3U4F.76d7e3` |  |
+| Lattice c; _printed: c_ | 4.734 Å | 0 | sigma CrCrReReCr; _alloy: Cr 0.467, Re 0.533_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 7; `ORC-7X5RYIUSI6.0acb4d` |  |
+| Lattice c; _printed: c_ | 4.99 Å | 0 | sigma CrCrReReRe; _alloy: Cr 0.2, Re 0.8_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 8; `ORC-NEYDW7OYPR.3f4fa0` |  |
+| Lattice c; _printed: c_ | 4.611 Å | 0 | sigma CrReCrCrCr; _alloy: Cr 0.867, Re 0.133_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 9; `ORC-LR4PZEHJUI.f86b10` |  |
+| Lattice c; _printed: c_ | 4.918 Å | 0 | sigma CrReCrCrRe; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 10; `ORC-EQEFFZQ5BD.a81e3b` |  |
+| Lattice c; _printed: c_ | 4.695 Å | 0 | sigma CrReCrReCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 11; `ORC-FELHYZMZAH.db263f` |  |
+| Lattice c; _printed: c_ | 4.97 Å | 0 | sigma CrReCrReRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 12; `ORC-M5LDQQSQJ5.bdb0d8` |  |
+| Lattice c; _printed: c_ | 4.654 Å | 0 | sigma CrReReCrCr; _alloy: Cr 0.6, Re 0.4_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 13; `ORC-Y4QK4H5K7M.216569` |  |
+| Lattice c; _printed: c_ | 4.931 Å | 0 | sigma CrReReCrRe; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 14; `ORC-PY4NEBWYT2.21d048` |  |
+| Lattice c; _printed: c_ | 4.771 Å | 0 | sigma CrReReReCr; _alloy: Cr 0.333, Re 0.667_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 15; `ORC-RTQXLEHLU6.654f80` |  |
+| Lattice c; _printed: c_ | 5.006 Å | 0 | sigma CrReReReRe; _alloy: Cr 0.067, Re 0.933_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 16; `ORC-VJO6LRU7NK.74d18a` |  |
+| Lattice c; _printed: c_ | 4.578 Å | 0 | sigma ReCrCrCrCr; _alloy: Cr 0.933, Re 0.067_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 17; `ORC-JC4MTMELH3.e4e8d1` |  |
+| Lattice c; _printed: c_ | 4.907 Å | 0 | sigma ReCrCrCrRe; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 18; `ORC-MXMW3XDFZN.f0a9ae` |  |
+| Lattice c; _printed: c_ | 4.643 Å | 0 | sigma ReCrCrReCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 19; `ORC-LF3UIZMZXG.f60a7a` |  |
+| Lattice c; _printed: c_ | 4.956 Å | 0 | sigma ReCrCrReRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 20; `ORC-RF4OGLHJRB.9d20b5` |  |
+| Lattice c; _printed: c_ | 4.651 Å | 0 | sigma ReCrReCrCr; _alloy: Cr 0.667, Re 0.333_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 21; `ORC-4Q46OBSXD6.ff5ed6` |  |
+| Lattice c; _printed: c_ | 4.939 Å | 0 | sigma ReCrReCrRe; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 22; `ORC-KTXYVHKSLL.90ee2b` |  |
+| Lattice c; _printed: c_ | 4.748 Å | 0 | sigma ReCrReReCr; _alloy: Cr 0.4, Re 0.6_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 23; `ORC-XHJ3K2ULJD.8b4c83` |  |
+| Lattice c; _printed: c_ | 4.993 Å | 0 | sigma ReCrReReRe; _alloy: Cr 0.133, Re 0.867_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 24; `ORC-XD4VUI4RIM.709c7a` |  |
+| Lattice c; _printed: c_ | 4.636 Å | 0 | sigma ReReCrCrCr; _alloy: Cr 0.8, Re 0.2_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 25; `ORC-ZWYLCU2KKX.31f703` |  |
+| Lattice c; _printed: c_ | 4.924 Å | 0 | sigma ReReCrCrRe; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 26; `ORC-KEKTBAM25W.9b0044` |  |
+| Lattice c; _printed: c_ | 4.71 Å | 0 | sigma ReReCrReCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 27; `ORC-JTBZCTTR6U.da1655` |  |
+| Lattice c; _printed: c_ | 4.962 Å | 0 | sigma ReReCrReRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 28; `ORC-LWPS76S3UH.e2f187` |  |
+| Lattice c; _printed: c_ | 4.676 Å | 0 | sigma ReReReCrCr; _alloy: Cr 0.533, Re 0.467_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 29; `ORC-ZTP5TQH5VE.1dcff6` |  |
+| Lattice c; _printed: c_ | 4.939 Å | 0 | sigma ReReReCrRe; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 30; `ORC-FBGXDX2YMW.2248d4` |  |
+| Lattice c; _printed: c_ | 4.777 Å | 0 | sigma ReReReReCr; _alloy: Cr 0.267, Re 0.733_ | DFT | [1] Palumbo 2010 | Table 1, p. 4, row 31; `ORC-YZ2HX744FY.a63c59` |  |
 
 ## Sources
 
@@ -190,10 +190,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -203,42 +203,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

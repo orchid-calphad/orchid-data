@@ -52,8 +52,8 @@ Table: Enthalpies of formation, Y system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Y (hcp) |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-VAL33AMFPO.0574f8` |  |
-| hcp |  | 0 kJ/mol (basis unstated) | 0 | unspecified |  |  | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-VAL33AMFPO.6a06be` |  |
+| Y (hcp) |  | 0 kJ/mol-atom | 0 | unspecified |  |  | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-VAL33AMFPO.bd1c8b` |  |
+| hcp |  | 0 kJ/mol (basis unstated) | 0 | unspecified |  |  | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-VAL33AMFPO.e43a53` |  |
 
 ## Other properties
 
@@ -83,8 +83,8 @@ Table: Crystal structure, Y system
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 3.654 Å |  | Y; _alloy: Y 1_ | model | [9] Zacherl 2010; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.actamat.2004.02.014) | Table 1, p. 3, row 5; `ORC-ODGGU7ISE4.0059f1` |  |
 | Lattice a | 3.656 Å |  | Y; _alloy: Y 1_ | DFT | [9] Zacherl 2010 | Table 1, p. 3, row 6; `ORC-UK3ZPG4YI4.752b56` |  |
-| Lattice a; _printed: a_ | 3.6631 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.2dbb7c` |  |
-| Lattice a; _printed: a_ | 3.6636 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.3afb4e` |  |
+| Lattice a; _printed: a_ | 3.6631 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.2dd794` |  |
+| Lattice a; _printed: a_ | 3.6636 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.952cdd` |  |
 | Lattice a | 3.656 Å |  | αY; _alloy: Y 1_ | model | [3] Fan 2021; _cites Zacherl 2010_ [doi](https://doi.org/10.1016/j.intermet.2010.08.032) | Table 1, p. 3, row 8; `ORC-K3OFMVKNUQ.a30606` |  |
 | Lattice a | 3.659 Å | 0 | αY; _alloy: Y 1_ | DFT | [3] Fan 2021 | Table 1, p. 3, row 6; `ORC-WVY3RIZMLW.e6d6ba` |  |
 | Lattice a | 3.645 Å | 298.15 | (αY); _alloy: Y 1_ | experimental | [10] Tang 2012; _cites Hanak 1961_ [doi](https://doi.org/10.1016/0022-5088%2861%2990003-0) | Table 4, p. 5, row 16; `ORC-AWM4KBUMRK.5ee7b7` |  |
@@ -101,8 +101,8 @@ Table: Crystal structure, Y system
 | Lattice b | 4.07 Å | 298.15 | βY; _alloy: Y 1_ | model | [11] Hu 2018; _cites Villars 1997_ | Table 1, p. 2, row 5; `ORC-STNOR3LBWH.f91fad` |  |
 | Lattice c | 5.649 Å |  | Y; _alloy: Y 1_ | model | [9] Zacherl 2010; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.actamat.2004.02.014) | Table 1, p. 3, row 5; `ORC-ODGGU7ISE4.aeb81f` |  |
 | Lattice c | 5.679 Å |  | Y; _alloy: Y 1_ | DFT | [9] Zacherl 2010 | Table 1, p. 3, row 6; `ORC-UK3ZPG4YI4.a39773` |  |
-| Lattice c; _printed: c_ | 5.79 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.30111b` |  |
-| Lattice c; _printed: c_ | 5.8147 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.4af6bc` |  |
+| Lattice c; _printed: c_ | 5.79 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.2d0f5b` |  |
+| Lattice c; _printed: c_ | 5.8147 Å | 0 | hcp; _alloy: Y 1_ | unspecified | [7] Peng 2020 | Table 4, p. 5, row 4; `ORC-GFWJF7KB22.3166d5` |  |
 | Lattice c | 5.679 Å |  | αY; _alloy: Y 1_ | model | [3] Fan 2021; _cites Zacherl 2010_ [doi](https://doi.org/10.1016/j.intermet.2010.08.032) | Table 1, p. 3, row 8; `ORC-K3OFMVKNUQ.987303` |  |
 | Lattice c | 5.678 Å | 0 | αY; _alloy: Y 1_ | DFT | [3] Fan 2021 | Table 1, p. 3, row 6; `ORC-WVY3RIZMLW.8b49cd` |  |
 | Lattice c | 5.73 Å | 298.15 | (αY); _alloy: Y 1_ | experimental | [10] Tang 2012; _cites Hanak 1961_ [doi](https://doi.org/10.1016/0022-5088%2861%2990003-0) | Table 4, p. 5, row 16; `ORC-AWM4KBUMRK.7060d5` |  |
@@ -112,7 +112,7 @@ Table: Crystal structure, Y system
 | Lattice c | 5.711 Å | 298.15 | αY; _alloy: Y 1_ | experimental | [3] Fan 2021; _cites Evans 1960_ [doi](https://doi.org/10.1016/0022-3115%2860%2990055-6) | Table 1, p. 3, row 7; `ORC-SQ754TUKMU.366a4b` |  |
 | Lattice c | 4.07 Å | 298.15 | βY; _alloy: Y 1_ | model | [11] Hu 2018; _cites Villars 1997_ | Table 1, p. 2, row 5; `ORC-STNOR3LBWH.fd0a64` |  |
 | Lattice c | 5.7318 Å | 1751.15 (\<) | αY; _alloy: Y 1_ | unspecified | [12] Vasslliev 1993; _cites Gschneidner 1986_ | Table 1, p. 1, row 1; `ORC-675Z7FMIU5.287104` |  |
-| Molar volume; _printed: V0_ | 65.8922 Å3 |  | hcp; _alloy: Y 1_ | model | [7] Peng 2020 | Table 4, p. 4, row 4; `ORC-F4HPGXI5YK` |  |
+| Molar volume; _printed: V0_ | 65.8922 Å3 |  | hcp; _alloy: Y 1_ | model | [7] Peng 2020 | Table 4, p. 4, row 4; `ORC-F4HPGXI5YK.9208cc` |  |
 
 ## Sources
 
@@ -133,8 +133,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -144,22 +144,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

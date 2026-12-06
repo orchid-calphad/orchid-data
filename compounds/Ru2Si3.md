@@ -18,14 +18,14 @@ Table: Enthalpy of formation of Ru2Si3 reported in the literature (12)
 | -60.7 kJ/mol-atom ± 1.7 | Ru2Si3 | 298.15 | experimental | High temperature direct synthesis calorimetry | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Meschel 1998_ [doi](https://doi.org/10.1016/s0925-8388%2898%2900504-0) | Table 1, p. 2, row 13; `ORC-FBOT7E6AZD` |  |
 | -50.3 kJ/mol-atom ± 1 | Ru2Si3 | 1704 | experimental | High temperature calorimetry | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 14; `ORC-SYECQ5RETF` |  |
 | -50.3 kJ/mol-atom ± 1 | Ru2Si3 | 1704 | experimental | High temperature calorimetry | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009; _cites Perring 1997_ [doi](https://doi.org/10.1016/s0040-6031%2897%2900041-5) | Table 1, p. 2, row 11; `ORC-YBJAFCOK4E` |  |
-| -49.2 kJ/mol-atom | Ru2Si3 | 298.15 | experimental |  | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Kuntz 1997_ [doi](https://doi.org/10.1006/jssc.1997.7508) | Table 1, p. 2, row 15; `ORC-RNRZJL6SW7` |  |
-| -53.053 kJ/mol-atom | Ru2Si3 | 298.15 | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009 | Table 1, p. 2, row 15; `ORC-EWXMHVI66O` |  |
-| -49.06 kJ/mol-atom | Ru2Si3 |  | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001 | Table 1, p. 2, row 19; `ORC-5J26SQTRMD` |  |
-| -49.06 kJ/mol-atom | Ru2Si3 | 298.15 | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 14; `ORC-EI3WZ5PTIE` |  |
-| -47.723 kJ/mol-atom | Ru2Si3 | 298.15 | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 13; `ORC-FTEXTWA77T` |  |
-| -26.8 kJ/mol-atom | Ru2Si3 |  | model | Estimation | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Petersson 1982_ [doi](https://doi.org/10.1063/1.331319) | Table 1, p. 2, row 18; `ORC-5TLY4VVJZX` |  |
-| -26 kJ/mol-atom | Ru2Si3 |  | model | Prediction | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 17; `ORC-XA6X4CDKZW` |  |
-| -26.8 kJ/mol-atom | Ru2Si3 |  | unspecified |  | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Mann 1995_ | Table 1, p. 2, row 16; `ORC-TWXXPBRTWJ` |  |
+| -49.2 kJ/mol-atom | Ru2Si3 | 298.15 | experimental |  | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Kuntz 1997_ [doi](https://doi.org/10.1006/jssc.1997.7508) | Table 1, p. 2, row 15; `ORC-RNRZJL6SW7.40b5dd` |  |
+| -53.053 kJ/mol-atom | Ru2Si3 | 298.15 | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009 | Table 1, p. 2, row 15; `ORC-EWXMHVI66O.05e2c8` |  |
+| -49.06 kJ/mol-atom | Ru2Si3 |  | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001 | Table 1, p. 2, row 19; `ORC-5J26SQTRMD.b128ff` |  |
+| -49.06 kJ/mol-atom | Ru2Si3 | 298.15 | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009; _cites Liu 2001_ [doi](https://doi.org/10.1016/s0925-8388%2801%2900931-8) | Table 1, p. 2, row 14; `ORC-EI3WZ5PTIE.cee85e` |  |
+| -47.723 kJ/mol-atom | Ru2Si3 | 298.15 | model | Assessment | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [1] Long 2009; _cites Du 2001_ | Table 1, p. 2, row 13; `ORC-FTEXTWA77T.b1eebd` |  |
+| -26.8 kJ/mol-atom | Ru2Si3 |  | model | Estimation | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Petersson 1982_ [doi](https://doi.org/10.1063/1.331319) | Table 1, p. 2, row 18; `ORC-5TLY4VVJZX.fbdd73` |  |
+| -26 kJ/mol-atom | Ru2Si3 |  | model | Prediction | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites F 1988_ | Table 1, p. 2, row 17; `ORC-XA6X4CDKZW.e3f1d4` |  |
+| -26.8 kJ/mol-atom | Ru2Si3 |  | unspecified |  | [Ru–Si](https://data.orchid-project.org/systems/RU-SI.html) | [2] Liu 2001; _cites Mann 1995_ | Table 1, p. 2, row 16; `ORC-TWXXPBRTWJ.42abbd` |  |
 
 ### Uncertainty budget
 
@@ -68,9 +68,9 @@ DFT sources: A. Jain et al., Commentary: The Materials Project: A materials geno
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735943
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-dft-benchmark
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation enthalpies for intermetallic phases and other inorganic compounds, Scientific Data 4 (2017) 170162, https://doi.org/10.1038/sdata.2017.162; B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -80,33 +80,33 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_dft_benchmark_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Parity: DFT-vs-experiment formation-enthalpy benchmark}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735943},
-  url       = {https://doi.org/10.5281/zenodo.23735943},
+  doi       = {10.5281/zenodo.PENDING-dft-benchmark},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-dft-benchmark},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

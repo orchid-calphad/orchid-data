@@ -33,8 +33,8 @@ Table: Enthalpies of formation, Ho system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Ho (fcc) |  | -1.18 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2012; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 2, row 2; `ORC-M5IKCLOBJO.2f19a8` |  |
-| Ho (fcc) |  | -1.18 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2012 | Table 1, p. 2, row 1; `ORC-WDC5NOCJMI.8f7064` |  |
+| Ho (fcc) |  | -1.18 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2012; _cites Wang 2004_ [doi](https://doi.org/10.1016/j.calphad.2004.05.002) | Table 1, p. 2, row 2; `ORC-M5IKCLOBJO.b96d23` |  |
+| Ho (fcc) |  | -1.18 kJ/mol-atom | 0 | DFT |  |  | [1] Dong 2012 | Table 1, p. 2, row 1; `ORC-WDC5NOCJMI.afd31f` |  |
 
 ## Other properties
 
@@ -55,7 +55,7 @@ Table: Crystal structure, Ho system
 |---|---:|---:|---|---|---|---|---|
 | Lattice a | 3.548 Å | 0 | (Ho); _(Ho): Ho 1_ | DFT | [4] Ghamri 2013 | Table 1, p. 2, row 2; `ORC-CD2SIKZRBS.311079` |  |
 | Lattice a | 3.58 Å | 298.15 | (Ho); _(Ho): Ho 1_ | experimental | [4] Ghamri 2013; _cites Harris 1985_ [doi](https://doi.org/10.1016/0022-5088%2885%2990401-1) | Table 1, p. 2, row 1; `ORC-ZQKV7OKNBY.65ffad` |  |
-| Lattice a; _printed: a_ | 4.967 Å | 298.15 | Ho (fcc); _alloy: Ho 1_ | model | [1] Dong 2012 | Table 1, p. 2, row 3; `ORC-3WYULLKRU5` |  |
+| Lattice a; _printed: a_ | 4.967 Å | 298.15 | Ho (fcc); _alloy: Ho 1_ | model | [1] Dong 2012 | Table 1, p. 2, row 3; `ORC-3WYULLKRU5.33d4d7` |  |
 | Lattice a | 3.58 Å | 298.15 | hcp(Ho); _alloy: Ho 1_ | experimental | [5] Cui 2023; _cites Spedding 1961_ [doi](https://doi.org/10.1016/0022-5088%2861%2990003-0) | Table 1, p. 2, row 5; `ORC-ULK4F5O6ZD.5e6c1c` |  |
 | Lattice c | 5.82 Å | 0 | (Ho); _(Ho): Ho 1_ | DFT | [4] Ghamri 2013 | Table 1, p. 2, row 2; `ORC-CD2SIKZRBS.f2dd42` |  |
 | Lattice c | 5.62 Å | 298.15 | (Ho); _(Ho): Ho 1_ | experimental | [4] Ghamri 2013; _cites Harris 1985_ [doi](https://doi.org/10.1016/0022-5088%2885%2990401-1) | Table 1, p. 2, row 1; `ORC-ZQKV7OKNBY.a014d3` |  |
@@ -73,8 +73,8 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -84,22 +84,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

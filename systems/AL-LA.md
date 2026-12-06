@@ -1,12 +1,12 @@
 # Al–La system
 
-> Al–La system: 63 accepted literature values (invariant reaction 53, phase transition 8, formation 2) and 4 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
+> Al–La system: 63 accepted literature values (invariant reaction 53, phase transition 8, formation 2) and 2 calculated phase diagram(s) from ORCHID, each value with evidence class, source, page and quote.
 
 HTML: https://data.orchid-project.org/systems/AL-LA.html · Markdown: https://data.orchid-project.org/systems/AL-LA.md
 
-63 accepted literature values from 3 paper(s) (experimental 25, model 38); 4 calculated phase diagram(s). 14 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
+63 accepted literature values from 3 paper(s) (experimental 25, model 38); 2 calculated phase diagram(s). 14 further extracted value(s) not accepted by the reader-agreement checks are only in the JSON/CSV.
 
-Data: [JSON](https://data.orchid-project.org/literature/systems/AL-LA.json) · [CSV](https://data.orchid-project.org/systems/AL-LA.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-LA) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AL-LA/AlLa-00Yin.json) · [phases (15)](https://data.orchid-project.org/phases/pages/AL-LA.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-LA.html) · [Markdown](https://data.orchid-project.org/systems/AL-LA.md)
+Data: [JSON](https://data.orchid-project.org/literature/systems/AL-LA.json) · [CSV](https://data.orchid-project.org/systems/AL-LA.csv) · [interactive explorer](https://orchid-project.org/data-explorer/#AL-LA) · [interactive phase diagram](https://orchid-project.org/phase-diagrams/#AL-LA/AlLa-06Zho.json) · [phases (15)](https://data.orchid-project.org/phases/pages/AL-LA.html) · [papers (bibliography)](https://data.orchid-project.org/bibliography/pages/systems/AL-LA.html) · [Markdown](https://data.orchid-project.org/systems/AL-LA.md)
 
 Table: Accepted values by evidence class
 
@@ -31,8 +31,6 @@ Table: Assessments with a calculated phase diagram
 
 | TDB file | Assessment | SHA-256 | Links |
 |---|---|---|---|
-| AlLa-00Yin.tdb | F. Yin, X. Su, Z. Li, M. Huang, Y. Shi, J. Alloys Compd., 302, 169-72(2000) [doi:10.1016/S0925-8388(00)00679-4](https://doi.org/10.1016/S0925-8388%2800%2900679-4) | `d5ccc26b4706bcb504419826a6388cdaf9f9ae1bc00e58d4495a97492ad2e0c5` | [viewer](https://orchid-project.org/phase-diagrams/#AL-LA/AlLa-00Yin.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/AlLa-00Yin.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/AlLa-00Yin.json) |
-| AlLa-01Cac.tdb | G. Cacciamani, R. Ferro, Calphad, 25, 583-97(2001). [doi:10.1016/S0364-5916(02)00009-3](https://doi.org/10.1016/S0364-5916%2802%2900009-3) | `0a52fd62c246e10d397186e0714e8c653a9c820d6c5c12292899d2ed89c480a3` | [viewer](https://orchid-project.org/phase-diagrams/#AL-LA/AlLa-01Cac.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/AlLa-01Cac.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/AlLa-01Cac.json) |
 | AlLa-06Zho.tdb | S.H. Zhou, R.E. Napolitano, Acta Mater., 54, 831-40(2006). [doi:10.1016/j.actamat.2005.10.013](https://doi.org/10.1016/j.actamat.2005.10.013) | `7e9d80b541dbeca9df28a5c4b268a9398772fdd909c018c9461c3528201edfcd` | [viewer](https://orchid-project.org/phase-diagrams/#AL-LA/AlLa-06Zho.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/AlLa-06Zho.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/AlLa-06Zho.json) |
 | AlLa-18Lia.tdb | J. Liao, H. Wang, T.-Y. Chen, Materials, 11, 2396(2018). [doi:10.3390/ma11122396](https://doi.org/10.3390/ma11122396) | `657c214ec3fe44326955d6c18e7f88946a84aaeadb870c80923a1f5a31707a20` | [viewer](https://orchid-project.org/phase-diagrams/#AL-LA/AlLa-18Lia.json) · [TDB](https://orchid-project.org/data/databases/sgte-binary/AlLa-18Lia.tdb) · [JSON](https://data.orchid-project.org/phase-diagrams/sgte/AlLa-18Lia.json) |
 
@@ -40,40 +38,6 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 
 | TDB file | T (K) | Phases at the invariant |
 |---|---:|---|
-| AlLa-00Yin.tdb | 1511.51 | LIQUID (x(La) 0.24101) + AL7LA3_C32 (x(La) 0.3) + AL2LA_C15 (x(La) 0.33333) |
-| AlLa-00Yin.tdb | 1511.51 | LIQUID (x(La) 0.24106) + AL7LA3_C32 (x(La) 0.3) + AL2LA_C15 (x(La) 0.33333) |
-| AlLa-00Yin.tdb | 1511.51 | LIQUID (x(La) 0.24111) + AL7LA3_C32 (x(La) 0.3) + AL2LA_C15 (x(La) 0.33333) |
-| AlLa-00Yin.tdb | 1499.87 | AL11LA3 (x(La) 0.21429) + LIQUID (x(La) 0.23582) + AL7LA3_C32 (x(La) 0.3) |
-| AlLa-00Yin.tdb | 1499.87 | AL11LA3 (x(La) 0.21429) + LIQUID (x(La) 0.23578) + AL7LA3_C32 (x(La) 0.3) |
-| AlLa-00Yin.tdb | 1443.21 | AL11LA3 (x(La) 0.21429) + AL3LA_D019 (x(La) 0.25) + AL7LA3_C32 (x(La) 0.3) |
-| AlLa-00Yin.tdb | 1363.18 | AL3LA_D019 (x(La) 0.25) + AL7LA3_C32 (x(La) 0.3) + AL2LA_C15 (x(La) 0.33333) |
-| AlLa-00Yin.tdb | 1144.11 | AL2LA_C15 (x(La) 0.33333) + ALLA (x(La) 0.5) + LIQUID (x(La) 0.54225) |
-| AlLa-00Yin.tdb | 1144.11 | AL2LA_C15 (x(La) 0.33333) + ALLA (x(La) 0.5) + LIQUID (x(La) 0.54223) |
-| AlLa-00Yin.tdb | 1134.01 | LIQUID (x(La) 0.95809) + FCC_A1 (x(La) 0.99999) + BCC_A2 (x(La) 1) |
-| AlLa-00Yin.tdb | 905.04 | FCC_A1 (x(La) 0) + LIQUID (x(La) 0.02204) + AL11LA3 (x(La) 0.21429) |
-| AlLa-00Yin.tdb | 905.04 | FCC_A1 (x(La) 0) + LIQUID (x(La) 0.02193) + AL11LA3 (x(La) 0.21429) |
-| AlLa-00Yin.tdb | 799.56 | ALLA (x(La) 0.5) + LIQUID (x(La) 0.75288) + FCC_A1 (x(La) 1) |
-| AlLa-00Yin.tdb | 799.56 | ALLA (x(La) 0.5) + LIQUID (x(La) 0.75289) + FCC_A1 (x(La) 1) |
-| AlLa-00Yin.tdb | 550 | ALLA (x(La) 0.5) + DHCP (x(La) 1) + FCC_A1 (x(La) 1) |
-| AlLa-01Cac.tdb | 1540.12 | LIQUID (x(La) 0.20812) + AL53LA22_C32 (x(La) 0.29333) + AL2LA_C15 (x(La) 0.32834) |
-| AlLa-01Cac.tdb | 1540.12 | LIQUID (x(La) 0.20812) + AL53LA22_C32 (x(La) 0.29333) + AL2LA_C15 (x(La) 0.32834) |
-| AlLa-01Cac.tdb | 1508.59 | LIQUID (x(La) 0.18988) + AL11LA3_D13 (x(La) 0.21429) + AL53LA22_C32 (x(La) 0.29333) |
-| AlLa-01Cac.tdb | 1508.59 | LIQUID (x(La) 0.18972) + AL11LA3_D13 (x(La) 0.21429) + AL53LA22_C32 (x(La) 0.29333) |
-| AlLa-01Cac.tdb | 1508.59 | LIQUID (x(La) 0.18978) + AL11LA3_D13 (x(La) 0.21429) + AL53LA22_C32 (x(La) 0.29333) |
-| AlLa-01Cac.tdb | 1444.91 | AL11LA3_D13 (x(La) 0.21429) + AL3LA_D019 (x(La) 0.25) + AL53LA22_C32 (x(La) 0.29333) |
-| AlLa-01Cac.tdb | 1323.62 | AL3LA_D019 (x(La) 0.25) + AL53LA22_C32 (x(La) 0.29333) + AL2LA_C15 (x(La) 0.33117) |
-| AlLa-01Cac.tdb | 1323.62 | AL3LA_D019 (x(La) 0.25) + AL53LA22_C32 (x(La) 0.29333) + AL2LA_C15 (x(La) 0.33117) |
-| AlLa-01Cac.tdb | 1200 | AL11LA3_D13 (x(La) 0.21429) + AL11LA3_ALPHA (x(La) 0.21429) + AL3LA_D019 (x(La) 0.25) |
-| AlLa-01Cac.tdb | 1200 | LIQUID (x(La) 0.063) + AL11LA3_ALPHA (x(La) 0.21429) + AL11LA3_D13 (x(La) 0.21429) |
-| AlLa-01Cac.tdb | 1200 | LIQUID (x(La) 0.06293) + AL11LA3_D13 (x(La) 0.21429) + AL11LA3_ALPHA (x(La) 0.21429) |
-| AlLa-01Cac.tdb | 1136.7 | AL2LA_C15 (x(La) 0.37675) + ALLA (x(La) 0.5) + LIQUID (x(La) 0.60282) |
-| AlLa-01Cac.tdb | 1116.69 | LIQUID (x(La) 0.94951) + BCC_A2 (x(La) 0.99494) + FCC_A1 (x(La) 0.99988) |
-| AlLa-01Cac.tdb | 910.91 | FCC_A1 (x(La) 0) + LIQUID (x(La) 0.02321) + AL11LA3_ALPHA (x(La) 0.21429) |
-| AlLa-01Cac.tdb | 910.91 | FCC_A1 (x(La) 0) + LIQUID (x(La) 0.02315) + AL11LA3_ALPHA (x(La) 0.21429) |
-| AlLa-01Cac.tdb | 910.91 | FCC_A1 (x(La) 0) + LIQUID (x(La) 0.02313) + AL11LA3_ALPHA (x(La) 0.21429) |
-| AlLa-01Cac.tdb | 799.78 | ALLA (x(La) 0.5) + LIQUID (x(La) 0.76697) + FCC_A1 (x(La) 0.99996) |
-| AlLa-01Cac.tdb | 799.78 | ALLA (x(La) 0.5) + LIQUID (x(La) 0.76689) + FCC_A1 (x(La) 0.99996) |
-| AlLa-01Cac.tdb | 550 | ALLA (x(La) 0.5) + DHCP (x(La) 1) + FCC_A1 (x(La) 1) |
 | AlLa-06Zho.tdb | 1513.52 | LIQUID (x(La) 0.23146) + AL7LA3_C32 (x(La) 0.3) + AL2LA_C15 (x(La) 0.33322) |
 | AlLa-06Zho.tdb | 1508.54 | AL11LA3_D13 (x(La) 0.21431) + LIQUID (x(La) 0.22941) + AL7LA3_C32 (x(La) 0.3) |
 | AlLa-06Zho.tdb | 1445.51 | AL11LA3_D13 (x(La) 0.2143) + D019_ALLA (x(La) 0.25) + AL7LA3_C32 (x(La) 0.3) |
@@ -107,6 +71,8 @@ Table: Calculated three-phase invariants (model, mole fraction of the second com
 | AlLa-18Lia.tdb | 904.95 | FCC_A1 (x(La) 1.100e-4) + LIQUID (x(La) 0.02201) + AL11LA3_LT (x(La) 0.21429) |
 | AlLa-18Lia.tdb | 799.55 | ALLA (x(La) 0.5) + LIQUID (x(La) 0.75283) + FCC_A1 (x(La) 1) |
 | AlLa-18Lia.tdb | 799.55 | ALLA (x(La) 0.5) + LIQUID (x(La) 0.75289) + FCC_A1 (x(La) 1) |
+| AlLa-18Lia.tdb | 791.95 | ALLA (x(La) 0.5) + ALLA3_D019 (x(La) 0.75) + FCC_A1 (x(La) 1) |
+| AlLa-18Lia.tdb | 676.44 | ALLA (x(La) 0.5) + ALLA3_D019 (x(La) 0.75) + FCC_A1 (x(La) 1) |
 | AlLa-18Lia.tdb | 550 | ALLA (x(La) 0.5) + DHCP (x(La) 1) + FCC_A1 (x(La) 1) |
 
 Convex hulls: [Materials Project DFT hull](https://data.orchid-project.org/hulls/dft-mp/AL/AL-LA.json) · [OQMD DFT hull](https://data.orchid-project.org/hulls/dft-oqmd/AL/AL-LA.json) · [CALPHAD hull AlLa-00Yin](https://data.orchid-project.org/hulls/calphad-sgte/AL/AL-LA--AlLa-00Yin.json) · [CALPHAD hull AlLa-01Cac](https://data.orchid-project.org/hulls/calphad-sgte/AL/AL-LA--AlLa-01Cac.json) · [CALPHAD hull AlLa-06Zho](https://data.orchid-project.org/hulls/calphad-sgte/AL/AL-LA--AlLa-06Zho.json)
@@ -179,8 +145,8 @@ Table: Enthalpies of formation, Al–La system (2)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Al11La3-α |  | -41 unknown | 298.15 | experimental |  |  | [1] Zhou 2006; _cites Sommer 1988_ [doi](https://doi.org/10.1016/0022-5088%2888%2990092-6) | Table 3, p. 6, row 51; `ORC-PSNHJLTDQR` |  |
-| AlLa |  | -45.9 unknown | 298.15 | experimental |  |  | [1] Zhou 2006; _cites Borzone 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902605-9) | Table 3, p. 6, row 49; `ORC-DA2VHZRHWY` |  |
+| Al11La3-α |  | -41 unknown | 298.15 | experimental |  |  | [1] Zhou 2006; _cites Sommer 1988_ [doi](https://doi.org/10.1016/0022-5088%2888%2990092-6) | Table 3, p. 6, row 51; `ORC-PSNHJLTDQR.203dc3` |  |
+| AlLa |  | -45.9 unknown | 298.15 | experimental |  |  | [1] Zhou 2006; _cites Borzone 1997_ [doi](https://doi.org/10.1016/s0925-8388%2896%2902605-9) | Table 3, p. 6, row 49; `ORC-DA2VHZRHWY.cd8250` |  |
 
 ## Other properties
 
@@ -209,10 +175,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -222,42 +188,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

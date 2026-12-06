@@ -101,39 +101,39 @@ Table: Formation, Fe–Th system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Gibbs energy of formation; _printed: ΔfG_ | -9.877 per mol-atom | 973 | Fe17Th2; _alloy: Th 0.105263_ | model | [1] Wang 2008 | Table 5, p. 5, row 2; `ORC-MBFGWKTBWX` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.877 per mol-atom | 973 | Fe17Th2; _alloy: Th 0.105263_ | model | [1] Wang 2008 | Table 5, p. 5, row 2; `ORC-MBFGWKTBWX.7a453d` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -7.664 per mol-atom ± 0.168 | 973 | Fe17Th2; _alloy: Th 0.105263_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 1; `ORC-UWAGJVMCXK` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -12.6 per mol-atom ± 0.42 | 973 | Fe3Th; _alloy: Th 0.25_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 22; `ORC-BRJPF6YJWO` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.306 per mol-atom | 973 | Fe3Th; _alloy: Th 0.25_ | model | [1] Wang 2008 | Table 5, p. 5, row 23; `ORC-GOU7RYR7K2` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -8.396 per mol-atom | 973 | Fe3Th7; _alloy: Th 0.7_ | model | [1] Wang 2008 | Table 5, p. 5, row 29; `ORC-KLZX3QDP4W` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.306 per mol-atom | 973 | Fe3Th; _alloy: Th 0.25_ | model | [1] Wang 2008 | Table 5, p. 5, row 23; `ORC-GOU7RYR7K2.12d5f5` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -8.396 per mol-atom | 973 | Fe3Th7; _alloy: Th 0.7_ | model | [1] Wang 2008 | Table 5, p. 5, row 29; `ORC-KLZX3QDP4W.9fd432` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -6.72 per mol-atom ± 1.134 | 973 | Fe3Th7; _alloy: Th 0.7_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 28; `ORC-TZA4MB5WNN` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -10.962 per mol-atom ± 0.252 | 973 | Fe5Th; _alloy: Th 0.166667_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 7; `ORC-DXSSP7CZWQ` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -12.361 per mol-atom | 973 | Fe5Th; _alloy: Th 0.166667_ | model | [1] Wang 2008 | Table 5, p. 5, row 8; `ORC-Q25RBNEWAS` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.186 per mol-atom | 973 | αFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 14; `ORC-F36BZCCISB` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -12.361 per mol-atom | 973 | Fe5Th; _alloy: Th 0.166667_ | model | [1] Wang 2008 | Table 5, p. 5, row 8; `ORC-Q25RBNEWAS.097d91` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.186 per mol-atom | 973 | αFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 14; `ORC-F36BZCCISB.5d8ec2` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -11.97 per mol-atom ± 0.378 | 973 | αFe7Th2; _alloy: Th 0.222222_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 13; `ORC-TC6UMOJOG7` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -10.673 per mol-atom | 973 | βFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 19; `ORC-NIOWR2AO65` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -9.867 per mol-atom | 1000 | Fe17Th2; _alloy: Th 0.105263_ | model | [1] Wang 2008 | Table 5, p. 5, row 6; `ORC-VQRZAMD4TI` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -8.046 per mol-atom | 1000 | Fe17Th2; _alloy: Th 0.105263_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 5; `ORC-WKOGO32CNJ` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -12.878 per mol-atom | 1000 | Fe3Th; _alloy: Th 0.25_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 26; `ORC-7BVLVAKNXK` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.29 per mol-atom | 1000 | Fe3Th; _alloy: Th 0.25_ | model | [1] Wang 2008 | Table 5, p. 5, row 27; `ORC-AXDVCTGMI4` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -7.004 per mol-atom | 1000 | Fe3Th7; _alloy: Th 0.7_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 32; `ORC-INJATKMIHN` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -8.363 per mol-atom | 1000 | Fe3Th7; _alloy: Th 0.7_ | model | [1] Wang 2008 | Table 5, p. 5, row 33; `ORC-Q4MCVEM6KR` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -12.351 per mol-atom | 1000 | Fe5Th; _alloy: Th 0.166667_ | model | [1] Wang 2008 | Table 5, p. 5, row 12; `ORC-WHH5KKV6DD` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -11.234 per mol-atom | 1000 | Fe5Th; _alloy: Th 0.166667_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 11; `ORC-WHWJRR2JVT` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.17 per mol-atom | 1000 | αFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 18; `ORC-O37OR3GEUO` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -12.447 per mol-atom | 1000 | αFe7Th2; _alloy: Th 0.222222_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 17; `ORC-S4AIOI3Y6A` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -10.797 per mol-atom | 1000 | βFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 21; `ORC-NWZZXPQTSB` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -9.823 per mol-atom | 1123 | Fe17Th2; _alloy: Th 0.105263_ | model | [1] Wang 2008 | Table 5, p. 5, row 4; `ORC-HLMIME47VV` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -10.673 per mol-atom | 973 | βFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 19; `ORC-NIOWR2AO65.4ac6b2` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.867 per mol-atom | 1000 | Fe17Th2; _alloy: Th 0.105263_ | model | [1] Wang 2008 | Table 5, p. 5, row 6; `ORC-VQRZAMD4TI.9a823c` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -8.046 per mol-atom | 1000 | Fe17Th2; _alloy: Th 0.105263_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 5; `ORC-WKOGO32CNJ.aab922` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -12.878 per mol-atom | 1000 | Fe3Th; _alloy: Th 0.25_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 26; `ORC-7BVLVAKNXK.504234` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.29 per mol-atom | 1000 | Fe3Th; _alloy: Th 0.25_ | model | [1] Wang 2008 | Table 5, p. 5, row 27; `ORC-AXDVCTGMI4.62ebe1` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -7.004 per mol-atom | 1000 | Fe3Th7; _alloy: Th 0.7_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 32; `ORC-INJATKMIHN.7dcce3` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -8.363 per mol-atom | 1000 | Fe3Th7; _alloy: Th 0.7_ | model | [1] Wang 2008 | Table 5, p. 5, row 33; `ORC-Q4MCVEM6KR.4dcabb` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -12.351 per mol-atom | 1000 | Fe5Th; _alloy: Th 0.166667_ | model | [1] Wang 2008 | Table 5, p. 5, row 12; `ORC-WHH5KKV6DD.36bc9d` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -11.234 per mol-atom | 1000 | Fe5Th; _alloy: Th 0.166667_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 11; `ORC-WHWJRR2JVT.ac34b5` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.17 per mol-atom | 1000 | αFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 18; `ORC-O37OR3GEUO.145d11` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -12.447 per mol-atom | 1000 | αFe7Th2; _alloy: Th 0.222222_ | experimental | [1] Wang 2008; _cites Chiotti 1981_ | Table 5, p. 5, row 17; `ORC-S4AIOI3Y6A.9a6d90` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -10.797 per mol-atom | 1000 | βFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 21; `ORC-NWZZXPQTSB.784cc3` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -9.823 per mol-atom | 1123 | Fe17Th2; _alloy: Th 0.105263_ | model | [1] Wang 2008 | Table 5, p. 5, row 4; `ORC-HLMIME47VV.0225cf` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -6.888 per mol-atom ± 0.168 | 1123 | Fe17Th2; _alloy: Th 0.105263_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 3; `ORC-NU3CZKIV27` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.215 per mol-atom | 1123 | Fe3Th; _alloy: Th 0.25_ | model | [1] Wang 2008 | Table 5, p. 5, row 25; `ORC-QQZB5SZWSC` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.215 per mol-atom | 1123 | Fe3Th; _alloy: Th 0.25_ | model | [1] Wang 2008 | Table 5, p. 5, row 25; `ORC-QQZB5SZWSC.af8754` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -10.71 per mol-atom ± 0.462 | 1123 | Fe3Th; _alloy: Th 0.25_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 24; `ORC-TGZ63S3NPN` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -6.972 per mol-atom ± 1.176 | 1123 | Fe3Th7; _alloy: Th 0.7_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 30; `ORC-QXZ4HAGLGT` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -8.212 per mol-atom | 1123 | Fe3Th7; _alloy: Th 0.7_ | model | [1] Wang 2008 | Table 5, p. 5, row 31; `ORC-YGGKRG2Z57` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -12.308 per mol-atom | 1123 | Fe5Th; _alloy: Th 0.166667_ | model | [1] Wang 2008 | Table 5, p. 5, row 10; `ORC-DWVXNLFVKW` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -8.212 per mol-atom | 1123 | Fe3Th7; _alloy: Th 0.7_ | model | [1] Wang 2008 | Table 5, p. 5, row 31; `ORC-YGGKRG2Z57.bb7e07` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -12.308 per mol-atom | 1123 | Fe5Th; _alloy: Th 0.166667_ | model | [1] Wang 2008 | Table 5, p. 5, row 10; `ORC-DWVXNLFVKW.e221b9` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -9.702 per mol-atom ± 0.252 | 1123 | Fe5Th; _alloy: Th 0.166667_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 9; `ORC-FZHQIZWX7O` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -13.097 per mol-atom | 1123 | αFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 16; `ORC-6XOBMOVTC2` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -13.097 per mol-atom | 1123 | αFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 16; `ORC-6XOBMOVTC2.834dd5` |  |
 | Gibbs energy of formation; _printed: ΔfG_ | -10.29 per mol-atom ± 0.42 | 1123 | αFe7Th2; _alloy: Th 0.222222_ | experimental | [1] Wang 2008; _cites Skelton 1973_ [doi](https://doi.org/10.1007/bf02645589) | Table 5, p. 5, row 15; `ORC-FDODJGRUW4` |  |
-| Gibbs energy of formation; _printed: ΔfG_ | -11.363 per mol-atom | 1123 | βFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 20; `ORC-IJNHDLUFMM` |  |
+| Gibbs energy of formation; _printed: ΔfG_ | -11.363 per mol-atom | 1123 | βFe7Th2; _alloy: Th 0.222222_ | model | [1] Wang 2008 | Table 5, p. 5, row 20; `ORC-IJNHDLUFMM.6b716d` |  |
 
 ## Sources
 
@@ -143,10 +143,10 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735859
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Diagrams: calculated binary phase diagrams (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-diagrams
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0).
 
@@ -156,42 +156,42 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_phase_diagrams_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Diagrams: calculated binary phase diagrams}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735859},
-  url       = {https://doi.org/10.5281/zenodo.23735859}
+  doi       = {10.5281/zenodo.PENDING-phase-diagrams},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-diagrams}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

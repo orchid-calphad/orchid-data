@@ -40,7 +40,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:BCC_A2
 
 ### TDB models of BCC_A2 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): BCC_A2, type code %B, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): BCC_A2, type code %B, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 38: PHASE BCC_A2 %B 2 1 3 !
@@ -70,7 +70,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO17HO2
 
 ### TDB models of CO17HO2 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO17HO2, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO17HO2, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 48: PHASE CO17HO2 %A 2 17 2 !
@@ -100,7 +100,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO2HO_C15
 
 ### TDB models of CO2HO_C15 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO2HO_C15, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO2HO_C15, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 68: PHASE CO2HO_C15 %A 2 2 1 !
@@ -132,7 +132,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO3HO
 
 ### TDB models of CO3HO (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO3HO, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO3HO, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 63: PHASE CO3HO %A 2 3 1 !
@@ -164,7 +164,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO3HO4
 
 ### TDB models of CO3HO4 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO3HO4, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO3HO4, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 73: PHASE CO3HO4 %A 2 3 4 !
@@ -198,7 +198,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO5HO_D2D
 
 ### TDB models of CO5HO_D2D (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO5HO_D2D, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO5HO_D2D, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 53: PHASE CO5HO_D2D %A 2 5.5 1 !
@@ -230,7 +230,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO7HO12
 
 ### TDB models of CO7HO12 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO7HO12, type code %, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO7HO12, type code %, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 78: PHASE CO7HO12 % 2 7 12 !
@@ -262,7 +262,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:CO7HO2
 
 ### TDB models of CO7HO2 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): CO7HO2, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): CO7HO2, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 58: PHASE CO7HO2 %A 2 7 2 !
@@ -295,7 +295,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:COHO3_D011
 
 ### TDB models of COHO3_D011 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): COHO3_D011, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): COHO3_D011, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 83: PHASE COHO3_D011 %A 2 1 3 !
@@ -324,7 +324,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:FCC_A1
 
 ### TDB models of FCC_A1 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): FCC_A1, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): FCC_A1, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 33: PHASE FCC_A1 %A 2 1 1 !
@@ -353,7 +353,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:HCP_A3
 
 ### TDB models of HCP_A3 (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): HCP_A3, type code %A, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): HCP_A3, type code %A, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 43: PHASE HCP_A3 %A 2 1 0.5 !
@@ -382,7 +382,7 @@ _tdb: _tdb:CoHo-09Jin.tdb:LIQUID
 
 ### TDB models of LIQUID (1): PHASE and CONSTITUENT statements as written
 
-[CoHo-09Jin.tdb](https://orchid-project.org/data/databases/sgte-binary/CoHo-09Jin.tdb): LIQUID, type code %, sha256 `2530e3403cc340aa…`
+[CoHo-09Jin.tdb](https://github.com/orchid-calphad/orchid-pipeline/blob/main/databases/sgte-binary/CoHo-09Jin.tdb): LIQUID, type code %, sha256 `2530e3403cc340aa…`
 
 ~~~~text
 28: PHASE LIQUID:L % 1 1 !
@@ -398,8 +398,8 @@ _cited as the source of values for this phase_
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735970
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Registry: phase registry of binary systems (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-phase-registry
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file; A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work).
 
@@ -409,22 +409,22 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_phase_registry_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Registry: phase registry of binary systems}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735970},
-  url       = {https://doi.org/10.5281/zenodo.23735970},
+  doi       = {10.5281/zenodo.PENDING-phase-registry},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-phase-registry},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```

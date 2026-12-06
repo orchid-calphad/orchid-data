@@ -1,8 +1,10 @@
 # ORCHID data: all systems
 
+ORCHID v2026.10.1 is a corrected version of v2026.10 with the same reporting papers. It contains 73,543 literature observations: 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified. The ESPEI bundle contains 8,790 datasets and 29,206 values; likelihood evaluation of all 8,790 datasets is finite. Every change is listed in CHANGES_v2026.10-corrected.csv. The published v2026.10 remains available at its original DOIs.
+
 > One line per chemical system: accepted literature values by evidence class, invariants, formation enthalpies, calculated phase diagrams. Append .md to read a system.
 
-Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v2.1.19r, text+context fixup-20261022). Licence: CC BY 4.0 (cite ORCHID and each source paper).
+Release: v2026.10.1. Licence: CC BY 4.0 (cite ORCHID and each source paper).
 
 ## Agent use: fitting, identity, and evaluation
 - Extraction acceptance is not fitting eligibility. Check flags.espei_ready, flags.espei_certified, gate_failures, and flags.specification_gaps before fitting; MCP summaries expose the corresponding fields directly.
@@ -16,7 +18,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 ## Systems
 
 - [Ag](https://data.orchid-project.org/systems/AG.md): 26 values (experimental 7, model 2, DFT 4, unspecified 13); crystal structure 21, activity / EMF / Gibbs energy 2, formation 2
-- [Al](https://data.orchid-project.org/systems/AL.md): 45 values (experimental 13, model 9, DFT 9, unspecified 14); crystal structure 22, heat capacity / entropy / enthalpy 14, formation 3
+- [Al](https://data.orchid-project.org/systems/AL.md): 43 values (experimental 13, model 8, DFT 8, unspecified 14); crystal structure 22, heat capacity / entropy / enthalpy 14, formation 3
 - [Am](https://data.orchid-project.org/systems/AM.md): 3 values (model 3); phase transition 3
 - [As](https://data.orchid-project.org/systems/AS.md): 6 values (experimental 2, DFT 2, unspecified 2); crystal structure 6
 - [Au](https://data.orchid-project.org/systems/AU.md): 22 values (experimental 13, model 5, DFT 1, unspecified 3); crystal structure 14, formation 6, phase transition 2
@@ -28,13 +30,13 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cd](https://data.orchid-project.org/systems/CD.md): 8 values (experimental 3, model 2, DFT 3); crystal structure 6, phase transition 2
 - [Ce](https://data.orchid-project.org/systems/CE.md): 27 values (experimental 9, model 5, DFT 4, unspecified 9); crystal structure 23, mixing / partial 2, phase transition 2
 - [Co](https://data.orchid-project.org/systems/CO.md): 26 values (experimental 7, model 13, DFT 4, unspecified 2); crystal structure 9, invariant reaction 8, formation 3
-- [Cr](https://data.orchid-project.org/systems/CR.md): 26 values (experimental 5, model 12, DFT 3, unspecified 6); crystal structure 13, activity / EMF / Gibbs energy 10, phase transition 2
+- [Cr](https://data.orchid-project.org/systems/CR.md): 28 values (experimental 5, model 14, DFT 3, unspecified 6); crystal structure 13, activity / EMF / Gibbs energy 10, phase transition 4
 - [Cs](https://data.orchid-project.org/systems/CS.md): 16 values (experimental 2, model 10, DFT 4); crystal structure 16
 - [Cu](https://data.orchid-project.org/systems/CU.md): 49 values (experimental 43, DFT 2, unspecified 4); activity / EMF / Gibbs energy 34, crystal structure 7, mixing / partial 5
 - [Dy](https://data.orchid-project.org/systems/DY.md): 21 values (experimental 8, model 11, DFT 2); crystal structure 13, phase transition 8
 - [Er](https://data.orchid-project.org/systems/ER.md): 23 values (experimental 7, model 4, DFT 10, unspecified 2); crystal structure 23
 - [Eu](https://data.orchid-project.org/systems/EU.md): 3 values (DFT 3); crystal structure 3
-- [Fe](https://data.orchid-project.org/systems/FE.md): 58 values (experimental 14, model 18, DFT 13, unspecified 13); crystal structure 22, phase transition 18, formation 9
+- [Fe](https://data.orchid-project.org/systems/FE.md): 56 values (experimental 14, model 17, DFT 12, unspecified 13); crystal structure 22, phase transition 18, formation 9
 - [Ga](https://data.orchid-project.org/systems/GA.md): 62 values (experimental 28, model 8, DFT 5, unspecified 21); crystal structure 44, heat capacity / entropy / enthalpy 14, formation 3
 - [Gd](https://data.orchid-project.org/systems/GD.md): 15 values (experimental 6, model 6, unspecified 3); phase transition 7, crystal structure 6, invariant reaction 2
 - [Ge](https://data.orchid-project.org/systems/GE.md): 27 values (experimental 12, model 5, DFT 6, unspecified 4); crystal structure 19, invariant reaction 4, phase transition 3
@@ -50,9 +52,9 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Lu](https://data.orchid-project.org/systems/LU.md): 5 values (experimental 3, model 2); phase transition 5
 - [Mg](https://data.orchid-project.org/systems/MG.md): 70 values (experimental 6, model 5, DFT 49, unspecified 10); crystal structure 60, formation 5, phase transition 3
 - [Mn](https://data.orchid-project.org/systems/MN.md): 63 values (experimental 6, model 35, DFT 7, unspecified 15); crystal structure 34, phase transition 15, invariant reaction 10
-- [Mo](https://data.orchid-project.org/systems/MO.md): 52 values (experimental 25, model 11, DFT 11, unspecified 5); phase equilibrium 14, heat capacity / entropy / enthalpy 12, formation 11
+- [Mo](https://data.orchid-project.org/systems/MO.md): 38 values (experimental 19, model 4, DFT 10, unspecified 5); phase equilibrium 14, formation 11, crystal structure 10
 - [Na](https://data.orchid-project.org/systems/NA.md): 9 values (experimental 2, model 2, DFT 3, unspecified 2); crystal structure 8, formation 1
-- [Nb](https://data.orchid-project.org/systems/NB.md): 70 values (experimental 7, model 9, DFT 47, unspecified 7); crystal structure 46, formation 20, activity / EMF / Gibbs energy 2
+- [Nb](https://data.orchid-project.org/systems/NB.md): 66 values (experimental 7, model 8, DFT 44, unspecified 7); crystal structure 44, formation 20, phase transition 2
 - [Nd](https://data.orchid-project.org/systems/ND.md): 10 values (experimental 2, model 6, unspecified 2); crystal structure 4, invariant reaction 3, phase transition 3
 - [Ni](https://data.orchid-project.org/systems/NI.md): 60 values (experimental 12, model 16, DFT 22, unspecified 10); crystal structure 20, formation 20, phase transition 12
 - [Np](https://data.orchid-project.org/systems/NP.md): 9 values (unspecified 9); crystal structure 9
@@ -72,21 +74,21 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Se](https://data.orchid-project.org/systems/SE.md): 36 values (experimental 14, DFT 20, unspecified 2); crystal structure 23, other property 9, formation 4
 - [Si](https://data.orchid-project.org/systems/SI.md): 36 values (experimental 10, model 7, DFT 12, unspecified 7); crystal structure 19, formation 8, mixing / partial 3
 - [Sm](https://data.orchid-project.org/systems/SM.md): 13 values (model 2, unspecified 11); crystal structure 11, phase transition 2
-- [Sn](https://data.orchid-project.org/systems/SN.md): 89 values (experimental 29, model 25, DFT 18, unspecified 17); crystal structure 51, phase transition 16, heat capacity / entropy / enthalpy 8
+- [Sn](https://data.orchid-project.org/systems/SN.md): 87 values (experimental 29, model 24, DFT 17, unspecified 17); crystal structure 51, phase transition 16, heat capacity / entropy / enthalpy 8
 - [Sr](https://data.orchid-project.org/systems/SR.md): 25 values (experimental 6, model 6, DFT 3, unspecified 10); crystal structure 18, invariant reaction 3, formation 2
-- [Ta](https://data.orchid-project.org/systems/TA.md): 51 values (experimental 10, model 3, DFT 33, unspecified 5); crystal structure 28, formation 15, other property 6
+- [Ta](https://data.orchid-project.org/systems/TA.md): 49 values (experimental 10, model 2, DFT 32, unspecified 5); crystal structure 28, formation 15, other property 6
 - [Tb](https://data.orchid-project.org/systems/TB.md): 13 values (experimental 5, model 5, DFT 3); phase transition 7, crystal structure 6
 - [Te](https://data.orchid-project.org/systems/TE.md): 30 values (experimental 14, model 3, DFT 13); crystal structure 30
 - [Th](https://data.orchid-project.org/systems/TH.md): 11 values (experimental 4, model 7); invariant reaction 5, formation 2, heat capacity / entropy / enthalpy 2
-- [Ti](https://data.orchid-project.org/systems/TI.md): 157 values (experimental 21, model 64, DFT 45, unspecified 27); crystal structure 76, heat capacity / entropy / enthalpy 57, formation 11
+- [Ti](https://data.orchid-project.org/systems/TI.md): 155 values (experimental 21, model 62, DFT 45, unspecified 27); crystal structure 74, heat capacity / entropy / enthalpy 57, formation 11
 - [Tl](https://data.orchid-project.org/systems/TL.md): 12 values (experimental 6, model 3, unspecified 3); crystal structure 9, phase transition 3
 - [Tm](https://data.orchid-project.org/systems/TM.md): 13 values (experimental 3, model 5, DFT 2, unspecified 3); crystal structure 7, phase transition 3, formation 2
 - [U](https://data.orchid-project.org/systems/U.md): 47 values (experimental 9, model 23, unspecified 15); crystal structure 18, phase transition 12, heat capacity / entropy / enthalpy 8
-- [V](https://data.orchid-project.org/systems/V.md): 96 values (experimental 16, model 38, DFT 27, unspecified 15); heat capacity / entropy / enthalpy 54, crystal structure 35, formation 3
+- [V](https://data.orchid-project.org/systems/V.md): 93 values (experimental 16, model 37, DFT 26, unspecified 14); heat capacity / entropy / enthalpy 54, crystal structure 35, formation 3
 - [W](https://data.orchid-project.org/systems/W.md): 20 values (experimental 6, model 7, DFT 1, unspecified 6); crystal structure 17, other property 3
 - [Y](https://data.orchid-project.org/systems/Y.md): 56 values (experimental 20, model 20, DFT 4, unspecified 12); crystal structure 32, invariant reaction 11, phase transition 11
 - [Yb](https://data.orchid-project.org/systems/YB.md): 28 values (experimental 15, model 7, DFT 5, unspecified 1); phase transition 11, crystal structure 10, invariant reaction 7
-- [Zn](https://data.orchid-project.org/systems/ZN.md): 34 values (experimental 14, model 6, DFT 8, unspecified 6); crystal structure 19, invariant reaction 9, other property 3
+- [Zn](https://data.orchid-project.org/systems/ZN.md): 32 values (experimental 14, model 4, DFT 8, unspecified 6); crystal structure 17, invariant reaction 9, other property 3
 - [Zr](https://data.orchid-project.org/systems/ZR.md): 66 values (experimental 11, model 26, DFT 12, unspecified 17); crystal structure 49, phase transition 10, formation 5
 - [Ag–Al](https://data.orchid-project.org/systems/AG-AL.md): 94 values (experimental 72, model 16, unspecified 6); mixing / partial 55, invariant reaction 31, phase equilibrium 5; 5 calculated diagram(s)
 - [Ag–As](https://data.orchid-project.org/systems/AG-AS.md): 0 values; 1 calculated diagram(s)
@@ -96,8 +98,8 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ag–Be](https://data.orchid-project.org/systems/AG-BE.md): 0 values; 1 calculated diagram(s)
 - [Ag–Bi](https://data.orchid-project.org/systems/AG-BI.md): 20 values (unspecified 20); crystal structure 20; 3 calculated diagram(s)
 - [Ag–C](https://data.orchid-project.org/systems/AG-C.md): 0 values; 1 calculated diagram(s)
-- [Ag–Ca](https://data.orchid-project.org/systems/AG-CA.md): 59 values (experimental 31, model 20, unspecified 8); invariant reaction 46, formation 7, activity / EMF / Gibbs energy 4; 3 calculated diagram(s)
-- [Ag–Cd](https://data.orchid-project.org/systems/AG-CD.md): 0 values; 2 calculated diagram(s)
+- [Ag–Ca](https://data.orchid-project.org/systems/AG-CA.md): 87 values (experimental 59, model 20, unspecified 8); invariant reaction 46, phase transition 30, formation 7; 3 calculated diagram(s)
+- [Ag–Cd](https://data.orchid-project.org/systems/AG-CD.md): 0 values; 1 calculated diagram(s)
 - [Ag–Ce](https://data.orchid-project.org/systems/AG-CE.md): 30 values (experimental 22, model 8); invariant reaction 22, phase transition 8; 1 calculated diagram(s)
 - [Ag–Co](https://data.orchid-project.org/systems/AG-CO.md): 12 values (experimental 6, model 6); invariant reaction 12; 2 calculated diagram(s)
 - [Ag–Cr](https://data.orchid-project.org/systems/AG-CR.md): 0 values; 3 calculated diagram(s)
@@ -176,11 +178,11 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–In](https://data.orchid-project.org/systems/AL-IN.md): 0 values; 3 calculated diagram(s)
 - [Al–Ir](https://data.orchid-project.org/systems/AL-IR.md): 116 values (experimental 43, model 37, DFT 32, unspecified 4); crystal structure 59, formation 25, invariant reaction 17; 4 calculated diagram(s)
 - [Al–K](https://data.orchid-project.org/systems/AL-K.md): 0 values; 1 calculated diagram(s)
-- [Al–La](https://data.orchid-project.org/systems/AL-LA.md): 63 values (experimental 25, model 38); invariant reaction 53, phase transition 8, formation 2; 4 calculated diagram(s)
+- [Al–La](https://data.orchid-project.org/systems/AL-LA.md): 63 values (experimental 25, model 38); invariant reaction 53, phase transition 8, formation 2; 2 calculated diagram(s)
 - [Al–Li](https://data.orchid-project.org/systems/AL-LI.md): 95 values (experimental 14, model 47, DFT 25, unspecified 9); formation 47, invariant reaction 29, crystal structure 16; 7 calculated diagram(s)
 - [Al–Mg](https://data.orchid-project.org/systems/AL-MG.md): 147 values (experimental 9, model 46, DFT 92); crystal structure 69, invariant reaction 31, mixing / partial 28; 10 calculated diagram(s)
 - [Al–Mn](https://data.orchid-project.org/systems/AL-MN.md): 101 values (experimental 33, model 68); invariant reaction 72, formation 21, phase transition 8; 6 calculated diagram(s)
-- [Al–Mo](https://data.orchid-project.org/systems/AL-MO.md): 203 values (experimental 76, model 62, unspecified 65); invariant reaction 94, crystal structure 36, formation 29; 6 calculated diagram(s)
+- [Al–Mo](https://data.orchid-project.org/systems/AL-MO.md): 203 values (experimental 77, model 62, unspecified 64); invariant reaction 94, crystal structure 36, formation 29; 6 calculated diagram(s)
 - [Al–N](https://data.orchid-project.org/systems/AL-N.md): 30 values (experimental 14, model 4, unspecified 12); phase equilibrium 14, heat capacity / entropy / enthalpy 8, formation 6; 4 calculated diagram(s)
 - [Al–Na](https://data.orchid-project.org/systems/AL-NA.md): 8 values (experimental 4, model 4); invariant reaction 8; 1 calculated diagram(s)
 - [Al–Nb](https://data.orchid-project.org/systems/AL-NB.md): 86 values (experimental 36, model 44, DFT 1, unspecified 5); invariant reaction 67, phase transition 9, crystal structure 5; 6 calculated diagram(s)
@@ -188,17 +190,17 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–Ni](https://data.orchid-project.org/systems/AL-NI.md): 191 values (experimental 71, model 93, DFT 20, unspecified 7); invariant reaction 102, formation 46, mixing / partial 19; 13 calculated diagram(s)
 - [Al–Np](https://data.orchid-project.org/systems/AL-NP.md): 27 values (DFT 27); heat capacity / entropy / enthalpy 12, crystal structure 9, formation 6; 1 calculated diagram(s)
 - [Al–O](https://data.orchid-project.org/systems/AL-O.md): 9 values (model 3, DFT 3, unspecified 3); formation 4, heat capacity / entropy / enthalpy 2, invariant reaction 2; 3 calculated diagram(s)
-- [Al–P](https://data.orchid-project.org/systems/AL-P.md): 58 values (experimental 16, model 40, unspecified 2); formation 28, heat capacity / entropy / enthalpy 13, invariant reaction 13; 5 calculated diagram(s)
+- [Al–P](https://data.orchid-project.org/systems/AL-P.md): 59 values (experimental 16, model 40, unspecified 3); formation 28, invariant reaction 14, heat capacity / entropy / enthalpy 13; 5 calculated diagram(s)
 - [Al–Pb](https://data.orchid-project.org/systems/AL-PB.md): 0 values; 3 calculated diagram(s)
 - [Al–Pd](https://data.orchid-project.org/systems/AL-PD.md): 33 values (experimental 7, model 26); invariant reaction 31, phase transition 2; 3 calculated diagram(s)
 - [Al–Pr](https://data.orchid-project.org/systems/AL-PR.md): 29 values (experimental 12, model 17); invariant reaction 28, phase transition 1; 2 calculated diagram(s)
-- [Al–Pt](https://data.orchid-project.org/systems/AL-PT.md): 44 values (experimental 10, model 34); crystal structure 23, invariant reaction 15, phase transition 6; 2 calculated diagram(s)
+- [Al–Pt](https://data.orchid-project.org/systems/AL-PT.md): 44 values (experimental 10, model 34); crystal structure 23, invariant reaction 15, phase transition 6; 1 calculated diagram(s)
 - [Al–Pu](https://data.orchid-project.org/systems/AL-PU.md): 38 values (DFT 38); heat capacity / entropy / enthalpy 19, crystal structure 12, formation 7; 3 calculated diagram(s)
 - [Al–Re](https://data.orchid-project.org/systems/AL-RE.md): 35 values (experimental 17, model 18); invariant reaction 23, phase transition 8, heat capacity / entropy / enthalpy 4; 3 calculated diagram(s)
 - [Al–Ru](https://data.orchid-project.org/systems/AL-RU.md): 15 values (experimental 1, model 11, DFT 3); formation 15; 3 calculated diagram(s)
 - [Al–S](https://data.orchid-project.org/systems/AL-S.md): 31 values (experimental 14, model 13, DFT 4); invariant reaction 18, formation 9, crystal structure 4; 1 calculated diagram(s)
 - [Al–Sb](https://data.orchid-project.org/systems/AL-SB.md): 49 values (experimental 1, model 47, unspecified 1); invariant reaction 17, phase transition 16, formation 11; 3 calculated diagram(s)
-- [Al–Sc](https://data.orchid-project.org/systems/AL-SC.md): 103 values (experimental 35, model 40, unspecified 28); invariant reaction 70, crystal structure 33; 3 calculated diagram(s)
+- [Al–Sc](https://data.orchid-project.org/systems/AL-SC.md): 109 values (experimental 41, model 40, unspecified 28); invariant reaction 70, crystal structure 33, formation 6; 3 calculated diagram(s)
 - [Al–Se](https://data.orchid-project.org/systems/AL-SE.md): 13 values (experimental 5, model 4, DFT 2, unspecified 2); formation 5, invariant reaction 5, crystal structure 3; 1 calculated diagram(s)
 - [Al–Si](https://data.orchid-project.org/systems/AL-SI.md): 0 values; 5 calculated diagram(s)
 - [Al–Sm](https://data.orchid-project.org/systems/AL-SM.md): 81 values (experimental 31, model 26, unspecified 24); invariant reaction 50, crystal structure 24, phase equilibrium 5; 3 calculated diagram(s)
@@ -207,7 +209,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–Ta](https://data.orchid-project.org/systems/AL-TA.md): 225 values (experimental 141, model 55, DFT 1, unspecified 28); phase transition 67, crystal structure 52, invariant reaction 50; 4 calculated diagram(s)
 - [Al–Te](https://data.orchid-project.org/systems/AL-TE.md): 33 values (experimental 21, model 12); invariant reaction 14, formation 9, crystal structure 8; 2 calculated diagram(s)
 - [Al–Th](https://data.orchid-project.org/systems/AL-TH.md): 30 values (experimental 2, model 14, unspecified 14); invariant reaction 30; 1 calculated diagram(s)
-- [Al–Ti](https://data.orchid-project.org/systems/AL-TI.md): 365 values (experimental 184, model 138, DFT 20, unspecified 23); invariant reaction 160, phase transition 136, formation 49; 5 calculated diagram(s)
+- [Al–Ti](https://data.orchid-project.org/systems/AL-TI.md): 366 values (experimental 185, model 138, DFT 20, unspecified 23); invariant reaction 160, phase transition 137, formation 49; 5 calculated diagram(s)
 - [Al–Tl](https://data.orchid-project.org/systems/AL-TL.md): 7 values (model 7); phase transition 4, invariant reaction 3; 1 calculated diagram(s)
 - [Al–U](https://data.orchid-project.org/systems/AL-U.md): 57 values (experimental 15, model 17, DFT 25); crystal structure 21, invariant reaction 20, heat capacity / entropy / enthalpy 11; 3 calculated diagram(s)
 - [Al–V](https://data.orchid-project.org/systems/AL-V.md): 42 values (experimental 2, model 19, DFT 21); crystal structure 19, formation 17, invariant reaction 6; 8 calculated diagram(s)
@@ -244,7 +246,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Au–Cu](https://data.orchid-project.org/systems/AU-CU.md): 0 values; 1 calculated diagram(s)
 - [Au–Dy](https://data.orchid-project.org/systems/AU-DY.md): 51 values (experimental 27, model 24); invariant reaction 29, phase transition 22; 3 calculated diagram(s)
 - [Au–Er](https://data.orchid-project.org/systems/AU-ER.md): 68 values (experimental 20, model 11, DFT 37); crystal structure 25, invariant reaction 25, formation 18; 1 calculated diagram(s)
-- [Au–Fe](https://data.orchid-project.org/systems/AU-FE.md): 10 values (experimental 7, model 3); invariant reaction 10; 1 calculated diagram(s)
+- [Au–Fe](https://data.orchid-project.org/systems/AU-FE.md): 9 values (experimental 7, model 2); invariant reaction 9; 1 calculated diagram(s)
 - [Au–Ga](https://data.orchid-project.org/systems/AU-GA.md): 121 values (experimental 72, model 49); invariant reaction 101, phase transition 12, model expression 5; 3 calculated diagram(s)
 - [Au–Gd](https://data.orchid-project.org/systems/AU-GD.md): 0 values; 1 calculated diagram(s)
 - [Au–Ge](https://data.orchid-project.org/systems/AU-GE.md): 12 values (experimental 9, model 2, unspecified 1); invariant reaction 6, phase transition 6; 2 calculated diagram(s)
@@ -260,7 +262,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Au–Pr](https://data.orchid-project.org/systems/AU-PR.md): 30 values (experimental 15, model 15); invariant reaction 30; 1 calculated diagram(s)
 - [Au–Pt](https://data.orchid-project.org/systems/AU-PT.md): 0 values; 2 calculated diagram(s)
 - [Au–Rh](https://data.orchid-project.org/systems/AU-RH.md): 49 values (experimental 24, model 23, unspecified 2); phase equilibrium 27, phase transition 20, crystal structure 2; 2 calculated diagram(s)
-- [Au–Ru](https://data.orchid-project.org/systems/AU-RU.md): 20 values (model 19, unspecified 1); phase equilibrium 19, crystal structure 1; 2 calculated diagram(s)
+- [Au–Ru](https://data.orchid-project.org/systems/AU-RU.md): 22 values (experimental 2, model 19, unspecified 1); phase equilibrium 19, phase transition 2, crystal structure 1; 2 calculated diagram(s)
 - [Au–Sb](https://data.orchid-project.org/systems/AU-SB.md): 37 values (experimental 25, model 12); invariant reaction 19, formation 18; 5 calculated diagram(s)
 - [Au–Sc](https://data.orchid-project.org/systems/AU-SC.md): 0 values; 1 calculated diagram(s)
 - [Au–Si](https://data.orchid-project.org/systems/AU-SI.md): 0 values; 4 calculated diagram(s)
@@ -298,13 +300,13 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [B–O](https://data.orchid-project.org/systems/B-O.md): 1 values (model 1); phase transition 1; 1 calculated diagram(s)
 - [B–Pr](https://data.orchid-project.org/systems/B-PR.md): 39 values (experimental 19, model 20); invariant reaction 31, phase transition 8
 - [B–Re](https://data.orchid-project.org/systems/B-RE.md): 20 values (experimental 7, model 13); formation 10, invariant reaction 8, phase transition 2
-- [B–Sc](https://data.orchid-project.org/systems/B-SC.md): 34 values (experimental 7, model 12, unspecified 15); crystal structure 13, invariant reaction 13, phase transition 8
+- [B–Sc](https://data.orchid-project.org/systems/B-SC.md): 34 values (experimental 9, model 12, unspecified 13); crystal structure 13, invariant reaction 13, phase transition 8
 - [B–Si](https://data.orchid-project.org/systems/B-SI.md): 51 values (experimental 29, model 19, unspecified 3); invariant reaction 26, activity / EMF / Gibbs energy 14, formation 11
 - [B–Sr](https://data.orchid-project.org/systems/B-SR.md): 10 values (model 10); formation 6, invariant reaction 4
 - [B–Ta](https://data.orchid-project.org/systems/B-TA.md): 74 values (experimental 32, model 17, DFT 18, unspecified 7); invariant reaction 60, formation 14
 - [B–Ti](https://data.orchid-project.org/systems/B-TI.md): 207 values (experimental 64, model 53, DFT 19, unspecified 71); crystal structure 95, invariant reaction 59, formation 33
 - [B–U](https://data.orchid-project.org/systems/B-U.md): 155 values (experimental 114, model 41); heat capacity / entropy / enthalpy 113, crystal structure 21, phase transition 18
-- [B–V](https://data.orchid-project.org/systems/B-V.md): 21 values (experimental 7, model 13, unspecified 1); phase transition 14, formation 6, other property 1
+- [B–V](https://data.orchid-project.org/systems/B-V.md): 20 values (experimental 7, model 13); phase transition 14, formation 6
 - [B–W](https://data.orchid-project.org/systems/B-W.md): 184 values (experimental 102, model 31, unspecified 51); crystal structure 120, invariant reaction 24, formation 21
 - [B–Zn](https://data.orchid-project.org/systems/B-ZN.md): 0 values
 - [B–Zr](https://data.orchid-project.org/systems/B-ZR.md): 45 values (experimental 13, model 28, DFT 4); invariant reaction 30, formation 12, phase transition 3
@@ -345,7 +347,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Bi–Cu](https://data.orchid-project.org/systems/BI-CU.md): 1 values (model 1); phase transition 1; 2 calculated diagram(s)
 - [Bi–Dy](https://data.orchid-project.org/systems/BI-DY.md): 16 values (experimental 8, model 4, DFT 4); crystal structure 8, invariant reaction 8; 1 calculated diagram(s)
 - [Bi–Er](https://data.orchid-project.org/systems/BI-ER.md): 145 values (experimental 40, model 67, DFT 31, unspecified 7); formation 63, invariant reaction 38, crystal structure 29; 3 calculated diagram(s)
-- [Bi–Fe](https://data.orchid-project.org/systems/BI-FE.md): 11 values (experimental 7, model 4); invariant reaction 7, phase transition 4; 1 calculated diagram(s)
+- [Bi–Fe](https://data.orchid-project.org/systems/BI-FE.md): 12 values (experimental 8, model 4); invariant reaction 7, phase transition 5; 1 calculated diagram(s)
 - [Bi–Ga](https://data.orchid-project.org/systems/BI-GA.md): 0 values; 1 calculated diagram(s)
 - [Bi–Gd](https://data.orchid-project.org/systems/BI-GD.md): 48 values (experimental 13, model 14, DFT 15, unspecified 6); formation 19, invariant reaction 17, crystal structure 11; 1 calculated diagram(s)
 - [Bi–Ge](https://data.orchid-project.org/systems/BI-GE.md): 0 values; 1 calculated diagram(s)
@@ -374,7 +376,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Bi–Sn](https://data.orchid-project.org/systems/BI-SN.md): 1 values (experimental 1); invariant reaction 1; 6 calculated diagram(s)
 - [Bi–Sr](https://data.orchid-project.org/systems/BI-SR.md): 31 values (experimental 2, model 5, DFT 5, unspecified 19); crystal structure 19, formation 12; 1 calculated diagram(s)
 - [Bi–Tb](https://data.orchid-project.org/systems/BI-TB.md): 17 values (experimental 10, model 7); invariant reaction 16, phase transition 1; 1 calculated diagram(s)
-- [Bi–Te](https://data.orchid-project.org/systems/BI-TE.md): 92 values (experimental 68, model 16, unspecified 8); invariant reaction 54, phase equilibrium 14, crystal structure 12; 4 calculated diagram(s)
+- [Bi–Te](https://data.orchid-project.org/systems/BI-TE.md): 150 values (experimental 126, model 16, unspecified 8); phase transition 58, invariant reaction 54, phase equilibrium 14; 4 calculated diagram(s)
 - [Bi–Ti](https://data.orchid-project.org/systems/BI-TI.md): 30 values (experimental 8, model 12, DFT 6, unspecified 4); crystal structure 14, invariant reaction 14, formation 2; 2 calculated diagram(s)
 - [Bi–Tl](https://data.orchid-project.org/systems/BI-TL.md): 0 values; 1 calculated diagram(s)
 - [Bi–Tm](https://data.orchid-project.org/systems/BI-TM.md): 50 values (experimental 16, model 24, DFT 2, unspecified 8); invariant reaction 28, crystal structure 12, formation 8; 2 calculated diagram(s)
@@ -385,7 +387,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Bi–Zn](https://data.orchid-project.org/systems/BI-ZN.md): 23 values (experimental 8, model 10, unspecified 5); invariant reaction 13, phase transition 10; 5 calculated diagram(s)
 - [Bi–Zr](https://data.orchid-project.org/systems/BI-ZR.md): 0 values; 1 calculated diagram(s)
 - [C–Ce](https://data.orchid-project.org/systems/C-CE.md): 18 values (experimental 16, model 2); formation 9, crystal structure 5, invariant reaction 4
-- [C–Cr](https://data.orchid-project.org/systems/C-CR.md): 118 values (experimental 78, model 40); heat capacity / entropy / enthalpy 36, invariant reaction 32, activity / EMF / Gibbs energy 25
+- [C–Cr](https://data.orchid-project.org/systems/C-CR.md): 97 values (experimental 57, model 40); heat capacity / entropy / enthalpy 36, invariant reaction 32, formation 17
 - [C–Fe](https://data.orchid-project.org/systems/C-FE.md): 12 values (experimental 3, model 3, unspecified 6); invariant reaction 6, phase transition 6
 - [C–H](https://data.orchid-project.org/systems/C-H.md): 0 values; 1 calculated diagram(s)
 - [C–Hf](https://data.orchid-project.org/systems/C-HF.md): 42 values (experimental 23, model 8, unspecified 11); invariant reaction 15, formation 13, crystal structure 7
@@ -403,10 +405,10 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [C–Si](https://data.orchid-project.org/systems/C-SI.md): 11 values (experimental 2, model 6, unspecified 3); heat capacity / entropy / enthalpy 9, invariant reaction 2
 - [C–Ta](https://data.orchid-project.org/systems/C-TA.md): 9 values (experimental 5, model 4); invariant reaction 6, phase transition 3
 - [C–Ti](https://data.orchid-project.org/systems/C-TI.md): 103 values (experimental 55, model 37, unspecified 11); crystal structure 50, formation 32, invariant reaction 13
-- [C–U](https://data.orchid-project.org/systems/C-U.md): 1321 values (experimental 892, model 427, unspecified 2); heat capacity / entropy / enthalpy 928, phase equilibrium 223, activity / EMF / Gibbs energy 76
+- [C–U](https://data.orchid-project.org/systems/C-U.md): 1285 values (experimental 856, model 427, unspecified 2); heat capacity / entropy / enthalpy 928, phase equilibrium 223, formation 70
 - [C–V](https://data.orchid-project.org/systems/C-V.md): 40 values (experimental 22, model 15, unspecified 3); invariant reaction 23, phase transition 12, phase equilibrium 4
 - [C–W](https://data.orchid-project.org/systems/C-W.md): 32 values (experimental 12, model 20); invariant reaction 24, heat capacity / entropy / enthalpy 4, formation 3
-- [C–Y](https://data.orchid-project.org/systems/C-Y.md): 66 values (experimental 42, model 13, DFT 6, unspecified 5); crystal structure 36, formation 30
+- [C–Y](https://data.orchid-project.org/systems/C-Y.md): 66 values (experimental 42, model 13, DFT 8, unspecified 3); crystal structure 36, formation 30
 - [C–Zn](https://data.orchid-project.org/systems/C-ZN.md): 1 values (model 1); phase equilibrium 1
 - [C–Zr](https://data.orchid-project.org/systems/C-ZR.md): 49 values (experimental 33, model 13, unspecified 3); invariant reaction 17, phase transition 17, phase equilibrium 8
 - [Ca–B](https://data.orchid-project.org/systems/CA-B.md): 0 values; 1 calculated diagram(s)
@@ -444,7 +446,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cd–Ce](https://data.orchid-project.org/systems/CD-CE.md): 0 values; 1 calculated diagram(s)
 - [Cd–Cu](https://data.orchid-project.org/systems/CD-CU.md): 13 values (experimental 1, model 6, unspecified 6); invariant reaction 12, phase transition 1; 1 calculated diagram(s)
 - [Cd–Fe](https://data.orchid-project.org/systems/CD-FE.md): 0 values; 1 calculated diagram(s)
-- [Cd–Ga](https://data.orchid-project.org/systems/CD-GA.md): 18 values (experimental 18); mixing / partial 18; 1 calculated diagram(s)
+- [Cd–Ga](https://data.orchid-project.org/systems/CD-GA.md): 4 values (experimental 4); mixing / partial 4; 1 calculated diagram(s)
 - [Cd–Gd](https://data.orchid-project.org/systems/CD-GD.md): 94 values (experimental 43, model 43, unspecified 8); invariant reaction 74, formation 15, activity / EMF / Gibbs energy 4; 3 calculated diagram(s)
 - [Cd–Ge](https://data.orchid-project.org/systems/CD-GE.md): 0 values; 2 calculated diagram(s)
 - [Cd–Hg](https://data.orchid-project.org/systems/CD-HG.md): 5 values (experimental 3, model 2); invariant reaction 5; 1 calculated diagram(s)
@@ -484,13 +486,13 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ce–Mo](https://data.orchid-project.org/systems/CE-MO.md): 22 values (experimental 7, model 9, unspecified 6); invariant reaction 12, phase equilibrium 10; 1 calculated diagram(s)
 - [Ce–Nd](https://data.orchid-project.org/systems/CE-ND.md): 0 values; 2 calculated diagram(s)
 - [Ce–Ni](https://data.orchid-project.org/systems/CE-NI.md): 171 values (experimental 119, model 44, unspecified 8); invariant reaction 127, formation 16, phase equilibrium 14; 4 calculated diagram(s)
-- [Ce–O](https://data.orchid-project.org/systems/CE-O.md): 90 values (experimental 51, model 29, unspecified 10); invariant reaction 48, crystal structure 22, phase equilibrium 12; 2 calculated diagram(s)
+- [Ce–O](https://data.orchid-project.org/systems/CE-O.md): 90 values (experimental 51, model 29, unspecified 10); invariant reaction 48, crystal structure 22, phase equilibrium 12; 1 calculated diagram(s)
 - [Ce–Pr](https://data.orchid-project.org/systems/CE-PR.md): 0 values; 1 calculated diagram(s)
 - [Ce–Pt](https://data.orchid-project.org/systems/CE-PT.md): 29 values (experimental 14, model 15); invariant reaction 29; 1 calculated diagram(s)
 - [Ce–Rh](https://data.orchid-project.org/systems/CE-RH.md): 0 values; 1 calculated diagram(s)
 - [Ce–Ru](https://data.orchid-project.org/systems/CE-RU.md): 127 values (experimental 1, model 86, DFT 24, unspecified 16); formation 111, crystal structure 16; 1 calculated diagram(s)
 - [Ce–Sb](https://data.orchid-project.org/systems/CE-SB.md): 15 values (experimental 1, model 7, unspecified 7); invariant reaction 12, phase transition 3; 3 calculated diagram(s)
-- [Ce–Si](https://data.orchid-project.org/systems/CE-SI.md): 159 values (experimental 75, model 56, unspecified 28); invariant reaction 45, mixing / partial 44, formation 39; 2 calculated diagram(s)
+- [Ce–Si](https://data.orchid-project.org/systems/CE-SI.md): 159 values (experimental 75, model 60, unspecified 24); invariant reaction 45, mixing / partial 44, formation 39; 2 calculated diagram(s)
 - [Ce–Sn](https://data.orchid-project.org/systems/CE-SN.md): 227 values (experimental 43, model 82, DFT 61, unspecified 41); crystal structure 132, invariant reaction 52, formation 37; 2 calculated diagram(s)
 - [Ce–Te](https://data.orchid-project.org/systems/CE-TE.md): 0 values; 1 calculated diagram(s)
 - [Ce–Ti](https://data.orchid-project.org/systems/CE-TI.md): 0 values; 1 calculated diagram(s)
@@ -521,7 +523,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Co–Nb](https://data.orchid-project.org/systems/CO-NB.md): 124 values (experimental 79, model 44, DFT 1); invariant reaction 113, phase transition 10, crystal structure 1; 4 calculated diagram(s)
 - [Co–Nd](https://data.orchid-project.org/systems/CO-ND.md): 38 values (experimental 21, model 16, unspecified 1); invariant reaction 31, phase transition 7; 1 calculated diagram(s)
 - [Co–Ni](https://data.orchid-project.org/systems/CO-NI.md): 25 values (DFT 25); formation 12, mixing / partial 10, crystal structure 3; 2 calculated diagram(s)
-- [Co–O](https://data.orchid-project.org/systems/CO-O.md): 120 values (experimental 91, model 29); model expression 73, invariant reaction 19, formation 10; 1 calculated diagram(s)
+- [Co–O](https://data.orchid-project.org/systems/CO-O.md): 63 values (experimental 40, model 23); invariant reaction 19, model expression 16, formation 10; 1 calculated diagram(s)
 - [Co–Pd](https://data.orchid-project.org/systems/CO-PD.md): 0 values; 2 calculated diagram(s)
 - [Co–Pr](https://data.orchid-project.org/systems/CO-PR.md): 38 values (experimental 26, model 12); invariant reaction 29, phase transition 9; 1 calculated diagram(s)
 - [Co–Pt](https://data.orchid-project.org/systems/CO-PT.md): 18 values (experimental 10, model 2, DFT 6); crystal structure 10, formation 3, phase transition 3; 3 calculated diagram(s)
@@ -548,7 +550,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cr–Cu](https://data.orchid-project.org/systems/CR-CU.md): 17 values (experimental 9, model 8); invariant reaction 15, activity / EMF / Gibbs energy 1, mixing / partial 1; 6 calculated diagram(s)
 - [Cr–Fe](https://data.orchid-project.org/systems/CR-FE.md): 55 values (experimental 8, model 8, DFT 37, unspecified 2); crystal structure 25, phase transition 14, formation 13; 7 calculated diagram(s)
 - [Cr–Ga](https://data.orchid-project.org/systems/CR-GA.md): 61 values (experimental 26, model 35); formation 46, invariant reaction 12, heat capacity / entropy / enthalpy 3; 2 calculated diagram(s)
-- [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.md): 97 values (experimental 61, model 36); invariant reaction 59, formation 26, heat capacity / entropy / enthalpy 9; 3 calculated diagram(s)
+- [Cr–Ge](https://data.orchid-project.org/systems/CR-GE.md): 97 values (experimental 63, model 34); invariant reaction 59, formation 26, heat capacity / entropy / enthalpy 9; 3 calculated diagram(s)
 - [Cr–H](https://data.orchid-project.org/systems/CR-H.md): 1 values (experimental 1); other property 1; 1 calculated diagram(s)
 - [Cr–Hf](https://data.orchid-project.org/systems/CR-HF.md): 84 values (experimental 8, DFT 60, unspecified 16); crystal structure 84; 2 calculated diagram(s)
 - [Cr–Ir](https://data.orchid-project.org/systems/CR-IR.md): 6 values (experimental 3, model 3); invariant reaction 6; 1 calculated diagram(s)
@@ -559,8 +561,8 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cr–Mo](https://data.orchid-project.org/systems/CR-MO.md): 0 values; 1 calculated diagram(s)
 - [Cr–N](https://data.orchid-project.org/systems/CR-N.md): 6 values (model 6); formation 6; 1 calculated diagram(s)
 - [Cr–Na](https://data.orchid-project.org/systems/CR-NA.md): 0 values; 1 calculated diagram(s)
-- [Cr–Nb](https://data.orchid-project.org/systems/CR-NB.md): 204 values (experimental 155, model 14, DFT 31, unspecified 4); phase equilibrium 77, phase transition 74, formation 25; 7 calculated diagram(s)
-- [Cr–Ni](https://data.orchid-project.org/systems/CR-NI.md): 42 values (experimental 8, model 7, DFT 27); formation 14, mixing / partial 10, phase transition 10; 7 calculated diagram(s)
+- [Cr–Nb](https://data.orchid-project.org/systems/CR-NB.md): 193 values (experimental 156, model 14, DFT 19, unspecified 4); phase equilibrium 77, phase transition 75, formation 25; 7 calculated diagram(s)
+- [Cr–Ni](https://data.orchid-project.org/systems/CR-NI.md): 40 values (experimental 8, model 5, DFT 27); formation 14, mixing / partial 10, phase transition 8; 7 calculated diagram(s)
 - [Cr–O](https://data.orchid-project.org/systems/CR-O.md): 3 values (experimental 2, model 1); phase transition 3; 3 calculated diagram(s)
 - [Cr–P](https://data.orchid-project.org/systems/CR-P.md): 2 values (model 2); activity / EMF / Gibbs energy 2; 2 calculated diagram(s)
 - [Cr–Pb](https://data.orchid-project.org/systems/CR-PB.md): 0 values; 1 calculated diagram(s)
@@ -594,7 +596,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cu–Er](https://data.orchid-project.org/systems/CU-ER.md): 29 values (experimental 13, model 8, DFT 3, unspecified 5); invariant reaction 12, formation 8, crystal structure 5; 1 calculated diagram(s)
 - [Cu–Eu](https://data.orchid-project.org/systems/CU-EU.md): 12 values (experimental 6, model 6); invariant reaction 10, phase transition 2; 1 calculated diagram(s)
 - [Cu–Fe](https://data.orchid-project.org/systems/CU-FE.md): 99 values (experimental 68, model 22, unspecified 9); invariant reaction 55, mixing / partial 42, heat capacity / entropy / enthalpy 2; 6 calculated diagram(s)
-- [Cu–Ga](https://data.orchid-project.org/systems/CU-GA.md): 89 values (experimental 54, model 35); invariant reaction 85, model expression 4; 2 calculated diagram(s)
+- [Cu–Ga](https://data.orchid-project.org/systems/CU-GA.md): 88 values (experimental 53, model 35); invariant reaction 85, model expression 3; 2 calculated diagram(s)
 - [Cu–Gd](https://data.orchid-project.org/systems/CU-GD.md): 46 values (experimental 14, model 13, DFT 1, unspecified 18); invariant reaction 32, crystal structure 12, formation 2; 1 calculated diagram(s)
 - [Cu–Ge](https://data.orchid-project.org/systems/CU-GE.md): 19 values (experimental 10, model 9); invariant reaction 14, formation 3, phase transition 2; 2 calculated diagram(s)
 - [Cu–H](https://data.orchid-project.org/systems/CU-H.md): 1 values (DFT 1); formation 1; 2 calculated diagram(s)
@@ -612,15 +614,15 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cu–Na](https://data.orchid-project.org/systems/CU-NA.md): 0 values; 1 calculated diagram(s)
 - [Cu–Nb](https://data.orchid-project.org/systems/CU-NB.md): 0 values; 1 calculated diagram(s)
 - [Cu–Nd](https://data.orchid-project.org/systems/CU-ND.md): 49 values (experimental 15, model 23, DFT 4, unspecified 7); formation 27, crystal structure 12, invariant reaction 9; 3 calculated diagram(s)
-- [Cu–Ni](https://data.orchid-project.org/systems/CU-NI.md): 31 values (experimental 31); activity / EMF / Gibbs energy 28, mixing / partial 3; 4 calculated diagram(s)
-- [Cu–O](https://data.orchid-project.org/systems/CU-O.md): 355 values (experimental 280, model 75); model expression 174, invariant reaction 54, formation 39; 3 calculated diagram(s)
+- [Cu–Ni](https://data.orchid-project.org/systems/CU-NI.md): 4 values (experimental 4); mixing / partial 3, activity / EMF / Gibbs energy 1; 4 calculated diagram(s)
+- [Cu–O](https://data.orchid-project.org/systems/CU-O.md): 302 values (experimental 237, model 65); model expression 125, invariant reaction 54, formation 39; 3 calculated diagram(s)
 - [Cu–P](https://data.orchid-project.org/systems/CU-P.md): 11 values (experimental 10, model 1); phase equilibrium 6, phase transition 4, invariant reaction 1; 5 calculated diagram(s)
 - [Cu–Pb](https://data.orchid-project.org/systems/CU-PB.md): 46 values (experimental 28, model 15, unspecified 3); invariant reaction 42, phase transition 4; 4 calculated diagram(s)
 - [Cu–Pd](https://data.orchid-project.org/systems/CU-PD.md): 12 values (experimental 6, model 5, DFT 1); invariant reaction 6, phase transition 4, formation 1; 2 calculated diagram(s)
 - [Cu–Pr](https://data.orchid-project.org/systems/CU-PR.md): 29 values (model 22, unspecified 7); formation 19, invariant reaction 10; 1 calculated diagram(s)
 - [Cu–Pt](https://data.orchid-project.org/systems/CU-PT.md): 20 values (experimental 2, model 11, DFT 7); formation 20; 1 calculated diagram(s)
 - [Cu–Pu](https://data.orchid-project.org/systems/CU-PU.md): 14 values (experimental 7, model 7); invariant reaction 14; 1 calculated diagram(s)
-- [Cu–Rh](https://data.orchid-project.org/systems/CU-RH.md): 6 values (experimental 6); activity / EMF / Gibbs energy 6; 1 calculated diagram(s)
+- [Cu–Rh](https://data.orchid-project.org/systems/CU-RH.md): 0 values; 1 calculated diagram(s)
 - [Cu–S](https://data.orchid-project.org/systems/CU-S.md): 23 values (experimental 12, model 11); invariant reaction 19, phase transition 4; 3 calculated diagram(s)
 - [Cu–Sb](https://data.orchid-project.org/systems/CU-SB.md): 55 values (experimental 33, model 22); invariant reaction 22, formation 19, crystal structure 12; 3 calculated diagram(s)
 - [Cu–Sc](https://data.orchid-project.org/systems/CU-SC.md): 20 values (experimental 13, model 7); invariant reaction 14, phase transition 6; 2 calculated diagram(s)
@@ -640,7 +642,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cu–W](https://data.orchid-project.org/systems/CU-W.md): 0 values; 3 calculated diagram(s)
 - [Cu–Y](https://data.orchid-project.org/systems/CU-Y.md): 71 values (experimental 51, model 20); invariant reaction 36, crystal structure 18, phase transition 17; 1 calculated diagram(s)
 - [Cu–Yb](https://data.orchid-project.org/systems/CU-YB.md): 14 values (experimental 7, model 7); invariant reaction 14; 1 calculated diagram(s)
-- [Cu–Zn](https://data.orchid-project.org/systems/CU-ZN.md): 242 values (experimental 188, model 54); activity / EMF / Gibbs energy 176, invariant reaction 66; 6 calculated diagram(s)
+- [Cu–Zn](https://data.orchid-project.org/systems/CU-ZN.md): 67 values (experimental 13, model 54); invariant reaction 66, activity / EMF / Gibbs energy 1; 6 calculated diagram(s)
 - [Cu–Zr](https://data.orchid-project.org/systems/CU-ZR.md): 674 values (experimental 344, model 314, DFT 15, unspecified 1); invariant reaction 418, activity / EMF / Gibbs energy 84, formation 81; 11 calculated diagram(s)
 - [Dy–B](https://data.orchid-project.org/systems/DY-B.md): 0 values; 1 calculated diagram(s)
 - [Dy–C](https://data.orchid-project.org/systems/DY-C.md): 0 values; 1 calculated diagram(s)
@@ -674,7 +676,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Er–Mg](https://data.orchid-project.org/systems/ER-MG.md): 7 values (unspecified 7); invariant reaction 5, phase transition 2; 1 calculated diagram(s)
 - [Er–Mn](https://data.orchid-project.org/systems/ER-MN.md): 0 values; 1 calculated diagram(s)
 - [Er–Ni](https://data.orchid-project.org/systems/ER-NI.md): 28 values (experimental 14, model 14); invariant reaction 24, phase transition 4; 1 calculated diagram(s)
-- [Er–O](https://data.orchid-project.org/systems/ER-O.md): 23 values (experimental 7, model 16); heat capacity / entropy / enthalpy 8, phase transition 6, other property 5; 1 calculated diagram(s)
+- [Er–O](https://data.orchid-project.org/systems/ER-O.md): 22 values (experimental 6, model 16); heat capacity / entropy / enthalpy 7, phase transition 6, other property 5; 1 calculated diagram(s)
 - [Er–Pd](https://data.orchid-project.org/systems/ER-PD.md): 52 values (experimental 15, model 37); invariant reaction 21, formation 20, phase transition 10; 1 calculated diagram(s)
 - [Er–Sb](https://data.orchid-project.org/systems/ER-SB.md): 42 values (experimental 23, model 19); invariant reaction 28, formation 11, phase transition 2; 1 calculated diagram(s)
 - [Er–Sc](https://data.orchid-project.org/systems/ER-SC.md): 0 values; 1 calculated diagram(s)
@@ -690,7 +692,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Eu–In](https://data.orchid-project.org/systems/EU-IN.md): 17 values (experimental 6, model 9, unspecified 2); invariant reaction 12, phase transition 5; 1 calculated diagram(s)
 - [Eu–Mg](https://data.orchid-project.org/systems/EU-MG.md): 45 values (experimental 9, model 8, DFT 28); crystal structure 28, invariant reaction 13, phase transition 4
 - [Eu–Ni](https://data.orchid-project.org/systems/EU-NI.md): 55 values (experimental 18, model 37); invariant reaction 27, formation 19, heat capacity / entropy / enthalpy 9; 1 calculated diagram(s)
-- [Eu–O](https://data.orchid-project.org/systems/EU-O.md): 31 values (experimental 6, model 21, unspecified 4); phase transition 12, heat capacity / entropy / enthalpy 9, other property 5; 1 calculated diagram(s)
+- [Eu–O](https://data.orchid-project.org/systems/EU-O.md): 30 values (experimental 6, model 21, unspecified 3); phase transition 12, heat capacity / entropy / enthalpy 8, other property 5; 1 calculated diagram(s)
 - [Eu–Pb](https://data.orchid-project.org/systems/EU-PB.md): 18 values (experimental 9, model 9); invariant reaction 12, phase transition 6; 1 calculated diagram(s)
 - [Eu–Pd](https://data.orchid-project.org/systems/EU-PD.md): 42 values (experimental 10, model 32); formation 20, invariant reaction 16, phase transition 5; 1 calculated diagram(s)
 - [Eu–Sn](https://data.orchid-project.org/systems/EU-SN.md): 24 values (experimental 15, model 9); invariant reaction 18, phase transition 6; 1 calculated diagram(s)
@@ -736,7 +738,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Fe–Sm](https://data.orchid-project.org/systems/FE-SM.md): 21 values (experimental 10, model 7, unspecified 4); heat capacity / entropy / enthalpy 13, invariant reaction 8; 2 calculated diagram(s)
 - [Fe–Sn](https://data.orchid-project.org/systems/FE-SN.md): 59 values (experimental 45, model 13, DFT 1); invariant reaction 45, activity / EMF / Gibbs energy 12, formation 2; 3 calculated diagram(s)
 - [Fe–Sr](https://data.orchid-project.org/systems/FE-SR.md): 0 values; 1 calculated diagram(s)
-- [Fe–Ta](https://data.orchid-project.org/systems/FE-TA.md): 238 values (experimental 139, model 79, DFT 6, unspecified 14); invariant reaction 91, phase transition 71, formation 36; 3 calculated diagram(s)
+- [Fe–Ta](https://data.orchid-project.org/systems/FE-TA.md): 236 values (experimental 137, model 79, DFT 6, unspecified 14); invariant reaction 91, phase transition 71, formation 36; 3 calculated diagram(s)
 - [Fe–Tb](https://data.orchid-project.org/systems/FE-TB.md): 45 values (experimental 15, model 30); invariant reaction 38, phase transition 7; 3 calculated diagram(s)
 - [Fe–Te](https://data.orchid-project.org/systems/FE-TE.md): 56 values (experimental 15, model 8, DFT 29, unspecified 4); crystal structure 39, formation 16, phase transition 1; 2 calculated diagram(s)
 - [Fe–Th](https://data.orchid-project.org/systems/FE-TH.md): 57 values (experimental 27, model 30); formation 33, invariant reaction 24; 1 calculated diagram(s)
@@ -774,7 +776,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ga–Sc](https://data.orchid-project.org/systems/GA-SC.md): 23 values (experimental 13, model 10); invariant reaction 16, phase transition 7; 1 calculated diagram(s)
 - [Ga–Se](https://data.orchid-project.org/systems/GA-SE.md): 100 values (experimental 73, model 27); invariant reaction 58, heat capacity / entropy / enthalpy 26, formation 16
 - [Ga–Si](https://data.orchid-project.org/systems/GA-SI.md): 12 values (experimental 11, unspecified 1); phase equilibrium 11, crystal structure 1; 2 calculated diagram(s)
-- [Ga–Sn](https://data.orchid-project.org/systems/GA-SN.md): 154 values (experimental 146, unspecified 8); phase equilibrium 124, mixing / partial 18, phase transition 8; 2 calculated diagram(s)
+- [Ga–Sn](https://data.orchid-project.org/systems/GA-SN.md): 152 values (experimental 145, unspecified 7); phase equilibrium 124, mixing / partial 16, phase transition 8; 2 calculated diagram(s)
 - [Ga–Sr](https://data.orchid-project.org/systems/GA-SR.md): 13 values (experimental 4, DFT 8, unspecified 1); crystal structure 10, formation 3; 1 calculated diagram(s)
 - [Ga–Tb](https://data.orchid-project.org/systems/GA-TB.md): 20 values (experimental 12, model 8); invariant reaction 18, phase transition 2; 1 calculated diagram(s)
 - [Ga–Te](https://data.orchid-project.org/systems/GA-TE.md): 63 values (experimental 21, model 36, DFT 6); invariant reaction 38, formation 13, crystal structure 9; 4 calculated diagram(s)
@@ -790,11 +792,11 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Gd–H](https://data.orchid-project.org/systems/GD-H.md): 2 values (model 2); invariant reaction 2; 1 calculated diagram(s)
 - [Gd–Li](https://data.orchid-project.org/systems/GD-LI.md): 5 values (experimental 2, model 3); invariant reaction 5; 1 calculated diagram(s)
 - [Gd–Mg](https://data.orchid-project.org/systems/GD-MG.md): 65 values (experimental 35, model 30); invariant reaction 44, crystal structure 13, formation 8; 5 calculated diagram(s)
-- [Gd–Mn](https://data.orchid-project.org/systems/GD-MN.md): 41 values (experimental 16, model 16, unspecified 9); invariant reaction 27, phase equilibrium 6, phase transition 5; 2 calculated diagram(s)
+- [Gd–Mn](https://data.orchid-project.org/systems/GD-MN.md): 53 values (experimental 28, model 16, unspecified 9); invariant reaction 27, phase transition 17, phase equilibrium 6; 2 calculated diagram(s)
 - [Gd–Mo](https://data.orchid-project.org/systems/GD-MO.md): 16 values (experimental 9, model 6, unspecified 1); invariant reaction 11, phase equilibrium 5; 2 calculated diagram(s)
 - [Gd–Nb](https://data.orchid-project.org/systems/GD-NB.md): 0 values; 1 calculated diagram(s)
 - [Gd–Ni](https://data.orchid-project.org/systems/GD-NI.md): 52 values (experimental 37, model 12, unspecified 3); invariant reaction 38, phase transition 14; 3 calculated diagram(s)
-- [Gd–O](https://data.orchid-project.org/systems/GD-O.md): 43 values (experimental 19, model 21, DFT 3); phase transition 18, heat capacity / entropy / enthalpy 11, crystal structure 7; 2 calculated diagram(s)
+- [Gd–O](https://data.orchid-project.org/systems/GD-O.md): 41 values (experimental 17, model 21, DFT 3); phase transition 18, heat capacity / entropy / enthalpy 9, crystal structure 7; 2 calculated diagram(s)
 - [Gd–Pb](https://data.orchid-project.org/systems/GD-PB.md): 32 values (experimental 13, model 19); invariant reaction 22, phase transition 10; 2 calculated diagram(s)
 - [Gd–Pd](https://data.orchid-project.org/systems/GD-PD.md): 55 values (experimental 17, model 38); invariant reaction 26, formation 20, phase transition 8; 1 calculated diagram(s)
 - [Gd–Ru](https://data.orchid-project.org/systems/GD-RU.md): 15 values (experimental 3, model 11, DFT 1); formation 12, invariant reaction 2, phase transition 1; 1 calculated diagram(s)
@@ -815,7 +817,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ge–Hf](https://data.orchid-project.org/systems/GE-HF.md): 100 values (experimental 57, model 20, DFT 7, unspecified 16); crystal structure 43, invariant reaction 21, formation 20; 1 calculated diagram(s)
 - [Ge–In](https://data.orchid-project.org/systems/GE-IN.md): 0 values; 1 calculated diagram(s)
 - [Ge–K](https://data.orchid-project.org/systems/GE-K.md): 6 values (experimental 3, unspecified 3); crystal structure 6; 1 calculated diagram(s)
-- [Ge–Li](https://data.orchid-project.org/systems/GE-LI.md): 311 values (experimental 236, model 60, DFT 8, unspecified 7); activity / EMF / Gibbs energy 209, invariant reaction 71, formation 29; 2 calculated diagram(s)
+- [Ge–Li](https://data.orchid-project.org/systems/GE-LI.md): 299 values (experimental 224, model 60, DFT 8, unspecified 7); activity / EMF / Gibbs energy 197, invariant reaction 71, formation 29; 2 calculated diagram(s)
 - [Ge–Lu](https://data.orchid-project.org/systems/GE-LU.md): 0 values; 1 calculated diagram(s)
 - [Ge–Mg](https://data.orchid-project.org/systems/GE-MG.md): 4 values (experimental 3, model 1); formation 4; 3 calculated diagram(s)
 - [Ge–Mn](https://data.orchid-project.org/systems/GE-MN.md): 44 values (experimental 29, model 15); invariant reaction 44; 2 calculated diagram(s)
@@ -857,7 +859,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [H–Ti](https://data.orchid-project.org/systems/H-TI.md): 86 values (experimental 7, model 27, DFT 41, unspecified 11); crystal structure 42, formation 25, invariant reaction 10
 - [H–V](https://data.orchid-project.org/systems/H-V.md): 2 values (model 2); crystal structure 1, formation 1
 - [H–Y](https://data.orchid-project.org/systems/H-Y.md): 44 values (experimental 8, model 8, DFT 14, unspecified 14); crystal structure 22, formation 12, invariant reaction 10
-- [H–Zr](https://data.orchid-project.org/systems/H-ZR.md): 115 values (experimental 1, model 65, DFT 49); activity / EMF / Gibbs energy 50, crystal structure 46, formation 17
+- [H–Zr](https://data.orchid-project.org/systems/H-ZR.md): 101 values (experimental 1, model 51, DFT 49); crystal structure 46, activity / EMF / Gibbs energy 36, formation 17
 - [Hf–B](https://data.orchid-project.org/systems/HF-B.md): 0 values; 4 calculated diagram(s)
 - [Hf–C](https://data.orchid-project.org/systems/HF-C.md): 0 values; 2 calculated diagram(s)
 - [Hf–Ir](https://data.orchid-project.org/systems/HF-IR.md): 0 values; 1 calculated diagram(s)
@@ -889,7 +891,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ho–Mn](https://data.orchid-project.org/systems/HO-MN.md): 12 values (experimental 5, model 7); invariant reaction 12; 2 calculated diagram(s)
 - [Ho–Mo](https://data.orchid-project.org/systems/HO-MO.md): 4 values (experimental 2, model 2); invariant reaction 4; 2 calculated diagram(s)
 - [Ho–Ni](https://data.orchid-project.org/systems/HO-NI.md): 149 values (experimental 41, model 94, unspecified 14); invariant reaction 71, formation 38, heat capacity / entropy / enthalpy 22; 2 calculated diagram(s)
-- [Ho–O](https://data.orchid-project.org/systems/HO-O.md): 28 values (experimental 11, model 17); phase transition 11, heat capacity / entropy / enthalpy 8, other property 5; 1 calculated diagram(s)
+- [Ho–O](https://data.orchid-project.org/systems/HO-O.md): 27 values (experimental 10, model 17); phase transition 11, heat capacity / entropy / enthalpy 7, other property 5; 1 calculated diagram(s)
 - [Ho–Pd](https://data.orchid-project.org/systems/HO-PD.md): 0 values; 1 calculated diagram(s)
 - [Ho–Sb](https://data.orchid-project.org/systems/HO-SB.md): 50 values (experimental 13, model 20, DFT 6, unspecified 11); invariant reaction 38, formation 12; 2 calculated diagram(s)
 - [Ho–Sn](https://data.orchid-project.org/systems/HO-SN.md): 23 values (experimental 11, model 12); invariant reaction 20, phase transition 3; 1 calculated diagram(s)
@@ -899,7 +901,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ho–W](https://data.orchid-project.org/systems/HO-W.md): 0 values; 1 calculated diagram(s)
 - [Ho–Zn](https://data.orchid-project.org/systems/HO-ZN.md): 0 values; 1 calculated diagram(s)
 - [In–As](https://data.orchid-project.org/systems/IN-AS.md): 0 values; 1 calculated diagram(s)
-- [In–Ir](https://data.orchid-project.org/systems/IN-IR.md): 27 values (experimental 10, model 9, unspecified 8); invariant reaction 26, mixing / partial 1; 1 calculated diagram(s)
+- [In–Ir](https://data.orchid-project.org/systems/IN-IR.md): 27 values (experimental 11, model 9, unspecified 7); invariant reaction 26, mixing / partial 1; 1 calculated diagram(s)
 - [In–La](https://data.orchid-project.org/systems/IN-LA.md): 27 values (experimental 14, model 13); invariant reaction 20, phase transition 7; 1 calculated diagram(s)
 - [In–Li](https://data.orchid-project.org/systems/IN-LI.md): 22 values (experimental 14, model 8); invariant reaction 20, phase equilibrium 1, phase transition 1; 2 calculated diagram(s)
 - [In–Mn](https://data.orchid-project.org/systems/IN-MN.md): 60 values (experimental 54, model 6); phase transition 28, invariant reaction 17, phase equilibrium 14; 1 calculated diagram(s)
@@ -944,15 +946,15 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [La–B](https://data.orchid-project.org/systems/LA-B.md): 0 values; 3 calculated diagram(s)
 - [La–C](https://data.orchid-project.org/systems/LA-C.md): 0 values; 1 calculated diagram(s)
 - [La–H](https://data.orchid-project.org/systems/LA-H.md): 0 values; 1 calculated diagram(s)
-- [La–Mg](https://data.orchid-project.org/systems/LA-MG.md): 149 values (experimental 89, model 38, unspecified 22); invariant reaction 87, phase equilibrium 18, phase transition 16; 6 calculated diagram(s)
+- [La–Mg](https://data.orchid-project.org/systems/LA-MG.md): 147 values (experimental 87, model 38, unspecified 22); invariant reaction 85, phase equilibrium 18, phase transition 16; 6 calculated diagram(s)
 - [La–Mn](https://data.orchid-project.org/systems/LA-MN.md): 43 values (experimental 34, model 4, unspecified 5); invariant reaction 23, phase transition 17, phase equilibrium 3; 2 calculated diagram(s)
 - [La–Mo](https://data.orchid-project.org/systems/LA-MO.md): 4 values (experimental 2, model 2); invariant reaction 4; 1 calculated diagram(s)
 - [La–Nd](https://data.orchid-project.org/systems/LA-ND.md): 0 values; 1 calculated diagram(s)
-- [La–Ni](https://data.orchid-project.org/systems/LA-NI.md): 223 values (experimental 100, model 68, unspecified 55); invariant reaction 115, crystal structure 46, phase transition 44; 5 calculated diagram(s)
+- [La–Ni](https://data.orchid-project.org/systems/LA-NI.md): 299 values (experimental 176, model 68, unspecified 55); phase transition 120, invariant reaction 115, crystal structure 46; 5 calculated diagram(s)
 - [La–O](https://data.orchid-project.org/systems/LA-O.md): 47 values (experimental 31, model 14, unspecified 2); phase transition 19, formation 17, heat capacity / entropy / enthalpy 8; 2 calculated diagram(s)
 - [La–Pb](https://data.orchid-project.org/systems/LA-PB.md): 0 values; 1 calculated diagram(s)
 - [La–Pr](https://data.orchid-project.org/systems/LA-PR.md): 0 values; 1 calculated diagram(s)
-- [La–Pt](https://data.orchid-project.org/systems/LA-PT.md): 102 values (experimental 72, model 30); model expression 40, activity / EMF / Gibbs energy 24, formation 23; 1 calculated diagram(s)
+- [La–Pt](https://data.orchid-project.org/systems/LA-PT.md): 88 values (experimental 58, model 30); phase transition 26, activity / EMF / Gibbs energy 24, formation 23; 1 calculated diagram(s)
 - [La–Pu](https://data.orchid-project.org/systems/LA-PU.md): 23 values (experimental 15, model 8); invariant reaction 23; 1 calculated diagram(s)
 - [La–Ru](https://data.orchid-project.org/systems/LA-RU.md): 11 values (experimental 2, model 9); formation 11
 - [La–Sb](https://data.orchid-project.org/systems/LA-SB.md): 30 values (experimental 15, model 13, DFT 2); invariant reaction 22, formation 8; 2 calculated diagram(s)
@@ -975,7 +977,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Li–Ni](https://data.orchid-project.org/systems/LI-NI.md): 0 values; 1 calculated diagram(s)
 - [Li–O](https://data.orchid-project.org/systems/LI-O.md): 21 values (experimental 10, model 11); formation 9, invariant reaction 8, heat capacity / entropy / enthalpy 4; 1 calculated diagram(s)
 - [Li–Pb](https://data.orchid-project.org/systems/LI-PB.md): 70 values (experimental 34, DFT 36); crystal structure 30, invariant reaction 19, formation 16; 1 calculated diagram(s)
-- [Li–Sb](https://data.orchid-project.org/systems/LI-SB.md): 401 values (experimental 387, model 14); mixing / partial 351, invariant reaction 23, formation 19; 2 calculated diagram(s)
+- [Li–Sb](https://data.orchid-project.org/systems/LI-SB.md): 339 values (experimental 325, model 14); mixing / partial 289, invariant reaction 23, formation 19; 2 calculated diagram(s)
 - [Li–Sc](https://data.orchid-project.org/systems/LI-SC.md): 0 values; 1 calculated diagram(s)
 - [Li–Si](https://data.orchid-project.org/systems/LI-SI.md): 132 values (experimental 84, model 48); invariant reaction 69, crystal structure 31, mixing / partial 24; 3 calculated diagram(s)
 - [Li–Sn](https://data.orchid-project.org/systems/LI-SN.md): 181 values (experimental 127, model 52, unspecified 2); invariant reaction 71, formation 36, phase equilibrium 28; 3 calculated diagram(s)
@@ -986,7 +988,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Li–Zr](https://data.orchid-project.org/systems/LI-ZR.md): 0 values; 3 calculated diagram(s)
 - [Lu–B](https://data.orchid-project.org/systems/LU-B.md): 0 values; 1 calculated diagram(s)
 - [Lu–Mn](https://data.orchid-project.org/systems/LU-MN.md): 0 values; 1 calculated diagram(s)
-- [Lu–O](https://data.orchid-project.org/systems/LU-O.md): 18 values (experimental 3, model 11, unspecified 4); heat capacity / entropy / enthalpy 8, other property 5, crystal structure 3; 1 calculated diagram(s)
+- [Lu–O](https://data.orchid-project.org/systems/LU-O.md): 17 values (experimental 2, model 11, unspecified 4); heat capacity / entropy / enthalpy 7, other property 5, crystal structure 3; 1 calculated diagram(s)
 - [Lu–Pb](https://data.orchid-project.org/systems/LU-PB.md): 30 values (experimental 15, model 15); invariant reaction 24, phase transition 6; 2 calculated diagram(s)
 - [Lu–Sb](https://data.orchid-project.org/systems/LU-SB.md): 31 values (experimental 12, model 19); formation 17, invariant reaction 14; 1 calculated diagram(s)
 - [Lu–W](https://data.orchid-project.org/systems/LU-W.md): 0 values; 1 calculated diagram(s)
@@ -1003,12 +1005,13 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mg–O](https://data.orchid-project.org/systems/MG-O.md): 35 values (experimental 8, model 20, DFT 3, unspecified 4); phase equilibrium 26, formation 5, heat capacity / entropy / enthalpy 3; 2 calculated diagram(s)
 - [Mg–Pb](https://data.orchid-project.org/systems/MG-PB.md): 108 values (experimental 75, model 8, DFT 25); invariant reaction 39, mixing / partial 34, formation 20; 3 calculated diagram(s)
 - [Mg–Pd](https://data.orchid-project.org/systems/MG-PD.md): 0 values; 1 calculated diagram(s)
-- [Mg–Pr](https://data.orchid-project.org/systems/MG-PR.md): 103 values (experimental 45, model 47, unspecified 11); invariant reaction 78, crystal structure 11, phase transition 9; 3 calculated diagram(s)
+- [Mg–Pr](https://data.orchid-project.org/systems/MG-PR.md): 93 values (experimental 35, model 47, unspecified 11); invariant reaction 68, crystal structure 11, phase transition 9; 3 calculated diagram(s)
 - [Mg–Pu](https://data.orchid-project.org/systems/MG-PU.md): 11 values (experimental 5, model 6); invariant reaction 11; 1 calculated diagram(s)
 - [Mg–Ru](https://data.orchid-project.org/systems/MG-RU.md): 0 values; 1 calculated diagram(s)
+- [Mg–S](https://data.orchid-project.org/systems/MG-S.md): 0 values; 1 calculated diagram(s)
 - [Mg–Sb](https://data.orchid-project.org/systems/MG-SB.md): 42 values (experimental 6, model 34, unspecified 2); formation 20, invariant reaction 15, heat capacity / entropy / enthalpy 4; 3 calculated diagram(s)
 - [Mg–Sc](https://data.orchid-project.org/systems/MG-SC.md): 0 values; 2 calculated diagram(s)
-- [Mg–Si](https://data.orchid-project.org/systems/MG-SI.md): 217 values (experimental 169, model 38, DFT 7, unspecified 3); invariant reaction 78, heat capacity / entropy / enthalpy 62, formation 49; 7 calculated diagram(s)
+- [Mg–Si](https://data.orchid-project.org/systems/MG-SI.md): 216 values (experimental 168, model 38, DFT 7, unspecified 3); invariant reaction 78, heat capacity / entropy / enthalpy 62, formation 49; 7 calculated diagram(s)
 - [Mg–Sm](https://data.orchid-project.org/systems/MG-SM.md): 65 values (experimental 43, model 22); invariant reaction 44, phase transition 11, formation 8; 3 calculated diagram(s)
 - [Mg–Sn](https://data.orchid-project.org/systems/MG-SN.md): 43 values (experimental 27, model 14, unspecified 2); invariant reaction 21, phase transition 12, mixing / partial 8; 5 calculated diagram(s)
 - [Mg–Sr](https://data.orchid-project.org/systems/MG-SR.md): 39 values (experimental 18, model 7, unspecified 14); invariant reaction 24, crystal structure 9, formation 6; 2 calculated diagram(s)
@@ -1020,7 +1023,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mg–Y](https://data.orchid-project.org/systems/MG-Y.md): 53 values (experimental 20, model 28, unspecified 5); invariant reaction 25, crystal structure 12, formation 10; 5 calculated diagram(s)
 - [Mg–Yb](https://data.orchid-project.org/systems/MG-YB.md): 8 values (experimental 4, model 4); invariant reaction 6, phase transition 2; 1 calculated diagram(s)
 - [Mg–Zn](https://data.orchid-project.org/systems/MG-ZN.md): 62 values (experimental 8, model 42, unspecified 12); invariant reaction 35, crystal structure 25, phase transition 2; 6 calculated diagram(s)
-- [Mg–Zr](https://data.orchid-project.org/systems/MG-ZR.md): 32 values (experimental 5, model 14, DFT 13); mixing / partial 19, invariant reaction 11, heat capacity / entropy / enthalpy 2; 3 calculated diagram(s)
+- [Mg–Zr](https://data.orchid-project.org/systems/MG-ZR.md): 30 values (experimental 3, model 14, DFT 13); mixing / partial 19, invariant reaction 11; 3 calculated diagram(s)
 - [Mn–B](https://data.orchid-project.org/systems/MN-B.md): 0 values; 1 calculated diagram(s)
 - [Mn–C](https://data.orchid-project.org/systems/MN-C.md): 0 values; 5 calculated diagram(s)
 - [Mn–H](https://data.orchid-project.org/systems/MN-H.md): 0 values; 2 calculated diagram(s)
@@ -1034,7 +1037,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mn–Pb](https://data.orchid-project.org/systems/MN-PB.md): 0 values; 2 calculated diagram(s)
 - [Mn–Pd](https://data.orchid-project.org/systems/MN-PD.md): 0 values; 1 calculated diagram(s)
 - [Mn–Pr](https://data.orchid-project.org/systems/MN-PR.md): 8 values (experimental 4, model 4); invariant reaction 8; 2 calculated diagram(s)
-- [Mn–S](https://data.orchid-project.org/systems/MN-S.md): 6 values (experimental 4, model 2); phase transition 6; 3 calculated diagram(s)
+- [Mn–S](https://data.orchid-project.org/systems/MN-S.md): 6 values (experimental 4, model 2); phase transition 6; 2 calculated diagram(s)
 - [Mn–Sb](https://data.orchid-project.org/systems/MN-SB.md): 0 values; 1 calculated diagram(s)
 - [Mn–Sc](https://data.orchid-project.org/systems/MN-SC.md): 0 values; 1 calculated diagram(s)
 - [Mn–Si](https://data.orchid-project.org/systems/MN-SI.md): 129 values (experimental 79, model 41, unspecified 9); invariant reaction 88, phase transition 21, crystal structure 11; 5 calculated diagram(s)
@@ -1056,12 +1059,12 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mo–C](https://data.orchid-project.org/systems/MO-C.md): 0 values; 1 calculated diagram(s)
 - [Mo–N](https://data.orchid-project.org/systems/MO-N.md): 43 values (experimental 1, model 30, unspecified 12); formation 42, phase transition 1; 2 calculated diagram(s)
 - [Mo–Nb](https://data.orchid-project.org/systems/MO-NB.md): 0 values; 4 calculated diagram(s)
-- [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.md): 56 values (experimental 7, model 10, DFT 39); formation 39, invariant reaction 16, phase transition 1; 5 calculated diagram(s)
+- [Mo–Ni](https://data.orchid-project.org/systems/MO-NI.md): 57 values (experimental 7, model 10, DFT 40); formation 40, invariant reaction 16, phase transition 1; 5 calculated diagram(s)
 - [Mo–O](https://data.orchid-project.org/systems/MO-O.md): 256 values (experimental 49, model 10, DFT 197); crystal structure 191, formation 56, invariant reaction 9; 2 calculated diagram(s)
 - [Mo–P](https://data.orchid-project.org/systems/MO-P.md): 0 values; 1 calculated diagram(s)
 - [Mo–Pd](https://data.orchid-project.org/systems/MO-PD.md): 47 values (experimental 32, model 15); activity / EMF / Gibbs energy 33, invariant reaction 9, phase equilibrium 3; 1 calculated diagram(s)
 - [Mo–Pt](https://data.orchid-project.org/systems/MO-PT.md): 80 values (experimental 45, model 24, DFT 11); phase equilibrium 30, formation 28, invariant reaction 17; 1 calculated diagram(s)
-- [Mo–Re](https://data.orchid-project.org/systems/MO-RE.md): 181 values (experimental 43, model 51, DFT 87); formation 94, invariant reaction 74, phase equilibrium 13; 4 calculated diagram(s)
+- [Mo–Re](https://data.orchid-project.org/systems/MO-RE.md): 181 values (experimental 43, model 51, DFT 87); formation 94, invariant reaction 74, phase equilibrium 13; 6 calculated diagram(s)
 - [Mo–Ru](https://data.orchid-project.org/systems/MO-RU.md): 10 values (experimental 3, model 7); invariant reaction 9, other property 1; 3 calculated diagram(s)
 - [Mo–S](https://data.orchid-project.org/systems/MO-S.md): 57 values (experimental 35, model 18, unspecified 4); invariant reaction 56, other property 1; 1 calculated diagram(s)
 - [Mo–Sc](https://data.orchid-project.org/systems/MO-SC.md): 4 values (experimental 1, model 3); invariant reaction 2, mixing / partial 2; 1 calculated diagram(s)
@@ -1127,7 +1130,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Nd–Sc](https://data.orchid-project.org/systems/ND-SC.md): 0 values; 1 calculated diagram(s)
 - [Nd–Sn](https://data.orchid-project.org/systems/ND-SN.md): 0 values; 2 calculated diagram(s)
 - [Nd–Sr](https://data.orchid-project.org/systems/ND-SR.md): 0 values; 1 calculated diagram(s)
-- [Nd–Ti](https://data.orchid-project.org/systems/ND-TI.md): 27 values (experimental 10, model 6, unspecified 11); crystal structure 12, invariant reaction 8, phase equilibrium 5; 1 calculated diagram(s)
+- [Nd–Ti](https://data.orchid-project.org/systems/ND-TI.md): 27 values (experimental 11, model 6, unspecified 10); crystal structure 12, invariant reaction 8, phase equilibrium 5; 1 calculated diagram(s)
 - [Nd–U](https://data.orchid-project.org/systems/ND-U.md): 0 values; 1 calculated diagram(s)
 - [Nd–W](https://data.orchid-project.org/systems/ND-W.md): 0 values; 1 calculated diagram(s)
 - [Nd–Y](https://data.orchid-project.org/systems/ND-Y.md): 0 values; 1 calculated diagram(s)
@@ -1156,7 +1159,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ni–Sn](https://data.orchid-project.org/systems/NI-SN.md): 154 values (experimental 55, model 81, unspecified 18); phase transition 59, invariant reaction 54, formation 41; 11 calculated diagram(s)
 - [Ni–Sr](https://data.orchid-project.org/systems/NI-SR.md): 0 values; 1 calculated diagram(s)
 - [Ni–Ta](https://data.orchid-project.org/systems/NI-TA.md): 180 values (experimental 76, model 37, DFT 52, unspecified 15); invariant reaction 87, formation 52, phase equilibrium 24; 7 calculated diagram(s)
-- [Ni–Tb](https://data.orchid-project.org/systems/NI-TB.md): 234 values (experimental 118, model 80, DFT 27, unspecified 9); invariant reaction 95, crystal structure 38, formation 35; 3 calculated diagram(s)
+- [Ni–Tb](https://data.orchid-project.org/systems/NI-TB.md): 265 values (experimental 149, model 80, DFT 27, unspecified 9); invariant reaction 95, phase transition 81, crystal structure 38; 3 calculated diagram(s)
 - [Ni–Te](https://data.orchid-project.org/systems/NI-TE.md): 46 values (experimental 18, model 22, DFT 4, unspecified 2); crystal structure 24, invariant reaction 16, phase transition 6; 1 calculated diagram(s)
 - [Ni–Th](https://data.orchid-project.org/systems/NI-TH.md): 32 values (experimental 19, model 13); invariant reaction 32; 1 calculated diagram(s)
 - [Ni–Ti](https://data.orchid-project.org/systems/NI-TI.md): 261 values (experimental 35, model 131, DFT 79, unspecified 16); formation 97, crystal structure 56, heat capacity / entropy / enthalpy 43; 13 calculated diagram(s)
@@ -1166,12 +1169,12 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ni–Y](https://data.orchid-project.org/systems/NI-Y.md): 0 values; 5 calculated diagram(s)
 - [Ni–Yb](https://data.orchid-project.org/systems/NI-YB.md): 132 values (experimental 56, model 60, DFT 16); formation 49, invariant reaction 46, crystal structure 22; 2 calculated diagram(s)
 - [Ni–Zn](https://data.orchid-project.org/systems/NI-ZN.md): 103 values (experimental 56, model 41, unspecified 6); invariant reaction 91, phase transition 12; 4 calculated diagram(s)
-- [Ni–Zr](https://data.orchid-project.org/systems/NI-ZR.md): 427 values (experimental 134, model 180, DFT 55, unspecified 58); crystal structure 185, invariant reaction 145, formation 83; 7 calculated diagram(s)
+- [Ni–Zr](https://data.orchid-project.org/systems/NI-ZR.md): 418 values (experimental 134, model 171, DFT 55, unspecified 58); crystal structure 176, invariant reaction 145, formation 83; 7 calculated diagram(s)
 - [Np–O](https://data.orchid-project.org/systems/NP-O.md): 40 values (experimental 1, model 26, unspecified 13); formation 14, heat capacity / entropy / enthalpy 11, invariant reaction 7; 1 calculated diagram(s)
 - [Np–Pu](https://data.orchid-project.org/systems/NP-PU.md): 0 values; 1 calculated diagram(s)
 - [Np–U](https://data.orchid-project.org/systems/NP-U.md): 0 values; 2 calculated diagram(s)
 - [Np–Zr](https://data.orchid-project.org/systems/NP-ZR.md): 15 values (experimental 8, model 7); invariant reaction 14, phase transition 1; 4 calculated diagram(s)
-- [O–Pb](https://data.orchid-project.org/systems/O-PB.md): 207 values (experimental 147, model 37, unspecified 23); model expression 65, invariant reaction 44, heat capacity / entropy / enthalpy 33
+- [O–Pb](https://data.orchid-project.org/systems/O-PB.md): 179 values (experimental 119, model 37, unspecified 23); invariant reaction 44, model expression 37, heat capacity / entropy / enthalpy 33
 - [O–Pd](https://data.orchid-project.org/systems/O-PD.md): 7 values (model 7); heat capacity / entropy / enthalpy 7
 - [O–Pm](https://data.orchid-project.org/systems/O-PM.md): 5 values (model 5); crystal structure 3, formation 1, heat capacity / entropy / enthalpy 1
 - [O–Pr](https://data.orchid-project.org/systems/O-PR.md): 13 values (experimental 6, model 7); phase transition 8, crystal structure 3, formation 1
@@ -1180,16 +1183,16 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [O–Ru](https://data.orchid-project.org/systems/O-RU.md): 14 values (experimental 7, model 2, DFT 5); formation 7, crystal structure 4, invariant reaction 3
 - [O–Sc](https://data.orchid-project.org/systems/O-SC.md): 7 values (experimental 1, model 5, unspecified 1); crystal structure 3, phase transition 2, formation 1
 - [O–Si](https://data.orchid-project.org/systems/O-SI.md): 36 values (model 2, DFT 3, unspecified 31); crystal structure 31, invariant reaction 3, other property 2
-- [O–Sm](https://data.orchid-project.org/systems/O-SM.md): 27 values (experimental 16, model 11); phase transition 18, heat capacity / entropy / enthalpy 4, crystal structure 3
+- [O–Sm](https://data.orchid-project.org/systems/O-SM.md): 26 values (experimental 15, model 11); phase transition 18, crystal structure 3, heat capacity / entropy / enthalpy 3
 - [O–Sr](https://data.orchid-project.org/systems/O-SR.md): 24 values (experimental 13, model 2, unspecified 9); formation 11, phase transition 7, heat capacity / entropy / enthalpy 6
 - [O–Ta](https://data.orchid-project.org/systems/O-TA.md): 41 values (experimental 23, model 6, DFT 12); crystal structure 30, invariant reaction 8, phase transition 3
-- [O–Tb](https://data.orchid-project.org/systems/O-TB.md): 31 values (experimental 13, model 18); phase transition 14, heat capacity / entropy / enthalpy 8, other property 5
+- [O–Tb](https://data.orchid-project.org/systems/O-TB.md): 30 values (experimental 12, model 18); phase transition 14, heat capacity / entropy / enthalpy 7, other property 5
 - [O–Th](https://data.orchid-project.org/systems/O-TH.md): 16 values (experimental 16); phase transition 10, phase equilibrium 6
 - [O–Ti](https://data.orchid-project.org/systems/O-TI.md): 35 values (experimental 13, model 22); invariant reaction 35
-- [O–Tm](https://data.orchid-project.org/systems/O-TM.md): 22 values (experimental 6, model 16); heat capacity / entropy / enthalpy 8, other property 5, phase transition 5
+- [O–Tm](https://data.orchid-project.org/systems/O-TM.md): 21 values (experimental 5, model 16); heat capacity / entropy / enthalpy 7, other property 5, phase transition 5
 - [O–U](https://data.orchid-project.org/systems/O-U.md): 916 values (experimental 570, model 337, unspecified 9); phase equilibrium 601, phase transition 185, heat capacity / entropy / enthalpy 57
-- [O–Y](https://data.orchid-project.org/systems/O-Y.md): 40 values (experimental 24, model 14, unspecified 2); phase transition 17, invariant reaction 10, heat capacity / entropy / enthalpy 7
-- [O–Yb](https://data.orchid-project.org/systems/O-YB.md): 23 values (experimental 6, model 10, unspecified 7); heat capacity / entropy / enthalpy 8, phase transition 6, other property 5
+- [O–Y](https://data.orchid-project.org/systems/O-Y.md): 37 values (experimental 21, model 14, unspecified 2); phase transition 17, invariant reaction 10, heat capacity / entropy / enthalpy 4
+- [O–Yb](https://data.orchid-project.org/systems/O-YB.md): 22 values (experimental 5, model 10, unspecified 7); heat capacity / entropy / enthalpy 7, phase transition 6, other property 5
 - [O–Zr](https://data.orchid-project.org/systems/O-ZR.md): 205 values (experimental 117, model 85, unspecified 3); phase equilibrium 61, phase transition 54, formation 26
 - [Os–C](https://data.orchid-project.org/systems/OS-C.md): 0 values; 1 calculated diagram(s)
 - [Os–Pt](https://data.orchid-project.org/systems/OS-PT.md): 1 values (model 1); phase transition 1; 1 calculated diagram(s)
@@ -1267,7 +1270,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Re–Ta](https://data.orchid-project.org/systems/RE-TA.md): 38 values (experimental 25, model 5, unspecified 8); invariant reaction 18, phase equilibrium 12, formation 5; 3 calculated diagram(s)
 - [Re–Ti](https://data.orchid-project.org/systems/RE-TI.md): 11 values (experimental 3, DFT 8); crystal structure 10, phase transition 1; 1 calculated diagram(s)
 - [Re–U](https://data.orchid-project.org/systems/RE-U.md): 18 values (experimental 12, model 6); invariant reaction 18; 1 calculated diagram(s)
-- [Re–W](https://data.orchid-project.org/systems/RE-W.md): 11 values (experimental 3, unspecified 8); invariant reaction 8, phase equilibrium 3; 1 calculated diagram(s)
+- [Re–W](https://data.orchid-project.org/systems/RE-W.md): 11 values (experimental 3, model 2, unspecified 6); invariant reaction 8, phase equilibrium 3; 1 calculated diagram(s)
 - [Re–Y](https://data.orchid-project.org/systems/RE-Y.md): 4 values (experimental 2, DFT 2); crystal structure 4; 1 calculated diagram(s)
 - [Re–Zr](https://data.orchid-project.org/systems/RE-ZR.md): 80 values (experimental 58, model 19, unspecified 3); invariant reaction 36, phase equilibrium 30, phase transition 14; 2 calculated diagram(s)
 - [Rh–C](https://data.orchid-project.org/systems/RH-C.md): 0 values; 1 calculated diagram(s)
@@ -1310,7 +1313,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Sc–V](https://data.orchid-project.org/systems/SC-V.md): 0 values; 2 calculated diagram(s)
 - [Sc–W](https://data.orchid-project.org/systems/SC-W.md): 2 values (model 2); mixing / partial 2; 2 calculated diagram(s)
 - [Sc–Y](https://data.orchid-project.org/systems/SC-Y.md): 12 values (experimental 6, model 4, unspecified 2); phase transition 12; 2 calculated diagram(s)
-- [Sc–Zn](https://data.orchid-project.org/systems/SC-ZN.md): 37 values (experimental 18, model 8, DFT 11); crystal structure 22, invariant reaction 13, phase transition 2; 1 calculated diagram(s)
+- [Sc–Zn](https://data.orchid-project.org/systems/SC-ZN.md): 37 values (experimental 18, model 8, DFT 11); crystal structure 22, invariant reaction 13, phase transition 2
 - [Sc–Zr](https://data.orchid-project.org/systems/SC-ZR.md): 2 values (model 2); mixing / partial 2; 4 calculated diagram(s)
 - [Se–Sn](https://data.orchid-project.org/systems/SE-SN.md): 133 values (experimental 108, model 10, unspecified 15); phase transition 41, phase equilibrium 39, invariant reaction 37
 - [Se–Te](https://data.orchid-project.org/systems/SE-TE.md): 0 values; 3 calculated diagram(s)
@@ -1413,7 +1416,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [U–O](https://data.orchid-project.org/systems/U-O.md): 0 values; 6 calculated diagram(s)
 - [U–V](https://data.orchid-project.org/systems/U-V.md): 26 values (experimental 23, model 3); phase equilibrium 10, phase transition 9, invariant reaction 7; 1 calculated diagram(s)
 - [U–W](https://data.orchid-project.org/systems/U-W.md): 25 values (experimental 3, model 22); mixing / partial 16, invariant reaction 9; 2 calculated diagram(s)
-- [U–Zr](https://data.orchid-project.org/systems/U-ZR.md): 66 values (experimental 46, model 20); invariant reaction 30, activity / EMF / Gibbs energy 20, phase transition 16; 9 calculated diagram(s)
+- [U–Zr](https://data.orchid-project.org/systems/U-ZR.md): 48 values (experimental 28, model 20); invariant reaction 30, phase transition 18; 9 calculated diagram(s)
 - [V–B](https://data.orchid-project.org/systems/V-B.md): 0 values; 4 calculated diagram(s)
 - [V–C](https://data.orchid-project.org/systems/V-C.md): 0 values; 3 calculated diagram(s)
 - [V–H](https://data.orchid-project.org/systems/V-H.md): 0 values; 1 calculated diagram(s)
@@ -1432,13 +1435,14 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Y–H](https://data.orchid-project.org/systems/Y-H.md): 0 values; 2 calculated diagram(s)
 - [Y–O](https://data.orchid-project.org/systems/Y-O.md): 0 values; 4 calculated diagram(s)
 - [Y–Zn](https://data.orchid-project.org/systems/Y-ZN.md): 152 values (experimental 76, model 55, unspecified 21); formation 80, invariant reaction 51, crystal structure 21; 2 calculated diagram(s)
-- [Y–Zr](https://data.orchid-project.org/systems/Y-ZR.md): 10 values (experimental 6, model 1, unspecified 3); invariant reaction 9, activity / EMF / Gibbs energy 1; 3 calculated diagram(s)
+- [Y–Zr](https://data.orchid-project.org/systems/Y-ZR.md): 25 values (experimental 21, model 1, unspecified 3); phase transition 15, invariant reaction 9, activity / EMF / Gibbs energy 1; 3 calculated diagram(s)
 - [Yb–O](https://data.orchid-project.org/systems/YB-O.md): 0 values; 1 calculated diagram(s)
 - [Yb–Te](https://data.orchid-project.org/systems/YB-TE.md): 0 values; 2 calculated diagram(s)
 - [Zn–As](https://data.orchid-project.org/systems/ZN-AS.md): 0 values; 1 calculated diagram(s)
 - [Zn–B](https://data.orchid-project.org/systems/ZN-B.md): 0 values; 1 calculated diagram(s)
 - [Zn–C](https://data.orchid-project.org/systems/ZN-C.md): 0 values; 1 calculated diagram(s)
 - [Zn–P](https://data.orchid-project.org/systems/ZN-P.md): 0 values; 3 calculated diagram(s)
+- [Zn–S](https://data.orchid-project.org/systems/ZN-S.md): 0 values; 1 calculated diagram(s)
 - [Zn–Se](https://data.orchid-project.org/systems/ZN-SE.md): 0 values; 1 calculated diagram(s)
 - [Zn–Te](https://data.orchid-project.org/systems/ZN-TE.md): 0 values; 1 calculated diagram(s)
 - [Zn–Zr](https://data.orchid-project.org/systems/ZN-ZR.md): 83 values (experimental 17, model 50, DFT 16); formation 42, invariant reaction 40, phase transition 1; 2 calculated diagram(s)
@@ -1452,14 +1456,14 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ag–Au–Ge](https://data.orchid-project.org/systems/AG-AU-GE.md): 40 values (experimental 40); phase transition 23, phase equilibrium 17
 - [Ag–Au–Pb](https://data.orchid-project.org/systems/AG-AU-PB.md): 9 values (experimental 6, model 3); invariant reaction 9
 - [Ag–Au–Sb](https://data.orchid-project.org/systems/AG-AU-SB.md): 6 values (experimental 3, model 3); invariant reaction 6
-- [Ag–Au–Sn](https://data.orchid-project.org/systems/AG-AU-SN.md): 45 values (experimental 33, model 12); invariant reaction 27, phase equilibrium 18
+- [Ag–Au–Sn](https://data.orchid-project.org/systems/AG-AU-SN.md): 63 values (experimental 51, model 12); invariant reaction 27, phase equilibrium 18, phase transition 18
 - [Ag–Bi–Ni](https://data.orchid-project.org/systems/AG-BI-NI.md): 4 values (model 4); invariant reaction 4
 - [Ag–Bi–O](https://data.orchid-project.org/systems/AG-BI-O.md): 26 values (experimental 18, model 8); invariant reaction 20, phase transition 6
 - [Ag–Bi–Sn](https://data.orchid-project.org/systems/AG-BI-SN.md): 17 values (experimental 3, model 14); invariant reaction 17
 - [Ag–Cd–In](https://data.orchid-project.org/systems/AG-CD-IN.md): 29 values (experimental 29); phase transition 29
 - [Ag–Co–Ni](https://data.orchid-project.org/systems/AG-CO-NI.md): 19 values (experimental 19); phase equilibrium 19
 - [Ag–Co–Sn](https://data.orchid-project.org/systems/AG-CO-SN.md): 3 values (experimental 3); phase equilibrium 3
-- [Ag–Cr–Zr](https://data.orchid-project.org/systems/AG-CR-ZR.md): 52 values (experimental 30, model 22); phase transition 24, phase equilibrium 16, invariant reaction 12
+- [Ag–Cr–Zr](https://data.orchid-project.org/systems/AG-CR-ZR.md): 90 values (experimental 48, model 42); phase transition 62, phase equilibrium 16, invariant reaction 12
 - [Ag–Cu–Fe](https://data.orchid-project.org/systems/AG-CU-FE.md): 3 values (model 3); invariant reaction 3
 - [Ag–Cu–In](https://data.orchid-project.org/systems/AG-CU-IN.md): 24 values (experimental 17, model 7); invariant reaction 24
 - [Ag–Cu–Nb](https://data.orchid-project.org/systems/AG-CU-NB.md): 12 values (experimental 12); phase equilibrium 12
@@ -1523,14 +1527,14 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–Mg–Si](https://data.orchid-project.org/systems/AL-MG-SI.md): 59 values (experimental 22, model 37); invariant reaction 59
 - [Al–Mg–Sm](https://data.orchid-project.org/systems/AL-MG-SM.md): 26 values (experimental 13, model 13); phase equilibrium 26
 - [Al–Mg–Y](https://data.orchid-project.org/systems/AL-MG-Y.md): 31 values (model 31); invariant reaction 31
-- [Al–Mg–Zn](https://data.orchid-project.org/systems/AL-MG-ZN.md): 161 values (experimental 94, model 46, unspecified 21); phase equilibrium 78, invariant reaction 76, phase transition 7
+- [Al–Mg–Zn](https://data.orchid-project.org/systems/AL-MG-ZN.md): 165 values (experimental 98, model 46, unspecified 21); phase equilibrium 78, invariant reaction 76, phase transition 11
 - [Al–Mo–Ni](https://data.orchid-project.org/systems/AL-MO-NI.md): 40 values (experimental 19, model 7, DFT 6, unspecified 8); invariant reaction 27, phase transition 9, phase equilibrium 4
 - [Al–Mo–Si](https://data.orchid-project.org/systems/AL-MO-SI.md): 33 values (experimental 15, model 18); invariant reaction 33
 - [Al–Mo–Ti](https://data.orchid-project.org/systems/AL-MO-TI.md): 29 values (experimental 11, model 18); invariant reaction 16, phase equilibrium 13
 - [Al–Mo–U](https://data.orchid-project.org/systems/AL-MO-U.md): 18 values (model 18); invariant reaction 18
 - [Al–Nb–O](https://data.orchid-project.org/systems/AL-NB-O.md): 6 values (experimental 3, model 3); invariant reaction 6
 - [Al–Nb–Si](https://data.orchid-project.org/systems/AL-NB-SI.md): 5 values (model 5); crystal structure 5
-- [Al–Nb–Ti](https://data.orchid-project.org/systems/AL-NB-TI.md): 285 values (experimental 175, model 96, unspecified 14); phase transition 217, phase equilibrium 40, invariant reaction 28
+- [Al–Nb–Ti](https://data.orchid-project.org/systems/AL-NB-TI.md): 289 values (experimental 178, model 97, unspecified 14); phase transition 221, phase equilibrium 40, invariant reaction 28
 - [Al–Ni–Pr](https://data.orchid-project.org/systems/AL-NI-PR.md): 66 values (experimental 1, model 53, DFT 12); invariant reaction 37, formation 29
 - [Al–Ni–Pt](https://data.orchid-project.org/systems/AL-NI-PT.md): 24 values (experimental 6, DFT 18); crystal structure 18, formation 6
 - [Al–Ni–Re](https://data.orchid-project.org/systems/AL-NI-RE.md): 0 values
@@ -1539,7 +1543,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–O–Ta](https://data.orchid-project.org/systems/AL-O-TA.md): 1 values (experimental 1); phase transition 1
 - [Al–O–Ti](https://data.orchid-project.org/systems/AL-O-TI.md): 28 values (experimental 23, model 3, unspecified 2); invariant reaction 14, phase equilibrium 14
 - [Al–P–Si](https://data.orchid-project.org/systems/AL-P-SI.md): 3 values (model 3); invariant reaction 2, phase transition 1
-- [Al–P–Zn](https://data.orchid-project.org/systems/AL-P-ZN.md): 23 values (experimental 14, model 5, unspecified 4); phase equilibrium 14, invariant reaction 9
+- [Al–P–Zn](https://data.orchid-project.org/systems/AL-P-ZN.md): 22 values (experimental 14, model 5, unspecified 3); phase equilibrium 14, invariant reaction 8
 - [Al–Pu–U](https://data.orchid-project.org/systems/AL-PU-U.md): 0 values
 - [Al–Sb–Y](https://data.orchid-project.org/systems/AL-SB-Y.md): 36 values (experimental 12, model 24); phase equilibrium 24, invariant reaction 12
 - [Al–Sc–Y](https://data.orchid-project.org/systems/AL-SC-Y.md): 111 values (experimental 48, model 58, unspecified 5); invariant reaction 83, phase equilibrium 20, phase transition 8
@@ -1548,11 +1552,11 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–Y–Zn](https://data.orchid-project.org/systems/AL-Y-ZN.md): 14 values (model 14); invariant reaction 14
 - [As–Cu–Ni](https://data.orchid-project.org/systems/AS-CU-NI.md): 0 values
 - [As–Fe–In](https://data.orchid-project.org/systems/AS-FE-IN.md): 13 values (model 13); invariant reaction 13
-- [As–Ga–Ge](https://data.orchid-project.org/systems/AS-GA-GE.md): 0 values
+- [As–Ga–Ge](https://data.orchid-project.org/systems/AS-GA-GE.md): 50 values (experimental 25, model 25); phase transition 50
 - [Au–Bi–Sb](https://data.orchid-project.org/systems/AU-BI-SB.md): 23 values (experimental 9, model 10, unspecified 4); invariant reaction 23
-- [Au–Bi–Sn](https://data.orchid-project.org/systems/AU-BI-SN.md): 41 values (experimental 17, model 24); invariant reaction 24, phase equilibrium 17
+- [Au–Bi–Sn](https://data.orchid-project.org/systems/AU-BI-SN.md): 54 values (experimental 30, model 24); invariant reaction 24, phase equilibrium 17, phase transition 13
 - [Au–Ce–Sn](https://data.orchid-project.org/systems/AU-CE-SN.md): 60 values (experimental 15, model 43, DFT 2); invariant reaction 34, crystal structure 15, formation 11
-- [Au–Co–Sn](https://data.orchid-project.org/systems/AU-CO-SN.md): 30 values (experimental 8, model 14, unspecified 8); phase equilibrium 16, invariant reaction 14
+- [Au–Co–Sn](https://data.orchid-project.org/systems/AU-CO-SN.md): 31 values (experimental 9, model 15, unspecified 7); phase equilibrium 17, invariant reaction 14
 - [Au–Cu–Sn](https://data.orchid-project.org/systems/AU-CU-SN.md): 45 values (experimental 14, model 31); phase equilibrium 45
 - [Au–Ga–In](https://data.orchid-project.org/systems/AU-GA-IN.md): 31 values (experimental 6, model 18, unspecified 7); invariant reaction 18, crystal structure 13
 - [Au–Ge–Sb](https://data.orchid-project.org/systems/AU-GE-SB.md): 7 values (experimental 2, model 5); invariant reaction 7
@@ -1577,7 +1581,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [B–Fe–Mo](https://data.orchid-project.org/systems/B-FE-MO.md): 17 values (unspecified 17); invariant reaction 17
 - [B–Fe–Nd](https://data.orchid-project.org/systems/B-FE-ND.md): 26 values (experimental 4, model 15, unspecified 7); invariant reaction 22, activity / EMF / Gibbs energy 4
 - [B–Fe–Pr](https://data.orchid-project.org/systems/B-FE-PR.md): 61 values (experimental 33, model 18, unspecified 10); invariant reaction 31, phase transition 30
-- [B–Fe–Ti](https://data.orchid-project.org/systems/B-FE-TI.md): 144 values (experimental 109, model 16, unspecified 19); phase equilibrium 120, invariant reaction 24
+- [B–Fe–Ti](https://data.orchid-project.org/systems/B-FE-TI.md): 146 values (experimental 111, model 16, unspecified 19); phase equilibrium 122, invariant reaction 24
 - [B–Fe–V](https://data.orchid-project.org/systems/B-FE-V.md): 11 values (experimental 11); phase equilibrium 11
 - [B–Hf–Ni](https://data.orchid-project.org/systems/B-HF-NI.md): 26 values (model 26); invariant reaction 26
 - [B–Hf–Ti](https://data.orchid-project.org/systems/B-HF-TI.md): 3 values (unspecified 3); crystal structure 3
@@ -1593,10 +1597,11 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [B–Ti–Zr](https://data.orchid-project.org/systems/B-TI-ZR.md): 7 values (experimental 3, model 4); invariant reaction 7
 - [Ba–Ni–Ti](https://data.orchid-project.org/systems/BA-NI-TI.md): 11 values (model 11); invariant reaction 11
 - [Be–C–Si](https://data.orchid-project.org/systems/BE-C-SI.md): 20 values (experimental 20); phase equilibrium 20
+- [Bi–Ca–O](https://data.orchid-project.org/systems/BI-CA-O.md): 0 values
 - [Bi–Ce–Fe](https://data.orchid-project.org/systems/BI-CE-FE.md): 14 values (model 14); invariant reaction 14
 - [Bi–Co–Sn](https://data.orchid-project.org/systems/BI-CO-SN.md): 15 values (experimental 9, model 6); phase equilibrium 9, invariant reaction 6
 - [Bi–Cu–Ni](https://data.orchid-project.org/systems/BI-CU-NI.md): 6 values (model 6); invariant reaction 6
-- [Bi–Fe–Sb](https://data.orchid-project.org/systems/BI-FE-SB.md): 12 values (experimental 9, model 3); invariant reaction 6, phase equilibrium 6
+- [Bi–Fe–Sb](https://data.orchid-project.org/systems/BI-FE-SB.md): 35 values (experimental 32, model 3); phase transition 23, invariant reaction 6, phase equilibrium 6
 - [Bi–Fe–Sn](https://data.orchid-project.org/systems/BI-FE-SN.md): 6 values (experimental 6); phase equilibrium 6
 - [Bi–Fe–Ti](https://data.orchid-project.org/systems/BI-FE-TI.md): 23 values (experimental 8, model 12, DFT 3); invariant reaction 10, phase equilibrium 8, crystal structure 4
 - [Bi–Hg–Pb](https://data.orchid-project.org/systems/BI-HG-PB.md): 6 values (experimental 6); invariant reaction 6
@@ -1604,7 +1609,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Bi–In–Sb](https://data.orchid-project.org/systems/BI-IN-SB.md): 10 values (experimental 5, model 5); invariant reaction 10
 - [Bi–In–Sn](https://data.orchid-project.org/systems/BI-IN-SN.md): 13 values (experimental 7, model 4, unspecified 2); invariant reaction 13
 - [Bi–In–Sr](https://data.orchid-project.org/systems/BI-IN-SR.md): 2 values (unspecified 2); crystal structure 2
-- [Bi–Mg–Sb](https://data.orchid-project.org/systems/BI-MG-SB.md): 13 values (experimental 9, unspecified 4); phase equilibrium 8, invariant reaction 5
+- [Bi–Mg–Sb](https://data.orchid-project.org/systems/BI-MG-SB.md): 32 values (experimental 28, unspecified 4); phase transition 19, phase equilibrium 8, invariant reaction 5
 - [Bi–Ni–Sn](https://data.orchid-project.org/systems/BI-NI-SN.md): 21 values (experimental 19, unspecified 2); phase equilibrium 19, invariant reaction 2
 - [Bi–Pb–Sn](https://data.orchid-project.org/systems/BI-PB-SN.md): 32 values (experimental 22, model 8, unspecified 2); invariant reaction 32
 - [Bi–Pb–U](https://data.orchid-project.org/systems/BI-PB-U.md): 72 values (experimental 72); mixing / partial 72
@@ -1622,7 +1627,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [C–Fe–W](https://data.orchid-project.org/systems/C-FE-W.md): 98 values (experimental 51, model 47); phase equilibrium 63, invariant reaction 35
 - [C–Hf–Zr](https://data.orchid-project.org/systems/C-HF-ZR.md): 51 values (experimental 27, model 12, unspecified 12); crystal structure 40, invariant reaction 11
 - [C–La–Si](https://data.orchid-project.org/systems/C-LA-SI.md): 12 values (unspecified 12); crystal structure 12
-- [C–Li–Si](https://data.orchid-project.org/systems/C-LI-SI.md): 10 values (experimental 10); phase equilibrium 10
+- [C–Li–Si](https://data.orchid-project.org/systems/C-LI-SI.md): 18 values (experimental 18); phase equilibrium 10, phase transition 8
 - [C–Mo–Ti](https://data.orchid-project.org/systems/C-MO-TI.md): 4 values (experimental 2, model 2); invariant reaction 4
 - [C–Ni–Si](https://data.orchid-project.org/systems/C-NI-SI.md): 38 values (experimental 23, model 15); invariant reaction 38
 - [C–Pd–Si](https://data.orchid-project.org/systems/C-PD-SI.md): 9 values (unspecified 9); invariant reaction 9
@@ -1630,7 +1635,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [C–S–Ti](https://data.orchid-project.org/systems/C-S-TI.md): 6 values (model 6); crystal structure 3, formation 3
 - [C–Si–Y](https://data.orchid-project.org/systems/C-SI-Y.md): 22 values (experimental 15, model 1, DFT 3, unspecified 3); crystal structure 18, formation 4
 - [C–W–Zr](https://data.orchid-project.org/systems/C-W-ZR.md): 11 values (experimental 6, model 5); invariant reaction 10, phase equilibrium 1
-- [Ca–Ce–Mg](https://data.orchid-project.org/systems/CA-CE-MG.md): 56 values (experimental 34, model 22); invariant reaction 24, phase transition 24, phase equilibrium 8
+- [Ca–Ce–Mg](https://data.orchid-project.org/systems/CA-CE-MG.md): 61 values (experimental 39, model 22); phase transition 29, invariant reaction 24, phase equilibrium 8
 - [Ca–Fe–O](https://data.orchid-project.org/systems/CA-FE-O.md): 72 values (experimental 33, model 39); invariant reaction 61, heat capacity / entropy / enthalpy 8, activity / EMF / Gibbs energy 2
 - [Ca–H–Li](https://data.orchid-project.org/systems/CA-H-LI.md): 14 values (experimental 7, model 7); invariant reaction 14
 - [Ca–In–Sb](https://data.orchid-project.org/systems/CA-IN-SB.md): 21 values (experimental 11, model 10); invariant reaction 18, crystal structure 3
@@ -1638,10 +1643,10 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ca–Li–Na](https://data.orchid-project.org/systems/CA-LI-NA.md): 8 values (unspecified 8); invariant reaction 8
 - [Ca–Mg–Ni](https://data.orchid-project.org/systems/CA-MG-NI.md): 12 values (model 12); invariant reaction 12
 - [Ca–Mg–O](https://data.orchid-project.org/systems/CA-MG-O.md): 10 values (experimental 1, model 9); invariant reaction 10
-- [Ca–Mg–Si](https://data.orchid-project.org/systems/CA-MG-SI.md): 63 values (experimental 38, model 25); invariant reaction 22, phase equilibrium 18, crystal structure 13
+- [Ca–Mg–Si](https://data.orchid-project.org/systems/CA-MG-SI.md): 78 values (experimental 53, model 25); phase transition 24, invariant reaction 22, phase equilibrium 18
 - [Ca–Mg–Sn](https://data.orchid-project.org/systems/CA-MG-SN.md): 94 values (experimental 36, model 21, DFT 4, unspecified 33); phase transition 37, invariant reaction 23, crystal structure 14
 - [Ca–Mg–Sr](https://data.orchid-project.org/systems/CA-MG-SR.md): 7 values (model 4, unspecified 3); invariant reaction 4, crystal structure 2, formation 1
-- [Ca–O–Si](https://data.orchid-project.org/systems/CA-O-SI.md): 111 values (experimental 51, model 49, DFT 7, unspecified 4); heat capacity / entropy / enthalpy 53, formation 26, invariant reaction 26
+- [Ca–O–Si](https://data.orchid-project.org/systems/CA-O-SI.md): 107 values (experimental 47, model 49, DFT 7, unspecified 4); heat capacity / entropy / enthalpy 53, formation 26, invariant reaction 26
 - [Ca–Sr–Zn](https://data.orchid-project.org/systems/CA-SR-ZN.md): 7 values (model 7); invariant reaction 7
 - [Cd–Ga–In](https://data.orchid-project.org/systems/CD-GA-IN.md): 316 values (experimental 316); mixing / partial 316
 - [Cd–Pb–Te](https://data.orchid-project.org/systems/CD-PB-TE.md): 6 values (experimental 3, model 3); invariant reaction 6
@@ -1658,8 +1663,8 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Co–Cu–Zr](https://data.orchid-project.org/systems/CO-CU-ZR.md): 37 values (experimental 18, model 19); invariant reaction 19, phase equilibrium 18
 - [Co–Fe–Gd](https://data.orchid-project.org/systems/CO-FE-GD.md): 9 values (model 5, unspecified 4); invariant reaction 5, phase transition 4
 - [Co–Fe–Zr](https://data.orchid-project.org/systems/CO-FE-ZR.md): 13 values (model 13); invariant reaction 13
-- [Co–In–Sb](https://data.orchid-project.org/systems/CO-IN-SB.md): 52 values (experimental 40, unspecified 12); phase equilibrium 52
-- [Co–Nb–Ni](https://data.orchid-project.org/systems/CO-NB-NI.md): 87 values (experimental 12, DFT 7, unspecified 68); phase equilibrium 62, crystal structure 25
+- [Co–In–Sb](https://data.orchid-project.org/systems/CO-IN-SB.md): 47 values (experimental 35, unspecified 12); phase equilibrium 47
+- [Co–Nb–Ni](https://data.orchid-project.org/systems/CO-NB-NI.md): 69 values (experimental 12, DFT 7, unspecified 50); phase equilibrium 62, crystal structure 7
 - [Co–Nb–Sb](https://data.orchid-project.org/systems/CO-NB-SB.md): 11 values (experimental 11); phase equilibrium 11
 - [Co–Nb–Ti](https://data.orchid-project.org/systems/CO-NB-TI.md): 61 values (experimental 56, model 5); phase equilibrium 56, invariant reaction 5
 - [Co–Nb–Zr](https://data.orchid-project.org/systems/CO-NB-ZR.md): 81 values (experimental 75, model 6); phase equilibrium 75, invariant reaction 6
@@ -1670,9 +1675,9 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cr–Fe–Zr](https://data.orchid-project.org/systems/CR-FE-ZR.md): 36 values (experimental 17, model 19); invariant reaction 32, phase equilibrium 4
 - [Cr–Hf–Ni](https://data.orchid-project.org/systems/CR-HF-NI.md): 6 values (model 6); invariant reaction 6
 - [Cr–Hf–Ti](https://data.orchid-project.org/systems/CR-HF-TI.md): 30 values (experimental 5, DFT 16, unspecified 9); crystal structure 30
-- [Cr–La–O](https://data.orchid-project.org/systems/CR-LA-O.md): 46 values (experimental 27, model 19); phase transition 19, heat capacity / entropy / enthalpy 11, formation 9
+- [Cr–La–O](https://data.orchid-project.org/systems/CR-LA-O.md): 51 values (experimental 34, model 17); phase transition 26, heat capacity / entropy / enthalpy 11, formation 9
 - [Cr–Mn–O](https://data.orchid-project.org/systems/CR-MN-O.md): 10 values (experimental 7, model 3); invariant reaction 10
-- [Cr–Mo–N](https://data.orchid-project.org/systems/CR-MO-N.md): 36 values (experimental 18, model 18); heat capacity / entropy / enthalpy 36
+- [Cr–Mo–N](https://data.orchid-project.org/systems/CR-MO-N.md): 0 values
 - [Cr–Mo–Ni](https://data.orchid-project.org/systems/CR-MO-NI.md): 0 values
 - [Cr–Nb–Si](https://data.orchid-project.org/systems/CR-NB-SI.md): 24 values (experimental 1, model 2, unspecified 21); phase equilibrium 18, formation 3, invariant reaction 3
 - [Cr–Nb–Ta](https://data.orchid-project.org/systems/CR-NB-TA.md): 73 values (experimental 11, model 8, DFT 53, unspecified 1); crystal structure 52, formation 21
@@ -1704,7 +1709,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [F–K–Na](https://data.orchid-project.org/systems/F-K-NA.md): 20 values (experimental 6, model 1, DFT 13); formation 7, invariant reaction 7, crystal structure 6
 - [Fe–Gd–Mo](https://data.orchid-project.org/systems/FE-GD-MO.md): 72 values (experimental 36, model 20, unspecified 16); heat capacity / entropy / enthalpy 32, phase transition 21, invariant reaction 19
 - [Fe–H–Sm](https://data.orchid-project.org/systems/FE-H-SM.md): 0 values
-- [Fe–La–O](https://data.orchid-project.org/systems/FE-LA-O.md): 24 values (experimental 15, model 9); formation 10, activity / EMF / Gibbs energy 9, heat capacity / entropy / enthalpy 5
+- [Fe–La–O](https://data.orchid-project.org/systems/FE-LA-O.md): 23 values (experimental 14, model 9); formation 10, activity / EMF / Gibbs energy 8, heat capacity / entropy / enthalpy 5
 - [Fe–Mn–Nb](https://data.orchid-project.org/systems/FE-MN-NB.md): 205 values (experimental 30, model 27, DFT 148); crystal structure 152, invariant reaction 53
 - [Fe–Mn–P](https://data.orchid-project.org/systems/FE-MN-P.md): 8 values (experimental 4, model 4); invariant reaction 8
 - [Fe–Mn–Si](https://data.orchid-project.org/systems/FE-MN-SI.md): 0 values
@@ -1732,7 +1737,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Gd–Li–Mg](https://data.orchid-project.org/systems/GD-LI-MG.md): 21 values (experimental 11, model 10); invariant reaction 12, phase transition 6, crystal structure 3
 - [Gd–Mg–Sm](https://data.orchid-project.org/systems/GD-MG-SM.md): 2 values (experimental 1, model 1); invariant reaction 2
 - [Gd–Mg–Y](https://data.orchid-project.org/systems/GD-MG-Y.md): 12 values (experimental 1, model 11); invariant reaction 11, phase transition 1
-- [Gd–Mg–Zn](https://data.orchid-project.org/systems/GD-MG-ZN.md): 164 values (experimental 64, model 100); phase transition 88, invariant reaction 32, phase equilibrium 28
+- [Gd–Mg–Zn](https://data.orchid-project.org/systems/GD-MG-ZN.md): 178 values (experimental 78, model 100); phase transition 102, invariant reaction 32, phase equilibrium 28
 - [Ge–K–Na](https://data.orchid-project.org/systems/GE-K-NA.md): 21 values (experimental 9, model 9, unspecified 3); invariant reaction 16, crystal structure 5
 - [Ge–Nb–Si](https://data.orchid-project.org/systems/GE-NB-SI.md): 3 values (model 1, unspecified 2); invariant reaction 2, phase equilibrium 1
 - [Ge–P–Si](https://data.orchid-project.org/systems/GE-P-SI.md): 0 values
@@ -1761,7 +1766,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [La–Mg–Zr](https://data.orchid-project.org/systems/LA-MG-ZR.md): 9 values (experimental 9); phase equilibrium 9
 - [La–Ni–O](https://data.orchid-project.org/systems/LA-NI-O.md): 3 values (unspecified 3); crystal structure 3
 - [La–Pr–Si](https://data.orchid-project.org/systems/LA-PR-SI.md): 55 values (model 14, unspecified 41); invariant reaction 55
-- [Li–Mg–Si](https://data.orchid-project.org/systems/LI-MG-SI.md): 117 values (experimental 77, model 36, unspecified 4); phase transition 80, invariant reaction 19, phase equilibrium 10
+- [Li–Mg–Si](https://data.orchid-project.org/systems/LI-MG-SI.md): 126 values (experimental 84, model 38, unspecified 4); phase transition 89, invariant reaction 19, phase equilibrium 10
 - [Li–Mn–Si](https://data.orchid-project.org/systems/LI-MN-SI.md): 10 values (experimental 9, model 1); phase equilibrium 9, crystal structure 1
 - [Mg–Nd–Sr](https://data.orchid-project.org/systems/MG-ND-SR.md): 1 values (experimental 1); phase equilibrium 1
 - [Mg–Nd–Y](https://data.orchid-project.org/systems/MG-ND-Y.md): 10 values (experimental 10); phase equilibrium 10
@@ -1783,16 +1788,16 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mo–Ni–V](https://data.orchid-project.org/systems/MO-NI-V.md): 10 values (experimental 2, model 8); invariant reaction 10
 - [Na–O–U](https://data.orchid-project.org/systems/NA-O-U.md): 179 values (experimental 85, model 31, DFT 28, unspecified 35); crystal structure 95, formation 35, heat capacity / entropy / enthalpy 34
 - [Na–Sb–Sn](https://data.orchid-project.org/systems/NA-SB-SN.md): 9 values (model 5, DFT 4); formation 9
-- [Nb–Ni–Ti](https://data.orchid-project.org/systems/NB-NI-TI.md): 30 values (model 30); invariant reaction 30
+- [Nb–Ni–Ti](https://data.orchid-project.org/systems/NB-NI-TI.md): 38 values (experimental 8, model 30); invariant reaction 30, phase transition 8
 - [Nb–Ni–Y](https://data.orchid-project.org/systems/NB-NI-Y.md): 83 values (experimental 68, model 15); phase equilibrium 55, invariant reaction 28
-- [Nb–Ni–Zr](https://data.orchid-project.org/systems/NB-NI-ZR.md): 10 values (model 10); invariant reaction 10
+- [Nb–Ni–Zr](https://data.orchid-project.org/systems/NB-NI-ZR.md): 16 values (experimental 6, model 10); invariant reaction 10, phase transition 6
 - [Nb–O–Zr](https://data.orchid-project.org/systems/NB-O-ZR.md): 9 values (experimental 9); phase transition 9
 - [Nb–Si–Sn](https://data.orchid-project.org/systems/NB-SI-SN.md): 5 values (model 5); invariant reaction 5
 - [Nb–Si–Ti](https://data.orchid-project.org/systems/NB-SI-TI.md): 17 values (experimental 4, unspecified 13); invariant reaction 13, phase equilibrium 4
 - [Nb–Si–W](https://data.orchid-project.org/systems/NB-SI-W.md): 21 values (experimental 12, model 9); phase equilibrium 16, invariant reaction 5
 - [Nb–Ta–W](https://data.orchid-project.org/systems/NB-TA-W.md): 0 values
 - [Nd–O–U](https://data.orchid-project.org/systems/ND-O-U.md): 29 values (experimental 19, model 10); crystal structure 19, phase equilibrium 10
-- [Ni–Sb–Sn](https://data.orchid-project.org/systems/NI-SB-SN.md): 92 values (experimental 85, unspecified 7); phase equilibrium 50, phase transition 35, invariant reaction 7
+- [Ni–Sb–Sn](https://data.orchid-project.org/systems/NI-SB-SN.md): 91 values (experimental 84, unspecified 7); phase equilibrium 49, phase transition 35, invariant reaction 7
 - [Ni–Si–Ti](https://data.orchid-project.org/systems/NI-SI-TI.md): 20 values (DFT 12, unspecified 8); crystal structure 16, formation 4
 - [Ni–Sn–Ti](https://data.orchid-project.org/systems/NI-SN-TI.md): 21 values (DFT 21); formation 21
 - [Ni–Ti–Zr](https://data.orchid-project.org/systems/NI-TI-ZR.md): 10 values (model 10); invariant reaction 10
@@ -1810,7 +1815,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Pu–U–Zr](https://data.orchid-project.org/systems/PU-U-ZR.md): 0 values
 - [Ru–Si–Sn](https://data.orchid-project.org/systems/RU-SI-SN.md): 10 values (experimental 3, model 7); invariant reaction 7, phase equilibrium 3
 - [Si–Ta–V](https://data.orchid-project.org/systems/SI-TA-V.md): 36 values (experimental 33, model 2, unspecified 1); crystal structure 34, formation 2
-- [Sn–Ti–Zn](https://data.orchid-project.org/systems/SN-TI-ZN.md): 17 values (experimental 8, model 7, unspecified 2); phase equilibrium 8, invariant reaction 7, crystal structure 2
+- [Sn–Ti–Zn](https://data.orchid-project.org/systems/SN-TI-ZN.md): 26 values (experimental 19, model 7); phase transition 11, phase equilibrium 8, invariant reaction 7
 - [Sn–U–Zr](https://data.orchid-project.org/systems/SN-U-ZR.md): 11 values (model 11); invariant reaction 11
 - [Th–U–Zr](https://data.orchid-project.org/systems/TH-U-ZR.md): 2 values (model 2); invariant reaction 2
 - [Ag–Cu–Fe–V](https://data.orchid-project.org/systems/AG-CU-FE-V.md): 8 values (experimental 8); phase transition 8
@@ -1819,9 +1824,9 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–Co–Cr–Ni](https://data.orchid-project.org/systems/AL-CO-CR-NI.md): 94 values (experimental 21, model 8, DFT 65); formation 88, mixing / partial 6
 - [Al–Co–Cr–Y](https://data.orchid-project.org/systems/AL-CO-CR-Y.md): 7 values (experimental 7); phase equilibrium 7
 - [Al–Fe–Ti–V](https://data.orchid-project.org/systems/AL-FE-TI-V.md): 7 values (experimental 7); phase transition 7
-- [Al–Gd–La–Ni](https://data.orchid-project.org/systems/AL-GD-LA-NI.md): 9 values (experimental 6, unspecified 3); activity / EMF / Gibbs energy 9
+- [Al–Gd–La–Ni](https://data.orchid-project.org/systems/AL-GD-LA-NI.md): 3 values (unspecified 3); activity / EMF / Gibbs energy 3
 - [Al–Mg–P–Si](https://data.orchid-project.org/systems/AL-MG-P-SI.md): 13 values (experimental 13); phase transition 13
-- [Al–Nb–Ni–Ti](https://data.orchid-project.org/systems/AL-NB-NI-TI.md): 7 values (experimental 7); mixing / partial 7
+- [Al–Nb–Ni–Ti](https://data.orchid-project.org/systems/AL-NB-NI-TI.md): 3 values (experimental 3); mixing / partial 3
 - [Al–Np–Pu–U](https://data.orchid-project.org/systems/AL-NP-PU-U.md): 36 values (DFT 36); heat capacity / entropy / enthalpy 24, formation 12
 - [Al–S–Se–Te](https://data.orchid-project.org/systems/AL-S-SE-TE.md): 1 values (experimental 1); crystal structure 1
 - [Am–Np–Pu–U](https://data.orchid-project.org/systems/AM-NP-PU-U.md): 3 values (unspecified 3); crystal structure 3
@@ -1847,31 +1852,31 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Hf–Ni–Sn–Ti](https://data.orchid-project.org/systems/HF-NI-SN-TI.md): 20 values (experimental 2, model 6, DFT 12); formation 20
 - [La–Np–O–Y](https://data.orchid-project.org/systems/LA-NP-O-Y.md): 4 values (model 4); formation 4
 - [Mo–Nb–Ta–W](https://data.orchid-project.org/systems/MO-NB-TA-W.md): 0 values
-- [Nb–O–Ta–V](https://data.orchid-project.org/systems/NB-O-TA-V.md): 6 values (unspecified 6); heat capacity / entropy / enthalpy 3, mixing / partial 3
+- [Nb–O–Ta–V](https://data.orchid-project.org/systems/NB-O-TA-V.md): 0 values
 - [O–U–W–Zr](https://data.orchid-project.org/systems/O-U-W-ZR.md): 4 values (experimental 4); phase equilibrium 4
 - [As–Ge–P–S–Se](https://data.orchid-project.org/systems/AS-GE-P-S-SE.md): 32 values (experimental 21, model 11); invariant reaction 31, crystal structure 1
 - [B–Ba–Ca–Ga–Sr](https://data.orchid-project.org/systems/B-BA-CA-GA-SR.md): 2 values (experimental 2); crystal structure 2
 - [B–Cd–Sr–Ti–V](https://data.orchid-project.org/systems/B-CD-SR-TI-V.md): 17 values (experimental 8, model 9); invariant reaction 17
 - [Bi–Ca–Cu–O–Sr](https://data.orchid-project.org/systems/BI-CA-CU-O-SR.md): 30 values (experimental 15, unspecified 15); phase transition 30
-- [C–Co–Fe–Ni–O](https://data.orchid-project.org/systems/C-CO-FE-NI-O.md): 21 values (experimental 21); model expression 21
+- [C–Co–Fe–Ni–O](https://data.orchid-project.org/systems/C-CO-FE-NI-O.md): 0 values
 - [C–Co–Hf–W–Zr](https://data.orchid-project.org/systems/C-CO-HF-W-ZR.md): 12 values (experimental 6, model 6); phase transition 12
 - [Ce–Cu–Nd–Pr–Sm](https://data.orchid-project.org/systems/CE-CU-ND-PR-SM.md): 18 values (model 11, unspecified 7); formation 18
 - [Co–Cr–Fe–Mn–Ni](https://data.orchid-project.org/systems/CO-CR-FE-MN-NI.md): 22 values (DFT 22); mixing / partial 22
 - [Co–Cr–Ga–Ni–Pd](https://data.orchid-project.org/systems/CO-CR-GA-NI-PD.md): 7 values (experimental 3, model 4); mixing / partial 7
 - [H–Li–Na–Sc–Sr](https://data.orchid-project.org/systems/H-LI-NA-SC-SR.md): 2 values (model 2); crystal structure 2
 - [C–Cr–Fe–Mo–Si–V](https://data.orchid-project.org/systems/C-CR-FE-MO-SI-V.md): 6 values (experimental 2, model 4); phase equilibrium 6
-- [C–Cu–Fe–H–Ni–O](https://data.orchid-project.org/systems/C-CU-FE-H-NI-O.md): 55 values (experimental 55); model expression 55
+- [C–Cu–Fe–H–Ni–O](https://data.orchid-project.org/systems/C-CU-FE-H-NI-O.md): 0 values
 - [Cr–Gd–Mo–Sc–W–Zr](https://data.orchid-project.org/systems/CR-GD-MO-SC-W-ZR.md): 9 values (experimental 6, model 3); invariant reaction 9
 - [Dy–Er–Ho–O–Tm–Yb](https://data.orchid-project.org/systems/DY-ER-HO-O-TM-YB.md): 18 values (experimental 18); phase transition 18
 - [Ce–Gd–La–Mg–Nd–Pr–Sm](https://data.orchid-project.org/systems/CE-GD-LA-MG-ND-PR-SM.md): 9 values (experimental 9); formation 9
 - [Dy–Er–Eu–Gd–Pd–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-GD-PD-Y-YB.md): 3 values (model 3); formation 2, mixing / partial 1
 - [Au–Dy–Gd–Nd–Pm–Pr–Sm–Tb](https://data.orchid-project.org/systems/AU-DY-GD-ND-PM-PR-SM-TB.md): 13 values (experimental 13); invariant reaction 13
 - [Ce–Dy–Gd–La–Nd–Pr–Sm–Ti](https://data.orchid-project.org/systems/CE-DY-GD-LA-ND-PR-SM-TI.md): 7 values (unspecified 7); phase transition 7
-- [Dy–Er–Eu–Gd–Ho–O–Tb–Tm](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-O-TB-TM.md): 2 values (model 2); heat capacity / entropy / enthalpy 2
+- [Dy–Er–Eu–Gd–Ho–O–Tb–Tm](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-O-TB-TM.md): 0 values
 - [Ce–Dy–Er–Gd–Ho–La–Nd–Pr–Sm–Tb](https://data.orchid-project.org/systems/CE-DY-ER-GD-HO-LA-ND-PR-SM-TB.md): 1 values (model 1); phase transition 1
 - [Ce–Eu–Gd–La–Nd–O–Pr–Sm–Tb–Y](https://data.orchid-project.org/systems/CE-EU-GD-LA-ND-O-PR-SM-TB-Y.md): 4 values (experimental 4); phase transition 4
 - [Dy–Er–Eu–Ho–Lu–O–Sc–Sm–Tb–Tm–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-HO-LU-O-SC-SM-TB-TM-Y-YB.md): 9 values (experimental 9); phase transition 9
-- [Dy–Er–Eu–Gd–Ho–Lu–Nd–O–Pr–Sc–Sm–Tb–Tm–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-LU-ND-O-PR-SC-SM-TB-TM-Y-YB.md): 2 values (experimental 2); heat capacity / entropy / enthalpy 2
+- [Dy–Er–Eu–Gd–Ho–Lu–Nd–O–Pr–Sc–Sm–Tb–Tm–Y–Yb](https://data.orchid-project.org/systems/DY-ER-EU-GD-HO-LU-ND-O-PR-SC-SM-TB-TM-Y-YB.md): 0 values
 
 ## Compounds (formation enthalpy)
 
@@ -1956,6 +1961,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al3Np](https://data.orchid-project.org/compounds/Al3Np.md): 1 literature value(s)
 - [Al3Pu](https://data.orchid-project.org/compounds/Al3Pu.md): 3 literature value(s)
 - [Al3Ru2](https://data.orchid-project.org/compounds/Al3Ru2.md): 2 literature value(s); DFT kJ/mol-atom MP -68.423, OQMD -67.533
+- [Al3Sc](https://data.orchid-project.org/compounds/Al3Sc.md): 2 literature value(s); DFT kJ/mol-atom MP -43.894, OQMD -43.879
 - [Al3Sr](https://data.orchid-project.org/compounds/Al3Sr.md): 3 literature value(s)
 - [Al3Sr8](https://data.orchid-project.org/compounds/Al3Sr8.md): 2 literature value(s)
 - [Al3Ti](https://data.orchid-project.org/compounds/Al3Ti.md): 6 literature value(s); DFT kJ/mol-atom MP -38.428, OQMD -40.324
@@ -2043,6 +2049,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [AlRu](https://data.orchid-project.org/compounds/AlRu.md): 7 literature value(s); DFT kJ/mol-atom MP -64.98, OQMD -63.946
 - [AlS](https://data.orchid-project.org/compounds/AlS.md): 1 literature value(s); DFT kJ/mol-atom OQMD -98.741
 - [AlSb](https://data.orchid-project.org/compounds/AlSb.md): 8 literature value(s)
+- [AlSc2](https://data.orchid-project.org/compounds/AlSc2.md): 1 literature value(s); DFT kJ/mol-atom MP -33.861, OQMD -33.958
 - [AlSr](https://data.orchid-project.org/compounds/AlSr.md): 2 literature value(s)
 - [AlTe](https://data.orchid-project.org/compounds/AlTe.md): 1 literature value(s); DFT kJ/mol-atom OQMD -37.082
 - [AlTi](https://data.orchid-project.org/compounds/AlTi.md): 3 literature value(s); DFT kJ/mol-atom MP -39.264, OQMD -42.07
@@ -2329,7 +2336,6 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Co3W](https://data.orchid-project.org/compounds/Co3W.md): 3 literature value(s)
 - [Co4Y](https://data.orchid-project.org/compounds/Co4Y.md): 2 literature value(s)
 - [Co5Ge3](https://data.orchid-project.org/compounds/Co5Ge3.md): 26 literature value(s); DFT kJ/mol-atom OQMD -16.532
-- [CoCr](https://data.orchid-project.org/compounds/CoCr.md): 1 literature value(s); DFT kJ/mol-atom MP 14.816, OQMD 2.922
 - [CoGa](https://data.orchid-project.org/compounds/CoGa.md): 5 literature value(s); DFT kJ/mol-atom MP -27.209, OQMD -27.73
 - [CoGa3](https://data.orchid-project.org/compounds/CoGa3.md): 6 literature value(s); DFT kJ/mol-atom MP -25.895, OQMD -25.771
 - [CoGe](https://data.orchid-project.org/compounds/CoGe.md): 7 literature value(s); DFT kJ/mol-atom MP -20.979, OQMD -22.291
@@ -3070,7 +3076,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [PdSn3](https://data.orchid-project.org/compounds/PdSn3.md): 3 literature value(s); DFT kJ/mol-atom MP -28.236, OQMD -34.635
 - [PdSn4](https://data.orchid-project.org/compounds/PdSn4.md): 4 literature value(s); DFT kJ/mol-atom MP -22.852, OQMD -29.96
 - [PdY](https://data.orchid-project.org/compounds/PdY.md): 1 literature value(s); DFT kJ/mol-atom MP -87.841, OQMD -88.327
-- [PdY3](https://data.orchid-project.org/compounds/PdY3.md): 1 literature value(s); DFT kJ/mol-atom MP -45.639, OQMD -45.911
+- [PdY3](https://data.orchid-project.org/compounds/PdY3.md): 2 literature value(s); DFT kJ/mol-atom MP -45.639, OQMD -45.911
 - [PdYb](https://data.orchid-project.org/compounds/PdYb.md): 8 literature value(s); DFT kJ/mol-atom OQMD -83.728
 - [PdYb3](https://data.orchid-project.org/compounds/PdYb3.md): 4 literature value(s); DFT kJ/mol-atom OQMD -53.678
 - [Pm2O3](https://data.orchid-project.org/compounds/Pm2O3.md): 1 literature value(s); DFT kJ/mol-atom MP -370.126, OQMD -354.74
@@ -3354,7 +3360,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ag–Bi phases](https://data.orchid-project.org/phases/pages/AG-BI.md): 5 phases (tier A 4, liquid 1); 3 stable in a calculated diagram
 - [Ag–C phases](https://data.orchid-project.org/phases/pages/AG-C.md): 6 phases (tier A 5, liquid 1); 3 stable in a calculated diagram
 - [Ag–Ca phases](https://data.orchid-project.org/phases/pages/AG-CA.md): 10 phases (tier A 5, tier B 1, tier C 2, liquid 1, needs_review 1); 9 stable in a calculated diagram
-- [Ag–Cd phases](https://data.orchid-project.org/phases/pages/AG-CD.md): 8 phases (tier A 5, tier C 1, liquid 1, needs_review 1); 8 stable in a calculated diagram
+- [Ag–Cd phases](https://data.orchid-project.org/phases/pages/AG-CD.md): 8 phases (tier A 5, tier C 1, liquid 1, needs_review 1); 7 stable in a calculated diagram
 - [Ag–Ce phases](https://data.orchid-project.org/phases/pages/AG-CE.md): 8 phases (tier A 3, tier C 1, liquid 1, needs_review 3); 7 stable in a calculated diagram
 - [Ag–Co phases](https://data.orchid-project.org/phases/pages/AG-CO.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Ag–Cr phases](https://data.orchid-project.org/phases/pages/AG-CR.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
@@ -3388,7 +3394,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ag–Pu phases](https://data.orchid-project.org/phases/pages/AG-PU.md): 10 phases (tier A 4, tier C 1, liquid 1, needs_review 4); 9 stable in a calculated diagram
 - [Ag–Rh phases](https://data.orchid-project.org/phases/pages/AG-RH.md): 4 phases (tier A 3, liquid 1); 2 stable in a calculated diagram
 - [Ag–Ru phases](https://data.orchid-project.org/phases/pages/AG-RU.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
-- [Ag–S phases](https://data.orchid-project.org/phases/pages/AG-S.md): 9 phases (tier A 4, liquid 1, needs_review 4); 6 stable in a calculated diagram
+- [Ag–S phases](https://data.orchid-project.org/phases/pages/AG-S.md): 9 phases (tier A 4, liquid 1, needs_review 4); 7 stable in a calculated diagram
 - [Ag–Sb phases](https://data.orchid-project.org/phases/pages/AG-SB.md): 6 phases (tier A 4, tier C 1, liquid 1); 5 stable in a calculated diagram
 - [Ag–Sc phases](https://data.orchid-project.org/phases/pages/AG-SC.md): 7 phases (tier A 6, liquid 1); 7 stable in a calculated diagram
 - [Ag–Se phases](https://data.orchid-project.org/phases/pages/AG-SE.md): 9 phases (tier A 4, liquid 2, gas 1, needs_review 2); 7 stable in a calculated diagram
@@ -3449,11 +3455,11 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Al–Pb phases](https://data.orchid-project.org/phases/pages/AL-PB.md): 4 phases (tier A 3, liquid 1); 2 stable in a calculated diagram
 - [Al–Pd phases](https://data.orchid-project.org/phases/pages/AL-PD.md): 13 phases (tier A 7, tier B 1, tier C 2, liquid 1, needs_review 2); 11 stable in a calculated diagram
 - [Al–Pr phases](https://data.orchid-project.org/phases/pages/AL-PR.md): 13 phases (tier A 7, tier C 1, liquid 1, needs_review 4); 12 stable in a calculated diagram
-- [Al–Pt phases](https://data.orchid-project.org/phases/pages/AL-PT.md): 14 phases (tier A 8, tier B 2, tier C 1, liquid 1, needs_review 2); 12 stable in a calculated diagram
+- [Al–Pt phases](https://data.orchid-project.org/phases/pages/AL-PT.md): 14 phases (tier A 8, tier B 2, tier C 1, liquid 1, needs_review 2); 11 stable in a calculated diagram
 - [Al–Pu phases](https://data.orchid-project.org/phases/pages/AL-PU.md): 17 phases (tier A 8, tier C 1, liquid 1, needs_review 7); 16 stable in a calculated diagram
 - [Al–Re phases](https://data.orchid-project.org/phases/pages/AL-RE.md): 13 phases (tier A 6, tier B 1, tier C 3, liquid 1, needs_review 2); 12 stable in a calculated diagram
 - [Al–Ru phases](https://data.orchid-project.org/phases/pages/AL-RU.md): 11 phases (tier A 6, tier C 2, liquid 1, needs_review 2); 10 stable in a calculated diagram
-- [Al–S phases](https://data.orchid-project.org/phases/pages/AL-S.md): 9 phases (tier A 5, tier C 1, liquid 1, needs_review 2); 6 stable in a calculated diagram
+- [Al–S phases](https://data.orchid-project.org/phases/pages/AL-S.md): 9 phases (tier A 5, tier C 1, liquid 1, needs_review 2); 7 stable in a calculated diagram
 - [Al–Sb phases](https://data.orchid-project.org/phases/pages/AL-SB.md): 7 phases (tier A 5, liquid 1, gas 1); 5 stable in a calculated diagram
 - [Al–Sc phases](https://data.orchid-project.org/phases/pages/AL-SC.md): 8 phases (tier A 7, liquid 1); 8 stable in a calculated diagram
 - [Al–Se phases](https://data.orchid-project.org/phases/pages/AL-SE.md): 6 phases (tier A 4, tier C 1, liquid 1); 4 stable in a calculated diagram
@@ -3632,7 +3638,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Bi–Pd phases](https://data.orchid-project.org/phases/pages/BI-PD.md): 9 phases (tier A 4, liquid 1, needs_review 4); 7 stable in a calculated diagram
 - [Bi–Rb phases](https://data.orchid-project.org/phases/pages/BI-RB.md): 11 phases (tier A 7, tier C 2, liquid 1, needs_review 1); 9 stable in a calculated diagram
 - [Bi–Rh phases](https://data.orchid-project.org/phases/pages/BI-RH.md): 10 phases (tier A 5, tier B 1, liquid 1, needs_review 3); 8 stable in a calculated diagram
-- [Bi–S phases](https://data.orchid-project.org/phases/pages/BI-S.md): 8 phases (tier A 6, liquid 1, needs_review 1); 4 stable in a calculated diagram
+- [Bi–S phases](https://data.orchid-project.org/phases/pages/BI-S.md): 8 phases (tier A 6, liquid 1, needs_review 1); 5 stable in a calculated diagram
 - [Bi–Sb phases](https://data.orchid-project.org/phases/pages/BI-SB.md): 6 phases (tier A 5, liquid 1); 2 stable in a calculated diagram
 - [Bi–Se phases](https://data.orchid-project.org/phases/pages/BI-SE.md): 14 phases (tier A 6, tier C 6, liquid 1, needs_review 1); 11 stable in a calculated diagram
 - [Bi–Si phases](https://data.orchid-project.org/phases/pages/BI-SI.md): 6 phases (tier A 5, liquid 1); 3 stable in a calculated diagram
@@ -3667,7 +3673,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [C–Mo phases](https://data.orchid-project.org/phases/pages/C-MO.md): 8 phases (tier A 4, tier C 1, liquid 1, needs_review 1, interstitial_fcc_a1_compound 1); 7 stable in a calculated diagram
 - [C–N phases](https://data.orchid-project.org/phases/pages/C-N.md): 4 phases (tier A 1, liquid 1, gas 2); 3 stable in a calculated diagram
 - [C–Nb phases](https://data.orchid-project.org/phases/pages/C-NB.md): 6 phases (tier A 4, liquid 1, interstitial_fcc_a1_compound 1); 5 stable in a calculated diagram
-- [C–Nd phases](https://data.orchid-project.org/phases/pages/C-ND.md): 9 phases (tier A 8, liquid 1); 5 stable in a calculated diagram
+- [C–Nd phases](https://data.orchid-project.org/phases/pages/C-ND.md): 9 phases (tier A 8, liquid 1); 6 stable in a calculated diagram
 - [C–Ni phases](https://data.orchid-project.org/phases/pages/C-NI.md): 7 phases (tier A 6, liquid 1); 4 stable in a calculated diagram
 - [C–O phases](https://data.orchid-project.org/phases/pages/C-O.md): 4 phases (tier A 1, liquid 1, gas 2); 2 stable in a calculated diagram
 - [C–Os phases](https://data.orchid-project.org/phases/pages/C-OS.md): 6 phases (tier A 5, liquid 1); 3 stable in a calculated diagram
@@ -3754,7 +3760,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ce–Mo phases](https://data.orchid-project.org/phases/pages/CE-MO.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Ce–Nd phases](https://data.orchid-project.org/phases/pages/CE-ND.md): 5 phases (tier A 4, liquid 1); 4 stable in a calculated diagram
 - [Ce–Ni phases](https://data.orchid-project.org/phases/pages/CE-NI.md): 13 phases (tier A 9, tier C 3, liquid 1); 11 stable in a calculated diagram
-- [Ce–O phases](https://data.orchid-project.org/phases/pages/CE-O.md): 19 phases (tier A 4, tier C 7, liquid 2, gas 2, needs_review 4); 14 stable in a calculated diagram
+- [Ce–O phases](https://data.orchid-project.org/phases/pages/CE-O.md): 19 phases (tier A 4, tier C 7, liquid 2, gas 2, needs_review 4); 12 stable in a calculated diagram
 - [Ce–Pr phases](https://data.orchid-project.org/phases/pages/CE-PR.md): 5 phases (tier A 4, liquid 1); 4 stable in a calculated diagram
 - [Ce–Pt phases](https://data.orchid-project.org/phases/pages/CE-PT.md): 13 phases (tier A 7, tier C 4, liquid 1, needs_review 1); 12 stable in a calculated diagram
 - [Ce–Rh phases](https://data.orchid-project.org/phases/pages/CE-RH.md): 11 phases (tier A 7, tier C 3, liquid 1); 10 stable in a calculated diagram
@@ -3836,7 +3842,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cr–Pt phases](https://data.orchid-project.org/phases/pages/CR-PT.md): 7 phases (tier A 4, liquid 1, needs_review 2); 6 stable in a calculated diagram
 - [Cr–Re phases](https://data.orchid-project.org/phases/pages/CR-RE.md): 8 phases (tier A 5, liquid 1, needs_review 2); 5 stable in a calculated diagram
 - [Cr–Ru phases](https://data.orchid-project.org/phases/pages/CR-RU.md): 7 phases (tier A 4, liquid 1, needs_review 2); 6 stable in a calculated diagram
-- [Cr–S phases](https://data.orchid-project.org/phases/pages/CR-S.md): 14 phases (tier A 5, tier C 5, liquid 1, gas 1, needs_review 2); 10 stable in a calculated diagram
+- [Cr–S phases](https://data.orchid-project.org/phases/pages/CR-S.md): 14 phases (tier A 5, tier C 5, liquid 1, gas 1, needs_review 2); 11 stable in a calculated diagram
 - [Cr–Sc phases](https://data.orchid-project.org/phases/pages/CR-SC.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Cr–Si phases](https://data.orchid-project.org/phases/pages/CR-SI.md): 12 phases (tier A 7, tier C 4, liquid 1); 10 stable in a calculated diagram
 - [Cr–Sn phases](https://data.orchid-project.org/phases/pages/CR-SN.md): 6 phases (tier A 5, liquid 1); 3 stable in a calculated diagram
@@ -3882,7 +3888,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Cu–P phases](https://data.orchid-project.org/phases/pages/CU-P.md): 11 phases (tier A 4, tier C 2, liquid 1, gas 1, needs_review 3); 8 stable in a calculated diagram
 - [Cu–Pb phases](https://data.orchid-project.org/phases/pages/CU-PB.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Cu–Pd phases](https://data.orchid-project.org/phases/pages/CU-PD.md): 10 phases (tier A 5, tier C 1, liquid 1, needs_review 3); 6 stable in a calculated diagram
-- [Cu–Pr phases](https://data.orchid-project.org/phases/pages/CU-PR.md): 10 phases (tier A 6, tier C 2, liquid 1, needs_review 1); 8 stable in a calculated diagram
+- [Cu–Pr phases](https://data.orchid-project.org/phases/pages/CU-PR.md): 10 phases (tier A 6, tier C 2, liquid 1, needs_review 1); 9 stable in a calculated diagram
 - [Cu–Pt phases](https://data.orchid-project.org/phases/pages/CU-PT.md): 6 phases (tier A 4, liquid 1, needs_review 1); 4 stable in a calculated diagram
 - [Cu–Pu phases](https://data.orchid-project.org/phases/pages/CU-PU.md): 12 phases (tier A 4, tier C 2, liquid 1, needs_review 5); 11 stable in a calculated diagram
 - [Cu–Rh phases](https://data.orchid-project.org/phases/pages/CU-RH.md): 4 phases (tier A 3, liquid 1); 2 stable in a calculated diagram
@@ -4244,7 +4250,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mg–Pr phases](https://data.orchid-project.org/phases/pages/MG-PR.md): 11 phases (tier A 9, tier C 1, liquid 1); 10 stable in a calculated diagram
 - [Mg–Pu phases](https://data.orchid-project.org/phases/pages/MG-PU.md): 11 phases (tier A 5, tier C 1, liquid 1, needs_review 4); 11 stable in a calculated diagram
 - [Mg–Ru phases](https://data.orchid-project.org/phases/pages/MG-RU.md): 4 phases (tier A 3, liquid 1); 2 stable in a calculated diagram
-- [Mg–S phases](https://data.orchid-project.org/phases/pages/MG-S.md): 8 phases (tier A 4, liquid 2, needs_review 2); 0 stable in a calculated diagram
+- [Mg–S phases](https://data.orchid-project.org/phases/pages/MG-S.md): 8 phases (tier A 4, liquid 2, needs_review 2); 4 stable in a calculated diagram
 - [Mg–Sb phases](https://data.orchid-project.org/phases/pages/MG-SB.md): 8 phases (tier A 6, liquid 2); 6 stable in a calculated diagram
 - [Mg–Sc phases](https://data.orchid-project.org/phases/pages/MG-SC.md): 5 phases (tier A 4, liquid 1); 4 stable in a calculated diagram
 - [Mg–Si phases](https://data.orchid-project.org/phases/pages/MG-SI.md): 6 phases (tier A 5, liquid 1); 4 stable in a calculated diagram
@@ -4270,7 +4276,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mn–Pb phases](https://data.orchid-project.org/phases/pages/MN-PB.md): 6 phases (tier A 5, liquid 1); 5 stable in a calculated diagram
 - [Mn–Pd phases](https://data.orchid-project.org/phases/pages/MN-PD.md): 13 phases (tier A 9, tier B 1, liquid 1, needs_review 2); 12 stable in a calculated diagram
 - [Mn–Pr phases](https://data.orchid-project.org/phases/pages/MN-PR.md): 8 phases (tier A 7, liquid 1); 7 stable in a calculated diagram
-- [Mn–S phases](https://data.orchid-project.org/phases/pages/MN-S.md): 11 phases (tier A 7, liquid 2, needs_review 2); 9 stable in a calculated diagram
+- [Mn–S phases](https://data.orchid-project.org/phases/pages/MN-S.md): 11 phases (tier A 7, liquid 2, needs_review 2); 8 stable in a calculated diagram
 - [Mn–Sb phases](https://data.orchid-project.org/phases/pages/MN-SB.md): 9 phases (tier A 8, liquid 1); 8 stable in a calculated diagram
 - [Mn–Sc phases](https://data.orchid-project.org/phases/pages/MN-SC.md): 9 phases (tier A 7, liquid 1, needs_review 1); 9 stable in a calculated diagram
 - [Mn–Si phases](https://data.orchid-project.org/phases/pages/MN-SI.md): 14 phases (tier A 6, tier C 4, liquid 1, needs_review 3); 13 stable in a calculated diagram
@@ -4297,7 +4303,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Mo–Pt phases](https://data.orchid-project.org/phases/pages/MO-PT.md): 8 phases (tier A 6, tier C 1, liquid 1); 8 stable in a calculated diagram
 - [Mo–Re phases](https://data.orchid-project.org/phases/pages/MO-RE.md): 11 phases (tier A 6, liquid 1, needs_review 4); 6 stable in a calculated diagram
 - [Mo–Ru phases](https://data.orchid-project.org/phases/pages/MO-RU.md): 7 phases (tier A 5, liquid 1, needs_review 1); 6 stable in a calculated diagram
-- [Mo–S phases](https://data.orchid-project.org/phases/pages/MO-S.md): 10 phases (tier A 5, tier C 1, liquid 1, gas 1, needs_review 2); 7 stable in a calculated diagram
+- [Mo–S phases](https://data.orchid-project.org/phases/pages/MO-S.md): 10 phases (tier A 5, tier C 1, liquid 1, gas 1, needs_review 2); 8 stable in a calculated diagram
 - [Mo–Sc phases](https://data.orchid-project.org/phases/pages/MO-SC.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Mo–Si phases](https://data.orchid-project.org/phases/pages/MO-SI.md): 10 phases (tier A 7, tier C 2, liquid 1); 8 stable in a calculated diagram
 - [Mo–Ta phases](https://data.orchid-project.org/phases/pages/MO-TA.md): 5 phases (tier A 4, liquid 1); 3 stable in a calculated diagram
@@ -4371,7 +4377,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ni–Sc phases](https://data.orchid-project.org/phases/pages/NI-SC.md): 10 phases (tier A 6, tier C 1, liquid 1, needs_review 2); 10 stable in a calculated diagram
 - [Ni–Se phases](https://data.orchid-project.org/phases/pages/NI-SE.md): 10 phases (tier A 7, tier C 1, liquid 1, needs_review 1); 8 stable in a calculated diagram
 - [Ni–Si phases](https://data.orchid-project.org/phases/pages/NI-SI.md): 19 phases (tier A 8, tier C 5, liquid 1, needs_review 5); 17 stable in a calculated diagram
-- [Ni–Sm phases](https://data.orchid-project.org/phases/pages/NI-SM.md): 15 phases (tier A 9, tier C 2, liquid 1, needs_review 3); 14 stable in a calculated diagram
+- [Ni–Sm phases](https://data.orchid-project.org/phases/pages/NI-SM.md): 15 phases (tier A 9, tier C 2, liquid 1, needs_review 3); 15 stable in a calculated diagram
 - [Ni–Sn phases](https://data.orchid-project.org/phases/pages/NI-SN.md): 12 phases (tier A 7, tier C 1, liquid 1, needs_review 3); 10 stable in a calculated diagram
 - [Ni–Sr phases](https://data.orchid-project.org/phases/pages/NI-SR.md): 5 phases (tier A 3, liquid 1, needs_review 1); 4 stable in a calculated diagram
 - [Ni–Ta phases](https://data.orchid-project.org/phases/pages/NI-TA.md): 14 phases (tier A 6, tier C 3, liquid 1, needs_review 4); 11 stable in a calculated diagram
@@ -4421,7 +4427,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Pb–Pd phases](https://data.orchid-project.org/phases/pages/PB-PD.md): 11 phases (tier A 6, tier C 1, liquid 1, needs_review 3); 9 stable in a calculated diagram
 - [Pb–Pt phases](https://data.orchid-project.org/phases/pages/PB-PT.md): 7 phases (tier A 5, tier C 1, liquid 1); 5 stable in a calculated diagram
 - [Pb–Pu phases](https://data.orchid-project.org/phases/pages/PB-PU.md): 15 phases (tier A 7, tier C 2, liquid 1, needs_review 5); 14 stable in a calculated diagram
-- [Pb–S phases](https://data.orchid-project.org/phases/pages/PB-S.md): 7 phases (tier A 5, liquid 1, needs_review 1); 4 stable in a calculated diagram
+- [Pb–S phases](https://data.orchid-project.org/phases/pages/PB-S.md): 7 phases (tier A 5, liquid 1, needs_review 1); 5 stable in a calculated diagram
 - [Pb–Sb phases](https://data.orchid-project.org/phases/pages/PB-SB.md): 5 phases (tier A 4, liquid 1); 3 stable in a calculated diagram
 - [Pb–Sc phases](https://data.orchid-project.org/phases/pages/PB-SC.md): 6 phases (tier A 4, tier B 1, liquid 1); 6 stable in a calculated diagram
 - [Pb–Se phases](https://data.orchid-project.org/phases/pages/PB-SE.md): 6 phases (tier A 5, liquid 1); 4 stable in a calculated diagram
@@ -4444,7 +4450,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Pd–Si phases](https://data.orchid-project.org/phases/pages/PD-SI.md): 16 phases (tier A 7, tier C 2, liquid 1, needs_review 6); 14 stable in a calculated diagram
 - [Pd–Sm phases](https://data.orchid-project.org/phases/pages/PD-SM.md): 14 phases (tier A 7, tier B 1, tier C 1, liquid 1, needs_review 4); 14 stable in a calculated diagram
 - [Pd–Sn phases](https://data.orchid-project.org/phases/pages/PD-SN.md): 18 phases (tier A 9, tier C 3, liquid 1, needs_review 5); 15 stable in a calculated diagram
-- [Pd–Tb phases](https://data.orchid-project.org/phases/pages/PD-TB.md): 14 phases (tier A 7, tier B 1, tier C 2, liquid 1, needs_review 3); 13 stable in a calculated diagram
+- [Pd–Tb phases](https://data.orchid-project.org/phases/pages/PD-TB.md): 14 phases (tier A 7, tier B 1, tier C 2, liquid 1, needs_review 3); 14 stable in a calculated diagram
 - [Pd–Te phases](https://data.orchid-project.org/phases/pages/PD-TE.md): 13 phases (tier A 5, tier B 1, tier C 3, liquid 1, needs_review 3); 11 stable in a calculated diagram
 - [Pd–Ti phases](https://data.orchid-project.org/phases/pages/PD-TI.md): 10 phases (tier A 8, tier C 1, liquid 1); 10 stable in a calculated diagram
 - [Pd–Y phases](https://data.orchid-project.org/phases/pages/PD-Y.md): 15 phases (tier A 7, tier B 1, tier C 2, liquid 1, needs_review 4); 15 stable in a calculated diagram
@@ -4491,10 +4497,10 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Ru–Y phases](https://data.orchid-project.org/phases/pages/RU-Y.md): 9 phases (tier A 5, tier C 3, liquid 1); 8 stable in a calculated diagram
 - [Ru–Zr phases](https://data.orchid-project.org/phases/pages/RU-ZR.md): 7 phases (tier A 6, liquid 1); 6 stable in a calculated diagram
 - [S–Sb phases](https://data.orchid-project.org/phases/pages/S-SB.md): 8 phases (tier A 6, liquid 1, needs_review 1); 5 stable in a calculated diagram
-- [S–Se phases](https://data.orchid-project.org/phases/pages/S-SE.md): 6 phases (tier A 2, liquid 1, gas 1, needs_review 2); 5 stable in a calculated diagram
-- [S–Sn phases](https://data.orchid-project.org/phases/pages/S-SN.md): 13 phases (tier A 9, tier C 1, liquid 1, gas 1, needs_review 1); 8 stable in a calculated diagram
-- [S–Ti phases](https://data.orchid-project.org/phases/pages/S-TI.md): 13 phases (tier A 6, tier C 5, liquid 1, needs_review 1); 10 stable in a calculated diagram
-- [S–Zn phases](https://data.orchid-project.org/phases/pages/S-ZN.md): 9 phases (tier A 6, liquid 1, gas 1, needs_review 1); 0 stable in a calculated diagram
+- [S–Se phases](https://data.orchid-project.org/phases/pages/S-SE.md): 6 phases (tier A 2, liquid 1, gas 1, needs_review 2); 6 stable in a calculated diagram
+- [S–Sn phases](https://data.orchid-project.org/phases/pages/S-SN.md): 13 phases (tier A 9, tier C 1, liquid 1, gas 1, needs_review 1); 9 stable in a calculated diagram
+- [S–Ti phases](https://data.orchid-project.org/phases/pages/S-TI.md): 13 phases (tier A 6, tier C 5, liquid 1, needs_review 1); 12 stable in a calculated diagram
+- [S–Zn phases](https://data.orchid-project.org/phases/pages/S-ZN.md): 9 phases (tier A 6, liquid 1, gas 1, needs_review 1); 7 stable in a calculated diagram
 - [Sb–Se phases](https://data.orchid-project.org/phases/pages/SB-SE.md): 8 phases (tier A 6, liquid 2); 5 stable in a calculated diagram
 - [Sb–Si phases](https://data.orchid-project.org/phases/pages/SB-SI.md): 3 phases (tier A 2, liquid 1); 3 stable in a calculated diagram
 - [Sb–Sm phases](https://data.orchid-project.org/phases/pages/SB-SM.md): 12 phases (tier A 8, tier C 2, liquid 1, needs_review 1); 11 stable in a calculated diagram
@@ -4512,12 +4518,12 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Sc–V phases](https://data.orchid-project.org/phases/pages/SC-V.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Sc–W phases](https://data.orchid-project.org/phases/pages/SC-W.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Sc–Y phases](https://data.orchid-project.org/phases/pages/SC-Y.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
-- [Sc–Zn phases](https://data.orchid-project.org/phases/pages/SC-ZN.md): 9 phases (tier A 5, tier C 3, liquid 1); 7 stable in a calculated diagram
+- [Sc–Zn phases](https://data.orchid-project.org/phases/pages/SC-ZN.md): 9 phases (tier A 5, tier C 3, liquid 1); 0 stable in a calculated diagram
 - [Sc–Zr phases](https://data.orchid-project.org/phases/pages/SC-ZR.md): 4 phases (tier A 3, liquid 1); 3 stable in a calculated diagram
 - [Se–Sn phases](https://data.orchid-project.org/phases/pages/SE-SN.md): 7 phases (tier A 6, liquid 1); 6 stable in a calculated diagram
 - [Se–Te phases](https://data.orchid-project.org/phases/pages/SE-TE.md): 3 phases (tier A 1, liquid 1, gas 1); 3 stable in a calculated diagram
 - [Se–Tl phases](https://data.orchid-project.org/phases/pages/SE-TL.md): 9 phases (tier A 5, tier C 1, liquid 1, needs_review 2); 8 stable in a calculated diagram
-- [Se–Zn phases](https://data.orchid-project.org/phases/pages/SE-ZN.md): 5 phases (tier A 3, liquid 1, gas 1); 4 stable in a calculated diagram
+- [Se–Zn phases](https://data.orchid-project.org/phases/pages/SE-ZN.md): 5 phases (tier A 3, liquid 1, gas 1); 5 stable in a calculated diagram
 - [Si–Sn phases](https://data.orchid-project.org/phases/pages/SI-SN.md): 6 phases (tier A 5, liquid 1); 3 stable in a calculated diagram
 - [Si–Sr phases](https://data.orchid-project.org/phases/pages/SI-SR.md): 10 phases (tier A 8, liquid 1, needs_review 1); 9 stable in a calculated diagram
 - [Si–Ta phases](https://data.orchid-project.org/phases/pages/SI-TA.md): 11 phases (tier A 8, tier B 1, liquid 1, needs_review 1); 9 stable in a calculated diagram
@@ -4559,7 +4565,7 @@ Release: orchid-literature 2026-10-23 (record store db-v2.1: invariant/general v
 - [Tb–Zn phases](https://data.orchid-project.org/phases/pages/TB-ZN.md): 12 phases (tier A 5, tier C 6, liquid 1); 11 stable in a calculated diagram
 - [Te–Tl phases](https://data.orchid-project.org/phases/pages/TE-TL.md): 10 phases (tier A 4, tier B 1, tier C 3, liquid 2); 9 stable in a calculated diagram
 - [Te–Yb phases](https://data.orchid-project.org/phases/pages/TE-YB.md): 6 phases (tier A 5, liquid 1); 5 stable in a calculated diagram
-- [Te–Zn phases](https://data.orchid-project.org/phases/pages/TE-ZN.md): 5 phases (tier A 3, liquid 1, gas 1); 4 stable in a calculated diagram
+- [Te–Zn phases](https://data.orchid-project.org/phases/pages/TE-ZN.md): 5 phases (tier A 3, liquid 1, gas 1); 5 stable in a calculated diagram
 - [Te–Zr phases](https://data.orchid-project.org/phases/pages/TE-ZR.md): 11 phases (tier A 7, tier B 3, liquid 1); 10 stable in a calculated diagram
 - [Th–U phases](https://data.orchid-project.org/phases/pages/TH-U.md): 8 phases (tier A 6, liquid 1, needs_review 1); 7 stable in a calculated diagram
 - [Th–Zn phases](https://data.orchid-project.org/phases/pages/TH-ZN.md): 8 phases (tier A 5, tier B 1, liquid 1, needs_review 1); 8 stable in a calculated diagram
@@ -4711,7 +4717,7 @@ relations, systems, checks): CC BY 4.0 — cite this bibliography: R. Arróyave,
 | `tdb_source_assessment` | the assessment a TDB file's header cites (SGTE collection: header citation matched to the Hallstedt 2025 reference list, `tdb_pdf_links.json`); also literature model links and hand-verified assessments. `tdb_files[{file, path, sha256, bundled, system, link_status, link_match, basis}]` |
 | `tdb_compilation` | the publication of a TDB collection (Hallstedt 2025, SGTE binary collection) |
 | `handbook_diagram_source` | original evaluation printed under an assessed diagram of H. Okamoto, Desk Handbook: Phase Diagrams for Binary Alloys, 2nd ed., ASM International (2010); `systems` (citations only; no handbook text) |
-| `discovery_lead` | found by the Crossref higher-order assessment discovery (`open-tdb` branch `discovery/forward-citations`, `catalog/discovery/higher-order-assessment-targets.json`), not read: `rank`, `score`, `max_order`, `systems_named_in_title`, `candidate_systems_inferred`, `discovery_sources`, `license_review` |
+| `discovery_lead` | found by the Crossref higher-order assessment discovery (`open-tdb` branch `9578e36367ce`, `catalog/discovery/higher-order-assessment-targets.json`), not read: `rank`, `score`, `max_order`, `systems_named_in_title`, `candidate_systems_inferred`, `discovery_sources`, `license_review` |
 | `context_source` | same-system context source (none in this release) |
 | `espei_reference` | cited by an ESPEI dataset and not otherwise known |
 

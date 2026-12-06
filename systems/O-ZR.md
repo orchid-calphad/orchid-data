@@ -64,32 +64,32 @@ Table: Enthalpies of formation, O–Zr system (26)
 
 | Phase | Compound | Value | T (K) | Class | MP DFT (kJ/mol-atom) | OQMD DFT (kJ/mol-atom) | Source | Location | Quote |
 |---|---|---:|---:|---|---:|---:|---|---|---|
-| Zr2O | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -286 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 3, p. 18, row 11; `ORC-5H3ZBHLINP` |  |
-| Zr2O | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -198 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 3, p. 18, row 12; `ORC-KT33P27SP4` |  |
-| Zr3O | [Zr3O](https://data.orchid-project.org/compounds/Zr3O.html) | -214 kJ/mol-atom |  | model | -149.095 (mp-aaabfyna) | -142.679 (oqmd-5214) | [2] Arroyave 2002 | Table 3, p. 18, row 9; `ORC-7W5PN7OFFN` |  |
-| Zr3O | [Zr3O](https://data.orchid-project.org/compounds/Zr3O.html) | -151 kJ/mol-atom |  | model | -149.095 (mp-aaabfyna) | -142.679 (oqmd-5214) | [2] Arroyave 2002 | Table 3, p. 18, row 10; `ORC-M4AH3ZCSWD` |  |
-| Zr6O | [Zr6O](https://data.orchid-project.org/compounds/Zr6O.html) | -122 kJ/mol-atom |  | model |  | -82.626 (oqmd-2132007) | [2] Arroyave 2002 | Table 3, p. 18, row 7; `ORC-7VDSRZVXQA` |  |
-| Zr6O | [Zr6O](https://data.orchid-project.org/compounds/Zr6O.html) | -93 kJ/mol-atom |  | model |  | -82.626 (oqmd-2132007) | [2] Arroyave 2002 | Table 3, p. 18, row 8; `ORC-ETH3ALOXOH` |  |
-| ZrO0.5 | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -286 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 2, p. 17, row 5; `ORC-B66ZOF6RPG` |  |
-| ZrO0.5 | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -217 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 2, p. 17, row 6; `ORC-532CQNUDES` |  |
-| ZrO2 |  | -1101 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004; _cites Liang 2001_ | Table 2, p. 3, row 6; `ORC-VKOW7JMG67` |  |
-| ZrO2 |  | -1100.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] CHEN 2004; _cites Huber 1964_ | Table 2, p. 3, row 2; `ORC-HYAEJ3WDYQ` |  |
-| ZrO2 |  | -1100.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004 | Table 2, p. 3, row 7; `ORC-TVSCV5S6Q3` |  |
-| ZrO2 |  | -1100.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] CHEN 2004; _cites Kornilov 1967_ | Table 2, p. 3, row 3; `ORC-SNG6VNMBGO` |  |
-| ZrO2 |  | -1100.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004; _cites Ackermann 1975_ | Table 2, p. 3, row 4; `ORC-UIQ7XPTRO2` |  |
-| ZrO2 |  | -1097.46 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004; _cites Chase 1985_ | Table 2, p. 3, row 5; `ORC-KUB2D3A4PC` |  |
-| ZrO2 |  | -1094.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] CHEN 2004; _cites Humphrey 1954_ | Table 2, p. 3, row 1; `ORC-4I4UZK2EY5` |  |
-| ZrO2 | [ZrO2](https://data.orchid-project.org/compounds/ZrO2.html) | -573 kJ/mol-atom |  | model | -367.957 (mp-aaaaaefy) | -350.528 (oqmd-3278) | [2] Arroyave 2002 | Table 2, p. 17, row 1; `ORC-UT4GG4A3ZU` |  |
-| ZrO2 | [ZrO2](https://data.orchid-project.org/compounds/ZrO2.html) | -366 kJ/mol-atom | 298.15 | experimental | -367.957 (mp-aaaaaefy) | -350.528 (oqmd-3278) | [2] Arroyave 2002 | Table 2, p. 17, row 2; `ORC-T64EA4SVSN` |  |
-| ZrO3 | [ZrO3](https://data.orchid-project.org/compounds/ZrO3.html) | -644 kJ/mol-atom |  | model |  | -239.971 (oqmd-825016) | [2] Arroyave 2002 | Table 2, p. 17, row 3; `ORC-5NHXC6TIGO` |  |
-| ZrO3 | [ZrO3](https://data.orchid-project.org/compounds/ZrO3.html) | -411 kJ/mol-atom |  | model |  | -239.971 (oqmd-825016) | [2] Arroyave 2002 | Table 2, p. 17, row 4; `ORC-BQTDFV2XVC` |  |
-| monoclinic ZrO2 |  | -1100.97 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.fbb5b1` |  |
-| monoclinic ZrO2 |  | -1100.92 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wang 2004; _cites Huber 1964_ [doi](https://doi.org/10.1021/j100792a052) | Table 3, p. 6, row 3; `ORC-O2N4Y6PU3L` |  |
-| monoclinic ZrO2 |  | -1100.69 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.222153` |  |
-| monoclinic ZrO2 |  | -1100.57 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.b1fdcc` |  |
-| monoclinic ZrO2 |  | -1100.57 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.d74e97` |  |
-| monoclinic ZrO2 |  | -1100.56 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wang 2004; _cites Kornilov 1967_ | Table 3, p. 6, row 4; `ORC-BCTQCRDUEV` |  |
-| monoclinic ZrO2 |  | -1100.31 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.3afd39` |  |
+| Zr2O | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -286 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 3, p. 18, row 11; `ORC-5H3ZBHLINP.ea1468` |  |
+| Zr2O | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -198 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 3, p. 18, row 12; `ORC-KT33P27SP4.29716b` |  |
+| Zr3O | [Zr3O](https://data.orchid-project.org/compounds/Zr3O.html) | -214 kJ/mol-atom |  | model | -149.095 (mp-aaabfyna) | -142.679 (oqmd-5214) | [2] Arroyave 2002 | Table 3, p. 18, row 9; `ORC-7W5PN7OFFN.70a949` |  |
+| Zr3O | [Zr3O](https://data.orchid-project.org/compounds/Zr3O.html) | -151 kJ/mol-atom |  | model | -149.095 (mp-aaabfyna) | -142.679 (oqmd-5214) | [2] Arroyave 2002 | Table 3, p. 18, row 10; `ORC-M4AH3ZCSWD.5ccc2c` |  |
+| Zr6O | [Zr6O](https://data.orchid-project.org/compounds/Zr6O.html) | -122 kJ/mol-atom |  | model |  | -82.626 (oqmd-2132007) | [2] Arroyave 2002 | Table 3, p. 18, row 7; `ORC-7VDSRZVXQA.9fd510` |  |
+| Zr6O | [Zr6O](https://data.orchid-project.org/compounds/Zr6O.html) | -93 kJ/mol-atom |  | model |  | -82.626 (oqmd-2132007) | [2] Arroyave 2002 | Table 3, p. 18, row 8; `ORC-ETH3ALOXOH.4afaa2` |  |
+| ZrO0.5 | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -286 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 2, p. 17, row 5; `ORC-B66ZOF6RPG.d5302c` |  |
+| ZrO0.5 | [Zr2O](https://data.orchid-project.org/compounds/Zr2O.html) | -217 kJ/mol-atom |  | model | -192.087 (mp-aaabqwvt) | -186.602 (oqmd-2030404) | [2] Arroyave 2002 | Table 2, p. 17, row 6; `ORC-532CQNUDES.40fbc0` |  |
+| ZrO2 |  | -1101 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004; _cites Liang 2001_ | Table 2, p. 3, row 6; `ORC-VKOW7JMG67.61de57` |  |
+| ZrO2 |  | -1100.8 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] CHEN 2004; _cites Huber 1964_ | Table 2, p. 3, row 2; `ORC-HYAEJ3WDYQ.72aca8` |  |
+| ZrO2 |  | -1100.7 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004 | Table 2, p. 3, row 7; `ORC-TVSCV5S6Q3.e3baf0` |  |
+| ZrO2 |  | -1100.6 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] CHEN 2004; _cites Kornilov 1967_ | Table 2, p. 3, row 3; `ORC-SNG6VNMBGO.e2e6af` |  |
+| ZrO2 |  | -1100.6 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004; _cites Ackermann 1975_ | Table 2, p. 3, row 4; `ORC-UIQ7XPTRO2.bc95af` |  |
+| ZrO2 |  | -1097.46 kJ/mol (basis unstated) | 298.15 | model |  |  | [3] CHEN 2004; _cites Chase 1985_ | Table 2, p. 3, row 5; `ORC-KUB2D3A4PC.75d500` |  |
+| ZrO2 |  | -1094.1 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [3] CHEN 2004; _cites Humphrey 1954_ | Table 2, p. 3, row 1; `ORC-4I4UZK2EY5.da0bf4` |  |
+| ZrO2 | [ZrO2](https://data.orchid-project.org/compounds/ZrO2.html) | -573 kJ/mol-atom |  | model | -367.957 (mp-aaaaaefy) | -350.528 (oqmd-3278) | [2] Arroyave 2002 | Table 2, p. 17, row 1; `ORC-UT4GG4A3ZU.48906b` |  |
+| ZrO2 | [ZrO2](https://data.orchid-project.org/compounds/ZrO2.html) | -366 kJ/mol-atom | 298.15 | experimental | -367.957 (mp-aaaaaefy) | -350.528 (oqmd-3278) | [2] Arroyave 2002 | Table 2, p. 17, row 2; `ORC-T64EA4SVSN.3774de` |  |
+| ZrO3 | [ZrO3](https://data.orchid-project.org/compounds/ZrO3.html) | -644 kJ/mol-atom |  | model |  | -239.971 (oqmd-825016) | [2] Arroyave 2002 | Table 2, p. 17, row 3; `ORC-5NHXC6TIGO.1dfa3f` |  |
+| ZrO3 | [ZrO3](https://data.orchid-project.org/compounds/ZrO3.html) | -411 kJ/mol-atom |  | model |  | -239.971 (oqmd-825016) | [2] Arroyave 2002 | Table 2, p. 17, row 4; `ORC-BQTDFV2XVC.fdf838` |  |
+| monoclinic ZrO2 |  | -1100.97 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.1768d1` |  |
+| monoclinic ZrO2 |  | -1100.92 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wang 2004; _cites Huber 1964_ [doi](https://doi.org/10.1021/j100792a052) | Table 3, p. 6, row 3; `ORC-O2N4Y6PU3L.6be270` |  |
+| monoclinic ZrO2 |  | -1100.69 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.2848a6` |  |
+| monoclinic ZrO2 |  | -1100.57 kJ/mol (basis unstated) | 298.15 | unspecified |  |  | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.340e08` |  |
+| monoclinic ZrO2 |  | -1100.57 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.17517c` |  |
+| monoclinic ZrO2 |  | -1100.56 kJ/mol (basis unstated) | 298.15 | experimental |  |  | [1] Wang 2004; _cites Kornilov 1967_ | Table 3, p. 6, row 4; `ORC-BCTQCRDUEV.e49e27` |  |
+| monoclinic ZrO2 |  | -1100.31 kJ/mol (basis unstated) | 298.15 | model |  |  | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.e092be` |  |
 
 ## Other properties
 
@@ -228,32 +228,32 @@ Table: Heat capacity / entropy / enthalpy, O–Zr system
 
 | Property | Value | T (K) | Phases / composition | Class | Source | Location | Quote |
 |---|---:|---:|---|---|---|---|---|
-| Entropy; _printed: S(ZrO2)_ | 50.72 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Liang 2001_ | Table 1, p. 3, row 6; `ORC-5YCRQZON3U.2b6b29` |  |
-| Entropy; _printed: S(ZrO2)_ | 50.33 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Kelley 1944_ | Table 1, p. 3, row 1; `ORC-OOZB5LGXAO` |  |
-| Entropy; _printed: S(ZrO2)_ | 50.359 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Chase 1985_ | Table 1, p. 3, row 5; `ORC-QGUS63XPN5.ebfb5f` |  |
-| Entropy; _printed: S(ZrO2)_ | 49.79 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Tojo 1999_ | Table 1, p. 3, row 3; `ORC-QNNBZBMKXP.26b640` |  |
-| Entropy; _printed: S(ZrO2)_ | 50.71 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Ackermann 1975_ | Table 1, p. 3, row 4; `ORC-XJOFV243UT.8de5e2` |  |
-| Entropy; _printed: S(ZrO2)_ | 49.8 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004 | Table 1, p. 3, row 7; `ORC-Y7QFWUUIQA.2e72f4` |  |
-| Entropy | 50.71 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Kelly 1961_ | Table 3, p. 6, row 2; `ORC-3SNHZDZ55Y` |  |
-| Entropy | 49.79 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Tojo 1999_ [doi](https://doi.org/10.1006/jcht.1998.0481) | Table 3, p. 6, row 6; `ORC-BZJMSBBPAB.8a2017` |  |
-| Entropy | 49.8 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.ae9a56` |  |
-| Entropy | 50.73 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.90d5eb` |  |
-| Entropy | 50.36 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.36bb89` |  |
-| Entropy | 50.35 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.99958c` |  |
-| Entropy | 50.35 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | unspecified | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.96ca74` |  |
-| Heat capacity; _printed: Cp(ZrO2)_ | 56.5 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Nevitt 1990_ | Table 1, p. 3, row 2; `ORC-2SRBY3OAOB` |  |
-| Heat capacity; _printed: Cp(ZrO2)_ | 63.43 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Liang 2001_ | Table 1, p. 3, row 6; `ORC-5YCRQZON3U.b6979c` |  |
-| Heat capacity; _printed: Cp(ZrO2)_ | 56.191 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Chase 1985_ | Table 1, p. 3, row 5; `ORC-QGUS63XPN5.3d4d9c` |  |
-| Heat capacity; _printed: Cp(ZrO2)_ | 56.14 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Tojo 1999_ | Table 1, p. 3, row 3; `ORC-QNNBZBMKXP.f86597` |  |
-| Heat capacity; _printed: Cp(ZrO2)_ | 56.02 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Ackermann 1975_ | Table 1, p. 3, row 4; `ORC-XJOFV243UT.890ffc` |  |
-| Heat capacity; _printed: Cp(ZrO2)_ | 57.21 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004 | Table 1, p. 3, row 7; `ORC-Y7QFWUUIQA.aa2b26` |  |
-| Heat capacity | 56.14 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Tojo 1999_ [doi](https://doi.org/10.1006/jcht.1998.0481) | Table 3, p. 6, row 6; `ORC-BZJMSBBPAB.e77723` |  |
-| Heat capacity | 57.21 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.349c85` |  |
-| Heat capacity | 63.43 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.bfb2bf` |  |
-| Heat capacity | 56.5 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Nevitt 1990_ [doi](https://doi.org/10.1111/j.1151-2916.1990.tb07619.x) | Table 3, p. 6, row 5; `ORC-FZR7H2LS6G` |  |
-| Heat capacity | 55.9 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.b98040` |  |
-| Heat capacity | 56.12 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.ae8c81` |  |
-| Heat capacity | 56.04 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | unspecified | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.c02df2` |  |
+| Entropy; _printed: S(ZrO2)_ | 50.72 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Liang 2001_ | Table 1, p. 3, row 6; `ORC-5YCRQZON3U.7473c5` |  |
+| Entropy; _printed: S(ZrO2)_ | 50.33 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Kelley 1944_ | Table 1, p. 3, row 1; `ORC-OOZB5LGXAO.949adc` |  |
+| Entropy; _printed: S(ZrO2)_ | 50.359 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Chase 1985_ | Table 1, p. 3, row 5; `ORC-QGUS63XPN5.cc9b0c` |  |
+| Entropy; _printed: S(ZrO2)_ | 49.79 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Tojo 1999_ | Table 1, p. 3, row 3; `ORC-QNNBZBMKXP.2de870` |  |
+| Entropy; _printed: S(ZrO2)_ | 50.71 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Ackermann 1975_ | Table 1, p. 3, row 4; `ORC-XJOFV243UT.1d83dc` |  |
+| Entropy; _printed: S(ZrO2)_ | 49.8 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004 | Table 1, p. 3, row 7; `ORC-Y7QFWUUIQA.3f41e7` |  |
+| Entropy | 50.71 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Kelly 1961_ | Table 3, p. 6, row 2; `ORC-3SNHZDZ55Y.cfd7b1` |  |
+| Entropy | 49.79 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Tojo 1999_ [doi](https://doi.org/10.1006/jcht.1998.0481) | Table 3, p. 6, row 6; `ORC-BZJMSBBPAB.bcbd4f` |  |
+| Entropy | 49.8 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.c3015f` |  |
+| Entropy | 50.73 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.109143` |  |
+| Entropy | 50.36 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.c887ad` |  |
+| Entropy | 50.35 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.9318ce` |  |
+| Entropy | 50.35 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | unspecified | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.c8689d` |  |
+| Heat capacity; _printed: Cp(ZrO2)_ | 56.5 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Nevitt 1990_ | Table 1, p. 3, row 2; `ORC-2SRBY3OAOB.a083e4` |  |
+| Heat capacity; _printed: Cp(ZrO2)_ | 63.43 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Liang 2001_ | Table 1, p. 3, row 6; `ORC-5YCRQZON3U.26286d` |  |
+| Heat capacity; _printed: Cp(ZrO2)_ | 56.191 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Chase 1985_ | Table 1, p. 3, row 5; `ORC-QGUS63XPN5.fa350b` |  |
+| Heat capacity; _printed: Cp(ZrO2)_ | 56.14 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | experimental | [3] CHEN 2004; _cites Tojo 1999_ | Table 1, p. 3, row 3; `ORC-QNNBZBMKXP.bac24e` |  |
+| Heat capacity; _printed: Cp(ZrO2)_ | 56.02 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004; _cites Ackermann 1975_ | Table 1, p. 3, row 4; `ORC-XJOFV243UT.b9ce46` |  |
+| Heat capacity; _printed: Cp(ZrO2)_ | 57.21 J/mol (basis unstated)/K | 298.15 | ZrO2; _alloy: Zr 0.333333_ | model | [3] CHEN 2004 | Table 1, p. 3, row 7; `ORC-Y7QFWUUIQA.3054d7` |  |
+| Heat capacity | 56.14 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Tojo 1999_ [doi](https://doi.org/10.1006/jcht.1998.0481) | Table 3, p. 6, row 6; `ORC-BZJMSBBPAB.3a7cc7` |  |
+| Heat capacity | 57.21 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Chen 2004_ | Table 3, p. 6, row 10; `ORC-E5CPA7HYOF.aa67fc` |  |
+| Heat capacity | 63.43 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Liang 2001_ | Table 3, p. 6, row 8; `ORC-F6NCSYDKXL.6807c6` |  |
+| Heat capacity | 56.5 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | experimental | [1] Wang 2004; _cites Nevitt 1990_ [doi](https://doi.org/10.1111/j.1151-2916.1990.tb07619.x) | Table 3, p. 6, row 5; `ORC-FZR7H2LS6G.1686fe` |  |
+| Heat capacity | 55.9 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Arroyave 2002_ [doi](https://doi.org/10.1016/s0364-5916%2802%2900027-5) | Table 3, p. 6, row 9; `ORC-GJPSMMKMUH.24b4fc` |  |
+| Heat capacity | 56.12 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | model | [1] Wang 2004; _cites Du 1992_ [doi](https://doi.org/10.1111/j.1151-2916.1992.tb04384.x) | Table 3, p. 6, row 7; `ORC-WVWMHM2MNK.7dfa6f` |  |
+| Heat capacity | 56.04 J/mol (basis unstated)/K | 298.15 | monoclinic ZrO2; _alloy: Zr 0.333333_ | unspecified | [1] Wang 2004; _cites Dinsdale 2003_ | Table 3, p. 6, row 11; `ORC-XPXHLUS742.ed5b1a` |  |
 
 ### Activity / EMF / Gibbs energy (14)
 
@@ -263,18 +263,18 @@ Table: Activity / EMF / Gibbs energy, O–Zr system
 |---|---:|---:|---|---|---|---|---|
 | Activity; _printed: a(Zr)_ | 0.29 unspecified | 2100.15 |  | model | [2] Arroyave 2002 | p. 16; `ORC-J7JMIFQGDS.81a221` | “This activity was measured to be 0.68, having pure zirconium at 1827°C as the reference state. Our model predicts that under this conditions, the activity of Zirconium must be 0.29.” |
 | Activity; _printed: a(Zr)_ | 0.68 unspecified | 2100.15 |  | experimental | [2] Arroyave 2002 | p. 16; `ORC-J7JMIFQGDS.b09e21` | “This activity was measured to be 0.68, having pure zirconium at 1827°C as the reference state.” |
-| Activity Zr; _printed: a(Zr)_ | 0.52 1 | 1800 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 1; `ORC-HWNW22IGSK` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.532 1 | 1800 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 2; `ORC-RW2GX3LC53` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.538 1 | 1900 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 4; `ORC-2NT25W4LY7` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.57 1 | 1900 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 3; `ORC-UBXYTU5W5D` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.544 1 | 2000 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 6; `ORC-BIL75ZNXUQ` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.62 1 | 2000 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 5; `ORC-LMWJ55G7T2` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.547 1 | 2100 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 8; `ORC-JM4IMX2E46` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.67 1 | 2100 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 7; `ORC-RITIXFWOK3` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.72 1 | 2200 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 9; `ORC-4ZNQRDPH5A` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.572 1 | 2200 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 10; `ORC-YSSQBA4HLU` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.604 1 | 2300 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 12; `ORC-5P2GX5PFM2` |  |
-| Activity Zr; _printed: a(Zr)_ | 0.78 1 | 2300 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 11; `ORC-TLVM5YXFZN` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.52 1 | 1800 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 1; `ORC-HWNW22IGSK.de454a` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.532 1 | 1800 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 2; `ORC-RW2GX3LC53.618384` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.538 1 | 1900 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 4; `ORC-2NT25W4LY7.ecec8b` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.57 1 | 1900 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 3; `ORC-UBXYTU5W5D.d1b7e6` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.544 1 | 2000 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 6; `ORC-BIL75ZNXUQ.a2c235` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.62 1 | 2000 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 5; `ORC-LMWJ55G7T2.8e495a` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.547 1 | 2100 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 8; `ORC-JM4IMX2E46.c89445` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.67 1 | 2100 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 7; `ORC-RITIXFWOK3.f01e74` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.72 1 | 2200 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 9; `ORC-4ZNQRDPH5A.90f476` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.572 1 | 2200 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 10; `ORC-YSSQBA4HLU.8d8f27` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.604 1 | 2300 | Zr (S, saturated with O) + ZrO2-x(S) | model | [4] Chevalier 1998 | Table 15, p. 13, row 12; `ORC-5P2GX5PFM2.0be477` |  |
+| Activity Zr; _printed: a(Zr)_ | 0.78 1 | 2300 | Zr (S, saturated with O) + ZrO2-x(S) | experimental | [4] Chevalier 1998; _cites Ackermann 1979_ | Table 15, p. 13, row 11; `ORC-TLVM5YXFZN.e7e656` |  |
 
 ### Other property (5)
 
@@ -299,9 +299,9 @@ Reporting papers the values were read from (a value cited from another work name
 
 ## Please cite
 
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23735569
-- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10), Zenodo (2026). https://doi.org/10.5281/zenodo.23735891
-- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.23736065
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-literature
+- R. Arróyave, J. Saal, D. Shin, ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD) (version 2026.10.1), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-hulls
+- R. Arróyave, J. Saal, D. Shin, ORCHID data: umbrella record of the ORCHID datasets (version 2026.10.1; Version 1, machine-extracted), Zenodo (2026). https://doi.org/10.5281/zenodo.PENDING-orchid-data
 
 Also cite the original source of every value you use (paper_citation / paper_doi, and cited_dois for values the paper cites from earlier work); A. Jain et al., The Materials Project: A materials genome approach to accelerating materials innovation, APL Materials 1 (2013) 011002, https://doi.org/10.1063/1.4812323 (CC BY 4.0); J. E. Saal et al., JOM 65 (2013) 1501, https://doi.org/10.1007/s11837-013-0755-4 and S. Kirklin et al., npj Comput. Mater. 1 (2015) 15010, https://doi.org/10.1038/npjcompumats.2015.10 (CC BY 4.0); B. Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833, https://doi.org/10.1016/j.calphad.2025.102833 (CC BY 4.0), and the original assessment named in each file.
 
@@ -311,32 +311,32 @@ Version 1, machine-extracted: values were read by language-model readers constra
 @misc{orchid_literature_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Values: thermodynamic and phase-equilibrium values read from the literature}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735569},
-  url       = {https://doi.org/10.5281/zenodo.23735569},
+  doi       = {10.5281/zenodo.PENDING-literature},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-literature},
   note      = {Version 1, machine-extracted}
 }
 
 @misc{orchid_hulls_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID-Hulls: binary convex hulls (Materials Project, OQMD, assessed CALPHAD)}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23735891},
-  url       = {https://doi.org/10.5281/zenodo.23735891}
+  doi       = {10.5281/zenodo.PENDING-hulls},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-hulls}
 }
 
 @misc{orchid_data_2026,
   author    = {Arr{\'o}yave, Raymundo and Saal, James and Shin, Dongwon},
   title     = {{ORCHID data: umbrella record of the ORCHID datasets}},
-  version   = {2026.10},
+  version   = {2026.10.1},
   publisher = {Zenodo},
   year      = {2026},
-  doi       = {10.5281/zenodo.23736065},
-  url       = {https://doi.org/10.5281/zenodo.23736065},
+  doi       = {10.5281/zenodo.PENDING-orchid-data},
+  url       = {https://doi.org/10.5281/zenodo.PENDING-orchid-data},
   note      = {Version 1, machine-extracted}
 }
 ```
