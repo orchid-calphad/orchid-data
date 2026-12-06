@@ -8,7 +8,7 @@ Every file was checked with `espei.datasets.check_dataset` and `clean_dataset` (
 
 | folder | files | loaded by load_datasets | result |
 |---|---:|---:|---|
-| experimental | 1324 | 1324 | ok |
+| experimental | 1314 | 1314 | ok |
 | model | 511 | 511 | ok |
 | invariants | 1545 | 1545 | ok |
 | dft/literature | 783 | 783 | ok |
@@ -498,7 +498,7 @@ Liquid-stability systems: above_a_boiling_point 82, element_not_a_condensed_liqu
 | gas_without_printed_pressure: ZPF region with a gas phase and no printed pressure | 23 |
 | model_phase_rejected_by_label_check: the record's model phase was rejected by the printed-label check (tools/phase_label_check.py; audit round 2, A2 class 1) | 417 |
 | not_accepted: published with extraction_accepted = false | 47 |
-| not_espei_ready:literature_gate: a literature-level gate (tools/literature_gates.py) marks the published value not_espei_ready or not accepted (e.g. G6 reaction phase / liquid count, a temperature range stored as a point); every such value is excluded | 1246 |
+| not_espei_ready:literature_gate: a literature-level gate (tools/literature_gates.py) marks the published value not_espei_ready or not accepted (e.g. G6 reaction phase / liquid count, a temperature range stored as a point); every such value is excluded | 1325 |
 | phase_not_in_target_tdb: the value's phase has no model in the target TDB (the assessment folder) | 104 |
 | phase_rule:compound_property_not_fittable: physical phase rule: a property of a stoichiometric compound that ESPEI 0.9.1 cannot fit (only HM_FORM / SM_FORM of endmembers) | 701 |
 | phase_rule:liquid_impossible_at_T: physical phase rule: liquid printed at a temperature below the lowest possible liquid temperature of the system | 3 |
@@ -549,7 +549,7 @@ Datasets dropped (listed in `validation.json`, `dropped_datasets`):
 - `not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped`: 1
 - `not_accepted;temperature_differs_from_release`: 1
 - `not_accepted;value_differs_from_release`: 2
-- `not_espei_ready:literature_gate`: 194
+- `not_espei_ready:literature_gate`: 204
 - `not_espei_ready:literature_gate;phase_not_in_target_tdb`: 4
 - `not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped`: 1
 - `not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_not_mapped`: 1
@@ -582,7 +582,7 @@ Datasets dropped (listed in `validation.json`, `dropped_datasets`):
 - `value_differs_from_release`: 53
 - `zpf_region_inert`: 237
 
-Datasets kept with some values removed: **1407** (`orchid.values_dropped`, index `n_values_dropped`). Observation match: id 13145 (`id`: same ORCHID id as in the release; `row`: the only published value of the same table row, value check passed).
+Datasets kept with some values removed: **1405** (`orchid.values_dropped`, index `n_values_dropped`). Observation match: id 13145 (`id`: same ORCHID id as in the release; `row`: the only published value of the same table row, value check passed).
 
 ## DFT endmember datasets
 
@@ -650,7 +650,7 @@ Values per folder and output (sigma_effective in ESPEI units):
 | experimental | ACR_ZR | 21 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 21 | 1 (activity) | 2899.1879 | 2899.9849 | 2900.1625 | 2900.3215 | 2900.9534 |
 | experimental | CPM | 357 | 0 | 357 | 0 | 0 | 0 | 0 | 0 | 0 | 357 | J/mol-atom/K | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 |
 | experimental | GMR | 40 | 8 | 32 | 0 | 0 | 0 | 14 | 9 | 8 | 8 | J/mol-atom | 1000.0 | 1200.0 | 1200.0 | 1400.0 | 2000.0 |
-| experimental | HMR | 515 | 278 | 237 | 0 | 0 | 0 | 93 | 403 | 219 | 374 | J/mol-atom | 500.0 | 500.0 | 1000.0 | 1000.0 | 10000.0 |
+| experimental | HMR | 436 | 199 | 237 | 0 | 0 | 0 | 93 | 324 | 149 | 314 | J/mol-atom | 500.0 | 500.0 | 1000.0 | 3200.0 | 10000.0 |
 | experimental | HM_FORM | 432 | 238 | 194 | 0 | 0 | 0 | 322 | 13 | 180 | 374 | J/mol-atom | 1000.0 | 3200.0 | 3500.0 | 4200.0 | 13200.0 |
 | experimental | SM | 11 | 0 | 11 | 0 | 0 | 0 | 9 | 0 | 0 | 11 | J/mol-atom/K | 0.7 | 0.7 | 0.7 | 0.7 | 1.0 |
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |

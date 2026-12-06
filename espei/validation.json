@@ -26,8 +26,8 @@
    "loaded": 1251
   },
   "experimental": {
-   "files": 1324,
-   "loaded": 1324
+   "files": 1314,
+   "loaded": 1314
   },
   "invariants": {
    "files": 1545,
@@ -17548,6 +17548,76 @@
     "not_accepted"
    ],
    "values": 9
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 9
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "reason": [
+    "not_espei_ready:literature_gate"
+   ],
+   "values": 1
   }
  ],
  "dropped_values": [
@@ -65176,6 +65246,480 @@
    "index": 5,
    "reason": "not_accepted",
    "orchid_id": "ORC-77YIGMQWPM"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 3,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-UCAWQ7TJ6P.414e38"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 5,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-5RTTGBYBLH.96385b"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 7,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-QMOW2L7IX7.b85803"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 9,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-GGF3AVZN5J.b2016c"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 11,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-VEF6TLJI5M.1c3b5c"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 13,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-W5YFYFLRKV.f13a3c"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 15,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-ECIHSYUDRC.11d1bb"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 17,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-ND427AX3LA.56d405"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 19,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-DCQYNUYZK5.5adfea"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 21,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-BBVSGB56XG.6425a1"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 23,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-CK4YSGL7IJ.ffa195"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 25,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-EZXO34WQZ3.09362c"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 27,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-L33SX3YAL7.fa70d0"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 29,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-XQBHD62QNB.417385"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 31,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-QOCRQBJDUB.6f0e5d"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 33,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-S2UL3AKO7G.92cdb8"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 35,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-V3ZLX7NUVW.254cf3"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 37,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-4ZUNGQUW25.0a396d"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 39,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-JK5N7SNTIR.d22270"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 41,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-366KWTOBRX.2a89bd"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 43,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-QVRKZ3JDES.eaf36f"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 45,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-QXNLTOYRPC.e8c437"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 47,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-QC5K7ODIQI.ac5d9f"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 69,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-YGRYUHWU3K.e9817e"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 70,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-DSM7RNGM22.475fb0"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 71,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-JNPKE2TTDJ.916e15"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-00.json",
+   "index": 72,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-AGU7ATIYGJ.422ec6"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 1,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-PCZK7MQCTV.ef2077"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 2,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-AD34SRG5AB.6cc00c"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 3,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-U46GIDWBAC.0c71f8"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 4,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-5BEUS7NSSP.8fc66f"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 5,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-3UMK4HZRHK.70a918"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 6,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-F4A2JMFGJH.3d1e58"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 7,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-YFEPYD4OTH.55b233"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 8,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-RLTCUJXUAN.043b77"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 9,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-WNJNP47VAM.f009f7"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 10,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-KLVT4YVNCO.e62e67"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 11,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-YF5XFHR4R5.e283c7"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 12,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-U4AXTSYQAU.527720"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 13,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-AUKWBMGA5C.f9e3c0"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 14,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-FIQ7BNHLFU.ec97f4"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 15,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-A23FUSO6HP.85173e"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 16,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-ZGOVESY4GA.2a2c8a"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-01.json",
+   "index": 17,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-324KCUAJTB.0951b0"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 9,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-5QHCOCHWGW.b7b3bd"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 11,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-CC4ZATIHZY.672cd2"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 13,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-AXC7ARC6Y6.d4e3d1"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 15,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-IT7YSQMHF6.db716d"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 17,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-2C53JADKMD.a61c39"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 19,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-SFD2KHCML5.9d0105"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 21,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-A7W3KER6E5.1f57dd"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 23,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-OWJSHDZEA6.2ee18d"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 25,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-P5GGFOWMDH.1f2213"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 27,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-LTGY7ET35B.70862c"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 29,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-63WJIQMRVL.c4bbd1"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 31,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-622PGZM3T2.fef96a"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 33,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-XNM6TYMKTE.e1aa4b"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 35,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-GV7ELY7DVL.858eec"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 37,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-VDMHT7PQXF.696606"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 39,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-2BQHK4P4FL.8f72b0"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 41,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-WQG5YU7G5A.5b9e83"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 43,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-LS2LFPX7UP.701c62"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 45,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-W5KI5UYQ5T.2d0e28"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 47,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-PRVEMNGLQK.9f59f5"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-02.json",
+   "index": 49,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-5ZU4LEKRXD.1dc1ab"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "index": 40,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-3IRQ6IJTIA.6becea"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "index": 43,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-AEQLRV4BGJ.8f8128"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "index": 45,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-LNA2VB3CTL.6ec5e3"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "index": 47,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-7CK67MT5ZO.32b5fd"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-03.json",
+   "index": 48,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-5MMGHF6J5J.6f26fc"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 0,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-W7NAOHTXW5.b654b8"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 1,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-7DDF6Q6O6J.230331"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 2,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-72TKN3UOG6.bad4b9"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 3,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-JSGTH7ITUZ.97164f"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 4,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-B4MUY4LNTZ.8586ee"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 5,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-B3Q76Q3ZNH.c970b9"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 6,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-JWQOTXG67W.7c9fde"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 7,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-FLDGSBRCAK.0b22fe"
+  },
+  {
+   "source": "general/espei/LiSb-17Li/hmr-10.json",
+   "index": 8,
+   "reason": "not_espei_ready:literature_gate",
+   "orchid_id": "ORC-LXN3IADT6Q.77744b"
   }
  ],
  "drop_reasons": {
@@ -167479,12 +168023,12 @@
   }
  },
  "summary": {
-  "datasets": 6665,
-  "values": 12757,
+  "datasets": 6655,
+  "values": 12678,
   "by_folder": {
    "experimental": {
-    "datasets": 1324,
-    "values": 2634,
+    "datasets": 1314,
+    "values": 2555,
     "systems": 187
    },
    "model": {
@@ -167531,7 +168075,7 @@
    "experimental/ACR_ZR": 21,
    "experimental/CPM": 233,
    "experimental/GMR": 26,
-   "experimental/HMR": 207,
+   "experimental/HMR": 197,
    "experimental/HM_FORM": 421,
    "experimental/SM": 11,
    "experimental/SMR": 5,
@@ -167588,7 +168132,7 @@
    "not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped": 1,
    "not_accepted;temperature_differs_from_release": 1,
    "not_accepted;value_differs_from_release": 2,
-   "not_espei_ready:literature_gate": 194,
+   "not_espei_ready:literature_gate": 204,
    "not_espei_ready:literature_gate;phase_not_in_target_tdb": 4,
    "not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped": 1,
    "not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_not_mapped": 1,
@@ -167641,7 +168185,7 @@
    "gas_without_printed_pressure": 23,
    "model_phase_rejected_by_label_check": 417,
    "not_accepted": 47,
-   "not_espei_ready:literature_gate": 1246,
+   "not_espei_ready:literature_gate": 1325,
    "phase_not_in_target_tdb": 104,
    "phase_rule:compound_property_not_fittable": 701,
    "phase_rule:liquid_impossible_at_T": 3,
@@ -167661,7 +168205,7 @@
    "zpf_region_inert": 1339
   },
   "reader_agreement": {
-   "experimental/multi_reader": 2578,
+   "experimental/multi_reader": 2499,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
    "invariants/multi_reader": 5507,

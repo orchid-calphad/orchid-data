@@ -25,12 +25,12 @@
   }
  },
  "totals": {
-  "datasets": 6665,
-  "values": 12757,
+  "datasets": 6655,
+  "values": 12678,
   "by_folder": {
    "experimental": {
-    "datasets": 1324,
-    "values": 2634,
+    "datasets": 1314,
+    "values": 2555,
     "systems": 187
    },
    "model": {
@@ -77,7 +77,7 @@
    "experimental/ACR_ZR": 21,
    "experimental/CPM": 233,
    "experimental/GMR": 26,
-   "experimental/HMR": 207,
+   "experimental/HMR": 197,
    "experimental/HM_FORM": 421,
    "experimental/SM": 11,
    "experimental/SMR": 5,
@@ -134,7 +134,7 @@
    "not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped": 1,
    "not_accepted;temperature_differs_from_release": 1,
    "not_accepted;value_differs_from_release": 2,
-   "not_espei_ready:literature_gate": 194,
+   "not_espei_ready:literature_gate": 204,
    "not_espei_ready:literature_gate;phase_not_in_target_tdb": 4,
    "not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped": 1,
    "not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_not_mapped": 1,
@@ -187,7 +187,7 @@
    "gas_without_printed_pressure": 23,
    "model_phase_rejected_by_label_check": 417,
    "not_accepted": 47,
-   "not_espei_ready:literature_gate": 1246,
+   "not_espei_ready:literature_gate": 1325,
    "phase_not_in_target_tdb": 104,
    "phase_rule:compound_property_not_fittable": 701,
    "phase_rule:liquid_impossible_at_T": 3,
@@ -207,7 +207,7 @@
    "zpf_region_inert": 1339
   },
   "reader_agreement": {
-   "experimental/multi_reader": 2578,
+   "experimental/multi_reader": 2499,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
    "invariants/multi_reader": 5507,
@@ -325982,8 +325982,8 @@
    "phases": [
     "LIQUID"
    ],
-   "n_values": 24,
-   "n_values_dropped": 49,
+   "n_values": 1,
+   "n_values_dropped": 0,
    "T_min_K": 979.0,
    "T_max_K": 979.0,
    "evidence_class": "experimental",
@@ -325996,33 +325996,10 @@
     "doi:10.1016/j.jallcom.2016.12.399"
    ],
    "observation_ids": [
-    "ORC-5NZ545FAPJ.027e9e",
-    "ORC-UCAWQ7TJ6P.414e38",
-    "ORC-5RTTGBYBLH.96385b",
-    "ORC-QMOW2L7IX7.b85803",
-    "ORC-GGF3AVZN5J.b2016c",
-    "ORC-VEF6TLJI5M.1c3b5c",
-    "ORC-W5YFYFLRKV.f13a3c",
-    "ORC-ECIHSYUDRC.11d1bb",
-    "ORC-ND427AX3LA.56d405",
-    "ORC-DCQYNUYZK5.5adfea",
-    "ORC-BBVSGB56XG.6425a1",
-    "ORC-CK4YSGL7IJ.ffa195",
-    "ORC-EZXO34WQZ3.09362c",
-    "ORC-L33SX3YAL7.fa70d0",
-    "ORC-XQBHD62QNB.417385",
-    "ORC-QOCRQBJDUB.6f0e5d",
-    "ORC-S2UL3AKO7G.92cdb8",
-    "ORC-V3ZLX7NUVW.254cf3",
-    "ORC-4ZUNGQUW25.0a396d",
-    "ORC-JK5N7SNTIR.d22270",
-    "ORC-366KWTOBRX.2a89bd",
-    "ORC-QVRKZ3JDES.eaf36f",
-    "ORC-QXNLTOYRPC.e8c437",
-    "ORC-QC5K7ODIQI.ac5d9f"
+    "ORC-5NZ545FAPJ.027e9e"
    ],
    "reader_agreement": {
-    "multi_reader": 24
+    "multi_reader": 1
    },
    "reader_agreement_source": "release",
    "caveats": [
@@ -326031,21 +326008,21 @@
    "tags": [
     "experimental",
     "thermochemical_table",
-    "orchid_caveat",
-    "orchid"
+    "orchid",
+    "orchid_caveat"
    ],
    "weight": 1.0,
    "sigma_unit": "J/mol-atom",
    "sigma_min": 11.0,
-   "sigma_median": 182.0,
-   "sigma_max": 396.0,
+   "sigma_median": 11.0,
+   "sigma_max": 11.0,
    "sigma_effective_median": 500.0,
    "sigma_basis_counts": {
-    "sigma_raised_vs_before": 20,
+    "sigma_raised_vs_before": 0,
     "sigma_lowered_vs_before": 0,
-    "sigma_effective_above_printed": 24,
-    "printed": 24,
-    "method_prior": 24
+    "sigma_effective_above_printed": 1,
+    "printed": 1,
+    "method_prior": 1
    },
    "dft_calibration_stratum": null,
    "tdb": null,
@@ -326067,8 +326044,8 @@
    "phases": [
     "LIQUID"
    ],
-   "n_values": 25,
-   "n_values_dropped": 25,
+   "n_values": 4,
+   "n_values_dropped": 46,
    "T_min_K": 1080.0,
    "T_max_K": 1080.0,
    "evidence_class": "experimental",
@@ -326084,31 +326061,10 @@
     "ORC-UZ6GVQRNMG.af5aa0",
     "ORC-N4R4VXHYYS.63bbe6",
     "ORC-5P37AKXDJA.d0b2b7",
-    "ORC-TR7IHMB45Q.ada3c0",
-    "ORC-5QHCOCHWGW.b7b3bd",
-    "ORC-CC4ZATIHZY.672cd2",
-    "ORC-AXC7ARC6Y6.d4e3d1",
-    "ORC-IT7YSQMHF6.db716d",
-    "ORC-2C53JADKMD.a61c39",
-    "ORC-SFD2KHCML5.9d0105",
-    "ORC-A7W3KER6E5.1f57dd",
-    "ORC-OWJSHDZEA6.2ee18d",
-    "ORC-P5GGFOWMDH.1f2213",
-    "ORC-LTGY7ET35B.70862c",
-    "ORC-63WJIQMRVL.c4bbd1",
-    "ORC-622PGZM3T2.fef96a",
-    "ORC-XNM6TYMKTE.e1aa4b",
-    "ORC-GV7ELY7DVL.858eec",
-    "ORC-VDMHT7PQXF.696606",
-    "ORC-2BQHK4P4FL.8f72b0",
-    "ORC-WQG5YU7G5A.5b9e83",
-    "ORC-LS2LFPX7UP.701c62",
-    "ORC-W5KI5UYQ5T.2d0e28",
-    "ORC-PRVEMNGLQK.9f59f5",
-    "ORC-5ZU4LEKRXD.1dc1ab"
+    "ORC-TR7IHMB45Q.ada3c0"
    ],
    "reader_agreement": {
-    "multi_reader": 25
+    "multi_reader": 4
    },
    "reader_agreement_source": "release",
    "caveats": [
@@ -326123,15 +326079,15 @@
    "weight": 1.0,
    "sigma_unit": "J/mol-atom",
    "sigma_min": 11.0,
-   "sigma_median": 217.0,
-   "sigma_max": 474.0,
+   "sigma_median": 28.0,
+   "sigma_max": 46.0,
    "sigma_effective_median": 500.0,
    "sigma_basis_counts": {
-    "sigma_raised_vs_before": 21,
+    "sigma_raised_vs_before": 0,
     "sigma_lowered_vs_before": 0,
-    "sigma_effective_above_printed": 25,
-    "printed": 25,
-    "method_prior": 25
+    "sigma_effective_above_printed": 4,
+    "printed": 4,
+    "method_prior": 4
    },
    "dft_calibration_stratum": null,
    "tdb": null,
@@ -326324,67 +326280,6 @@
    "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-03.json"
   },
   {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-03-u-ORC-3IRQ6IJTIA_6becea.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 929.0,
-   "T_max_K": 929.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-3IRQ6IJTIA.6becea"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.317864,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 1573.0,
-   "sigma_median": 1573.0,
-   "sigma_max": 1573.0,
-   "sigma_effective_median": 1573.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-03.json"
-  },
-  {
    "path": "experimental/LI-SB/LiSb-17Li.hmr-03-u-ORC-5BPQVDHI4K_19a0a2.json",
    "folder": "experimental",
    "system": "LI-SB",
@@ -326436,189 +326331,6 @@
     "sigma_raised_vs_before": 1,
     "sigma_lowered_vs_before": 0,
     "sigma_effective_above_printed": 1,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-03.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-03-u-ORC-5MMGHF6J5J_6f26fc.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 929.0,
-   "T_max_K": 929.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-5MMGHF6J5J.6f26fc"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.263435,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 1898.0,
-   "sigma_median": 1898.0,
-   "sigma_max": 1898.0,
-   "sigma_effective_median": 1898.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-03.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-03-u-ORC-7CK67MT5ZO_32b5fd.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 929.0,
-   "T_max_K": 929.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-7CK67MT5ZO.32b5fd"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.288184,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 1735.0,
-   "sigma_median": 1735.0,
-   "sigma_max": 1735.0,
-   "sigma_effective_median": 1735.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-03.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-03-u-ORC-AEQLRV4BGJ_8f8128.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 929.0,
-   "T_max_K": 929.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-AEQLRV4BGJ.8f8128"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.304136,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 1644.0,
-   "sigma_median": 1644.0,
-   "sigma_max": 1644.0,
-   "sigma_effective_median": 1644.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
     "printed": 1,
     "method_prior": 1
    },
@@ -326983,67 +326695,6 @@
    "sigma_median": 1306.0,
    "sigma_max": 1306.0,
    "sigma_effective_median": 1306.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-03.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-03-u-ORC-LNA2VB3CTL_6ec5e3.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 929.0,
-   "T_max_K": 929.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-LNA2VB3CTL.6ec5e3"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.292569,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 1709.0,
-   "sigma_median": 1709.0,
-   "sigma_max": 1709.0,
-   "sigma_effective_median": 1709.0,
    "sigma_basis_counts": {
     "sigma_raised_vs_before": 0,
     "sigma_lowered_vs_before": 0,
@@ -488876,8 +488527,8 @@
     "LI3SB_D018",
     "LIQUID"
    ],
-   "n_values": 18,
-   "n_values_dropped": 1,
+   "n_values": 1,
+   "n_values_dropped": 18,
    "T_min_K": 979.0,
    "T_max_K": 979.0,
    "evidence_class": "experimental",
@@ -488890,27 +488541,10 @@
     "doi:10.1016/j.jallcom.2016.12.399"
    ],
    "observation_ids": [
-    "ORC-PCZK7MQCTV.ef2077",
-    "ORC-AD34SRG5AB.6cc00c",
-    "ORC-U46GIDWBAC.0c71f8",
-    "ORC-5BEUS7NSSP.8fc66f",
-    "ORC-3UMK4HZRHK.70a918",
-    "ORC-F4A2JMFGJH.3d1e58",
-    "ORC-YFEPYD4OTH.55b233",
-    "ORC-RLTCUJXUAN.043b77",
-    "ORC-WNJNP47VAM.f009f7",
-    "ORC-KLVT4YVNCO.e62e67",
-    "ORC-YF5XFHR4R5.e283c7",
-    "ORC-U4AXTSYQAU.527720",
-    "ORC-AUKWBMGA5C.f9e3c0",
-    "ORC-FIQ7BNHLFU.ec97f4",
-    "ORC-A23FUSO6HP.85173e",
-    "ORC-ZGOVESY4GA.2a2c8a",
-    "ORC-324KCUAJTB.0951b0",
     "ORC-SCT4AX4CNS.4c1cfb"
    ],
    "reader_agreement": {
-    "multi_reader": 18
+    "multi_reader": 1
    },
    "reader_agreement_source": "release",
    "caveats": [
@@ -488924,16 +488558,16 @@
    ],
    "weight": 1.0,
    "sigma_unit": "J/mol-atom",
-   "sigma_min": 6.0,
-   "sigma_median": 71.5,
+   "sigma_min": 136.0,
+   "sigma_median": 136.0,
    "sigma_max": 136.0,
    "sigma_effective_median": 500.0,
    "sigma_basis_counts": {
-    "sigma_raised_vs_before": 12,
+    "sigma_raised_vs_before": 1,
     "sigma_lowered_vs_before": 0,
-    "sigma_effective_above_printed": 18,
-    "printed": 18,
-    "method_prior": 18
+    "sigma_effective_above_printed": 1,
+    "printed": 1,
+    "method_prior": 1
    },
    "dft_calibration_stratum": null,
    "tdb": null,
@@ -489009,77 +488643,6 @@
    "model_link_basis": null,
    "espei_median_abs_driving_force_J": null,
    "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-01.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-10-LI3SB_D018_LIQUID.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LI3SB_D018",
-    "LIQUID"
-   ],
-   "n_values": 9,
-   "n_values_dropped": 3,
-   "T_min_K": 1181.0,
-   "T_max_K": 1181.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-W7NAOHTXW5.b654b8",
-    "ORC-7DDF6Q6O6J.230331",
-    "ORC-72TKN3UOG6.bad4b9",
-    "ORC-JSGTH7ITUZ.97164f",
-    "ORC-B4MUY4LNTZ.8586ee",
-    "ORC-B3Q76Q3ZNH.c970b9",
-    "ORC-JWQOTXG67W.7c9fde",
-    "ORC-FLDGSBRCAK.0b22fe",
-    "ORC-LXN3IADT6Q.77744b"
-   ],
-   "reader_agreement": {
-    "multi_reader": 9
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid_caveat",
-    "orchid"
-   ],
-   "weight": 1.0,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 48.0,
-   "sigma_median": 151.0,
-   "sigma_max": 271.0,
-   "sigma_effective_median": 500.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 8,
-    "sigma_lowered_vs_before": 0,
-    "sigma_effective_above_printed": 9,
-    "printed": 9,
-    "method_prior": 9
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-10.json"
   },
   {
    "path": "experimental/LI-SB/LiSb-17Li.hmr-10-LIQUID.json",
@@ -489622,254 +489185,6 @@
    "sigma_median": 695.0,
    "sigma_max": 695.0,
    "sigma_effective_median": 695.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-00.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-00-LI3SB_D018_LIQUID-u-ORC-YGRYUHWU3K_e9817e.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LI3SB_D018",
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 979.0,
-   "T_max_K": 979.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-YGRYUHWU3K.e9817e"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.692521,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 722.0,
-   "sigma_median": 722.0,
-   "sigma_max": 722.0,
-   "sigma_effective_median": 722.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-00.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-00-LI3SB_D018_LIQUID-u-ORC-DSM7RNGM22_475fb0.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LI3SB_D018",
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 979.0,
-   "T_max_K": 979.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-DSM7RNGM22.475fb0"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.659631,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 758.0,
-   "sigma_median": 758.0,
-   "sigma_max": 758.0,
-   "sigma_effective_median": 758.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-00.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-00-LI3SB_D018_LIQUID-u-ORC-JNPKE2TTDJ_916e15.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LI3SB_D018",
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 979.0,
-   "T_max_K": 979.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-JNPKE2TTDJ.916e15"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.630517,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 793.0,
-   "sigma_median": 793.0,
-   "sigma_max": 793.0,
-   "sigma_effective_median": 793.0,
-   "sigma_basis_counts": {
-    "sigma_raised_vs_before": 0,
-    "sigma_lowered_vs_before": 0,
-    "printed": 1,
-    "method_prior": 1
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/general/espei/LiSb-17Li/hmr-00.json"
-  },
-  {
-   "path": "experimental/LI-SB/LiSb-17Li.hmr-00-LI3SB_D018_LIQUID-u-ORC-AGU7ATIYGJ_422ec6.json",
-   "folder": "experimental",
-   "system": "LI-SB",
-   "components": [
-    "LI",
-    "SB",
-    "VA"
-   ],
-   "output": "HMR",
-   "phases": [
-    "LI3SB_D018",
-    "LIQUID"
-   ],
-   "n_values": 1,
-   "n_values_dropped": 0,
-   "T_min_K": 979.0,
-   "T_max_K": 979.0,
-   "evidence_class": "experimental",
-   "reference": "Li 2017, doi:10.1016/j.jallcom.2016.12.399",
-   "bibtex": "li2017_ce3e9b",
-   "dois": [
-    "10.1016/j.jallcom.2016.12.399"
-   ],
-   "papers": [
-    "doi:10.1016/j.jallcom.2016.12.399"
-   ],
-   "observation_ids": [
-    "ORC-AGU7ATIYGJ.422ec6"
-   ],
-   "reader_agreement": {
-    "multi_reader": 1
-   },
-   "reader_agreement_source": "release",
-   "caveats": [
-    "energy_basis_unstated"
-   ],
-   "tags": [
-    "experimental",
-    "thermochemical_table",
-    "orchid",
-    "orchid_caveat"
-   ],
-   "weight": 0.597372,
-   "sigma_unit": "J/mol-atom",
-   "sigma_min": 837.0,
-   "sigma_median": 837.0,
-   "sigma_max": 837.0,
-   "sigma_effective_median": 837.0,
    "sigma_basis_counts": {
     "sigma_raised_vs_before": 0,
     "sigma_lowered_vs_before": 0,

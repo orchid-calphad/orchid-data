@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 24,
- "total_bytes": 13639505,
+ "total_bytes": 13688247,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 49939,
-   "sha256": "0138c623ce56bb563892f4d68fe81ff16cf4ff8301e9785679929a27ebbe9d88"
+   "bytes": 50641,
+   "sha256": "80825f468a25e199e62ce3c8c3beb3bab6d6fc578665edca95b3e4168e607679"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13321237,
-   "sha256": "09d98bd2daf80e0c50dd7caa222bdd115f83dfb2827a505ebc290bea21d3c479"
+   "bytes": 13369275,
+   "sha256": "7910553cb63ee556fd3c9d7609cd11fc1291171205b23ba9771f9eae88105169"
   },
   {
    "path": "CITATION.cff",
@@ -51,8 +51,8 @@
   },
   {
    "path": "DATASET_CARD.md",
-   "bytes": 61993,
-   "sha256": "a55c3bb4493d4db35543476f716d8ab116d87af5adff642976ae35eb6ccbe6b1"
+   "bytes": 61994,
+   "sha256": "5a0ac9cc384232a511020a43c7292364cf8f1cfacfee3405d90bb9ea27c13547"
   },
   {
    "path": "LICENSE",
@@ -71,13 +71,13 @@
   },
   {
    "path": "README.md",
-   "bytes": 9414,
-   "sha256": "846aff38bf217c4bbc1e024d06105e5d9f30a5ea7ea201ee127789393366a158"
+   "bytes": 9415,
+   "sha256": "44fbcfb010ae7c814dceab04de5025151fe4f1f83bd7401c54df95b5495659de"
   },
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "fa6fa38684b7ad72e77fa740370043a0e3a91456ee3390b74c66e42d0bb10ee5"
+   "sha256": "65e43c52b1a2008668644e471f71c6a6bca0657309ae6104a7f439b0c678fcf8"
   },
   {
    "path": "zenodo/README.md",
@@ -107,7 +107,7 @@
   {
    "path": "zenodo/espei.metadata.json",
    "bytes": 14484,
-   "sha256": "b458fb0a7f98b1859eeb484215dc1a4b2b99fa7457fa0e1cf3505651b91bc036"
+   "sha256": "198a81673e85d9a9ce3376d107330ec6ce0a15a8c2e1f3b586313bcc87159f79"
   },
   {
    "path": "zenodo/hulls.metadata.json",
@@ -122,12 +122,12 @@
   {
    "path": "zenodo/metadata_numbers.json",
    "bytes": 9242,
-   "sha256": "4068b19bac670ebabf54f9ef59312066c17eaf4af49e5d0fc5dfa8a5729556de"
+   "sha256": "87602765d4f68babfdf94eeff4b760bb9fe2f393cb8a963a3d7825e08e647d0e"
   },
   {
    "path": "zenodo/orchid-data.metadata.json",
    "bytes": 15201,
-   "sha256": "ca7f4db6f6231522ae27c06d8a67ca6a2c823e3c442b77c5fa468ee25e0246bf"
+   "sha256": "a52c17e2b5e20eed13a911ed087c9d51dd0995466bad77ce3b068cf2e34ac813"
   },
   {
    "path": "zenodo/orchid-examples.metadata.json",
