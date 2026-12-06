@@ -1,0 +1,125 @@
+[
+  {
+    "old_id": "ORC-KDCHHQBMP7",
+    "new_id": "ORC-KDCHHQBMP7.bcbe1a",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "temperature_K",
+      "temperature_K_stored",
+      "value",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-FMRGLU6AW3",
+    "new_id": "ORC-FMRGLU6AW3.f9a618",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "temperature_K",
+      "temperature_K_stored",
+      "value",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-R2PS7HBBIH",
+    "new_id": "ORC-R2PS7HBBIH.36c7ca",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "temperature_K",
+      "temperature_K_stored",
+      "value",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-HJZJCD36WU",
+    "new_id": "ORC-HJZJCD36WU.e4703c",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "source_evidence_review",
+      "temperature_K",
+      "temperature_K_stored",
+      "temperature_printed",
+      "temperature_range_K",
+      "temperature_range_K_stored",
+      "value",
+      "value_range",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-HSEDXLU4TU",
+    "new_id": "ORC-HSEDXLU4TU.63ffa3",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "locator",
+      "source_evidence_review"
+    ]
+  },
+  {
+    "old_id": "ORC-V2WS5C7UE2",
+    "new_id": "ORC-V2WS5C7UE2.113125",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "source_evidence_review",
+      "temperature_K",
+      "temperature_K_stored",
+      "temperature_bound",
+      "temperature_printed",
+      "value",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-T7WV3XMQRJ",
+    "new_id": "ORC-T7WV3XMQRJ.ce1e6b",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "source_evidence_review",
+      "temperature_K",
+      "temperature_K_stored",
+      "temperature_bound",
+      "temperature_printed",
+      "value",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-VUMRAXBWCT",
+    "new_id": "ORC-VUMRAXBWCT.7c3996",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "source_evidence_review",
+      "temperature_K",
+      "temperature_K_stored",
+      "temperature_bound",
+      "temperature_printed",
+      "value",
+      "value_stored"
+    ]
+  },
+  {
+    "old_id": "ORC-AEJO34DPYL",
+    "new_id": "ORC-AEJO34DPYL.d0b4e0",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "corrections",
+      "source_evidence_review",
+      "temperature_K",
+      "temperature_K_stored",
+      "temperature_range_K",
+      "value",
+      "value_range",
+      "value_stored"
+    ]
+  }
+]
