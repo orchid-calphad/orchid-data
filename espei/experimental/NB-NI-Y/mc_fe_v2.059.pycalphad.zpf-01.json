@@ -95,9 +95,10 @@
  "tags": [
   "experimental",
   "phase_compositions_table",
-  "orchid"
+  "orchid",
+  "orchid_caveat"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-JEYB5OFW7B ORC-GUKEHSNUNA ORC-ZJYUNB7MOG",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-JEYB5OFW7B ORC-GUKEHSNUNA ORC-ZJYUNB7MOG Unvalidated ternary data.",
  "bibtex": "mattern2008_bda54d",
  "orchid": {
   "status": "Version 1, machine-extracted",

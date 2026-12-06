@@ -70,9 +70,10 @@
   "experimental",
   "invariant_table",
   "ternary",
-  "orchid"
+  "orchid",
+  "orchid_caveat"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-O76TQCYUPS",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-O76TQCYUPS Unvalidated ternary data.",
  "bibtex": "tang2012_afcdfc",
  "orchid": {
   "status": "Version 1, machine-extracted",
