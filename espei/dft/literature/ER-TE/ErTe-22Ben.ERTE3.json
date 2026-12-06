@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ErTe-22Ben.tdb (sha256 f2f2246d321ba2f9d67d4cff558e27fb59a6d0643cf094a02b3ba8914d27d9d5), phase ERTE3. Ids, in value order: ORC-GG7U4IMJX6 ORC-NNXY3KAC4Z ORC-TWYNLDJHKK. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ErTe-22Ben.tdb (sha256 f2f2246d321ba2f9d67d4cff558e27fb59a6d0643cf094a02b3ba8914d27d9d5), phase ERTE3. Ids, in value order: ORC-GG7U4IMJX6.d364f0 ORC-NNXY3KAC4Z.641c7a ORC-TWYNLDJHKK.127d2c. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:er-te:erte3",
   "mapping": [
    {
-    "id": "ORC-GG7U4IMJX6",
+    "id": "ORC-GG7U4IMJX6.d364f0",
     "compound": "ErTe3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-NNXY3KAC4Z",
+    "id": "ORC-NNXY3KAC4Z.641c7a",
     "compound": "ErTe3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-TWYNLDJHKK",
+    "id": "ORC-TWYNLDJHKK.127d2c",
     "compound": "ErTe3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -116.258,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-GG7U4IMJX6",
+    "id": "ORC-GG7U4IMJX6.d364f0",
     "compound": "ErTe3",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -84.589,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NNXY3KAC4Z",
+    "id": "ORC-NNXY3KAC4Z.641c7a",
     "compound": "ErTe3",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -84.996,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-TWYNLDJHKK",
+    "id": "ORC-TWYNLDJHKK.127d2c",
     "compound": "ErTe3",
     "budget": {
      "sigma_printed": null,

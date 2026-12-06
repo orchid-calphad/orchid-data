@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7HQXRCMFMX.39316b ORC-7HQXRCMFMX.92fc5e",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7HQXRCMFMX.f181ac ORC-7HQXRCMFMX.6cdb17",
  "orchid_model_evidence": {
   "tdb": {
    "name": "CoGe-13Don.tdb",
@@ -62,13 +62,13 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-7HQXRCMFMX.39316b",
+    "id": "ORC-7HQXRCMFMX.f181ac",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026"
    },
    {
-    "id": "ORC-7HQXRCMFMX.92fc5e",
+    "id": "ORC-7HQXRCMFMX.6cdb17",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026"
@@ -181,12 +181,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-7HQXRCMFMX.39316b",
+    "id": "ORC-7HQXRCMFMX.f181ac",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-7HQXRCMFMX.92fc5e",
+    "id": "ORC-7HQXRCMFMX.6cdb17",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

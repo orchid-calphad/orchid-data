@@ -22559,7 +22559,7 @@
      "detail": "BiTe-24Zho.tdb: 'Prototype BiSe (hP12, P-3m1)'"
     }
    ],
-   "literature_values": 25
+   "literature_values": 55
   },
   {
    "id": "phase:bi-ti:bi2ti",
@@ -60067,7 +60067,7 @@
      "detail": "NiTb-24Rah.tdb: 'Prototype Ce2Ni7 (hP36, P6_3/mmc) and Co7Gd2 (hR18, R-3m)'"
     }
    ],
-   "literature_values": 21
+   "literature_values": 31
   },
   {
    "id": "phase:ni-te:ni20te17",
@@ -70532,6 +70532,32 @@
     "no_structure_token"
    ],
    "candidates": [
+    {
+     "source": "dft_mp",
+     "structure_type": null,
+     "prototype": null,
+     "strukturbericht": null,
+     "pearson": null,
+     "space_group": {
+      "number": 1,
+      "symbol": "P1"
+     },
+     "detail": "on-hull MP SeS7 at x(SE)=0.1250",
+     "material_id": "mp-aaacrjtg"
+    },
+    {
+     "source": "dft_oqmd",
+     "structure_type": null,
+     "prototype": null,
+     "strukturbericht": null,
+     "pearson": null,
+     "space_group": {
+      "number": 160,
+      "symbol": "R3m"
+     },
+     "detail": "on-hull OQMD S27 Se1 at x(SE)=0.0357",
+     "material_id": "oqmd-2136504"
+    },
     {
      "source": "sgte_mmc2",
      "structure_type": "st:beta-s-mp48",

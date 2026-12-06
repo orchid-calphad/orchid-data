@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BeV-06Nis.tdb (sha256 a71e996fa3a5588a47a1bd2f1f9867e176533c6773034486f121334ed457ac4c), phase BE12V_D2B. Ids, in value order: ORC-PGJRBM3ILK. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BeV-06Nis.tdb (sha256 a71e996fa3a5588a47a1bd2f1f9867e176533c6773034486f121334ed457ac4c), phase BE12V_D2B. Ids, in value order: ORC-PGJRBM3ILK.c0323a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:be-v:be12v-d2b",
   "mapping": [
    {
-    "id": "ORC-PGJRBM3ILK",
+    "id": "ORC-PGJRBM3ILK.c0323a",
     "compound": "Be12V",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -16.0,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-PGJRBM3ILK",
+    "id": "ORC-PGJRBM3ILK.c0323a",
     "compound": "Be12V",
     "budget": {
      "sigma_printed": null,

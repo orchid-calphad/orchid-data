@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-T5APMLGDOY.d07abf ORC-T5APMLGDOY.cc3ca4",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-T5APMLGDOY.825a5f ORC-T5APMLGDOY.f8d959",
  "orchid_model_evidence": {
   "tdb": {
    "name": "NbSi-04Sha.tdb",
@@ -61,13 +61,13 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-T5APMLGDOY.d07abf",
+    "id": "ORC-T5APMLGDOY.825a5f",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2005.08.013",
     "measured_in": "doi:10.1016/j.intermet.2004.03.011"
    },
    {
-    "id": "ORC-T5APMLGDOY.cc3ca4",
+    "id": "ORC-T5APMLGDOY.f8d959",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2005.08.013",
     "measured_in": "doi:10.1016/j.intermet.2004.03.011"
@@ -182,12 +182,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-T5APMLGDOY.d07abf",
+    "id": "ORC-T5APMLGDOY.825a5f",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-T5APMLGDOY.cc3ca4",
+    "id": "ORC-T5APMLGDOY.f8d959",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

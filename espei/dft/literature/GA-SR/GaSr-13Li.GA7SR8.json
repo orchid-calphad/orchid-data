@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GaSr-13Li.tdb (sha256 0f666746a5ac092e985926b377f9a1dceb25926edc0e1fcc211768965b36ec9e), phase GA7SR8. Ids, in value order: ORC-TXIUCE32NT. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GaSr-13Li.tdb (sha256 0f666746a5ac092e985926b377f9a1dceb25926edc0e1fcc211768965b36ec9e), phase GA7SR8. Ids, in value order: ORC-TXIUCE32NT.78b693. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ga-sr:ga7sr8",
   "mapping": [
    {
-    "id": "ORC-TXIUCE32NT",
+    "id": "ORC-TXIUCE32NT.78b693",
     "compound": "Ga7Sr8",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -38.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-TXIUCE32NT",
+    "id": "ORC-TXIUCE32NT.78b693",
     "compound": "Ga7Sr8",
     "budget": {
      "sigma_printed": null,

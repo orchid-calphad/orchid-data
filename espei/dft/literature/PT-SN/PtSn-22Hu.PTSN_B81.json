@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB PtSn-22Hu.tdb (sha256 6450b475af9188aad4d0d4344922b22560e8bd70983fa97e5d9f2824ed444f0c), phase PTSN_B81. Ids, in value order: ORC-4BCCJZK3NB.8c730a. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB PtSn-22Hu.tdb (sha256 6450b475af9188aad4d0d4344922b22560e8bd70983fa97e5d9f2824ed444f0c), phase PTSN_B81. Ids, in value order: ORC-4BCCJZK3NB.51687c. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:pt-sn:ptsn-b81",
   "mapping": [
    {
-    "id": "ORC-4BCCJZK3NB.8c730a",
+    "id": "ORC-4BCCJZK3NB.51687c",
     "compound": "PtSn",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -58.944,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4BCCJZK3NB.8c730a",
+    "id": "ORC-4BCCJZK3NB.51687c",
     "compound": "PtSn",
     "budget": {
      "sigma_printed": null,

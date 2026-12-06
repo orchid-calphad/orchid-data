@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SnYb-17Kal.tdb (sha256 715f12293802d1e00430cd3bdf467ff1a0c00490b5f1dab772d4d45bfc31bb9d), phase SNYB_L10. Ids, in value order: ORC-Q5SJPEFWYC.2f96e3. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SnYb-17Kal.tdb (sha256 715f12293802d1e00430cd3bdf467ff1a0c00490b5f1dab772d4d45bfc31bb9d), phase SNYB_L10. Ids, in value order: ORC-Q5SJPEFWYC.1045fe. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:sn-yb:snyb-l10",
   "mapping": [
    {
-    "id": "ORC-Q5SJPEFWYC.2f96e3",
+    "id": "ORC-Q5SJPEFWYC.1045fe",
     "compound": "SnYb",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -64.074,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Q5SJPEFWYC.2f96e3",
+    "id": "ORC-Q5SJPEFWYC.1045fe",
     "compound": "SnYb",
     "budget": {
      "sigma_printed": null,

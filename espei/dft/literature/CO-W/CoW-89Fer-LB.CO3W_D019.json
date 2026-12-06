@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoW-89Fer-LB.tdb (sha256 2723d34dfa7f67d26761ab2c54760d4624ba467624d3d04148790adccb7e87b5), phase CO3W_D019. Ids, in value order: ORC-GMIYN6WQUP ORC-V4KTMIW5AF ORC-YWWPWQ6XO5. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoW-89Fer-LB.tdb (sha256 2723d34dfa7f67d26761ab2c54760d4624ba467624d3d04148790adccb7e87b5), phase CO3W_D019. Ids, in value order: ORC-GMIYN6WQUP.78cfc5 ORC-V4KTMIW5AF.5e7b30 ORC-YWWPWQ6XO5.aa0fa8. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:co-w:co3w-d019",
   "mapping": [
    {
-    "id": "ORC-GMIYN6WQUP",
+    "id": "ORC-GMIYN6WQUP.78cfc5",
     "compound": "Co3W",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-V4KTMIW5AF",
+    "id": "ORC-V4KTMIW5AF.5e7b30",
     "compound": "Co3W",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-YWWPWQ6XO5",
+    "id": "ORC-YWWPWQ6XO5.aa0fa8",
     "compound": "Co3W",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -7.72,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-GMIYN6WQUP",
+    "id": "ORC-GMIYN6WQUP.78cfc5",
     "compound": "Co3W",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -7.94,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-V4KTMIW5AF",
+    "id": "ORC-V4KTMIW5AF.5e7b30",
     "compound": "Co3W",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -7.81,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-YWWPWQ6XO5",
+    "id": "ORC-YWWPWQ6XO5.aa0fa8",
     "compound": "Co3W",
     "budget": {
      "sigma_printed": null,

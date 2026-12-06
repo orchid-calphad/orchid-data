@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GePt-09Wan.tdb (sha256 f60778f39f10891123cdffd56e0355225a9a2dec3cf891e294efb69f3815ec9c), phase GEPT2_C22. Ids, in value order: ORC-GAJPQB6A5V. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GePt-09Wan.tdb (sha256 f60778f39f10891123cdffd56e0355225a9a2dec3cf891e294efb69f3815ec9c), phase GEPT2_C22. Ids, in value order: ORC-GAJPQB6A5V.92a91e. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ge-pt:gept2-c22",
   "mapping": [
    {
-    "id": "ORC-GAJPQB6A5V",
+    "id": "ORC-GAJPQB6A5V.92a91e",
     "compound": "GePt2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -34.49,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-GAJPQB6A5V",
+    "id": "ORC-GAJPQB6A5V.92a91e",
     "compound": "GePt2",
     "budget": {
      "sigma_printed": null,

@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeB-13Wan.tdb (sha256 5466dcd6086301691d474b5701960204885b7ada66f2320b0b16f2347b4f8cef), phase CEB4_D1E. Ids, in value order: ORC-GFLVH44A2I ORC-MQ3N5VT3XO ORC-XBERMTGZVT. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeB-13Wan.tdb (sha256 5466dcd6086301691d474b5701960204885b7ada66f2320b0b16f2347b4f8cef), phase CEB4_D1E. Ids, in value order: ORC-GFLVH44A2I.ee4d0f ORC-MQ3N5VT3XO.cc5045 ORC-XBERMTGZVT.7466f3. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:b-ce:ceb4-d1e",
   "mapping": [
    {
-    "id": "ORC-GFLVH44A2I",
+    "id": "ORC-GFLVH44A2I.ee4d0f",
     "compound": "CeB4",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-MQ3N5VT3XO",
+    "id": "ORC-MQ3N5VT3XO.cc5045",
     "compound": "CeB4",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-XBERMTGZVT",
+    "id": "ORC-XBERMTGZVT.7466f3",
     "compound": "CeB4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -131,7 +131,7 @@
      "value": -60.385,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-GFLVH44A2I",
+    "id": "ORC-GFLVH44A2I.ee4d0f",
     "compound": "CeB4",
     "budget": {
      "sigma_printed": null,
@@ -171,7 +171,7 @@
      "value": -62.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-MQ3N5VT3XO",
+    "id": "ORC-MQ3N5VT3XO.cc5045",
     "compound": "CeB4",
     "budget": {
      "sigma_printed": null,
@@ -211,7 +211,7 @@
      "value": -65.034,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-XBERMTGZVT",
+    "id": "ORC-XBERMTGZVT.7466f3",
     "compound": "CeB4",
     "budget": {
      "sigma_printed": null,

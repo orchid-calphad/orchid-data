@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MoZr-20Jia.tdb (sha256 3010bc0a3e13c7e8d07b74c1446a7facffba2e27ffcf270d3b2f14f9520e7d14), phase C15_LAVES. Ids, in value order: ORC-V6QHF6F7KM. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MoZr-20Jia.tdb (sha256 3010bc0a3e13c7e8d07b74c1446a7facffba2e27ffcf270d3b2f14f9520e7d14), phase C15_LAVES. Ids, in value order: ORC-V6QHF6F7KM.65cf56. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:mo-zr:c15-laves",
   "mapping": [
    {
-    "id": "ORC-V6QHF6F7KM",
+    "id": "ORC-V6QHF6F7KM.65cf56",
     "compound": "Mo2Zr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -13.48,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-V6QHF6F7KM",
+    "id": "ORC-V6QHF6F7KM.65cf56",
     "compound": "Mo2Zr",
     "budget": {
      "sigma_printed": null,

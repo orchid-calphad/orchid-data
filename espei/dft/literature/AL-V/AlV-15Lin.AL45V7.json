@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlV-15Lin.tdb (sha256 1ea0678c9dd25f5af30f83a5fd38e9379d15b8f566a6c32c0723e3b21c66f57e), phase AL45V7. Ids, in value order: ORC-S2AO4ARLVV. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlV-15Lin.tdb (sha256 1ea0678c9dd25f5af30f83a5fd38e9379d15b8f566a6c32c0723e3b21c66f57e), phase AL45V7. Ids, in value order: ORC-S2AO4ARLVV.675b2e. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:al-v:al45v7",
   "mapping": [
    {
-    "id": "ORC-S2AO4ARLVV",
+    "id": "ORC-S2AO4ARLVV.675b2e",
     "compound": "Al45V7",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -13.94,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-S2AO4ARLVV",
+    "id": "ORC-S2AO4ARLVV.675b2e",
     "compound": "Al45V7",
     "budget": {
      "sigma_printed": null,

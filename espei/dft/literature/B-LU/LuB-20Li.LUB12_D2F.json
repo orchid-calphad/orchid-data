@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LuB-20Li.tdb (sha256 209af1f02647e3d6d3be599e69d9aa858d5fca89b7c5cfc7371be49da2d13838), phase LUB12_D2F. Ids, in value order: ORC-F4HHOVWV2N. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LuB-20Li.tdb (sha256 209af1f02647e3d6d3be599e69d9aa858d5fca89b7c5cfc7371be49da2d13838), phase LUB12_D2F. Ids, in value order: ORC-F4HHOVWV2N.16f414. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:b-lu:lub12-d2f",
   "mapping": [
    {
-    "id": "ORC-F4HHOVWV2N",
+    "id": "ORC-F4HHOVWV2N.16f414",
     "compound": "LuB12",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -23.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-F4HHOVWV2N",
+    "id": "ORC-F4HHOVWV2N.16f414",
     "compound": "LuB12",
     "budget": {
      "sigma_printed": null,

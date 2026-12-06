@@ -27,7 +27,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FMNPCEPMA2.5cc81c",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FMNPCEPMA2.1b637d",
  "weight": 0.108696,
  "bibtex": "yuan2009_4ae599",
  "orchid": {
@@ -35,7 +35,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-FMNPCEPMA2.5cc81c",
+    "id": "ORC-FMNPCEPMA2.1b637d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2009.08.004"
    }
@@ -51,7 +51,7 @@
    {
     "dataset": "experimental/MG-SI/MgSi-12Sch.hmr-01-MG2SI_C1.json",
     "ids": [
-     "ORC-NQ3FCXRLOR"
+     "ORC-NQ3FCXRLOR.0fb310"
     ]
    }
   ]
@@ -131,7 +131,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-FMNPCEPMA2.5cc81c",
+    "id": "ORC-FMNPCEPMA2.1b637d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

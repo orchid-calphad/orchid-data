@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TaB-17OuY.tdb (sha256 aaf8efce793d860900cbe892acdf1520379c2b05a893bf46869ca5d520269136), phase TAB. Ids, in value order: ORC-4LQMR5BI5R ORC-5BJHYXOZI3 ORC-BDUG22C7RT. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TaB-17OuY.tdb (sha256 aaf8efce793d860900cbe892acdf1520379c2b05a893bf46869ca5d520269136), phase TAB. Ids, in value order: ORC-4LQMR5BI5R.62f72a ORC-5BJHYXOZI3.0dbb01 ORC-BDUG22C7RT.c67d49. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:b-ta:tab",
   "mapping": [
    {
-    "id": "ORC-4LQMR5BI5R",
+    "id": "ORC-4LQMR5BI5R.62f72a",
     "compound": "TaB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-5BJHYXOZI3",
+    "id": "ORC-5BJHYXOZI3.0dbb01",
     "compound": "TaB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-BDUG22C7RT",
+    "id": "ORC-BDUG22C7RT.c67d49",
     "compound": "TaB",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -83.218,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4LQMR5BI5R",
+    "id": "ORC-4LQMR5BI5R.62f72a",
     "compound": "TaB",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -81.007,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5BJHYXOZI3",
+    "id": "ORC-5BJHYXOZI3.0dbb01",
     "compound": "TaB",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -83.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BDUG22C7RT",
+    "id": "ORC-BDUG22C7RT.c67d49",
     "compound": "TaB",
     "budget": {
      "sigma_printed": null,

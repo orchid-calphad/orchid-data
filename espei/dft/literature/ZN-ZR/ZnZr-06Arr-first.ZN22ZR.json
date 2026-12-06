@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ZnZr-06Arr-first.tdb (sha256 d8bfc9b911d493b605f3799d6390fad2ad17ec42086ef574e75c2a986de2b0ff), phase ZN22ZR. Ids, in value order: ORC-FMDP44XH4M ORC-W5OW4QABV5. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ZnZr-06Arr-first.tdb (sha256 d8bfc9b911d493b605f3799d6390fad2ad17ec42086ef574e75c2a986de2b0ff), phase ZN22ZR. Ids, in value order: ORC-FMDP44XH4M.b61676 ORC-W5OW4QABV5.00920b. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:zn-zr:zn22zr",
   "mapping": [
    {
-    "id": "ORC-FMDP44XH4M",
+    "id": "ORC-FMDP44XH4M.b61676",
     "compound": "Zn22Zr",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-W5OW4QABV5",
+    "id": "ORC-W5OW4QABV5.00920b",
     "compound": "Zn22Zr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -6.66,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-FMDP44XH4M",
+    "id": "ORC-FMDP44XH4M.b61676",
     "compound": "Zn22Zr",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -5.57,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-W5OW4QABV5",
+    "id": "ORC-W5OW4QABV5.00920b",
     "compound": "Zn22Zr",
     "budget": {
      "sigma_printed": null,

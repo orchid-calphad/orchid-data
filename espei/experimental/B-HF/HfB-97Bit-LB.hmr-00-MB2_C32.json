@@ -27,7 +27,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HF5NC5ZLMW",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HF5NC5ZLMW.b60c82",
  "weight": 0.121951,
  "bibtex": "bittermann1997_f0d52c",
  "orchid": {
@@ -35,7 +35,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-HF5NC5ZLMW",
+    "id": "ORC-HF5NC5ZLMW.b60c82",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02646757"
    }
@@ -123,7 +123,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-HF5NC5ZLMW",
+    "id": "ORC-HF5NC5ZLMW.b60c82",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

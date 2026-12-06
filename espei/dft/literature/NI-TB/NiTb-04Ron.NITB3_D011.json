@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiTb-04Ron.tdb (sha256 796cc79d9d9131a682e7672ab486a08522a5cfd23fdc8f1f58f64fd4089653d8), phase NITB3_D011. Ids, in value order: ORC-HDOTDNFIMT. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiTb-04Ron.tdb (sha256 796cc79d9d9131a682e7672ab486a08522a5cfd23fdc8f1f58f64fd4089653d8), phase NITB3_D011. Ids, in value order: ORC-HDOTDNFIMT.266dbb. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ni-tb:nitb3-d011",
   "mapping": [
    {
-    "id": "ORC-HDOTDNFIMT",
+    "id": "ORC-HDOTDNFIMT.266dbb",
     "compound": "NiTb3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -22.8,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-HDOTDNFIMT",
+    "id": "ORC-HDOTDNFIMT.266dbb",
     "compound": "NiTb3",
     "budget": {
      "sigma_printed": null,

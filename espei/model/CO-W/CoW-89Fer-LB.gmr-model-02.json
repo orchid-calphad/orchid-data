@@ -31,7 +31,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HVQS6N5QVA.69e222",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HVQS6N5QVA.544db0",
  "reference_states": {
   "CO": {
    "phase": "FCC_A1"
@@ -71,7 +71,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-HVQS6N5QVA.69e222",
+    "id": "ORC-HVQS6N5QVA.544db0",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02651660",
     "measured_in": "doi:10.1007/bf02651660",
@@ -79,7 +79,7 @@
      "energy_basis_unstated"
     ],
     "also_read_as": [
-     "ORC-HVQS6N5QVA.69e222"
+     "ORC-HVQS6N5QVA.544db0"
     ]
    }
   ],
@@ -138,7 +138,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-HVQS6N5QVA.69e222",
+    "id": "ORC-HVQS6N5QVA.544db0",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

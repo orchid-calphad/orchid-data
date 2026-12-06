@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuDy-09Zha.tdb (sha256 6c6f9d652328ae39e78168af5c1d977a941f960619e30791dd2d5145706d0513), phase CU2DY. Ids, in value order: ORC-EARUEDH2OR ORC-ZXR2SCNQAJ. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuDy-09Zha.tdb (sha256 6c6f9d652328ae39e78168af5c1d977a941f960619e30791dd2d5145706d0513), phase CU2DY. Ids, in value order: ORC-EARUEDH2OR.1bb461 ORC-ZXR2SCNQAJ.33ea54. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:cu-dy:cu2dy",
   "mapping": [
    {
-    "id": "ORC-EARUEDH2OR",
+    "id": "ORC-EARUEDH2OR.1bb461",
     "compound": "Cu2Dy",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ZXR2SCNQAJ",
+    "id": "ORC-ZXR2SCNQAJ.33ea54",
     "compound": "Cu2Dy",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -26.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-EARUEDH2OR",
+    "id": "ORC-EARUEDH2OR.1bb461",
     "compound": "Cu2Dy",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -27.9,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZXR2SCNQAJ",
+    "id": "ORC-ZXR2SCNQAJ.33ea54",
     "compound": "Cu2Dy",
     "budget": {
      "sigma_printed": null,

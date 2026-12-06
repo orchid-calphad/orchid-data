@@ -54,7 +54,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-07Wan.tdb (sha256 6053b2b0640d1c27cff15fabe5b3e0e53c55e7364c9a7ddcc99049d1c05dc06c), phase NI5ZR_C15B. Ids, in value order: ORC-32XE34GMC6 ORC-RS6VJRJSVB ORC-YBD3FC5VSL. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-07Wan.tdb (sha256 6053b2b0640d1c27cff15fabe5b3e0e53c55e7364c9a7ddcc99049d1c05dc06c), phase NI5ZR_C15B. Ids, in value order: ORC-32XE34GMC6.2601f7 ORC-RS6VJRJSVB.21904e ORC-YBD3FC5VSL.47306a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -67,7 +67,7 @@
   "registry_phase": "phase:ni-zr:ni5zr-c15b",
   "mapping": [
    {
-    "id": "ORC-32XE34GMC6",
+    "id": "ORC-32XE34GMC6.2601f7",
     "compound": "Ni5Zr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -77,7 +77,7 @@
     ]
    },
    {
-    "id": "ORC-RS6VJRJSVB",
+    "id": "ORC-RS6VJRJSVB.21904e",
     "compound": "Ni5Zr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -87,7 +87,7 @@
     ]
    },
    {
-    "id": "ORC-YBD3FC5VSL",
+    "id": "ORC-YBD3FC5VSL.47306a",
     "compound": "Ni5Zr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -139,7 +139,7 @@
      "value": -30.876,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-32XE34GMC6",
+    "id": "ORC-32XE34GMC6.2601f7",
     "compound": "Ni5Zr",
     "budget": {
      "sigma_printed": null,
@@ -179,7 +179,7 @@
      "value": -31.358,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-RS6VJRJSVB",
+    "id": "ORC-RS6VJRJSVB.21904e",
     "compound": "Ni5Zr",
     "budget": {
      "sigma_printed": null,
@@ -219,7 +219,7 @@
      "value": -39.109,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-YBD3FC5VSL",
+    "id": "ORC-YBD3FC5VSL.47306a",
     "compound": "Ni5Zr",
     "budget": {
      "sigma_printed": null,

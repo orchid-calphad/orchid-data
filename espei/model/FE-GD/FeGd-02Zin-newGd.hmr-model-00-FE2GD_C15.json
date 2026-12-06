@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GXB5PU32U5.b8ac0f",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GXB5PU32U5.1d9b05",
  "orchid_model_evidence": {
   "tdb": {
    "name": "FeGd-02Zin-newGd.tdb",
@@ -60,7 +60,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-GXB5PU32U5.b8ac0f",
+    "id": "ORC-GXB5PU32U5.1d9b05",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1034/j.1600-0692.2002.311310106.x",
     "measured_in": "doi:10.1034/j.1600-0692.2002.311310106.x"
@@ -149,7 +149,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-GXB5PU32U5.b8ac0f",
+    "id": "ORC-GXB5PU32U5.1d9b05",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

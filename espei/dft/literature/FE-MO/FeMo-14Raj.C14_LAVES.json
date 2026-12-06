@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeMo-14Raj.tdb (sha256 1e573137abd4fa1891eea6295b7ec2e8e32f624c4ecbf782cf2d1faad6d8f2ad), phase C14_LAVES. Ids, in value order: ORC-UVWV2QWU4Z ORC-WN2HCDL4R2. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeMo-14Raj.tdb (sha256 1e573137abd4fa1891eea6295b7ec2e8e32f624c4ecbf782cf2d1faad6d8f2ad), phase C14_LAVES. Ids, in value order: ORC-UVWV2QWU4Z.ccd6c1 ORC-WN2HCDL4R2.c5ccb8. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:fe-mo:c14-laves",
   "mapping": [
    {
-    "id": "ORC-UVWV2QWU4Z",
+    "id": "ORC-UVWV2QWU4Z.ccd6c1",
     "compound": "Fe2Mo",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-WN2HCDL4R2",
+    "id": "ORC-WN2HCDL4R2.c5ccb8",
     "compound": "Fe2Mo",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -0.714,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UVWV2QWU4Z",
+    "id": "ORC-UVWV2QWU4Z.ccd6c1",
     "compound": "Fe2Mo",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -1.534,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-WN2HCDL4R2",
+    "id": "ORC-WN2HCDL4R2.c5ccb8",
     "compound": "Fe2Mo",
     "budget": {
      "sigma_printed": null,

@@ -27,7 +27,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-EENBV6JOTY.018b44",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-EENBV6JOTY.caa0c7",
  "orchid_temperature_note": "temperature from the published records (page-checked correction of the stored temperature)",
  "weight": 0.15625,
  "bibtex": "rahou2016_ebcb02",
@@ -36,7 +36,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-EENBV6JOTY.018b44",
+    "id": "ORC-EENBV6JOTY.caa0c7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2015.12.215"
    }
@@ -127,7 +127,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-EENBV6JOTY.018b44",
+    "id": "ORC-EENBV6JOTY.caa0c7",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

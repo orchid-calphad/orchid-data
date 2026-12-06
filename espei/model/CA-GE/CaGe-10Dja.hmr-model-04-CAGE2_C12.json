@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-44IQ3WWXJ4.7dc601",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-44IQ3WWXJ4.ee6346",
  "orchid_model_evidence": {
   "tdb": {
    "name": "CaGe-10Dja.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-44IQ3WWXJ4.7dc601",
+    "id": "ORC-44IQ3WWXJ4.ee6346",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2010.02.189",
     "measured_in": "doi:10.1016/j.jallcom.2010.02.189",
@@ -69,7 +69,7 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-44IQ3WWXJ4.7dc601"
+     "ORC-44IQ3WWXJ4.ee6346"
     ]
    }
   ],
@@ -157,7 +157,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-44IQ3WWXJ4.7dc601",
+    "id": "ORC-44IQ3WWXJ4.ee6346",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

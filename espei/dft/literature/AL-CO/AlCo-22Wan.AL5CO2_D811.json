@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCo-22Wan.tdb (sha256 0e6c414fc04ccc8c9e013614a6090b2a977a3a6dbe13c00a635678a420c2240b), phase AL5CO2_D811. Ids, in value order: ORC-BFN3HD2JG3 ORC-GTSUOAVHF2 ORC-KBZS4CVLYM. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCo-22Wan.tdb (sha256 0e6c414fc04ccc8c9e013614a6090b2a977a3a6dbe13c00a635678a420c2240b), phase AL5CO2_D811. Ids, in value order: ORC-BFN3HD2JG3.567310 ORC-GTSUOAVHF2.aecf05 ORC-KBZS4CVLYM.8c2ffa. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:al-co:al5co2-d811",
   "mapping": [
    {
-    "id": "ORC-BFN3HD2JG3",
+    "id": "ORC-BFN3HD2JG3.567310",
     "compound": "Al5Co2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-GTSUOAVHF2",
+    "id": "ORC-GTSUOAVHF2.aecf05",
     "compound": "Al5Co2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-KBZS4CVLYM",
+    "id": "ORC-KBZS4CVLYM.8c2ffa",
     "compound": "Al5Co2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -44.38,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BFN3HD2JG3",
+    "id": "ORC-BFN3HD2JG3.567310",
     "compound": "Al5Co2",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -44.28,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-GTSUOAVHF2",
+    "id": "ORC-GTSUOAVHF2.aecf05",
     "compound": "Al5Co2",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -44.57,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KBZS4CVLYM",
+    "id": "ORC-KBZS4CVLYM.8c2ffa",
     "compound": "Al5Co2",
     "budget": {
      "sigma_printed": null,

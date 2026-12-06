@@ -32,7 +32,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-VQDLCPACDZ ORC-5ZFW2GPHNS",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-VQDLCPACDZ.5049ae ORC-5ZFW2GPHNS.f7883d",
  "weight": 0.333333,
  "bibtex": "mathon1996_155a25",
  "orchid": {
@@ -40,7 +40,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-VQDLCPACDZ",
+    "id": "ORC-VQDLCPACDZ.5049ae",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/0925-8388(95)02178-7",
     "measured_in": "doi:10.1016/0925-8388(95)02178-7",
@@ -49,7 +49,7 @@
     ]
    },
    {
-    "id": "ORC-5ZFW2GPHNS",
+    "id": "ORC-5ZFW2GPHNS.f7883d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/0925-8388(95)02178-7",
     "measured_in": "doi:10.1016/0925-8388(95)02178-7",
@@ -142,12 +142,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-VQDLCPACDZ",
+    "id": "ORC-VQDLCPACDZ.5049ae",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-5ZFW2GPHNS",
+    "id": "ORC-5ZFW2GPHNS.f7883d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

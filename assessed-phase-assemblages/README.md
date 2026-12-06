@@ -17,8 +17,8 @@ neither raw measurements nor model values, and they are kept separable at fittin
 | points | 23,129 (centroid 21,616, pole of inaccessibility 1,513) |
 | points by number of phases | 1-phase 4,639, 2-phase 18,490 |
 | two-phase points with / without a tie_line block | 11,961 / 6,529 |
-| SGTE cross-check (point x assessment) | 30,769 comparisons: 21,488 comparable (17,876 agree, 3,612 disagree; agreement 0.8319 of comparable), 9,281 not comparable (counted separately, reasons in `sgte_not_comparable.csv`) |
-| SGTE cross-check (points) | 9,425 points with a comparable assessment; 8,333 (0.8841) agree with at least one SGTE assessment; median system agreement 0.8889 (889 systems with >= 5 comparable comparisons) |
+| SGTE cross-check (point x assessment) | 30,703 comparisons: 21,438 comparable (17,864 agree, 3,574 disagree; agreement 0.8333 of comparable), 9,265 not comparable (counted separately, reasons in `sgte_not_comparable.csv`) |
+| SGTE cross-check (points) | 9,411 points with a comparable assessment; 8,339 (0.8861) agree with at least one SGTE assessment; median system agreement 0.8889 (888 systems with >= 5 comparable comparisons) |
 | boundary basis (lines bounding the point's field along its isotherm and isopleth) | printed_solid 20,782, mixed 1,292, dashed_estimated 1,028, none 27 |
 | ESPEI datasets (one per diagram) | 1,068 default, 1,068 with tie-lines; 9,877 points exported, 13,252 excluded (phase without TDB name) |
 

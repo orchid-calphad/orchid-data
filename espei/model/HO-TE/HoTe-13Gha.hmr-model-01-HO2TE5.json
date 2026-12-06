@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-DZRPNQEVI4",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-DZRPNQEVI4.9e81b3",
  "orchid_model_evidence": {
   "tdb": {
    "name": "HoTe-13Gha.tdb",
@@ -60,7 +60,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-DZRPNQEVI4",
+    "id": "ORC-DZRPNQEVI4.9e81b3",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2012.11.084",
     "measured_in": "doi:10.1016/j.jallcom.2012.11.084"
@@ -149,7 +149,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-DZRPNQEVI4",
+    "id": "ORC-DZRPNQEVI4.9e81b3",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

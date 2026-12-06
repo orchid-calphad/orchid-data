@@ -48,7 +48,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlTi-08Wit.tdb (sha256 9b70a4ac247c561e0bc019bc100741b362c6a32f05ded075fd78c73e2ec02fad), phase AL2TI. Ids, in value order: ORC-HYZE77CKMI ORC-KBECAONIIO. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlTi-08Wit.tdb (sha256 9b70a4ac247c561e0bc019bc100741b362c6a32f05ded075fd78c73e2ec02fad), phase AL2TI. Ids, in value order: ORC-HYZE77CKMI.99136b ORC-KBECAONIIO.48e163. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -61,7 +61,7 @@
   "registry_phase": "phase:al-ti:al2ti",
   "mapping": [
    {
-    "id": "ORC-HYZE77CKMI",
+    "id": "ORC-HYZE77CKMI.99136b",
     "compound": "Al2Ti",
     "basis": "registry paper_label",
     "space_group": null,
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-KBECAONIIO",
+    "id": "ORC-KBECAONIIO.48e163",
     "compound": "Al2Ti",
     "basis": "registry paper_label",
     "space_group": null,
@@ -123,7 +123,7 @@
      "value": -27.82333079,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-HYZE77CKMI",
+    "id": "ORC-HYZE77CKMI.99136b",
     "compound": "Al2Ti",
     "budget": {
      "sigma_printed": null,
@@ -163,7 +163,7 @@
      "value": -41.103821,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KBECAONIIO",
+    "id": "ORC-KBECAONIIO.48e163",
     "compound": "Al2Ti",
     "budget": {
      "sigma_printed": null,

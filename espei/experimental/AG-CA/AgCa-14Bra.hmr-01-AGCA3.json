@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2VNCCCYMWG ORC-IWL4BI4Y4N ORC-BBFV5NQPZQ",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2VNCCCYMWG.9e31cd ORC-IWL4BI4Y4N.f5c7c5 ORC-BBFV5NQPZQ.de8d2a",
  "orchid_standard_temperature": "298 K read as the standard reference temperature 298.15 K",
  "weight": 0.142857,
  "bibtex": "braga2014_8ee375",
@@ -38,19 +38,19 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-2VNCCCYMWG",
+    "id": "ORC-2VNCCCYMWG.9e31cd",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141"
    },
    {
-    "id": "ORC-IWL4BI4Y4N",
+    "id": "ORC-IWL4BI4Y4N.f5c7c5",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141"
    },
    {
-    "id": "ORC-BBFV5NQPZQ",
+    "id": "ORC-BBFV5NQPZQ.de8d2a",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141"
@@ -187,17 +187,17 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-2VNCCCYMWG",
+    "id": "ORC-2VNCCCYMWG.9e31cd",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-IWL4BI4Y4N",
+    "id": "ORC-IWL4BI4Y4N.f5c7c5",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-BBFV5NQPZQ",
+    "id": "ORC-BBFV5NQPZQ.de8d2a",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

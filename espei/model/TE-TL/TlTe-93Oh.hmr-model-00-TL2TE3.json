@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FSP75VD3H4.6cc764",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FSP75VD3H4.4b195d",
  "orchid_model_evidence": {
   "tdb": {
    "name": "TlTe-93Oh.tdb",
@@ -61,12 +61,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-FSP75VD3H4.6cc764",
+    "id": "ORC-FSP75VD3H4.4b195d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02667808",
     "measured_in": "doi:10.1007/bf02667808",
     "also_read_as": [
-     "ORC-FSP75VD3H4.6cc764"
+     "ORC-FSP75VD3H4.4b195d"
     ]
    }
   ],
@@ -154,7 +154,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-FSP75VD3H4.6cc764",
+    "id": "ORC-FSP75VD3H4.4b195d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

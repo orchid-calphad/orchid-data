@@ -131,7 +131,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoV-20Wan.tdb (sha256 37a72b9c68686fd928fae8526afec3c7ad341e36a208ffa0e06e483dc7f79b9b), phase CO3V. Ids, in value order: ORC-2OVRJO3IAD ORC-6SODOQ4MGY ORC-6ZZU27SDIK ORC-7C2YMW7A77 ORC-BNGDYTKBIZ ORC-BO42QNAHFH ORC-DD374OL74D ORC-DDIXQSLYF6 ORC-JHN7POPRKN ORC-NUGYEFNDZM ORC-PHRU4NQ5CT ORC-QAIII4KUMU ORC-SZ65PHMG2Q ORC-UL2KXUEW66 ORC-VLFCSVZM2Q ORC-YZJXUT3IKL. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoV-20Wan.tdb (sha256 37a72b9c68686fd928fae8526afec3c7ad341e36a208ffa0e06e483dc7f79b9b), phase CO3V. Ids, in value order: ORC-2OVRJO3IAD.e9a48e ORC-6SODOQ4MGY.6f2bf9 ORC-6ZZU27SDIK.f8a961 ORC-7C2YMW7A77.bef803 ORC-BNGDYTKBIZ.d0e203 ORC-BO42QNAHFH.73b1da ORC-DD374OL74D.e5534f ORC-DDIXQSLYF6.fccdc5 ORC-JHN7POPRKN.0d4ff0 ORC-NUGYEFNDZM.dc3710 ORC-PHRU4NQ5CT.d8ddc3 ORC-QAIII4KUMU.b576e6 ORC-SZ65PHMG2Q.3e3eab ORC-UL2KXUEW66.502efb ORC-VLFCSVZM2Q.ef2bb9 ORC-YZJXUT3IKL.b5edb1. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -144,112 +144,112 @@
   "registry_phase": "phase:co-v:co3v",
   "mapping": [
    {
-    "id": "ORC-2OVRJO3IAD",
+    "id": "ORC-2OVRJO3IAD.e9a48e",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-6SODOQ4MGY",
+    "id": "ORC-6SODOQ4MGY.6f2bf9",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-6ZZU27SDIK",
+    "id": "ORC-6ZZU27SDIK.f8a961",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-7C2YMW7A77",
+    "id": "ORC-7C2YMW7A77.bef803",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-BNGDYTKBIZ",
+    "id": "ORC-BNGDYTKBIZ.d0e203",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-BO42QNAHFH",
+    "id": "ORC-BO42QNAHFH.73b1da",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-DD374OL74D",
+    "id": "ORC-DD374OL74D.e5534f",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-DDIXQSLYF6",
+    "id": "ORC-DDIXQSLYF6.fccdc5",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-JHN7POPRKN",
+    "id": "ORC-JHN7POPRKN.0d4ff0",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-NUGYEFNDZM",
+    "id": "ORC-NUGYEFNDZM.dc3710",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-PHRU4NQ5CT",
+    "id": "ORC-PHRU4NQ5CT.d8ddc3",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-QAIII4KUMU",
+    "id": "ORC-QAIII4KUMU.b576e6",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-SZ65PHMG2Q",
+    "id": "ORC-SZ65PHMG2Q.3e3eab",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-UL2KXUEW66",
+    "id": "ORC-UL2KXUEW66.502efb",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-VLFCSVZM2Q",
+    "id": "ORC-VLFCSVZM2Q.ef2bb9",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-YZJXUT3IKL",
+    "id": "ORC-YZJXUT3IKL.b5edb1",
     "compound": "Co3V",
     "basis": "registry paper_label",
     "space_group": null,
@@ -298,7 +298,7 @@
      "value": 13.9387,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-2OVRJO3IAD",
+    "id": "ORC-2OVRJO3IAD.e9a48e",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -338,7 +338,7 @@
      "value": 23.2844,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-6SODOQ4MGY",
+    "id": "ORC-6SODOQ4MGY.6f2bf9",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -378,7 +378,7 @@
      "value": 8.4967,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-6ZZU27SDIK",
+    "id": "ORC-6ZZU27SDIK.f8a961",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -418,7 +418,7 @@
      "value": 4.5149,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-7C2YMW7A77",
+    "id": "ORC-7C2YMW7A77.bef803",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -458,7 +458,7 @@
      "value": -1.3604,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BNGDYTKBIZ",
+    "id": "ORC-BNGDYTKBIZ.d0e203",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -498,7 +498,7 @@
      "value": -7.0055,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BO42QNAHFH",
+    "id": "ORC-BO42QNAHFH.73b1da",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -538,7 +538,7 @@
      "value": -16.3103,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-DD374OL74D",
+    "id": "ORC-DD374OL74D.e5534f",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -578,7 +578,7 @@
      "value": -0.0006,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-DDIXQSLYF6",
+    "id": "ORC-DDIXQSLYF6.fccdc5",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -618,7 +618,7 @@
      "value": 9.8872,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-JHN7POPRKN",
+    "id": "ORC-JHN7POPRKN.0d4ff0",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -658,7 +658,7 @@
      "value": 1.1026,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NUGYEFNDZM",
+    "id": "ORC-NUGYEFNDZM.dc3710",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -698,7 +698,7 @@
      "value": -7.1374,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-PHRU4NQ5CT",
+    "id": "ORC-PHRU4NQ5CT.d8ddc3",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -738,7 +738,7 @@
      "value": -7.2976,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-QAIII4KUMU",
+    "id": "ORC-QAIII4KUMU.b576e6",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -778,7 +778,7 @@
      "value": 17.3899,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-SZ65PHMG2Q",
+    "id": "ORC-SZ65PHMG2Q.3e3eab",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -818,7 +818,7 @@
      "value": 4.4217,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UL2KXUEW66",
+    "id": "ORC-UL2KXUEW66.502efb",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -858,7 +858,7 @@
      "value": 7.0017,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VLFCSVZM2Q",
+    "id": "ORC-VLFCSVZM2Q.ef2bb9",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,
@@ -898,7 +898,7 @@
      "value": 1.7914,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-YZJXUT3IKL",
+    "id": "ORC-YZJXUT3IKL.b5edb1",
     "compound": "Co3V",
     "budget": {
      "sigma_printed": null,

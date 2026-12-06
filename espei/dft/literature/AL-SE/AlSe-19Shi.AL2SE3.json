@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlSe-19Shi.tdb (sha256 990a49c151cafe47b8ee86155122c8030778d13fe2222d6d211fbec36f7b4128), phase AL2SE3. Ids, in value order: ORC-7YBWCZ57BP.7d3dba ORC-WIDE32Z3MK.0029f8. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlSe-19Shi.tdb (sha256 990a49c151cafe47b8ee86155122c8030778d13fe2222d6d211fbec36f7b4128), phase AL2SE3. Ids, in value order: ORC-7YBWCZ57BP.cb9f63 ORC-WIDE32Z3MK.a682fa. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:al-se:al2se3",
   "mapping": [
    {
-    "id": "ORC-7YBWCZ57BP.7d3dba",
+    "id": "ORC-7YBWCZ57BP.cb9f63",
     "compound": "Al2Se3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-WIDE32Z3MK.0029f8",
+    "id": "ORC-WIDE32Z3MK.a682fa",
     "compound": "Al2Se3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -81.24,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-7YBWCZ57BP.7d3dba",
+    "id": "ORC-7YBWCZ57BP.cb9f63",
     "compound": "Al2Se3",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -81.72,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-WIDE32Z3MK.0029f8",
+    "id": "ORC-WIDE32Z3MK.a682fa",
     "compound": "Al2Se3",
     "budget": {
      "sigma_printed": null,

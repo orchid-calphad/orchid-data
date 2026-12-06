@@ -83,7 +83,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeP-21Don.tdb (sha256 e3a892ddc27c212777cacd4787f0d45cda2d7ce6dc4375cc2a69da0e1a08c3b6), phase GEP. Ids, in value order: ORC-5MU3HAE6OV.03cdec ORC-5MU3HAE6OV.c3f056 ORC-KIZ26JNI5Y.26d3bc ORC-KIZ26JNI5Y.61dcf9 ORC-VUDQAQ6TKN.421dae ORC-VUDQAQ6TKN.8f8f0b ORC-X4DR5DTOTT.11538e ORC-X4DR5DTOTT.175ce7. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeP-21Don.tdb (sha256 e3a892ddc27c212777cacd4787f0d45cda2d7ce6dc4375cc2a69da0e1a08c3b6), phase GEP. Ids, in value order: ORC-5MU3HAE6OV.a38528 ORC-5MU3HAE6OV.e93a96 ORC-KIZ26JNI5Y.61a949 ORC-KIZ26JNI5Y.86ea9d ORC-VUDQAQ6TKN.edad5a ORC-VUDQAQ6TKN.ccf5a4 ORC-X4DR5DTOTT.17aa0b ORC-X4DR5DTOTT.def57d. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -96,56 +96,56 @@
   "registry_phase": "phase:ge-p:gep",
   "mapping": [
    {
-    "id": "ORC-5MU3HAE6OV.03cdec",
+    "id": "ORC-5MU3HAE6OV.a38528",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-5MU3HAE6OV.c3f056",
+    "id": "ORC-5MU3HAE6OV.e93a96",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-KIZ26JNI5Y.26d3bc",
+    "id": "ORC-KIZ26JNI5Y.61a949",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-KIZ26JNI5Y.61dcf9",
+    "id": "ORC-KIZ26JNI5Y.86ea9d",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-VUDQAQ6TKN.421dae",
+    "id": "ORC-VUDQAQ6TKN.edad5a",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-VUDQAQ6TKN.8f8f0b",
+    "id": "ORC-VUDQAQ6TKN.ccf5a4",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-X4DR5DTOTT.11538e",
+    "id": "ORC-X4DR5DTOTT.17aa0b",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-X4DR5DTOTT.175ce7",
+    "id": "ORC-X4DR5DTOTT.def57d",
     "compound": "GeP",
     "basis": "registry paper_label",
     "space_group": null,
@@ -194,7 +194,7 @@
      "value": -0.07236399909,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5MU3HAE6OV.03cdec",
+    "id": "ORC-5MU3HAE6OV.a38528",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -234,7 +234,7 @@
      "value": -0.072,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5MU3HAE6OV.c3f056",
+    "id": "ORC-5MU3HAE6OV.e93a96",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -274,7 +274,7 @@
      "value": -11.48175452,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KIZ26JNI5Y.26d3bc",
+    "id": "ORC-KIZ26JNI5Y.61a949",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -314,7 +314,7 @@
      "value": -11.48,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KIZ26JNI5Y.61dcf9",
+    "id": "ORC-KIZ26JNI5Y.86ea9d",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -354,7 +354,7 @@
      "value": -3.859413285,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VUDQAQ6TKN.421dae",
+    "id": "ORC-VUDQAQ6TKN.edad5a",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -394,7 +394,7 @@
      "value": -3.86,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VUDQAQ6TKN.8f8f0b",
+    "id": "ORC-VUDQAQ6TKN.ccf5a4",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -434,7 +434,7 @@
      "value": 1.45,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-X4DR5DTOTT.11538e",
+    "id": "ORC-X4DR5DTOTT.17aa0b",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,
@@ -474,7 +474,7 @@
      "value": 1.447279982,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-X4DR5DTOTT.175ce7",
+    "id": "ORC-X4DR5DTOTT.def57d",
     "compound": "GeP",
     "budget": {
      "sigma_printed": null,

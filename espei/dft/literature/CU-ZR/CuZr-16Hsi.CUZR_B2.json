@@ -54,7 +54,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuZr-16Hsi.tdb (sha256 51c8fe3ff316bda5554f4cbcb907a37cfbc63d6c11cde120685673720f5f419d), phase CUZR_B2. Ids, in value order: ORC-5TEI2DLH4X.4f5a7d ORC-KGNQKQQYYY.788a48 ORC-ZWFODO6HRM.35f0e8. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuZr-16Hsi.tdb (sha256 51c8fe3ff316bda5554f4cbcb907a37cfbc63d6c11cde120685673720f5f419d), phase CUZR_B2. Ids, in value order: ORC-5TEI2DLH4X.207acf ORC-KGNQKQQYYY.f0e465 ORC-ZWFODO6HRM.03ab39. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -67,7 +67,7 @@
   "registry_phase": "phase:cu-zr:cuzr-b2",
   "mapping": [
    {
-    "id": "ORC-5TEI2DLH4X.4f5a7d",
+    "id": "ORC-5TEI2DLH4X.207acf",
     "compound": "CuZr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -77,7 +77,7 @@
     ]
    },
    {
-    "id": "ORC-KGNQKQQYYY.788a48",
+    "id": "ORC-KGNQKQQYYY.f0e465",
     "compound": "CuZr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -87,7 +87,7 @@
     ]
    },
    {
-    "id": "ORC-ZWFODO6HRM.35f0e8",
+    "id": "ORC-ZWFODO6HRM.03ab39",
     "compound": "CuZr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -139,7 +139,7 @@
      "value": -12.71,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5TEI2DLH4X.4f5a7d",
+    "id": "ORC-5TEI2DLH4X.207acf",
     "compound": "CuZr",
     "budget": {
      "sigma_printed": null,
@@ -179,7 +179,7 @@
      "value": -10.53,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KGNQKQQYYY.788a48",
+    "id": "ORC-KGNQKQQYYY.f0e465",
     "compound": "CuZr",
     "budget": {
      "sigma_printed": null,
@@ -219,7 +219,7 @@
      "value": -10.58,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZWFODO6HRM.35f0e8",
+    "id": "ORC-ZWFODO6HRM.03ab39",
     "compound": "CuZr",
     "budget": {
      "sigma_printed": null,

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB KNa-11Ren.tdb (sha256 25965ca4d96d0c6da67d8929e4ea3152c9c806135e72d8e634a4686986f7ee61), phase KNA2_C14. Ids, in value order: ORC-VIZG72UFCV.d3840a. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB KNa-11Ren.tdb (sha256 25965ca4d96d0c6da67d8929e4ea3152c9c806135e72d8e634a4686986f7ee61), phase KNA2_C14. Ids, in value order: ORC-VIZG72UFCV.87062a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:k-na:kna2-c14",
   "mapping": [
    {
-    "id": "ORC-VIZG72UFCV.d3840a",
+    "id": "ORC-VIZG72UFCV.87062a",
     "compound": "KNa2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -0.699,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VIZG72UFCV.d3840a",
+    "id": "ORC-VIZG72UFCV.87062a",
     "compound": "KNa2",
     "budget": {
      "sigma_printed": null,

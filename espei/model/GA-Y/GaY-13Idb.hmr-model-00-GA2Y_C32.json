@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-T3KIGB7X3X ORC-HGBUPAPL5B",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-T3KIGB7X3X.f2e750 ORC-HGBUPAPL5B.a8b14e",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GaY-13Idb.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-T3KIGB7X3X",
+    "id": "ORC-T3KIGB7X3X.f2e750",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-012-2861-x",
     "measured_in": "doi:10.1007/s10973-012-2861-x",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-HGBUPAPL5B",
+    "id": "ORC-HGBUPAPL5B.a8b14e",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-012-2861-x",
     "measured_in": "doi:10.1007/s10973-012-2861-x",
@@ -188,12 +188,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-T3KIGB7X3X",
+    "id": "ORC-T3KIGB7X3X.f2e750",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-HGBUPAPL5B",
+    "id": "ORC-HGBUPAPL5B.a8b14e",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

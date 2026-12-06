@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-D5L34MTVI5.7d7560",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-D5L34MTVI5.ce07ac",
  "orchid_model_evidence": {
   "tdb": {
    "name": "HfNi-18Ros.tdb",
@@ -62,12 +62,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-D5L34MTVI5.7d7560",
+    "id": "ORC-D5L34MTVI5.ce07ac",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2018.08.011",
     "measured_in": "doi:10.1016/j.tca.2018.08.011",
     "also_read_as": [
-     "ORC-D5L34MTVI5.7d7560"
+     "ORC-D5L34MTVI5.ce07ac"
     ]
    }
   ],
@@ -135,7 +135,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-D5L34MTVI5.7d7560",
+    "id": "ORC-D5L34MTVI5.ce07ac",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

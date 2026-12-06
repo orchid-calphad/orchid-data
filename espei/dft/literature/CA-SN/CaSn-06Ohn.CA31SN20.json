@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaSn-06Ohn.tdb (sha256 e68b6471da20d65744f091aeb35ae354d4b6eb620c10dbbe50afe1c17ac020e5), phase CA31SN20. Ids, in value order: ORC-Z3YDCNRAWB. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaSn-06Ohn.tdb (sha256 e68b6471da20d65744f091aeb35ae354d4b6eb620c10dbbe50afe1c17ac020e5), phase CA31SN20. Ids, in value order: ORC-Z3YDCNRAWB.e0e4c6. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ca-sn:ca31sn20",
   "mapping": [
    {
-    "id": "ORC-Z3YDCNRAWB",
+    "id": "ORC-Z3YDCNRAWB.e0e4c6",
     "compound": "Ca31Sn20",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -66.356,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Z3YDCNRAWB",
+    "id": "ORC-Z3YDCNRAWB.e0e4c6",
     "compound": "Ca31Sn20",
     "budget": {
      "sigma_printed": null,

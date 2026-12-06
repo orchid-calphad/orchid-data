@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-XJLRGU3HQQ.9dfc81",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-XJLRGU3HQQ.6c0185",
  "orchid_standard_temperature": "298 K read as the standard reference temperature 298.15 K",
  "weight": 0.142857,
  "bibtex": "lindholm1996_16ccbd",
@@ -37,14 +37,14 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-XJLRGU3HQQ.9dfc81",
+    "id": "ORC-XJLRGU3HQQ.6c0185",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02663838",
     "caveats": [
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-XJLRGU3HQQ.9dfc81"
+     "ORC-XJLRGU3HQQ.6c0185"
     ]
    }
   ],
@@ -60,7 +60,7 @@
    {
     "dataset": "experimental/NI-SI/NiSi-03Tok.hmr-00-NI2SI_C37.json",
     "ids": [
-     "ORC-DYBIVMPQDE.730676"
+     "ORC-DYBIVMPQDE.24fb0c"
     ]
    }
   ]
@@ -140,7 +140,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-XJLRGU3HQQ.9dfc81",
+    "id": "ORC-XJLRGU3HQQ.6c0185",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

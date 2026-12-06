@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaGe-10Dja.tdb (sha256 cb8f461fa9247dd95d26913b91736503e7ccb96dfcb54222eba9e42e0c08a7c5), phase CA7GE6. Ids, in value order: ORC-RWVAV7HYLK.57f200. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaGe-10Dja.tdb (sha256 cb8f461fa9247dd95d26913b91736503e7ccb96dfcb54222eba9e42e0c08a7c5), phase CA7GE6. Ids, in value order: ORC-RWVAV7HYLK.3b648e. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ca-ge:ca7ge6",
   "mapping": [
    {
-    "id": "ORC-RWVAV7HYLK.57f200",
+    "id": "ORC-RWVAV7HYLK.3b648e",
     "compound": "Ca7Ge6",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -61.4,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-RWVAV7HYLK.57f200",
+    "id": "ORC-RWVAV7HYLK.3b648e",
     "compound": "Ca7Ge6",
     "budget": {
      "sigma_printed": null,

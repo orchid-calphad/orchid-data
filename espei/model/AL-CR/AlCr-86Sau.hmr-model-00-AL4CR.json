@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-SUPC2RDQAU.ccc1a6",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-SUPC2RDQAU.ed5784",
  "orchid_model_evidence": {
   "tdb": {
    "name": "AlCr-86Sau.tdb",
@@ -60,12 +60,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-SUPC2RDQAU.ccc1a6",
+    "id": "ORC-SUPC2RDQAU.ed5784",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1179/mst.1986.2.6.520",
     "measured_in": "doi:10.1179/mst.1986.2.6.520",
     "also_read_as": [
-     "ORC-SUPC2RDQAU.ccc1a6"
+     "ORC-SUPC2RDQAU.ed5784"
     ]
    }
   ],
@@ -153,7 +153,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-SUPC2RDQAU.ccc1a6",
+    "id": "ORC-SUPC2RDQAU.ed5784",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

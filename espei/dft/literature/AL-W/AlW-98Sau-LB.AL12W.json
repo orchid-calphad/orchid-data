@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlW-98Sau-LB.tdb (sha256 f53367dbb2e51e09bde10f8253d677037eea475ce5d8d3f60d21f932130f4bfd), phase AL12W. Ids, in value order: ORC-7V2XWY57ZQ ORC-ITRIG4UNUN ORC-XUJAHKVMMP. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlW-98Sau-LB.tdb (sha256 f53367dbb2e51e09bde10f8253d677037eea475ce5d8d3f60d21f932130f4bfd), phase AL12W. Ids, in value order: ORC-7V2XWY57ZQ.23530a ORC-ITRIG4UNUN.9a9e5f ORC-XUJAHKVMMP.3989b3. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:al-w:al12w",
   "mapping": [
    {
-    "id": "ORC-7V2XWY57ZQ",
+    "id": "ORC-7V2XWY57ZQ.23530a",
     "compound": "Al12W",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ITRIG4UNUN",
+    "id": "ORC-ITRIG4UNUN.9a9e5f",
     "compound": "Al12W",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-XUJAHKVMMP",
+    "id": "ORC-XUJAHKVMMP.3989b3",
     "compound": "Al12W",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -7.24,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-7V2XWY57ZQ",
+    "id": "ORC-7V2XWY57ZQ.23530a",
     "compound": "Al12W",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -7.53,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ITRIG4UNUN",
+    "id": "ORC-ITRIG4UNUN.9a9e5f",
     "compound": "Al12W",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -7.57,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-XUJAHKVMMP",
+    "id": "ORC-XUJAHKVMMP.3989b3",
     "compound": "Al12W",
     "budget": {
      "sigma_printed": null,

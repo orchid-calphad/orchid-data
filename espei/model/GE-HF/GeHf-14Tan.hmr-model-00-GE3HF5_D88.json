@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-5F6DUYARCB.428cef",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-5F6DUYARCB.5548a9",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GeHf-14Tan.tdb",
@@ -61,12 +61,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-5F6DUYARCB.428cef",
+    "id": "ORC-5F6DUYARCB.5548a9",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10853-013-7814-7",
     "measured_in": "doi:10.1007/s10853-013-7814-7",
     "also_read_as": [
-     "ORC-5F6DUYARCB.428cef"
+     "ORC-5F6DUYARCB.5548a9"
     ]
    }
   ],
@@ -154,7 +154,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-5F6DUYARCB.428cef",
+    "id": "ORC-5F6DUYARCB.5548a9",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

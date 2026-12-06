@@ -50,7 +50,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeMo-82Fer.tdb (sha256 f5329b78d65288a2588b2e5a09df824bfc5a1c9874122a799522bcc4ce9f5465), phase MU_D85. Ids, in value order: ORC-NAKZSUVGBI ORC-PP6MZW2RGY. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeMo-82Fer.tdb (sha256 f5329b78d65288a2588b2e5a09df824bfc5a1c9874122a799522bcc4ce9f5465), phase MU_D85. Ids, in value order: ORC-NAKZSUVGBI.238fd1 ORC-PP6MZW2RGY.a4c24d. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -63,14 +63,14 @@
   "registry_phase": "phase:fe-mo:d85-mu",
   "mapping": [
    {
-    "id": "ORC-NAKZSUVGBI",
+    "id": "ORC-NAKZSUVGBI.238fd1",
     "compound": "Fe7Mo6",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-PP6MZW2RGY",
+    "id": "ORC-PP6MZW2RGY.a4c24d",
     "compound": "Fe7Mo6",
     "basis": "registry paper_label",
     "space_group": null,
@@ -119,7 +119,7 @@
      "value": -0.344,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NAKZSUVGBI",
+    "id": "ORC-NAKZSUVGBI.238fd1",
     "compound": "Fe7Mo6",
     "budget": {
      "sigma_printed": null,
@@ -159,7 +159,7 @@
      "value": -1.418,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-PP6MZW2RGY",
+    "id": "ORC-PP6MZW2RGY.a4c24d",
     "compound": "Fe7Mo6",
     "budget": {
      "sigma_printed": null,

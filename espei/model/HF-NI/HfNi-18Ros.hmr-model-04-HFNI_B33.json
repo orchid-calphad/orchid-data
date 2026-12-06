@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2V6MMT6W3Q.b18886",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2V6MMT6W3Q.b8b093",
  "orchid_model_evidence": {
   "tdb": {
    "name": "HfNi-18Ros.tdb",
@@ -60,12 +60,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-2V6MMT6W3Q.b18886",
+    "id": "ORC-2V6MMT6W3Q.b8b093",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2018.08.011",
     "measured_in": "doi:10.1016/j.tca.2018.08.011",
     "also_read_as": [
-     "ORC-2V6MMT6W3Q.b18886"
+     "ORC-2V6MMT6W3Q.b8b093"
     ]
    }
   ],
@@ -153,7 +153,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-2V6MMT6W3Q.b18886",
+    "id": "ORC-2V6MMT6W3Q.b8b093",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

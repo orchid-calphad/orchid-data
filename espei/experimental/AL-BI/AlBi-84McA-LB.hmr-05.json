@@ -36,7 +36,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-IGR7SO3LTS.fbd99d ORC-IBRQIR6GFI.6b950a ORC-APQT7ZKMRO.e7799d ORC-TEUZLVFVW4.23d0fa",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-IGR7SO3LTS.b047a7 ORC-IBRQIR6GFI.f19ae7 ORC-APQT7ZKMRO.e92653 ORC-TEUZLVFVW4.2ca09c",
  "reference_states": {
   "AL": {
    "phase": "LIQUID"
@@ -52,47 +52,47 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-IGR7SO3LTS.fbd99d",
+    "id": "ORC-IGR7SO3LTS.b047a7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02868547",
     "caveats": [
      "energy_basis_unstated"
     ],
     "also_read_as": [
-     "ORC-IGR7SO3LTS.fbd99d"
+     "ORC-IGR7SO3LTS.b047a7"
     ]
    },
    {
-    "id": "ORC-IBRQIR6GFI.6b950a",
+    "id": "ORC-IBRQIR6GFI.f19ae7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02868547",
     "caveats": [
      "energy_basis_unstated"
     ],
     "also_read_as": [
-     "ORC-IBRQIR6GFI.6b950a"
+     "ORC-IBRQIR6GFI.f19ae7"
     ]
    },
    {
-    "id": "ORC-APQT7ZKMRO.e7799d",
+    "id": "ORC-APQT7ZKMRO.e92653",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02868547",
     "caveats": [
      "energy_basis_unstated"
     ],
     "also_read_as": [
-     "ORC-APQT7ZKMRO.e7799d"
+     "ORC-APQT7ZKMRO.e92653"
     ]
    },
    {
-    "id": "ORC-TEUZLVFVW4.23d0fa",
+    "id": "ORC-TEUZLVFVW4.2ca09c",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02868547",
     "caveats": [
      "energy_basis_unstated"
     ],
     "also_read_as": [
-     "ORC-TEUZLVFVW4.23d0fa"
+     "ORC-TEUZLVFVW4.2ca09c"
     ]
    }
   ],
@@ -220,22 +220,22 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-IGR7SO3LTS.fbd99d",
+    "id": "ORC-IGR7SO3LTS.b047a7",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-IBRQIR6GFI.6b950a",
+    "id": "ORC-IBRQIR6GFI.f19ae7",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-APQT7ZKMRO.e7799d",
+    "id": "ORC-APQT7ZKMRO.e92653",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-TEUZLVFVW4.23d0fa",
+    "id": "ORC-TEUZLVFVW4.2ca09c",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

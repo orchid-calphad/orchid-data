@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgDy-10Lon.tdb (sha256 368d9cf97a10d0baa78f18f4aaaf70f8afc8a8a8a2c3e0e53dad74683dd31d6b), phase AGDY_B2. Ids, in value order: ORC-2KSZHJOZZQ.51022a. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgDy-10Lon.tdb (sha256 368d9cf97a10d0baa78f18f4aaaf70f8afc8a8a8a2c3e0e53dad74683dd31d6b), phase AGDY_B2. Ids, in value order: ORC-2KSZHJOZZQ.d9b240. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ag-dy:agdy-b2",
   "mapping": [
    {
-    "id": "ORC-2KSZHJOZZQ.51022a",
+    "id": "ORC-2KSZHJOZZQ.d9b240",
     "compound": "AgDy",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -32.812,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-2KSZHJOZZQ.51022a",
+    "id": "ORC-2KSZHJOZZQ.d9b240",
     "compound": "AgDy",
     "budget": {
      "sigma_printed": null,

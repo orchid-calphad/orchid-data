@@ -71,7 +71,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TiB-16Wit.tdb (sha256 f17559a1695b8573672dc5b5e7dcd45d76788f554cdd25df56a3f5c4d79e27b8), phase TIB_B27. Ids, in value order: ORC-3M5ZMARNTY.1756d8 ORC-3RAC37UJEL.3de74e ORC-GSTJZW4TCT.1b308d ORC-IA7FZJZHY3.0fd3bc ORC-N3YFVM7YFG.9eacc9 ORC-Y75WZBY7HI.9d5adc. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TiB-16Wit.tdb (sha256 f17559a1695b8573672dc5b5e7dcd45d76788f554cdd25df56a3f5c4d79e27b8), phase TIB_B27. Ids, in value order: ORC-3M5ZMARNTY.8a5672 ORC-3RAC37UJEL.bfae0e ORC-GSTJZW4TCT.9b7ac8 ORC-IA7FZJZHY3.902cda ORC-N3YFVM7YFG.95d46b ORC-Y75WZBY7HI.197d4c. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -84,42 +84,42 @@
   "registry_phase": "phase:b-ti:tib-b27",
   "mapping": [
    {
-    "id": "ORC-3M5ZMARNTY.1756d8",
+    "id": "ORC-3M5ZMARNTY.8a5672",
     "compound": "TiB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-3RAC37UJEL.3de74e",
+    "id": "ORC-3RAC37UJEL.bfae0e",
     "compound": "TiB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-GSTJZW4TCT.1b308d",
+    "id": "ORC-GSTJZW4TCT.9b7ac8",
     "compound": "TiB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-IA7FZJZHY3.0fd3bc",
+    "id": "ORC-IA7FZJZHY3.902cda",
     "compound": "TiB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-N3YFVM7YFG.9eacc9",
+    "id": "ORC-N3YFVM7YFG.95d46b",
     "compound": "TiB",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-Y75WZBY7HI.9d5adc",
+    "id": "ORC-Y75WZBY7HI.197d4c",
     "compound": "TiB",
     "basis": "registry paper_label",
     "space_group": null,
@@ -168,7 +168,7 @@
      "value": -82.9,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3M5ZMARNTY.1756d8",
+    "id": "ORC-3M5ZMARNTY.8a5672",
     "compound": "TiB",
     "budget": {
      "sigma_printed": null,
@@ -208,7 +208,7 @@
      "value": -82.0,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3RAC37UJEL.3de74e",
+    "id": "ORC-3RAC37UJEL.bfae0e",
     "compound": "TiB",
     "budget": {
      "sigma_printed": null,
@@ -248,7 +248,7 @@
      "value": -78.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-GSTJZW4TCT.1b308d",
+    "id": "ORC-GSTJZW4TCT.9b7ac8",
     "compound": "TiB",
     "budget": {
      "sigma_printed": null,
@@ -288,7 +288,7 @@
      "value": -82.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-IA7FZJZHY3.0fd3bc",
+    "id": "ORC-IA7FZJZHY3.902cda",
     "compound": "TiB",
     "budget": {
      "sigma_printed": null,
@@ -328,7 +328,7 @@
      "value": -83.0,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-N3YFVM7YFG.9eacc9",
+    "id": "ORC-N3YFVM7YFG.95d46b",
     "compound": "TiB",
     "budget": {
      "sigma_printed": null,
@@ -368,7 +368,7 @@
      "value": -80.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Y75WZBY7HI.9d5adc",
+    "id": "ORC-Y75WZBY7HI.197d4c",
     "compound": "TiB",
     "budget": {
      "sigma_printed": null,

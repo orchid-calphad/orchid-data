@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-QVTPLSNWR4.43109e",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-QVTPLSNWR4.5be68b",
  "reference_states": {
   "MG": {
    "phase": "HCP_A3"
@@ -45,7 +45,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-QVTPLSNWR4.43109e",
+    "id": "ORC-QVTPLSNWR4.5be68b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2005.08.006"
    }
@@ -116,7 +116,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-QVTPLSNWR4.43109e",
+    "id": "ORC-QVTPLSNWR4.5be68b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

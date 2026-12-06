@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB DyB-20Li.tdb (sha256 2b087d63468004bcd11f563a11604547e0a350958ddd15d79d1ee302ef766086), phase DYB6_D21. Ids, in value order: ORC-VWHMPRAAJZ. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB DyB-20Li.tdb (sha256 2b087d63468004bcd11f563a11604547e0a350958ddd15d79d1ee302ef766086), phase DYB6_D21. Ids, in value order: ORC-VWHMPRAAJZ.ec7de6. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:b-dy:dyb6-d21",
   "mapping": [
    {
-    "id": "ORC-VWHMPRAAJZ",
+    "id": "ORC-VWHMPRAAJZ.ec7de6",
     "compound": "DyB6",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -38.558,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VWHMPRAAJZ",
+    "id": "ORC-VWHMPRAAJZ.ec7de6",
     "compound": "DyB6",
     "budget": {
      "sigma_printed": null,

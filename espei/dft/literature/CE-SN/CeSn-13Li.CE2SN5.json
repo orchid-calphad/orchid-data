@@ -48,7 +48,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeSn-13Li.tdb (sha256 e904f6ebf1c0060810fe4ce07f31af688a9b47a7593fd5d2ead61870bd06027b), phase CE2SN5. Ids, in value order: ORC-36FPBDVWMO.3edfa8 ORC-NWOXFOC7YJ.86b5d2. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeSn-13Li.tdb (sha256 e904f6ebf1c0060810fe4ce07f31af688a9b47a7593fd5d2ead61870bd06027b), phase CE2SN5. Ids, in value order: ORC-36FPBDVWMO.493869 ORC-NWOXFOC7YJ.5eb1ed. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -61,7 +61,7 @@
   "registry_phase": "phase:ce-sn:ce2sn5",
   "mapping": [
    {
-    "id": "ORC-36FPBDVWMO.3edfa8",
+    "id": "ORC-36FPBDVWMO.493869",
     "compound": "Ce2Sn5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-NWOXFOC7YJ.86b5d2",
+    "id": "ORC-NWOXFOC7YJ.5eb1ed",
     "compound": "Ce2Sn5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -125,7 +125,7 @@
      "value": -71.73,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-36FPBDVWMO.3edfa8",
+    "id": "ORC-36FPBDVWMO.493869",
     "compound": "Ce2Sn5",
     "budget": {
      "sigma_printed": null,
@@ -165,7 +165,7 @@
      "value": -58.15,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NWOXFOC7YJ.86b5d2",
+    "id": "ORC-NWOXFOC7YJ.5eb1ed",
     "compound": "Ce2Sn5",
     "budget": {
      "sigma_printed": null,

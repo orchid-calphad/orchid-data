@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaSn-05Car.tdb (sha256 b3f8ddc2d6b985adb78e73b819fcd25377b5e2b40aadfc225e74bd106f7a404a), phase CA36SN23. Ids, in value order: ORC-3KO4DSDZQ7. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaSn-05Car.tdb (sha256 b3f8ddc2d6b985adb78e73b819fcd25377b5e2b40aadfc225e74bd106f7a404a), phase CA36SN23. Ids, in value order: ORC-3KO4DSDZQ7.ee76aa. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ca-sn:ca36sn23",
   "mapping": [
    {
-    "id": "ORC-3KO4DSDZQ7",
+    "id": "ORC-3KO4DSDZQ7.ee76aa",
     "compound": "Ca36Sn23",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -66.2987,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3KO4DSDZQ7",
+    "id": "ORC-3KO4DSDZQ7.ee76aa",
     "compound": "Ca36Sn23",
     "budget": {
      "sigma_printed": null,

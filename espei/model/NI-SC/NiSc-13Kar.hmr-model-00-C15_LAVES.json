@@ -32,7 +32,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-LME2MZEPAM ORC-42RFQ4Q5BC",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-LME2MZEPAM.1c5431 ORC-42RFQ4Q5BC.946c1e",
  "reference_states": {
   "NI": {
    "phase": "FCC_A1"
@@ -72,13 +72,13 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-LME2MZEPAM",
+    "id": "ORC-LME2MZEPAM.1c5431",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2013.07.003",
     "measured_in": "doi:10.1016/j.calphad.2013.07.003"
    },
    {
-    "id": "ORC-42RFQ4Q5BC",
+    "id": "ORC-42RFQ4Q5BC.946c1e",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2013.07.003",
     "measured_in": "doi:10.1016/j.calphad.2013.07.003"
@@ -96,8 +96,8 @@
    {
     "dataset": "model/NI-SC/NiSc-13Kar.hmr-model-01-C15_LAVES.json",
     "ids": [
-     "ORC-5PWE35EFJX",
-     "ORC-VYLH3PZZZ7"
+     "ORC-5PWE35EFJX.f785e0",
+     "ORC-VYLH3PZZZ7.6d1800"
     ]
    }
   ]
@@ -177,12 +177,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-LME2MZEPAM",
+    "id": "ORC-LME2MZEPAM.1c5431",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-42RFQ4Q5BC",
+    "id": "ORC-42RFQ4Q5BC.946c1e",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

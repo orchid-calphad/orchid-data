@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-08Abe.tdb (sha256 ccf8c59d9ed25c09cd5a6869aaee7fa44cbd244587e83e3459535d9f210762f9), phase AL9IR2. Ids, in value order: ORC-BUMGVSBVX5.170cb9. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-08Abe.tdb (sha256 ccf8c59d9ed25c09cd5a6869aaee7fa44cbd244587e83e3459535d9f210762f9), phase AL9IR2. Ids, in value order: ORC-BUMGVSBVX5.2659e2. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:al-ir:al9ir2",
   "mapping": [
    {
-    "id": "ORC-BUMGVSBVX5.170cb9",
+    "id": "ORC-BUMGVSBVX5.2659e2",
     "compound": "Al9Ir2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -52.0,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BUMGVSBVX5.170cb9",
+    "id": "ORC-BUMGVSBVX5.2659e2",
     "compound": "Al9Ir2",
     "budget": {
      "sigma_printed": null,

@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7FHQW3MIEJ.914b84",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7FHQW3MIEJ.ce51d4",
  "orchid_model_evidence": {
   "tdb": {
    "name": "CrGe-10Liu.tdb",
@@ -63,12 +63,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-7FHQW3MIEJ.914b84",
+    "id": "ORC-7FHQW3MIEJ.ce51d4",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2009.11.001",
     "measured_in": "doi:10.1016/j.calphad.2009.11.001",
     "also_read_as": [
-     "ORC-7FHQW3MIEJ.914b84"
+     "ORC-7FHQW3MIEJ.ce51d4"
     ]
    }
   ],
@@ -136,7 +136,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-7FHQW3MIEJ.914b84",
+    "id": "ORC-7FHQW3MIEJ.ce51d4",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

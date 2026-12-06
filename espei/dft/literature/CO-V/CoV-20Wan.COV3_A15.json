@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoV-20Wan.tdb (sha256 37a72b9c68686fd928fae8526afec3c7ad341e36a208ffa0e06e483dc7f79b9b), phase COV3_A15. Ids, in value order: ORC-3SRRMHKM5B ORC-4T2NOFYF4Y ORC-RACHXT46RW ORC-YO25DK7EV4. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoV-20Wan.tdb (sha256 37a72b9c68686fd928fae8526afec3c7ad341e36a208ffa0e06e483dc7f79b9b), phase COV3_A15. Ids, in value order: ORC-3SRRMHKM5B.227127 ORC-4T2NOFYF4Y.037d1d ORC-RACHXT46RW.197668 ORC-YO25DK7EV4.4da5c3. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,28 +72,28 @@
   "registry_phase": "phase:co-v:cov3-a15",
   "mapping": [
    {
-    "id": "ORC-3SRRMHKM5B",
+    "id": "ORC-3SRRMHKM5B.227127",
     "compound": "CoV3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-4T2NOFYF4Y",
+    "id": "ORC-4T2NOFYF4Y.037d1d",
     "compound": "CoV3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-RACHXT46RW",
+    "id": "ORC-RACHXT46RW.197668",
     "compound": "CoV3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-YO25DK7EV4",
+    "id": "ORC-YO25DK7EV4.4da5c3",
     "compound": "CoV3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -142,7 +142,7 @@
      "value": 4.642,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3SRRMHKM5B",
+    "id": "ORC-3SRRMHKM5B.227127",
     "compound": "CoV3",
     "budget": {
      "sigma_printed": null,
@@ -182,7 +182,7 @@
      "value": -18.9595,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4T2NOFYF4Y",
+    "id": "ORC-4T2NOFYF4Y.037d1d",
     "compound": "CoV3",
     "budget": {
      "sigma_printed": null,
@@ -222,7 +222,7 @@
      "value": 9.1849,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-RACHXT46RW",
+    "id": "ORC-RACHXT46RW.197668",
     "compound": "CoV3",
     "budget": {
      "sigma_printed": null,
@@ -262,7 +262,7 @@
      "value": -2.6519,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-YO25DK7EV4",
+    "id": "ORC-YO25DK7EV4.4da5c3",
     "compound": "CoV3",
     "budget": {
      "sigma_printed": null,

@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TaB-18DaS.tdb (sha256 38b9b30e669c48fbfff13db9aec61bd75d07c91fc73008c561cae59b2a99cd72), phase TAB2_C32. Ids, in value order: ORC-5RNKJUQLXV ORC-FHP5CO6FS6. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TaB-18DaS.tdb (sha256 38b9b30e669c48fbfff13db9aec61bd75d07c91fc73008c561cae59b2a99cd72), phase TAB2_C32. Ids, in value order: ORC-5RNKJUQLXV.836fa3 ORC-FHP5CO6FS6.7bec82. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:b-ta:tab2-c32",
   "mapping": [
    {
-    "id": "ORC-5RNKJUQLXV",
+    "id": "ORC-5RNKJUQLXV.836fa3",
     "compound": "TaB2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-FHP5CO6FS6",
+    "id": "ORC-FHP5CO6FS6.7bec82",
     "compound": "TaB2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -67.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5RNKJUQLXV",
+    "id": "ORC-5RNKJUQLXV.836fa3",
     "compound": "TaB2",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -64.062,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-FHP5CO6FS6",
+    "id": "ORC-FHP5CO6FS6.7bec82",
     "compound": "TaB2",
     "budget": {
      "sigma_printed": null,

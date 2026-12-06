@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GaPt-09Wan.tdb (sha256 4b15a52b448c0356c528d63faa760b136150d37af72f2228ecb01c2434bf2d00), phase GA3PT5. Ids, in value order: ORC-JMZT6F2YOL. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GaPt-09Wan.tdb (sha256 4b15a52b448c0356c528d63faa760b136150d37af72f2228ecb01c2434bf2d00), phase GA3PT5. Ids, in value order: ORC-JMZT6F2YOL.7699ee. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ga-pt:ga3pt5",
   "mapping": [
    {
-    "id": "ORC-JMZT6F2YOL",
+    "id": "ORC-JMZT6F2YOL.7699ee",
     "compound": "Ga3Pt5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -56.16,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-JMZT6F2YOL",
+    "id": "ORC-JMZT6F2YOL.7699ee",
     "compound": "Ga3Pt5",
     "budget": {
      "sigma_printed": null,

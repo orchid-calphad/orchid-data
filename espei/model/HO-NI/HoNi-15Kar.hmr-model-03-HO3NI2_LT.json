@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GHBPJQM4XH.6b0426 ORC-KOSAEYIXBG.aebddf",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GHBPJQM4XH.65e3fa ORC-KOSAEYIXBG.5cf2df",
  "orchid_model_evidence": {
   "tdb": {
    "name": "HoNi-15Kar.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-GHBPJQM4XH.6b0426",
+    "id": "ORC-GHBPJQM4XH.65e3fa",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-014-4189-1",
     "measured_in": "doi:10.1007/s10973-014-4189-1",
@@ -70,11 +70,11 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-GHBPJQM4XH.6b0426"
+     "ORC-GHBPJQM4XH.65e3fa"
     ]
    },
    {
-    "id": "ORC-KOSAEYIXBG.aebddf",
+    "id": "ORC-KOSAEYIXBG.5cf2df",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-014-4189-1",
     "measured_in": "doi:10.1007/s10973-014-4189-1",
@@ -82,7 +82,7 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-KOSAEYIXBG.aebddf"
+     "ORC-KOSAEYIXBG.5cf2df"
     ]
    }
   ],
@@ -194,12 +194,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-GHBPJQM4XH.6b0426",
+    "id": "ORC-GHBPJQM4XH.65e3fa",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-KOSAEYIXBG.aebddf",
+    "id": "ORC-KOSAEYIXBG.5cf2df",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

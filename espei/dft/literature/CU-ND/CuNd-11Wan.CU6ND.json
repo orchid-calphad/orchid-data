@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuNd-11Wan.tdb (sha256 dcf3e69ab0b3b3bedeb769870ebd9a42533e2c8495449629059c35a327cc7c8b), phase CU6ND. Ids, in value order: ORC-T53L7WOGEF.37709c. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuNd-11Wan.tdb (sha256 dcf3e69ab0b3b3bedeb769870ebd9a42533e2c8495449629059c35a327cc7c8b), phase CU6ND. Ids, in value order: ORC-T53L7WOGEF.5156a0. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:cu-nd:cu6nd",
   "mapping": [
    {
-    "id": "ORC-T53L7WOGEF.37709c",
+    "id": "ORC-T53L7WOGEF.5156a0",
     "compound": "Cu6Nd",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -13.939,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-T53L7WOGEF.37709c",
+    "id": "ORC-T53L7WOGEF.5156a0",
     "compound": "Cu6Nd",
     "budget": {
      "sigma_printed": null,

@@ -65,7 +65,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeY-97Du.tdb (sha256 6ffcbf8e63537db7c8cd5750a5c9d980e3078175c98aacbbddd3e2f2c034b3a3), phase FE2Y_C15. Ids, in value order: ORC-5JJXMMJME6.30cd3e ORC-PCQ2OGESUG.aba3eb ORC-TRGBPRJC3Q.7968ed ORC-UOYPT6HQR5.907958 ORC-VZGTM7TYQ3.057816. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeY-97Du.tdb (sha256 6ffcbf8e63537db7c8cd5750a5c9d980e3078175c98aacbbddd3e2f2c034b3a3), phase FE2Y_C15. Ids, in value order: ORC-5JJXMMJME6.42a129 ORC-PCQ2OGESUG.0a33d9 ORC-TRGBPRJC3Q.72dab1 ORC-UOYPT6HQR5.671d58 ORC-VZGTM7TYQ3.347f23. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -78,35 +78,35 @@
   "registry_phase": "phase:fe-y:fe2y-c15",
   "mapping": [
    {
-    "id": "ORC-5JJXMMJME6.30cd3e",
+    "id": "ORC-5JJXMMJME6.42a129",
     "compound": "Fe2Y",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-PCQ2OGESUG.aba3eb",
+    "id": "ORC-PCQ2OGESUG.0a33d9",
     "compound": "Fe2Y",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-TRGBPRJC3Q.7968ed",
+    "id": "ORC-TRGBPRJC3Q.72dab1",
     "compound": "Fe2Y",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-UOYPT6HQR5.907958",
+    "id": "ORC-UOYPT6HQR5.671d58",
     "compound": "Fe2Y",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-VZGTM7TYQ3.057816",
+    "id": "ORC-VZGTM7TYQ3.347f23",
     "compound": "Fe2Y",
     "basis": "registry paper_label",
     "space_group": null,
@@ -157,7 +157,7 @@
      "value": -6.24,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5JJXMMJME6.30cd3e",
+    "id": "ORC-5JJXMMJME6.42a129",
     "compound": "Fe2Y",
     "budget": {
      "sigma_printed": null,
@@ -197,7 +197,7 @@
      "value": -5.92,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-PCQ2OGESUG.aba3eb",
+    "id": "ORC-PCQ2OGESUG.0a33d9",
     "compound": "Fe2Y",
     "budget": {
      "sigma_printed": null,
@@ -237,7 +237,7 @@
      "value": -7.87,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-TRGBPRJC3Q.7968ed",
+    "id": "ORC-TRGBPRJC3Q.72dab1",
     "compound": "Fe2Y",
     "budget": {
      "sigma_printed": null,
@@ -277,7 +277,7 @@
      "value": -6.048,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UOYPT6HQR5.907958",
+    "id": "ORC-UOYPT6HQR5.671d58",
     "compound": "Fe2Y",
     "budget": {
      "sigma_printed": null,
@@ -317,7 +317,7 @@
      "value": -7.646,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VZGTM7TYQ3.057816",
+    "id": "ORC-VZGTM7TYQ3.347f23",
     "compound": "Fe2Y",
     "budget": {
      "sigma_printed": null,

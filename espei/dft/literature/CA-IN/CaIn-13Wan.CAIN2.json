@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaIn-13Wan.tdb (sha256 79293c7821a91f29a4f49502c5907905d30c0242de9768dc75c00221a1e2f3f6), phase CAIN2. Ids, in value order: ORC-4GS3OXMYV3. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaIn-13Wan.tdb (sha256 79293c7821a91f29a4f49502c5907905d30c0242de9768dc75c00221a1e2f3f6), phase CAIN2. Ids, in value order: ORC-4GS3OXMYV3.166ff9. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ca-in:cain2",
   "mapping": [
    {
-    "id": "ORC-4GS3OXMYV3",
+    "id": "ORC-4GS3OXMYV3.166ff9",
     "compound": "CaIn2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -43.4,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4GS3OXMYV3",
+    "id": "ORC-4GS3OXMYV3.166ff9",
     "compound": "CaIn2",
     "budget": {
      "sigma_printed": null,

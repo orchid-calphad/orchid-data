@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuHf-06Lia.tdb (sha256 0c635db89455db2193d2338dc7c2c7254656d48062f08f84dc42892948b58442), phase CUHF2. Ids, in value order: ORC-7OJKQR5NMN.64a4de ORC-I6SVGJPAHK.b240cd ORC-LZMH32MA65.59d25b. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuHf-06Lia.tdb (sha256 0c635db89455db2193d2338dc7c2c7254656d48062f08f84dc42892948b58442), phase CUHF2. Ids, in value order: ORC-7OJKQR5NMN.b8cfd0 ORC-I6SVGJPAHK.287f85 ORC-LZMH32MA65.4e834a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:cu-hf:cuhf2",
   "mapping": [
    {
-    "id": "ORC-7OJKQR5NMN.64a4de",
+    "id": "ORC-7OJKQR5NMN.b8cfd0",
     "compound": "CuHf2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-I6SVGJPAHK.b240cd",
+    "id": "ORC-I6SVGJPAHK.287f85",
     "compound": "CuHf2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-LZMH32MA65.59d25b",
+    "id": "ORC-LZMH32MA65.4e834a",
     "compound": "CuHf2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -15.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-7OJKQR5NMN.64a4de",
+    "id": "ORC-7OJKQR5NMN.b8cfd0",
     "compound": "CuHf2",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -16.22,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-I6SVGJPAHK.b240cd",
+    "id": "ORC-I6SVGJPAHK.287f85",
     "compound": "CuHf2",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -16.36,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-LZMH32MA65.59d25b",
+    "id": "ORC-LZMH32MA65.4e834a",
     "compound": "CuHf2",
     "budget": {
      "sigma_printed": null,

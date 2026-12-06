@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SiSr-11Li-ass.tdb (sha256 c699e96af0535a4cdf0d4ca9e862d17848c11836e39c4d70142df771f249e28b), phase SISR_B33. Ids, in value order: ORC-5VW6EUBSRK.174c2f ORC-NKXN5K3V73.1dcd40 ORC-R5R6OJDLAW.254b80. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SiSr-11Li-ass.tdb (sha256 c699e96af0535a4cdf0d4ca9e862d17848c11836e39c4d70142df771f249e28b), phase SISR_B33. Ids, in value order: ORC-5VW6EUBSRK.859025 ORC-NKXN5K3V73.69ffb4 ORC-R5R6OJDLAW.01dee2. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,18 +66,18 @@
   "registry_phase": "phase:si-sr:sisr-b33",
   "mapping": [
    {
-    "id": "ORC-5VW6EUBSRK.174c2f",
+    "id": "ORC-5VW6EUBSRK.859025",
     "compound": "SiSr",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null,
     "also_read_as": [
-     "ORC-ZFGCMVYTPX.bdc602"
+     "ORC-ZFGCMVYTPX.ded440"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-5VW6EUBSRK.174c2f",
+     "canonical_id": "ORC-5VW6EUBSRK.859025",
      "alias_ids": [
-      "ORC-ZFGCMVYTPX.bdc602"
+      "ORC-ZFGCMVYTPX.ded440"
      ],
      "role": "canonical",
      "basis": "Garay et al. CALPHAD 2009 Table 2 reports -46.9 kJ/mol-atom for SrSi in the first-principles GGA column. Li et al. 2011 Table 2 repeats -46.9 as GGA and cites Garay et al. J. Alloys Compd. 484 (2009) 822-831. That original Table 4 reports -46.89 in the GGA column, rounding to -46.9; the CALPHAD paper also cites that calculation paper as reference 29. The two retained reports refer to the same SrSi GGA result.",
@@ -112,25 +112,25 @@
     }
    },
    {
-    "id": "ORC-NKXN5K3V73.1dcd40",
+    "id": "ORC-NKXN5K3V73.69ffb4",
     "compound": "SiSr",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-R5R6OJDLAW.254b80",
+    "id": "ORC-R5R6OJDLAW.01dee2",
     "compound": "SiSr",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null,
     "also_read_as": [
-     "ORC-VDSFOJ7ZWT.428991"
+     "ORC-VDSFOJ7ZWT.c26b9d"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-R5R6OJDLAW.254b80",
+     "canonical_id": "ORC-R5R6OJDLAW.01dee2",
      "alias_ids": [
-      "ORC-VDSFOJ7ZWT.428991"
+      "ORC-VDSFOJ7ZWT.c26b9d"
      ],
      "role": "canonical",
      "basis": "Li et al. 2011 Table 2 repeats the same compound-specific GGA/LDA values reported in Garay et al. CALPHAD 2009 Table 2; the method and phase match. Preserve both reports and count the earlier available reporting record once.",
@@ -202,7 +202,7 @@
      "value": -46.9,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5VW6EUBSRK.174c2f",
+    "id": "ORC-5VW6EUBSRK.859025",
     "compound": "SiSr",
     "budget": {
      "sigma_printed": null,
@@ -242,7 +242,7 @@
      "value": -46.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NKXN5K3V73.1dcd40",
+    "id": "ORC-NKXN5K3V73.69ffb4",
     "compound": "SiSr",
     "budget": {
      "sigma_printed": null,
@@ -282,7 +282,7 @@
      "value": -53.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-R5R6OJDLAW.254b80",
+    "id": "ORC-R5R6OJDLAW.01dee2",
     "compound": "SiSr",
     "budget": {
      "sigma_printed": null,

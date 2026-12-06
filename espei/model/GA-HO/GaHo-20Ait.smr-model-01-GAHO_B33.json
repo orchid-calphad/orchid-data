@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3SUM5ZPBIZ.54ab5f ORC-SY5E5O2KBQ.125d1d ORC-HZOEXL73WS.ba155e",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3SUM5ZPBIZ.86af4f ORC-SY5E5O2KBQ.b4a8cf ORC-HZOEXL73WS.06f882",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GaHo-20Ait.tdb",
@@ -62,30 +62,30 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-3SUM5ZPBIZ.54ab5f",
+    "id": "ORC-3SUM5ZPBIZ.86af4f",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
     "also_read_as": [
-     "ORC-3SUM5ZPBIZ.54ab5f"
+     "ORC-3SUM5ZPBIZ.86af4f"
     ]
    },
    {
-    "id": "ORC-SY5E5O2KBQ.125d1d",
+    "id": "ORC-SY5E5O2KBQ.b4a8cf",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
     "also_read_as": [
-     "ORC-SY5E5O2KBQ.125d1d"
+     "ORC-SY5E5O2KBQ.b4a8cf"
     ]
    },
    {
-    "id": "ORC-HZOEXL73WS.ba155e",
+    "id": "ORC-HZOEXL73WS.06f882",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
     "also_read_as": [
-     "ORC-HZOEXL73WS.ba155e"
+     "ORC-HZOEXL73WS.06f882"
     ]
    }
   ],
@@ -221,17 +221,17 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-3SUM5ZPBIZ.54ab5f",
+    "id": "ORC-3SUM5ZPBIZ.86af4f",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-SY5E5O2KBQ.125d1d",
+    "id": "ORC-SY5E5O2KBQ.b4a8cf",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-HZOEXL73WS.ba155e",
+    "id": "ORC-HZOEXL73WS.06f882",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

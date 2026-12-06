@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCa-23Hal.tdb (sha256 b7006b968c68038039c6fee8c9099584693c304b5982ee207a058d1253ad64e0), phase AL4CA_D13. Ids, in value order: ORC-2KOSDBV2KV.80c689 ORC-72BYE267EP.c00d79 ORC-ARDICSAW5Q.302cb1 ORC-J5T6TBKDML.ce13f5. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCa-23Hal.tdb (sha256 b7006b968c68038039c6fee8c9099584693c304b5982ee207a058d1253ad64e0), phase AL4CA_D13. Ids, in value order: ORC-2KOSDBV2KV.7a7202 ORC-72BYE267EP.7ff46f ORC-ARDICSAW5Q.1d40f0 ORC-J5T6TBKDML.3d97af. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,28 +72,28 @@
   "registry_phase": "phase:al-ca:al4ca-d13",
   "mapping": [
    {
-    "id": "ORC-2KOSDBV2KV.80c689",
+    "id": "ORC-2KOSDBV2KV.7a7202",
     "compound": "Al4Ca",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-72BYE267EP.c00d79",
+    "id": "ORC-72BYE267EP.7ff46f",
     "compound": "Al4Ca",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ARDICSAW5Q.302cb1",
+    "id": "ORC-ARDICSAW5Q.1d40f0",
     "compound": "Al4Ca",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-J5T6TBKDML.ce13f5",
+    "id": "ORC-J5T6TBKDML.3d97af",
     "compound": "Al4Ca",
     "basis": "registry paper_label",
     "space_group": null,
@@ -142,7 +142,7 @@
      "value": -19.208,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-2KOSDBV2KV.80c689",
+    "id": "ORC-2KOSDBV2KV.7a7202",
     "compound": "Al4Ca",
     "budget": {
      "sigma_printed": null,
@@ -182,7 +182,7 @@
      "value": -19.56,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-72BYE267EP.c00d79",
+    "id": "ORC-72BYE267EP.7ff46f",
     "compound": "Al4Ca",
     "budget": {
      "sigma_printed": null,
@@ -222,7 +222,7 @@
      "value": -20.034,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ARDICSAW5Q.302cb1",
+    "id": "ORC-ARDICSAW5Q.1d40f0",
     "compound": "Al4Ca",
     "budget": {
      "sigma_printed": null,
@@ -262,7 +262,7 @@
      "value": -21.615,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-J5T6TBKDML.ce13f5",
+    "id": "ORC-J5T6TBKDML.3d97af",
     "compound": "Al4Ca",
     "budget": {
      "sigma_printed": null,

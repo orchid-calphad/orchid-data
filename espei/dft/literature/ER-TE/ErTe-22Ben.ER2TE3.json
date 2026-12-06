@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ErTe-22Ben.tdb (sha256 f2f2246d321ba2f9d67d4cff558e27fb59a6d0643cf094a02b3ba8914d27d9d5), phase ER2TE3. Ids, in value order: ORC-HPKJF6GDPI ORC-JUOO7MQ5EN ORC-SC3LCWNFYX. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ErTe-22Ben.tdb (sha256 f2f2246d321ba2f9d67d4cff558e27fb59a6d0643cf094a02b3ba8914d27d9d5), phase ER2TE3. Ids, in value order: ORC-HPKJF6GDPI.d6471f ORC-JUOO7MQ5EN.f50446 ORC-SC3LCWNFYX.10dfa2. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:er-te:er2te3",
   "mapping": [
    {
-    "id": "ORC-HPKJF6GDPI",
+    "id": "ORC-HPKJF6GDPI.d6471f",
     "compound": "Er2Te3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-JUOO7MQ5EN",
+    "id": "ORC-JUOO7MQ5EN.f50446",
     "compound": "Er2Te3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-SC3LCWNFYX",
+    "id": "ORC-SC3LCWNFYX.10dfa2",
     "compound": "Er2Te3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -133.951,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-HPKJF6GDPI",
+    "id": "ORC-HPKJF6GDPI.d6471f",
     "compound": "Er2Te3",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -133.731,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-JUOO7MQ5EN",
+    "id": "ORC-JUOO7MQ5EN.f50446",
     "compound": "Er2Te3",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -157.965,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-SC3LCWNFYX",
+    "id": "ORC-SC3LCWNFYX.10dfa2",
     "compound": "Er2Te3",
     "budget": {
      "sigma_printed": null,

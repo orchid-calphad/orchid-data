@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-RWT7INYSDC",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-RWT7INYSDC.c32f18",
  "reference_states": {
   "CO": {
    "phase": "HCP_A3"
@@ -46,7 +46,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-RWT7INYSDC",
+    "id": "ORC-RWT7INYSDC.c32f18",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/0364-5916(83)90030-5"
@@ -112,7 +112,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-RWT7INYSDC",
+    "id": "ORC-RWT7INYSDC.c32f18",
     "phase": "CO5GE3_B82",
     "x": 0.375,
     "T_K": 298.15
@@ -125,7 +125,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-RWT7INYSDC",
+    "id": "ORC-RWT7INYSDC.c32f18",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

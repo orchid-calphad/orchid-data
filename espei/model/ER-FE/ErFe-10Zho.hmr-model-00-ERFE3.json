@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-COS2QTPNWM",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-COS2QTPNWM.d91603",
  "orchid_model_evidence": {
   "tdb": {
    "name": "ErFe-10Zho.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-COS2QTPNWM",
+    "id": "ORC-COS2QTPNWM.d91603",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.physb.2010.05.046",
     "measured_in": "doi:10.1016/j.physb.2010.05.046"
@@ -150,7 +150,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-COS2QTPNWM",
+    "id": "ORC-COS2QTPNWM.d91603",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-JEHXCEXTYA.710b91",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-JEHXCEXTYA.243439",
  "orchid_model_evidence": {
   "tdb": {
    "name": "CoO-03Che-LB.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-JEHXCEXTYA.710b91",
+    "id": "ORC-JEHXCEXTYA.243439",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497103770330514",
     "measured_in": "doi:10.1361/105497103770330514"
@@ -131,7 +131,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-JEHXCEXTYA.710b91",
+    "id": "ORC-JEHXCEXTYA.243439",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiSe-18Pet.tdb (sha256 786c91341c5c9003b78f7acd17d95196b5acf47c433390d9b5a82956eda3acb8), phase BI3SE2. Ids, in value order: ORC-REKUR5QNIQ. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiSe-18Pet.tdb (sha256 786c91341c5c9003b78f7acd17d95196b5acf47c433390d9b5a82956eda3acb8), phase BI3SE2. Ids, in value order: ORC-REKUR5QNIQ.3c968a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:bi-se:bi3se2",
   "mapping": [
    {
-    "id": "ORC-REKUR5QNIQ",
+    "id": "ORC-REKUR5QNIQ.3c968a",
     "compound": "Bi3Se2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -24.893,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-REKUR5QNIQ",
+    "id": "ORC-REKUR5QNIQ.3c968a",
     "compound": "Bi3Se2",
     "budget": {
      "sigma_printed": null,

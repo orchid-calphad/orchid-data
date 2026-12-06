@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SiV-08Zha.tdb (sha256 d01d1621f6968f15e8ca1175cee9277ffbac8337f3e6073954f8c4df9ac13dde), phase SIV3_A15. Ids, in value order: ORC-5HU4OWBS3U. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SiV-08Zha.tdb (sha256 d01d1621f6968f15e8ca1175cee9277ffbac8337f3e6073954f8c4df9ac13dde), phase SIV3_A15. Ids, in value order: ORC-5HU4OWBS3U.ae2f3f. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:si-v:siv3-a15",
   "mapping": [
    {
-    "id": "ORC-5HU4OWBS3U",
+    "id": "ORC-5HU4OWBS3U.ae2f3f",
     "compound": "SiV3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -105,7 +105,7 @@
      "value": -45.23,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5HU4OWBS3U",
+    "id": "ORC-5HU4OWBS3U.ae2f3f",
     "compound": "SiV3",
     "budget": {
      "sigma_printed": null,

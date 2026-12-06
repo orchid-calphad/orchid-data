@@ -43,7 +43,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MoSi-24Cze.tdb (sha256 32b092a51a624188d640ee98396ae3ac93543da8b8e0a659f4ff0f0ee72672d7), phase MO3SI_A15. Ids, in value order: ORC-B4U5NKBG4O. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MoSi-24Cze.tdb (sha256 32b092a51a624188d640ee98396ae3ac93543da8b8e0a659f4ff0f0ee72672d7), phase MO3SI_A15. Ids, in value order: ORC-B4U5NKBG4O.ad2619. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -56,7 +56,7 @@
   "registry_phase": "phase:mo-si:mo3si-a15",
   "mapping": [
    {
-    "id": "ORC-B4U5NKBG4O",
+    "id": "ORC-B4U5NKBG4O.ad2619",
     "compound": "Mo3Si",
     "basis": "registry paper_label",
     "space_group": null,
@@ -105,7 +105,7 @@
      "value": -29.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-B4U5NKBG4O",
+    "id": "ORC-B4U5NKBG4O.ad2619",
     "compound": "Mo3Si",
     "budget": {
      "sigma_printed": null,

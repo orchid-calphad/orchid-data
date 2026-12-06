@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB DyB-20Li.tdb (sha256 2b087d63468004bcd11f563a11604547e0a350958ddd15d79d1ee302ef766086), phase DYB4_D1E. Ids, in value order: ORC-L2UMAADW6F ORC-TENQ3OWTJ4. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB DyB-20Li.tdb (sha256 2b087d63468004bcd11f563a11604547e0a350958ddd15d79d1ee302ef766086), phase DYB4_D1E. Ids, in value order: ORC-L2UMAADW6F.1c579e ORC-TENQ3OWTJ4.a3a928. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:b-dy:dyb4-d1e",
   "mapping": [
    {
-    "id": "ORC-L2UMAADW6F",
+    "id": "ORC-L2UMAADW6F.1c579e",
     "compound": "DyB4",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-TENQ3OWTJ4",
+    "id": "ORC-TENQ3OWTJ4.a3a928",
     "compound": "DyB4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -57.596,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-L2UMAADW6F",
+    "id": "ORC-L2UMAADW6F.1c579e",
     "compound": "DyB4",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -57.692,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-TENQ3OWTJ4",
+    "id": "ORC-TENQ3OWTJ4.a3a928",
     "compound": "DyB4",
     "budget": {
      "sigma_printed": null,

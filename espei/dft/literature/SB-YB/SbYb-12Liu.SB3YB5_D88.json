@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SbYb-12Liu.tdb (sha256 9665ec0dd33d9b48560ace0ca7dd0ab396ca637cb94d4dc51d6859feed0fd056), phase SB3YB5_D88. Ids, in value order: ORC-HWLIUSGHL7.0926ff ORC-HWLIUSGHL7.8c7b92. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SbYb-12Liu.tdb (sha256 9665ec0dd33d9b48560ace0ca7dd0ab396ca637cb94d4dc51d6859feed0fd056), phase SB3YB5_D88. Ids, in value order: ORC-HWLIUSGHL7.04f08a ORC-HWLIUSGHL7.a6a956. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:sb-yb:sb3yb5-d88",
   "mapping": [
    {
-    "id": "ORC-HWLIUSGHL7.0926ff",
+    "id": "ORC-HWLIUSGHL7.04f08a",
     "compound": "Sb3Yb5",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-HWLIUSGHL7.8c7b92",
+    "id": "ORC-HWLIUSGHL7.a6a956",
     "compound": "Sb3Yb5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -98.48,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-HWLIUSGHL7.0926ff",
+    "id": "ORC-HWLIUSGHL7.04f08a",
     "compound": "Sb3Yb5",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -98.48,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-HWLIUSGHL7.8c7b92",
+    "id": "ORC-HWLIUSGHL7.a6a956",
     "compound": "Sb3Yb5",
     "budget": {
      "sigma_printed": null,

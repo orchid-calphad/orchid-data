@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ZOETWXEEKG.bc6dff",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ZOETWXEEKG.b91ac1",
  "orchid_model_evidence": {
   "tdb": {
    "name": "FeLu-14Kar.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-ZOETWXEEKG.bc6dff",
+    "id": "ORC-ZOETWXEEKG.b91ac1",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2014.01.003",
     "measured_in": "doi:10.1016/j.calphad.2014.01.003"
@@ -127,7 +127,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-ZOETWXEEKG.bc6dff",
+    "id": "ORC-ZOETWXEEKG.b91ac1",
     "phase": "FE17LU2_LT",
     "x": 0.105263,
     "T_K": 298.15
@@ -140,7 +140,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-ZOETWXEEKG.bc6dff",
+    "id": "ORC-ZOETWXEEKG.b91ac1",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

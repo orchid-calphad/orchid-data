@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HINQXKCPZ7.704731",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HINQXKCPZ7.35662b",
  "orchid_model_evidence": {
   "tdb": {
    "name": "FeY-17Sae.tdb",
@@ -60,12 +60,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-HINQXKCPZ7.704731",
+    "id": "ORC-HINQXKCPZ7.35662b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-017-0574-3",
     "measured_in": "doi:10.1007/s11669-017-0574-3",
     "also_read_as": [
-     "ORC-HINQXKCPZ7.704731"
+     "ORC-HINQXKCPZ7.35662b"
     ]
    }
   ],
@@ -81,7 +81,7 @@
    {
     "dataset": "model/FE-Y/FeY-17Sae.hmr-model-09-FE3Y.json",
     "ids": [
-     "ORC-N5BIUSXTPY.910f4e"
+     "ORC-N5BIUSXTPY.5a3f26"
     ]
    }
   ]
@@ -161,7 +161,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-HINQXKCPZ7.704731",
+    "id": "ORC-HINQXKCPZ7.35662b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LuB-20Li.tdb (sha256 209af1f02647e3d6d3be599e69d9aa858d5fca89b7c5cfc7371be49da2d13838), phase LUB4_D1E. Ids, in value order: ORC-AXSE4QOIJR ORC-LWVKQ32KMU ORC-OBDJF6M53L. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LuB-20Li.tdb (sha256 209af1f02647e3d6d3be599e69d9aa858d5fca89b7c5cfc7371be49da2d13838), phase LUB4_D1E. Ids, in value order: ORC-AXSE4QOIJR.220e63 ORC-LWVKQ32KMU.adbc59 ORC-OBDJF6M53L.ba63ad. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:b-lu:lub4-d1e",
   "mapping": [
    {
-    "id": "ORC-AXSE4QOIJR",
+    "id": "ORC-AXSE4QOIJR.220e63",
     "compound": "LuB4",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-LWVKQ32KMU",
+    "id": "ORC-LWVKQ32KMU.adbc59",
     "compound": "LuB4",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-OBDJF6M53L",
+    "id": "ORC-OBDJF6M53L.ba63ad",
     "compound": "LuB4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -53.75,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-AXSE4QOIJR",
+    "id": "ORC-AXSE4QOIJR.220e63",
     "compound": "LuB4",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -53.558,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-LWVKQ32KMU",
+    "id": "ORC-LWVKQ32KMU.adbc59",
     "compound": "LuB4",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -53.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-OBDJF6M53L",
+    "id": "ORC-OBDJF6M53L.ba63ad",
     "compound": "LuB4",
     "budget": {
      "sigma_printed": null,

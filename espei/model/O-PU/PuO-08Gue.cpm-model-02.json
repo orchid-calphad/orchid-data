@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-LWEXDRW5FQ.28cd23",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-LWEXDRW5FQ.186a2d",
  "orchid_model_evidence": {
   "tdb": {
    "name": "PuO-08Gue.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-LWEXDRW5FQ.28cd23",
+    "id": "ORC-LWEXDRW5FQ.186a2d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jnucmat.2008.06.013",
     "measured_in": "doi:10.1016/j.jnucmat.2008.06.013"
@@ -131,7 +131,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-LWEXDRW5FQ.28cd23",
+    "id": "ORC-LWEXDRW5FQ.186a2d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

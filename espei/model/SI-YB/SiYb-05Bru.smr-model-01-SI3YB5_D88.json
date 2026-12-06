@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7R5RIVEM5Z.02c17e",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7R5RIVEM5Z.89511b",
  "orchid_model_evidence": {
   "tdb": {
    "name": "SiYb-05Bru.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-7R5RIVEM5Z.02c17e",
+    "id": "ORC-7R5RIVEM5Z.89511b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2005.06.004",
     "measured_in": "doi:10.1016/j.calphad.2005.06.004"
@@ -151,7 +151,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-7R5RIVEM5Z.02c17e",
+    "id": "ORC-7R5RIVEM5Z.89511b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

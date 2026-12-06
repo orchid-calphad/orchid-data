@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiSe-20Che.tdb (sha256 3896c882c74c844786ec3c9eaa72d3773fe6713a2ba0949b1319cc8f5d9abbf9), phase BI2SE3_C33. Ids, in value order: ORC-F6WPSSDUDS ORC-QQOHUOXWAB ORC-RLXLRHKT2M. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiSe-20Che.tdb (sha256 3896c882c74c844786ec3c9eaa72d3773fe6713a2ba0949b1319cc8f5d9abbf9), phase BI2SE3_C33. Ids, in value order: ORC-F6WPSSDUDS.73f984 ORC-QQOHUOXWAB.c040f9 ORC-RLXLRHKT2M.39f282. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:bi-se:bi2se3-c33",
   "mapping": [
    {
-    "id": "ORC-F6WPSSDUDS",
+    "id": "ORC-F6WPSSDUDS.73f984",
     "compound": "Bi2Se3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-QQOHUOXWAB",
+    "id": "ORC-QQOHUOXWAB.c040f9",
     "compound": "Bi2Se3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-RLXLRHKT2M",
+    "id": "ORC-RLXLRHKT2M.39f282",
     "compound": "Bi2Se3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -37.437,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-F6WPSSDUDS",
+    "id": "ORC-F6WPSSDUDS.73f984",
     "compound": "Bi2Se3",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -66.479,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-QQOHUOXWAB",
+    "id": "ORC-QQOHUOXWAB.c040f9",
     "compound": "Bi2Se3",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -39.764,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-RLXLRHKT2M",
+    "id": "ORC-RLXLRHKT2M.39f282",
     "compound": "Bi2Se3",
     "budget": {
      "sigma_printed": null,

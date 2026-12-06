@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TiZn-06Doi.tdb (sha256 56c07b98ef2ea8d3c87c2849ad57050fa919fa029eb82dcd8032097c4811447d), phase TIZN_B2. Ids, in value order: ORC-67NT5PHT77. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB TiZn-06Doi.tdb (sha256 56c07b98ef2ea8d3c87c2849ad57050fa919fa029eb82dcd8032097c4811447d), phase TIZN_B2. Ids, in value order: ORC-67NT5PHT77.4449e6. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ti-zn:tizn-b2",
   "mapping": [
    {
-    "id": "ORC-67NT5PHT77",
+    "id": "ORC-67NT5PHT77.4449e6",
     "compound": "TiZn",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -25.4,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-67NT5PHT77",
+    "id": "ORC-67NT5PHT77.4449e6",
     "compound": "TiZn",
     "budget": {
      "sigma_printed": null,

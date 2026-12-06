@@ -95,7 +95,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MgPb-14Zha-sub.tdb (sha256 715ddff6aaa4430b25aa0f8cdf6aaf3cedba16a959a325ee2296dd0115216f95), phase MG2PB_C1. Ids, in value order: ORC-3UZCHZNEXO.73fa6b ORC-3UZCHZNEXO.d73652 ORC-52NEUIMXXM.67b2a3 ORC-52NEUIMXXM.75397e ORC-BWSJBFCMPP.02d7e8 ORC-BWSJBFCMPP.a54de9 ORC-MEFBATBWAD.aa99c6 ORC-MEFBATBWAD.d41c01 ORC-ZUMCL4UJPS.5bc953 ORC-ZUMCL4UJPS.990fb4. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MgPb-14Zha-sub.tdb (sha256 715ddff6aaa4430b25aa0f8cdf6aaf3cedba16a959a325ee2296dd0115216f95), phase MG2PB_C1. Ids, in value order: ORC-3UZCHZNEXO.a2751e ORC-3UZCHZNEXO.627420 ORC-52NEUIMXXM.dad9cd ORC-52NEUIMXXM.9b18dd ORC-BWSJBFCMPP.43eca3 ORC-BWSJBFCMPP.8feca8 ORC-MEFBATBWAD.95dbb1 ORC-MEFBATBWAD.f1d024 ORC-ZUMCL4UJPS.fa6e37 ORC-ZUMCL4UJPS.ece138. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -108,70 +108,70 @@
   "registry_phase": "phase:mg-pb:mg2pb-c1",
   "mapping": [
    {
-    "id": "ORC-3UZCHZNEXO.73fa6b",
+    "id": "ORC-3UZCHZNEXO.a2751e",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-3UZCHZNEXO.d73652",
+    "id": "ORC-3UZCHZNEXO.627420",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-52NEUIMXXM.67b2a3",
+    "id": "ORC-52NEUIMXXM.dad9cd",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-52NEUIMXXM.75397e",
+    "id": "ORC-52NEUIMXXM.9b18dd",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-BWSJBFCMPP.02d7e8",
+    "id": "ORC-BWSJBFCMPP.43eca3",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-BWSJBFCMPP.a54de9",
+    "id": "ORC-BWSJBFCMPP.8feca8",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-MEFBATBWAD.aa99c6",
+    "id": "ORC-MEFBATBWAD.95dbb1",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-MEFBATBWAD.d41c01",
+    "id": "ORC-MEFBATBWAD.f1d024",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ZUMCL4UJPS.5bc953",
+    "id": "ORC-ZUMCL4UJPS.fa6e37",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ZUMCL4UJPS.990fb4",
+    "id": "ORC-ZUMCL4UJPS.ece138",
     "compound": "Mg2Pb",
     "basis": "registry paper_label",
     "space_group": null,
@@ -220,7 +220,7 @@
      "value": -6.078,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3UZCHZNEXO.73fa6b",
+    "id": "ORC-3UZCHZNEXO.a2751e",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -260,7 +260,7 @@
      "value": -6.078575924,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3UZCHZNEXO.d73652",
+    "id": "ORC-3UZCHZNEXO.627420",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -300,7 +300,7 @@
      "value": -4.245,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-52NEUIMXXM.67b2a3",
+    "id": "ORC-52NEUIMXXM.dad9cd",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -340,7 +340,7 @@
      "value": -4.245354613,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-52NEUIMXXM.75397e",
+    "id": "ORC-52NEUIMXXM.9b18dd",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -380,7 +380,7 @@
      "value": -11.67472519,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BWSJBFCMPP.02d7e8",
+    "id": "ORC-BWSJBFCMPP.43eca3",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -420,7 +420,7 @@
      "value": -11.674,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BWSJBFCMPP.a54de9",
+    "id": "ORC-BWSJBFCMPP.8feca8",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -460,7 +460,7 @@
      "value": -5.978,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-MEFBATBWAD.aa99c6",
+    "id": "ORC-MEFBATBWAD.95dbb1",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -500,7 +500,7 @@
      "value": -5.972442058,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-MEFBATBWAD.d41c01",
+    "id": "ORC-MEFBATBWAD.f1d024",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -540,7 +540,7 @@
      "value": -6.136467123,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZUMCL4UJPS.5bc953",
+    "id": "ORC-ZUMCL4UJPS.fa6e37",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,
@@ -580,7 +580,7 @@
      "value": -6.136,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZUMCL4UJPS.990fb4",
+    "id": "ORC-ZUMCL4UJPS.ece138",
     "compound": "Mg2Pb",
     "budget": {
      "sigma_printed": null,

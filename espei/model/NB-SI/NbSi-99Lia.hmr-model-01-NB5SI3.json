@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-QSJXR2PWWX",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-QSJXR2PWWX.55a116",
  "orchid_model_evidence": {
   "tdb": {
    "name": "NbSi-99Lia.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-QSJXR2PWWX",
+    "id": "ORC-QSJXR2PWWX.55a116",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2004.03.011",
     "measured_in": "doi:10.1016/s0966-9795(98)00073-9"
@@ -80,7 +80,7 @@
    {
     "dataset": "model/NB-SI/NbSi-99Lia.hmr-model-04-NB5SI3.json",
     "ids": [
-     "ORC-SL47WER6XI"
+     "ORC-SL47WER6XI.07d775"
     ]
    }
   ]
@@ -160,7 +160,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-QSJXR2PWWX",
+    "id": "ORC-QSJXR2PWWX.55a116",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

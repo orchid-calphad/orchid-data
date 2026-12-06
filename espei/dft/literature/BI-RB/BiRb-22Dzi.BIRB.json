@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiRb-22Dzi.tdb (sha256 01fb3aa5b0cccfc6bf479aa7d66f33be3a3088cdcaae5029bef66599cddd608b), phase BIRB. Ids, in value order: ORC-ODSRRXR4DB.518c40 ORC-WDCIWRCJKL.0cdd4b. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiRb-22Dzi.tdb (sha256 01fb3aa5b0cccfc6bf479aa7d66f33be3a3088cdcaae5029bef66599cddd608b), phase BIRB. Ids, in value order: ORC-ODSRRXR4DB.219b7d ORC-WDCIWRCJKL.4bb1b2. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:bi-rb:birb",
   "mapping": [
    {
-    "id": "ORC-ODSRRXR4DB.518c40",
+    "id": "ORC-ODSRRXR4DB.219b7d",
     "compound": "BiRb",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-WDCIWRCJKL.0cdd4b",
+    "id": "ORC-WDCIWRCJKL.4bb1b2",
     "compound": "BiRb",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -35.056,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ODSRRXR4DB.518c40",
+    "id": "ORC-ODSRRXR4DB.219b7d",
     "compound": "BiRb",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -38.131,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-WDCIWRCJKL.0cdd4b",
+    "id": "ORC-WDCIWRCJKL.4bb1b2",
     "compound": "BiRb",
     "budget": {
      "sigma_printed": null,

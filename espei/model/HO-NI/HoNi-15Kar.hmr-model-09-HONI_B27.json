@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7L2GDTIKOR.1d9de5 ORC-E3ZO53RNRF.0f0ad3",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7L2GDTIKOR.bd7265 ORC-E3ZO53RNRF.a22c97",
  "orchid_model_evidence": {
   "tdb": {
    "name": "HoNi-15Kar.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-7L2GDTIKOR.1d9de5",
+    "id": "ORC-7L2GDTIKOR.bd7265",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-014-4189-1",
     "measured_in": "doi:10.1007/s10973-014-4189-1",
@@ -70,11 +70,11 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-7L2GDTIKOR.1d9de5"
+     "ORC-7L2GDTIKOR.bd7265"
     ]
    },
    {
-    "id": "ORC-E3ZO53RNRF.0f0ad3",
+    "id": "ORC-E3ZO53RNRF.a22c97",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-014-4189-1",
     "measured_in": "doi:10.1007/s10973-014-4189-1",
@@ -82,7 +82,7 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-E3ZO53RNRF.0f0ad3"
+     "ORC-E3ZO53RNRF.a22c97"
     ]
    }
   ],
@@ -194,12 +194,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-7L2GDTIKOR.1d9de5",
+    "id": "ORC-7L2GDTIKOR.bd7265",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-E3ZO53RNRF.0f0ad3",
+    "id": "ORC-E3ZO53RNRF.a22c97",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

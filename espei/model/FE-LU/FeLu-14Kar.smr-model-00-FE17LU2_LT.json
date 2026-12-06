@@ -32,7 +32,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HFOONYJIGP ORC-ZOETWXEEKG.099e02",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-HFOONYJIGP.19637e ORC-ZOETWXEEKG.75977b",
  "reference_states": {
   "FE": {
    "phase": "BCC_A2"
@@ -75,13 +75,13 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-HFOONYJIGP",
+    "id": "ORC-HFOONYJIGP.19637e",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2014.01.003",
     "measured_in": "doi:10.1016/j.calphad.2014.01.003"
    },
    {
-    "id": "ORC-ZOETWXEEKG.099e02",
+    "id": "ORC-ZOETWXEEKG.75977b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2014.01.003",
     "measured_in": "doi:10.1016/j.calphad.2014.01.003"
@@ -166,13 +166,13 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-HFOONYJIGP",
+    "id": "ORC-HFOONYJIGP.19637e",
     "phase": "FE17LU2_LT",
     "x": 0.105263,
     "T_K": 298.15
    },
    {
-    "id": "ORC-ZOETWXEEKG.099e02",
+    "id": "ORC-ZOETWXEEKG.75977b",
     "phase": "FE17LU2_LT",
     "x": 0.105263,
     "T_K": 298.15
@@ -185,12 +185,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-HFOONYJIGP",
+    "id": "ORC-HFOONYJIGP.19637e",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-ZOETWXEEKG.099e02",
+    "id": "ORC-ZOETWXEEKG.75977b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

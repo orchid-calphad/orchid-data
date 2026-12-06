@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuSn-10Gao.tdb (sha256 3508ed819c3d3fff01e3d7ddcaacb5680442e584c697f5e126a7eda480c3c234), phase AUSN2. Ids, in value order: ORC-XGZZYGM7HQ. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuSn-10Gao.tdb (sha256 3508ed819c3d3fff01e3d7ddcaacb5680442e584c697f5e126a7eda480c3c234), phase AUSN2. Ids, in value order: ORC-XGZZYGM7HQ.bf7159. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:au-sn:ausn2",
   "mapping": [
    {
-    "id": "ORC-XGZZYGM7HQ",
+    "id": "ORC-XGZZYGM7HQ.bf7159",
     "compound": "AuSn2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -13.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-XGZZYGM7HQ",
+    "id": "ORC-XGZZYGM7HQ.bf7159",
     "compound": "AuSn2",
     "budget": {
      "sigma_printed": null,

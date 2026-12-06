@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-CDBCAK65MM.38bbe3 ORC-OLQRBC4EVL.5e34a8",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-CDBCAK65MM.40c6f6 ORC-OLQRBC4EVL.8dc895",
  "orchid_model_evidence": {
   "tdb": {
    "name": "MgB-05Bal.tdb",
@@ -62,21 +62,21 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-CDBCAK65MM.38bbe3",
+    "id": "ORC-CDBCAK65MM.40c6f6",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jpcs.2004.06.063",
     "measured_in": "doi:10.1016/j.jpcs.2004.06.063",
     "also_read_as": [
-     "ORC-CDBCAK65MM.38bbe3"
+     "ORC-CDBCAK65MM.40c6f6"
     ]
    },
    {
-    "id": "ORC-OLQRBC4EVL.5e34a8",
+    "id": "ORC-OLQRBC4EVL.8dc895",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jpcs.2004.06.063",
     "measured_in": "doi:10.1016/j.jpcs.2004.06.063",
     "also_read_as": [
-     "ORC-OLQRBC4EVL.5e34a8"
+     "ORC-OLQRBC4EVL.8dc895"
     ]
    }
   ],
@@ -188,12 +188,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-CDBCAK65MM.38bbe3",
+    "id": "ORC-CDBCAK65MM.40c6f6",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-OLQRBC4EVL.5e34a8",
+    "id": "ORC-OLQRBC4EVL.8dc895",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

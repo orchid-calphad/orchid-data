@@ -40,7 +40,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FCJYVLTR3P ORC-XQ4LFELGEQ ORC-RSAO4SNQQE ORC-QSJYLSZ6OS ORC-HMJ6427JVG ORC-BMWWJCUB4L",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FCJYVLTR3P.416df3 ORC-XQ4LFELGEQ.ce55f5 ORC-RSAO4SNQQE.d51d49 ORC-QSJYLSZ6OS.a77e51 ORC-HMJ6427JVG.6eae52 ORC-BMWWJCUB4L.efa909",
  "reference_states": {
   "PB": {
    "phase": "LIQUID"
@@ -56,7 +56,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-FCJYVLTR3P",
+    "id": "ORC-FCJYVLTR3P.416df3",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2008.09.002",
     "measured_in": "doi:10.1016/j.jallcom.2008.09.002",
@@ -65,7 +65,7 @@
     ]
    },
    {
-    "id": "ORC-XQ4LFELGEQ",
+    "id": "ORC-XQ4LFELGEQ.ce55f5",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2008.09.002",
     "measured_in": "doi:10.1016/j.jallcom.2008.09.002",
@@ -74,7 +74,7 @@
     ]
    },
    {
-    "id": "ORC-RSAO4SNQQE",
+    "id": "ORC-RSAO4SNQQE.d51d49",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2008.09.002",
     "measured_in": "doi:10.1016/j.jallcom.2008.09.002",
@@ -83,7 +83,7 @@
     ]
    },
    {
-    "id": "ORC-QSJYLSZ6OS",
+    "id": "ORC-QSJYLSZ6OS.a77e51",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2008.09.002",
     "measured_in": "doi:10.1016/j.jallcom.2008.09.002",
@@ -92,7 +92,7 @@
     ]
    },
    {
-    "id": "ORC-HMJ6427JVG",
+    "id": "ORC-HMJ6427JVG.6eae52",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2008.09.002",
     "measured_in": "doi:10.1016/j.jallcom.2008.09.002",
@@ -101,7 +101,7 @@
     ]
    },
    {
-    "id": "ORC-BMWWJCUB4L",
+    "id": "ORC-BMWWJCUB4L.efa909",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2008.09.002",
     "measured_in": "doi:10.1016/j.jallcom.2008.09.002",
@@ -273,32 +273,32 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-FCJYVLTR3P",
+    "id": "ORC-FCJYVLTR3P.416df3",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-XQ4LFELGEQ",
+    "id": "ORC-XQ4LFELGEQ.ce55f5",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-RSAO4SNQQE",
+    "id": "ORC-RSAO4SNQQE.d51d49",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-QSJYLSZ6OS",
+    "id": "ORC-QSJYLSZ6OS.a77e51",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-HMJ6427JVG",
+    "id": "ORC-HMJ6427JVG.6eae52",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-BMWWJCUB4L",
+    "id": "ORC-BMWWJCUB4L.efa909",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

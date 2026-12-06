@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiGd-13Wan.tdb (sha256 deb2422aa42efa6ff0f9e1b807d14a4a0584f57aa3b54519f61624b34bd5b23a), phase BI3GD4_D73. Ids, in value order: ORC-E3QKWSRJV5. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiGd-13Wan.tdb (sha256 deb2422aa42efa6ff0f9e1b807d14a4a0584f57aa3b54519f61624b34bd5b23a), phase BI3GD4_D73. Ids, in value order: ORC-E3QKWSRJV5.7bb024. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:bi-gd:bi3gd4-d73",
   "mapping": [
    {
-    "id": "ORC-E3QKWSRJV5",
+    "id": "ORC-E3QKWSRJV5.7bb024",
     "compound": "Bi3Gd4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -108,7 +108,7 @@
      "value": -78.2101,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-E3QKWSRJV5",
+    "id": "ORC-E3QKWSRJV5.7bb024",
     "compound": "Bi3Gd4",
     "budget": {
      "sigma_printed": null,

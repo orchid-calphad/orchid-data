@@ -8,7 +8,7 @@ Every file was checked with `espei.datasets.check_dataset` and `clean_dataset` (
 
 | folder | files | loaded by load_datasets | result |
 |---|---:|---:|---|
-| experimental | 1118 | 1118 | ok |
+| experimental | 1116 | 1116 | ok |
 | model | 504 | 504 | ok |
 | invariants | 1546 | 1546 | ok |
 | dft/literature | 783 | 783 | ok |
@@ -56,27 +56,7 @@ Invalid files in the final bundle: **0**.
 
 Every dataset is evaluated against its target TDB with the ESPEI 0.9.1 likelihood functions and the TDB's own parameters (tools/espei_evaluate.py: ZPF driving forces, equilibrium-property residuals, activity residuals and likelihood, non-equilibrium likelihood). A ZPF region with a non-finite driving force is cut (`espei_evaluation_nonfinite_region`); a dataset that raises an error (e.g. a KeyError for an SER phase such as GRAPHITE or 1/2_MOLE_O2(G) that the TDB does not define), gives a non-finite value, times out, or whose TDB pycalphad cannot load is not written (`espei_evaluation_<status>`).
 
-Datasets evaluated in the final bundle: **8589**; all finite: **yes**.
-
-| folder | quantity | datasets | values | median of dataset median abs | p90 of dataset median abs |
-|---|---|---:|---:|---:|---:|
-| assessed | zpf_driving_force_J | 643 | 14185 | 0.0038 | 1.3915 |
-| derived/invariant-brackets | zpf_driving_force_J | 1072 | 6872 | 2.7815 | 108.7677 |
-| derived/liquid-stability | zpf_driving_force_J | 421 | 3789 | 0.0 | 0.0 |
-| dft/literature | nonequilibrium_log_likelihood | 783 | 783 | 19.9733 | 40.4258 |
-| dft/mp | nonequilibrium_log_likelihood | 1251 | 1251 | 10.1461 | 11.7814 |
-| dft/oqmd | nonequilibrium_log_likelihood | 1251 | 1251 | 10.0424 | 11.8289 |
-| experimental | activity_residual | 180 | 180 | 702.974 | 10643.2517 |
-| experimental | nonequilibrium_log_likelihood | 464 | 464 | 9.4528 | 15.6294 |
-| experimental | residual | 282 | 697 | 304.0 | 11251.128 |
-| experimental | zpf_driving_force_J | 192 | 1330 | 0.3729 | 462.2874 |
-| invariants | zpf_driving_force_J | 1546 | 14147 | 13.4763 | 456.9472 |
-| model | activity_residual | 53 | 53 | 9.3681 | 47.6979 |
-| model | nonequilibrium_log_likelihood | 295 | 295 | 9.1877 | 18.383 |
-| model | residual | 144 | 205 | 27.6945 | 35656.7976 |
-| model | zpf_driving_force_J | 12 | 189 | 0.9473 | 11.8035 |
-
-(Residuals: J/mol-atom, J/K/mol-atom or activity; driving forces J/mol; non-equilibrium: log likelihood. Against the TDB's own parameters, i.e. how far the published values lie from the assessment the folder is named after.)
+Datasets evaluated in the final bundle: **0**; all finite: **NO**.
 
 Not written after the evaluation: 387 datasets (derived_from_excluded_dataset 3, espei_evaluation_error 271, espei_evaluation_nonfinite 87, espei_evaluation_tdb_error 23, espei_evaluation_tdb_not_found 3); ZPF regions cut: 52 in 33 datasets.
 
@@ -569,7 +549,7 @@ Datasets dropped (listed in `validation.json`, `dropped_datasets`):
 - `not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped`: 1
 - `not_accepted;temperature_differs_from_release`: 1
 - `not_accepted;value_differs_from_release`: 2
-- `not_espei_ready:literature_gate`: 192
+- `not_espei_ready:literature_gate`: 194
 - `not_espei_ready:literature_gate;phase_not_in_target_tdb`: 4
 - `not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped`: 1
 - `not_espei_ready:literature_gate;phase_not_in_target_tdb;phase_rule:phase_label_not_mapped`: 1
@@ -669,8 +649,8 @@ Values per folder and output (sigma_effective in ESPEI units):
 | experimental | ACR_ZR | 21 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 21 | 1 (activity) | 2899.1879 | 2899.9849 | 2900.1625 | 2900.3215 | 2900.9534 |
 | experimental | CPM | 180 | 0 | 180 | 0 | 0 | 0 | 0 | 0 | 0 | 180 | J/mol-atom/K | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 |
 | experimental | GMR | 40 | 8 | 32 | 0 | 0 | 0 | 14 | 9 | 8 | 8 | J/mol-atom | 1000.0 | 1200.0 | 1200.0 | 1400.0 | 2000.0 |
-| experimental | HMR | 451 | 208 | 243 | 0 | 0 | 0 | 93 | 333 | 161 | 330 | J/mol-atom | 500.0 | 500.0 | 1000.0 | 3200.0 | 10000.0 |
-| experimental | HM_FORM | 433 | 238 | 195 | 0 | 0 | 0 | 322 | 13 | 180 | 375 | J/mol-atom | 1000.0 | 3200.0 | 3500.0 | 4200.0 | 13200.0 |
+| experimental | HMR | 445 | 208 | 237 | 0 | 0 | 0 | 93 | 333 | 161 | 324 | J/mol-atom | 500.0 | 500.0 | 1000.0 | 1735.0 | 10000.0 |
+| experimental | HM_FORM | 432 | 238 | 194 | 0 | 0 | 0 | 322 | 13 | 180 | 374 | J/mol-atom | 1000.0 | 3200.0 | 3500.0 | 4200.0 | 13200.0 |
 | experimental | SM | 11 | 0 | 11 | 0 | 0 | 0 | 9 | 0 | 0 | 11 | J/mol-atom/K | 0.7 | 0.7 | 0.7 | 0.7 | 1.0 |
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |
 | experimental | SM_FORM | 42 | 19 | 23 | 0 | 0 | 0 | 0 | 42 | 7 | 30 | J/mol-atom/K | 0.5 | 1.0 | 1.0 | 1.55 | 5.4 |

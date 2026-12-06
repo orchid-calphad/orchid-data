@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-M3ZR2NE26Z.0a9e87",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-M3ZR2NE26Z.f277a1",
  "orchid_model_evidence": {
   "tdb": {
    "name": "TiC-03Fri.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-M3ZR2NE26Z.0a9e87",
+    "id": "ORC-M3ZR2NE26Z.f277a1",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2004.01.004",
     "measured_in": "doi:10.1016/j.calphad.2004.01.004"
@@ -131,7 +131,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-M3ZR2NE26Z.0a9e87",
+    "id": "ORC-M3ZR2NE26Z.f277a1",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

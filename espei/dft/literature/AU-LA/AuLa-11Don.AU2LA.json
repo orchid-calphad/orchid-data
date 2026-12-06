@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuLa-11Don.tdb (sha256 7e2c02c7ae6c5d0b2ce49f6a696d13b9f4d58f4c7b99ec2a19e980ef9c86e024), phase AU2LA. Ids, in value order: ORC-M7JVPQSGME.53fdbe. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuLa-11Don.tdb (sha256 7e2c02c7ae6c5d0b2ce49f6a696d13b9f4d58f4c7b99ec2a19e980ef9c86e024), phase AU2LA. Ids, in value order: ORC-M7JVPQSGME.038f4c. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:au-la:au2la",
   "mapping": [
    {
-    "id": "ORC-M7JVPQSGME.53fdbe",
+    "id": "ORC-M7JVPQSGME.038f4c",
     "compound": "Au2La",
     "basis": "registry paper_label",
     "space_group": null,
@@ -108,7 +108,7 @@
      "value": -81.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-M7JVPQSGME.53fdbe",
+    "id": "ORC-M7JVPQSGME.038f4c",
     "compound": "Au2La",
     "budget": {
      "sigma_printed": null,

@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2R6YUPDYN5 ORC-5XUMFE3CWP",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2R6YUPDYN5.c984e4 ORC-5XUMFE3CWP.c29f11",
  "orchid_model_evidence": {
   "tdb": {
    "name": "NbSi-02Fer-alt.tdb",
@@ -63,7 +63,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-2R6YUPDYN5",
+    "id": "ORC-2R6YUPDYN5.c984e4",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/s0966-9795(02)00125-5",
     "measured_in": "doi:10.1016/s0966-9795(02)00125-5",
@@ -72,7 +72,7 @@
     ]
    },
    {
-    "id": "ORC-5XUMFE3CWP",
+    "id": "ORC-5XUMFE3CWP.c29f11",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/s0966-9795(02)00125-5",
     "measured_in": "doi:10.1016/s0966-9795(02)00125-5",
@@ -188,12 +188,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-2R6YUPDYN5",
+    "id": "ORC-2R6YUPDYN5.c984e4",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-5XUMFE3CWP",
+    "id": "ORC-5XUMFE3CWP.c29f11",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

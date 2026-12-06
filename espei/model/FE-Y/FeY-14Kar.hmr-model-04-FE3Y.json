@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2VLYO5U2PE.80ae64 ORC-GIISRU7LXY.e8130c",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-2VLYO5U2PE.a445a7 ORC-GIISRU7LXY.f7a8f6",
  "orchid_model_evidence": {
   "tdb": {
    "name": "FeY-14Kar.tdb",
@@ -61,21 +61,21 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-2VLYO5U2PE.80ae64",
+    "id": "ORC-2VLYO5U2PE.a445a7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-017-0574-3",
     "measured_in": "doi:10.1016/j.jallcom.2013.07.010",
     "also_read_as": [
-     "ORC-2VLYO5U2PE.80ae64"
+     "ORC-2VLYO5U2PE.a445a7"
     ]
    },
    {
-    "id": "ORC-GIISRU7LXY.e8130c",
+    "id": "ORC-GIISRU7LXY.f7a8f6",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-017-0574-3",
     "measured_in": "doi:10.1016/j.jallcom.2013.07.010",
     "also_read_as": [
-     "ORC-GIISRU7LXY.e8130c"
+     "ORC-GIISRU7LXY.f7a8f6"
     ]
    }
   ],
@@ -189,12 +189,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-2VLYO5U2PE.80ae64",
+    "id": "ORC-2VLYO5U2PE.a445a7",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-GIISRU7LXY.e8130c",
+    "id": "ORC-GIISRU7LXY.f7a8f6",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

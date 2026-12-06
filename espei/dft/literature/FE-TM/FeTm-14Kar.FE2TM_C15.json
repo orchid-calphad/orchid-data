@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeTm-14Kar.tdb (sha256 33698064a8ea2f8ddedbae256484e30178374ec8f1f3afaed5bff2c81952699c), phase FE2TM_C15. Ids, in value order: ORC-ZP36O53ECO.a79bab. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB FeTm-14Kar.tdb (sha256 33698064a8ea2f8ddedbae256484e30178374ec8f1f3afaed5bff2c81952699c), phase FE2TM_C15. Ids, in value order: ORC-ZP36O53ECO.4ff462. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:fe-tm:fe2tm-c15",
   "mapping": [
    {
-    "id": "ORC-ZP36O53ECO.a79bab",
+    "id": "ORC-ZP36O53ECO.4ff462",
     "compound": "Fe2Tm",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -13.4,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZP36O53ECO.a79bab",
+    "id": "ORC-ZP36O53ECO.4ff462",
     "compound": "Fe2Tm",
     "budget": {
      "sigma_printed": null,

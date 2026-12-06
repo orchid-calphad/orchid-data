@@ -34,7 +34,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-WMXZFAXV4H.148fdd ORC-4J432QRD3D.600041 ORC-5NJEWCWNC2.1361f8",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-WMXZFAXV4H.ac5e3b ORC-4J432QRD3D.727692 ORC-5NJEWCWNC2.ebcdca",
  "reference_states": {
   "CO": {
    "phase": "HCP_A3"
@@ -74,30 +74,30 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-WMXZFAXV4H.148fdd",
+    "id": "ORC-WMXZFAXV4H.ac5e3b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-WMXZFAXV4H.148fdd"
+     "ORC-WMXZFAXV4H.ac5e3b"
     ]
    },
    {
-    "id": "ORC-4J432QRD3D.600041",
+    "id": "ORC-4J432QRD3D.727692",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-4J432QRD3D.600041"
+     "ORC-4J432QRD3D.727692"
     ]
    },
    {
-    "id": "ORC-5NJEWCWNC2.1361f8",
+    "id": "ORC-5NJEWCWNC2.ebcdca",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-5NJEWCWNC2.1361f8"
+     "ORC-5NJEWCWNC2.ebcdca"
     ]
    }
   ],
@@ -205,17 +205,17 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-WMXZFAXV4H.148fdd",
+    "id": "ORC-WMXZFAXV4H.ac5e3b",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-4J432QRD3D.600041",
+    "id": "ORC-4J432QRD3D.727692",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-5NJEWCWNC2.1361f8",
+    "id": "ORC-5NJEWCWNC2.ebcdca",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlW-98Sau-LB.tdb (sha256 f53367dbb2e51e09bde10f8253d677037eea475ce5d8d3f60d21f932130f4bfd), phase AL2W_C40. Ids, in value order: ORC-IROFW6JAG2. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlW-98Sau-LB.tdb (sha256 f53367dbb2e51e09bde10f8253d677037eea475ce5d8d3f60d21f932130f4bfd), phase AL2W_C40. Ids, in value order: ORC-IROFW6JAG2.281d54. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:al-w:al2w-c40",
   "mapping": [
    {
-    "id": "ORC-IROFW6JAG2",
+    "id": "ORC-IROFW6JAG2.281d54",
     "compound": "Al2W",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -3.09,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-IROFW6JAG2",
+    "id": "ORC-IROFW6JAG2.281d54",
     "compound": "Al2W",
     "budget": {
      "sigma_printed": null,

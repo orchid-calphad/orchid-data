@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaGa-13Li-1.tdb (sha256 cc3c61d183edd3099084ca7497ac4bea23b353850e52a346e9c113d72201711f), phase CAGA4. Ids, in value order: ORC-F4ZS4D6HHL. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaGa-13Li-1.tdb (sha256 cc3c61d183edd3099084ca7497ac4bea23b353850e52a346e9c113d72201711f), phase CAGA4. Ids, in value order: ORC-F4ZS4D6HHL.162f20. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ca-ga:caga4",
   "mapping": [
    {
-    "id": "ORC-F4ZS4D6HHL",
+    "id": "ORC-F4ZS4D6HHL.162f20",
     "compound": "CaGa4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -34.155,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-F4ZS4D6HHL",
+    "id": "ORC-F4ZS4D6HHL.162f20",
     "compound": "CaGa4",
     "budget": {
      "sigma_printed": null,

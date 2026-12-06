@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlZr-86Sau.tdb (sha256 31b2d1ad4273b15cc9f1761c13d595d0e327bcd20d93005c77ab781bbb2c2d3f), phase ALZR2_B82. Ids, in value order: ORC-JLAMFQAGS7.cde34b ORC-MSSHTMWPBQ.288420 ORC-NS34ZL7YSW.c2d5af ORC-XAYNPAPL2V.18e152. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlZr-86Sau.tdb (sha256 31b2d1ad4273b15cc9f1761c13d595d0e327bcd20d93005c77ab781bbb2c2d3f), phase ALZR2_B82. Ids, in value order: ORC-JLAMFQAGS7.c21df1 ORC-MSSHTMWPBQ.b2b3ad ORC-NS34ZL7YSW.726dcc ORC-XAYNPAPL2V.f68941. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,28 +72,28 @@
   "registry_phase": "phase:al-zr:alzr2-b82",
   "mapping": [
    {
-    "id": "ORC-JLAMFQAGS7.cde34b",
+    "id": "ORC-JLAMFQAGS7.c21df1",
     "compound": "AlZr2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-MSSHTMWPBQ.288420",
+    "id": "ORC-MSSHTMWPBQ.b2b3ad",
     "compound": "AlZr2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-NS34ZL7YSW.c2d5af",
+    "id": "ORC-NS34ZL7YSW.726dcc",
     "compound": "AlZr2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-XAYNPAPL2V.18e152",
+    "id": "ORC-XAYNPAPL2V.f68941",
     "compound": "AlZr2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -142,7 +142,7 @@
      "value": -36.753,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-JLAMFQAGS7.cde34b",
+    "id": "ORC-JLAMFQAGS7.c21df1",
     "compound": "AlZr2",
     "budget": {
      "sigma_printed": null,
@@ -182,7 +182,7 @@
      "value": -34.222,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-MSSHTMWPBQ.288420",
+    "id": "ORC-MSSHTMWPBQ.b2b3ad",
     "compound": "AlZr2",
     "budget": {
      "sigma_printed": null,
@@ -222,7 +222,7 @@
      "value": -30.434,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NS34ZL7YSW.c2d5af",
+    "id": "ORC-NS34ZL7YSW.726dcc",
     "compound": "AlZr2",
     "budget": {
      "sigma_printed": null,
@@ -262,7 +262,7 @@
      "value": -34.64,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-XAYNPAPL2V.18e152",
+    "id": "ORC-XAYNPAPL2V.f68941",
     "compound": "AlZr2",
     "budget": {
      "sigma_printed": null,

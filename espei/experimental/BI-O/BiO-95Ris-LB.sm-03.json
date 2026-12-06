@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3VILAPVISA.19af02",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3VILAPVISA.3f57c5",
  "orchid_standard_temperature": "298 K read as the standard reference temperature 298.15 K",
  "weight": 0.285714,
  "bibtex": "risold1995_b0ad97",
@@ -38,7 +38,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-3VILAPVISA.19af02",
+    "id": "ORC-3VILAPVISA.3f57c5",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/bf02667306"
    }
@@ -106,7 +106,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-3VILAPVISA.19af02",
+    "id": "ORC-3VILAPVISA.3f57c5",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

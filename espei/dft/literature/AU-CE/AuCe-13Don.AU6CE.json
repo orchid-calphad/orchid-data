@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuCe-13Don.tdb (sha256 1a117620cb88dd03720965d293a818bb3585706d6b53c7eb793555d83dfa80fc), phase AU6CE. Ids, in value order: ORC-HCS5Y5VHPZ.ad39d3. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuCe-13Don.tdb (sha256 1a117620cb88dd03720965d293a818bb3585706d6b53c7eb793555d83dfa80fc), phase AU6CE. Ids, in value order: ORC-HCS5Y5VHPZ.628eb2. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:au-ce:au6ce",
   "mapping": [
    {
-    "id": "ORC-HCS5Y5VHPZ.ad39d3",
+    "id": "ORC-HCS5Y5VHPZ.628eb2",
     "compound": "Au6Ce",
     "basis": "registry paper_label",
     "space_group": null,
@@ -64,12 +64,12 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-Y4KGJYHW7Y"
+     "ORC-Y4KGJYHW7Y.78f2f3"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-HCS5Y5VHPZ.ad39d3",
+     "canonical_id": "ORC-HCS5Y5VHPZ.628eb2",
      "alias_ids": [
-      "ORC-Y4KGJYHW7Y"
+      "ORC-Y4KGJYHW7Y.78f2f3"
      ],
      "role": "canonical",
      "basis": "Dong et al. 2013 Table 4 reports five ab initio Au-Ce formation enthalpies. Moustaine and Mahdouk 2016 Table 2 repeats them; the text above that table attributes the ab initio calculations to Dong et al. [43]. The numerical values and corresponding polymorphs agree.",
@@ -133,7 +133,7 @@
      "value": -39.76,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-HCS5Y5VHPZ.ad39d3",
+    "id": "ORC-HCS5Y5VHPZ.628eb2",
     "compound": "Au6Ce",
     "budget": {
      "sigma_printed": null,

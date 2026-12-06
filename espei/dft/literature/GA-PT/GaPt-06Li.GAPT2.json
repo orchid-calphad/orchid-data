@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GaPt-06Li.tdb (sha256 bb7e55a289ba2227f5f06d024cbe4737707b73899fa4f37b102a40beda7ec6e0), phase GAPT2. Ids, in value order: ORC-4LCIFYE6HT. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GaPt-06Li.tdb (sha256 bb7e55a289ba2227f5f06d024cbe4737707b73899fa4f37b102a40beda7ec6e0), phase GAPT2. Ids, in value order: ORC-4LCIFYE6HT.0a2746. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ga-pt:gapt2",
   "mapping": [
    {
-    "id": "ORC-4LCIFYE6HT",
+    "id": "ORC-4LCIFYE6HT.0a2746",
     "compound": "GaPt2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -54.07,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4LCIFYE6HT",
+    "id": "ORC-4LCIFYE6HT.0a2746",
     "compound": "GaPt2",
     "budget": {
      "sigma_printed": null,

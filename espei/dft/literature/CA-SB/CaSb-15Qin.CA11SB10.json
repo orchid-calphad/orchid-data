@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaSb-15Qin.tdb (sha256 91e975d298107dc1f1bd015a0a0a1f5e9211d2df3760064fdad74dffd2b9f9bc), phase CA11SB10. Ids, in value order: ORC-4O67TU547X. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaSb-15Qin.tdb (sha256 91e975d298107dc1f1bd015a0a0a1f5e9211d2df3760064fdad74dffd2b9f9bc), phase CA11SB10. Ids, in value order: ORC-4O67TU547X.c28eab. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ca-sb:ca11sb10",
   "mapping": [
    {
-    "id": "ORC-4O67TU547X",
+    "id": "ORC-4O67TU547X.c28eab",
     "compound": "Ca11Sb10",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -92.36,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4O67TU547X",
+    "id": "ORC-4O67TU547X.c28eab",
     "compound": "Ca11Sb10",
     "budget": {
      "sigma_printed": null,

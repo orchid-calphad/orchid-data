@@ -79,12 +79,12 @@ not confirmed by mmc2 carry `%TODO verify`. `st:liquid` and `st:gas` are definit
 {
  "systems": 1241,
  "phases": 10430,
- "names": 43269,
+ "names": 43273,
  "names_by_namespace": {
   "corpus": 10916,
   "mp": 677,
   "oqmd": 677,
-  "paper": 8368,
+  "paper": 8372,
   "system_alias": 75,
   "tdb": 22556
  },
@@ -243,12 +243,12 @@ not confirmed by mmc2 carry `%TODO verify`. `st:liquid` and `st:gas` are definit
  "corpus_only_phases": 69,
  "corpus_phase_mappings_linked": 3209,
  "phases_with_literature_values": 4974,
- "literature_phase_mentions_linked": 70685,
- "literature_phase_mentions_unlinked": 26992,
+ "literature_phase_mentions_linked": 71347,
+ "literature_phase_mentions_unlinked": 26932,
  "phases_with_references": 9903,
- "references_listed": 25038,
- "distinct_reference_dois": 3070,
- "phases_with_stability": 8549,
+ "references_listed": 25042,
+ "distinct_reference_dois": 3072,
+ "phases_with_stability": 8564,
  "tdb_definitions": {
   "models_with_definition": 22556,
   "phases_with_definitions": 10427,
@@ -263,7 +263,7 @@ not confirmed by mmc2 carry `%TODO verify`. `st:liquid` and `st:gas` are definit
    "A": 4,
    "B": 4
   },
-  "with_website_url": 22556,
+  "with_website_url": 0,
   "with_github_url": 22556
  }
 }

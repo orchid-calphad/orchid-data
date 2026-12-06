@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiYb-16Kar.tdb (sha256 c5f8035b87babb1b868ece8f6f92185e894fd29ea9199a322bb65b15c1ac99f4), phase NI17YB2. Ids, in value order: ORC-CWWQ6APNAQ.3dfbb3. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiYb-16Kar.tdb (sha256 c5f8035b87babb1b868ece8f6f92185e894fd29ea9199a322bb65b15c1ac99f4), phase NI17YB2. Ids, in value order: ORC-CWWQ6APNAQ.74795b. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ni-yb:ni17yb2",
   "mapping": [
    {
-    "id": "ORC-CWWQ6APNAQ.3dfbb3",
+    "id": "ORC-CWWQ6APNAQ.74795b",
     "compound": "Ni17Yb2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -12.4,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-CWWQ6APNAQ.3dfbb3",
+    "id": "ORC-CWWQ6APNAQ.74795b",
     "compound": "Ni17Yb2",
     "budget": {
      "sigma_printed": null,

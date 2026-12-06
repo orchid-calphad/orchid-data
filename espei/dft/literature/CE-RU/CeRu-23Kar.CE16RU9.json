@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeRu-23Kar.tdb (sha256 fc3e64fb7e27ed537dcb0a2ebeb81a4c0a91d3cd5583b65c906491f6bc764490), phase CE16RU9. Ids, in value order: ORC-LBUPARNRUS.272b00 ORC-NRNAL6T5LS.487fb1 ORC-ZMXNEYGZL5.09fd2e. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeRu-23Kar.tdb (sha256 fc3e64fb7e27ed537dcb0a2ebeb81a4c0a91d3cd5583b65c906491f6bc764490), phase CE16RU9. Ids, in value order: ORC-LBUPARNRUS.b98a6c ORC-NRNAL6T5LS.ae5163 ORC-ZMXNEYGZL5.18f999. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:ce-ru:ce16ru9",
   "mapping": [
    {
-    "id": "ORC-LBUPARNRUS.272b00",
+    "id": "ORC-LBUPARNRUS.b98a6c",
     "compound": "Ce16Ru9",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-NRNAL6T5LS.487fb1",
+    "id": "ORC-NRNAL6T5LS.ae5163",
     "compound": "Ce16Ru9",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ZMXNEYGZL5.09fd2e",
+    "id": "ORC-ZMXNEYGZL5.18f999",
     "compound": "Ce16Ru9",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -31.908,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-LBUPARNRUS.272b00",
+    "id": "ORC-LBUPARNRUS.b98a6c",
     "compound": "Ce16Ru9",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -7.9048,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NRNAL6T5LS.487fb1",
+    "id": "ORC-NRNAL6T5LS.ae5163",
     "compound": "Ce16Ru9",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -29.329,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZMXNEYGZL5.09fd2e",
+    "id": "ORC-ZMXNEYGZL5.18f999",
     "compound": "Ce16Ru9",
     "budget": {
      "sigma_printed": null,

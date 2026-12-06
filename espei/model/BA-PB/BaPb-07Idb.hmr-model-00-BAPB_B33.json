@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-VGQOLF43ZR.1ada1c ORC-SZ6DA3CM6L.c2e760",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-VGQOLF43ZR.d05b34 ORC-SZ6DA3CM6L.b3a448",
  "orchid_model_evidence": {
   "tdb": {
    "name": "BaPb-07Idb.tdb",
@@ -61,21 +61,21 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-VGQOLF43ZR.1ada1c",
+    "id": "ORC-VGQOLF43ZR.d05b34",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2007.04.003",
     "measured_in": "doi:10.1016/j.calphad.2007.04.003",
     "also_read_as": [
-     "ORC-VGQOLF43ZR.1ada1c"
+     "ORC-VGQOLF43ZR.d05b34"
     ]
    },
    {
-    "id": "ORC-SZ6DA3CM6L.c2e760",
+    "id": "ORC-SZ6DA3CM6L.b3a448",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2007.04.003",
     "measured_in": "doi:10.1016/j.calphad.2007.04.003",
     "also_read_as": [
-     "ORC-SZ6DA3CM6L.c2e760"
+     "ORC-SZ6DA3CM6L.b3a448"
     ]
    }
   ],
@@ -187,12 +187,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-VGQOLF43ZR.1ada1c",
+    "id": "ORC-VGQOLF43ZR.d05b34",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-SZ6DA3CM6L.c2e760",
+    "id": "ORC-SZ6DA3CM6L.b3a448",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

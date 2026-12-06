@@ -27,7 +27,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-5JLYA7TSHI.f51426",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-5JLYA7TSHI.370aca",
  "orchid_standard_temperature": "298 K read as the standard reference temperature 298.15 K",
  "weight": 0.2,
  "bibtex": "brutti2005_77759a",
@@ -36,7 +36,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-5JLYA7TSHI.f51426",
+    "id": "ORC-5JLYA7TSHI.370aca",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2005.06.004"
    }
@@ -127,7 +127,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-5JLYA7TSHI.f51426",
+    "id": "ORC-5JLYA7TSHI.370aca",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

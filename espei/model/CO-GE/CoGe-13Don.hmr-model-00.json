@@ -34,7 +34,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FQXFNNES72.2eed20 ORC-LIQPM7GI4N.a6cda5 ORC-DTHDMEIJ2G.3540fe",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-FQXFNNES72.5042de ORC-LIQPM7GI4N.0593b7 ORC-DTHDMEIJ2G.738223",
  "reference_states": {
   "CO": {
    "phase": "HCP_A3"
@@ -74,30 +74,30 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-FQXFNNES72.2eed20",
+    "id": "ORC-FQXFNNES72.5042de",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-FQXFNNES72.2eed20"
+     "ORC-FQXFNNES72.5042de"
     ]
    },
    {
-    "id": "ORC-LIQPM7GI4N.a6cda5",
+    "id": "ORC-LIQPM7GI4N.0593b7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-LIQPM7GI4N.a6cda5"
+     "ORC-LIQPM7GI4N.0593b7"
     ]
    },
    {
-    "id": "ORC-DTHDMEIJ2G.3540fe",
+    "id": "ORC-DTHDMEIJ2G.738223",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "measured_in": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-DTHDMEIJ2G.3540fe"
+     "ORC-DTHDMEIJ2G.738223"
     ]
    }
   ],
@@ -205,17 +205,17 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-FQXFNNES72.2eed20",
+    "id": "ORC-FQXFNNES72.5042de",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-LIQPM7GI4N.a6cda5",
+    "id": "ORC-LIQPM7GI4N.0593b7",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-DTHDMEIJ2G.3540fe",
+    "id": "ORC-DTHDMEIJ2G.738223",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

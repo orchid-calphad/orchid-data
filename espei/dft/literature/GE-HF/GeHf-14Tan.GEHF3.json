@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeHf-14Tan.tdb (sha256 574342ac8bd9d16bdf547613289ee641bba41ebbdc478a520ca5e900102b2a75), phase GEHF3. Ids, in value order: ORC-KL7IRCD7WF.750af7. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeHf-14Tan.tdb (sha256 574342ac8bd9d16bdf547613289ee641bba41ebbdc478a520ca5e900102b2a75), phase GEHF3. Ids, in value order: ORC-KL7IRCD7WF.ee7445. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ge-hf:gehf3",
   "mapping": [
    {
-    "id": "ORC-KL7IRCD7WF.750af7",
+    "id": "ORC-KL7IRCD7WF.ee7445",
     "compound": "GeHf3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -45.435,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KL7IRCD7WF.750af7",
+    "id": "ORC-KL7IRCD7WF.ee7445",
     "compound": "GeHf3",
     "budget": {
      "sigma_printed": null,

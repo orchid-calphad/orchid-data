@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ErTe-22Ben.tdb (sha256 f2f2246d321ba2f9d67d4cff558e27fb59a6d0643cf094a02b3ba8914d27d9d5), phase ERTE_B1. Ids, in value order: ORC-CKZF2IEQZ3 ORC-JSIH54OHCH ORC-YDJL5RJKTH. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ErTe-22Ben.tdb (sha256 f2f2246d321ba2f9d67d4cff558e27fb59a6d0643cf094a02b3ba8914d27d9d5), phase ERTE_B1. Ids, in value order: ORC-CKZF2IEQZ3.c70fd1 ORC-JSIH54OHCH.7c1e24 ORC-YDJL5RJKTH.b24581. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:er-te:erte-b1",
   "mapping": [
    {
-    "id": "ORC-CKZF2IEQZ3",
+    "id": "ORC-CKZF2IEQZ3.c70fd1",
     "compound": "ErTe",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-JSIH54OHCH",
+    "id": "ORC-JSIH54OHCH.7c1e24",
     "compound": "ErTe",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-YDJL5RJKTH",
+    "id": "ORC-YDJL5RJKTH.b24581",
     "compound": "ErTe",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -115.927,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-CKZF2IEQZ3",
+    "id": "ORC-CKZF2IEQZ3.c70fd1",
     "compound": "ErTe",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -136.485,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-JSIH54OHCH",
+    "id": "ORC-JSIH54OHCH.7c1e24",
     "compound": "ErTe",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -119.399,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-YDJL5RJKTH",
+    "id": "ORC-YDJL5RJKTH.b24581",
     "compound": "ErTe",
     "budget": {
      "sigma_printed": null,

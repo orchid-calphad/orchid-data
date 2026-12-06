@@ -30,7 +30,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-DYLEZCG4HM.87c197",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-DYLEZCG4HM.28b56b",
  "reference_states": {
   "AG": {
    "phase": "FCC_A1",
@@ -52,7 +52,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-DYLEZCG4HM.87c197",
+    "id": "ORC-DYLEZCG4HM.28b56b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-018-0683-7",
     "measured_in": "doi:10.2138/am.2007.2209",
@@ -60,7 +60,7 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-DYLEZCG4HM.87c197"
+     "ORC-DYLEZCG4HM.28b56b"
     ]
    }
   ],
@@ -130,7 +130,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-DYLEZCG4HM.87c197",
+    "id": "ORC-DYLEZCG4HM.28b56b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

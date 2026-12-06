@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCa-02Ozt-assoc.tdb (sha256 a4b933e44307c172395acfa3da932c6983fd657d70f6f8ccbeb184a45cdde28e), phase AL3CA8. Ids, in value order: ORC-EFRE3KLDTL.1688b1 ORC-H5Q7XJZTLL.130450 ORC-LJMIPJOCL3.e94931. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCa-02Ozt-assoc.tdb (sha256 a4b933e44307c172395acfa3da932c6983fd657d70f6f8ccbeb184a45cdde28e), phase AL3CA8. Ids, in value order: ORC-EFRE3KLDTL.284872 ORC-H5Q7XJZTLL.67e1b5 ORC-LJMIPJOCL3.4b213a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:al-ca:al3ca8",
   "mapping": [
    {
-    "id": "ORC-EFRE3KLDTL.1688b1",
+    "id": "ORC-EFRE3KLDTL.284872",
     "compound": "Al3Ca8",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-H5Q7XJZTLL.130450",
+    "id": "ORC-H5Q7XJZTLL.67e1b5",
     "compound": "Al3Ca8",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-LJMIPJOCL3.e94931",
+    "id": "ORC-LJMIPJOCL3.4b213a",
     "compound": "Al3Ca8",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -18.705,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-EFRE3KLDTL.1688b1",
+    "id": "ORC-EFRE3KLDTL.284872",
     "compound": "Al3Ca8",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -18.301,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-H5Q7XJZTLL.130450",
+    "id": "ORC-H5Q7XJZTLL.67e1b5",
     "compound": "Al3Ca8",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -17.679,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-LJMIPJOCL3.e94931",
+    "id": "ORC-LJMIPJOCL3.4b213a",
     "compound": "Al3Ca8",
     "budget": {
      "sigma_printed": null,

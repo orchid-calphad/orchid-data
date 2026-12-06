@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-CDHN5CGC5W.de9062",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-CDHN5CGC5W.b4452c",
  "orchid_model_evidence": {
   "tdb": {
    "name": "NiSm-16Rah.tdb",
@@ -60,12 +60,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-CDHN5CGC5W.de9062",
+    "id": "ORC-CDHN5CGC5W.b4452c",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2015.12.215",
     "measured_in": "doi:10.1016/j.jallcom.2015.12.215",
     "also_read_as": [
-     "ORC-CDHN5CGC5W.de9062"
+     "ORC-CDHN5CGC5W.b4452c"
     ]
    }
   ],
@@ -153,7 +153,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-CDHN5CGC5W.de9062",
+    "id": "ORC-CDHN5CGC5W.b4452c",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

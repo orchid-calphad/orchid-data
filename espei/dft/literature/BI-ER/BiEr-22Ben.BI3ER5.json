@@ -60,7 +60,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiEr-22Ben.tdb (sha256 f4719f37425c3c710d70489e86a3879bc31e70b40e9e6192c0eb924a0d58a565), phase BI3ER5. Ids, in value order: ORC-5MVWEQDFIK ORC-6RCIZWHPCE ORC-IDWAU4QYRP ORC-Y4V2F5Q4GG. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiEr-22Ben.tdb (sha256 f4719f37425c3c710d70489e86a3879bc31e70b40e9e6192c0eb924a0d58a565), phase BI3ER5. Ids, in value order: ORC-5MVWEQDFIK.b0e165 ORC-6RCIZWHPCE.221091 ORC-IDWAU4QYRP.1e3f55 ORC-Y4V2F5Q4GG.2cadf6. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -73,14 +73,14 @@
   "registry_phase": "phase:bi-er:bi3er5",
   "mapping": [
    {
-    "id": "ORC-5MVWEQDFIK",
+    "id": "ORC-5MVWEQDFIK.b0e165",
     "compound": "Bi3Er5",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-6RCIZWHPCE",
+    "id": "ORC-6RCIZWHPCE.221091",
     "compound": "Bi3Er5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -89,12 +89,12 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-PDVG7NZMQP"
+     "ORC-PDVG7NZMQP.1597ac"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-6RCIZWHPCE",
+     "canonical_id": "ORC-6RCIZWHPCE.221091",
      "alias_ids": [
-      "ORC-PDVG7NZMQP"
+      "ORC-PDVG7NZMQP.1597ac"
      ],
      "role": "canonical",
      "basis": "The 2022 assessment Table 2 (printed page 130, PDF page 5) repeats two first-principles formation enthalpies from Wang et al. 2013 Table 4 and cites that paper as reference 16; the reference text is on PDF page 11.",
@@ -117,14 +117,14 @@
     }
    },
    {
-    "id": "ORC-IDWAU4QYRP",
+    "id": "ORC-IDWAU4QYRP.1e3f55",
     "compound": "Bi3Er5",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-Y4V2F5Q4GG",
+    "id": "ORC-Y4V2F5Q4GG.2cadf6",
     "compound": "Bi3Er5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -175,7 +175,7 @@
      "value": -63.496,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5MVWEQDFIK",
+    "id": "ORC-5MVWEQDFIK.b0e165",
     "compound": "Bi3Er5",
     "budget": {
      "sigma_printed": null,
@@ -215,7 +215,7 @@
      "value": -66.035,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-6RCIZWHPCE",
+    "id": "ORC-6RCIZWHPCE.221091",
     "compound": "Bi3Er5",
     "budget": {
      "sigma_printed": null,
@@ -255,7 +255,7 @@
      "value": -62.157,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-IDWAU4QYRP",
+    "id": "ORC-IDWAU4QYRP.1e3f55",
     "compound": "Bi3Er5",
     "budget": {
      "sigma_printed": null,
@@ -295,7 +295,7 @@
      "value": -64.084,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Y4V2F5Q4GG",
+    "id": "ORC-Y4V2F5Q4GG.2cadf6",
     "compound": "Bi3Er5",
     "budget": {
      "sigma_printed": null,

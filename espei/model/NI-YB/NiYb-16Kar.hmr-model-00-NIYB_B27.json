@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-A6SF6ZB2GP.ec7e29",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-A6SF6ZB2GP.596a51",
  "orchid_model_evidence": {
   "tdb": {
    "name": "NiYb-16Kar.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-A6SF6ZB2GP.ec7e29",
+    "id": "ORC-A6SF6ZB2GP.596a51",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-016-5380-3",
     "measured_in": "doi:10.1007/s10973-016-5380-3",
@@ -69,7 +69,7 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-A6SF6ZB2GP.ec7e29"
+     "ORC-A6SF6ZB2GP.596a51"
     ]
    }
   ],
@@ -157,7 +157,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-A6SF6ZB2GP.ec7e29",
+    "id": "ORC-A6SF6ZB2GP.596a51",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -33,7 +33,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-XUZS2XSLKO.41f725 ORC-IHZ76MZO3S.11ba75 ORC-P62OT55WGM.a4f7c5",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-XUZS2XSLKO.4ead6c ORC-IHZ76MZO3S.814092 ORC-P62OT55WGM.bd6d2d",
  "reference_states": {
   "CO": {
    "phase": "HCP_A3"
@@ -49,27 +49,27 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-XUZS2XSLKO.41f725",
+    "id": "ORC-XUZS2XSLKO.4ead6c",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-XUZS2XSLKO.41f725"
+     "ORC-XUZS2XSLKO.4ead6c"
     ]
    },
    {
-    "id": "ORC-IHZ76MZO3S.11ba75",
+    "id": "ORC-IHZ76MZO3S.814092",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-IHZ76MZO3S.11ba75"
+     "ORC-IHZ76MZO3S.814092"
     ]
    },
    {
-    "id": "ORC-P62OT55WGM.a4f7c5",
+    "id": "ORC-P62OT55WGM.bd6d2d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2013.08.026",
     "also_read_as": [
-     "ORC-P62OT55WGM.a4f7c5"
+     "ORC-P62OT55WGM.bd6d2d"
     ]
    }
   ],
@@ -179,17 +179,17 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-XUZS2XSLKO.41f725",
+    "id": "ORC-XUZS2XSLKO.4ead6c",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-IHZ76MZO3S.11ba75",
+    "id": "ORC-IHZ76MZO3S.814092",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-P62OT55WGM.a4f7c5",
+    "id": "ORC-P62OT55WGM.bd6d2d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

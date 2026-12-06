@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-AEGTNE4V3R.c00b5c",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-AEGTNE4V3R.2fac42",
  "orchid_model_evidence": {
   "tdb": {
    "name": "CrGe-10Liu.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-AEGTNE4V3R.c00b5c",
+    "id": "ORC-AEGTNE4V3R.2fac42",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2009.11.001",
     "measured_in": "doi:10.1016/j.calphad.2009.11.001",
@@ -70,7 +70,7 @@
      "dft_outlier_unexplained"
     ],
     "also_read_as": [
-     "ORC-AEGTNE4V3R.c00b5c"
+     "ORC-AEGTNE4V3R.2fac42"
     ]
    }
   ],
@@ -158,7 +158,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-AEGTNE4V3R.c00b5c",
+    "id": "ORC-AEGTNE4V3R.2fac42",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

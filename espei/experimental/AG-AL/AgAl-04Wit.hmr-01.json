@@ -32,7 +32,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-B4KB6D5M4Q.d212bf ORC-OUFFZ4NUT6.dddf79",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-B4KB6D5M4Q.152503 ORC-OUFFZ4NUT6.3acc4a",
  "reference_states": {
   "AG": {
    "phase": "LIQUID"
@@ -48,7 +48,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-B4KB6D5M4Q.d212bf",
+    "id": "ORC-B4KB6D5M4Q.152503",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2004.04.126",
     "measured_in": "doi:10.1016/j.jallcom.2004.04.126",
@@ -56,11 +56,11 @@
      "energy_basis_unstated"
     ],
     "also_read_as": [
-     "ORC-B4KB6D5M4Q.d212bf"
+     "ORC-B4KB6D5M4Q.152503"
     ]
    },
    {
-    "id": "ORC-OUFFZ4NUT6.dddf79",
+    "id": "ORC-OUFFZ4NUT6.3acc4a",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2004.04.126",
     "measured_in": "doi:10.1016/j.jallcom.2004.04.126",
@@ -153,12 +153,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-B4KB6D5M4Q.d212bf",
+    "id": "ORC-B4KB6D5M4Q.152503",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-OUFFZ4NUT6.dddf79",
+    "id": "ORC-OUFFZ4NUT6.3acc4a",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

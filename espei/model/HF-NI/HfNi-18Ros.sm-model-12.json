@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-RNJJ4OPH5G.afba84",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-RNJJ4OPH5G.2175c5",
  "orchid_model_evidence": {
   "tdb": {
    "name": "HfNi-18Ros.tdb",
@@ -62,12 +62,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-RNJJ4OPH5G.afba84",
+    "id": "ORC-RNJJ4OPH5G.2175c5",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2018.08.011",
     "measured_in": "doi:10.1016/j.tca.2018.08.011",
     "also_read_as": [
-     "ORC-RNJJ4OPH5G.afba84"
+     "ORC-RNJJ4OPH5G.2175c5"
     ]
    }
   ],
@@ -130,7 +130,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-RNJJ4OPH5G.afba84",
+    "id": "ORC-RNJJ4OPH5G.2175c5",
     "phase": "L12_FCC",
     "x": 0.75,
     "T_K": 298.15
@@ -143,7 +143,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-RNJJ4OPH5G.afba84",
+    "id": "ORC-RNJJ4OPH5G.2175c5",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

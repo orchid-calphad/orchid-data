@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-08Zha.tdb (sha256 c64bc19a38e734398eae114eabbb338a04cefa1b1e827347f32504c6afdbfaa7), phase AL3IR_D018. Ids, in value order: ORC-CVNXZ24MQM.466f56. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-08Zha.tdb (sha256 c64bc19a38e734398eae114eabbb338a04cefa1b1e827347f32504c6afdbfaa7), phase AL3IR_D018. Ids, in value order: ORC-CVNXZ24MQM.fa0f6b. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:al-ir:al3ir-d018",
   "mapping": [
    {
-    "id": "ORC-CVNXZ24MQM.466f56",
+    "id": "ORC-CVNXZ24MQM.fa0f6b",
     "compound": "Al3Ir",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -65.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-CVNXZ24MQM.466f56",
+    "id": "ORC-CVNXZ24MQM.fa0f6b",
     "compound": "Al3Ir",
     "budget": {
      "sigma_printed": null,

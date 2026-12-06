@@ -48,7 +48,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuEr-11Don.tdb (sha256 f614597f077a07e2b62efa4a0456e3a88976e17309be39ab2900ed7e48ddf4cc), phase AUER_B2. Ids, in value order: ORC-42M6HIZZ6J.691f52 ORC-4DKV4ZGXNR.358085. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuEr-11Don.tdb (sha256 f614597f077a07e2b62efa4a0456e3a88976e17309be39ab2900ed7e48ddf4cc), phase AUER_B2. Ids, in value order: ORC-42M6HIZZ6J.7a2570 ORC-4DKV4ZGXNR.0e78f7. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -61,7 +61,7 @@
   "registry_phase": "phase:au-er:auer-b2",
   "mapping": [
    {
-    "id": "ORC-42M6HIZZ6J.691f52",
+    "id": "ORC-42M6HIZZ6J.7a2570",
     "compound": "AuEr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -72,7 +72,7 @@
     ]
    },
    {
-    "id": "ORC-4DKV4ZGXNR.358085",
+    "id": "ORC-4DKV4ZGXNR.0e78f7",
     "compound": "AuEr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -125,7 +125,7 @@
      "value": -88.6,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-42M6HIZZ6J.691f52",
+    "id": "ORC-42M6HIZZ6J.7a2570",
     "compound": "AuEr",
     "budget": {
      "sigma_printed": null,
@@ -165,7 +165,7 @@
      "value": -87.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4DKV4ZGXNR.358085",
+    "id": "ORC-4DKV4ZGXNR.0e78f7",
     "compound": "AuEr",
     "budget": {
      "sigma_printed": null,

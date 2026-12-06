@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuHf-13Zho.tdb (sha256 e3133d3e66ab9d10462b3945eeb6ffe7f2f660a143f1f84efa8cd389c04aa7b5), phase CU10HF7. Ids, in value order: ORC-CSJHRFNNEC.2c74cd ORC-O37ALFLERL.9b94c3 ORC-ZJA3T3IAMD.1f21b1. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuHf-13Zho.tdb (sha256 e3133d3e66ab9d10462b3945eeb6ffe7f2f660a143f1f84efa8cd389c04aa7b5), phase CU10HF7. Ids, in value order: ORC-CSJHRFNNEC.d93afd ORC-O37ALFLERL.0d6e25 ORC-ZJA3T3IAMD.cba398. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:cu-hf:cu10hf7",
   "mapping": [
    {
-    "id": "ORC-CSJHRFNNEC.2c74cd",
+    "id": "ORC-CSJHRFNNEC.d93afd",
     "compound": "Cu10Hf7",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-O37ALFLERL.9b94c3",
+    "id": "ORC-O37ALFLERL.0d6e25",
     "compound": "Cu10Hf7",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ZJA3T3IAMD.1f21b1",
+    "id": "ORC-ZJA3T3IAMD.cba398",
     "compound": "Cu10Hf7",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -16.42,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-CSJHRFNNEC.2c74cd",
+    "id": "ORC-CSJHRFNNEC.d93afd",
     "compound": "Cu10Hf7",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -19.2,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-O37ALFLERL.9b94c3",
+    "id": "ORC-O37ALFLERL.0d6e25",
     "compound": "Cu10Hf7",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -18.73,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZJA3T3IAMD.1f21b1",
+    "id": "ORC-ZJA3T3IAMD.cba398",
     "compound": "Cu10Hf7",
     "budget": {
      "sigma_printed": null,

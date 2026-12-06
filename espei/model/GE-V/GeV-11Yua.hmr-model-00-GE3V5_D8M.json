@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-DGZNSNFR2G",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-DGZNSNFR2G.a85468",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GeV-11Yua.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-DGZNSNFR2G",
+    "id": "ORC-DGZNSNFR2G.a85468",
     "reader_agreement": "single_reader_text_layer",
     "paper": "doi:10.1016/j.tca.2010.11.018",
     "measured_in": "doi:10.1016/j.tca.2010.11.018"
@@ -150,7 +150,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-DGZNSNFR2G",
+    "id": "ORC-DGZNSNFR2G.a85468",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

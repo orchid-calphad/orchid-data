@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB PdYb-20Kar.tdb (sha256 10bfded52c31e4a9fdd53729ece0c1b043c00c0691386a065f7a3101170f4351), phase PD4YB3. Ids, in value order: ORC-Q4PQK4ROGY.655aa7. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB PdYb-20Kar.tdb (sha256 10bfded52c31e4a9fdd53729ece0c1b043c00c0691386a065f7a3101170f4351), phase PD4YB3. Ids, in value order: ORC-Q4PQK4ROGY.69f193. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:pd-yb:pd4yb3",
   "mapping": [
    {
-    "id": "ORC-Q4PQK4ROGY.655aa7",
+    "id": "ORC-Q4PQK4ROGY.69f193",
     "compound": "Pd4Yb3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -81.181,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Q4PQK4ROGY.655aa7",
+    "id": "ORC-Q4PQK4ROGY.69f193",
     "compound": "Pd4Yb3",
     "budget": {
      "sigma_printed": null,

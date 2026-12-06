@@ -54,7 +54,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-11Cac.tdb (sha256 ef2178351f0f844eb6af52eb5864f7b3688dd69346681f5addc8b952a0c5e739), phase NI7ZR2. Ids, in value order: ORC-7BK2MP7HDT ORC-7R2MS4KKVQ ORC-Z37L3H5WDH. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-11Cac.tdb (sha256 ef2178351f0f844eb6af52eb5864f7b3688dd69346681f5addc8b952a0c5e739), phase NI7ZR2. Ids, in value order: ORC-7BK2MP7HDT.298b45 ORC-7R2MS4KKVQ.a964f9 ORC-Z37L3H5WDH.946394. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -67,7 +67,7 @@
   "registry_phase": "phase:ni-zr:ni7zr2",
   "mapping": [
    {
-    "id": "ORC-7BK2MP7HDT",
+    "id": "ORC-7BK2MP7HDT.298b45",
     "compound": "Ni7Zr2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -77,7 +77,7 @@
     ]
    },
    {
-    "id": "ORC-7R2MS4KKVQ",
+    "id": "ORC-7R2MS4KKVQ.a964f9",
     "compound": "Ni7Zr2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -87,7 +87,7 @@
     ]
    },
    {
-    "id": "ORC-Z37L3H5WDH",
+    "id": "ORC-Z37L3H5WDH.946394",
     "compound": "Ni7Zr2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -139,7 +139,7 @@
      "value": -41.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-7BK2MP7HDT",
+    "id": "ORC-7BK2MP7HDT.298b45",
     "compound": "Ni7Zr2",
     "budget": {
      "sigma_printed": null,
@@ -179,7 +179,7 @@
      "value": -46.863,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-7R2MS4KKVQ",
+    "id": "ORC-7R2MS4KKVQ.a964f9",
     "compound": "Ni7Zr2",
     "budget": {
      "sigma_printed": null,
@@ -219,7 +219,7 @@
      "value": -41.489,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Z37L3H5WDH",
+    "id": "ORC-Z37L3H5WDH.946394",
     "compound": "Ni7Zr2",
     "budget": {
      "sigma_printed": null,

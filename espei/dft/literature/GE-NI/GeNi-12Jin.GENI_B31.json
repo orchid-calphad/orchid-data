@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeNi-12Jin.tdb (sha256 f6986d20b97522e64849eed1681bc30c929a518b00895a645618cbd195ef0208), phase GENI_B31. Ids, in value order: ORC-H36NM3IAU7. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeNi-12Jin.tdb (sha256 f6986d20b97522e64849eed1681bc30c929a518b00895a645618cbd195ef0208), phase GENI_B31. Ids, in value order: ORC-H36NM3IAU7.ed1c14. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ge-ni:geni-b31",
   "mapping": [
    {
-    "id": "ORC-H36NM3IAU7",
+    "id": "ORC-H36NM3IAU7.ed1c14",
     "compound": "GeNi",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -34.9,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-H36NM3IAU7",
+    "id": "ORC-H36NM3IAU7.ed1c14",
     "compound": "GeNi",
     "budget": {
      "sigma_printed": null,

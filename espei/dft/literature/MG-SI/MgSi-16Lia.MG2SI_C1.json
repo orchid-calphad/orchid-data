@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MgSi-16Lia.tdb (sha256 01f8dc8d22e0e37fc9047037567160dc45afa097c94df789ff0838c79493a87e), phase MG2SI_C1. Ids, in value order: ORC-3EP2RAVNHP.c91b91 ORC-5VIZ44FGIK ORC-AP4XHDIAMA ORC-TKZQ4AI54G.9dc254. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB MgSi-16Lia.tdb (sha256 01f8dc8d22e0e37fc9047037567160dc45afa097c94df789ff0838c79493a87e), phase MG2SI_C1. Ids, in value order: ORC-3EP2RAVNHP.5604be ORC-5VIZ44FGIK.ffe103 ORC-AP4XHDIAMA.f00c5b ORC-TKZQ4AI54G.b460d6. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,32 +72,32 @@
   "registry_phase": "phase:mg-si:mg2si-c1",
   "mapping": [
    {
-    "id": "ORC-3EP2RAVNHP.c91b91",
+    "id": "ORC-3EP2RAVNHP.5604be",
     "compound": "Mg2Si",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-5VIZ44FGIK",
+    "id": "ORC-5VIZ44FGIK.ffe103",
     "compound": "Mg2Si",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-AP4XHDIAMA",
+    "id": "ORC-AP4XHDIAMA.f00c5b",
     "compound": "Mg2Si",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null,
     "also_read_as": [
-     "ORC-FYZFTH4VM6"
+     "ORC-FYZFTH4VM6.37911b"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-AP4XHDIAMA",
+     "canonical_id": "ORC-AP4XHDIAMA.f00c5b",
      "alias_ids": [
-      "ORC-FYZFTH4VM6"
+      "ORC-FYZFTH4VM6.37911b"
      ],
      "role": "canonical",
      "basis": "Yuan et al. 2009 Table 3 and Schick et al. 2012 Table 3 both report -17.7 kJ/mol-atom for Mg2Si and cite Zhang et al. 2009. The original Zhang Table 5 confirms -17.70 kJ/mol-atom in the calculated column. The earlier reporting record is canonical among the two retained records; it is not a newly extracted original-source record.",
@@ -127,7 +127,7 @@
     }
    },
    {
-    "id": "ORC-TKZQ4AI54G.9dc254",
+    "id": "ORC-TKZQ4AI54G.b460d6",
     "compound": "Mg2Si",
     "basis": "registry paper_label",
     "space_group": null,
@@ -178,7 +178,7 @@
      "value": -16.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3EP2RAVNHP.c91b91",
+    "id": "ORC-3EP2RAVNHP.5604be",
     "compound": "Mg2Si",
     "budget": {
      "sigma_printed": null,
@@ -218,7 +218,7 @@
      "value": -18.2,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5VIZ44FGIK",
+    "id": "ORC-5VIZ44FGIK.ffe103",
     "compound": "Mg2Si",
     "budget": {
      "sigma_printed": null,
@@ -258,7 +258,7 @@
      "value": -17.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-AP4XHDIAMA",
+    "id": "ORC-AP4XHDIAMA.f00c5b",
     "compound": "Mg2Si",
     "budget": {
      "sigma_printed": null,
@@ -298,7 +298,7 @@
      "value": -15.4,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-TKZQ4AI54G.9dc254",
+    "id": "ORC-TKZQ4AI54G.b460d6",
     "compound": "Mg2Si",
     "budget": {
      "sigma_printed": null,

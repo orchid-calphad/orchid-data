@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7PZ4D5IAFZ.260c23",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-7PZ4D5IAFZ.409805",
  "orchid_model_evidence": {
   "tdb": {
    "name": "AlFe-23Ila.tdb",
@@ -62,12 +62,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-7PZ4D5IAFZ.260c23",
+    "id": "ORC-7PZ4D5IAFZ.409805",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2022.168361",
     "measured_in": "doi:10.1016/j.jallcom.2022.168361",
     "also_read_as": [
-     "ORC-7PZ4D5IAFZ.260c23"
+     "ORC-7PZ4D5IAFZ.409805"
     ]
    }
   ],
@@ -130,7 +130,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-7PZ4D5IAFZ.260c23",
+    "id": "ORC-7PZ4D5IAFZ.409805",
     "phase": "AL5FE2",
     "x": 0.285714,
     "T_K": 298.15
@@ -143,7 +143,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-7PZ4D5IAFZ.260c23",
+    "id": "ORC-7PZ4D5IAFZ.409805",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

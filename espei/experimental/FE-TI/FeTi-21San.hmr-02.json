@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GOVAUFJIFS",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GOVAUFJIFS.dc995d",
  "reference_states": {
   "FE": {
    "phase": "BCC_A2",
@@ -51,7 +51,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-GOVAUFJIFS",
+    "id": "ORC-GOVAUFJIFS.dc995d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2020.106978"
    }
@@ -114,7 +114,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-GOVAUFJIFS",
+    "id": "ORC-GOVAUFJIFS.dc995d",
     "phase": "FE2TI_C14",
     "x": 0.333333,
     "T_K": 1514.0
@@ -127,7 +127,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-GOVAUFJIFS",
+    "id": "ORC-GOVAUFJIFS.dc995d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

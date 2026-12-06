@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ZI3WR77ALH.34226d",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ZI3WR77ALH.fd9fe2",
  "reference_states": {
   "NB": {
    "phase": "BCC_A2",
@@ -51,11 +51,11 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-ZI3WR77ALH.34226d",
+    "id": "ORC-ZI3WR77ALH.fd9fe2",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.08.200",
     "also_read_as": [
-     "ORC-ZI3WR77ALH.34226d"
+     "ORC-ZI3WR77ALH.fd9fe2"
     ]
    }
   ],
@@ -118,7 +118,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-ZI3WR77ALH.34226d",
+    "id": "ORC-ZI3WR77ALH.fd9fe2",
     "phase": "NBNI3_D0A",
     "x": 0.75,
     "T_K": 298.15
@@ -131,7 +131,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-ZI3WR77ALH.34226d",
+    "id": "ORC-ZI3WR77ALH.fd9fe2",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB HoTe-13Gha.tdb (sha256 5d8553f717e4b7cd6d37a20d75ac2f8b716e9e1ec98160f7f8c382b578fe289d), phase HOTE_B1. Ids, in value order: ORC-PJVVYNUBB3. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB HoTe-13Gha.tdb (sha256 5d8553f717e4b7cd6d37a20d75ac2f8b716e9e1ec98160f7f8c382b578fe289d), phase HOTE_B1. Ids, in value order: ORC-PJVVYNUBB3.2c9e2d. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ho-te:hote-b1",
   "mapping": [
    {
-    "id": "ORC-PJVVYNUBB3",
+    "id": "ORC-PJVVYNUBB3.2c9e2d",
     "compound": "HoTe",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -153.449,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-PJVVYNUBB3",
+    "id": "ORC-PJVVYNUBB3.2c9e2d",
     "compound": "HoTe",
     "budget": {
      "sigma_printed": null,

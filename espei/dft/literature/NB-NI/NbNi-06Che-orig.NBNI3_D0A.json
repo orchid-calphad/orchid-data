@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NbNi-06Che-orig.tdb (sha256 7543cfd042008b381893ed9e4d93145eb36a78c68e3c8d0db25ed4cfe8dd7e51), phase NBNI3_D0A. Ids, in value order: ORC-CROOJNHYVK.52c640 ORC-IOGJOZ7AOF.bba44e ORC-IOGJOZ7AOF.caffcc ORC-UWMR7VIUSG.009e3a. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NbNi-06Che-orig.tdb (sha256 7543cfd042008b381893ed9e4d93145eb36a78c68e3c8d0db25ed4cfe8dd7e51), phase NBNI3_D0A. Ids, in value order: ORC-CROOJNHYVK.e88a5e ORC-IOGJOZ7AOF.13bc95 ORC-IOGJOZ7AOF.820a1b ORC-UWMR7VIUSG.054252. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,28 +72,28 @@
   "registry_phase": "phase:nb-ni:nbni3-d0a",
   "mapping": [
    {
-    "id": "ORC-CROOJNHYVK.52c640",
+    "id": "ORC-CROOJNHYVK.e88a5e",
     "compound": "NbNi3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-IOGJOZ7AOF.bba44e",
+    "id": "ORC-IOGJOZ7AOF.13bc95",
     "compound": "NbNi3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-IOGJOZ7AOF.caffcc",
+    "id": "ORC-IOGJOZ7AOF.820a1b",
     "compound": "NbNi3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-UWMR7VIUSG.009e3a",
+    "id": "ORC-UWMR7VIUSG.054252",
     "compound": "NbNi3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -144,7 +144,7 @@
      "value": -33.41,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-CROOJNHYVK.52c640",
+    "id": "ORC-CROOJNHYVK.e88a5e",
     "compound": "NbNi3",
     "budget": {
      "sigma_printed": null,
@@ -184,7 +184,7 @@
      "value": -28.38,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-IOGJOZ7AOF.bba44e",
+    "id": "ORC-IOGJOZ7AOF.13bc95",
     "compound": "NbNi3",
     "budget": {
      "sigma_printed": null,
@@ -224,7 +224,7 @@
      "value": -28.51,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-IOGJOZ7AOF.caffcc",
+    "id": "ORC-IOGJOZ7AOF.820a1b",
     "compound": "NbNi3",
     "budget": {
      "sigma_printed": null,
@@ -264,7 +264,7 @@
      "value": -31.2,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UWMR7VIUSG.009e3a",
+    "id": "ORC-UWMR7VIUSG.054252",
     "compound": "NbNi3",
     "budget": {
      "sigma_printed": null,

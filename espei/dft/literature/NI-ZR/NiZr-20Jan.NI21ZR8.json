@@ -48,7 +48,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-20Jan.tdb (sha256 bc80ea0218a30fd0bbcd26744c0c2228335b50415a694754c27af164ef7efdba), phase NI21ZR8. Ids, in value order: ORC-6MTO6RBD7I ORC-STYGBX7V34. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-20Jan.tdb (sha256 bc80ea0218a30fd0bbcd26744c0c2228335b50415a694754c27af164ef7efdba), phase NI21ZR8. Ids, in value order: ORC-6MTO6RBD7I.5cab81 ORC-STYGBX7V34.eee529. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -61,7 +61,7 @@
   "registry_phase": "phase:ni-zr:ni21zr8",
   "mapping": [
    {
-    "id": "ORC-6MTO6RBD7I",
+    "id": "ORC-6MTO6RBD7I.5cab81",
     "compound": "Ni21Zr8",
     "basis": "registry paper_label",
     "space_group": null,
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-STYGBX7V34",
+    "id": "ORC-STYGBX7V34.eee529",
     "compound": "Ni21Zr8",
     "basis": "registry paper_label",
     "space_group": null,
@@ -123,7 +123,7 @@
      "value": -47.655,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-6MTO6RBD7I",
+    "id": "ORC-6MTO6RBD7I.5cab81",
     "compound": "Ni21Zr8",
     "budget": {
      "sigma_printed": null,
@@ -163,7 +163,7 @@
      "value": -41.392,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-STYGBX7V34",
+    "id": "ORC-STYGBX7V34.eee529",
     "compound": "Ni21Zr8",
     "budget": {
      "sigma_printed": null,

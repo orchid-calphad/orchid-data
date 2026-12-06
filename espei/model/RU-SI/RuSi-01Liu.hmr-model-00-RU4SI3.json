@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-MYXVPSSVDZ",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-MYXVPSSVDZ.0d7d1f",
  "orchid_model_evidence": {
   "tdb": {
    "name": "RuSi-01Liu.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-MYXVPSSVDZ",
+    "id": "ORC-MYXVPSSVDZ.0d7d1f",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2009.01.079",
     "measured_in": "doi:10.1016/s0925-8388(01)00931-8"
@@ -152,7 +152,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-MYXVPSSVDZ",
+    "id": "ORC-MYXVPSSVDZ.0d7d1f",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

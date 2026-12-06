@@ -50,7 +50,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-TR6KLBVTSD.125cc1 ORC-7Q6GTFL6KA.fad00f ORC-3RZGRHX4QP.98de70 ORC-ROR6FAZ425.d75a32 ORC-VBBQTFHUJL.a374af ORC-PTBBESK7CF.4df24f ORC-3X4RSXHHJB.6ba597 ORC-66G22ACQWU.9c030b ORC-S3GQ53FH2A.ac5ff8 ORC-KO7WAXW372.57885c ORC-XFCMBPD5UQ.46cae2",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-TR6KLBVTSD.44b47d ORC-7Q6GTFL6KA.846b3a ORC-3RZGRHX4QP.b3dd42 ORC-ROR6FAZ425.37bcfc ORC-VBBQTFHUJL.87f1e3 ORC-PTBBESK7CF.e2cb76 ORC-3X4RSXHHJB.abdaec ORC-66G22ACQWU.8a1524 ORC-S3GQ53FH2A.6efb03 ORC-KO7WAXW372.63dac7 ORC-XFCMBPD5UQ.39f980",
  "reference_states": {
   "CO": {
    "phase": "LIQUID"
@@ -66,7 +66,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-TR6KLBVTSD.125cc1",
+    "id": "ORC-TR6KLBVTSD.44b47d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -76,7 +76,7 @@
     ]
    },
    {
-    "id": "ORC-7Q6GTFL6KA.fad00f",
+    "id": "ORC-7Q6GTFL6KA.846b3a",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -86,7 +86,7 @@
     ]
    },
    {
-    "id": "ORC-3RZGRHX4QP.98de70",
+    "id": "ORC-3RZGRHX4QP.b3dd42",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -96,7 +96,7 @@
     ]
    },
    {
-    "id": "ORC-ROR6FAZ425.d75a32",
+    "id": "ORC-ROR6FAZ425.37bcfc",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -105,7 +105,7 @@
     ]
    },
    {
-    "id": "ORC-VBBQTFHUJL.a374af",
+    "id": "ORC-VBBQTFHUJL.87f1e3",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -115,7 +115,7 @@
     ]
    },
    {
-    "id": "ORC-PTBBESK7CF.4df24f",
+    "id": "ORC-PTBBESK7CF.e2cb76",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -124,7 +124,7 @@
     ]
    },
    {
-    "id": "ORC-3X4RSXHHJB.6ba597",
+    "id": "ORC-3X4RSXHHJB.abdaec",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -133,7 +133,7 @@
     ]
    },
    {
-    "id": "ORC-66G22ACQWU.9c030b",
+    "id": "ORC-66G22ACQWU.8a1524",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -142,7 +142,7 @@
     ]
    },
    {
-    "id": "ORC-S3GQ53FH2A.ac5ff8",
+    "id": "ORC-S3GQ53FH2A.6efb03",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -151,7 +151,7 @@
     ]
    },
    {
-    "id": "ORC-KO7WAXW372.57885c",
+    "id": "ORC-KO7WAXW372.63dac7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -160,7 +160,7 @@
     ]
    },
    {
-    "id": "ORC-XFCMBPD5UQ.46cae2",
+    "id": "ORC-XFCMBPD5UQ.39f980",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1361/105497100770340165",
     "measured_in": "doi:10.1361/105497100770340165",
@@ -432,57 +432,57 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-TR6KLBVTSD.125cc1",
+    "id": "ORC-TR6KLBVTSD.44b47d",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-7Q6GTFL6KA.fad00f",
+    "id": "ORC-7Q6GTFL6KA.846b3a",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-3RZGRHX4QP.98de70",
+    "id": "ORC-3RZGRHX4QP.b3dd42",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-ROR6FAZ425.d75a32",
+    "id": "ORC-ROR6FAZ425.37bcfc",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-VBBQTFHUJL.a374af",
+    "id": "ORC-VBBQTFHUJL.87f1e3",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-PTBBESK7CF.4df24f",
+    "id": "ORC-PTBBESK7CF.e2cb76",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-3X4RSXHHJB.6ba597",
+    "id": "ORC-3X4RSXHHJB.abdaec",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-66G22ACQWU.9c030b",
+    "id": "ORC-66G22ACQWU.8a1524",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-S3GQ53FH2A.ac5ff8",
+    "id": "ORC-S3GQ53FH2A.6efb03",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-KO7WAXW372.57885c",
+    "id": "ORC-KO7WAXW372.63dac7",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-XFCMBPD5UQ.46cae2",
+    "id": "ORC-XFCMBPD5UQ.39f980",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

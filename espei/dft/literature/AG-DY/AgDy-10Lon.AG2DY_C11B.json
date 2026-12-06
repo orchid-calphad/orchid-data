@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgDy-10Lon.tdb (sha256 368d9cf97a10d0baa78f18f4aaaf70f8afc8a8a8a2c3e0e53dad74683dd31d6b), phase AG2DY_C11B. Ids, in value order: ORC-3UIVN2KBF5. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgDy-10Lon.tdb (sha256 368d9cf97a10d0baa78f18f4aaaf70f8afc8a8a8a2c3e0e53dad74683dd31d6b), phase AG2DY_C11B. Ids, in value order: ORC-3UIVN2KBF5.11f5fa. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,18 +54,18 @@
   "registry_phase": "phase:ag-dy:ag2dy-c11b",
   "mapping": [
    {
-    "id": "ORC-3UIVN2KBF5",
+    "id": "ORC-3UIVN2KBF5.11f5fa",
     "compound": "Ag2Dy",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null,
     "also_read_as": [
-     "ORC-RN3WRMNFC6"
+     "ORC-RN3WRMNFC6.3b98a8"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-3UIVN2KBF5",
+     "canonical_id": "ORC-3UIVN2KBF5.11f5fa",
      "alias_ids": [
-      "ORC-RN3WRMNFC6"
+      "ORC-RN3WRMNFC6.3b98a8"
      ],
      "role": "canonical",
      "basis": "Visual inspection of Table 1: one This work formation enthalpy for each compound; duplicated extraction records point to the same printed result.",
@@ -117,7 +117,7 @@
      "value": -32.579,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3UIVN2KBF5",
+    "id": "ORC-3UIVN2KBF5.11f5fa",
     "compound": "Ag2Dy",
     "budget": {
      "sigma_printed": null,

@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeYb-18Zhu.tdb (sha256 b4ad8aa28cce9dad8f49118fc6ca0b4de56ffc299598203993994131e3d916d2), phase GE8YB3. Ids, in value order: ORC-A43PZ3R4WW. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeYb-18Zhu.tdb (sha256 b4ad8aa28cce9dad8f49118fc6ca0b4de56ffc299598203993994131e3d916d2), phase GE8YB3. Ids, in value order: ORC-A43PZ3R4WW.9d000d. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ge-yb:ge8yb3",
   "mapping": [
    {
-    "id": "ORC-A43PZ3R4WW",
+    "id": "ORC-A43PZ3R4WW.9d000d",
     "compound": "Ge8Yb3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -40.8,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-A43PZ3R4WW",
+    "id": "ORC-A43PZ3R4WW.9d000d",
     "compound": "Ge8Yb3",
     "budget": {
      "sigma_printed": null,

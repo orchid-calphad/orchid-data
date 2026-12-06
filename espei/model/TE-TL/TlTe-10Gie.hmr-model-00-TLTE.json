@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-5NSO5EFXVL",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-5NSO5EFXVL.d50d5b",
  "orchid_model_evidence": {
   "tdb": {
    "name": "TlTe-10Gie.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-5NSO5EFXVL",
+    "id": "ORC-5NSO5EFXVL.d50d5b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11664-010-1248-7",
     "measured_in": "doi:10.1007/s11664-010-1248-7",
@@ -154,7 +154,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-5NSO5EFXVL",
+    "id": "ORC-5NSO5EFXVL.d50d5b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

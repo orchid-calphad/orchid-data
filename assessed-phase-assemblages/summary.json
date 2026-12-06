@@ -77,23 +77,23 @@
   "line_compound_endpoints": 8814
  },
  "sgte_crosscheck": {
-  "comparisons": 30769,
-  "agrees": 17876,
-  "disagrees": 3612,
-  "not_comparable": 9281,
-  "agreement_rate_of_comparable": 0.8319,
+  "comparisons": 30703,
+  "agrees": 17864,
+  "disagrees": 3574,
+  "not_comparable": 9265,
+  "agreement_rate_of_comparable": 0.8333,
   "not_comparable_by_reason": {
-   "assemblage phase without registry mapping": 8005,
+   "assemblage phase without registry mapping": 7991,
    "no calculated equilibrium at this cell": 25,
-   "order-disorder model: the grid label does not tell the ordered from the disordered state": 278,
+   "order-disorder model: the grid label does not tell the ordered from the disordered state": 277,
    "outside the calculated T-x range": 405,
-   "the same registry phase twice (the grid collapses composition sets)": 568
+   "the same registry phase twice (the grid collapses composition sets)": 567
   },
   "points": {
    "no SGTE assessment": 10194,
-   "agrees with >=1": 8333,
-   "not comparable": 3510,
-   "disagrees with all comparable": 1092
+   "agrees with >=1": 8339,
+   "not comparable": 3524,
+   "disagrees with all comparable": 1072
   },
   "metric_definitions": {
    "comparison": "one point x one calculated SGTE diagram of its system (nearest grid cell)",
@@ -103,15 +103,15 @@
    "median_system_rate": "median over systems with >= 5 comparable comparisons of the system's agreement rate",
    "not_comparable": "counted separately, never in a rate; reasons in not_comparable_by_reason and, per comparison, in sgte_not_comparable.csv"
   },
-  "comparable": 21488,
-  "points_with_comparable_assessment": 9425,
-  "points_agreeing_with_at_least_one": 8333,
-  "points_agreeing_with_at_least_one_rate": 0.8841,
-  "points_agreeing_with_all_comparable": 7508,
-  "points_disagreeing_with_all_comparable": 1092,
-  "systems_with_5_comparable": 889,
+  "comparable": 21438,
+  "points_with_comparable_assessment": 9411,
+  "points_agreeing_with_at_least_one": 8339,
+  "points_agreeing_with_at_least_one_rate": 0.8861,
+  "points_agreeing_with_all_comparable": 7519,
+  "points_disagreeing_with_all_comparable": 1072,
+  "systems_with_5_comparable": 888,
   "median_system_rate": 0.8889,
-  "mean_system_rate": 0.848
+  "mean_system_rate": 0.8504
  },
  "points_by_boundary_basis": {
   "printed_solid": 20782,
@@ -242,18 +242,18 @@
    "espei_exclusions.jsonl": 1813833,
    "exclusions.csv": 322766,
    "exclusions.jsonl": 542755,
-   "records.csv": 12639690,
-   "records.jsonl.gz": 4771823,
-   "records.parquet": 1721635,
-   "sgte_not_comparable.csv": 1215857,
+   "records.csv": 12638123,
+   "records.jsonl.gz": 4771279,
+   "records.parquet": 1721463,
+   "sgte_not_comparable.csv": 1213522,
    "summary.json": 0
   }
  },
  "parquet": {
   "table": "records.parquet",
   "rows": 23129,
-  "csv_sha256": "aa214b354d21442458ebed481f4c06802932d47445bb25c403ea48b7187d7626",
-  "content_sha256": "1fe84de89f1ee0d682f7da37975d02e9c8891276e005a7ef78c4cf5cb10e890f",
+  "csv_sha256": "7c2c3769daa077b84302d8199427d2c0a6d0bcbd8d13bf3e0d27667108bcf9e7",
+  "content_sha256": "b46b7042fad88fe7fbd6bb4eba503c40489cb0fc23c0b148ba51b4634687a0f3",
   "note": "content_sha256 = SHA-256 of the canonical JSON rows (sorted keys); independent of the Parquet encoder"
  }
 }

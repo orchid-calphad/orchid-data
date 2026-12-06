@@ -36,7 +36,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-WB6A2TW7J5 ORC-DOPZG3LPKM ORC-LUXPZJSFOU ORC-R6GYDE2BV5",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-WB6A2TW7J5.c0fe09 ORC-DOPZG3LPKM.45f9a4 ORC-LUXPZJSFOU.7e9b6a ORC-R6GYDE2BV5.17d203",
  "reference_states": {
   "AL": {
    "phase": "FCC_A1",
@@ -58,7 +58,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-WB6A2TW7J5",
+    "id": "ORC-WB6A2TW7J5.c0fe09",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-997-0063-1",
     "caveats": [
@@ -66,7 +66,7 @@
     ]
    },
    {
-    "id": "ORC-DOPZG3LPKM",
+    "id": "ORC-DOPZG3LPKM.45f9a4",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-997-0063-1",
     "caveats": [
@@ -74,7 +74,7 @@
     ]
    },
    {
-    "id": "ORC-LUXPZJSFOU",
+    "id": "ORC-LUXPZJSFOU.7e9b6a",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-997-0063-1",
     "caveats": [
@@ -82,7 +82,7 @@
     ]
    },
    {
-    "id": "ORC-R6GYDE2BV5",
+    "id": "ORC-R6GYDE2BV5.17d203",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-997-0063-1",
     "caveats": [
@@ -213,22 +213,22 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-WB6A2TW7J5",
+    "id": "ORC-WB6A2TW7J5.c0fe09",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-DOPZG3LPKM",
+    "id": "ORC-DOPZG3LPKM.45f9a4",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-LUXPZJSFOU",
+    "id": "ORC-LUXPZJSFOU.7e9b6a",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-R6GYDE2BV5",
+    "id": "ORC-R6GYDE2BV5.17d203",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

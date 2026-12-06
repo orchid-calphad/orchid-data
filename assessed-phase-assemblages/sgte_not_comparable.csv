@@ -22,15 +22,10 @@ aspa-712fe800bddb87de,AG-CA,AG-CA-p49,18,AgCa+L,AgCa-08Hua.tdb,AGCA_B33+LIQUID,a
 aspa-712fe800bddb87de,AG-CA,AG-CA-p49,18,AgCa+L,AgCa-14Bra.tdb,AGCA_B33+LIQUID,assemblage phase without registry mapping,AgCa
 aspa-712fe800bddb87de,AG-CA,AG-CA-p49,18,AgCa+L,AgCa-96Che-LB.tdb,AGCA_B33+LIQUID,assemblage phase without registry mapping,AgCa
 aspa-baa1bbec660c9baf,AG-CD,AG-CD-p49,4,(Cd)+ε,AgCd-04Che-LB.tdb,HCP_A3,the same registry phase twice (the grid collapses composition sets),
-aspa-baa1bbec660c9baf,AG-CD,AG-CD-p49,4,(Cd)+ε,AgCd-19Fis.tdb,HCP_A3+HCP_IM_A3,the same registry phase twice (the grid collapses composition sets),
 aspa-3af048ec1d1041f5,AG-CD,AG-CD-p49,6,ζ,AgCd-04Che-LB.tdb,AGCD_A3,assemblage phase without registry mapping,ζ
-aspa-3af048ec1d1041f5,AG-CD,AG-CD-p49,6,ζ,AgCd-19Fis.tdb,HCP_IM_A3,assemblage phase without registry mapping,ζ
 aspa-5a494a6a7d03391a,AG-CD,AG-CD-p49,7,ζ+γ’,AgCd-04Che-LB.tdb,AG2CD3_D82+AGCD_A3,assemblage phase without registry mapping,ζ
-aspa-5a494a6a7d03391a,AG-CD,AG-CD-p49,7,ζ+γ’,AgCd-19Fis.tdb,HCP_IM_A3,assemblage phase without registry mapping,ζ
 aspa-e0bb9edc7a05dd63,AG-CD,AG-CD-p49,10,(Ag)+ζ,AgCd-04Che-LB.tdb,AGCD_A3+FCC_A1,assemblage phase without registry mapping,ζ
-aspa-e0bb9edc7a05dd63,AG-CD,AG-CD-p49,10,(Ag)+ζ,AgCd-19Fis.tdb,FCC_A1+HCP_IM_A3,assemblage phase without registry mapping,ζ
 aspa-5ebec372d3329794,AG-CD,AG-CD-p49,15,β+ζ,AgCd-04Che-LB.tdb,BCC_A2,assemblage phase without registry mapping,ζ
-aspa-5ebec372d3329794,AG-CD,AG-CD-p49,15,β+ζ,AgCd-19Fis.tdb,BCC_A2,assemblage phase without registry mapping,ζ
 aspa-cc48d226dbc6fbe7,AG-CO,AG-CO-p50,1,(Ag)+(αCo),AgCo-09Zhu.tdb,FCC_A1,the same registry phase twice (the grid collapses composition sets),
 aspa-cc48d226dbc6fbe7,AG-CO,AG-CO-p50,1,(Ag)+(αCo),AgCo-21Den.tdb,FCC_A1,the same registry phase twice (the grid collapses composition sets),
 aspa-fe678da23df8da5a,AG-CO,AG-CO-p50,6,L+L#2,AgCo-09Zhu.tdb,LIQUID,the same registry phase twice (the grid collapses composition sets),
@@ -449,9 +444,7 @@ aspa-0489cc5d1c8b9e4a,AL-CO,AL-CO-p73,3,Al13Co4+Al3Co,AlCo-22Wan.tdb,AL3CO,assem
 aspa-0489cc5d1c8b9e4a,AL-CO,AL-CO-p73,3,Al13Co4+Al3Co,AlCo-95Dup.tdb,AL3CO,assemblage phase without registry mapping,Al13Co4
 aspa-0489cc5d1c8b9e4a,AL-CO,AL-CO-p73,3,Al13Co4+Al3Co,AlCo-98Dup-LB.tdb,AL3CO,assemblage phase without registry mapping,Al13Co4
 aspa-0489cc5d1c8b9e4a,AL-CO,AL-CO-p73,3,Al13Co4+Al3Co,AlCo-98Dup-orig.tdb,AL3CO,assemblage phase without registry mapping,Al13Co4
-aspa-f203d0c9fadd4935,AL-CO,AL-CO-p73,10,(αCo)+(εCo),AlCo-15Liu.tdb,B2_BCC+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-f203d0c9fadd4935,AL-CO,AL-CO-p73,10,(αCo)+(εCo),AlCo-18Wan2.tdb,B2_BCC+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
-aspa-f203d0c9fadd4935,AL-CO,AL-CO-p73,10,(αCo)+(εCo),AlCo-20Noo.tdb,B2_BCC+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-f203d0c9fadd4935,AL-CO,AL-CO-p73,10,(αCo)+(εCo),AlCo-22Wan.tdb,B2_BCC+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-ebbef6a050325f90,AL-CO,AL-CO-p73,17,Al13Co4+L,AlCo-13Ste.tdb,AL13CO4+LIQUID,assemblage phase without registry mapping,Al13Co4
 aspa-ebbef6a050325f90,AL-CO,AL-CO-p73,17,Al13Co4+L,AlCo-15Liu.tdb,AL13CO4+LIQUID,assemblage phase without registry mapping,Al13Co4
@@ -701,13 +694,13 @@ aspa-d438211ae5ece9e1,AL-ER,AL-ER-p74,12,AlEr2+L,AlEr-22Xu.tdb,LIQUID,assemblage
 aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-07Zha.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
 aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-09Jac.tdb,BCC_A2,assemblage phase without registry mapping,Fe3Al
 aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-09Sun-no-option-F.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
-aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-09Sun.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
+aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-09Sun.tdb,B2_BCC+BCC_4SL,assemblage phase without registry mapping,Fe3Al
 aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-15Mie.tdb,BCC_A2,assemblage phase without registry mapping,Fe3Al
-aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-17Zhe.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
-aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-18Zie.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
+aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-17Zhe.tdb,B2_BCC+BCC_4SL,assemblage phase without registry mapping,Fe3Al
+aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-18Zie.tdb,BCC_A2,assemblage phase without registry mapping,Fe3Al
 aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-19Ran.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
-aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-21Mur.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
-aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-23Ila.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
+aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-21Mur.tdb,B2_BCC+BCC_4SL,assemblage phase without registry mapping,Fe3Al
+aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-23Ila.tdb,BCC_A2,assemblage phase without registry mapping,Fe3Al
 aspa-76d30cc417bfe1a9,AL-FE,AL-FE-p75,2,(αFe)+Fe3Al,AlFe-93Sei-LB.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-07Zha.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-09Jac.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
@@ -715,10 +708,10 @@ aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-09Sun-no-option-F.tdb,BCC_4SL
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-09Sun.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-15Mie.tdb,BCC_A2,assemblage phase without registry mapping,Fe3Al
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-17Zhe.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
-aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-18Zie.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
-aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-19Ran.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
+aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-18Zie.tdb,B2_BCC+BCC_A2,assemblage phase without registry mapping,Fe3Al
+aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-19Ran.tdb,B2_BCC+BCC_A2,assemblage phase without registry mapping,Fe3Al
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-21Mur.tdb,BCC_4SL,assemblage phase without registry mapping,Fe3Al
-aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-23Ila.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
+aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-23Ila.tdb,B2_BCC+BCC_A2,assemblage phase without registry mapping,Fe3Al
 aspa-6fd0ff17ed273fab,AL-FE,AL-FE-p75,3,Fe3Al,AlFe-93Sei-LB.tdb,B2_BCC,assemblage phase without registry mapping,Fe3Al
 aspa-73daa7a817fbea80,AL-FE,AL-FE-p75,4,FeAl,AlFe-17Zhe.tdb,BCC_4SL,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-7cc57ae47c29d564,AL-FE,AL-FE-p75,5,FeAl+FeAl2,AlFe-07Zha.tdb,AL2FE+B2_BCC,assemblage phase without registry mapping,FeAl2
@@ -787,6 +780,9 @@ aspa-c746556e64406cf0,AL-FE,AL-FE-p75,10,(Al)+FeAl3,AlFe-19Ran.tdb,AL13FE4+FCC_A
 aspa-c746556e64406cf0,AL-FE,AL-FE-p75,10,(Al)+FeAl3,AlFe-21Mur.tdb,AL13FE4+FCC_4SL,assemblage phase without registry mapping,FeAl3
 aspa-c746556e64406cf0,AL-FE,AL-FE-p75,10,(Al)+FeAl3,AlFe-23Ila.tdb,AL13FE4+FCC_A1,assemblage phase without registry mapping,FeAl3
 aspa-c746556e64406cf0,AL-FE,AL-FE-p75,10,(Al)+FeAl3,AlFe-93Sei-LB.tdb,AL13FE4+FCC_A1,assemblage phase without registry mapping,FeAl3
+aspa-c067c45c2d0763db,AL-FE,AL-FE-p75,13,(αFe)+FeAl,AlFe-09Sun.tdb,B2_BCC+BCC_4SL,order-disorder model: the grid label does not tell the ordered from the disordered state,
+aspa-c067c45c2d0763db,AL-FE,AL-FE-p75,13,(αFe)+FeAl,AlFe-17Zhe.tdb,B2_BCC+BCC_4SL,order-disorder model: the grid label does not tell the ordered from the disordered state,
+aspa-c067c45c2d0763db,AL-FE,AL-FE-p75,13,(αFe)+FeAl,AlFe-21Mur.tdb,B2_BCC+BCC_4SL,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-87aa6d140a20104d,AL-FE,AL-FE-p75,14,Fe2Al5,AlFe-07Zha.tdb,AL2FE+AL5FE2,assemblage phase without registry mapping,Fe2Al5
 aspa-87aa6d140a20104d,AL-FE,AL-FE-p75,14,Fe2Al5,AlFe-09Jac.tdb,AL2FE+AL5FE2,assemblage phase without registry mapping,Fe2Al5
 aspa-87aa6d140a20104d,AL-FE,AL-FE-p75,14,Fe2Al5,AlFe-09Sun-no-option-F.tdb,AL2FE+AL5FE2,assemblage phase without registry mapping,Fe2Al5
@@ -882,44 +878,24 @@ aspa-61802d9442b8e61a,AL-IN,AL-IN-p78,5,L+L#2,AlIn-06Kim.tdb,LIQUID,the same reg
 aspa-61802d9442b8e61a,AL-IN,AL-IN-p78,5,L+L#2,AlIn-78Ans.tdb,LIQUID,the same registry phase twice (the grid collapses composition sets),
 aspa-61802d9442b8e61a,AL-IN,AL-IN-p78,5,L+L#2,AlIn-91Cou-LB.tdb,LIQUID,the same registry phase twice (the grid collapses composition sets),
 aspa-dd134e89e4d00847,AL-K,AL-K-p79,5,L+L#2,AlK-09Du.tdb,LIQUID,the same registry phase twice (the grid collapses composition sets),
-aspa-613884086826e6c5,AL-LA,AL-LA-p79,1,(Al)+αAl11La3,AlLa-00Yin.tdb,AL11LA3+FCC_A1,assemblage phase without registry mapping,αAl11La3
-aspa-613884086826e6c5,AL-LA,AL-LA-p79,1,(Al)+αAl11La3,AlLa-01Cac.tdb,AL11LA3_ALPHA+FCC_A1,assemblage phase without registry mapping,αAl11La3
 aspa-613884086826e6c5,AL-LA,AL-LA-p79,1,(Al)+αAl11La3,AlLa-06Zho.tdb,AL11LA3_ALPHA+FCC_A1,assemblage phase without registry mapping,αAl11La3
 aspa-613884086826e6c5,AL-LA,AL-LA-p79,1,(Al)+αAl11La3,AlLa-18Lia.tdb,AL11LA3_LT+FCC_A1,assemblage phase without registry mapping,αAl11La3
-aspa-20ac49d9a7b43827,AL-LA,AL-LA-p79,2,Al3La+αAl11La3,AlLa-00Yin.tdb,AL11LA3+AL3LA_D019,assemblage phase without registry mapping,Al3La;αAl11La3
-aspa-20ac49d9a7b43827,AL-LA,AL-LA-p79,2,Al3La+αAl11La3,AlLa-01Cac.tdb,AL11LA3_ALPHA+AL3LA_D019,assemblage phase without registry mapping,Al3La;αAl11La3
 aspa-20ac49d9a7b43827,AL-LA,AL-LA-p79,2,Al3La+αAl11La3,AlLa-06Zho.tdb,AL11LA3_ALPHA+D019_ALLA,assemblage phase without registry mapping,Al3La;αAl11La3
 aspa-20ac49d9a7b43827,AL-LA,AL-LA-p79,2,Al3La+αAl11La3,AlLa-18Lia.tdb,AL11LA3_LT+AL3LA_D019,assemblage phase without registry mapping,Al3La;αAl11La3
-aspa-6e95546f8c6cb114,AL-LA,AL-LA-p79,3,Al2La+Al3La,AlLa-00Yin.tdb,AL2LA_C15+AL3LA_D019,assemblage phase without registry mapping,Al3La
-aspa-6e95546f8c6cb114,AL-LA,AL-LA-p79,3,Al2La+Al3La,AlLa-01Cac.tdb,AL2LA_C15+AL3LA_D019,assemblage phase without registry mapping,Al3La
 aspa-6e95546f8c6cb114,AL-LA,AL-LA-p79,3,Al2La+Al3La,AlLa-06Zho.tdb,AL2LA_C15+D019_ALLA,assemblage phase without registry mapping,Al3La
 aspa-6e95546f8c6cb114,AL-LA,AL-LA-p79,3,Al2La+Al3La,AlLa-18Lia.tdb,AL2LA_C15+AL3LA_D019,assemblage phase without registry mapping,Al3La
-aspa-c68bebd4a9e447bc,AL-LA,AL-LA-p79,5,AlLa+AlLa3,AlLa-00Yin.tdb,ALLA+DHCP,assemblage phase without registry mapping,AlLa3
-aspa-c68bebd4a9e447bc,AL-LA,AL-LA-p79,5,AlLa+AlLa3,AlLa-01Cac.tdb,ALLA+DHCP,assemblage phase without registry mapping,AlLa3
 aspa-c68bebd4a9e447bc,AL-LA,AL-LA-p79,5,AlLa+AlLa3,AlLa-06Zho.tdb,ALLA+D019_ALLA,assemblage phase without registry mapping,AlLa3
 aspa-c68bebd4a9e447bc,AL-LA,AL-LA-p79,5,AlLa+AlLa3,AlLa-18Lia.tdb,ALLA+DHCP,assemblage phase without registry mapping,AlLa3
-aspa-b39948fa4c4ec31b,AL-LA,AL-LA-p79,6,(βLa)+AlLa3,AlLa-00Yin.tdb,ALLA+DHCP,assemblage phase without registry mapping,AlLa3
-aspa-b39948fa4c4ec31b,AL-LA,AL-LA-p79,6,(βLa)+AlLa3,AlLa-01Cac.tdb,ALLA+DHCP,assemblage phase without registry mapping,AlLa3
 aspa-b39948fa4c4ec31b,AL-LA,AL-LA-p79,6,(βLa)+AlLa3,AlLa-06Zho.tdb,D019_ALLA+DHCP,assemblage phase without registry mapping,AlLa3
 aspa-b39948fa4c4ec31b,AL-LA,AL-LA-p79,6,(βLa)+AlLa3,AlLa-18Lia.tdb,ALLA+DHCP,assemblage phase without registry mapping,AlLa3
-aspa-f411dfb65d45a9cc,AL-LA,AL-LA-p79,7,(βLa)+AlLa3,AlLa-00Yin.tdb,ALLA+FCC_A1,assemblage phase without registry mapping,AlLa3
-aspa-f411dfb65d45a9cc,AL-LA,AL-LA-p79,7,(βLa)+AlLa3,AlLa-01Cac.tdb,ALLA+FCC_A1,assemblage phase without registry mapping,AlLa3
 aspa-f411dfb65d45a9cc,AL-LA,AL-LA-p79,7,(βLa)+AlLa3,AlLa-06Zho.tdb,D019_ALLA+FCC_A1,assemblage phase without registry mapping,AlLa3
 aspa-f411dfb65d45a9cc,AL-LA,AL-LA-p79,7,(βLa)+AlLa3,AlLa-18Lia.tdb,ALLA+FCC_A1,assemblage phase without registry mapping,AlLa3
-aspa-c366991e32a8f8d2,AL-LA,AL-LA-p79,21,Al3La+βAl11La3,AlLa-00Yin.tdb,AL11LA3+AL3LA_D019,assemblage phase without registry mapping,Al3La
-aspa-c366991e32a8f8d2,AL-LA,AL-LA-p79,21,Al3La+βAl11La3,AlLa-01Cac.tdb,AL11LA3_D13+AL3LA_D019,assemblage phase without registry mapping,Al3La
 aspa-c366991e32a8f8d2,AL-LA,AL-LA-p79,21,Al3La+βAl11La3,AlLa-06Zho.tdb,AL11LA3_D13+D019_ALLA,assemblage phase without registry mapping,Al3La
 aspa-c366991e32a8f8d2,AL-LA,AL-LA-p79,21,Al3La+βAl11La3,AlLa-18Lia.tdb,AL11LA3_D13+AL3LA_D019,assemblage phase without registry mapping,Al3La
-aspa-1717f8069c974e87,AL-LA,AL-LA-p79,23,Al3La+AlxLa,AlLa-00Yin.tdb,AL3LA_D019+AL7LA3_C32,assemblage phase without registry mapping,Al3La;AlxLa
-aspa-1717f8069c974e87,AL-LA,AL-LA-p79,23,Al3La+AlxLa,AlLa-01Cac.tdb,AL3LA_D019+AL53LA22_C32,assemblage phase without registry mapping,Al3La;AlxLa
 aspa-1717f8069c974e87,AL-LA,AL-LA-p79,23,Al3La+AlxLa,AlLa-06Zho.tdb,AL7LA3_C32+D019_ALLA,assemblage phase without registry mapping,Al3La;AlxLa
 aspa-1717f8069c974e87,AL-LA,AL-LA-p79,23,Al3La+AlxLa,AlLa-18Lia.tdb,AL3LA_D019+AL7LA3_C32,assemblage phase without registry mapping,Al3La;AlxLa
-aspa-500647468c90015b,AL-LA,AL-LA-p79,24,Al2La+AlxLa,AlLa-00Yin.tdb,AL2LA_C15+AL7LA3_C32,assemblage phase without registry mapping,AlxLa
-aspa-500647468c90015b,AL-LA,AL-LA-p79,24,Al2La+AlxLa,AlLa-01Cac.tdb,AL2LA_C15+AL53LA22_C32,assemblage phase without registry mapping,AlxLa
 aspa-500647468c90015b,AL-LA,AL-LA-p79,24,Al2La+AlxLa,AlLa-06Zho.tdb,AL2LA_C15+AL7LA3_C32,assemblage phase without registry mapping,AlxLa
 aspa-500647468c90015b,AL-LA,AL-LA-p79,24,Al2La+AlxLa,AlLa-18Lia.tdb,AL2LA_C15+AL7LA3_C32,assemblage phase without registry mapping,AlxLa
-aspa-6f0266f7ac93fba6,AL-LA,AL-LA-p79,25,AlxLa+βAl11La3,AlLa-00Yin.tdb,AL11LA3+AL7LA3_C32,assemblage phase without registry mapping,AlxLa
-aspa-6f0266f7ac93fba6,AL-LA,AL-LA-p79,25,AlxLa+βAl11La3,AlLa-01Cac.tdb,AL11LA3_D13+AL53LA22_C32,assemblage phase without registry mapping,AlxLa
 aspa-6f0266f7ac93fba6,AL-LA,AL-LA-p79,25,AlxLa+βAl11La3,AlLa-06Zho.tdb,AL11LA3_D13+AL7LA3_C32,assemblage phase without registry mapping,AlxLa
 aspa-6f0266f7ac93fba6,AL-LA,AL-LA-p79,25,AlxLa+βAl11La3,AlLa-18Lia.tdb,AL11LA3_D13+AL7LA3_C32,assemblage phase without registry mapping,AlxLa
 aspa-1a49ae0edba5b668,AL-LI,AL-LI-p79,2,(Al)+AlLi,AlLi-07Hal-condensed.tdb,BCC_4SL+FCC_A1,assemblage phase without registry mapping,AlLi
@@ -1276,21 +1252,13 @@ aspa-721e41dd707cadb7,AL-PR,AL-PR-p84,18,L+βAlPr3,AlPr-01Yin.tdb,ALPR3+LIQUID,a
 aspa-721e41dd707cadb7,AL-PR,AL-PR-p84,18,L+βAlPr3,AlPr-19Lia.tdb,ALPR3+LIQUID,assemblage phase without registry mapping,βAlPr3
 aspa-37148b61829225e8,AL-PR,AL-PR-p84,19,AlPr2+L,AlPr-01Yin.tdb,ALPR2_C37+LIQUID,assemblage phase without registry mapping,AlPr2
 aspa-37148b61829225e8,AL-PR,AL-PR-p84,19,AlPr2+L,AlPr-19Lia.tdb,ALPR2_C37+LIQUID,assemblage phase without registry mapping,AlPr2
-aspa-260a9fff2074c9ed,AL-PT,AL-PT-p85,1,(Al)+Al21Pt5,AlPt-00Wu.tdb,AL21PT5+FCC_A1,assemblage phase without registry mapping,Al21Pt5
 aspa-260a9fff2074c9ed,AL-PT,AL-PT-p85,1,(Al)+Al21Pt5,AlPt-16Liu.tdb,AL21PT5+FCC_4SL,assemblage phase without registry mapping,Al21Pt5
-aspa-23dd671f558114c9,AL-PT,AL-PT-p85,2,Al21Pt5+Al21Pt8,AlPt-00Wu.tdb,AL21PT5+AL21PT8,assemblage phase without registry mapping,Al21Pt5
 aspa-23dd671f558114c9,AL-PT,AL-PT-p85,2,Al21Pt5+Al21Pt8,AlPt-16Liu.tdb,AL21PT5+AL21PT8,assemblage phase without registry mapping,Al21Pt5
-aspa-4ea96a75dd623b2d,AL-PT,AL-PT-p85,9,Al3Pt5+αAlPt2,AlPt-00Wu.tdb,AL3PT5+ALPT3_L12,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-046d3c4f3fbff106,AL-PT,AL-PT-p85,11,αAlPt2+βAlPt3,AlPt-16Liu.tdb,ALPT2+FCC_4SL,order-disorder model: the grid label does not tell the ordered from the disordered state,
-aspa-e24f13928e50055d,AL-PT,AL-PT-p85,13,(Pt)+αAlPt3,AlPt-00Wu.tdb,ALPT3_L12+FCC_A1,assemblage phase without registry mapping,αAlPt3
 aspa-e24f13928e50055d,AL-PT,AL-PT-p85,13,(Pt)+αAlPt3,AlPt-16Liu.tdb,FCC_4SL,assemblage phase without registry mapping,αAlPt3
-aspa-1d4a04a99c0aeaf2,AL-PT,AL-PT-p85,17,Al21Pt5+L,AlPt-00Wu.tdb,AL21PT5+LIQUID,assemblage phase without registry mapping,Al21Pt5
 aspa-1d4a04a99c0aeaf2,AL-PT,AL-PT-p85,17,Al21Pt5+L,AlPt-16Liu.tdb,AL21PT5+LIQUID,assemblage phase without registry mapping,Al21Pt5
-aspa-e0625d3bb1b3e5ea,AL-PT,AL-PT-p85,20,Al3Pt5+βAlPt2,AlPt-00Wu.tdb,AL3PT5+ALPT3_L12,assemblage phase without registry mapping,βAlPt2
 aspa-e0625d3bb1b3e5ea,AL-PT,AL-PT-p85,20,Al3Pt5+βAlPt2,AlPt-16Liu.tdb,AL3PT5+ALPT2,assemblage phase without registry mapping,βAlPt2
-aspa-cea596dcb6126d48,AL-PT,AL-PT-p85,22,βAlPt2+βAlPt3,AlPt-00Wu.tdb,AL3PT5+ALPT3_L12,assemblage phase without registry mapping,βAlPt2
 aspa-cea596dcb6126d48,AL-PT,AL-PT-p85,22,βAlPt2+βAlPt3,AlPt-16Liu.tdb,ALPT2+FCC_4SL,assemblage phase without registry mapping,βAlPt2
-aspa-b6f0f2d339ccbd25,AL-PT,AL-PT-p85,25,Al3Pt5+βAlPt2,AlPt-00Wu.tdb,AL3PT5+ALPT3_L12,assemblage phase without registry mapping,βAlPt2
 aspa-b6f0f2d339ccbd25,AL-PT,AL-PT-p85,25,Al3Pt5+βAlPt2,AlPt-16Liu.tdb,AL3PT5+ALPT2,assemblage phase without registry mapping,βAlPt2
 aspa-1ae7faeb1ab8ad42,AL-PT,AL-PT-p85,27,Al3Pt5+L,AlPt-16Liu.tdb,AL3PT5+B2_BCC,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-9b368025d7cfd4ef,AL-PT,AL-PT-p85,31,(Pt)+βAlPt3,AlPt-16Liu.tdb,FCC_4SL+FCC_A1,order-disorder model: the grid label does not tell the ordered from the disordered state,
@@ -3694,8 +3662,6 @@ aspa-5578b9f399190c1c,CO-TH,CO-TH-p317,4,CoTh+αCo7Th2,CoTh-08Wan.tdb,CO7TH2_ALP
 aspa-b551b8d6830d8f60,CO-TH,CO-TH-p317,5,Co3Th7+CoTh,CoTh-08Wan.tdb,CO3TH7_D102+COTH_B33,assemblage phase without registry mapping,CoTh
 aspa-87b320abc4b46bb8,CO-TH,CO-TH-p317,10,CoTh+L,CoTh-08Wan.tdb,COTH_B33+LIQUID,assemblage phase without registry mapping,CoTh
 aspa-b2150a4b9a2b1346,CO-TH,CO-TH-p317,12,CoTh+L,CoTh-08Wan.tdb,COTH_B33+LIQUID,assemblage phase without registry mapping,CoTh
-aspa-29c8d4812e9b76e7,CO-TI,CO-TI-p317,24,Co2Ti(h)+L,CoTi-01Dav-LB.tdb,C36_LAVES+L12_FCC,order-disorder model: the grid label does not tell the ordered from the disordered state,
-aspa-29c8d4812e9b76e7,CO-TI,CO-TI-p317,24,Co2Ti(h)+L,CoTi-18Zho.tdb,C36_LAVES+L12_FCC,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-09e3b7ebd6e809f1,CO-U,CO-U-p318,1,(εCo)+Co11U2,CoU-08Wan.tdb,CO11U2+HCP_A3,assemblage phase without registry mapping,Co11U2
 aspa-55b2f7e78701341c,CO-U,CO-U-p318,2,Co11U2+Co4U,CoU-08Wan.tdb,CO11U2+CO4U,assemblage phase without registry mapping,Co11U2
 aspa-27365343ff2a20a3,CO-U,CO-U-p318,9,(αCo)+Co11U2,CoU-08Wan.tdb,CO11U2+FCC_A1,assemblage phase without registry mapping,Co11U2
@@ -4914,7 +4880,7 @@ aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-03Dup-LB.tdb,B2_BCC+F
 aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-03Dup-mod.tdb,BCC_A2+FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-10Cac.tdb,BCC_A2+FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-11Xio.tdb,BCC_A2+FCC_A1,assemblage phase without registry mapping,FeNi3
-aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-19Ohn.tdb,BCC_A2+FCC_A1,assemblage phase without registry mapping,FeNi3
+aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-19Ohn.tdb,BCC_A2+FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-23Jac.tdb,BCC_A2+FCC_A1,assemblage phase without registry mapping,FeNi3
 aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-23Wit.tdb,BCC_A2+FENI3_L12,assemblage phase without registry mapping,FeNi3
 aspa-0abe75a7d0783130,FE-NI,FE-NI-p427,2,(αFe)+FeNi3,FeNi-23Zha.tdb,BCC_A2+L12_FCC,assemblage phase without registry mapping,FeNi3
@@ -4926,7 +4892,7 @@ aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-03Dup-LB.tdb,FCC_4SL,assembl
 aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-03Dup-mod.tdb,B2_BCC+FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-10Cac.tdb,FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-11Xio.tdb,FCC_A1,assemblage phase without registry mapping,FeNi3
-aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-19Ohn.tdb,FCC_A1,assemblage phase without registry mapping,FeNi3
+aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-19Ohn.tdb,FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-23Jac.tdb,FCC_A1,assemblage phase without registry mapping,FeNi3
 aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-23Wit.tdb,FENI3_L12,assemblage phase without registry mapping,FeNi3
 aspa-495f168b51a200b9,FE-NI,FE-NI-p427,3,FeNi3,FeNi-23Zha.tdb,L12_FCC,assemblage phase without registry mapping,FeNi3
@@ -4936,7 +4902,7 @@ aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-00Ans-2SL.tdb,FC
 aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-00Ans-4SL.tdb,FCC_4SL+FCC_A1,assemblage phase without registry mapping,FeNi3
 aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-03Dup-LB.tdb,FCC_4SL+FCC_A1,assemblage phase without registry mapping,FeNi3
 aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-03Dup-mod.tdb,B2_BCC+FCC_4SL,assemblage phase without registry mapping,FeNi3
-aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-10Cac.tdb,FCC_4SL,assemblage phase without registry mapping,FeNi3
+aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-10Cac.tdb,FCC_4SL+FCC_A1,assemblage phase without registry mapping,FeNi3
 aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-11Xio.tdb,FCC_A1,assemblage phase without registry mapping,FeNi3
 aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-19Ohn.tdb,FCC_4SL,assemblage phase without registry mapping,FeNi3
 aspa-3a2809143100eceb,FE-NI,FE-NI-p427,4,"(γFe,Ni)+FeNi3",FeNi-23Jac.tdb,FCC_A1,assemblage phase without registry mapping,FeNi3
@@ -5059,7 +5025,6 @@ aspa-b7592335cc3aadb6,FE-SI,FE-SI-p433,22,FeSi+βFeSi2,FeSi-23Wit.tdb,FESI2_H+MS
 aspa-78fbe1fdd6a7559a,FE-SI,FE-SI-p433,23,Fe2Si+α1,FeSi-14Yua.tdb,B2_BCC+FE2SI,assemblage phase without registry mapping,α1
 aspa-78fbe1fdd6a7559a,FE-SI,FE-SI-p433,23,Fe2Si+α1,FeSi-23Wit.tdb,B2_BCC+FE2SI,assemblage phase without registry mapping,α1
 aspa-78fbe1fdd6a7559a,FE-SI,FE-SI-p433,23,Fe2Si+α1,FeSi-91Lac-LB.tdb,B2_BCC+FE2SI,assemblage phase without registry mapping,α1
-aspa-49c838f6d93c13cc,FE-SI,FE-SI-p433,24,Fe2Si+Fe5Si3,FeSi-23Wit.tdb,B2_BCC+M5SI3_D88,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-49c838f6d93c13cc,FE-SI,FE-SI-p433,24,Fe2Si+Fe5Si3,FeSi-91Lac-LB.tdb,B2_BCC+M5SI3_D88,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-c34e1484c764cbda,FE-SI,FE-SI-p433,25,Fe2Si+L,FeSi-23Wit.tdb,,no calculated equilibrium at this cell,
 aspa-21a4109b507ba825,FE-SI,FE-SI-p433,29,L+α1,FeSi-14Yua.tdb,B2_BCC+LIQUID,assemblage phase without registry mapping,α1
@@ -5145,7 +5110,7 @@ aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-19Wit.tdb,B2_BCC,assemblage p
 aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-21San.tdb,BCC_A2+FE2TI_C14,assemblage phase without registry mapping,FeTi
 aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-21Zha.tdb,B2_BCC,assemblage phase without registry mapping,FeTi
 aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-22Kri.tdb,FETI_B2,assemblage phase without registry mapping,FeTi
-aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-24Lia.tdb,BCC_4SL+BCC_A2,assemblage phase without registry mapping,FeTi
+aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-24Lia.tdb,BCC_4SL,assemblage phase without registry mapping,FeTi
 aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-89Bal.tdb,BCC_A2+FETI_B2,assemblage phase without registry mapping,FeTi
 aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-94Har.tdb,BCC_A2+FETI_B2,assemblage phase without registry mapping,FeTi
 aspa-ccada7cc12bd0add,FE-TI,FE-TI-p436,4,FeTi,FeTi-98Dum.tdb,BCC_A2+FETI_B2,assemblage phase without registry mapping,FeTi
@@ -5182,7 +5147,7 @@ aspa-7aac703512c7500a,FE-TI,FE-TI-p436,7,(βTi)+FeTi,FeTi-98Dum.tdb,BCC_A2+FETI_
 aspa-7aac703512c7500a,FE-TI,FE-TI-p436,7,(βTi)+FeTi,FeTi-98Har-LB.tdb,B2_BCC+BCC_A2,assemblage phase without registry mapping,FeTi
 aspa-7aac703512c7500a,FE-TI,FE-TI-p436,7,(βTi)+FeTi,FeTi-98Jon.tdb,BCC_A2+FETI_B2,assemblage phase without registry mapping,FeTi
 aspa-7aac703512c7500a,FE-TI,FE-TI-p436,7,(βTi)+FeTi,FeTi-98Ran.tdb,BCC_A2+FETI_B2,assemblage phase without registry mapping,FeTi
-aspa-36c714637ca10610,FE-TI,FE-TI-p436,10,(αFe)+Fe2Ti,FeTi-09Key.tdb,B2_BCC+C14_LAVES,assemblage phase without registry mapping,Fe2Ti
+aspa-36c714637ca10610,FE-TI,FE-TI-p436,10,(αFe)+Fe2Ti,FeTi-09Key.tdb,BCC_A2+C14_LAVES,assemblage phase without registry mapping,Fe2Ti
 aspa-36c714637ca10610,FE-TI,FE-TI-p436,10,(αFe)+Fe2Ti,FeTi-11Wan.tdb,BCC_A2+C14_LAVES,assemblage phase without registry mapping,Fe2Ti
 aspa-36c714637ca10610,FE-TI,FE-TI-p436,10,(αFe)+Fe2Ti,FeTi-12Bo.tdb,BCC_A2+C14_LAVES,assemblage phase without registry mapping,Fe2Ti
 aspa-36c714637ca10610,FE-TI,FE-TI-p436,10,(αFe)+Fe2Ti,FeTi-12Guo.tdb,B2_BCC+C14_LAVES,assemblage phase without registry mapping,Fe2Ti
@@ -5250,7 +5215,7 @@ aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-19Wit.tdb,C14_LAVES+LIQUI
 aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-21San.tdb,C14_LAVES+LIQUID,assemblage phase without registry mapping,Fe2Ti
 aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-21Zha.tdb,C14_LAVES+LIQUID,assemblage phase without registry mapping,Fe2Ti
 aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-22Kri.tdb,C14_LAVES+LIQUID,assemblage phase without registry mapping,Fe2Ti
-aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-24Lia.tdb,BCC_4SL+C14_LAVES,assemblage phase without registry mapping,Fe2Ti
+aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-24Lia.tdb,C14_LAVES+LIQUID,assemblage phase without registry mapping,Fe2Ti
 aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-89Bal.tdb,C14_LAVES+LIQUID,assemblage phase without registry mapping,Fe2Ti
 aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-94Har.tdb,FE2TI_C14+LIQUID,assemblage phase without registry mapping,Fe2Ti
 aspa-6d6dd9b0e37d1956,FE-TI,FE-TI-p436,23,Fe2Ti+L,FeTi-98Dum.tdb,C14_LAVES+LIQUID,assemblage phase without registry mapping,Fe2Ti
@@ -6941,26 +6906,38 @@ aspa-92dfbbe6e9de9362,MO-P,MO-P-p644,18,G+L,MoP-15Mie.tdb,LIQUID,assemblage phas
 aspa-d017f9b36a8e4139,MO-PT,MO-PT-p646,1,(Mo)+ε’,MoPt-24Fio.tdb,BCC_A2+MOPT_B19,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-ac0c802f77448a68,MO-RE,MO-RE-p648,2,(Re)+L,MoRe-09Far.tdb,CHI_A12+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-ac0c802f77448a68,MO-RE,MO-RE-p648,2,(Re)+L,MoRe-10Yan.tdb,CHI_A12+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
+aspa-ac0c802f77448a68,MO-RE,MO-RE-p648,2,(Re)+L,MoRe-13Mat-edited.tdb,CHI_A12+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
+aspa-ac0c802f77448a68,MO-RE,MO-RE-p648,2,(Re)+L,MoRe-13Mat-orig.tdb,CHI_A12+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-ac0c802f77448a68,MO-RE,MO-RE-p648,2,(Re)+L,MoRe-20Yen.tdb,CHI_A12+HCP_A3,order-disorder model: the grid label does not tell the ordered from the disordered state,
 aspa-247815cc822d1303,MO-RE,MO-RE-p648,6,(Mo)+σ,MoRe-08Mao-oldsigma.tdb,BCC_A2+SIGMA_OLD,assemblage phase without registry mapping,σ
 aspa-247815cc822d1303,MO-RE,MO-RE-p648,6,(Mo)+σ,MoRe-09Far.tdb,BCC_A2+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-247815cc822d1303,MO-RE,MO-RE-p648,6,(Mo)+σ,MoRe-10Yan.tdb,BCC_A2+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-247815cc822d1303,MO-RE,MO-RE-p648,6,(Mo)+σ,MoRe-13Mat-edited.tdb,BCC_A2+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-247815cc822d1303,MO-RE,MO-RE-p648,6,(Mo)+σ,MoRe-13Mat-orig.tdb,BCC_A2+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-247815cc822d1303,MO-RE,MO-RE-p648,6,(Mo)+σ,MoRe-20Yen.tdb,BCC_A2+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-73fc1767be0d3f39,MO-RE,MO-RE-p648,7,σ,MoRe-08Mao-oldsigma.tdb,SIGMA_OLD,assemblage phase without registry mapping,σ
 aspa-73fc1767be0d3f39,MO-RE,MO-RE-p648,7,σ,MoRe-09Far.tdb,SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-73fc1767be0d3f39,MO-RE,MO-RE-p648,7,σ,MoRe-10Yan.tdb,SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-73fc1767be0d3f39,MO-RE,MO-RE-p648,7,σ,MoRe-13Mat-edited.tdb,SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-73fc1767be0d3f39,MO-RE,MO-RE-p648,7,σ,MoRe-13Mat-orig.tdb,SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-73fc1767be0d3f39,MO-RE,MO-RE-p648,7,σ,MoRe-20Yen.tdb,SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-49e3cda33e53efc1,MO-RE,MO-RE-p648,8,σ+χ,MoRe-08Mao-oldsigma.tdb,CHI_A12+SIGMA_OLD,assemblage phase without registry mapping,σ
 aspa-49e3cda33e53efc1,MO-RE,MO-RE-p648,8,σ+χ,MoRe-09Far.tdb,CHI_A12+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-49e3cda33e53efc1,MO-RE,MO-RE-p648,8,σ+χ,MoRe-10Yan.tdb,CHI_A12+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-49e3cda33e53efc1,MO-RE,MO-RE-p648,8,σ+χ,MoRe-13Mat-edited.tdb,CHI_A12+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-49e3cda33e53efc1,MO-RE,MO-RE-p648,8,σ+χ,MoRe-13Mat-orig.tdb,CHI_A12+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-49e3cda33e53efc1,MO-RE,MO-RE-p648,8,σ+χ,MoRe-20Yen.tdb,CHI_A12+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-9bdb4dd1c7994ac4,MO-RE,MO-RE-p648,11,(Re)+σ,MoRe-08Mao-oldsigma.tdb,HCP_A3+SIGMA_OLD,assemblage phase without registry mapping,σ
 aspa-9bdb4dd1c7994ac4,MO-RE,MO-RE-p648,11,(Re)+σ,MoRe-09Far.tdb,HCP_A3+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-9bdb4dd1c7994ac4,MO-RE,MO-RE-p648,11,(Re)+σ,MoRe-10Yan.tdb,HCP_A3+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-9bdb4dd1c7994ac4,MO-RE,MO-RE-p648,11,(Re)+σ,MoRe-13Mat-edited.tdb,HCP_A3+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-9bdb4dd1c7994ac4,MO-RE,MO-RE-p648,11,(Re)+σ,MoRe-13Mat-orig.tdb,HCP_A3+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-9bdb4dd1c7994ac4,MO-RE,MO-RE-p648,11,(Re)+σ,MoRe-20Yen.tdb,HCP_A3+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-3b406ade65ab0d22,MO-RE,MO-RE-p648,13,L+σ,MoRe-08Mao-oldsigma.tdb,LIQUID+SIGMA_OLD,assemblage phase without registry mapping,σ
 aspa-3b406ade65ab0d22,MO-RE,MO-RE-p648,13,L+σ,MoRe-09Far.tdb,LIQUID+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-3b406ade65ab0d22,MO-RE,MO-RE-p648,13,L+σ,MoRe-10Yan.tdb,LIQUID+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-3b406ade65ab0d22,MO-RE,MO-RE-p648,13,L+σ,MoRe-13Mat-edited.tdb,LIQUID+SIGMA_D8B,assemblage phase without registry mapping,σ
+aspa-3b406ade65ab0d22,MO-RE,MO-RE-p648,13,L+σ,MoRe-13Mat-orig.tdb,LIQUID+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-3b406ade65ab0d22,MO-RE,MO-RE-p648,13,L+σ,MoRe-20Yen.tdb,LIQUID+SIGMA_D8B,assemblage phase without registry mapping,σ
 aspa-df2d296272d15ce7,MO-RU,MO-RU-p648,5,(Mo)+σ,MoRu-00Oh-oldsigma.tdb,BCC_A2+SIGMA_OLD,assemblage phase without registry mapping,σ
 aspa-df2d296272d15ce7,MO-RU,MO-RU-p648,5,(Mo)+σ,MoRu-00Oh.tdb,BCC_A2+SIGMA_D8B,assemblage phase without registry mapping,σ
@@ -8350,7 +8327,7 @@ aspa-1e61f4e433732a6e,PD-SN,PD-SN-p730,46,L+γ,PdSn-06Viz.tdb,LIQUID+PD2SN_B82,a
 aspa-1e61f4e433732a6e,PD-SN,PD-SN-p730,46,L+γ,PdSn-20Cui.tdb,LIQUID+PD2SN_B82,assemblage phase without registry mapping,γ
 aspa-1e61f4e433732a6e,PD-SN,PD-SN-p730,46,L+γ,PdSn-99Gho-LB.tdb,LIQUID+PD2SN_B82,assemblage phase without registry mapping,γ
 aspa-c320fb1243fa489f,PD-TB,PD-TB-p731,8,Pd4Tb3+αPdTb,PdTb-00Du-LB.tdb,PD4TB3+PDTB_B33,assemblage phase without registry mapping,αPdTb
-aspa-14717c6e7b3e7156,PD-TB,PD-TB-p731,10,Pd2Tb3+αPdTb,PdTb-00Du-LB.tdb,PD2TB5+PDTB_B33,assemblage phase without registry mapping,αPdTb
+aspa-14717c6e7b3e7156,PD-TB,PD-TB-p731,10,Pd2Tb3+αPdTb,PdTb-00Du-LB.tdb,PD2TB3_D5A+PDTB_B33,assemblage phase without registry mapping,αPdTb
 aspa-2ad61a11679a8a9b,PD-TE,PD-TE-p732,8,Pd3Te2+PdTe,PdTe-11Gos.tdb,PD3TE2+PDTE_PDTE2,assemblage phase without registry mapping,PdTe
 aspa-68f20211d35bb346,PD-TE,PD-TE-p732,9,PdTe+PdTe2,PdTe-11Gos.tdb,PDTE_PDTE2,assemblage phase without registry mapping,PdTe;PdTe2
 aspa-4b96d8178918fd81,PD-TE,PD-TE-p732,10,(Te)+PdTe2,PdTe-11Gos.tdb,HEXAGONAL_A8+PDTE_PDTE2,assemblage phase without registry mapping,PdTe2
@@ -8640,7 +8617,7 @@ aspa-f3fae2a584601f33,S-SB,S-SB-p786,12,L+L#2,SbS-21Shi.tdb,LIQUID,the same regi
 aspa-8067462c3c713e41,S-SE,S-SE-p787,2,(αS)+γ,SSe-17Gua.tdb,ORTHORHOMBIC_A16+SSE,assemblage phase without registry mapping,γ
 aspa-9a9b46193bc59331,S-SE,S-SE-p787,3,γ,SSe-17Gua.tdb,SSE,assemblage phase without registry mapping,γ
 aspa-df4ce26a38e15ea7,S-SE,S-SE-p787,4,(Se)+γ,SSe-17Gua.tdb,HEXAGONAL_A8+SSE,assemblage phase without registry mapping,γ
-aspa-747c8a57e1b48d53,S-SE,S-SE-p787,8,(βS)+γ,SSe-17Gua.tdb,LIQUID+SSE,assemblage phase without registry mapping,γ
+aspa-747c8a57e1b48d53,S-SE,S-SE-p787,8,(βS)+γ,SSe-17Gua.tdb,MONOCLINIC_S+SSE,assemblage phase without registry mapping,γ
 aspa-7a086cba2efa0129,S-SE,S-SE-p787,13,L+γ,SSe-17Gua.tdb,LIQUID+SSE,assemblage phase without registry mapping,γ
 aspa-e59cc2a731c04252,S-SN,S-SN-p788,11,L+βSnS,SnS-16Lin.tdb,LIQUID+SNS_B33,assemblage phase without registry mapping,βSnS
 aspa-2481d5c9bb8e12bf,S-SN,S-SN-p788,12,αSn2S3+βSnS,SnS-16Lin.tdb,SN2S3+SNS_B33,assemblage phase without registry mapping,βSnS
@@ -8665,6 +8642,16 @@ aspa-ac2be52a6128d2a7,S-TI,S-TI-p789,31,L+Ti3S,TiS-17Hir.tdb,LIQUID+TI8S3,assemb
 aspa-1e1aa0ab34ddde3c,S-TI,S-TI-p789,36,L+Ti1₊xS,TiS-17Hir.tdb,LIQUID+TIS_B81,assemblage phase without registry mapping,Ti1₊xS
 aspa-fc2786992533d83a,S-TI,S-TI-p789,38,Ti1₊xS+βTi8S9,TiS-17Hir.tdb,TI8S9+TIS_B81,assemblage phase without registry mapping,Ti1₊xS
 aspa-cc2eda975a0d1134,S-TI,S-TI-p789,39,Ti4S5+βTi8S9,TiS-17Hir.tdb,TI8S10+TI8S9,assemblage phase without registry mapping,Ti4S5
+aspa-56c25431f4a67ecb,S-ZN,S-ZN-p791,1,(Zn)+αZnS,ZnS-17Gua.tdb,HCP_A3+ZNS_B3,assemblage phase without registry mapping,(Zn);αZnS
+aspa-b196a697eb99ecd9,S-ZN,S-ZN-p791,2,(αS)+αZnS,ZnS-17Gua.tdb,ORTHORHOMBIC_A16+ZNS_B3,assemblage phase without registry mapping,(αS);αZnS
+aspa-930e74a348e0e4b7,S-ZN,S-ZN-p791,4,L#4+αZnS,ZnS-17Gua.tdb,GAS+ZNS_B3,assemblage phase without registry mapping,L#4;αZnS
+aspa-448f5ae7c242e628,S-ZN,S-ZN-p791,5,L+αZnS,ZnS-17Gua.tdb,LIQUID+ZNS_B3,assemblage phase without registry mapping,L;αZnS
+aspa-04b2f61b24e36968,S-ZN,S-ZN-p791,7,L#3+L#4,ZnS-17Gua.tdb,GAS+ZNS_B4,assemblage phase without registry mapping,L#3;L#4
+aspa-c189403224f3abea,S-ZN,S-ZN-p791,9,L#4,ZnS-17Gua.tdb,GAS,assemblage phase without registry mapping,L#4
+aspa-cab298a9017d44e1,S-ZN,S-ZN-p791,10,L+βZnS,ZnS-17Gua.tdb,GAS+ZNS_B4,assemblage phase without registry mapping,L;βZnS
+aspa-d6f6de17156dbed6,S-ZN,S-ZN-p791,11,L+βZnS,ZnS-17Gua.tdb,GAS+ZNS_B4,assemblage phase without registry mapping,L;βZnS
+aspa-ce221e23092cd30e,S-ZN,S-ZN-p791,12,L,ZnS-17Gua.tdb,GAS,assemblage phase without registry mapping,L
+aspa-3cd48ccdddedf178,S-ZN,S-ZN-p791,14,L#2+βZnS,ZnS-17Gua.tdb,GAS,assemblage phase without registry mapping,L#2;βZnS
 aspa-f989d4cd1f00a4b9,SB-SE,SB-SE-p792,9,L+L#2,SbSe-21Gie.tdb,LIQUID+RHOMBOHEDRAL_A7,the same registry phase twice (the grid collapses composition sets),
 aspa-f989d4cd1f00a4b9,SB-SE,SB-SE-p792,9,L+L#2,SbSe-23Liu.tdb,LIQUID,the same registry phase twice (the grid collapses composition sets),
 aspa-f989d4cd1f00a4b9,SB-SE,SB-SE-p792,9,L+L#2,SbSe-89Gho.tdb,ION+LIQUID,the same registry phase twice (the grid collapses composition sets),
@@ -8795,9 +8782,6 @@ aspa-0c136e0b2e1ed736,SC-V,SC-V-p800,8,L+L#2,ScV-08GTT.tdb,BCC_A2+LIQUID,the sam
 aspa-0c136e0b2e1ed736,SC-V,SC-V-p800,8,L+L#2,ScV-15Hu.tdb,BCC_A2+LIQUID,the same registry phase twice (the grid collapses composition sets),
 aspa-3451527ff2a190e2,SC-W,SC-W-p800,2,(W)+(βSc),ScW-00Kri.tdb,BCC_A2,the same registry phase twice (the grid collapses composition sets),
 aspa-3451527ff2a190e2,SC-W,SC-W-p800,2,(W)+(βSc),ScW-15Wan.tdb,BCC_A2,the same registry phase twice (the grid collapses composition sets),
-aspa-1d4b3aa4fa0227c5,SC-ZN,SC-ZN-p801,4,Sc13Zn58+Sc3Zn17,ScZn-12Tan.tdb,SC13ZN58+SC3ZN17,assemblage phase without registry mapping,Sc3Zn17
-aspa-525c73f68b6f7a50,SC-ZN,SC-ZN-p801,5,Sc3Zn17+ScZn12,ScZn-12Tan.tdb,LIQUID+SC3ZN17,assemblage phase without registry mapping,Sc3Zn17
-aspa-265b49101080ee9e,SC-ZN,SC-ZN-p801,10,L+Sc3Zn17,ScZn-12Tan.tdb,LIQUID+SC3ZN17,assemblage phase without registry mapping,Sc3Zn17
 aspa-7e8644e0f54cbf13,SE-SN,SE-SN-p802,8,Se2Sn+βSeSn,SnSe-96Feu-LB.tdb,SNSE2_C6+SNSE_B33,assemblage phase without registry mapping,βSeSn
 aspa-11509578ffe9ce3b,SE-SN,SE-SN-p802,9,L+βSeSn,SnSe-96Feu-LB.tdb,LIQUID+SNSE_B33,assemblage phase without registry mapping,βSeSn
 aspa-b1b8a334beee64d6,SE-SN,SE-SN-p802,11,L+L#2,SnSe-96Feu-LB.tdb,LIQUID+SNSE2_C6,the same registry phase twice (the grid collapses composition sets),
@@ -9133,7 +9117,7 @@ aspa-c2479bd121ed55bf,TE-TL,TE-TL-p833,14,L+Te3Tl5,TlTe-10Gie.tdb,LIQUID+TL5TE3,
 aspa-c2479bd121ed55bf,TE-TL,TE-TL-p833,14,L+Te3Tl5,TlTe-93Oh.tdb,ION+TL5TE3,assemblage phase without registry mapping,L;Te3Tl5
 aspa-f3ea5ef4749079e1,TE-TL,TE-TL-p833,18,L+L#2,TlTe-10Gie.tdb,LIQUID,assemblage phase without registry mapping,L;L#2
 aspa-f3ea5ef4749079e1,TE-TL,TE-TL-p833,18,L+L#2,TlTe-93Oh.tdb,ION,assemblage phase without registry mapping,L;L#2
-aspa-c09b6b20edc5cbd9,TE-ZN,TE-ZN-p836,8,L+L#2,ZnTe-97Feu-LB.tdb,GAS+LIQUID,the same registry phase twice (the grid collapses composition sets),
+aspa-c09b6b20edc5cbd9,TE-ZN,TE-ZN-p836,8,L+L#2,ZnTe-97Feu-LB.tdb,GAS+ZNTE_B3,the same registry phase twice (the grid collapses composition sets),
 aspa-c37c0360c54453fe,TE-ZR,TE-ZR-p836,1,(Te)+Te5Zr,ZrTe-21Don.tdb,HEXAGONAL_A8+ZRTE5,assemblage phase without registry mapping,Te5Zr
 aspa-152895b0ce30227b,TE-ZR,TE-ZR-p836,2,Te3Zr+Te5Zr,ZrTe-21Don.tdb,ZRTE3+ZRTE5,assemblage phase without registry mapping,Te3Zr;Te5Zr
 aspa-cb54affcd75e6c6f,TE-ZR,TE-ZR-p836,3,Te2Zr1₊X+Te3Zr,ZrTe-21Don.tdb,ZRTE2_B81+ZRTE3,assemblage phase without registry mapping,Te2Zr1₊X;Te3Zr

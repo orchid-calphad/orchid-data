@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-NGJRNJDINQ ORC-SLPLKWLDDS ORC-TR56TPVKUH ORC-K5URMPICWT",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-NGJRNJDINQ.837445 ORC-SLPLKWLDDS.f22941 ORC-TR56TPVKUH.4ea863 ORC-K5URMPICWT.124951",
  "orchid_standard_temperature": "298 K read as the standard reference temperature 298.15 K",
  "weight": 0.142857,
  "bibtex": "braga2014_8ee375",
@@ -39,28 +39,28 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-NGJRNJDINQ",
+    "id": "ORC-NGJRNJDINQ.837445",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141",
     "also_read_as": [
-     "ORC-NGJRNJDINQ"
+     "ORC-NGJRNJDINQ.837445"
     ]
    },
    {
-    "id": "ORC-SLPLKWLDDS",
+    "id": "ORC-SLPLKWLDDS.f22941",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141"
    },
    {
-    "id": "ORC-TR56TPVKUH",
+    "id": "ORC-TR56TPVKUH.4ea863",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141"
    },
    {
-    "id": "ORC-K5URMPICWT",
+    "id": "ORC-K5URMPICWT.124951",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2014.05.141",
     "measured_in": "doi:10.1016/j.jallcom.2014.05.141"
@@ -222,22 +222,22 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-NGJRNJDINQ",
+    "id": "ORC-NGJRNJDINQ.837445",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-SLPLKWLDDS",
+    "id": "ORC-SLPLKWLDDS.f22941",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-TR56TPVKUH",
+    "id": "ORC-TR56TPVKUH.4ea863",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-K5URMPICWT",
+    "id": "ORC-K5URMPICWT.124951",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

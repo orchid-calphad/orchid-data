@@ -54,7 +54,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-11Cac.tdb (sha256 ef2178351f0f844eb6af52eb5864f7b3688dd69346681f5addc8b952a0c5e739), phase NI11ZR9. Ids, in value order: ORC-5F6KHYBYYD ORC-FFCQ3E4LDH ORC-VNEVGK7Q6I. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-11Cac.tdb (sha256 ef2178351f0f844eb6af52eb5864f7b3688dd69346681f5addc8b952a0c5e739), phase NI11ZR9. Ids, in value order: ORC-5F6KHYBYYD.ffa94f ORC-FFCQ3E4LDH.cd0c78 ORC-VNEVGK7Q6I.33ab19. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -67,7 +67,7 @@
   "registry_phase": "phase:ni-zr:ni11zr9",
   "mapping": [
    {
-    "id": "ORC-5F6KHYBYYD",
+    "id": "ORC-5F6KHYBYYD.ffa94f",
     "compound": "Ni11Zr9",
     "basis": "registry paper_label",
     "space_group": null,
@@ -77,7 +77,7 @@
     ]
    },
    {
-    "id": "ORC-FFCQ3E4LDH",
+    "id": "ORC-FFCQ3E4LDH.cd0c78",
     "compound": "Ni11Zr9",
     "basis": "registry paper_label",
     "space_group": null,
@@ -87,7 +87,7 @@
     ]
    },
    {
-    "id": "ORC-VNEVGK7Q6I",
+    "id": "ORC-VNEVGK7Q6I.33ab19",
     "compound": "Ni11Zr9",
     "basis": "registry paper_label",
     "space_group": null,
@@ -139,7 +139,7 @@
      "value": -41.466,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5F6KHYBYYD",
+    "id": "ORC-5F6KHYBYYD.ffa94f",
     "compound": "Ni11Zr9",
     "budget": {
      "sigma_printed": null,
@@ -179,7 +179,7 @@
      "value": -39.7,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-FFCQ3E4LDH",
+    "id": "ORC-FFCQ3E4LDH.cd0c78",
     "compound": "Ni11Zr9",
     "budget": {
      "sigma_printed": null,
@@ -219,7 +219,7 @@
      "value": -37.147,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VNEVGK7Q6I",
+    "id": "ORC-VNEVGK7Q6I.33ab19",
     "compound": "Ni11Zr9",
     "budget": {
      "sigma_printed": null,

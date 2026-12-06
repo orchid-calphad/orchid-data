@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-O4GMR2GDCT.86cdc1",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-O4GMR2GDCT.7c6d75",
  "orchid_model_evidence": {
   "tdb": {
    "name": "AlFe-23Ila.tdb",
@@ -62,12 +62,12 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-O4GMR2GDCT.86cdc1",
+    "id": "ORC-O4GMR2GDCT.7c6d75",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2022.168361",
     "measured_in": "doi:10.1016/j.jallcom.2022.168361",
     "also_read_as": [
-     "ORC-O4GMR2GDCT.86cdc1"
+     "ORC-O4GMR2GDCT.7c6d75"
     ]
    }
   ],
@@ -135,7 +135,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-O4GMR2GDCT.86cdc1",
+    "id": "ORC-O4GMR2GDCT.7c6d75",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

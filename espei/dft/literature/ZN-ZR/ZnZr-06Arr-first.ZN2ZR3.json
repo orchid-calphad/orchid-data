@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ZnZr-06Arr-first.tdb (sha256 d8bfc9b911d493b605f3799d6390fad2ad17ec42086ef574e75c2a986de2b0ff), phase ZN2ZR3. Ids, in value order: ORC-ST3LY3UKJI ORC-UPZJRFPNIT. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB ZnZr-06Arr-first.tdb (sha256 d8bfc9b911d493b605f3799d6390fad2ad17ec42086ef574e75c2a986de2b0ff), phase ZN2ZR3. Ids, in value order: ORC-ST3LY3UKJI.c47761 ORC-UPZJRFPNIT.98c89d. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:zn-zr:zn2zr3",
   "mapping": [
    {
-    "id": "ORC-ST3LY3UKJI",
+    "id": "ORC-ST3LY3UKJI.c47761",
     "compound": "Zn2Zr3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-UPZJRFPNIT",
+    "id": "ORC-UPZJRFPNIT.98c89d",
     "compound": "Zn2Zr3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -20.96,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ST3LY3UKJI",
+    "id": "ORC-ST3LY3UKJI.c47761",
     "compound": "Zn2Zr3",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -17.74,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UPZJRFPNIT",
+    "id": "ORC-UPZJRFPNIT.98c89d",
     "compound": "Zn2Zr3",
     "budget": {
      "sigma_printed": null,

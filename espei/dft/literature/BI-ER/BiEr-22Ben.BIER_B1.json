@@ -60,7 +60,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiEr-22Ben.tdb (sha256 f4719f37425c3c710d70489e86a3879bc31e70b40e9e6192c0eb924a0d58a565), phase BIER_B1. Ids, in value order: ORC-CWNSNQEM3C ORC-KM5XSP6HBL ORC-SZ4KGQXW6V ORC-VLAU4J4473. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiEr-22Ben.tdb (sha256 f4719f37425c3c710d70489e86a3879bc31e70b40e9e6192c0eb924a0d58a565), phase BIER_B1. Ids, in value order: ORC-CWNSNQEM3C.ad3691 ORC-KM5XSP6HBL.8e81e4 ORC-SZ4KGQXW6V.4213f1 ORC-VLAU4J4473.a2f455. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -73,7 +73,7 @@
   "registry_phase": "phase:bi-er:bier-b1",
   "mapping": [
    {
-    "id": "ORC-CWNSNQEM3C",
+    "id": "ORC-CWNSNQEM3C.ad3691",
     "compound": "BiEr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -82,12 +82,12 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-6Y27WU6GQL"
+     "ORC-6Y27WU6GQL.79f4c5"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-CWNSNQEM3C",
+     "canonical_id": "ORC-CWNSNQEM3C.ad3691",
      "alias_ids": [
-      "ORC-6Y27WU6GQL"
+      "ORC-6Y27WU6GQL.79f4c5"
      ],
      "role": "canonical",
      "basis": "The 2022 assessment Table 2 (printed page 130, PDF page 5) repeats two first-principles formation enthalpies from Wang et al. 2013 Table 4 and cites that paper as reference 16; the reference text is on PDF page 11.",
@@ -110,21 +110,21 @@
     }
    },
    {
-    "id": "ORC-KM5XSP6HBL",
+    "id": "ORC-KM5XSP6HBL.8e81e4",
     "compound": "BiEr",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-SZ4KGQXW6V",
+    "id": "ORC-SZ4KGQXW6V.4213f1",
     "compound": "BiEr",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-VLAU4J4473",
+    "id": "ORC-VLAU4J4473.a2f455",
     "compound": "BiEr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -175,7 +175,7 @@
      "value": -82.069,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-CWNSNQEM3C",
+    "id": "ORC-CWNSNQEM3C.ad3691",
     "compound": "BiEr",
     "budget": {
      "sigma_printed": null,
@@ -215,7 +215,7 @@
      "value": -80.005,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KM5XSP6HBL",
+    "id": "ORC-KM5XSP6HBL.8e81e4",
     "compound": "BiEr",
     "budget": {
      "sigma_printed": null,
@@ -255,7 +255,7 @@
      "value": -77.576,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-SZ4KGQXW6V",
+    "id": "ORC-SZ4KGQXW6V.4213f1",
     "compound": "BiEr",
     "budget": {
      "sigma_printed": null,
@@ -295,7 +295,7 @@
      "value": -80.274,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VLAU4J4473",
+    "id": "ORC-VLAU4J4473.a2f455",
     "compound": "BiEr",
     "budget": {
      "sigma_printed": null,

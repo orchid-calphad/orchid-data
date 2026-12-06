@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LiPb-16Zho.tdb (sha256 d85ea4e948ee390a8288413c0816602fef5f4dba4a594d2afd7762551a9b96e9), phase LI7PB2. Ids, in value order: ORC-MGTI56NPGO ORC-OHQ5J7W5VN ORC-U6PD4KRMCC. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LiPb-16Zho.tdb (sha256 d85ea4e948ee390a8288413c0816602fef5f4dba4a594d2afd7762551a9b96e9), phase LI7PB2. Ids, in value order: ORC-MGTI56NPGO ORC-OHQ5J7W5VN ORC-U6PD4KRMCC.424526. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -80,7 +80,7 @@
     "match_quality": null
    },
    {
-    "id": "ORC-U6PD4KRMCC",
+    "id": "ORC-U6PD4KRMCC.424526",
     "compound": "Li7Pb2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -209,7 +209,7 @@
      "value": -31.03,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-U6PD4KRMCC",
+    "id": "ORC-U6PD4KRMCC.424526",
     "compound": "Li7Pb2",
     "budget": {
      "sigma_printed": null,

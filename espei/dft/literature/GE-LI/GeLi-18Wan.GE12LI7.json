@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeLi-18Wan.tdb (sha256 5eb8811b38c848dac3d3c2d886984a789eb4d77974b4203feb3f86fda1ed8c19), phase GE12LI7. Ids, in value order: ORC-EHQYV3NZOV. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB GeLi-18Wan.tdb (sha256 5eb8811b38c848dac3d3c2d886984a789eb4d77974b4203feb3f86fda1ed8c19), phase GE12LI7. Ids, in value order: ORC-EHQYV3NZOV.bb9340. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ge-li:ge12li7",
   "mapping": [
    {
-    "id": "ORC-EHQYV3NZOV",
+    "id": "ORC-EHQYV3NZOV.bb9340",
     "compound": "Ge12Li7",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -20.006,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-EHQYV3NZOV",
+    "id": "ORC-EHQYV3NZOV.bb9340",
     "compound": "Ge12Li7",
     "budget": {
      "sigma_printed": null,

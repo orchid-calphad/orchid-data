@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoY-04Du-LB.tdb (sha256 054ec0f14cb5cb4cdf0cc85ce2b059fb43310f4cfc24c16949b17455f1570246), phase COY_B33. Ids, in value order: ORC-MS7XFUO2GK. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CoY-04Du-LB.tdb (sha256 054ec0f14cb5cb4cdf0cc85ce2b059fb43310f4cfc24c16949b17455f1570246), phase COY_B33. Ids, in value order: ORC-MS7XFUO2GK.2c7b28. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:co-y:coy-b33",
   "mapping": [
    {
-    "id": "ORC-MS7XFUO2GK",
+    "id": "ORC-MS7XFUO2GK.2c7b28",
     "compound": "CoY",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -23.14,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-MS7XFUO2GK",
+    "id": "ORC-MS7XFUO2GK.2c7b28",
     "compound": "CoY",
     "budget": {
      "sigma_printed": null,

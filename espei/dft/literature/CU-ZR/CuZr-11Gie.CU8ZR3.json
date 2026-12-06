@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuZr-11Gie.tdb (sha256 01a7f13067505d6c4f48f9aab2d996c2a08ec4ecb82f1ecf2f807333a43a3cb4), phase CU8ZR3. Ids, in value order: ORC-OMXVCGIYSU.54bd14. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuZr-11Gie.tdb (sha256 01a7f13067505d6c4f48f9aab2d996c2a08ec4ecb82f1ecf2f807333a43a3cb4), phase CU8ZR3. Ids, in value order: ORC-OMXVCGIYSU.7f961c. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:cu-zr:cu8zr3",
   "mapping": [
    {
-    "id": "ORC-OMXVCGIYSU.54bd14",
+    "id": "ORC-OMXVCGIYSU.7f961c",
     "compound": "Cu8Zr3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -18.21,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-OMXVCGIYSU.54bd14",
+    "id": "ORC-OMXVCGIYSU.7f961c",
     "compound": "Cu8Zr3",
     "budget": {
      "sigma_printed": null,

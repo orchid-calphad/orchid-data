@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GBX5IRSDAR.72bc1a ORC-GNQ4UPZMQ2.923e00",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-GBX5IRSDAR.622c3a ORC-GNQ4UPZMQ2.682cf7",
  "orchid_standard_temperature": "298 K read as the standard reference temperature 298.15 K",
  "weight": 0.142857,
  "bibtex": "garay2009_710725",
@@ -37,19 +37,19 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-GBX5IRSDAR.72bc1a",
+    "id": "ORC-GBX5IRSDAR.622c3a",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2009.07.001",
     "also_read_as": [
-     "ORC-GBX5IRSDAR.72bc1a"
+     "ORC-GBX5IRSDAR.622c3a"
     ]
    },
    {
-    "id": "ORC-GNQ4UPZMQ2.923e00",
+    "id": "ORC-GNQ4UPZMQ2.682cf7",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2009.07.001",
     "also_read_as": [
-     "ORC-GNQ4UPZMQ2.923e00"
+     "ORC-GNQ4UPZMQ2.682cf7"
     ]
    }
   ],
@@ -163,12 +163,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-GBX5IRSDAR.72bc1a",
+    "id": "ORC-GBX5IRSDAR.622c3a",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-GNQ4UPZMQ2.923e00",
+    "id": "ORC-GNQ4UPZMQ2.682cf7",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

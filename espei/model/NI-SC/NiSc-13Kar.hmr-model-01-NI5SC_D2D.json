@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3Q4K5H25TX ORC-F23W55EJSX",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3Q4K5H25TX.c8c9c1 ORC-F23W55EJSX.fec866",
  "orchid_model_evidence": {
   "tdb": {
    "name": "NiSc-13Kar.tdb",
@@ -63,7 +63,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-3Q4K5H25TX",
+    "id": "ORC-3Q4K5H25TX.c8c9c1",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2014.11.005",
     "measured_in": "doi:10.1016/j.calphad.2013.07.003",
@@ -72,7 +72,7 @@
     ]
    },
    {
-    "id": "ORC-F23W55EJSX",
+    "id": "ORC-F23W55EJSX.fec866",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2014.11.005",
     "measured_in": "doi:10.1016/j.calphad.2013.07.003",
@@ -191,12 +191,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-3Q4K5H25TX",
+    "id": "ORC-3Q4K5H25TX.c8c9c1",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-F23W55EJSX",
+    "id": "ORC-F23W55EJSX.fec866",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

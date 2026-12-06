@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlLi-24Liu.tdb (sha256 32893aa7d9de4856ebc63642c09a40240eaa1a62c5edffe0d620e567c3c121e2), phase AL2LI3. Ids, in value order: ORC-WGEKYGWHWE.0c2bd4 ORC-WV7L2XRBME.03f062. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlLi-24Liu.tdb (sha256 32893aa7d9de4856ebc63642c09a40240eaa1a62c5edffe0d620e567c3c121e2), phase AL2LI3. Ids, in value order: ORC-WGEKYGWHWE.cbf176 ORC-WV7L2XRBME.9975e6. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:al-li:al2li3",
   "mapping": [
    {
-    "id": "ORC-WGEKYGWHWE.0c2bd4",
+    "id": "ORC-WGEKYGWHWE.cbf176",
     "compound": "Al2Li3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-WV7L2XRBME.03f062",
+    "id": "ORC-WV7L2XRBME.9975e6",
     "compound": "Al2Li3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -19.0,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-WGEKYGWHWE.0c2bd4",
+    "id": "ORC-WGEKYGWHWE.cbf176",
     "compound": "Al2Li3",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -21.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-WV7L2XRBME.03f062",
+    "id": "ORC-WV7L2XRBME.9975e6",
     "compound": "Al2Li3",
     "budget": {
      "sigma_printed": null,

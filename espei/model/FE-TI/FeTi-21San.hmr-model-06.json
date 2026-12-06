@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ILT34YSRNK",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ILT34YSRNK.340fec",
  "reference_states": {
   "FE": {
    "phase": "BCC_A2",
@@ -76,7 +76,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-ILT34YSRNK",
+    "id": "ORC-ILT34YSRNK.340fec",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2020.106978",
     "measured_in": "doi:10.1016/j.intermet.2020.106978"
@@ -145,7 +145,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-ILT34YSRNK",
+    "id": "ORC-ILT34YSRNK.340fec",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

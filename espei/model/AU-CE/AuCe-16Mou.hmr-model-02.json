@@ -33,7 +33,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-XXBF3XDCEJ.b4c708 ORC-GTQ3UJBWPM.418ac2",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-XXBF3XDCEJ.434537 ORC-GTQ3UJBWPM.e2a9bf",
  "reference_states": {
   "AU": {
    "phase": "FCC_A1",
@@ -79,7 +79,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-XXBF3XDCEJ.b4c708",
+    "id": "ORC-XXBF3XDCEJ.434537",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2016.05.116",
     "measured_in": "doi:10.1016/j.jallcom.2016.05.116",
@@ -88,7 +88,7 @@
     ]
    },
    {
-    "id": "ORC-GTQ3UJBWPM.418ac2",
+    "id": "ORC-GTQ3UJBWPM.e2a9bf",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2016.05.116",
     "measured_in": "doi:10.1016/j.jallcom.2016.05.116",
@@ -175,7 +175,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-GTQ3UJBWPM.418ac2",
+    "id": "ORC-GTQ3UJBWPM.e2a9bf",
     "phase": "AUCE_B27",
     "x": 0.215385,
     "T_K": 298.15
@@ -188,12 +188,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-XXBF3XDCEJ.b4c708",
+    "id": "ORC-XXBF3XDCEJ.434537",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-GTQ3UJBWPM.418ac2",
+    "id": "ORC-GTQ3UJBWPM.e2a9bf",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

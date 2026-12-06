@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB HoTe-23Cui.tdb (sha256 49a17617ab6fb11c19f32d9118dc7e7169e2e64c143b9f4472a89892b5932ddf), phase HO2TE5. Ids, in value order: ORC-546XM6OV2J. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB HoTe-23Cui.tdb (sha256 49a17617ab6fb11c19f32d9118dc7e7169e2e64c143b9f4472a89892b5932ddf), phase HO2TE5. Ids, in value order: ORC-546XM6OV2J.a5b664. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ho-te:ho2te5",
   "mapping": [
    {
-    "id": "ORC-546XM6OV2J",
+    "id": "ORC-546XM6OV2J.a5b664",
     "compound": "Ho2Te5",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -107.62,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-546XM6OV2J",
+    "id": "ORC-546XM6OV2J.a5b664",
     "compound": "Ho2Te5",
     "budget": {
      "sigma_printed": null,

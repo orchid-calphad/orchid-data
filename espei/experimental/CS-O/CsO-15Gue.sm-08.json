@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-RAE3344I7N.7e1d0f",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-RAE3344I7N.469df2",
  "weight": 0.285714,
  "bibtex": "gueneau2015_c56a5e",
  "orchid": {
@@ -37,11 +37,11 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-RAE3344I7N.7e1d0f",
+    "id": "ORC-RAE3344I7N.469df2",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2015.02.002",
     "also_read_as": [
-     "ORC-RAE3344I7N.7e1d0f"
+     "ORC-RAE3344I7N.469df2"
     ]
    }
   ],
@@ -111,7 +111,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-RAE3344I7N.7e1d0f",
+    "id": "ORC-RAE3344I7N.469df2",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiEr-22Ben.tdb (sha256 f4719f37425c3c710d70489e86a3879bc31e70b40e9e6192c0eb924a0d58a565), phase BI2ER. Ids, in value order: ORC-T73W2Q7GQU. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BiEr-22Ben.tdb (sha256 f4719f37425c3c710d70489e86a3879bc31e70b40e9e6192c0eb924a0d58a565), phase BI2ER. Ids, in value order: ORC-T73W2Q7GQU.b431a4. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:bi-er:bi2er",
   "mapping": [
    {
-    "id": "ORC-T73W2Q7GQU",
+    "id": "ORC-T73W2Q7GQU.b431a4",
     "compound": "Bi2Er",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -45.237,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-T73W2Q7GQU",
+    "id": "ORC-T73W2Q7GQU.b431a4",
     "compound": "Bi2Er",
     "budget": {
      "sigma_printed": null,

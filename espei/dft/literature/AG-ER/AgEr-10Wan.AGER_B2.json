@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgEr-10Wan.tdb (sha256 b2618a17c51bcc1d7a760ea95342eecfcb4b7db185ae7dae8bbd83f376c84328), phase AGER_B2. Ids, in value order: ORC-UCGIW5ZMOS.8dbcd7. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgEr-10Wan.tdb (sha256 b2618a17c51bcc1d7a760ea95342eecfcb4b7db185ae7dae8bbd83f376c84328), phase AGER_B2. Ids, in value order: ORC-UCGIW5ZMOS.0b74a7. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ag-er:ager-b2",
   "mapping": [
    {
-    "id": "ORC-UCGIW5ZMOS.8dbcd7",
+    "id": "ORC-UCGIW5ZMOS.0b74a7",
     "compound": "AgEr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -34.488,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UCGIW5ZMOS.8dbcd7",
+    "id": "ORC-UCGIW5ZMOS.0b74a7",
     "compound": "AgEr",
     "budget": {
      "sigma_printed": null,

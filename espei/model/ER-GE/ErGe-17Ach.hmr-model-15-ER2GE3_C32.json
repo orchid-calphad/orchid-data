@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-PZS4R537IA.22fde7 ORC-ACXKXPR5PP.10bd05",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-PZS4R537IA.ad5a18 ORC-ACXKXPR5PP.f6551d",
  "orchid_model_evidence": {
   "tdb": {
    "name": "ErGe-17Ach.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-PZS4R537IA.22fde7",
+    "id": "ORC-PZS4R537IA.ad5a18",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2017.07.129",
     "measured_in": "doi:10.1016/j.jallcom.2017.07.129",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-ACXKXPR5PP.10bd05",
+    "id": "ORC-ACXKXPR5PP.f6551d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jallcom.2017.07.129",
     "measured_in": "doi:10.1016/j.jallcom.2017.07.129",
@@ -188,12 +188,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-PZS4R537IA.22fde7",
+    "id": "ORC-PZS4R537IA.ad5a18",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-ACXKXPR5PP.10bd05",
+    "id": "ORC-ACXKXPR5PP.f6551d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

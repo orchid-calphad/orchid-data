@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeB-20Li.tdb (sha256 dd0241b3d4bda6785201a417147da97a4c9ecc6f887d8251c003034add3d741e), phase CEB6_D21. Ids, in value order: ORC-JGIDKJM3EQ ORC-KRUBROJEN2 ORC-UI2EPQXZ4K ORC-XJS2HXN6B6. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeB-20Li.tdb (sha256 dd0241b3d4bda6785201a417147da97a4c9ecc6f887d8251c003034add3d741e), phase CEB6_D21. Ids, in value order: ORC-JGIDKJM3EQ.56cabb ORC-KRUBROJEN2.a332ba ORC-UI2EPQXZ4K.a585d8 ORC-XJS2HXN6B6.5cf7b9. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,28 +72,28 @@
   "registry_phase": "phase:b-ce:ceb6-d21",
   "mapping": [
    {
-    "id": "ORC-JGIDKJM3EQ",
+    "id": "ORC-JGIDKJM3EQ.56cabb",
     "compound": "CeB6",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-KRUBROJEN2",
+    "id": "ORC-KRUBROJEN2.a332ba",
     "compound": "CeB6",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-UI2EPQXZ4K",
+    "id": "ORC-UI2EPQXZ4K.a585d8",
     "compound": "CeB6",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-XJS2HXN6B6",
+    "id": "ORC-XJS2HXN6B6.5cf7b9",
     "compound": "CeB6",
     "basis": "registry paper_label",
     "space_group": null,
@@ -144,7 +144,7 @@
      "value": -53.76,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-JGIDKJM3EQ",
+    "id": "ORC-JGIDKJM3EQ.56cabb",
     "compound": "CeB6",
     "budget": {
      "sigma_printed": null,
@@ -184,7 +184,7 @@
      "value": -47.019,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KRUBROJEN2",
+    "id": "ORC-KRUBROJEN2.a332ba",
     "compound": "CeB6",
     "budget": {
      "sigma_printed": null,
@@ -224,7 +224,7 @@
      "value": -49.712,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UI2EPQXZ4K",
+    "id": "ORC-UI2EPQXZ4K.a585d8",
     "compound": "CeB6",
     "budget": {
      "sigma_printed": null,
@@ -264,7 +264,7 @@
      "value": -51.8,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-XJS2HXN6B6",
+    "id": "ORC-XJS2HXN6B6.5cf7b9",
     "compound": "CeB6",
     "budget": {
      "sigma_printed": null,

@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-EGVRANT5II.202074",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-EGVRANT5II.c15605",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GaHo-20Ait.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-EGVRANT5II.202074",
+    "id": "ORC-EGVRANT5II.c15605",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
@@ -69,11 +69,11 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-EGVRANT5II.202074",
-     "ORC-WSVQZN3HU4.d5afe1",
-     "ORC-WSVQZN3HU4.d5afe1",
-     "ORC-RKQCKUZDV6.21b549",
-     "ORC-RKQCKUZDV6.21b549"
+     "ORC-EGVRANT5II.c15605",
+     "ORC-WSVQZN3HU4.2e1098",
+     "ORC-WSVQZN3HU4.2e1098",
+     "ORC-RKQCKUZDV6.be51f4",
+     "ORC-RKQCKUZDV6.be51f4"
     ]
    }
   ],
@@ -161,7 +161,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-EGVRANT5II.202074",
+    "id": "ORC-EGVRANT5II.c15605",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

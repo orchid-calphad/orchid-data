@@ -48,7 +48,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-07Abe.tdb (sha256 28d8af6daff1f08ab2b6bc3fbe9f298ad834c1573f9b330f232b02358373e5a4), phase ALIR_B2. Ids, in value order: ORC-3HMBRDGRLN.549cde ORC-VIRFM6Z3AP.5b4cba. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-07Abe.tdb (sha256 28d8af6daff1f08ab2b6bc3fbe9f298ad834c1573f9b330f232b02358373e5a4), phase ALIR_B2. Ids, in value order: ORC-3HMBRDGRLN.549cde ORC-VIRFM6Z3AP.7d3505. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-VIRFM6Z3AP.5b4cba",
+    "id": "ORC-VIRFM6Z3AP.7d3505",
     "compound": "AlIr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -163,7 +163,7 @@
      "value": -91.9,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-VIRFM6Z3AP.5b4cba",
+    "id": "ORC-VIRFM6Z3AP.7d3505",
     "compound": "AlIr",
     "budget": {
      "sigma_printed": null,

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuEr-08Zha.tdb (sha256 2583547fba3f60fe38630f8bc63084e62f900c102043ba35a0bd5585451a2021), phase CU2ER. Ids, in value order: ORC-5LAX3ZTXZB. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuEr-08Zha.tdb (sha256 2583547fba3f60fe38630f8bc63084e62f900c102043ba35a0bd5585451a2021), phase CU2ER. Ids, in value order: ORC-5LAX3ZTXZB.93237a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:cu-er:cu2er",
   "mapping": [
    {
-    "id": "ORC-5LAX3ZTXZB",
+    "id": "ORC-5LAX3ZTXZB.93237a",
     "compound": "Cu2Er",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -29.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-5LAX3ZTXZB",
+    "id": "ORC-5LAX3ZTXZB.93237a",
     "compound": "Cu2Er",
     "budget": {
      "sigma_printed": null,

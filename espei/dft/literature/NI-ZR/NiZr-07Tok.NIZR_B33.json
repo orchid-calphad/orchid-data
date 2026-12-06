@@ -54,7 +54,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-07Tok.tdb (sha256 01abdeb1f65b763cf1af58051eda3281851bc143bed5e2082266d9f7d282d7fa), phase NIZR_B33. Ids, in value order: ORC-ACFGMPKJBB ORC-H7AA4OGAT3 ORC-UMW5SKLJZP. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiZr-07Tok.tdb (sha256 01abdeb1f65b763cf1af58051eda3281851bc143bed5e2082266d9f7d282d7fa), phase NIZR_B33. Ids, in value order: ORC-ACFGMPKJBB.39bf48 ORC-H7AA4OGAT3.17add8 ORC-UMW5SKLJZP.65c538. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -67,7 +67,7 @@
   "registry_phase": "phase:ni-zr:nizr-b33",
   "mapping": [
    {
-    "id": "ORC-ACFGMPKJBB",
+    "id": "ORC-ACFGMPKJBB.39bf48",
     "compound": "NiZr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -77,7 +77,7 @@
     ]
    },
    {
-    "id": "ORC-H7AA4OGAT3",
+    "id": "ORC-H7AA4OGAT3.17add8",
     "compound": "NiZr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -87,7 +87,7 @@
     ]
    },
    {
-    "id": "ORC-UMW5SKLJZP",
+    "id": "ORC-UMW5SKLJZP.65c538",
     "compound": "NiZr",
     "basis": "registry paper_label",
     "space_group": null,
@@ -139,7 +139,7 @@
      "value": -43.997,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ACFGMPKJBB",
+    "id": "ORC-ACFGMPKJBB.39bf48",
     "compound": "NiZr",
     "budget": {
      "sigma_printed": null,
@@ -179,7 +179,7 @@
      "value": -48.384,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-H7AA4OGAT3",
+    "id": "ORC-H7AA4OGAT3.17add8",
     "compound": "NiZr",
     "budget": {
      "sigma_printed": null,
@@ -219,7 +219,7 @@
      "value": -48.137,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UMW5SKLJZP",
+    "id": "ORC-UMW5SKLJZP.65c538",
     "compound": "NiZr",
     "budget": {
      "sigma_printed": null,

@@ -59,7 +59,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SrTe-22Yu.tdb (sha256 e40e229b044ae412f8e7db991c209295d17f983523c19df4efbed2876640956d), phase SRTE_B1. Ids, in value order: ORC-AMQQ2ERCC5 ORC-W6B74HU54M ORC-WCUTKKVVE2 ORC-ZGM6VXBR7V. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB SrTe-22Yu.tdb (sha256 e40e229b044ae412f8e7db991c209295d17f983523c19df4efbed2876640956d), phase SRTE_B1. Ids, in value order: ORC-AMQQ2ERCC5.7a3555 ORC-W6B74HU54M.b45d95 ORC-WCUTKKVVE2.c3a3a4 ORC-ZGM6VXBR7V.efd24c. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -72,28 +72,28 @@
   "registry_phase": "phase:sr-te:srte-b1",
   "mapping": [
    {
-    "id": "ORC-AMQQ2ERCC5",
+    "id": "ORC-AMQQ2ERCC5.7a3555",
     "compound": "SrTe",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-W6B74HU54M",
+    "id": "ORC-W6B74HU54M.b45d95",
     "compound": "SrTe",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-WCUTKKVVE2",
+    "id": "ORC-WCUTKKVVE2.c3a3a4",
     "compound": "SrTe",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ZGM6VXBR7V",
+    "id": "ORC-ZGM6VXBR7V.efd24c",
     "compound": "SrTe",
     "basis": "registry paper_label",
     "space_group": null,
@@ -142,7 +142,7 @@
      "value": -174.0,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-AMQQ2ERCC5",
+    "id": "ORC-AMQQ2ERCC5.7a3555",
     "compound": "SrTe",
     "budget": {
      "sigma_printed": null,
@@ -182,7 +182,7 @@
      "value": -167.97,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-W6B74HU54M",
+    "id": "ORC-W6B74HU54M.b45d95",
     "compound": "SrTe",
     "budget": {
      "sigma_printed": null,
@@ -222,7 +222,7 @@
      "value": -187.88,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-WCUTKKVVE2",
+    "id": "ORC-WCUTKKVVE2.c3a3a4",
     "compound": "SrTe",
     "budget": {
      "sigma_printed": null,
@@ -262,7 +262,7 @@
      "value": -167.98,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ZGM6VXBR7V",
+    "id": "ORC-ZGM6VXBR7V.efd24c",
     "compound": "SrTe",
     "budget": {
      "sigma_printed": null,

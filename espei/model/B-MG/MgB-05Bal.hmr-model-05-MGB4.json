@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-T733N4EIL3.24deaa ORC-ZDO3KQSJW5.f14655",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-T733N4EIL3.29381d ORC-ZDO3KQSJW5.296974",
  "orchid_model_evidence": {
   "tdb": {
    "name": "MgB-05Bal.tdb",
@@ -62,13 +62,13 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-T733N4EIL3.24deaa",
+    "id": "ORC-T733N4EIL3.29381d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jpcs.2004.06.063",
     "measured_in": "doi:10.1016/j.jpcs.2004.06.063"
    },
    {
-    "id": "ORC-ZDO3KQSJW5.f14655",
+    "id": "ORC-ZDO3KQSJW5.296974",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jpcs.2004.06.063",
     "measured_in": "doi:10.1016/j.jpcs.2004.06.063"
@@ -181,12 +181,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-T733N4EIL3.24deaa",
+    "id": "ORC-T733N4EIL3.29381d",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-ZDO3KQSJW5.f14655",
+    "id": "ORC-ZDO3KQSJW5.296974",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

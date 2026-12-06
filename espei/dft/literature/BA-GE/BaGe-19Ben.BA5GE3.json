@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BaGe-19Ben.tdb (sha256 118f846ad4780ff7cddbb8c80cc21554ba196360eac8478ff368429d0c678490), phase BA5GE3. Ids, in value order: ORC-3FKAOF775C.2d17d3. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BaGe-19Ben.tdb (sha256 118f846ad4780ff7cddbb8c80cc21554ba196360eac8478ff368429d0c678490), phase BA5GE3. Ids, in value order: ORC-3FKAOF775C.5fa27b. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ba-ge:ba5ge3",
   "mapping": [
    {
-    "id": "ORC-3FKAOF775C.2d17d3",
+    "id": "ORC-3FKAOF775C.5fa27b",
     "compound": "Ba5Ge3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -56.88,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3FKAOF775C.2d17d3",
+    "id": "ORC-3FKAOF775C.5fa27b",
     "compound": "Ba5Ge3",
     "budget": {
      "sigma_printed": null,

@@ -29,7 +29,7 @@
   "no_printed_uncertainty",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-OWMXI4C2MG.e1e30a",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-OWMXI4C2MG.3ead9f",
  "reference_states": {
   "NB": {
    "phase": "BCC_A2",
@@ -51,7 +51,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-OWMXI4C2MG.e1e30a",
+    "id": "ORC-OWMXI4C2MG.3ead9f",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2005.08.013"
    }
@@ -119,7 +119,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-OWMXI4C2MG.e1e30a",
+    "id": "ORC-OWMXI4C2MG.3ead9f",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

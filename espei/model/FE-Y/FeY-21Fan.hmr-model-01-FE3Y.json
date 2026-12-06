@@ -29,7 +29,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ASCYTXADRN.4d1c76",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ASCYTXADRN.93340d",
  "orchid_model_evidence": {
   "tdb": {
    "name": "FeY-21Fan.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-ASCYTXADRN.4d1c76",
+    "id": "ORC-ASCYTXADRN.93340d",
     "reader_agreement": "single_reader_text_layer",
     "paper": "doi:10.1007/s11669-021-00887-9",
     "measured_in": "doi:10.1007/s11669-021-00887-9"
@@ -150,7 +150,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-ASCYTXADRN.4d1c76",
+    "id": "ORC-ASCYTXADRN.93340d",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

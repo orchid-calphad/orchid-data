@@ -31,7 +31,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-EN3EGWJZUG.74ef41 ORC-2V5BXCODMG.a026e9 ORC-3GNRLTY6ED.334ce8",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-EN3EGWJZUG.6bc81d ORC-2V5BXCODMG.06fd71 ORC-3GNRLTY6ED.d3d5ba",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GaHo-20Ait.tdb",
@@ -63,7 +63,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-EN3EGWJZUG.74ef41",
+    "id": "ORC-EN3EGWJZUG.6bc81d",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
@@ -71,11 +71,11 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-EN3EGWJZUG.74ef41"
+     "ORC-EN3EGWJZUG.6bc81d"
     ]
    },
    {
-    "id": "ORC-2V5BXCODMG.a026e9",
+    "id": "ORC-2V5BXCODMG.06fd71",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
@@ -83,11 +83,11 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-2V5BXCODMG.a026e9"
+     "ORC-2V5BXCODMG.06fd71"
     ]
    },
    {
-    "id": "ORC-3GNRLTY6ED.334ce8",
+    "id": "ORC-3GNRLTY6ED.d3d5ba",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-019-08689-5",
     "measured_in": "doi:10.1007/s10973-019-08689-5",
@@ -95,7 +95,7 @@
      "basis_inferred_from_magnitude"
     ],
     "also_read_as": [
-     "ORC-3GNRLTY6ED.334ce8"
+     "ORC-3GNRLTY6ED.d3d5ba"
     ]
    }
   ],
@@ -231,17 +231,17 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-EN3EGWJZUG.74ef41",
+    "id": "ORC-EN3EGWJZUG.6bc81d",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-2V5BXCODMG.a026e9",
+    "id": "ORC-2V5BXCODMG.06fd71",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-3GNRLTY6ED.334ce8",
+    "id": "ORC-3GNRLTY6ED.d3d5ba",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

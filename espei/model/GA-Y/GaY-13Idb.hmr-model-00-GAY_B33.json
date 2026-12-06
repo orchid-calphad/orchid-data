@@ -30,7 +30,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-CD4LXZ4CMM ORC-AONFJJ2L4W",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-CD4LXZ4CMM.fcd735 ORC-AONFJJ2L4W.3404fc",
  "orchid_model_evidence": {
   "tdb": {
    "name": "GaY-13Idb.tdb",
@@ -62,7 +62,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-CD4LXZ4CMM",
+    "id": "ORC-CD4LXZ4CMM.fcd735",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-012-2861-x",
     "measured_in": "doi:10.1007/s10973-012-2861-x",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-AONFJJ2L4W",
+    "id": "ORC-AONFJJ2L4W.3404fc",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s10973-012-2861-x",
     "measured_in": "doi:10.1007/s10973-012-2861-x",
@@ -188,12 +188,12 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-CD4LXZ4CMM",
+    "id": "ORC-CD4LXZ4CMM.fcd735",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-AONFJJ2L4W",
+    "id": "ORC-AONFJJ2L4W.3404fc",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

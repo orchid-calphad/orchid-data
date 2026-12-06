@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCo-18Wan.tdb (sha256 e51f8242dfaef8f49100dc23ade84866e08551da102e2b782e8ba1c55cdbd926), phase AL9CO2. Ids, in value order: ORC-BQ2ZYQNL4W ORC-QOPOVFJV2W. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlCo-18Wan.tdb (sha256 e51f8242dfaef8f49100dc23ade84866e08551da102e2b782e8ba1c55cdbd926), phase AL9CO2. Ids, in value order: ORC-BQ2ZYQNL4W.dee7a5 ORC-QOPOVFJV2W.f5b9fb. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:al-co:al9co2",
   "mapping": [
    {
-    "id": "ORC-BQ2ZYQNL4W",
+    "id": "ORC-BQ2ZYQNL4W.dee7a5",
     "compound": "Al9Co2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-QOPOVFJV2W",
+    "id": "ORC-QOPOVFJV2W.f5b9fb",
     "compound": "Al9Co2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -31.45,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BQ2ZYQNL4W",
+    "id": "ORC-BQ2ZYQNL4W.dee7a5",
     "compound": "Al9Co2",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -31.64,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-QOPOVFJV2W",
+    "id": "ORC-QOPOVFJV2W.f5b9fb",
     "compound": "Al9Co2",
     "budget": {
      "sigma_printed": null,

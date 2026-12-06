@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiTa-19Zho.tdb (sha256 02b9c3696c463343e65421714856a2af6163db2a8684a7a504a06ed04cdf6293), phase NI3TA. Ids, in value order: ORC-6SBNTK6HO4.44a846 ORC-BPEKARSRDH.36903a ORC-FZVSCUVH7Z.81ad1d. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiTa-19Zho.tdb (sha256 02b9c3696c463343e65421714856a2af6163db2a8684a7a504a06ed04cdf6293), phase NI3TA. Ids, in value order: ORC-6SBNTK6HO4.e955be ORC-BPEKARSRDH.114d11 ORC-FZVSCUVH7Z.3528ce. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:ni-ta:ni3ta",
   "mapping": [
    {
-    "id": "ORC-6SBNTK6HO4.44a846",
+    "id": "ORC-6SBNTK6HO4.e955be",
     "compound": "Ni3Ta",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-BPEKARSRDH.36903a",
+    "id": "ORC-BPEKARSRDH.114d11",
     "compound": "Ni3Ta",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-FZVSCUVH7Z.81ad1d",
+    "id": "ORC-FZVSCUVH7Z.3528ce",
     "compound": "Ni3Ta",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -34.81,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-6SBNTK6HO4.44a846",
+    "id": "ORC-6SBNTK6HO4.e955be",
     "compound": "Ni3Ta",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -29.29,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BPEKARSRDH.36903a",
+    "id": "ORC-BPEKARSRDH.114d11",
     "compound": "Ni3Ta",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -35.29,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-FZVSCUVH7Z.81ad1d",
+    "id": "ORC-FZVSCUVH7Z.3528ce",
     "compound": "Ni3Ta",
     "budget": {
      "sigma_printed": null,

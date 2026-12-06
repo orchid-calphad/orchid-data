@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuHf-08Tur.tdb (sha256 06d472151340d413caab538d0c986d4360544f591246ec54e843796570015f0d), phase CU51HF14. Ids, in value order: ORC-35VGTOXXIK.2f0d62 ORC-AEZCNSGQLU.aa445d ORC-Y4OPMYTL73.3b3c80. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CuHf-08Tur.tdb (sha256 06d472151340d413caab538d0c986d4360544f591246ec54e843796570015f0d), phase CU51HF14. Ids, in value order: ORC-35VGTOXXIK.8ad90a ORC-AEZCNSGQLU.242ebc ORC-Y4OPMYTL73.a01102. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:cu-hf:cu51hf14",
   "mapping": [
    {
-    "id": "ORC-35VGTOXXIK.2f0d62",
+    "id": "ORC-35VGTOXXIK.8ad90a",
     "compound": "Cu51Hf14",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-AEZCNSGQLU.aa445d",
+    "id": "ORC-AEZCNSGQLU.242ebc",
     "compound": "Cu51Hf14",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-Y4OPMYTL73.3b3c80",
+    "id": "ORC-Y4OPMYTL73.a01102",
     "compound": "Cu51Hf14",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -14.83,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-35VGTOXXIK.2f0d62",
+    "id": "ORC-35VGTOXXIK.8ad90a",
     "compound": "Cu51Hf14",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -7.91,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-AEZCNSGQLU.aa445d",
+    "id": "ORC-AEZCNSGQLU.242ebc",
     "compound": "Cu51Hf14",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -16.02,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-Y4OPMYTL73.3b3c80",
+    "id": "ORC-Y4OPMYTL73.a01102",
     "compound": "Cu51Hf14",
     "budget": {
      "sigma_printed": null,

@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-OSSPFCUL4M.79937e",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-OSSPFCUL4M.1ffdf3",
  "orchid_model_evidence": {
   "tdb": {
    "name": "MoSi-00Liu.tdb",
@@ -61,7 +61,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-OSSPFCUL4M.79937e",
+    "id": "ORC-OSSPFCUL4M.1ffdf3",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.calphad.2010.07.003",
     "measured_in": "doi:10.1016/s0966-9795(00)00068-6"
@@ -152,7 +152,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-OSSPFCUL4M.79937e",
+    "id": "ORC-OSSPFCUL4M.1ffdf3",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

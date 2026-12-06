@@ -53,7 +53,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LuB-20Li.tdb (sha256 209af1f02647e3d6d3be599e69d9aa858d5fca89b7c5cfc7371be49da2d13838), phase LUB2_C32. Ids, in value order: ORC-6FKTDDWCJP ORC-KNTY3GEX42 ORC-N5A3BUNUDG. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB LuB-20Li.tdb (sha256 209af1f02647e3d6d3be599e69d9aa858d5fca89b7c5cfc7371be49da2d13838), phase LUB2_C32. Ids, in value order: ORC-6FKTDDWCJP.6e95d3 ORC-KNTY3GEX42.4df2a0 ORC-N5A3BUNUDG.3d2ff8. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -66,21 +66,21 @@
   "registry_phase": "phase:b-lu:lub2-c32",
   "mapping": [
    {
-    "id": "ORC-6FKTDDWCJP",
+    "id": "ORC-6FKTDDWCJP.6e95d3",
     "compound": "LuB2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-KNTY3GEX42",
+    "id": "ORC-KNTY3GEX42.4df2a0",
     "compound": "LuB2",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-N5A3BUNUDG",
+    "id": "ORC-N5A3BUNUDG.3d2ff8",
     "compound": "LuB2",
     "basis": "registry paper_label",
     "space_group": null,
@@ -129,7 +129,7 @@
      "value": -66.9,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-6FKTDDWCJP",
+    "id": "ORC-6FKTDDWCJP.6e95d3",
     "compound": "LuB2",
     "budget": {
      "sigma_printed": null,
@@ -169,7 +169,7 @@
      "value": -66.249,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KNTY3GEX42",
+    "id": "ORC-KNTY3GEX42.4df2a0",
     "compound": "LuB2",
     "budget": {
      "sigma_printed": null,
@@ -209,7 +209,7 @@
      "value": -66.538,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-N5A3BUNUDG",
+    "id": "ORC-N5A3BUNUDG.3d2ff8",
     "compound": "LuB2",
     "budget": {
      "sigma_printed": null,

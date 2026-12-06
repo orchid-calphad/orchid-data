@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BaGe-19Ben.tdb (sha256 118f846ad4780ff7cddbb8c80cc21554ba196360eac8478ff368429d0c678490), phase BA2GE_C37. Ids, in value order: ORC-E4PRNYQU4G.0ba88b. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB BaGe-19Ben.tdb (sha256 118f846ad4780ff7cddbb8c80cc21554ba196360eac8478ff368429d0c678490), phase BA2GE_C37. Ids, in value order: ORC-E4PRNYQU4G.45723f. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ba-ge:ba2ge-c37",
   "mapping": [
    {
-    "id": "ORC-E4PRNYQU4G.0ba88b",
+    "id": "ORC-E4PRNYQU4G.45723f",
     "compound": "Ba2Ge",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -50.129,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-E4PRNYQU4G.0ba88b",
+    "id": "ORC-E4PRNYQU4G.45723f",
     "compound": "Ba2Ge",
     "budget": {
      "sigma_printed": null,

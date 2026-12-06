@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiTa-94Ans.tdb (sha256 30aa67cfb235eae34c77b8b61592bbc9eeff72760184c7b8211c3017009ea1a5), phase NI8TA. Ids, in value order: ORC-YHSFSFYDGY.05d59d. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB NiTa-94Ans.tdb (sha256 30aa67cfb235eae34c77b8b61592bbc9eeff72760184c7b8211c3017009ea1a5), phase NI8TA. Ids, in value order: ORC-YHSFSFYDGY.c813c2. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ni-ta:ni8ta",
   "mapping": [
    {
-    "id": "ORC-YHSFSFYDGY.05d59d",
+    "id": "ORC-YHSFSFYDGY.c813c2",
     "compound": "Ni8Ta",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -16.37,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-YHSFSFYDGY.05d59d",
+    "id": "ORC-YHSFSFYDGY.c813c2",
     "compound": "Ni8Ta",
     "budget": {
      "sigma_printed": null,

@@ -36,7 +36,7 @@
   "orchid_caveat",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-UFBQIZGTR5 ORC-K43B6CBSBT ORC-DNK2IPSNMD ORC-CJEVEKIT23",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-UFBQIZGTR5.056ee1 ORC-K43B6CBSBT.058423 ORC-DNK2IPSNMD.a44dda ORC-CJEVEKIT23.a10347",
  "weight": 0.333333,
  "bibtex": "mathon1996_155a25",
  "orchid": {
@@ -44,7 +44,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-UFBQIZGTR5",
+    "id": "ORC-UFBQIZGTR5.056ee1",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/0925-8388(95)02178-7",
     "measured_in": "doi:10.1016/0925-8388(95)02178-7",
@@ -53,7 +53,7 @@
     ]
    },
    {
-    "id": "ORC-K43B6CBSBT",
+    "id": "ORC-K43B6CBSBT.058423",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/0925-8388(95)02178-7",
     "measured_in": "doi:10.1016/0925-8388(95)02178-7",
@@ -62,7 +62,7 @@
     ]
    },
    {
-    "id": "ORC-DNK2IPSNMD",
+    "id": "ORC-DNK2IPSNMD.a44dda",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/0925-8388(95)02178-7",
     "measured_in": "doi:10.1016/0925-8388(95)02178-7",
@@ -71,7 +71,7 @@
     ]
    },
    {
-    "id": "ORC-CJEVEKIT23",
+    "id": "ORC-CJEVEKIT23.a10347",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/0925-8388(95)02178-7",
     "measured_in": "doi:10.1016/0925-8388(95)02178-7",
@@ -204,22 +204,22 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-UFBQIZGTR5",
+    "id": "ORC-UFBQIZGTR5.056ee1",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-K43B6CBSBT",
+    "id": "ORC-K43B6CBSBT.058423",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-DNK2IPSNMD",
+    "id": "ORC-DNK2IPSNMD.a44dda",
     "espei_certified": false,
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-CJEVEKIT23",
+    "id": "ORC-CJEVEKIT23.a10347",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

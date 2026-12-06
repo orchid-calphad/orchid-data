@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuHo-12Don.tdb (sha256 6ea84ad1f6ea5862fe4109d63bd80128c8f0057346ff05092e98d47f66cd9622), phase AU4HO_D1A. Ids, in value order: ORC-4C2H5DKNQU.df194d. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AuHo-12Don.tdb (sha256 6ea84ad1f6ea5862fe4109d63bd80128c8f0057346ff05092e98d47f66cd9622), phase AU4HO_D1A. Ids, in value order: ORC-4C2H5DKNQU.eb84c5. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:au-ho:au4ho-d1a",
   "mapping": [
    {
-    "id": "ORC-4C2H5DKNQU.df194d",
+    "id": "ORC-4C2H5DKNQU.eb84c5",
     "compound": "Au4Ho",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -58.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-4C2H5DKNQU.df194d",
+    "id": "ORC-4C2H5DKNQU.eb84c5",
     "compound": "Au4Ho",
     "budget": {
      "sigma_printed": null,

@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgSm-20Zho.tdb (sha256 032995b1ab9a604b3298a9574fd08f16a76b37e63b56e35a659fd2ff5512d608), phase AG51SM14. Ids, in value order: ORC-3OV6PNBUI6. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgSm-20Zho.tdb (sha256 032995b1ab9a604b3298a9574fd08f16a76b37e63b56e35a659fd2ff5512d608), phase AG51SM14. Ids, in value order: ORC-3OV6PNBUI6.51923f. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:ag-sm:ag51sm14",
   "mapping": [
    {
-    "id": "ORC-3OV6PNBUI6",
+    "id": "ORC-3OV6PNBUI6.51923f",
     "compound": "Ag51Sm14",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -15.8,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3OV6PNBUI6",
+    "id": "ORC-3OV6PNBUI6.51923f",
     "compound": "Ag51Sm14",
     "budget": {
      "sigma_printed": null,

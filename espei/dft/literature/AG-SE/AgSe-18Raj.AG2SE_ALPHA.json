@@ -47,7 +47,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgSe-18Raj.tdb (sha256 006f78e8a914d0c0089987deea3b481ab30b7db0e106de8feec91d051a4df59d), phase AG2SE_ALPHA. Ids, in value order: ORC-BC2LZ73AND.5a2061 ORC-UZUVCSCTEU.6ee1ba. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgSe-18Raj.tdb (sha256 006f78e8a914d0c0089987deea3b481ab30b7db0e106de8feec91d051a4df59d), phase AG2SE_ALPHA. Ids, in value order: ORC-BC2LZ73AND.e7934c ORC-UZUVCSCTEU.ae05b7. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -60,14 +60,14 @@
   "registry_phase": "phase:ag-se:ag2se-alpha",
   "mapping": [
    {
-    "id": "ORC-BC2LZ73AND.5a2061",
+    "id": "ORC-BC2LZ73AND.e7934c",
     "compound": "Ag2Se",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-UZUVCSCTEU.6ee1ba",
+    "id": "ORC-UZUVCSCTEU.ae05b7",
     "compound": "Ag2Se",
     "basis": "registry paper_label",
     "space_group": null,
@@ -116,7 +116,7 @@
      "value": -9.936,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-BC2LZ73AND.5a2061",
+    "id": "ORC-BC2LZ73AND.e7934c",
     "compound": "Ag2Se",
     "budget": {
      "sigma_printed": null,
@@ -156,7 +156,7 @@
      "value": -5.869,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-UZUVCSCTEU.6ee1ba",
+    "id": "ORC-UZUVCSCTEU.ae05b7",
     "compound": "Ag2Se",
     "budget": {
      "sigma_printed": null,

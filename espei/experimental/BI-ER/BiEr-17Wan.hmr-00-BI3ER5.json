@@ -28,7 +28,7 @@
   "orchid",
   "compound_formation_endmember"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-C6VB6CISVZ",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-C6VB6CISVZ.c7ac16",
  "weight": 0.142857,
  "bibtex": "wang2017_e8887a",
  "orchid": {
@@ -36,7 +36,7 @@
   "evidence_class": "experimental",
   "observations": [
    {
-    "id": "ORC-C6VB6CISVZ",
+    "id": "ORC-C6VB6CISVZ.c7ac16",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.jnucmat.2017.08.016",
     "caveats": [
@@ -127,7 +127,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-C6VB6CISVZ",
+    "id": "ORC-C6VB6CISVZ.c7ac16",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

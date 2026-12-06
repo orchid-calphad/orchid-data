@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlBa-16Bao.tdb (sha256 8449c815abb5e15a9d6ae544201edea4eafb063ee29b5b0fa4fde1426963b0c3), phase AL5BA4. Ids, in value order: ORC-C6MHFW5CGI.1d0aa0. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlBa-16Bao.tdb (sha256 8449c815abb5e15a9d6ae544201edea4eafb063ee29b5b0fa4fde1426963b0c3), phase AL5BA4. Ids, in value order: ORC-C6MHFW5CGI.7c3da7. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:al-ba:al5ba4",
   "mapping": [
    {
-    "id": "ORC-C6MHFW5CGI.1d0aa0",
+    "id": "ORC-C6MHFW5CGI.7c3da7",
     "compound": "Al5Ba4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -22.927,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-C6MHFW5CGI.1d0aa0",
+    "id": "ORC-C6MHFW5CGI.7c3da7",
     "compound": "Al5Ba4",
     "budget": {
      "sigma_printed": null,

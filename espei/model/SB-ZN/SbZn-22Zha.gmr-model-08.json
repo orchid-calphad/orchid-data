@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-LUMCSKWV67.23262a",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-LUMCSKWV67.fd0361",
  "reference_states": {
   "SB": {
    "phase": "LIQUID"
@@ -70,7 +70,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-LUMCSKWV67.23262a",
+    "id": "ORC-LUMCSKWV67.fd0361",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.tca.2022.179327",
     "measured_in": "doi:10.1016/j.tca.2022.179327"
@@ -130,7 +130,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-LUMCSKWV67.23262a",
+    "id": "ORC-LUMCSKWV67.fd0361",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

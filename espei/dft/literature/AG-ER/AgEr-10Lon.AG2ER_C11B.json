@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgEr-10Lon.tdb (sha256 3e7d3227cef73c929d42c931e87da97e914cbae3c3887a425a00459d4cb6c33c), phase AG2ER_C11B. Ids, in value order: ORC-KVFIPFQS3B. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AgEr-10Lon.tdb (sha256 3e7d3227cef73c929d42c931e87da97e914cbae3c3887a425a00459d4cb6c33c), phase AG2ER_C11B. Ids, in value order: ORC-KVFIPFQS3B.dd1806. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,18 +54,18 @@
   "registry_phase": "phase:ag-er:ag2er-c11b",
   "mapping": [
    {
-    "id": "ORC-KVFIPFQS3B",
+    "id": "ORC-KVFIPFQS3B.dd1806",
     "compound": "Ag2Er",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null,
     "also_read_as": [
-     "ORC-P7PKLGDQ54"
+     "ORC-P7PKLGDQ54.7594e6"
     ],
     "evidence_identity": {
-     "canonical_id": "ORC-KVFIPFQS3B",
+     "canonical_id": "ORC-KVFIPFQS3B.dd1806",
      "alias_ids": [
-      "ORC-P7PKLGDQ54"
+      "ORC-P7PKLGDQ54.7594e6"
      ],
      "role": "canonical",
      "basis": "Visual inspection of Table 1: one This work formation enthalpy for each compound; duplicated extraction records point to the same printed result.",
@@ -117,7 +117,7 @@
      "value": -34.119,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-KVFIPFQS3B",
+    "id": "ORC-KVFIPFQS3B.dd1806",
     "compound": "Ag2Er",
     "budget": {
      "sigma_printed": null,

@@ -30,7 +30,7 @@
   "model",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3END6IXWVP.82a915",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: model. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-3END6IXWVP.ce3039",
  "reference_states": {
   "AL": {
    "phase": "FCC_A1"
@@ -70,7 +70,7 @@
   "evidence_class": "model",
   "observations": [
    {
-    "id": "ORC-3END6IXWVP.82a915",
+    "id": "ORC-3END6IXWVP.ce3039",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1016/j.intermet.2009.06.015",
     "measured_in": "doi:10.1016/j.intermet.2009.06.015"
@@ -134,7 +134,7 @@
   "rule": "tools/phase_rule.py; README.md, 'Phase assignment'",
   "outside_calculated_field": [
    {
-    "id": "ORC-3END6IXWVP.82a915",
+    "id": "ORC-3END6IXWVP.ce3039",
     "phase": "AL69TA39",
     "x": 0.361111,
     "T_K": 298.15
@@ -147,7 +147,7 @@
   "n_certified": 0,
   "values": [
    {
-    "id": "ORC-3END6IXWVP.82a915",
+    "id": "ORC-3END6IXWVP.ce3039",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

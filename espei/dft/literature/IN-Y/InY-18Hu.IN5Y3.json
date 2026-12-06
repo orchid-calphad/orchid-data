@@ -41,7 +41,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB InY-18Hu.tdb (sha256 d1c6c5e3376d1d8ec0ce65a9954303bc04a9092358d488ab960bbb7478c637c3), phase IN5Y3. Ids, in value order: ORC-XAVNNJOGUG. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB InY-18Hu.tdb (sha256 d1c6c5e3376d1d8ec0ce65a9954303bc04a9092358d488ab960bbb7478c637c3), phase IN5Y3. Ids, in value order: ORC-XAVNNJOGUG.280485. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -54,7 +54,7 @@
   "registry_phase": "phase:in-y:in5y3",
   "mapping": [
    {
-    "id": "ORC-XAVNNJOGUG",
+    "id": "ORC-XAVNNJOGUG.280485",
     "compound": "In5Y3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -103,7 +103,7 @@
      "value": -49.1,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-XAVNNJOGUG",
+    "id": "ORC-XAVNNJOGUG.280485",
     "compound": "In5Y3",
     "budget": {
      "sigma_printed": null,

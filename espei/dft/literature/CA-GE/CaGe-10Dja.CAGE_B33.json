@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaGe-10Dja.tdb (sha256 cb8f461fa9247dd95d26913b91736503e7ccb96dfcb54222eba9e42e0c08a7c5), phase CAGE_B33. Ids, in value order: ORC-K426BH4XRY.36722f. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CaGe-10Dja.tdb (sha256 cb8f461fa9247dd95d26913b91736503e7ccb96dfcb54222eba9e42e0c08a7c5), phase CAGE_B33. Ids, in value order: ORC-K426BH4XRY.2287d9. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:ca-ge:cage-b33",
   "mapping": [
    {
-    "id": "ORC-K426BH4XRY.36722f",
+    "id": "ORC-K426BH4XRY.2287d9",
     "compound": "CaGe",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -64.3,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-K426BH4XRY.36722f",
+    "id": "ORC-K426BH4XRY.2287d9",
     "compound": "CaGe",
     "budget": {
      "sigma_printed": null,

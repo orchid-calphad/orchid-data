@@ -65,7 +65,7 @@
   "dft_literature",
   "orchid"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeRu-23Kar.tdb (sha256 fc3e64fb7e27ed537dcb0a2ebeb81a4c0a91d3cd5583b65c906491f6bc764490), phase CE4RU3. Ids, in value order: ORC-3U2CRGWCDB.1baf41 ORC-ESTHABD52L.b2b99d ORC-NIQHHSQXQD.99e1c2 ORC-NMLHSDMWLI.078535 ORC-SG67QYCIKD.626fb6. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB CeRu-23Kar.tdb (sha256 fc3e64fb7e27ed537dcb0a2ebeb81a4c0a91d3cd5583b65c906491f6bc764490), phase CE4RU3. Ids, in value order: ORC-3U2CRGWCDB.a1a8e7 ORC-ESTHABD52L.05c62b ORC-NIQHHSQXQD.8517bc ORC-NMLHSDMWLI.bbf3a3 ORC-SG67QYCIKD.45faf0. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -78,35 +78,35 @@
   "registry_phase": "phase:ce-ru:ce4ru3",
   "mapping": [
    {
-    "id": "ORC-3U2CRGWCDB.1baf41",
+    "id": "ORC-3U2CRGWCDB.a1a8e7",
     "compound": "Ce4Ru3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-ESTHABD52L.b2b99d",
+    "id": "ORC-ESTHABD52L.05c62b",
     "compound": "Ce4Ru3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-NIQHHSQXQD.99e1c2",
+    "id": "ORC-NIQHHSQXQD.8517bc",
     "compound": "Ce4Ru3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-NMLHSDMWLI.078535",
+    "id": "ORC-NMLHSDMWLI.bbf3a3",
     "compound": "Ce4Ru3",
     "basis": "registry paper_label",
     "space_group": null,
     "match_quality": null
    },
    {
-    "id": "ORC-SG67QYCIKD.626fb6",
+    "id": "ORC-SG67QYCIKD.45faf0",
     "compound": "Ce4Ru3",
     "basis": "registry paper_label",
     "space_group": null,
@@ -155,7 +155,7 @@
      "value": -36.14638,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3U2CRGWCDB.1baf41",
+    "id": "ORC-3U2CRGWCDB.a1a8e7",
     "compound": "Ce4Ru3",
     "budget": {
      "sigma_printed": null,
@@ -195,7 +195,7 @@
      "value": -36.02368,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-ESTHABD52L.b2b99d",
+    "id": "ORC-ESTHABD52L.05c62b",
     "compound": "Ce4Ru3",
     "budget": {
      "sigma_printed": null,
@@ -235,7 +235,7 @@
      "value": -8.4832,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NIQHHSQXQD.99e1c2",
+    "id": "ORC-NIQHHSQXQD.8517bc",
     "compound": "Ce4Ru3",
     "budget": {
      "sigma_printed": null,
@@ -275,7 +275,7 @@
      "value": -36.053,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-NMLHSDMWLI.078535",
+    "id": "ORC-NMLHSDMWLI.bbf3a3",
     "compound": "Ce4Ru3",
     "budget": {
      "sigma_printed": null,
@@ -315,7 +315,7 @@
      "value": -36.0861,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-SG67QYCIKD.626fb6",
+    "id": "ORC-SG67QYCIKD.45faf0",
     "compound": "Ce4Ru3",
     "budget": {
      "sigma_printed": null,

@@ -42,7 +42,7 @@
   "orchid",
   "orchid_caveat"
  ],
- "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-07Abe.tdb (sha256 28d8af6daff1f08ab2b6bc3fbe9f298ad834c1573f9b330f232b02358373e5a4), phase AL13IR4. Ids, in value order: ORC-3T45LAF2NA.0784dc. eV/atom x 96485.33212 = J/mol-atom.",
+ "comment": "0 K DFT used as 298.15 K enthalpy. ORCHID DFT formation enthalpies (literature), Version 1, machine-extracted; TDB AlIr-07Abe.tdb (sha256 28d8af6daff1f08ab2b6bc3fbe9f298ad834c1573f9b330f232b02358373e5a4), phase AL13IR4. Ids, in value order: ORC-3T45LAF2NA.4b474a. eV/atom x 96485.33212 = J/mol-atom.",
  "orchid": {
   "evidence_class": "dft",
   "dft_source": "literature",
@@ -55,7 +55,7 @@
   "registry_phase": "phase:al-ir:al13ir4",
   "mapping": [
    {
-    "id": "ORC-3T45LAF2NA.0784dc",
+    "id": "ORC-3T45LAF2NA.4b474a",
     "compound": "Al13Ir4",
     "basis": "registry paper_label",
     "space_group": null,
@@ -107,7 +107,7 @@
      "value": -63.5,
      "unit": "kJ/mol-atom"
     },
-    "id": "ORC-3T45LAF2NA.0784dc",
+    "id": "ORC-3T45LAF2NA.4b474a",
     "compound": "Al13Ir4",
     "budget": {
      "sigma_printed": null,
