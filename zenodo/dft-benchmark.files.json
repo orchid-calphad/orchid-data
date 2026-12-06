@@ -72,7 +72,7 @@
   {
    "path": "literature/dft_parity.json",
    "bytes": 6094560,
-   "sha256": "63f02e2c61942e7f9e96d9ee35cf8dfa85a9dc2f6323ea890a9b1e96b2c5d6d7"
+   "sha256": "99879c4a6712a7cca012428edfb0e62a5b793504c4f625520642d88837651542"
   },
   {
    "path": "literature/kim2017_crosscheck.json",
@@ -87,7 +87,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "1ad4d0fd8861b969b8bcdd475174fa8ed25f9e1723f2523ebb99f4a241f14cfa"
+   "sha256": "fa6fa38684b7ad72e77fa740370043a0e3a91456ee3390b74c66e42d0bb10ee5"
   },
   {
    "path": "parquet/dft_parity.parquet",

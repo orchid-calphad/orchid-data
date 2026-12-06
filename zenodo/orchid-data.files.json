@@ -77,7 +77,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "1ad4d0fd8861b969b8bcdd475174fa8ed25f9e1723f2523ebb99f4a241f14cfa"
+   "sha256": "fa6fa38684b7ad72e77fa740370043a0e3a91456ee3390b74c66e42d0bb10ee5"
   },
   {
    "path": "zenodo/README.md",

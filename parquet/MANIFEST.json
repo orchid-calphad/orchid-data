@@ -120,9 +120,9 @@
   "inputs": {
     "literature/index.json": "eec7f6b05e51f09943cf121a9067fdd144459710b3ecb433a87b1fbbb87910ed",
     "literature/papers.json": "6575cf6f500e572a344305c3f9a80385d17727c544a84402ced615841fc670d7",
-    "literature/orchid-literature.jsonl.gz": "58fa6315ee2c3e84d47d5aaa87bc36a5d5d2439efd96127d8a841ad6d3cc5a3e",
+    "literature/orchid-literature.jsonl.gz": "1ec32d42b88d8913d1fa42336a2a980a32a7ff8ca4a053419feddda4636caea9",
     "literature/contexts.json": "346925ee7d50e3eb477167fb70aba2e531bf7483fa9e5e3122f0fd01d45bebbf",
-    "literature/dft_parity.json": "63f02e2c61942e7f9e96d9ee35cf8dfa85a9dc2f6323ea890a9b1e96b2c5d6d7",
+    "literature/dft_parity.json": "99879c4a6712a7cca012428edfb0e62a5b793504c4f625520642d88837651542",
     "phase-diagrams/index.json": "02b70eb0eb41115777821081fdda0283d449ae9bf991194533fdb93735fe3333",
     "phase-diagrams/sgte/*.json (sha256 of 'sha256  name' lines)": "7e39f0a48f79f63c57d0296f25a3c45210edf50233477b93e0e2017ccd5160a3",
     "hulls/dft-mp/catalog.json": "04ef6d7c00a599285947ceb0d0fe127ad0d89cce1d6bf37b88218b8a9be3e18e",

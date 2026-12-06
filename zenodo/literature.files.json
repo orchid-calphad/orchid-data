@@ -25,7 +25,7 @@
   "literature/kim2017_crosscheck.*"
  ],
  "n_files": 1517,
- "total_bytes": 330686292,
+ "total_bytes": 330686276,
  "files": [
   {
    "path": "CHANGELOG.md",
@@ -139,13 +139,13 @@
   },
   {
    "path": "literature/orchid-literature.csv.gz",
-   "bytes": 11199097,
-   "sha256": "12fc5918090c0eb8dab4617e5275739becb4a7e27e641c685d8fdcbf21ac54dd"
+   "bytes": 11199093,
+   "sha256": "34bae4969f183754f98243f00708eab902546c15eb2b2afbcc05ba36c7841f1e"
   },
   {
    "path": "literature/orchid-literature.jsonl.gz",
-   "bytes": 10952975,
-   "sha256": "58fa6315ee2c3e84d47d5aaa87bc36a5d5d2439efd96127d8a841ad6d3cc5a3e"
+   "bytes": 10952972,
+   "sha256": "1ec32d42b88d8913d1fa42336a2a980a32a7ff8ca4a053419feddda4636caea9"
   },
   {
    "path": "literature/papers.json",
@@ -6119,8 +6119,8 @@
   },
   {
    "path": "literature/systems/MO.json",
-   "bytes": 261591,
-   "sha256": "d2c9ee9150d4ba7aa74cec4800bab6be8a66f069f3a24ec4fcf46d77e648ef87"
+   "bytes": 261585,
+   "sha256": "d46286235f662bdab9332bb42b9a67d1cad858e725ccc433f95856604f477682"
   },
   {
    "path": "literature/systems/N-NB.json",
@@ -7324,8 +7324,8 @@
   },
   {
    "path": "literature/systems/SN-TI-ZN.json",
-   "bytes": 326180,
-   "sha256": "af28e3010d72cf62179ea53fa6d2af3d6972672bd746a93a08b20cf1bde7c330"
+   "bytes": 326177,
+   "sha256": "7d333f4a80f5e5a011b440fc567704f521d23291b7b5de265936495c419b0005"
   },
   {
    "path": "literature/systems/SN-TI.json",
@@ -7590,7 +7590,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "1ad4d0fd8861b969b8bcdd475174fa8ed25f9e1723f2523ebb99f4a241f14cfa"
+   "sha256": "fa6fa38684b7ad72e77fa740370043a0e3a91456ee3390b74c66e42d0bb10ee5"
   },
   {
    "path": "parquet/experimental_context.parquet",
