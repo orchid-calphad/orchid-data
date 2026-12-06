@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 24,
- "total_bytes": 13917672,
+ "total_bytes": 13952529,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 51835,
-   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
+   "bytes": 52299,
+   "sha256": "ddee8517531631f31304fe11f441b96fce233efced98acf4b2736ff8e9d5c053"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13597506,
-   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
+   "bytes": 13631899,
+   "sha256": "fe927098e43e4a9c13c4c3daeb80729288a0e2a80e3c64b9855fa5d955dfa044"
   },
   {
    "path": "CITATION.cff",
@@ -52,7 +52,7 @@
   {
    "path": "DATASET_CARD.md",
    "bytes": 61994,
-   "sha256": "31ed980bb270ac633be32d11055f92fbbee59a1f30b3fe6795f49715c144d34f"
+   "sha256": "1fb7d5c1e5f0d64a3542d6c24ee138cf688357763c92e13643e7b0dc48750843"
   },
   {
    "path": "LICENSE",
@@ -77,7 +77,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "a5a90921be6621375d16ef805ca6b065ee400a2c7e3ca24541f147a87912b6e5"
+   "sha256": "d26fafa80276079b85722b37e8bf1c244c4ce578802bb36cc9ebcd34bb085ad6"
   },
   {
    "path": "zenodo/README.md",

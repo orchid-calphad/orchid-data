@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 15,
- "total_bytes": 20395260,
+ "total_bytes": 20430117,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 51835,
-   "sha256": "5079958b6a348dda369c893abbb6905ffca25c65db3f660fb172fbdd2ec077dd"
+   "bytes": 52299,
+   "sha256": "ddee8517531631f31304fe11f441b96fce233efced98acf4b2736ff8e9d5c053"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13597506,
-   "sha256": "b4f111384e3ffb613b97bc1e5dbbdd71518f4db398b24b432c68c43cff4d90cb"
+   "bytes": 13631899,
+   "sha256": "fe927098e43e4a9c13c4c3daeb80729288a0e2a80e3c64b9855fa5d955dfa044"
   },
   {
    "path": "CITATIONS.json",
@@ -72,7 +72,7 @@
   {
    "path": "literature/dft_parity.json",
    "bytes": 6094560,
-   "sha256": "e99cfa4893cfd642774a700f44a3301ecfb906e539d0ebf067c7a0300308fdbd"
+   "sha256": "c5c0d0fa425ada8391349dc46806482395543d306b4f17912534e8ba58d31724"
   },
   {
    "path": "literature/kim2017_crosscheck.json",
@@ -87,7 +87,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "a5a90921be6621375d16ef805ca6b065ee400a2c7e3ca24541f147a87912b6e5"
+   "sha256": "d26fafa80276079b85722b37e8bf1c244c4ce578802bb36cc9ebcd34bb085ad6"
   },
   {
    "path": "parquet/dft_parity.parquet",

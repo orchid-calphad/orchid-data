@@ -420,7 +420,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 73542
-  download_size: 8331399
+  download_size: 8331707
 - config_name: papers
   features:
   - name: id
