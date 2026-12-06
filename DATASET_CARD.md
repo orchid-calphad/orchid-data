@@ -420,7 +420,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 73542
-  download_size: 7973466
+  download_size: 8323158
 - config_name: papers
   features:
   - name: id
@@ -647,8 +647,8 @@ dataset_info:
     list: string
   splits:
   - name: full
-    num_examples: 7646
-  download_size: 292364
+    num_examples: 7650
+  download_size: 299509
 - config_name: phase_diagram_invariants
   features:
   - name: system
@@ -689,8 +689,8 @@ dataset_info:
     dtype: int32
   splits:
   - name: full
-    num_examples: 15336
-  download_size: 691496
+    num_examples: 15411
+  download_size: 693060
 - config_name: phase_diagram_index
   features:
   - name: system
@@ -728,7 +728,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 2774
-  download_size: 265015
+  download_size: 265208
 - config_name: hull_vertices
   features:
   - name: system
@@ -838,7 +838,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 10430
-  download_size: 451846
+  download_size: 451949
 - config_name: structure_types
   features:
   - name: id
@@ -974,7 +974,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 23129
-  download_size: 1721635
+  download_size: 1721463
 - config_name: bibliography_papers
   features:
   - name: id
@@ -1074,7 +1074,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 9570
-  download_size: 1539794
+  download_size: 1539770
 - config_name: bibliography_edges
   features:
   - name: id
@@ -1104,7 +1104,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 60235
-  download_size: 1085054
+  download_size: 1085162
 ---
 
 # ORCHID data: analysis-ready tables
@@ -1135,8 +1135,8 @@ format.
 | `literature_values` | 73,542 | one row per value read from a paper: property, value and unit, temperature, pressure, phases, compositions, reaction, evidence class, origin, flags, method, conditions, paper, cited sources, quote, model TDB link, uncertainty budget (`sigma_*` columns), ML split |
 | `papers` | 4,882 | corpus papers (values were read from them) and cited works (a value was attributed to them) |
 | `experimental_context` | 1,504 | samples, heat treatments and measurements of 225 papers, each with its quote and page |
-| `dft_parity` | 7,646 | literature formation enthalpy × lowest-energy DFT entry at the same composition, one row per record and DFT source |
-| `phase_diagram_invariants` | 15,336 | distinct invariant equilibria of 2,720 calculated SGTE binary phase diagrams: T, phases, phase compositions; `n_mapper_hits` = how often the mapper found it (the JSON files list all 24,828 hits) |
+| `dft_parity` | 7,650 | literature formation enthalpy × lowest-energy DFT entry at the same composition, one row per record and DFT source |
+| `phase_diagram_invariants` | 15,411 | distinct invariant equilibria of 2,720 calculated SGTE binary phase diagrams: T, phases, phase compositions; `n_mapper_hits` = how often the mapper found it (the JSON files list all 24,828 hits) |
 | `phase_diagram_index` | 2,774 | one row per calculated diagram (2,720 `ok`, 54 `failed`), TDB file, SHA-256, citation |
 | `hull_vertices` | 28,143 | binary convex-hull vertices: 12,829 Materials Project (v2026.04.13), 15,314 OQMD (v1.8) |
 | `phases` | 10,430 | phase registry: one row per phase of each of 1,241 binary systems (`phases/registry.parquet`) |
@@ -1262,23 +1262,23 @@ D. Shin (Oak Ridge National Laboratory), as part of the ORCHID project.
 equilibrium state: a quantity (`property`, e.g. `INVARIANT_TEMPERATURE`, `TRANSITION_TEMPERATURE`,
 `PHASE_COMPOSITION`, `HM_FORM`, `CPM`, `LATTICE_A`) of a chemical `system`, with the phases involved, the
 temperature and pressure at which it holds, phase compositions (`compositions`, a list of
-`{phase, element, value, basis, source}`), and the reaction for invariants. There are 73,538 values from 1,321
-papers covering 1,405 chemical systems (by number of elements: 792 unary, 53,378 binary, 16,342 ternary and
-3,026 higher-order values), after merging 3,550 exact duplicates and 4,002 cosmetic duplicates (an UNKNOWN or
+`{phase, element, value, basis, source}`), and the reaction for invariants. There are 73,542 values from 1,321
+papers covering 1,405 chemical systems (by number of elements: 2,770 unary, 58,050 binary, 11,853 ternary and
+869 higher-order values), after merging 3,550 exact duplicates and 4,002 cosmetic duplicates (an UNKNOWN or
 missing phase beside a named one, the liquid printed as L or liquid, glyph variants; `merged_ids`; see
-`literature/QUALITY_FIXES.md` sections 1 and 7). 72,359 values are accepted. The literature-level consistency gates
+`literature/QUALITY_FIXES.md` sections 1 and 7). 66,261 values are accepted. The literature-level consistency gates
 (`literature/QUALITY_FIXES.md` section 7) corrected 4,060 values (2,303 of them only to the standard reference temperature: a printed 298 K is
 stored as 298.15 K) where the evidence was printed and confirmed on the PDF page (table temperature units, J/kJ scales, signs under printed headings, system assignment, property codes;
 the stored value is kept and `corrections` names the rule and the visual check) and demoted or flagged 1,988
 (`gate_failures`).
 
 **Evidence classes.** Every value carries one `evidence_class`, never mixed or averaged:
-`experimental` (36,268), `model` (26,214: computed from a CALPHAD or other thermodynamic model), `dft` (5,807:
-first-principles), `unspecified` (5,249: the paper does not let the origin be settled). `origin` records how the
+`experimental` (36,288), `model` (26,153: computed from a CALPHAD or other thermodynamic model), `dft` (6,150:
+first-principles), `unspecified` (4,951: the paper does not let the origin be settled). `origin` records how the
 class was decided; `origin_measured_in` the paper the value was measured or calculated in, which is often not the
 paper it was read from (34,988 values are cited from another work; `conditions_kind = cited_source`).
 
-**Labels and flags.** `accepted` (72,359 true) means the readers agreed and the deterministic checks passed.
+**Labels and flags.** `accepted` (66,261 true) means the readers agreed and the deterministic checks passed.
 `flag_*` columns are booleans (absent in the source = false; `flag_state_fully_specified` and
 `flag_value_in_quote` are null where not evaluated). `review_flags` and `specification_gaps` list codes.
 `plausibility_*` is a cross-check against a calculated phase diagram where one exists.
@@ -1602,3 +1602,5 @@ SELECT v.id, v.property, v.value, v.unit, p.citation, p.year
 FROM 'parquet/literature_values.parquet' v JOIN 'parquet/papers.parquet' p ON p.id = v.paper_id
 WHERE v.system = 'CU-ZN' LIMIT 20;
 ```
+
+This is the incomplete December correction review package for v2026.10. It contains 73,542 literature observations, 66,261 accepted, 11,154 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,587 datasets and 29,044 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the applied and pending corrections.

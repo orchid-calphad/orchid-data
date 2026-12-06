@@ -1,5 +1,21 @@
 # Changelog
 
+## v2026.10 corrected (December 2026)
+
+This review package applies the established corrections to the October observations. It is incomplete pending the unresolved correction identities and classifications described below. No new papers or literature observations were added. The October calibration files are retained byte for byte.
+
+The package contains 73,542 literature observations from 1,321 reporting papers (4,882 papers in the literature inventory): 66,261 accepted, 11,154 ESPEI-ready and 1,892 certified by the existing screening rules. These flags are screening results, not a claim of correctness. The full ESPEI index contains 8,587 datasets and 29,044 values, including optional phase constraints. Its thermochemical summary contains 6,451 datasets and 12,506 values. Two La–Pt datasets containing seven values were retired. Retained fitting values, weights and calibration artifacts were not changed.
+
+The corrections remove 51 named-plus-UNKNOWN phase duplicates, apply the source-supported UNKNOWN dispositions and Kim-check corrections, and replace assumed-default uncertainty labels with their existing calibrated budgets where the record is in scope. They also update 36 abbreviation-erratum diagrams, 32 ordered-phase magnetism diagrams present in October, four unvalidated ternary annotations and 106 hulls. The other 17 magnetism diagrams are outside the October release. Derived comparison and evidence products were refreshed with the October builders. `CHANGES_v2026.10-corrected.csv` records the changed identifiers, aliases or hashes and source locators.
+
+The DyB2 class change, six Cr–Ga temperature corrections, Au–Fe eutectoid supersession and 23 Celsius targets remain unapplied because their required correction commit or October observation-identity treatment is not established. Three UNKNOWN source-delta conflicts remain for review. The 189 matched accepted observations without phases remain unchanged as required; none is ESPEI-ready or certified.
+
+M. E. Bustamante identified the Cr–Ga temperature, Au–Fe eutectoid composition and SGTE phase-abbreviation issues. The first two remain pending in this review package; the scoped abbreviation corrections are included.
+
+The independent AI audit of 90 proposed UNKNOWN acceptances reported 15 agreements, 22 disagreements and 53 cases that could not be determined. Among the 37 determinable cases, agreement was 40.5% (Wilson 95% interval 26.3–56.5%); counting all 90 proposals gives 16.7% (10.4–25.7%). The capped, paper-balanced sample covered 42 papers and preceded the later corrections. It does not establish a population residual-error estimate for this package.
+
+The following 43 hulls retain their October values because their source TDBs contain orphan parameters; no replacement values are asserted: `AgCd-19Fis`, `AgGd-09Wan`, `AgPb-00Luk-SGSOL`, `AlFe-09Sun-no-option-F`, `AlIr-08Zha`, `AlLa-00Yin`, `AlLa-01Cac`, `AlLa-06Zho`, `AlMn-92Jan`, `AlMn-98Jan`, `AlNi-88Ans`, `AlPt-00Wu`, `AlSc-98Mur`, `AlTa-98Sau`, `AlU-10Zha`, `AmPu-11Got`, `AuDy-15Otm`, `BeFe-04Oht`, `BeTi-06Tok`, `BiZn-05Dja`, `CH-97SUB`, `CN-97SUB`, `CO-97SUB`, `CeO-06Zin`, `CrSi-95Lee`, `CrSi-99Lee`, `CuSn-96Shi-SGSOL`, `FeHf-08Idb`, `FeTi-11Wan`, `GaHg-09Fen`, `InPb-86Nab`, `MgSr-06Zho`, `MgV-15Hal`, `MnS-15Dil`, `NO-97SUB`, `NbSi-16Jac`, `NdH-15Luo`, `PbTe-09Gie`, `PbTl-01Fri-LB`, `SbSm-96Cac`, `ScZn-12Tan`, `SiTe-99Feu-LB`, `SnP-01Mie`.
+
 ## v2026.10 — Version 1, first public release (28 October 2026)
 
 ORCHID's first public release. It gathers openly available CALPHAD thermodynamic databases and the evidence behind them, with every value stored as an observation of an equilibrium state: the phases, temperature, pressure, compositions and reference state, together with the source, the page, the quoted sentence or table row, and an evidence class (experimental, model, DFT, assessed phase diagram, unspecified) that is never mixed.
@@ -68,7 +84,7 @@ The remaining fixes listed above, and the first results of the figure-reading pi
 
 ## Pre-release development — ESPEI datasets, bibliography, literature re-export (2026-10-23)
 
-**Audit round 2 fixes A1-A4 (2026-10-24, PI "fix all").** Ledger: `~/projects/ORCHID_AUDIT_2026-10-24/FIXES_R2.md`
+**Audit round 2 fixes A1-A4 (2026-10-24, PI "fix all").** Ledger: `[internal path redacted]`
 (finding, fix, evidence, test). Page checks 1,251 -> 1,534 in `tools/literature_visual_checks.json` (rendered pages
 viewed by AI agents; hashes only). (A1, compositions and systems) fractions printed under an at.% header and divided
 by 100 twice, corrected per page-checked table (20 tables plus 26 stray cells; ZPF values were 100x too small);

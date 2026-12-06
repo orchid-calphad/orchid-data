@@ -12,16 +12,22 @@
   "CITATIONS.md",
   "CITATIONS.json",
   "zenodo/assessed-phase-assemblages.metadata.json",
-  "assessed-phase-assemblages/**"
+  "assessed-phase-assemblages/**",
+  "CHANGES_v2026.10-corrected.csv"
  ],
  "exclude": [],
- "n_files": 2161,
- "total_bytes": 41138937,
+ "n_files": 2162,
+ "total_bytes": 54132251,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 45407,
-   "sha256": "84dfd53748507a84e282b9d73e251d1f5b949dc3c9d01b96b2e694a449a6872c"
+   "bytes": 48814,
+   "sha256": "7f925026a779f8dd9d1e81fe97cf08713207fe9fdc06a33e3616aee67bd0c634"
+  },
+  {
+   "path": "CHANGES_v2026.10-corrected.csv",
+   "bytes": 12994198,
+   "sha256": "c6d2e6f1dd2819b4bdd0ef903118a19787b445e58485091ede0199bc0b7ec46f"
   },
   {
    "path": "CITATIONS.json",
@@ -50,8 +56,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9080,
-   "sha256": "b71aa6474d52cb2d1ba8f32675f6e8deed5d2bae56b6818419d4030e7e655099"
+   "bytes": 9406,
+   "sha256": "fdaf0b62342d3d6f678eeb8079306b6a2163a841e9fc1e9ac2567f31bc413eed"
   },
   {
    "path": "assessed-phase-assemblages/CITATION.cff",
@@ -61,7 +67,7 @@
   {
    "path": "assessed-phase-assemblages/README.md",
    "bytes": 10188,
-   "sha256": "47ed9b58432136006545d2f1f252790648958820f09c6f19bfd2075e32eb4a43"
+   "sha256": "36ffe8b57c54fb55fad591d51793603b30a48b347cae2e7281807a18f597a45c"
   },
   {
    "path": "assessed-phase-assemblages/SCHEMA.md",
@@ -10791,32 +10797,32 @@
   {
    "path": "assessed-phase-assemblages/parquet.json",
    "bytes": 332,
-   "sha256": "2e5221166d8adedde1f31db052de72637db4f870712eb1c4606e21eb5427ca01"
+   "sha256": "ce23199ecb3bcfc5eed5942c3bb2e8fe35e496035ccc7acc3c165e7e08009c78"
   },
   {
    "path": "assessed-phase-assemblages/records.csv",
-   "bytes": 12639690,
-   "sha256": "aa214b354d21442458ebed481f4c06802932d47445bb25c403ea48b7187d7626"
+   "bytes": 12638123,
+   "sha256": "7c2c3769daa077b84302d8199427d2c0a6d0bcbd8d13bf3e0d27667108bcf9e7"
   },
   {
    "path": "assessed-phase-assemblages/records.jsonl.gz",
-   "bytes": 4771823,
-   "sha256": "4dfe227248911c3442f05b10694896926b8dbfe3cdabb8a5de575d70a4c006bc"
+   "bytes": 4771279,
+   "sha256": "02df1527f172185e68986fbd21cea86ad5aca9cdb5dbf7c31dc4891b3a7d1511"
   },
   {
    "path": "assessed-phase-assemblages/records.parquet",
-   "bytes": 1721635,
-   "sha256": "7ab46798ab1c3c1637660e53277c8237608b60464e29954758789becab0dac03"
+   "bytes": 1721463,
+   "sha256": "2f8d76ad209adf6f70ada11a8115df3548fb060a6264c52141e445280342cde6"
   },
   {
    "path": "assessed-phase-assemblages/sgte_not_comparable.csv",
-   "bytes": 1215857,
-   "sha256": "766e900ef254dfaa797ff61e90e3502479f711f8553a4f61b6bece7b29801094"
+   "bytes": 1213522,
+   "sha256": "2f4c2d7981dc8ebc41554a0d1380e82adfe28755bd47977cc58ddc3d9b640282"
   },
   {
    "path": "assessed-phase-assemblages/summary.json",
-   "bytes": 9523,
-   "sha256": "9dee11d3f5771c4ce860e2bb567074aa183d24374afacb079a0df99a8a3be569"
+   "bytes": 9524,
+   "sha256": "b6aded529ea762753aa13ba400ca60d7715982927bb212febdf73b08972ac767"
   },
   {
    "path": "zenodo/assessed-phase-assemblages.metadata.json",

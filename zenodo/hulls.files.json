@@ -14,16 +14,22 @@
   "zenodo/hulls.metadata.json",
   "hulls/**",
   "parquet/hull_vertices.parquet",
-  "parquet/MANIFEST.json"
+  "parquet/MANIFEST.json",
+  "CHANGES_v2026.10-corrected.csv"
  ],
  "exclude": [],
- "n_files": 18201,
- "total_bytes": 116015400,
+ "n_files": 18202,
+ "total_bytes": 128978386,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 45407,
-   "sha256": "84dfd53748507a84e282b9d73e251d1f5b949dc3c9d01b96b2e694a449a6872c"
+   "bytes": 48814,
+   "sha256": "7f925026a779f8dd9d1e81fe97cf08713207fe9fdc06a33e3616aee67bd0c634"
+  },
+  {
+   "path": "CHANGES_v2026.10-corrected.csv",
+   "bytes": 12994198,
+   "sha256": "c6d2e6f1dd2819b4bdd0ef903118a19787b445e58485091ede0199bc0b7ec46f"
   },
   {
    "path": "CITATIONS.json",
@@ -52,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9080,
-   "sha256": "b71aa6474d52cb2d1ba8f32675f6e8deed5d2bae56b6818419d4030e7e655099"
+   "bytes": 9406,
+   "sha256": "fdaf0b62342d3d6f678eeb8079306b6a2163a841e9fc1e9ac2567f31bc413eed"
   },
   {
    "path": "hulls/CITATION.cff",
@@ -342,8 +348,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AG/AG-MG--AgMg-97Lim-LB.json",
-   "bytes": 23034,
-   "sha256": "be8a98debf9f633c77020c0b341b807182d8c0ed27f8d15e663dfa2e3ef7fbd4"
+   "bytes": 23150,
+   "sha256": "3904b41a59c801bd4f8dff3cf4e3eb7633e7b5ca9ef45a798b07b19c81f09461"
   },
   {
    "path": "hulls/calphad-sgte/AG/AG-MG--AgMg-98Spe.json",
@@ -762,8 +768,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-AU.json",
-   "bytes": 26250,
-   "sha256": "6d10a0719b71d92d981e04ca16445b48d1eea7f026f038003baa80b15fc771f4"
+   "bytes": 21726,
+   "sha256": "90d8dffd07d8584218f931972e682d5baf4d480592666abf32b707d7667fa091"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-B--AlB-01Luk-LB.json",
@@ -917,13 +923,13 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-13Ste.json",
-   "bytes": 9530,
-   "sha256": "cc52834a5264ffa72fefb21ed312b752e82be58d65326fc54b902c5c18e2ad1d"
+   "bytes": 9554,
+   "sha256": "256f5c0a71e8fb42686c8682e6a24f2947842a8412c1d62da4e603cb03b3a822"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-15Liu.json",
-   "bytes": 9474,
-   "sha256": "1078ecfccd9621df945eee978d9b920d8b613847608008c8bc1ec7029a024e8d"
+   "bytes": 9471,
+   "sha256": "702508c9f4286c72bc88d2d5b850b560ee9c82763906da872865e6a06bf22165"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-16Liu-old.json",
@@ -937,13 +943,13 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-17Wan.json",
-   "bytes": 8281,
-   "sha256": "425f5688333a26f5c959e610ceff18ebe06a8254796419461de623acb4ec8afc"
+   "bytes": 8260,
+   "sha256": "dea799f164fcf04d7a7df3dde37a3ffce1d8771ddd5919ace2dfe1e204602a53"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-18Wan.json",
-   "bytes": 10821,
-   "sha256": "6aed7fdfd5887df2ac0f5629133b27acd4f4700b1f329f95e5eeea0a3fedf692"
+   "bytes": 10824,
+   "sha256": "8a179c42c8fd4c56a3534537141bb1d2fb5adb79b71ed20962247abff6ee59a0"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-18Wan2.json",
@@ -957,8 +963,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-98Dup-LB.json",
-   "bytes": 9555,
-   "sha256": "6c8427d9d33cbadccccc85f1d0d2bf7ed2d0348b3ab10ca5b9e27b0e39662f3c"
+   "bytes": 9563,
+   "sha256": "c81dedde62f4dc94f243469f352a501e5fcff5286b0c1a85fd8d58e768102a56"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CO--AlCo-98Dup-orig.json",
@@ -982,8 +988,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CR--AlCr-13Hu.json",
-   "bytes": 24135,
-   "sha256": "db2783847fa9b9c32617e8d3f0e84b361925138dea201a9c42eeefd06baf6e9b"
+   "bytes": 24755,
+   "sha256": "2b3d41fef9bc34efa71fec862101fd868f7c0758f5d1d571ce200876cfb3a242"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-CR--AlCr-15Wit.json",
@@ -1077,8 +1083,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-07Zha.json",
-   "bytes": 27429,
-   "sha256": "da31a23796d611eb3881ea2dc47df0d3d50d45c2ee9fdc4b16497e0b6ceabef5"
+   "bytes": 25583,
+   "sha256": "b5bbc77b5360228f6deaee18cd89babe67d7faac7364ac2b6b7934cff397a963"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-09Jac.json",
@@ -1092,8 +1098,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-09Sun.json",
-   "bytes": 25912,
-   "sha256": "fefe2466605455e45ba4169c7a902be6dac0009514a8882aebc7fa458dbfe025"
+   "bytes": 29199,
+   "sha256": "d52d813f9c8e2f1b4bea9ab7ace8d39f602ac38e9929862bc06fa2a48eb3aa5d"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-15Mie.json",
@@ -1102,33 +1108,33 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-17Zhe.json",
-   "bytes": 30277,
-   "sha256": "8b8f1773a276e461da79bcdc19466e0f81e3d7480d5004f9eede9fd110f65673"
+   "bytes": 139146,
+   "sha256": "a1fc4a9c8e44dfc5a31dcb9f456e29d742f5338628f45d1fd410bc5ccb076069"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-18Zie.json",
-   "bytes": 33895,
-   "sha256": "aae21a7ffe43b2220cd66b1e2e3cf957c7bcb483aab67f84d5ac0737bfaa1718"
+   "bytes": 30163,
+   "sha256": "f0718fb54664304eddad968eaef5102a08c056ea6da2ac7141bf597b066cd758"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-19Ran.json",
-   "bytes": 23465,
-   "sha256": "5929e2f1394d61569fc98e2959aa77cc4cbb418858189897d88c19358611dbe0"
+   "bytes": 26769,
+   "sha256": "e3ca24e24a75807b323f1902b11ac10af1927dbe14b52e25f33d6c38196f39f9"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-21Mur.json",
-   "bytes": 25927,
-   "sha256": "75613b3d58a1c585536d5c469df1bd60bc7af217deb057cee5cef659cdfb08ed"
+   "bytes": 31810,
+   "sha256": "c5710d6652f01b588671226dc290df7ae5960bf9d94f2dc72c9e17d675b98d0d"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE--AlFe-93Sei-LB.json",
-   "bytes": 27340,
-   "sha256": "5767da207a77e9cecc7f0b2be235d9dacf4e8865e0e60306553fa3312ecd5d68"
+   "bytes": 24300,
+   "sha256": "13d1468d18947da1cd8e5d789c9359fbeaeb7b9c94fd8dc86658c7a5cf4cbaf2"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-FE.json",
-   "bytes": 30478,
-   "sha256": "45b82127a53442c27cd6704e4ea75d2469b6638c71a308bdcaf50871c6bf7511"
+   "bytes": 26161,
+   "sha256": "fdc2c184143dc04ae222d04f0426ef20997d5cb938f94c35889e673ee8014a7b"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-GA--AlGa-78Ans.json",
@@ -1257,8 +1263,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI--AlLi-07Hal-condensed.json",
-   "bytes": 18777,
-   "sha256": "0387cec899d4a9869948661f370a3a452be09471bc2b34f89f7138fb35111e81"
+   "bytes": 15971,
+   "sha256": "5547c2822d64eaf07aed84fd4e4a5281e8662ff7f5ddbf5940f2c3ed95f4b9f9"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI--AlLi-11Guo.json",
@@ -1267,28 +1273,28 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI--AlLi-20Lon.json",
-   "bytes": 22167,
-   "sha256": "bb96793be7178fad65e63861b47b48703f9154ddfa99e745bbd065c16a758f06"
+   "bytes": 19358,
+   "sha256": "b943861669c94fd402d7cdb33f93febb6038a0e765dadee64753563511b975e4"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI--AlLi-23Cui-reg2.json",
-   "bytes": 25236,
-   "sha256": "4325141e963815d44ef49e3d928d5e7ccd64bc7c0943e0ec9daa680a451bdfd8"
+   "bytes": 18953,
+   "sha256": "0cd3a8e41637ef6a08e73c68fba3d7cee2e69fdc90166e80de94a7ac5ad206a9"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI--AlLi-23Cui-reg3.json",
-   "bytes": 22167,
-   "sha256": "78fe5d25aaa252d9856f95f88451882af0d5a97d52a3a349b2a09f9fab192c5f"
+   "bytes": 18946,
+   "sha256": "383f6f90012e039a659b444a0711c3e053bf70ffc66dc99df1051a9c4863233a"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI--AlLi-89Sau-LB.json",
-   "bytes": 22979,
-   "sha256": "8179aca106c837fb44a17fd944c7713654c48adf3033be1ab9af090d7366b028"
+   "bytes": 18924,
+   "sha256": "edac3100f165ed4d15a84ed9a66cb1f1cb0f75012bf4a53e5df8323b15b727be"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-LI.json",
-   "bytes": 24250,
-   "sha256": "357862cbb64e821cb06999fb358fe5a1fb0f3d5314e8ef270d76cbcdc8f3dd66"
+   "bytes": 22174,
+   "sha256": "89a6fbccd0749cade0743f95ee3c1aae23668d13808d3600593a4a5c21dbb76c"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-MG--AlMg-05Zho.json",
@@ -1317,13 +1323,13 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-MG--AlMg-90Sau.json",
-   "bytes": 19233,
-   "sha256": "61dfa83167bb5d0316222b10dfae01743d22fc78f6b9f6efcebd3ebe744b3b5e"
+   "bytes": 21069,
+   "sha256": "33390234b8513e43b8db2b0752bc1988b7ef3130ed245f5d31dc6b062a0ad615"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-MG--AlMg-93Zuo.json",
-   "bytes": 19967,
-   "sha256": "7e197e6a69573cfe7f7813caa99dd634abd03ef0953925af4b1553a02d0a565d"
+   "bytes": 21934,
+   "sha256": "867a45b07155f1de1478d12b6f0a3de0af7670d5ee3557c67357afbe3d988273"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-MG--AlMg-98Lia-LB.json",
@@ -1362,8 +1368,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-MN--AlMn-99Liu-LB.json",
-   "bytes": 20598,
-   "sha256": "304459d389068df42a46d24ebedb6abca1e0dc26d883a06497e8564feb50e3fe"
+   "bytes": 16190,
+   "sha256": "a19300ed102309089cced02fa9281e52a1f5f2aa282bb2af5aa8bb87cc604d8e"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-MN.json",
@@ -1492,8 +1498,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-01Dup-4sl-old.json",
-   "bytes": 30311,
-   "sha256": "3bf4edd99b698a2ae724ba927d5d70d672188f61621119c6e24448d9145d473a"
+   "bytes": 23194,
+   "sha256": "5c71ecb089d18b97871b2ef464e9bf56bb8e8674e24b1de6342c29fd2d7e5470"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-01Dup-4sl.json",
@@ -1502,13 +1508,13 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-01Dup-LB.json",
-   "bytes": 30225,
-   "sha256": "167eed418e38ba0a1c17f05188139956fad41865b7886c238cca8955508b67fb"
+   "bytes": 23134,
+   "sha256": "f58df0d4947a1d2a05cd214ce4aa09cdd8eb540999c5a2611c0cd3b542a3ab58"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-01Dup-orig.json",
-   "bytes": 33806,
-   "sha256": "876691e29f095bfdd0c199828be09dbd7f3ac79d5469e7e29e21eb66a1a1d334"
+   "bytes": 26190,
+   "sha256": "36a7ceb5e6cce62f2b8569c51bbeebd3725f44ffff736403a93b134e386c3233"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-03Sun.json",
@@ -1527,13 +1533,13 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-11Che.json",
-   "bytes": 31752,
-   "sha256": "e881aff877c6f21182661523a11354c9d786d933d1d7c7bb6f9531143f6d3e2b"
+   "bytes": 26144,
+   "sha256": "a91a227b1456c91c4b8597a7edd7d83d1307ae6348bbfdb1db40995b1a79341c"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-14Zhu.json",
-   "bytes": 29548,
-   "sha256": "e651840a6d710bc77a60d5ecd7c587a908232756d73c911fcaf2737bc4c9ba59"
+   "bytes": 25363,
+   "sha256": "8ebd80736f8ea5e3c7d60e51babd1512595ba91fd9680fe124b1579b171d4f99"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-88Ans.json",
@@ -1542,8 +1548,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-97Ans.json",
-   "bytes": 31562,
-   "sha256": "dfb857eaee24d0eb265fd239696876ca4990242215ea365b1c092ea5ddb145e6"
+   "bytes": 23380,
+   "sha256": "c2a0be16b8d867c43cf153124618ba58b577fb1e5ef0499c902311937c520d89"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-NI--AlNi-98Hua.json",
@@ -1817,8 +1823,8 @@
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-TA.json",
-   "bytes": 23385,
-   "sha256": "9e557bf889c78acfece8bf8dcac473adbaef6583fcca8bb81ce36f2196ab5fb8"
+   "bytes": 19485,
+   "sha256": "05b6a89ff9444cf199a116da61c2b4e916be4c57041699be6b23e524ed790f11"
   },
   {
    "path": "hulls/calphad-sgte/AL/AL-TE--AlTe-93Oh.json",
@@ -2577,18 +2583,18 @@
   },
   {
    "path": "hulls/calphad-sgte/B/B-C--BC-14Rog.json",
-   "bytes": 18349,
-   "sha256": "a976a19021c707cde969190bf0943c81ecada6e13943e34faa69041cc6f3d92d"
+   "bytes": 17312,
+   "sha256": "0db6c56461605e41c61c2de60c1c4189da682b4763f9fbc46c72f993b7298efe"
   },
   {
    "path": "hulls/calphad-sgte/B/B-C--BC-94Kas.json",
-   "bytes": 16207,
-   "sha256": "566136da83e8e63161de0f6d6d79a9fb5dc126935693837da64a3eacbc4c0abd"
+   "bytes": 12308,
+   "sha256": "cf6121d2ccc31f1a4f5c38c35128bb80d9189662f94e6a8d582621ed55cdbcde"
   },
   {
    "path": "hulls/calphad-sgte/B/B-C--BC-98Kas-LB.json",
-   "bytes": 18344,
-   "sha256": "06adfd94b7a506d6098bb9c153050e071d449514959578ba764c9eeb17ef3451"
+   "bytes": 17285,
+   "sha256": "4b4c4110a2aa736067e39719cbddd2efcf47e2e2a0cbf8ebdd3436ffb606c312"
   },
   {
    "path": "hulls/calphad-sgte/B/B-C.json",
@@ -3892,8 +3898,8 @@
   },
   {
    "path": "hulls/calphad-sgte/C/C-ND.json",
-   "bytes": 7920,
-   "sha256": "aa4dac104d27596f4c18e8aeaadd844ee53454033afbe459599fdc6887ed551f"
+   "bytes": 4413,
+   "sha256": "45876e8b209f89ac355f4b05c1b991468399317442a6092d72a242dfe7ff79f7"
   },
   {
    "path": "hulls/calphad-sgte/C/C-NI--NiC-06Hal.json",
@@ -4382,8 +4388,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CD/CD-MG.json",
-   "bytes": 29372,
-   "sha256": "cadb37e4d5195e1a5c84d48663adf1d4946732916f0c7d41b159b0908195a882"
+   "bytes": 29537,
+   "sha256": "ab86508884dd5992463b63d3f12756f6abcdabdf91134ead76107b23f5c56fb3"
   },
   {
    "path": "hulls/calphad-sgte/CD/CD-MN.json",
@@ -4562,13 +4568,13 @@
   },
   {
    "path": "hulls/calphad-sgte/CE/CE-H--CeH-24Han-mod2.json",
-   "bytes": 18100,
-   "sha256": "974b7f11b202bc614eda7969707c023276335a768aa213d0dd77340af98cc49b"
+   "bytes": 18730,
+   "sha256": "ee890bed6e2d341d580565098b329be62a9670b2e6b23c49203678d94e2edd4c"
   },
   {
    "path": "hulls/calphad-sgte/CE/CE-H.json",
-   "bytes": 18143,
-   "sha256": "2d8a8ab9d5c7d18adf0da6e887b66def964fe0dd8a7e0f52485db642b932c48b"
+   "bytes": 16455,
+   "sha256": "c2d4a2b7da215b90edeffadc0b66f0573c94b3ddf97ab659895459935fbb371e"
   },
   {
    "path": "hulls/calphad-sgte/CE/CE-LA.json",
@@ -4647,8 +4653,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CE/CE-O.json",
-   "bytes": 8328,
-   "sha256": "e897ffd5edb3634c60dd0b030e661dd2212bb26832eede335bbeb891366903a0"
+   "bytes": 9231,
+   "sha256": "f0ec0cb80dadb52162559e8d88338b71e19378f3bc6440117f7693393e8104ce"
   },
   {
    "path": "hulls/calphad-sgte/CE/CE-PR.json",
@@ -4847,8 +4853,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-FE--CoFe-02Ohn.json",
-   "bytes": 11174,
-   "sha256": "6a8f941490d04e3669a8054073f473fed372f5b7cf19d0eaaccef54fda92d849"
+   "bytes": 16722,
+   "sha256": "28b6d157cc41e53d5c09cb38c42a86c75c3099cbfe13e053482d405f9b178340"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-FE--CoFe-15Rod.json",
@@ -4862,13 +4868,13 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-FE.json",
-   "bytes": 9394,
-   "sha256": "4d0f85d41ad48e5a4802e180ce878ce04c32ebcbd21791cde923d9e551afdadb"
+   "bytes": 17269,
+   "sha256": "f3ed5857873b19a2f5c876ffdefa0fcd82252f7c6738d722375275f96dc1271f"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-GA--CoGa-05Su.json",
-   "bytes": 23049,
-   "sha256": "1ab6eeed3e12e4529282fdc5816b44b867abf37eead63c690fefc38055863006"
+   "bytes": 23621,
+   "sha256": "14d4a2c389c8f3b5465a53bd4f870544422f23c0b7f33d1ec068ba649648ae5a"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-GA--CoGa-99Gro.json",
@@ -4877,8 +4883,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-GA.json",
-   "bytes": 22800,
-   "sha256": "5464ad286ea0345a94378b42f76d6e650ed1a5456c72d4743c3142405ffdb52f"
+   "bytes": 19339,
+   "sha256": "16fb7f83c0fd4a9986a5112edff1a8350b75dffb8e06f668ac8d4646d0a165da"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-GD--CoGd-95Liu-LB.json",
@@ -5032,8 +5038,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-PD.json",
-   "bytes": 15628,
-   "sha256": "cca3045efda8fec3ddd5cf9e66a644da597e0725b2bbd7723398858090da970a"
+   "bytes": 16866,
+   "sha256": "337dd299af447984d8cb9c2c6bf855fb85a5298bfbcf989839a11823982d6f41"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-PR.json",
@@ -5062,8 +5068,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-RE--CoRe-18Guo.json",
-   "bytes": 13237,
-   "sha256": "124bc9ca669dc88e64be2493c8202f7f0c8013fb588c3e0d1cc06cec109f6395"
+   "bytes": 14868,
+   "sha256": "b808bbbfa84924e6be7e77275d851d59d70e7c74958602b4402b7bf042b5d479"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-RE--CoRe-24Shi.json",
@@ -5182,13 +5188,13 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-TI--CoTi-00Cac.json",
-   "bytes": 12846,
-   "sha256": "9ccd7b76d20376853c2a4a546d11ed85055bdbddec8ad05742f62a340e92762a"
+   "bytes": 10675,
+   "sha256": "9958d1bc7191daee7f439f2a4d0189fa9a3b1df817ce5adca61c1403f333bf52"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-TI--CoTi-01Dav-LB.json",
-   "bytes": 9381,
-   "sha256": "25a424a22c82b569ff1156b549d62d5431537b5c284025464a261842367bd00d"
+   "bytes": 14603,
+   "sha256": "c9e9bd43410304c2e24bb4af0b2f3d64254ba2df926a76c51cce3f3d621d609b"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-TI--CoTi-18Zho.json",
@@ -5197,8 +5203,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-TI--CoTi-20Wu.json",
-   "bytes": 7200,
-   "sha256": "4e8999c5cb6928c277c45613328fb46f73ea74ef074e1148d259640c9ca54799"
+   "bytes": 8489,
+   "sha256": "451a39c9248fc15e82140d731bc34c00532fdedfba601fdec66f54310e3811af"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-TI--CoTi-22Yan.json",
@@ -5207,8 +5213,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-TI.json",
-   "bytes": 14073,
-   "sha256": "e460562db1f8d672fe85042f0de9761d021d8f765efd59606fb403a4085ca3d7"
+   "bytes": 18997,
+   "sha256": "8c73b88fb39357fc6bbdabefe1e6e4ff5af7c37e2365b363f390b2d7d6470341"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-U.json",
@@ -5217,8 +5223,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-V--CoV-03Bra-LB.json",
-   "bytes": 12275,
-   "sha256": "42e8a618b0c8ce80e0a8e92d416c5068815f596b2a9b6a1ad66ab73ea8208e3f"
+   "bytes": 13026,
+   "sha256": "5ba847428052aac6325cb85edd809f62dc0dcc62e603e882724b8c347ff7a4ce"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-V--CoV-04Hua.json",
@@ -5337,8 +5343,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-ZR--CoZr-10Dur.json",
-   "bytes": 19067,
-   "sha256": "831e3b6d5d1e526f5107d4defa57d6252de59fc39333ecde124bdcf0e7717941"
+   "bytes": 19137,
+   "sha256": "aa494eebed514d435cca8425ee0211153eeee8f261b2bed81ec361faf10b595c"
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-ZR--CoZr-20Agr.json",
@@ -5357,8 +5363,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CO/CO-ZR.json",
-   "bytes": 19070,
-   "sha256": "5cc6771f0f0a5ae24f4159dbc93a6b55d95a86614a196736da90efb46664de26"
+   "bytes": 19135,
+   "sha256": "f5f4be35f42110c476e795a66b63316e18b99410e3ce6a4907f02a6cb6be84dc"
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-CU--CrCu-00Jac.json",
@@ -5417,8 +5423,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-FE--CrFe-87And-LB.json",
-   "bytes": 5506,
-   "sha256": "189fbb19d5c5e32baadc8eae3598d4792e538c9bc21a54f86c7ae61c07129fad"
+   "bytes": 7669,
+   "sha256": "6851650933aafb3f85a165f6690d4ef8fcb6b124901e4c27e24ee254ca83f3e3"
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-FE.json",
@@ -5557,13 +5563,13 @@
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-NI--CrNi-06Hal.json",
-   "bytes": 10369,
-   "sha256": "6fa397c5ed04ee21c616ac2e74d18c216193dd5f80fb27d46f47dcbe8259b007"
+   "bytes": 10239,
+   "sha256": "43b64bd86756cc0cee427f915449a1e8be15f9682705cbd613ab598be03e2d96"
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-NI--CrNi-16Tan.json",
-   "bytes": 10500,
-   "sha256": "8bcb5fef66002048a061e5cc7f717c3a5825c8e0ce30b7dcdcb90624fd5a4ba1"
+   "bytes": 10244,
+   "sha256": "859c8a8137b9a2dc5c6814197267db94d1925e6f78a700367e5383f3fc37ada8"
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-NI--CrNi-20Zha.json",
@@ -5582,8 +5588,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-NI--CrNi-92Lee-LB.json",
-   "bytes": 10226,
-   "sha256": "385d37d402ad45b834c2b384231e1c9e13e81de5bbd523e531742ca633f6c3a6"
+   "bytes": 10380,
+   "sha256": "a1531d5fa4ff7393c179f5b99a92f94559c4b63cdebe182624bc0271d2f49985"
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-NI.json",
@@ -5637,8 +5643,8 @@
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-PT.json",
-   "bytes": 31816,
-   "sha256": "73c826c099ec558b2f53bb571db2653b0fd96209b5eb0c7c994df3aa647fc952"
+   "bytes": 23786,
+   "sha256": "3f65fc1f415baec66da7e3b7e68fa6507134e16c6cbe218caf6b20070008c684"
   },
   {
    "path": "hulls/calphad-sgte/CR/CR-RE--CrRe-18Guo.json",
@@ -6272,13 +6278,13 @@
   },
   {
    "path": "hulls/calphad-sgte/CU/CU-PR.json",
-   "bytes": 8249,
-   "sha256": "e54a64fff49077531f9806b48a38553811fe719bd4ba2068fc14dc958a73043b"
+   "bytes": 9449,
+   "sha256": "5f726a9e5b97d0d92db5bdfa84aa5e63a95361c1e9e5ca29efac7338c0cf98a4"
   },
   {
    "path": "hulls/calphad-sgte/CU/CU-PT.json",
-   "bytes": 28838,
-   "sha256": "d4595cbb2e56b6f285b51abe230449e08e1e6b401804c47430117455546b55de"
+   "bytes": 27326,
+   "sha256": "3ff292d9d698176bec333addbaaf6621c04cc98e708090df85fefb7da9c922fb"
   },
   {
    "path": "hulls/calphad-sgte/CU/CU-PU.json",
@@ -7172,8 +7178,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NB--FeNb-23Pan.json",
-   "bytes": 10200,
-   "sha256": "f37eb1b3ce154ee14cde095fda46d48b94acf4a69f55faad88236b9d9ff03933"
+   "bytes": 12984,
+   "sha256": "4276bb3863b5bef2249d3230059e99dbfbaa85652b9a2c5100c3f99366b921b3"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NB--FeNb-90Hua-LB.json",
@@ -7207,8 +7213,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-00Ans-2SL.json",
-   "bytes": 16105,
-   "sha256": "10340d4352beccaf491ac59c0269dade5951e3a41f4bcda4cf11f0c1fe3245fd"
+   "bytes": 12152,
+   "sha256": "5c7adb04ab1a1094a764d7a5782f34990af5ea01cd67a8203e305559e05f1bee"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-00Ans-4SL.json",
@@ -7227,8 +7233,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-10Cac.json",
-   "bytes": 22919,
-   "sha256": "6a8a95d13bb8688137004adc632a375cf9969d41eff4257950576ce73162d52b"
+   "bytes": 20429,
+   "sha256": "3cb6ba6ca9406de647caabca07026fb7f46e81f6f8fe7335ef5ad07755f344df"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-11Xio.json",
@@ -7237,18 +7243,18 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-19Ohn.json",
-   "bytes": 19215,
-   "sha256": "0e94dc5b067867389039f6e05f3e50c00c572b96a62b76f8d76aef411cb8d3ad"
+   "bytes": 23677,
+   "sha256": "8f0399e6013bb4d9a5bc71a4615bc1c109c7d1c429e1b0ce315eb1640d280dc6"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-23Wit.json",
-   "bytes": 19011,
-   "sha256": "320b6531f0b01a66150750b65d08a00552c87318467e441346c72c468265ce1f"
+   "bytes": 14736,
+   "sha256": "360a4d085c6013c8b032d890e43e53159f880895b32c28f663ece3f0465888b5"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-23Zha.json",
-   "bytes": 15902,
-   "sha256": "89e727abb23c0ff00b835102fd99c7056c6b193322f35514d78ca1e231141d75"
+   "bytes": 12143,
+   "sha256": "6d63eccbf99bed154e60e2959cdcdcd91f4686f29e3a15c6c653db8a365907f0"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-85Xin.json",
@@ -7257,8 +7263,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI--FeNi-95Ans.json",
-   "bytes": 14189,
-   "sha256": "82fd932a41eb5b41df7fdf2ad6c407a860e34d9e0961139f3eccd18fbff18972"
+   "bytes": 13001,
+   "sha256": "f904d5bc0816d719e856cec15757afde4131394dd36d45e485b12087e78925fa"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-NI.json",
@@ -7347,8 +7353,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-PD.json",
-   "bytes": 21505,
-   "sha256": "543d2c2978353026f00059559aeb8b9043039a41964a64f84c5e56d2f3d1d454"
+   "bytes": 19375,
+   "sha256": "87dad5f27e00c39d576886c167daf29c6bea54b206985dc7256d485332ea1430"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-PR--FePr-95Bae-LB.json",
@@ -7362,13 +7368,13 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-PT--FePt-01Fre-orig.json",
-   "bytes": 41647,
-   "sha256": "66531826b5438ba5f194aecc0fa911f86a22f2d9de45baf3a5dcecf8bab6a113"
+   "bytes": 37999,
+   "sha256": "5a1ea48b5bc696c95add76ff4ae8964eeb3e60f8533631ce23229f23c4b3c108"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-PT.json",
-   "bytes": 41389,
-   "sha256": "fde2ec5b906eac11eae3d2084d5a56a43813c6d566448c92933f2597e9ab60d8"
+   "bytes": 37496,
+   "sha256": "5be426c516336043cd97d1d9c555474e2416672cdb153b4dee63d61dfa6c4655"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-PU--FePu-01Kur.json",
@@ -7382,8 +7388,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-RH.json",
-   "bytes": 16743,
-   "sha256": "53fa761dcfdbbb3cf0b5a64510e07a02ce6d767287450b82c7a279504b3579c7"
+   "bytes": 15524,
+   "sha256": "9fdb7335c44128d64b38327b75c6190072c2cd9653c5879546bb2894ed2bc760"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-RU.json",
@@ -7452,8 +7458,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-SI.json",
-   "bytes": 18603,
-   "sha256": "4c4e4d317168791352160cc02d12448d028cff183172cafdb2a22f844bc3f3f0"
+   "bytes": 12737,
+   "sha256": "7e4648baafeb1c0cbff2431ac171365f8ddc7b62023c66a69e48709cc4b12d5a"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-SM--FeSm-02Zin.json",
@@ -7532,8 +7538,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-09Key.json",
-   "bytes": 8164,
-   "sha256": "c2056a69bc69f53a8414ca3bdb0e050eab07f62364a7ab3fbac2796de599de36"
+   "bytes": 10883,
+   "sha256": "286eaa671cdeb59f2d024ef6898f1aa51b48dcc2bbfb4f95770a9b4597f4ecdb"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-11Wan.json",
@@ -7547,8 +7553,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-12Guo.json",
-   "bytes": 8147,
-   "sha256": "fae6dd9a33f346121ed7d13a8bd40f03144df653f556f66fdb651fb3db7d3e9e"
+   "bytes": 10841,
+   "sha256": "f7845995d176fbedd1011a2f2ae668867a9b4750fb38f4e5fc886356986561fe"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-19Wit.json",
@@ -7557,13 +7563,13 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-21San.json",
-   "bytes": 8136,
-   "sha256": "789088f403d797d934a0e8353e89d8cdde653754d565c03660442ffc320db9eb"
+   "bytes": 10839,
+   "sha256": "a9c2b8ec5f2de561c1e9d525b6d46529e6f9888f97eb4bb4660ad6eadfb0849c"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-21Zha.json",
-   "bytes": 8174,
-   "sha256": "80a8e5da64f7e2866304260b6d43e0f5866fcdee151e41a2628e9857259c3520"
+   "bytes": 8056,
+   "sha256": "151166115fe5423d381c177ef64b0bd43de0315b8f14b32d88d406b8c4ece43e"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-22Kri.json",
@@ -7587,8 +7593,8 @@
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-98Har-LB.json",
-   "bytes": 8089,
-   "sha256": "6bc4d6ff5c716ff929af846e051c440336d6a46d451189f2406beab01785f228"
+   "bytes": 10722,
+   "sha256": "4a23d57408319b5440b0cf40781f66a252e6012b8990bccee8f246ad83277cb0"
   },
   {
    "path": "hulls/calphad-sgte/FE/FE-TI--FeTi-98Jon.json",
@@ -7902,8 +7908,8 @@
   },
   {
    "path": "hulls/calphad-sgte/GA/GA-NI.json",
-   "bytes": 20108,
-   "sha256": "9263fcb0fa86f27e52ae28abe59c60d7a0dbc39312bb288f352e837f2545c8b0"
+   "bytes": 21149,
+   "sha256": "54dd636434962d1dbf05c4acb386a8b464c864117c28d59545865f32326c4dd1"
   },
   {
    "path": "hulls/calphad-sgte/GA/GA-O.json",
@@ -8042,8 +8048,8 @@
   },
   {
    "path": "hulls/calphad-sgte/GA/GA-V.json",
-   "bytes": 24369,
-   "sha256": "53e1aef4bb7988e9293b7beaf28fab6a47724c69f59b1667b8cd718f8cdf7cff"
+   "bytes": 17586,
+   "sha256": "cca6085cd0317c0fb81d71efe2af8baf84d6551c1f0d2ac6317393964f22abeb"
   },
   {
    "path": "hulls/calphad-sgte/GA/GA-Y.json",
@@ -8097,8 +8103,8 @@
   },
   {
    "path": "hulls/calphad-sgte/GD/GD-MG--GdMg-20Wu.json",
-   "bytes": 29682,
-   "sha256": "bcf38e8f5aa03aebe5065b82b6a4097c9a110f3896714c32747e431612a60e1b"
+   "bytes": 24511,
+   "sha256": "3c5127ff11e509b1eda07ec4672a1fb45104baecbfd2dd3b2131b3f921f32d15"
   },
   {
    "path": "hulls/calphad-sgte/GD/GD-MG.json",
@@ -8507,8 +8513,8 @@
   },
   {
    "path": "hulls/calphad-sgte/H/H-LA.json",
-   "bytes": 14693,
-   "sha256": "242cf72d24669db86b9864eb4798fe2886645f6a63ac81eb53b78c198e743934"
+   "bytes": 11108,
+   "sha256": "a5ef741007be1319f5f619633f4c93a3b16527ef13179456ff3205991f1cf970"
   },
   {
    "path": "hulls/calphad-sgte/H/H-LI--LiH-12Wan.json",
@@ -8602,8 +8608,8 @@
   },
   {
    "path": "hulls/calphad-sgte/H/H-SM.json",
-   "bytes": 24509,
-   "sha256": "c923aa141ddd6a1e9502bb194cc17aaecba65bc4e5af5f01dabe55a1b500beaa"
+   "bytes": 22173,
+   "sha256": "7cc9200095caea4f1edad56e924d9b979791bd29d7af9356e80bd7fb04e491e7"
   },
   {
    "path": "hulls/calphad-sgte/H/H-SR.json",
@@ -8702,8 +8708,8 @@
   },
   {
    "path": "hulls/calphad-sgte/HF/HF-N.json",
-   "bytes": 22230,
-   "sha256": "4d6b2f6abfba200078fe07a3abba8a37f6d5636d926d87e8db9ce4c851d73c62"
+   "bytes": 18252,
+   "sha256": "4936983d64e05a51f35b11292120b432d93e5b684801daefdbc9127e6178a0be"
   },
   {
    "path": "hulls/calphad-sgte/HF/HF-NB--HfNb-96Fer-LB.json",
@@ -9142,8 +9148,8 @@
   },
   {
    "path": "hulls/calphad-sgte/IR/IR-MO.json",
-   "bytes": 19445,
-   "sha256": "2198eabe32db075d6d6b96f94f4d674046afaaca6df3a48a8112af51e8ad10be"
+   "bytes": 16813,
+   "sha256": "8bdaa487be00eff6020c7c5d99adf22bd6cfbc3c8009466340696d36d0f86ac2"
   },
   {
    "path": "hulls/calphad-sgte/IR/IR-PD.json",
@@ -9537,8 +9543,8 @@
   },
   {
    "path": "hulls/calphad-sgte/LI/LI-ZN--LiZn-08Lia.json",
-   "bytes": 26729,
-   "sha256": "9117152a5cf96574ec76e3a57d7214a05febb13388c6eecbdd2e5256861320a9"
+   "bytes": 26339,
+   "sha256": "f68618f8c7ac30968be2ef38d6f8feb222d3780d29b2a0138e5b424991c595c6"
   },
   {
    "path": "hulls/calphad-sgte/LI/LI-ZN--LiZn-11Guo.json",
@@ -9547,8 +9553,8 @@
   },
   {
    "path": "hulls/calphad-sgte/LI/LI-ZN.json",
-   "bytes": 25618,
-   "sha256": "a3b89fde5adcc78c6a0df8d968ab8b0f0d264abe7edb03e6865fd24cf56a8b8e"
+   "bytes": 26966,
+   "sha256": "46956a275fa3bfd409f3d1c3a6d833f91447b48ba3860c1decc013feb1a814d2"
   },
   {
    "path": "hulls/calphad-sgte/LI/LI-ZR--LiZr-15Lon.json",
@@ -9887,8 +9893,8 @@
   },
   {
    "path": "hulls/calphad-sgte/MG/MG-Y.json",
-   "bytes": 20955,
-   "sha256": "080b6716b8b14b474f1fa70af9fc7d96b937173fd6b1d49efeda971c29960bc0"
+   "bytes": 21443,
+   "sha256": "c657fb6dcca3c6e6045abf1ab8539f3610757025d588af0f437a649b1b5ff42d"
   },
   {
    "path": "hulls/calphad-sgte/MG/MG-YB.json",
@@ -9987,18 +9993,18 @@
   },
   {
    "path": "hulls/calphad-sgte/MN/MN-NI--MnNi-07Fra-2SL.json",
-   "bytes": 27788,
-   "sha256": "d7784866a9cee81d5bb10ab9b6bfd893b21296ae708a354e5a862be15b3e1a0f"
+   "bytes": 18408,
+   "sha256": "fe6a1c922ab59a1f8311c6f906d8540fff58313ff6316ee4f1b64c01832d6443"
   },
   {
    "path": "hulls/calphad-sgte/MN/MN-NI--MnNi-07Fra-no-wildcards.json",
-   "bytes": 24518,
-   "sha256": "af478b80281867907e7f7cf1d3ec29a8447073629cb8ad63e6850a5625be7574"
+   "bytes": 23229,
+   "sha256": "c271d3051202818358f55eb986ed2e0072d19cefba812e58eda34c4374424b24"
   },
   {
    "path": "hulls/calphad-sgte/MN/MN-NI--MnNi-07Fra.json",
-   "bytes": 24539,
-   "sha256": "71b1b99c2896a42cafacc352da7affc8d26942b66ab3d0f377b055a8c6298d93"
+   "bytes": 23217,
+   "sha256": "6d334105ed07cc38e80db65fbf9a9cfc9735311dca00d8295cff33fae57e57c0"
   },
   {
    "path": "hulls/calphad-sgte/MN/MN-NI--MnNi-08Liu.json",
@@ -10007,8 +10013,8 @@
   },
   {
    "path": "hulls/calphad-sgte/MN/MN-NI--MnNi-19Wal-4sl.json",
-   "bytes": 22878,
-   "sha256": "3f16d09b3830c6055abb24cdff7e673d2252bb07b561b31aff0b58eb88f52d9b"
+   "bytes": 23623,
+   "sha256": "821ce6b0f44c0169841db7208e0fa431367a5daaf671a833de252271f88f2a70"
   },
   {
    "path": "hulls/calphad-sgte/MN/MN-NI.json",
@@ -11092,8 +11098,8 @@
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-PT.json",
-   "bytes": 39486,
-   "sha256": "beb766a3f769d3c99c4b54966d2cc73ac1f60ab7fa33ff943d9c93f27f6c59cd"
+   "bytes": 31612,
+   "sha256": "96ca201d04e8d3fe1d253d81a4dda49bfde9fb0beb526b9b2ad00cdf39416bb6"
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-RE--NiRe-12Yaq.json",
@@ -11137,13 +11143,13 @@
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SB--NiSb-08Cao.json",
-   "bytes": 21978,
-   "sha256": "202cdf2a5a07bfad758bdf8b6863a5531b4c70154d156024aef17801543063a5"
+   "bytes": 15132,
+   "sha256": "16508c3305585f9cea1815aa91c6551d77d9d3cce50acdbfed846b36a938fff9"
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SB--NiSb-08Zha.json",
-   "bytes": 27693,
-   "sha256": "527655e66188c801562a1f261c552f01e8b5b6fef6748118ff0c9ce5edf6fa45"
+   "bytes": 25226,
+   "sha256": "6c1777fdd1443b5bb6728c3a613ebfebd5dcbeddbbf7dafae6c95c3dd9cf98d6"
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SB--NiSb-13Cao.json",
@@ -11152,8 +11158,8 @@
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SB.json",
-   "bytes": 27692,
-   "sha256": "a168412f9d628d060b825ce74e4db25ab66e381351efb3c23f1ee91eeb23e8c4"
+   "bytes": 25254,
+   "sha256": "f1b70ea269fe6abcb0fa94ccbc847851b48ab4a848bf9fa27b696829b509a31e"
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SC--NiSc-13Kar.json",
@@ -11217,8 +11223,8 @@
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SI--NiSi-99Du.json",
-   "bytes": 20178,
-   "sha256": "dfeffca85c57a18d418444f6d77eea720ca31034cbdd6edf0380ddc132c7af32"
+   "bytes": 17061,
+   "sha256": "ab7c55a4f4f3eb9a2a5617d60a7421d75660029e06d0047759668cd10cfe5371"
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-SI.json",
@@ -11377,8 +11383,8 @@
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-TI--NiTi-15San.json",
-   "bytes": 11383,
-   "sha256": "f64dd61c2d7f40ffa811f4776d4545163c1e7be3b35af0f2c2e72488dfc7e66a"
+   "bytes": 11390,
+   "sha256": "3717ccb5e86966061966207d62531682994df5b3692f9bceada1c203d5117b9b"
   },
   {
    "path": "hulls/calphad-sgte/NI/NI-TI--NiTi-16Ber.json",
@@ -11752,8 +11758,8 @@
   },
   {
    "path": "hulls/calphad-sgte/O/O-ZR--ZrO-01Lia-LB.json",
-   "bytes": 14779,
-   "sha256": "244e86e7f23aeb044427f0ed103cee6a87a054f44e8bd581a32f58f9416f427b"
+   "bytes": 16784,
+   "sha256": "efa7932054e68f2ddd16f10d00292c7fdbd50b0346c4ecb5057616e2bffdbb47"
   },
   {
    "path": "hulls/calphad-sgte/O/O-ZR--ZrO-02Arr.json",
@@ -12092,8 +12098,8 @@
   },
   {
    "path": "hulls/calphad-sgte/PD/PD-TB.json",
-   "bytes": 14164,
-   "sha256": "58feb8c494e031fdfb4980aa2204a3617ad013188e52dd84d735de23438fd600"
+   "bytes": 15460,
+   "sha256": "200757fd3b7742a3ea0733ae293540289c8fe659cf2d49bf12f53b9b394b3739"
   },
   {
    "path": "hulls/calphad-sgte/PD/PD-TE.json",
@@ -12117,13 +12123,13 @@
   },
   {
    "path": "hulls/calphad-sgte/PD/PD-ZN--PdZn-06Viz.json",
-   "bytes": 31673,
-   "sha256": "b22f8553864c8a046bf3a86cd3730f4ad7a37b5ca3266274b01a3eab4eba6031"
+   "bytes": 26342,
+   "sha256": "9324b2c742ef6a076c6084d783c2e3b8a90333bd160545e5d32c7b75fe1fa582"
   },
   {
    "path": "hulls/calphad-sgte/PD/PD-ZN.json",
-   "bytes": 29995,
-   "sha256": "4f6ade9e8334f5f41938e3fca5e3308985b3b6058882f94d3ea45297fe35fd24"
+   "bytes": 26795,
+   "sha256": "f884c131a2f932528d3bc625b203d0d22f0f669fd285a09ccb805e32477c63fe"
   },
   {
    "path": "hulls/calphad-sgte/PR/PR-SB.json",
@@ -12397,13 +12403,13 @@
   },
   {
    "path": "hulls/calphad-sgte/RU/RU-TI--RuTi-09Gao.json",
-   "bytes": 12597,
-   "sha256": "8e15afe15e2a8e3e371c30bd948879be418e009a0b3c86d586afb843b85a84f8"
+   "bytes": 12418,
+   "sha256": "d300c32198a6beec78155b3d63db90d3b62e717d55755418b5b3dd44d99d6bac"
   },
   {
    "path": "hulls/calphad-sgte/RU/RU-TI.json",
-   "bytes": 12591,
-   "sha256": "40635f20277d44df157e4744b8b3c3fe1cd1d92d271d758e45b3867837a8f359"
+   "bytes": 12457,
+   "sha256": "0be757173475eb510f71e69a1f95d13718bc20e4115609dfc2bbf0815f818cb6"
   },
   {
    "path": "hulls/calphad-sgte/RU/RU-U.json",
@@ -12452,8 +12458,8 @@
   },
   {
    "path": "hulls/calphad-sgte/S/S-TI.json",
-   "bytes": 18417,
-   "sha256": "537b3d9d924056d91243d7984ea440b353112260c4052c7d07b982bf886a2157"
+   "bytes": 18428,
+   "sha256": "b7fea3d2d201ce182a894977d8feb7c1e6402288cc15be6283cdae2f134d1ea2"
   },
   {
    "path": "hulls/calphad-sgte/SB/SB-SE--SbSe-21Gie.json",
@@ -12707,8 +12713,8 @@
   },
   {
    "path": "hulls/calphad-sgte/SE/SE-ZN.json",
-   "bytes": 6686,
-   "sha256": "bffa1df0870e5e708c7c0e70ac0fe6a38fbc81a42a99a5a1d13d0519cdf0fb44"
+   "bytes": 4429,
+   "sha256": "134ffc873bd5cab1ac9618149cd9f76bb8ccaf4bf5a8f1415872eeaadfd60039"
   },
   {
    "path": "hulls/calphad-sgte/SI/SI-SN--SiSn-07Men.json",
@@ -13207,8 +13213,8 @@
   },
   {
    "path": "hulls/calphad-sgte/TE/TE-ZN.json",
-   "bytes": 6690,
-   "sha256": "ec01c2aef7323a8491d059290c48a48b8e80fb3aa47e4003061379138dd9f4df"
+   "bytes": 4435,
+   "sha256": "6d9018ac4bc8f94b83e2b4a87003f55a5189f35bee1d76ce06e7b80d3a21f2d3"
   },
   {
    "path": "hulls/calphad-sgte/TE/TE-ZR.json",
@@ -13537,8 +13543,8 @@
   },
   {
    "path": "hulls/calphad-sgte/catalog.json",
-   "bytes": 2824767,
-   "sha256": "832ef7644cee6e565bc6fd97a0a99cfe84fcb8eecaec6461b9fa427f92c07f59"
+   "bytes": 2825801,
+   "sha256": "8fbb1613a1cdfa1683b766319d2774ea95423e6cc1997c151bcb56df6135bb77"
   },
   {
    "path": "hulls/calphad-sgte/samples/samples.tar.gz",
@@ -13547,8 +13553,8 @@
   },
   {
    "path": "hulls/calphad-sgte/verification.json",
-   "bytes": 1213411,
-   "sha256": "07fecd16bf6dae47ee67a369ba75902bd91d727f7d0bb99efb76a5bf38895cc5"
+   "bytes": 1210614,
+   "sha256": "a5bc8d416d9b657523aa5a076cf7a0895df7a25621efa619734e1a32767e6731"
   },
   {
    "path": "hulls/dft-mp/AC/AC-AG.json",
@@ -91012,8 +91018,8 @@
   },
   {
    "path": "parquet/MANIFEST.json",
-   "bytes": 26103,
-   "sha256": "d62b35215d399feec1dcab3ad1b12691672a6ce15c03db796ee17b3cce19c1ea"
+   "bytes": 26761,
+   "sha256": "c8bed83dd6a8116e96d68b37cba140f0f11c4044731ff8f6a4cfde7e72ceccfd"
   },
   {
    "path": "parquet/hull_vertices.parquet",

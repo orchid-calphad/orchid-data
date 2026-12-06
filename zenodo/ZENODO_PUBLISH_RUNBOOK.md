@@ -7,16 +7,16 @@ through `z() { python3 -B tools/zenodo_release.py "$@"; }` and use `z plan`, `z 
 subcommands below (a shell variable holding the command and its arguments does not split into words in default zsh):
 
 ```sh
-cd ~/projects/orchid-project.org
+cd [internal path redacted]
 z() { python3 -B tools/zenodo_release.py "$@"; }   # uses ../orchid-data and ../orchid-examples
 ```
 
 Use the tested Python environment for the release tool and its Parquet builders, configuring `--parquet-python` where
-required (on the Studio: `~/orchid-py313/bin/python`, which has pandas, pyarrow and ESPEI); record that environment with
+required (in the recorded environment: `[internal path redacted]`, which has pandas, pyarrow and ESPEI); record that environment with
 the release.
 
 Revised 2026-10-27 after Codex's X4 review of the ten records and of this runbook
-(`~/projects/orchid-review-analysis-20261026/codex-round3-20261027/X4_report.md`).
+(`[internal path redacted]`).
 
 Zenodo's web interface changes from time to time: the button and menu names below follow its help pages of October 2026
 ("Get a DOI now!", "Submit for review", "Add custom" for funding); if a label differs, the step is the same.
@@ -72,7 +72,7 @@ Restricted material, secrets, licences (run on the final tree after `writeback`;
 
 ## Step 0. Before anything is reserved
 
-1. The lock owner (`~/projects/ORCHID_COORDINATION.md`) first preserves the current work and prepares an isolated release
+1. The lock owner (`[internal path redacted]`) first preserves the current work and prepares an isolated release
    candidate; reconcile the intended changes there, without resetting, cleaning, stashing or overwriting another agent's
    work. Do not rebase, reset or check out over the shared `orchid-data` and `orchid-project.org` trees. The formal
    dataset titles live in `tools/orchid_cite.py`; the data files embed them (`cite_as`), so the staged rebuild of Step 3
@@ -130,11 +130,11 @@ and after substitution it searches every file of the candidate trees (text, bina
 code excepted) for `unassigned DOI marker` and fails if one remains.
 
 **Do not run writeback against the shared live trees.** Its literature synchronization no longer deletes: a file present
-only in `orchid-data/literature/` is moved to `~/projects/orchid-superseded/<date>-zenodo-writeback/<path>` and listed in
+only in `orchid-data/literature/` is moved to `[internal path redacted]/<date>-zenodo-writeback/<path>` and listed in
 that folder's `README.md`. Its built-in rebuild, however, runs export → parity → sync once, without the calibrated
 multi-pass sequence used for this release. Use a staged copy approved by the lock owner instead:
 
-1. Prepare the staged candidate as in `~/data/private/orchid-ic3-fix-20261027/run_fix.sh` (rsync of the rebuilt folders
+1. Prepare the staged candidate as in `[internal path redacted]` (rsync of the rebuilt folders
    into `<work>/staged-data/`, symlinks for the rest; the live tree is read only), and keep an untouched copy of it.
 2. Substitute the DOIs in the staged candidate with `--no-rebuild` (all ten `--doi`; `--data <staged-data>`, and
    `--site`/`--examples` pointing at staged copies of those repositories):
@@ -161,7 +161,7 @@ multi-pass sequence used for this release. Use a staged copy approved by the loc
    and the restricted-file checks; search the whole candidate once more for `unassigned DOI marker`; then `z manifest`,
    `z manifest --check`, `z metadata --check`.
 6. Only then does the lock owner install the candidate into the live trees (moving superseded files to
-   `~/projects/orchid-superseded/`, never deleting) and log it on the coordination board.
+   `[internal path redacted]/`, never deleting) and log it on the coordination board.
 
 Then:
 
@@ -174,7 +174,7 @@ Then:
    same bytes), `dist/SHA256SUMS` and `dist/MD5SUMS` (Zenodo shows the MD5 of an uploaded file).
 5. `z metadata --export dist/forms` writes one sheet per record (`dist/forms/<name>.form.html`) with every form field
    and the description as rich text to copy.
-6. Paper (Claude): `python3 scripts/make_numbers.py --data ~/projects/orchid-data`, then rebuild (Step 7 lists the
+6. Paper (Claude): `python3 scripts/make_numbers.py --data [internal path redacted]`, then rebuild (Step 7 lists the
    sentences). The `make_numbers.py` patch for the tenth record is `scripts/make_numbers_zenodo.patch` in the paper
    working copy.
 

@@ -17,16 +17,22 @@
   "literature/kim2017_crosscheck.md",
   "literature/QUALITY_FIXES.md",
   "parquet/dft_parity.parquet",
-  "parquet/MANIFEST.json"
+  "parquet/MANIFEST.json",
+  "CHANGES_v2026.10-corrected.csv"
  ],
  "exclude": [],
- "n_files": 14,
- "total_bytes": 6749710,
+ "n_files": 15,
+ "total_bytes": 19788922,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 45407,
-   "sha256": "84dfd53748507a84e282b9d73e251d1f5b949dc3c9d01b96b2e694a449a6872c"
+   "bytes": 48814,
+   "sha256": "7f925026a779f8dd9d1e81fe97cf08713207fe9fdc06a33e3616aee67bd0c634"
+  },
+  {
+   "path": "CHANGES_v2026.10-corrected.csv",
+   "bytes": 12994198,
+   "sha256": "c6d2e6f1dd2819b4bdd0ef903118a19787b445e58485091ede0199bc0b7ec46f"
   },
   {
    "path": "CITATIONS.json",
@@ -55,8 +61,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9080,
-   "sha256": "b71aa6474d52cb2d1ba8f32675f6e8deed5d2bae56b6818419d4030e7e655099"
+   "bytes": 9406,
+   "sha256": "fdaf0b62342d3d6f678eeb8079306b6a2163a841e9fc1e9ac2567f31bc413eed"
   },
   {
    "path": "literature/QUALITY_FIXES.md",
@@ -65,33 +71,33 @@
   },
   {
    "path": "literature/dft_parity.json",
-   "bytes": 6060836,
-   "sha256": "350a39cba2c7ee6735d219e72edd3665936072a87ebc1c835b97b0ef19a5087f"
+   "bytes": 6094560,
+   "sha256": "384d9e27c8c0df9a5637cfe00c34357962d6f552d976b00b49fb4e82dacb2a29"
   },
   {
    "path": "literature/kim2017_crosscheck.json",
-   "bytes": 7314,
-   "sha256": "7669e6de9febbcfc3fa836a820489a9c4a0077a76409151402a56c6390fca1d7"
+   "bytes": 7110,
+   "sha256": "ca6e94306874b5d6e412b63ec6f9bca63358f07baa7822fff9710ab0276999a7"
   },
   {
    "path": "literature/kim2017_crosscheck.md",
-   "bytes": 2589,
-   "sha256": "d592cece8f5e383ff5ea92ca95a86e0f764d6690aad234ffb24c2c462a444128"
+   "bytes": 2547,
+   "sha256": "af2e769710ff5704f3d1b0afc7a05a8bbba137abe1d9ccee19a241a3bf4af864"
   },
   {
    "path": "parquet/MANIFEST.json",
-   "bytes": 26103,
-   "sha256": "d62b35215d399feec1dcab3ad1b12691672a6ce15c03db796ee17b3cce19c1ea"
+   "bytes": 26761,
+   "sha256": "c8bed83dd6a8116e96d68b37cba140f0f11c4044731ff8f6a4cfde7e72ceccfd"
   },
   {
    "path": "parquet/dft_parity.parquet",
-   "bytes": 292364,
-   "sha256": "d8a86d3f8b8aafdbbf5dfeb3bdd3ab65cf89900d26e7b8a38b9b75fb41602978"
+   "bytes": 299509,
+   "sha256": "1db9223ee9183f1b4fe4a69b16ea14a954c7ba141ac1ccc8572625bd056cf5d5"
   },
   {
    "path": "zenodo/dft-benchmark.metadata.json",
    "bytes": 14673,
-   "sha256": "2a3f5d60968d82cbbeecbb34b4e0e27e700c2015484b41987d3b2e51b0220079"
+   "sha256": "863d609e8eebfd1242dfecc2a73f146fdab81d1a48c5bde8fb9fec735841b788"
   }
  ]
 }

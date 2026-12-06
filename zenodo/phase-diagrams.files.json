@@ -15,16 +15,22 @@
   "phase-diagrams/**",
   "parquet/phase_diagram_index.parquet",
   "parquet/phase_diagram_invariants.parquet",
-  "parquet/MANIFEST.json"
+  "parquet/MANIFEST.json",
+  "CHANGES_v2026.10-corrected.csv"
  ],
  "exclude": [],
- "n_files": 2791,
- "total_bytes": 123667694,
+ "n_files": 2792,
+ "total_bytes": 137258622,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 45407,
-   "sha256": "84dfd53748507a84e282b9d73e251d1f5b949dc3c9d01b96b2e694a449a6872c"
+   "bytes": 48814,
+   "sha256": "7f925026a779f8dd9d1e81fe97cf08713207fe9fdc06a33e3616aee67bd0c634"
+  },
+  {
+   "path": "CHANGES_v2026.10-corrected.csv",
+   "bytes": 12994198,
+   "sha256": "c6d2e6f1dd2819b4bdd0ef903118a19787b445e58485091ede0199bc0b7ec46f"
   },
   {
    "path": "CITATIONS.json",
@@ -53,23 +59,23 @@
   },
   {
    "path": "README.md",
-   "bytes": 9080,
-   "sha256": "b71aa6474d52cb2d1ba8f32675f6e8deed5d2bae56b6818419d4030e7e655099"
+   "bytes": 9406,
+   "sha256": "fdaf0b62342d3d6f678eeb8079306b6a2163a841e9fc1e9ac2567f31bc413eed"
   },
   {
    "path": "parquet/MANIFEST.json",
-   "bytes": 26103,
-   "sha256": "d62b35215d399feec1dcab3ad1b12691672a6ce15c03db796ee17b3cce19c1ea"
+   "bytes": 26761,
+   "sha256": "c8bed83dd6a8116e96d68b37cba140f0f11c4044731ff8f6a4cfde7e72ceccfd"
   },
   {
    "path": "parquet/phase_diagram_index.parquet",
-   "bytes": 265015,
-   "sha256": "a28210e3cc7201f7badb66a2c9a913c900001e444088ba50a679bb3e7c04183b"
+   "bytes": 265208,
+   "sha256": "63267687be4c7549d5ccd373b6a373064e6e0ee969bc82a59b152dc99d59ad52"
   },
   {
    "path": "parquet/phase_diagram_invariants.parquet",
-   "bytes": 691496,
-   "sha256": "fcb200ecb0225cffa5bf30d66130ce6d28230269520f3cee29b0b56aaaa0841b"
+   "bytes": 693060,
+   "sha256": "971687d74b279095363ba651899beaeb0cba9b5a86b7cb52df3f0218a90e9683"
   },
   {
    "path": "phase-diagrams/CITATION.cff",
@@ -93,8 +99,8 @@
   },
   {
    "path": "phase-diagrams/index.json",
-   "bytes": 851256,
-   "sha256": "0b00858a7e3f6b9e6aeba61538036a00a3d8bc462bc728d85494b21c56c0d728"
+   "bytes": 850490,
+   "sha256": "02b70eb0eb41115777821081fdda0283d449ae9bf991194533fdb93735fe3333"
   },
   {
    "path": "phase-diagrams/sgte/AgAl-04Wit.json",
@@ -193,8 +199,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AgCd-19Fis.json",
-   "bytes": 14143,
-   "sha256": "cf44c9535fef3512ea60d78149cbbdb26cc336ea1437b88d02d593e8290bef36"
+   "bytes": 1910,
+   "sha256": "abd40ad283c4ab640812e70df830960be9a5a49f8c4ade78c0b924b9fe00e151"
   },
   {
    "path": "phase-diagrams/sgte/AgCe-02Yin-LB.json",
@@ -553,8 +559,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AgS-18Shi.json",
-   "bytes": 34453,
-   "sha256": "52c42485aa321a537cbd43842d3d590fa1f8b5b1f635e48dec6cfec04d6166db"
+   "bytes": 36092,
+   "sha256": "4f427b83645af71c7b964c505b625debecf7cb8de0118825ed9955235c758d94"
   },
   {
    "path": "phase-diagrams/sgte/AgSb-07Zor.json",
@@ -958,13 +964,13 @@
   },
   {
    "path": "phase-diagrams/sgte/AlCo-13Ste.json",
-   "bytes": 85874,
-   "sha256": "5ee21b044c701b9dbfd1722b2c084d821256f4e6fe6c6dc7807c8573bcf2c394"
+   "bytes": 98683,
+   "sha256": "4f5c2bc108eb5d6dcd2ed931c3ec9defbf6d80e4ade23ec44750e115a0ff0abe"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-15Liu.json",
-   "bytes": 82514,
-   "sha256": "0414ea59f03d716153ec47d4fe8f48155c58e433a3d4bf8530096d65939e63e8"
+   "bytes": 88935,
+   "sha256": "e1c471a901cd67fcd5538ac8fd942af34c7386f4163c702e3b8ebf89e44d8338"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-16Liu-old.json",
@@ -978,13 +984,13 @@
   },
   {
    "path": "phase-diagrams/sgte/AlCo-17Wan.json",
-   "bytes": 62787,
-   "sha256": "c911ed59a000da8ce8d42e2b0399be32670520e0ac39b947d22407bc41ba76da"
+   "bytes": 77742,
+   "sha256": "7c4f811634784fd0514a088c68da8600f46a4ba36601aa7aa2f5ff40bb55824a"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-18Wan.json",
-   "bytes": 99006,
-   "sha256": "d9f5eb71164a24196d69efce60e0197ff6755695f0e832f254b97c83dd846ed9"
+   "bytes": 102526,
+   "sha256": "effbb3f6ecd23470ddfc849164efc31a4e0535f72e91598f7419db1a7904a9f9"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-18Wan2.json",
@@ -993,13 +999,13 @@
   },
   {
    "path": "phase-diagrams/sgte/AlCo-19Ost.json",
-   "bytes": 84370,
-   "sha256": "3fee37f58c83c001cc1e3c9f7e16e4471825a32a358a166362c524b94c3304a0"
+   "bytes": 93347,
+   "sha256": "c42a1710b2fa16a95a806295272ffb464e2cf51fa707b150f5a4ab74165da425"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-20Noo.json",
-   "bytes": 64863,
-   "sha256": "9bedcee82d07ab8990bd712abc82a61212bf105bcc9de7ba53acbab07cff177d"
+   "bytes": 87344,
+   "sha256": "8b5eb58c369158585b0bce1603a34e245c2969619115fd47078b4889b120651d"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-22Wan.json",
@@ -1013,8 +1019,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AlCo-98Dup-LB.json",
-   "bytes": 88982,
-   "sha256": "eb23678d5493c7aafff15e2bfecfd6e8cbe557425de3f9c501a440af86cf6359"
+   "bytes": 101529,
+   "sha256": "ed6c778e2b9e3d2a8454121d80cc63408c79f25b0ce8ec1e75d2881f51ec3517"
   },
   {
    "path": "phase-diagrams/sgte/AlCo-98Dup-orig.json",
@@ -1148,8 +1154,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AlFe-09Sun.json",
-   "bytes": 53303,
-   "sha256": "eb6c183e17bc8d166fdcb3e877ca425351868a3799af7936e35252f1b7257df7"
+   "bytes": 78512,
+   "sha256": "127d2206ea7b2b180227076b3bed91385682375e97336c50da0ff47b3cc32cd5"
   },
   {
    "path": "phase-diagrams/sgte/AlFe-15Mie.json",
@@ -1158,28 +1164,28 @@
   },
   {
    "path": "phase-diagrams/sgte/AlFe-17Zhe.json",
-   "bytes": 71053,
-   "sha256": "cf34e593ab5c1e2ab7fc5d28e77c55bf0b4ef02eaac45164b07151e35fcb3520"
+   "bytes": 109562,
+   "sha256": "4440cc0bf6fb24e39d4d6560c8085f2c53530836c9fb4c83dd19054717b3b328"
   },
   {
    "path": "phase-diagrams/sgte/AlFe-18Zie.json",
-   "bytes": 64559,
-   "sha256": "62d2f55454005f45e71ffb6feb7496df9b86fc2b3ace37fdbd49b6566519c929"
+   "bytes": 89621,
+   "sha256": "f1322649bc032ccd02222ff2f3737de840a15d13e36bed5105f1e3cf800b5a1b"
   },
   {
    "path": "phase-diagrams/sgte/AlFe-19Ran.json",
-   "bytes": 48331,
-   "sha256": "8878cceb54c38ba776f5c11ddb9cb4be1a806bed9cd423b7ac9c7127388333f2"
+   "bytes": 75256,
+   "sha256": "b04324927f1e2fcf11bf9e72bf4fc412d15f4fb3982fe5ddf165b34b2a8464c8"
   },
   {
    "path": "phase-diagrams/sgte/AlFe-21Mur.json",
-   "bytes": 57323,
-   "sha256": "14a6c6bac16b99152d9147d4eafdcbf1fbeb8666573eed5f93e79197958b1abb"
+   "bytes": 86763,
+   "sha256": "7b6b19eef6b82911ad9658d42ebc6044b06a7f2bd20037af6bbb2db2f595f012"
   },
   {
    "path": "phase-diagrams/sgte/AlFe-23Ila.json",
-   "bytes": 56265,
-   "sha256": "b6ef1640e2257cf2acf3c674754a14518ef19578d264d1674b2d76821b76a7a2"
+   "bytes": 75171,
+   "sha256": "c50d6d611a8948a7bc4b3608e4461cea4ccf26682933d8161f391206c7597b2d"
   },
   {
    "path": "phase-diagrams/sgte/AlFe-93Sei-LB.json",
@@ -1293,13 +1299,13 @@
   },
   {
    "path": "phase-diagrams/sgte/AlLa-00Yin.json",
-   "bytes": 47752,
-   "sha256": "4a5318129bb60ecce0f61a574afc6196166a5e443ad772f5cd155b9dd84a496b"
+   "bytes": 1827,
+   "sha256": "cb2dcaf2b84b713ddd05790c73edaeb1fb66536cadd42ffd04afb60613f9799e"
   },
   {
    "path": "phase-diagrams/sgte/AlLa-01Cac.json",
-   "bytes": 56980,
-   "sha256": "fe4612523ffc95603b25ea47cbb401d2c4e1f865cc3da10360d9770ade74a129"
+   "bytes": 1825,
+   "sha256": "d327f6fdbfff99bbd605afe1a852450bc76024a5f9f28d36f9e4bfb0e96c877b"
   },
   {
    "path": "phase-diagrams/sgte/AlLa-06Zho.json",
@@ -1308,8 +1314,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AlLa-18Lia.json",
-   "bytes": 51214,
-   "sha256": "3258931eee548dc9b8affe0970207ea91e08eda911488b8db29ef3596f299526"
+   "bytes": 53785,
+   "sha256": "38b6774255aa43510d57cd4006cb35257775067c1728bf79c467090b34215905"
   },
   {
    "path": "phase-diagrams/sgte/AlLi-07Hal-condensed.json",
@@ -1718,8 +1724,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AlPt-00Wu.json",
-   "bytes": 93213,
-   "sha256": "56db6dfb95340111b79a4f9e182c140f4d84bd23ebcc23020d85d2f4beca43b7"
+   "bytes": 1979,
+   "sha256": "2de58e04a2fd31bca24dc12b72a6af2af16a823437b0a6dfce669ee81d7f27b7"
   },
   {
    "path": "phase-diagrams/sgte/AlPt-16Liu.json",
@@ -1773,8 +1779,8 @@
   },
   {
    "path": "phase-diagrams/sgte/AlS-19Shi.json",
-   "bytes": 25988,
-   "sha256": "51adc13546914cfe124d22c495f6c39ae829681724637ddc79e9004266921815"
+   "bytes": 28026,
+   "sha256": "63d61ccb8e9695fdd3384f4bfbb2b300358e88a9d2942545961f24b6d716997a"
   },
   {
    "path": "phase-diagrams/sgte/AlSb-05Bal.json",
@@ -3068,8 +3074,8 @@
   },
   {
    "path": "phase-diagrams/sgte/BiS-14Hua.json",
-   "bytes": 19004,
-   "sha256": "f5239e3bca78e64d399d23d719818f57003ecc9c4736d4ea4df93e26ed7c4677"
+   "bytes": 16165,
+   "sha256": "8440e58f6460cf517790631038dac86930eeaf96205394d38d393295a720ee24"
   },
   {
    "path": "phase-diagrams/sgte/BiSb-92Feu-LB.json",
@@ -3458,8 +3464,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CaS-16Dil.json",
-   "bytes": 1533,
-   "sha256": "c8b93ae0202b2338913023aacbe92d95d0aeedaddcc6e5dce68e876eea8a1638"
+   "bytes": 3232,
+   "sha256": "f7828845f88dd6327ae94befc21f1817ab742419793e82bec9774008f1938c4a"
   },
   {
    "path": "phase-diagrams/sgte/CaSb-15Qin.json",
@@ -3873,13 +3879,13 @@
   },
   {
    "path": "phase-diagrams/sgte/CeO-06Zin.json",
-   "bytes": 59052,
-   "sha256": "69144d21ae922d3783751eb5e4adb3b60096fd8962d8b913c507d845a38e3072"
+   "bytes": 4089,
+   "sha256": "e73d130318d1d3c86e655472466deb7955a66d55f7b2f82a750c43248b806c87"
   },
   {
    "path": "phase-diagrams/sgte/CeO-08Dju.json",
-   "bytes": 50900,
-   "sha256": "6821ce7c03e2fa2ab52a235f4ce9e9b6c67902404a2844778012824ef46054a7"
+   "bytes": 41227,
+   "sha256": "6d59bb9409803d8036673a68baa207ac92b1c496f5ba3aee3a6cdded1cede7c5"
   },
   {
    "path": "phase-diagrams/sgte/CePr-19Yan.json",
@@ -4083,8 +4089,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CoFe-02Ohn.json",
-   "bytes": 37187,
-   "sha256": "f249f694c412b674bdb60e4628139faff1a0b61846319eff63256f9f650b0ee3"
+   "bytes": 60017,
+   "sha256": "3b9489162cc1a719c8034f5242ec25647b919f9e92f0d3757dc1ee372686e2c8"
   },
   {
    "path": "phase-diagrams/sgte/CoFe-15Rod.json",
@@ -4093,8 +4099,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CoFe-17Wan.json",
-   "bytes": 36212,
-   "sha256": "1be4a0f599e931c6169c3ef9a37ddb7f8c4358566fc886e0729512caa6a24b06"
+   "bytes": 50511,
+   "sha256": "123445e48348162994978117ba1ab0d0569fb5819b15a07072e9b0aad2310fbe"
   },
   {
    "path": "phase-diagrams/sgte/CoFe-87Fer-LB.json",
@@ -4428,23 +4434,23 @@
   },
   {
    "path": "phase-diagrams/sgte/CoTi-00Cac.json",
-   "bytes": 55759,
-   "sha256": "413fad35014f696bc752c8578f708339493c46531148dce5aceb18db1c4acafd"
+   "bytes": 85317,
+   "sha256": "13cea552cbc0b9862dc187fd190806028cc36f3eba51961111799d87477a6a1f"
   },
   {
    "path": "phase-diagrams/sgte/CoTi-01Dav-LB.json",
-   "bytes": 69172,
-   "sha256": "8efec56f1b485894ae83327f1332298db57c3db7610da8220ae74d05e329d43b"
+   "bytes": 106352,
+   "sha256": "4e0b988aabb50ac34766e60de4bae5b3edff604a22d9f8fb45aa68dba9968843"
   },
   {
    "path": "phase-diagrams/sgte/CoTi-18Zho.json",
-   "bytes": 62186,
-   "sha256": "760a236ae496fc0694c772f909009c2e3edeb940c77e488b75e8bc7acd76a510"
+   "bytes": 108993,
+   "sha256": "e7b03f81b475562d2fac653e3c8928ca86506636a26b244bcbe0b46099ae85a7"
   },
   {
    "path": "phase-diagrams/sgte/CoTi-20Wu.json",
-   "bytes": 59125,
-   "sha256": "c658b789bcee32ae661c132ca0582564acfc32eba5a8c0344c18f296595a31ee"
+   "bytes": 81548,
+   "sha256": "fd7561694cc4e89a1c1d26d02a4427dde5932654e53f4f820ed3a934b2fa6ff7"
   },
   {
    "path": "phase-diagrams/sgte/CoTi-22Yan.json",
@@ -4453,8 +4459,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CoTi-24Tur.json",
-   "bytes": 75056,
-   "sha256": "44a200349014540452477944be8482a5d61cdeb5157be0bde1ec723bb146ed9e"
+   "bytes": 90159,
+   "sha256": "a4db668fe2d2b93bff1cf70409693955de7de94303790b7be8e6fc99dcee587d"
   },
   {
    "path": "phase-diagrams/sgte/CoU-08Wan.json",
@@ -4583,8 +4589,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CoZr-10Dur.json",
-   "bytes": 100582,
-   "sha256": "b218001b5121df8ef1ca5ca535434f5fbd0ea9003d50b2686e8395b20aea222d"
+   "bytes": 113117,
+   "sha256": "7158e98416c96dfa742c7d65b9415af90190db31609dbf73083bc0dad7da42ea"
   },
   {
    "path": "phase-diagrams/sgte/CoZr-20Agr.json",
@@ -4603,8 +4609,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CoZr-23Sun.json",
-   "bytes": 102673,
-   "sha256": "e68037a03d650722070aea030ecfc3050e889f712e0dd7d130e0bb672f875dac"
+   "bytes": 128080,
+   "sha256": "df49caaed6fe52591e619887ddf4ef56555d21506ad1c953ca544b0f67772a0c"
   },
   {
    "path": "phase-diagrams/sgte/CrB-02Cam.json",
@@ -4883,13 +4889,13 @@
   },
   {
    "path": "phase-diagrams/sgte/CrO-10Kje.json",
-   "bytes": 30550,
-   "sha256": "9ee497687c8780dd6154dbe6cb823feb7cb736f3824346a0a86dd6762eb93e6c"
+   "bytes": 38637,
+   "sha256": "c85bb8a832d42264ec9e5cc888b22501b5b938452ed4018e4c84c8c6057ad8c0"
   },
   {
    "path": "phase-diagrams/sgte/CrO-90Tay.json",
-   "bytes": 27357,
-   "sha256": "52518c665ac038dc5202b2083e06b1d781e57d633fda98c16328c1eb3aff7410"
+   "bytes": 34658,
+   "sha256": "15f5e901f080a7936ec07feb4632a0d7cd0a4950c37eb06a224c28f04b6ae04a"
   },
   {
    "path": "phase-diagrams/sgte/CrP-14Mie.json",
@@ -4963,13 +4969,13 @@
   },
   {
    "path": "phase-diagrams/sgte/CrS-00Oik.json",
-   "bytes": 32514,
-   "sha256": "45d25bbe46d5e6b5aa5192750698669025b0eaf7e6db86eb2bc977052484fb49"
+   "bytes": 34855,
+   "sha256": "ad5749ebb6e97900da312e51cd7b0f516680a8a3176b27e39333cbfd0e691a0e"
   },
   {
    "path": "phase-diagrams/sgte/CrS-17Jan.json",
-   "bytes": 53364,
-   "sha256": "58f40cef8a5683a4b415a52119a449e49b3891f6ad8d9684fbcd624217603be3"
+   "bytes": 50673,
+   "sha256": "df8b891b0c6e400bedb74388c18cdfdca2f0ec048392adb8c6eaab1e8c649d35"
   },
   {
    "path": "phase-diagrams/sgte/CrSc-12Bu.json",
@@ -5618,8 +5624,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CuPr-96Zhu.json",
-   "bytes": 56499,
-   "sha256": "c2e6e6e6bd32a44cb62543ec0ef28716ea3fa6322f1fb1dd42aea179ca772294"
+   "bytes": 63040,
+   "sha256": "674a5720ea31165696c43ac5b2b34c7fa1b44b1abec180e7a1576113d4fd2fd3"
   },
   {
    "path": "phase-diagrams/sgte/CuPt-06Abe.json",
@@ -5638,8 +5644,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CuS-07Lee.json",
-   "bytes": 29911,
-   "sha256": "96798d5c84fcd5a04022851507129dec1f6429722b731613493b9dfa55ccd13c"
+   "bytes": 32089,
+   "sha256": "a33a9d2133c685caabee2249b292e2e950c13f8efe46f5fcd8a3144ba70e70fc"
   },
   {
    "path": "phase-diagrams/sgte/CuS-92Sun-LB.json",
@@ -5648,8 +5654,8 @@
   },
   {
    "path": "phase-diagrams/sgte/CuS-92Sun-newS.json",
-   "bytes": 20514,
-   "sha256": "01bb4186cbe30b9e182e8518f839982bae3abe99714454f9783ca483e9fe1ef9"
+   "bytes": 22697,
+   "sha256": "205d8a664e93ec1b739d0efc4b934f3a359e7159dd69eeef4beb2fc79b414909"
   },
   {
    "path": "phase-diagrams/sgte/CuSb-00Liu-LB.json",
@@ -6688,8 +6694,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeNi-10Cac.json",
-   "bytes": 61282,
-   "sha256": "60c58b92de24513485781630ed9f5a23d7d96a85b3b18e974f5d719093645459"
+   "bytes": 78261,
+   "sha256": "9504d2452125aa3cdc7003ee62a496fccb72fbd0bf2967bef0f2541752916c9f"
   },
   {
    "path": "phase-diagrams/sgte/FeNi-11Xio.json",
@@ -6698,8 +6704,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeNi-19Ohn.json",
-   "bytes": 53566,
-   "sha256": "0cc75bfdde33470ed5e5efb77ae2cae3f035397e2b05bec6988c3c5c158f38a8"
+   "bytes": 77746,
+   "sha256": "b3e91dadde360f6fb91be40c2b436f413cc414e82f0ed9d01e791373eab272bd"
   },
   {
    "path": "phase-diagrams/sgte/FeNi-23Jac.json",
@@ -6843,8 +6849,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeRh-09Ohn.json",
-   "bytes": 26710,
-   "sha256": "e22b8ba0d69f8c3af014f6727a0a708894bc3ed5b76f71790e11921c7d07123e"
+   "bytes": 40099,
+   "sha256": "2cfe7befe69358c04ae9930367c6c42284b1a90c94ccaca88030118e3e8fc3a5"
   },
   {
    "path": "phase-diagrams/sgte/FeRu-05Che-LB.json",
@@ -6918,8 +6924,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeSi-23Wit.json",
-   "bytes": 53081,
-   "sha256": "be617bd71dc10cc95166a4ec140252dd6cd4bac40f569fedf3f268c8d4af5c99"
+   "bytes": 61385,
+   "sha256": "c4dc3ed30616ddd58f8d4316f1edaf3332874e2c0fc3944c1983bb9360364c2f"
   },
   {
    "path": "phase-diagrams/sgte/FeSi-91Lac-LB.json",
@@ -7003,8 +7009,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeTi-09Key.json",
-   "bytes": 71912,
-   "sha256": "78918e020a5fc5e7e3a3097eecbd27df3b2f491577bb088c2f3cec92d9ec05c8"
+   "bytes": 114111,
+   "sha256": "33767c40ec76218b02e29ceccc959fca8403949052b420ed84035a28375dc213"
   },
   {
    "path": "phase-diagrams/sgte/FeTi-11Wan.json",
@@ -7018,8 +7024,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeTi-12Guo.json",
-   "bytes": 55626,
-   "sha256": "75ad91b111297f46f77968fbc44d89e52663e1fce8ce5aaef952a82e94282a8b"
+   "bytes": 140813,
+   "sha256": "27de13135140bcb9e762514e13c180cc66dc13ba8530e878018a5d9c6db3eb04"
   },
   {
    "path": "phase-diagrams/sgte/FeTi-19Wit.json",
@@ -7028,13 +7034,13 @@
   },
   {
    "path": "phase-diagrams/sgte/FeTi-21San.json",
-   "bytes": 77859,
-   "sha256": "e6b99ce90ec0265d2a447511b592bfa4b4305652c82b1b1b08882f267dd48605"
+   "bytes": 126347,
+   "sha256": "de98db341b6385606f3a6f10978e00deadcfd8fa593a473632d089ee694e5852"
   },
   {
    "path": "phase-diagrams/sgte/FeTi-21Zha.json",
-   "bytes": 60787,
-   "sha256": "709146d5546eb3b137c4baeb1bb7cefcc4f594342afa55c35dea8931755088fc"
+   "bytes": 97648,
+   "sha256": "fe7e53e432e9aaa9d0abf91731ea425bee4cb47fc60fb764fb055c56473c1a5e"
   },
   {
    "path": "phase-diagrams/sgte/FeTi-22Kri.json",
@@ -7048,8 +7054,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeTi-24Lia.json",
-   "bytes": 55779,
-   "sha256": "f9672106f0415ea2b333231d3b9b06e1965337cb91ca1c6b39169869b00f17c7"
+   "bytes": 84012,
+   "sha256": "ac224455c178b01f04f487a5d423e30a9db61e6a7a883b666e7fe1ee992113d0"
   },
   {
    "path": "phase-diagrams/sgte/FeTi-89Bal.json",
@@ -7068,8 +7074,8 @@
   },
   {
    "path": "phase-diagrams/sgte/FeTi-98Har-LB.json",
-   "bytes": 45061,
-   "sha256": "38964372d8aa12fd1f8fcf5434e7df976e35b0b7d17007c225a974f4ec8b8e02"
+   "bytes": 62261,
+   "sha256": "5ef9d578b6d4fa82253f6f9591ff128bb95a524fbb81f0da1e20f00af7ea3cc0"
   },
   {
    "path": "phase-diagrams/sgte/FeTi-98Jon.json",
@@ -9263,8 +9269,8 @@
   },
   {
    "path": "phase-diagrams/sgte/MgS-16Dil.json",
-   "bytes": 435,
-   "sha256": "4b0c601ad3fc10c19d23ab20132eada9eef82a3873f4de33c7e258937dba8ccf"
+   "bytes": 5830,
+   "sha256": "9c4e28385cebdab03a0bfed91b372df82f8414805f8a3ffb3a832398836190c1"
   },
   {
    "path": "phase-diagrams/sgte/MgSb-05Bal.json",
@@ -9648,18 +9654,18 @@
   },
   {
    "path": "phase-diagrams/sgte/MnS-00Oht.json",
-   "bytes": 21006,
-   "sha256": "b54510c002f2419bab2883c0c44efb72c27fe303e0993fbdfdbd94a218f20c66"
+   "bytes": 31190,
+   "sha256": "1afe03d0b4ebfeacf516949633de09879df7f6f40d505605b5cf62f7847f8a7b"
   },
   {
    "path": "phase-diagrams/sgte/MnS-15Dil.json",
-   "bytes": 29424,
-   "sha256": "10b8cadbe5cc5f5c53c94f933606d4ba89d2efeb8d92548951e55632a3720dfa"
+   "bytes": 1883,
+   "sha256": "012319cac45f54ee5d2495543397766564271f652c4da778bf15394f9e9ae999"
   },
   {
    "path": "phase-diagrams/sgte/MnS-98Mie.json",
-   "bytes": 25107,
-   "sha256": "e61179425865f919a2ddfd67ad61d213429ed2025a2ad73d7afcb0c6ad360aa3"
+   "bytes": 27704,
+   "sha256": "409fa84535a2909dfa1b29627687e5e2f476c3772b2b26724920658164d63458"
   },
   {
    "path": "phase-diagrams/sgte/MnSb-14Uem.json",
@@ -9973,13 +9979,13 @@
   },
   {
    "path": "phase-diagrams/sgte/MoRe-13Mat-edited.json",
-   "bytes": 501,
-   "sha256": "bf5c2570e08afcbb9ba02a67a0be930ec9e43d4b2fe89dd4cd56f78c51fbdfe6"
+   "bytes": 46486,
+   "sha256": "9621b1c56f1dae91c4cfd0c5b94fa93364b45c7334af7d94b613f353b2476312"
   },
   {
    "path": "phase-diagrams/sgte/MoRe-13Mat-orig.json",
-   "bytes": 499,
-   "sha256": "84bcb8e18c4edb4f1b3949b2ad242df6d22a8b0e42049a9f6f60d9cadf85fd60"
+   "bytes": 46254,
+   "sha256": "27bb4e69f1302092b49beefc4dfd32a1fdf27aa5c525ea3d196f3fc88533f5f4"
   },
   {
    "path": "phase-diagrams/sgte/MoRe-20Yen.json",
@@ -10003,8 +10009,8 @@
   },
   {
    "path": "phase-diagrams/sgte/MoS-18Cui.json",
-   "bytes": 68496,
-   "sha256": "2a9f08cc54e71767f32131aceec0c1888d46c929aec107d45abc1a32b2111e25"
+   "bytes": 70997,
+   "sha256": "0b88e34f6a1130bfe76f336d5c4926e22df1ddbaa192bae26277ca2a3222611d"
   },
   {
    "path": "phase-diagrams/sgte/MoSc-15Wan.json",
@@ -10593,8 +10599,8 @@
   },
   {
    "path": "phase-diagrams/sgte/NdC-15Bia.json",
-   "bytes": 73984,
-   "sha256": "dc2da744bad1339629c78f297fd8dd578eaabc1b55f62f2b03e79d513760fb84"
+   "bytes": 48968,
+   "sha256": "211140ace1cebe024916859dfa22725a539e6c61bacd928d80b8081a59bd3813"
   },
   {
    "path": "phase-diagrams/sgte/NdH-15Luo.json",
@@ -10988,8 +10994,8 @@
   },
   {
    "path": "phase-diagrams/sgte/NiSm-16Rah.json",
-   "bytes": 99177,
-   "sha256": "d3cef1a8a55d38b79030ff3108e03e4fba3714644be544b91a9ce62bb76d9248"
+   "bytes": 100193,
+   "sha256": "bd8dab2442cd77b468818f9b0e7bbf894e1c2c4b643291e34c558953f894b270"
   },
   {
    "path": "phase-diagrams/sgte/NiSm-98Su.json",
@@ -11418,8 +11424,8 @@
   },
   {
    "path": "phase-diagrams/sgte/PbS-14Hua.json",
-   "bytes": 18842,
-   "sha256": "2d21ce240cf9039f4c58944a7ea8684109e53f7a754b2d75931631372c1fc282"
+   "bytes": 20860,
+   "sha256": "29324ec9b532ddfc454202e956834f23f75cd9d8c60889b6838f011c58dde9d2"
   },
   {
    "path": "phase-diagrams/sgte/PbSb-09Has.json",
@@ -11673,8 +11679,8 @@
   },
   {
    "path": "phase-diagrams/sgte/PdTb-00Du-LB.json",
-   "bytes": 73414,
-   "sha256": "bbb335f8ccfd9a8cb35ab26cc1ae5bdda4ec7c512682c1ba4cdda71d531f741c"
+   "bytes": 79637,
+   "sha256": "a483ff62cc5f50cc6e9ca12f6f5925e043926d798d622e6551465f9f45ae0a3e"
   },
   {
    "path": "phase-diagrams/sgte/PdTe-11Gos.json",
@@ -12118,8 +12124,8 @@
   },
   {
    "path": "phase-diagrams/sgte/SSe-17Gua.json",
-   "bytes": 9844,
-   "sha256": "ed5842730b0968e18f85e144a4f916a42700ea2f2444142daf08798615db7a85"
+   "bytes": 12405,
+   "sha256": "51710b21b98fde7991dbbb67b23ba79c083cb376cbcaf1718a7896dafa232c1d"
   },
   {
    "path": "phase-diagrams/sgte/SbAs-94Ans-LB.json",
@@ -12358,8 +12364,8 @@
   },
   {
    "path": "phase-diagrams/sgte/ScZn-12Tan.json",
-   "bytes": 59445,
-   "sha256": "db18bf03f78004126634b58e630780a10cb1a3b3976c5587aa996bf3f32b07dd"
+   "bytes": 1847,
+   "sha256": "06e38c8f3864860ba3471688d6b4dc6f1d4962be89362d26a7a9f353db04b130"
   },
   {
    "path": "phase-diagrams/sgte/ScZr-08GTT.json",
@@ -12773,8 +12779,8 @@
   },
   {
    "path": "phase-diagrams/sgte/SnS-16Lin.json",
-   "bytes": 27049,
-   "sha256": "0852f0980c655a2c1027492372131558689094150bfa7ce3360fe3e0cb6bae51"
+   "bytes": 29222,
+   "sha256": "fd6715e44b5b0230f935f374c9f1b48060d7aa0b6d773e4875ac65c4f2a8e3a8"
   },
   {
    "path": "phase-diagrams/sgte/SnSe-96Feu-LB.json",
@@ -13268,8 +13274,8 @@
   },
   {
    "path": "phase-diagrams/sgte/TiS-17Hir.json",
-   "bytes": 96591,
-   "sha256": "bb3972fabb1703527fcaa34ea8f8d74cc46e5e24d29462e976b1cedbb6d8f23a"
+   "bytes": 99591,
+   "sha256": "97a8a6c33b1aea7e782c83bd182a3df5ae8180453d84c32912191e7a60521d87"
   },
   {
    "path": "phase-diagrams/sgte/TiTm-18Yao.json",
@@ -13833,18 +13839,18 @@
   },
   {
    "path": "phase-diagrams/sgte/ZnS-17Gua.json",
-   "bytes": 418,
-   "sha256": "6b43f9540f2b14f7f6a5fae84179d43a1822aa6db34be908c6af996096dd1249"
+   "bytes": 20934,
+   "sha256": "a8a0602e15c3d51ccb6c3ecd67bec2cd83e1434a2f1b507c7c776d57d0401ab9"
   },
   {
    "path": "phase-diagrams/sgte/ZnSe-14Che.json",
-   "bytes": 25530,
-   "sha256": "229807c0e82ccbfcf8bc26f3e8588c13687854d19b90ef5481c8c2b5bb5a583c"
+   "bytes": 24823,
+   "sha256": "09077d128ca193f9a43e8dd57298cf9eb82da2cdb316399fda1d3965c8076af7"
   },
   {
    "path": "phase-diagrams/sgte/ZnTe-97Feu-LB.json",
-   "bytes": 23848,
-   "sha256": "783da13f7ad071c1cff32035b79a6370ea2dc1ba5ad5f3a66082e8d34ceeaa06"
+   "bytes": 21346,
+   "sha256": "0c3b22717a29f262ca8f329397da4e00cb03f805230bd3de6f23f4ddc44c0aa4"
   },
   {
    "path": "phase-diagrams/sgte/ZnZr-06Arr-first.json",
@@ -13974,7 +13980,7 @@
   {
    "path": "zenodo/phase-diagrams.metadata.json",
    "bytes": 11755,
-   "sha256": "5d139222f2b5529a7a6e553b74ea7cbb940a766e2164d75268ed3bd8eb03f744"
+   "sha256": "8899f897db2e1bd9b21b3c4ebb0474a361d748bd87c7a1a49681847ec18cd401"
   }
  ]
 }

@@ -38,7 +38,7 @@ from the GitHub integration and are not described here. All records go to the Ze
   repository), so the citations embedded in the data (`cite_as`, Parquet metadata, static pages) follow it.
 
 The tools live in the website repository `orchid-calphad/orchid-project.org` (`tools/zenodo_release.py`) and expect
-this repository next to it (`~/projects/orchid-data`, or pass `--data`).
+this repository next to it (`[internal path redacted]`, or pass `--data`).
 
 ## How to publish
 

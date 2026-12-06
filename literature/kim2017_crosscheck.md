@@ -4,7 +4,7 @@ Reference: G. Kim, S. V. Meschel, P. Nash, W. Chen, Experimental formation entha
 
 ORCHID candidates: 1436 experimental, accepted, signed HM_FORM records (kJ/mol-atom) over 606 formulas.
 
-Reference file: `~/data/kim2017-expt-formation-enthalpy/formation_enthalpy_expt.csv` (1276 rows; complete file, SHA-256 matches).
+Reference file: `[internal path redacted]` (1276 rows; complete file, SHA-256 matches).
 
 | n formulas in common | MAE | median abs diff | sign agreement | differ > 10 |
 |---:|---:|---:|---:|---:|
