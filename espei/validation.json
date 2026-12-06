@@ -2643,7 +2643,103 @@
    "regions": 2
   }
  ],
- "likelihood_evaluation": null,
+ "likelihood_evaluation": {
+  "rule": "Every dataset is evaluated against its target TDB with the ESPEI 0.9.1 likelihood functions and the TDB's own parameters (tools/espei_evaluate.py: ZPF driving forces, equilibrium-property residuals, activity residuals and likelihood, non-equilibrium likelihood). A ZPF region with a non-finite driving force is cut (`espei_evaluation_nonfinite_region`); a dataset that raises an error (e.g. a KeyError for an SER phase such as GRAPHITE or 1/2_MOLE_O2(G) that the TDB does not define), gives a non-finite value, times out, or whose TDB pycalphad cannot load is not written (`espei_evaluation_<status>`).",
+  "datasets_evaluated": 8790,
+  "all_finite": true,
+  "by_folder_kind": {
+   "assessed|zpf_driving_force_J": {
+    "datasets": 643,
+    "values": 14185,
+    "median_of_dataset_median_abs": 0.0038,
+    "p90_of_dataset_median_abs": 1.3915
+   },
+   "derived/invariant-brackets|zpf_driving_force_J": {
+    "datasets": 1071,
+    "values": 6860,
+    "median_of_dataset_median_abs": 2.771,
+    "p90_of_dataset_median_abs": 109.2148
+   },
+   "derived/liquid-stability|zpf_driving_force_J": {
+    "datasets": 421,
+    "values": 3789,
+    "median_of_dataset_median_abs": 0.0,
+    "p90_of_dataset_median_abs": 0.0
+   },
+   "dft/literature|nonequilibrium_log_likelihood": {
+    "datasets": 783,
+    "values": 783,
+    "median_of_dataset_median_abs": 19.9733,
+    "p90_of_dataset_median_abs": 40.4258
+   },
+   "dft/mp|nonequilibrium_log_likelihood": {
+    "datasets": 1251,
+    "values": 1251,
+    "median_of_dataset_median_abs": 10.1461,
+    "p90_of_dataset_median_abs": 11.7814
+   },
+   "dft/oqmd|nonequilibrium_log_likelihood": {
+    "datasets": 1251,
+    "values": 1251,
+    "median_of_dataset_median_abs": 10.0424,
+    "p90_of_dataset_median_abs": 11.8289
+   },
+   "experimental|activity_residual": {
+    "datasets": 187,
+    "values": 187,
+    "median_of_dataset_median_abs": 676.5753,
+    "p90_of_dataset_median_abs": 8085.1052
+   },
+   "experimental|nonequilibrium_log_likelihood": {
+    "datasets": 463,
+    "values": 463,
+    "median_of_dataset_median_abs": 9.4528,
+    "p90_of_dataset_median_abs": 15.6294
+   },
+   "experimental|residual": {
+    "datasets": 472,
+    "values": 859,
+    "median_of_dataset_median_abs": 2.87,
+    "p90_of_dataset_median_abs": 5781.9732
+   },
+   "experimental|zpf_driving_force_J": {
+    "datasets": 192,
+    "values": 1330,
+    "median_of_dataset_median_abs": 0.3729,
+    "p90_of_dataset_median_abs": 462.2874
+   },
+   "invariants|zpf_driving_force_J": {
+    "datasets": 1545,
+    "values": 14116,
+    "median_of_dataset_median_abs": 13.4763,
+    "p90_of_dataset_median_abs": 445.2034
+   },
+   "model|activity_residual": {
+    "datasets": 60,
+    "values": 60,
+    "median_of_dataset_median_abs": 8.4759,
+    "p90_of_dataset_median_abs": 47.6979
+   },
+   "model|nonequilibrium_log_likelihood": {
+    "datasets": 295,
+    "values": 295,
+    "median_of_dataset_median_abs": 9.1877,
+    "p90_of_dataset_median_abs": 18.383
+   },
+   "model|residual": {
+    "datasets": 144,
+    "values": 205,
+    "median_of_dataset_median_abs": 27.6945,
+    "p90_of_dataset_median_abs": 35656.7976
+   },
+   "model|zpf_driving_force_J": {
+    "datasets": 12,
+    "values": 189,
+    "median_of_dataset_median_abs": 0.9473,
+    "p90_of_dataset_median_abs": 11.8035
+   }
+  }
+ },
  "exclusion_reasons": {
   "mole_fractions_sum_above_one": "printed tie-line mole fractions sum to more than one (rounding, e.g. 0.677 + 0.333); check_dataset rejects it; printed values are not altered",
   "null_in_composition": "a composition with a null (not printed) entry next to printed ones (ternary vertex or condition); ESPEI 0.9.1 clean_dataset cannot convert it; values are not invented"

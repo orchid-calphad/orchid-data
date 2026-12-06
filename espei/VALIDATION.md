@@ -56,7 +56,27 @@ Invalid files in the final bundle: **0**.
 
 Every dataset is evaluated against its target TDB with the ESPEI 0.9.1 likelihood functions and the TDB's own parameters (tools/espei_evaluate.py: ZPF driving forces, equilibrium-property residuals, activity residuals and likelihood, non-equilibrium likelihood). A ZPF region with a non-finite driving force is cut (`espei_evaluation_nonfinite_region`); a dataset that raises an error (e.g. a KeyError for an SER phase such as GRAPHITE or 1/2_MOLE_O2(G) that the TDB does not define), gives a non-finite value, times out, or whose TDB pycalphad cannot load is not written (`espei_evaluation_<status>`).
 
-Datasets evaluated in the final bundle: **0**; all finite: **NO**.
+Datasets evaluated in the final bundle: **8790**; all finite: **yes**.
+
+| folder | quantity | datasets | values | median of dataset median abs | p90 of dataset median abs |
+|---|---|---:|---:|---:|---:|
+| assessed | zpf_driving_force_J | 643 | 14185 | 0.0038 | 1.3915 |
+| derived/invariant-brackets | zpf_driving_force_J | 1071 | 6860 | 2.771 | 109.2148 |
+| derived/liquid-stability | zpf_driving_force_J | 421 | 3789 | 0.0 | 0.0 |
+| dft/literature | nonequilibrium_log_likelihood | 783 | 783 | 19.9733 | 40.4258 |
+| dft/mp | nonequilibrium_log_likelihood | 1251 | 1251 | 10.1461 | 11.7814 |
+| dft/oqmd | nonequilibrium_log_likelihood | 1251 | 1251 | 10.0424 | 11.8289 |
+| experimental | activity_residual | 187 | 187 | 676.5753 | 8085.1052 |
+| experimental | nonequilibrium_log_likelihood | 463 | 463 | 9.4528 | 15.6294 |
+| experimental | residual | 472 | 859 | 2.87 | 5781.9732 |
+| experimental | zpf_driving_force_J | 192 | 1330 | 0.3729 | 462.2874 |
+| invariants | zpf_driving_force_J | 1545 | 14116 | 13.4763 | 445.2034 |
+| model | activity_residual | 60 | 60 | 8.4759 | 47.6979 |
+| model | nonequilibrium_log_likelihood | 295 | 295 | 9.1877 | 18.383 |
+| model | residual | 144 | 205 | 27.6945 | 35656.7976 |
+| model | zpf_driving_force_J | 12 | 189 | 0.9473 | 11.8035 |
+
+(Residuals: J/mol-atom, J/K/mol-atom or activity; driving forces J/mol; non-equilibrium: log likelihood. Against the TDB's own parameters, i.e. how far the published values lie from the assessment the folder is named after.)
 
 Not written after the evaluation: 387 datasets (derived_from_excluded_dataset 3, espei_evaluation_error 271, espei_evaluation_nonfinite 87, espei_evaluation_tdb_error 23, espei_evaluation_tdb_not_found 3); ZPF regions cut: 52 in 33 datasets.
 

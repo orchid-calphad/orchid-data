@@ -17,7 +17,7 @@
  ],
  "exclude": [],
  "n_files": 8820,
- "total_bytes": 88514939,
+ "total_bytes": 88519670,
  "files": [
   {
    "path": "CHANGELOG.md",
@@ -111,8 +111,8 @@
   },
   {
    "path": "espei/VALIDATION.md",
-   "bytes": 65626,
-   "sha256": "a0ec01822c69b6e53f31e6aad545ca602162a40470aa20cbf3717a30d8099c89"
+   "bytes": 67061,
+   "sha256": "704e3cf1cd309665fa6ffb8aab64966c5092d1dfd6063468daaf6664a36bc078"
   },
   {
    "path": "espei/assessed/AG-AL/AgAl-04Wit.AG-AL-p46.json",
@@ -44111,8 +44111,8 @@
   },
   {
    "path": "espei/validation.json",
-   "bytes": 4387600,
-   "sha256": "7a6bf96dfc98ba2df0654a9ad134d3d6f83cadfa06da5465b2c6bcabb88faa84"
+   "bytes": 4390896,
+   "sha256": "afc7d56266642b001ccbab83ffa64e8dcb570b413d2028fa049446029989a992"
   },
   {
    "path": "zenodo/espei.metadata.json",
