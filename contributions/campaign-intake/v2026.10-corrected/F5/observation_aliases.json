@@ -1,0 +1,21 @@
+[
+  {
+    "old_id": "ORC-7JDLQZLPFZ",
+    "new_id": "ORC-44IUH5C675",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contribution",
+      "contributors",
+      "corrections",
+      "flags",
+      "locator",
+      "origin",
+      "phase_compositions",
+      "phases",
+      "quote",
+      "quote_page",
+      "related_records",
+      "temperature_basis"
+    ]
+  }
+]
