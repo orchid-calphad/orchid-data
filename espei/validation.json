@@ -26,16 +26,16 @@
    "loaded": 1251
   },
   "experimental": {
-   "files": 1116,
-   "loaded": 1116
+   "files": 1348,
+   "loaded": 1348
   },
   "invariants": {
    "files": 1545,
    "loaded": 1545
   },
   "model": {
-   "files": 504,
-   "loaded": 504
+   "files": 511,
+   "loaded": 511
   }
  },
  "invalid_final": {},
@@ -167479,18 +167479,18 @@
   }
  },
  "summary": {
-  "datasets": 6450,
-  "values": 12496,
+  "datasets": 6689,
+  "values": 12781,
   "by_folder": {
    "experimental": {
-    "datasets": 1116,
-    "values": 2380,
-    "systems": 185
+    "datasets": 1348,
+    "values": 2658,
+    "systems": 187
    },
    "model": {
-    "datasets": 504,
-    "values": 782,
-    "systems": 82
+    "datasets": 511,
+    "values": 789,
+    "systems": 83
    },
    "invariants": {
     "datasets": 1545,
@@ -167517,6 +167517,7 @@
    "dft/literature/HM_FORM": 783,
    "dft/mp/HM_FORM": 1251,
    "dft/oqmd/HM_FORM": 1251,
+   "experimental/ACR_B": 7,
    "experimental/ACR_CD": 7,
    "experimental/ACR_CO": 10,
    "experimental/ACR_CR": 2,
@@ -167528,15 +167529,16 @@
    "experimental/ACR_TL": 21,
    "experimental/ACR_YB": 13,
    "experimental/ACR_ZR": 21,
-   "experimental/CPM": 61,
+   "experimental/CPM": 233,
    "experimental/GMR": 26,
-   "experimental/HMR": 178,
+   "experimental/HMR": 231,
    "experimental/HM_FORM": 421,
    "experimental/SM": 11,
    "experimental/SMR": 5,
    "experimental/SM_FORM": 42,
    "experimental/ZPF": 192,
    "invariants/ZPF": 1545,
+   "model/ACR_B": 7,
    "model/ACR_CU": 21,
    "model/ACR_MO": 11,
    "model/ACR_ZR": 21,
@@ -167549,7 +167551,7 @@
    "model/SM_FORM": 43,
    "model/ZPF": 12
   },
-  "systems_total": 690,
+  "systems_total": 691,
   "source_datasets": {
    "general/espei": 1823,
    "general/espei-model": 774,
@@ -167659,12 +167661,12 @@
    "zpf_region_inert": 1339
   },
   "reader_agreement": {
-   "experimental/multi_reader": 2324,
+   "experimental/multi_reader": 2602,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
    "invariants/multi_reader": 5507,
    "invariants/single_reader_text_layer": 32,
-   "model/multi_reader": 767,
+   "model/multi_reader": 774,
    "model/single_reader": 7,
    "model/single_reader_text_layer": 8
   },

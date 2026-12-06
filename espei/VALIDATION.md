@@ -8,8 +8,8 @@ Every file was checked with `espei.datasets.check_dataset` and `clean_dataset` (
 
 | folder | files | loaded by load_datasets | result |
 |---|---:|---:|---|
-| experimental | 1116 | 1116 | ok |
-| model | 504 | 504 | ok |
+| experimental | 1348 | 1348 | ok |
+| model | 511 | 511 | ok |
 | invariants | 1545 | 1545 | ok |
 | dft/literature | 783 | 783 | ok |
 | dft/mp | 1251 | 1251 | ok |
@@ -582,7 +582,7 @@ Datasets dropped (listed in `validation.json`, `dropped_datasets`):
 - `value_differs_from_release`: 53
 - `zpf_region_inert`: 237
 
-Datasets kept with some values removed: **1232** (`orchid.values_dropped`, index `n_values_dropped`). Observation match: id 13145 (`id`: same ORCHID id as in the release; `row`: the only published value of the same table row, value check passed).
+Datasets kept with some values removed: **1407** (`orchid.values_dropped`, index `n_values_dropped`). Observation match: id 13145 (`id`: same ORCHID id as in the release; `row`: the only published value of the same table row, value check passed).
 
 ## DFT endmember datasets
 
@@ -636,6 +636,7 @@ Values per folder and output (sigma_effective in ESPEI units):
 | dft/literature | HM_FORM | 1781 | 0 | 0 | 0 | 1781 | 0 | 0 | 0 | 0 | 0 | J/mol-atom | 3703.0 | 4314.0 | 7962.0 | 8549.0 | 12084.0 |
 | dft/mp | HM_FORM | 1251 | 0 | 0 | 0 | 1251 | 0 | 0 | 0 | 0 | 0 | J/mol-atom | 4664.0 | 6183.0 | 9231.0 | 9231.0 | 11815.0 |
 | dft/oqmd | HM_FORM | 1251 | 0 | 0 | 0 | 1251 | 0 | 0 | 0 | 0 | 0 | J/mol-atom | 4666.0 | 7082.0 | 7464.0 | 8062.0 | 9524.0 |
+| experimental | ACR_B | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 1 (activity) | 2899.5133 | 2899.7311 | 2899.873 | 2899.9745 | 2900.7502 |
 | experimental | ACR_CD | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 1 (activity) | 2899.2272 | 2899.4808 | 2899.9191 | 2900.48 | 2900.6931 |
 | experimental | ACR_CO | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 | 1 (activity) | 2899.0572 | 2899.3424 | 2899.7339 | 2900.1703 | 2900.8997 |
 | experimental | ACR_CR | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 1 (activity) | 2900.0197 | 2900.0232 | 2900.0268 | 2900.0303 | 2900.0339 |
@@ -647,15 +648,16 @@ Values per folder and output (sigma_effective in ESPEI units):
 | experimental | ACR_TL | 21 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 21 | 1 (activity) | 2898.9618 | 2899.4317 | 2900.0484 | 2900.3829 | 2900.8749 |
 | experimental | ACR_YB | 13 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 13 | 1 (activity) | 2899.6401 | 2899.7278 | 2900.058 | 2900.2218 | 2900.7497 |
 | experimental | ACR_ZR | 21 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 21 | 1 (activity) | 2899.1879 | 2899.9849 | 2900.1625 | 2900.3215 | 2900.9534 |
-| experimental | CPM | 180 | 0 | 180 | 0 | 0 | 0 | 0 | 0 | 0 | 180 | J/mol-atom/K | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 |
+| experimental | CPM | 357 | 0 | 357 | 0 | 0 | 0 | 0 | 0 | 0 | 357 | J/mol-atom/K | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 |
 | experimental | GMR | 40 | 8 | 32 | 0 | 0 | 0 | 14 | 9 | 8 | 8 | J/mol-atom | 1000.0 | 1200.0 | 1200.0 | 1400.0 | 2000.0 |
-| experimental | HMR | 445 | 208 | 237 | 0 | 0 | 0 | 93 | 333 | 161 | 324 | J/mol-atom | 500.0 | 500.0 | 1000.0 | 1735.0 | 10000.0 |
+| experimental | HMR | 539 | 302 | 237 | 0 | 0 | 0 | 93 | 427 | 243 | 394 | J/mol-atom | 500.0 | 500.0 | 757.0 | 1000.0 | 10000.0 |
 | experimental | HM_FORM | 432 | 238 | 194 | 0 | 0 | 0 | 322 | 13 | 180 | 374 | J/mol-atom | 1000.0 | 3200.0 | 3500.0 | 4200.0 | 13200.0 |
 | experimental | SM | 11 | 0 | 11 | 0 | 0 | 0 | 9 | 0 | 0 | 11 | J/mol-atom/K | 0.7 | 0.7 | 0.7 | 0.7 | 1.0 |
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |
 | experimental | SM_FORM | 42 | 19 | 23 | 0 | 0 | 0 | 0 | 42 | 7 | 30 | J/mol-atom/K | 0.5 | 1.0 | 1.0 | 1.55 | 5.4 |
 | experimental | ZPF | 1054 | 0 | 0 | 0 | 0 | 1054 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
 | invariants | ZPF | 5533 | 0 | 0 | 0 | 0 | 5533 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
+| model | ACR_B | 7 | 0 | 0 | 7 | 0 | 0 | 0 | 7 | 0 | 7 | 1 (activity) | 999.9774 | 1000.0147 | 1000.0996 | 1000.1571 | 1000.2149 |
 | model | ACR_CU | 21 | 0 | 0 | 21 | 0 | 0 | 0 | 21 | 0 | 21 | 1 (activity) | 999.9072 | 999.9634 | 1000.0181 | 1000.0375 | 1000.2979 |
 | model | ACR_MO | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 11 | 0 | 11 | 1 (activity) | 999.8504 | 999.9157 | 1000.019 | 1000.082 | 1000.1402 |
 | model | ACR_ZR | 21 | 0 | 0 | 21 | 0 | 0 | 0 | 21 | 0 | 21 | 1 (activity) | 999.724 | 999.9108 | 999.9586 | 1000.0229 | 1000.2174 |
