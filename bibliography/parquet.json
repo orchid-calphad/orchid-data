@@ -3,15 +3,15 @@
   "table": "papers.parquet",
   "rows": 9570,
   "id_column": "id",
-  "csv_sha256": "d35548587adcd20c7c9e22f64506ec9a4e34c12251df1d0ab26fa7efb83a3509",
-  "content_sha256": "8c334ab057dd87c7a338a8efd61dbb2855053561bb90ddb465e8bde3e4f3fdd8"
+  "csv_sha256": "abe7a8bd403de448a3ecb8775bb270e9f7588cf7c05d8dde16a666c4016e7372",
+  "content_sha256": "ebb8e2048adc833c814056c4a5c0a423368972a29d8083abedb996bd5c41264e"
  },
  "edges": {
   "table": "edges.parquet",
   "rows": 60235,
   "id_column": "id",
-  "csv_sha256": "bf240c94b5124959d2d678cdd1137889999537705c9dc44aecafa81dc36946c0",
-  "content_sha256": "8b36f99d5370a0f8795350637efa50eb1e0371aea8073d61ec9d044f1cdf4de8"
+  "csv_sha256": "8ac594c6363ae19e73f5b825fab638da621e2c602446eb0dbf46a52078de41ef",
+  "content_sha256": "245d66fdd412a24d00cb029b0f520804b950042a95fcec93146c01900cd8ae5f"
  },
  "note": "content_sha256 = SHA-256 of the canonical JSON rows (sorted keys); independent of the Parquet encoder",
  "fields": {

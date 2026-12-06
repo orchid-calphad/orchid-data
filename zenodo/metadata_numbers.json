@@ -2,7 +2,7 @@
  "_comment": "Every number in the descriptions of zenodo/*.metadata.json (except ORCHID-Assemblages, written by tools/build_assessed_assemblages.py) with the release file it was read from. Written by tools/build_zenodo_metadata.py.",
  "numbers": {
   "accepted": {
-   "value": 66261,
+   "value": 66247,
    "source": "parquet/literature_values.parquet"
   },
   "asm_diagrams": {

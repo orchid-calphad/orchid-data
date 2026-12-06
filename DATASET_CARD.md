@@ -420,7 +420,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 73543
-  download_size: 8333412
+  download_size: 8333429
 - config_name: papers
   features:
   - name: id
@@ -1074,7 +1074,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 9570
-  download_size: 1539783
+  download_size: 1539788
 - config_name: bibliography_edges
   features:
   - name: id
@@ -1104,7 +1104,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 60235
-  download_size: 1085198
+  download_size: 1085197
 ---
 
 # ORCHID data: analysis-ready tables
@@ -1266,7 +1266,7 @@ temperature and pressure at which it holds, phase compositions (`compositions`, 
 papers covering 1,474 chemical systems (by number of elements: 2,770 unary, 58,050 binary, 11,853 ternary and
 869 higher-order values), after merging 3,550 exact duplicates and 4,002 cosmetic duplicates (an UNKNOWN or
 missing phase beside a named one, the liquid printed as L or liquid, glyph variants; `merged_ids`; see
-`literature/QUALITY_FIXES.md` sections 1 and 7). 66,261 values are accepted. The literature-level consistency gates
+`literature/QUALITY_FIXES.md` sections 1 and 7). 66,247 values are accepted. The literature-level consistency gates
 (`literature/QUALITY_FIXES.md` section 7) corrected 4,060 values (2,303 of them only to the standard reference temperature: a printed 298 K is
 stored as 298.15 K) where the evidence was printed and confirmed on the PDF page (table temperature units, J/kJ scales, signs under printed headings, system assignment, property codes;
 the stored value is kept and `corrections` names the rule and the visual check) and demoted or flagged 1,988
@@ -1278,7 +1278,7 @@ first-principles), `unspecified` (4,951: the paper does not let the origin be se
 class was decided; `origin_measured_in` the paper the value was measured or calculated in, which is often not the
 paper it was read from (34,992 values are cited from another work; `conditions_kind = cited_source`).
 
-**Labels and flags.** `accepted` (66,261 true) means the readers agreed and the deterministic checks passed.
+**Labels and flags.** `accepted` (66,247 true) means the readers agreed and the deterministic checks passed.
 `flag_*` columns are booleans (absent in the source = false; `flag_state_fully_specified` and
 `flag_value_in_quote` are null where not evaluated). `review_flags` and `specification_gaps` list codes.
 `plausibility_*` is a cross-check against a calculated phase diagram where one exists.
@@ -1607,4 +1607,4 @@ WHERE v.system = 'CU-ZN' LIMIT 20;
 
 
 
-This is the local December correction review package for v2026.10. It contains 73,543 literature observations, 66,261 accepted, 11,318 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,790 datasets and 29,206 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.
+This is the local December correction review package for v2026.10. It contains 73,543 literature observations, 66,247 accepted, 11,318 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,790 datasets and 29,206 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.

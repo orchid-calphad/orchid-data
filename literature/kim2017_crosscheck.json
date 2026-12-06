@@ -9,7 +9,7 @@
  "inputs": {
   "literature": {
    "path": "data/literature/orchid-literature.jsonl.gz",
-   "sha256": "e37b8e4220ca149a419b9d37344bce018396278a183c7cccc62bdba7cc15f8e1"
+   "sha256": "3f5e99ba6412237a44f6192def382f11476d0552ae81fff6f6181dcd21e18bfa"
   }
  },
  "orchid_candidates": {

@@ -19,17 +19,17 @@
  ],
  "exclude": [],
  "n_files": 18202,
- "total_bytes": 129693489,
+ "total_bytes": 129711348,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 55707,
-   "sha256": "21f88da5eab0a5818d3a4e4e76c4f54a5dbd204d64909c7ecc2ca7e8a64d3dad"
+   "bytes": 56849,
+   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13702399,
-   "sha256": "b70d42463c8a61a7d6baf1d2ec7b404dfd80dae514a6464f11192388ba13c72e"
+   "bytes": 13719116,
+   "sha256": "5052dcdff3bfcab4f436743a74c06839185e5fac91113b5bd88e41c095e03d8a"
   },
   {
    "path": "CITATIONS.json",
@@ -59,7 +59,7 @@
   {
    "path": "README.md",
    "bytes": 9415,
-   "sha256": "19ff8b412af9b1456731368f9df5a7093783d36c0074f43508f9436da6151c63"
+   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
   },
   {
    "path": "hulls/CITATION.cff",
@@ -91019,7 +91019,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "af8033123b1e53d9956f3496f6fee55afbcd03a1fec1ca7d4b86864afbf78d8e"
+   "sha256": "c701e497f89860849f138f0eabb399743bffe1ee2e72455b3e2513a1257c3b58"
   },
   {
    "path": "parquet/hull_vertices.parquet",

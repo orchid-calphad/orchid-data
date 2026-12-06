@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 24,
- "total_bytes": 14026439,
+ "total_bytes": 14044298,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 55707,
-   "sha256": "21f88da5eab0a5818d3a4e4e76c4f54a5dbd204d64909c7ecc2ca7e8a64d3dad"
+   "bytes": 56849,
+   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13702399,
-   "sha256": "b70d42463c8a61a7d6baf1d2ec7b404dfd80dae514a6464f11192388ba13c72e"
+   "bytes": 13719116,
+   "sha256": "5052dcdff3bfcab4f436743a74c06839185e5fac91113b5bd88e41c095e03d8a"
   },
   {
    "path": "CITATION.cff",
@@ -52,7 +52,7 @@
   {
    "path": "DATASET_CARD.md",
    "bytes": 61994,
-   "sha256": "4fd187a27572c757259b4adb65b7e28439e822f61d6cb39bb28e7541d0e044ee"
+   "sha256": "854e0fdb5c03d120b4faa4212a6e3ac9ac992f9c43215f869b73443d0029017b"
   },
   {
    "path": "LICENSE",
@@ -72,12 +72,12 @@
   {
    "path": "README.md",
    "bytes": 9415,
-   "sha256": "19ff8b412af9b1456731368f9df5a7093783d36c0074f43508f9436da6151c63"
+   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
   },
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "af8033123b1e53d9956f3496f6fee55afbcd03a1fec1ca7d4b86864afbf78d8e"
+   "sha256": "c701e497f89860849f138f0eabb399743bffe1ee2e72455b3e2513a1257c3b58"
   },
   {
    "path": "zenodo/README.md",
@@ -117,12 +117,12 @@
   {
    "path": "zenodo/literature.metadata.json",
    "bytes": 14939,
-   "sha256": "b77ff125988b942527f7056dcf397917b158d925d4b276c0e8d88b41be3b8258"
+   "sha256": "61e4c6304d00455da23a961c0afeb5516f85edbbd21a2a5555daaf50913f99f9"
   },
   {
    "path": "zenodo/metadata_numbers.json",
    "bytes": 9243,
-   "sha256": "9261aabf67a39e36baa203d248329654a78e00ef5a86aee1ae8f8bb3a69889fa"
+   "sha256": "7714c2940c3c2d9c6200c71fc3ef62228ac299a299d89127f00f208bf259f603"
   },
   {
    "path": "zenodo/orchid-data.metadata.json",

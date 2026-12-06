@@ -25,17 +25,17 @@
   "literature/kim2017_crosscheck.*"
  ],
  "n_files": 1518,
- "total_bytes": 331111405,
+ "total_bytes": 331129813,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 55707,
-   "sha256": "21f88da5eab0a5818d3a4e4e76c4f54a5dbd204d64909c7ecc2ca7e8a64d3dad"
+   "bytes": 56849,
+   "sha256": "caabb9c6dbe3bcf1e878f3f7cdca9c2bb89fea8586d0b64653a15cd8df5fa896"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13702399,
-   "sha256": "b70d42463c8a61a7d6baf1d2ec7b404dfd80dae514a6464f11192388ba13c72e"
+   "bytes": 13719116,
+   "sha256": "5052dcdff3bfcab4f436743a74c06839185e5fac91113b5bd88e41c095e03d8a"
   },
   {
    "path": "CITATIONS.json",
@@ -50,7 +50,7 @@
   {
    "path": "DATASET_CARD.md",
    "bytes": 61994,
-   "sha256": "4fd187a27572c757259b4adb65b7e28439e822f61d6cb39bb28e7541d0e044ee"
+   "sha256": "854e0fdb5c03d120b4faa4212a6e3ac9ac992f9c43215f869b73443d0029017b"
   },
   {
    "path": "LICENSE",
@@ -70,7 +70,7 @@
   {
    "path": "README.md",
    "bytes": 9415,
-   "sha256": "19ff8b412af9b1456731368f9df5a7093783d36c0074f43508f9436da6151c63"
+   "sha256": "1d4aef54d9881168e8b9c2eab1e472fdf334351f72dbf2e50a875f36b83a93e0"
   },
   {
    "path": "literature/BORIDE_EVIDENCE_REVIEW.json",
@@ -135,17 +135,17 @@
   {
    "path": "literature/index.json",
    "bytes": 448024,
-   "sha256": "4864c6173350d9248bb382876c61bad22f95d5278a2d300de8099c5be4b36e14"
+   "sha256": "bc3bd3a804c66349897a83f155282c36b66e8f73467975ad48199f9fc87d6e11"
   },
   {
    "path": "literature/orchid-literature.csv.gz",
-   "bytes": 11203333,
-   "sha256": "c08743bbe709f521d171957a9be5b421c3cfd5cf27309947f7aea775b39faf97"
+   "bytes": 11203335,
+   "sha256": "90d722001344cdc2c4819bda2775c0a8deccc8995f9972dc7e558912051810bb"
   },
   {
    "path": "literature/orchid-literature.jsonl.gz",
-   "bytes": 10956155,
-   "sha256": "e37b8e4220ca149a419b9d37344bce018396278a183c7cccc62bdba7cc15f8e1"
+   "bytes": 10956169,
+   "sha256": "3f5e99ba6412237a44f6192def382f11476d0552ae81fff6f6181dcd21e18bfa"
   },
   {
    "path": "literature/papers.json",
@@ -2404,8 +2404,8 @@
   },
   {
    "path": "literature/systems/C-CU-FE-H-NI-O.json",
-   "bytes": 412547,
-   "sha256": "c9bd22db67cd39987159fb8846113e86920b41cc2018ea85b10d810b04a24eaa"
+   "bytes": 412548,
+   "sha256": "077f5379d796319c23d5128f41b882bb453bdf421496b484fa40141a36de6a9d"
   },
   {
    "path": "literature/systems/C-FE-MO.json",
@@ -2544,8 +2544,8 @@
   },
   {
    "path": "literature/systems/C-U.part2.json",
-   "bytes": 1798915,
-   "sha256": "42ac2618cb981820618a0f8d306df7f5c1d4527cd822863ae12b3a86c8c1e1bb"
+   "bytes": 1798963,
+   "sha256": "018a7ccbb63bf42e260488df328d99c05cf1a8500311411b73f521865138bda4"
   },
   {
    "path": "literature/systems/C-U.part3.json",
@@ -2784,8 +2784,8 @@
   },
   {
    "path": "literature/systems/CD-GA.json",
-   "bytes": 80156,
-   "sha256": "2a7a6a9379a07847ab0a07a8dec878eca611a895f2aca88d4f567b2b14af616c"
+   "bytes": 80180,
+   "sha256": "cbbcdf1f0ddaf62ea601cdd6170e9e90ec5a23254176331da355dbccd67fcc25"
   },
   {
    "path": "literature/systems/CD-GD.json",
@@ -3189,8 +3189,8 @@
   },
   {
    "path": "literature/systems/CO-IN-SB.json",
-   "bytes": 148286,
-   "sha256": "a2d9b08590278e9cf0206fd2d305a74e43827bcae5d66d1b162592166e2478f0"
+   "bytes": 148668,
+   "sha256": "68bb341ca4162002972c56707963a76dfd9fe87c8bdd82e6a8cdb1adddac852f"
   },
   {
    "path": "literature/systems/CO-IN.json",
@@ -3804,8 +3804,8 @@
   },
   {
    "path": "literature/systems/CU-NI.json",
-   "bytes": 131702,
-   "sha256": "48a1e0ddfe390f64b5811204d09392895a655a5a086dc019ff015077e1e7ec02"
+   "bytes": 131726,
+   "sha256": "237f67dcb32f2617cbff66cbdae1ffe2da36b5d4fbd96d0b5c2d84b2bac03dcc"
   },
   {
    "path": "literature/systems/CU-O.json",
@@ -5139,8 +5139,8 @@
   },
   {
    "path": "literature/systems/H-ZR.json",
-   "bytes": 480677,
-   "sha256": "be07610ebc87cfe863ce786fd467bd41b189dbf87455a0bfbc1ac9090dd66125"
+   "bytes": 480701,
+   "sha256": "ed971d326761dad3f99723857308d77799c0607f44aad5a37a60cee5d9c699f8"
   },
   {
    "path": "literature/systems/H.json",
@@ -5584,8 +5584,8 @@
   },
   {
    "path": "literature/systems/LA-PT.json",
-   "bytes": 718844,
-   "sha256": "830a2c9563ee71e636e77bbb05e0f461717e8b90b2d02bc9fbcd8b91b283d96e"
+   "bytes": 718846,
+   "sha256": "4829dc8e292e1be6a157473ec1c910a41c0c7b7d42b0182ee9322d01fe238199"
   },
   {
    "path": "literature/systems/LA-PU.json",
@@ -6124,8 +6124,8 @@
   },
   {
    "path": "literature/systems/MO.json",
-   "bytes": 261585,
-   "sha256": "d46286235f662bdab9332bb42b9a67d1cad858e725ccc433f95856604f477682"
+   "bytes": 261587,
+   "sha256": "6059dcd57095f0ce8ef2e6072dfa744b455513b38ad4a395a10d0736c107fc10"
   },
   {
    "path": "literature/systems/N-NB.json",
@@ -6469,8 +6469,8 @@
   },
   {
    "path": "literature/systems/NI-TB.json",
-   "bytes": 1683977,
-   "sha256": "d9cd869283b1b8ac4409bab00a4de1072cb1d69ff636a62d30453bddeab2e3c0"
+   "bytes": 1683978,
+   "sha256": "a2650fc6dae752f03e9246b20145fb67165c8b6b9dcd1ad27e8f9be1ded4b6fa"
   },
   {
    "path": "literature/systems/NI-TE.json",
@@ -7329,8 +7329,8 @@
   },
   {
    "path": "literature/systems/SN-TI-ZN.json",
-   "bytes": 326177,
-   "sha256": "7d333f4a80f5e5a011b440fc567704f521d23291b7b5de265936495c419b0005"
+   "bytes": 326185,
+   "sha256": "613ac2526d03161afa12a223aed0693bf1c6f61153f96edd4a3314fc643d8402"
   },
   {
    "path": "literature/systems/SN-TI.json",
@@ -7595,7 +7595,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "af8033123b1e53d9956f3496f6fee55afbcd03a1fec1ca7d4b86864afbf78d8e"
+   "sha256": "c701e497f89860849f138f0eabb399743bffe1ee2e72455b3e2513a1257c3b58"
   },
   {
    "path": "parquet/experimental_context.parquet",
@@ -7604,8 +7604,8 @@
   },
   {
    "path": "parquet/literature_values.parquet",
-   "bytes": 8333412,
-   "sha256": "a935758c6e9a43dcbbea258a2383924917094a0610a3e2db5aac0df5b9e54fdc"
+   "bytes": 8333429,
+   "sha256": "bbc6c3667c4b49e2ba5c2d4fe9375847f0960fc6f5b5ebc4187426fd16b8b191"
   },
   {
    "path": "parquet/papers.parquet",
@@ -7615,7 +7615,7 @@
   {
    "path": "zenodo/literature.metadata.json",
    "bytes": 14939,
-   "sha256": "b77ff125988b942527f7056dcf397917b158d925d4b276c0e8d88b41be3b8258"
+   "sha256": "61e4c6304d00455da23a961c0afeb5516f85edbbd21a2a5555daaf50913f99f9"
   }
  ]
 }
