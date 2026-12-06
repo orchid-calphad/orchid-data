@@ -6,8 +6,8 @@
    "loaded": 643
   },
   "derived/invariant-brackets": {
-   "files": 1072,
-   "loaded": 1072
+   "files": 1071,
+   "loaded": 1071
   },
   "derived/liquid-stability": {
    "files": 421,
@@ -30,8 +30,8 @@
    "loaded": 1116
   },
   "invariants": {
-   "files": 1546,
-   "loaded": 1546
+   "files": 1545,
+   "loaded": 1545
   },
   "model": {
    "files": 504,
@@ -17541,6 +17541,13 @@
     "not_espei_ready:literature_gate"
    ],
    "values": 1
+  },
+  {
+   "source": "invariants/espei/MgPr-15Wan/zpf-00.json",
+   "reason": [
+    "not_accepted"
+   ],
+   "values": 9
   }
  ],
  "dropped_values": [
@@ -65163,6 +65170,12 @@
    "index": 3,
    "reason": "espei_evaluation_nonfinite_region",
    "orchid_id": "ORC-I7RWDWCYQC"
+  },
+  {
+   "source": "invariants/espei/LaMg-16Zha/zpf-03.json",
+   "index": 5,
+   "reason": "not_accepted",
+   "orchid_id": "ORC-77YIGMQWPM"
   }
  ],
  "drop_reasons": {
@@ -167466,8 +167479,8 @@
   }
  },
  "summary": {
-  "datasets": 6451,
-  "values": 12506,
+  "datasets": 6450,
+  "values": 12496,
   "by_folder": {
    "experimental": {
     "datasets": 1116,
@@ -167480,8 +167493,8 @@
     "systems": 82
    },
    "invariants": {
-    "datasets": 1546,
-    "values": 5061,
+    "datasets": 1545,
+    "values": 5051,
     "systems": 464
    },
    "dft/literature": {
@@ -167523,7 +167536,7 @@
    "experimental/SMR": 5,
    "experimental/SM_FORM": 42,
    "experimental/ZPF": 192,
-   "invariants/ZPF": 1546,
+   "invariants/ZPF": 1545,
    "model/ACR_CU": 21,
    "model/ACR_MO": 11,
    "model/ACR_ZR": 21,
@@ -167569,7 +167582,7 @@
    "model_phase_rejected_by_label_check": 66,
    "model_phase_rejected_by_label_check;not_espei_ready:literature_gate;zpf_region_inert": 2,
    "model_phase_rejected_by_label_check;zpf_region_inert": 41,
-   "not_accepted": 9,
+   "not_accepted": 10,
    "not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped": 1,
    "not_accepted;temperature_differs_from_release": 1,
    "not_accepted;value_differs_from_release": 2,
@@ -167625,7 +167638,7 @@
    "formation_magnitude_implausible": 2,
    "gas_without_printed_pressure": 23,
    "model_phase_rejected_by_label_check": 417,
-   "not_accepted": 46,
+   "not_accepted": 47,
    "not_espei_ready:literature_gate": 1246,
    "phase_not_in_target_tdb": 104,
    "phase_rule:compound_property_not_fittable": 701,
@@ -167649,7 +167662,7 @@
    "experimental/multi_reader": 2324,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
-   "invariants/multi_reader": 5517,
+   "invariants/multi_reader": 5507,
    "invariants/single_reader_text_layer": 32,
    "model/multi_reader": 767,
    "model/single_reader": 7,

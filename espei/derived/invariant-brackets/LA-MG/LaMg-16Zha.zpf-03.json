@@ -8,8 +8,6 @@
   "HCP_A3",
   "LAMG12_D2B",
   "LAMG2_C15",
-  "LAMG3_D03",
-  "LAMG_B2",
   "LIQUID"
  ],
  "conditions": {
@@ -18,8 +16,6 @@
    905.15,
    861.15,
    902.15,
-   655.15,
-   611.15,
    1030.15
   ]
  },
@@ -118,73 +114,6 @@
     ],
     [
      0.933077
-    ]
-   ]
-  ],
-  [
-   [
-    "LAMG2_C15",
-    [
-     "MG"
-    ],
-    [
-     null
-    ]
-   ],
-   [
-    "__HYPERPLANE__",
-    [
-     "MG"
-    ],
-    [
-     0.656667
-    ]
-   ],
-   [
-    "__HYPERPLANE__",
-    [
-     "MG"
-    ],
-    [
-     0.676667
-    ]
-   ]
-  ],
-  [
-   [
-    "LAMG3_D03",
-    [
-     "MG"
-    ],
-    [
-     0.75
-    ]
-   ],
-   [
-    "LAMG_B2",
-    [
-     "MG"
-    ],
-    [
-     null
-    ]
-   ],
-   [
-    "__HYPERPLANE__",
-    [
-     "MG"
-    ],
-    [
-     0.656667
-    ]
-   ],
-   [
-    "__HYPERPLANE__",
-    [
-     "MG"
-    ],
-    [
-     0.676667
     ]
    ]
   ],
@@ -300,44 +229,6 @@
     ]
    },
    {
-    "source_observation": "ORC-77YIGMQWPM",
-    "side": "above",
-    "T_invariant_K": 633.15,
-    "offset_K": 22.0,
-    "T_sigma_K": 11.0,
-    "T_sigma_basis": "sigma_effective of the uncertainty budget (method class unknown, calibrated)",
-    "x0": 0.666667,
-    "hyperplane_delta": 0.01,
-    "reaction_printed": "LaMg2 -> LaMg3+LaMg",
-    "reaction_type": "eutectoid",
-    "phases_above": [
-     "LAMG2_C15"
-    ],
-    "phases_below": [
-     "LAMG3_D03",
-     "LAMG_B2"
-    ]
-   },
-   {
-    "source_observation": "ORC-77YIGMQWPM",
-    "side": "below",
-    "T_invariant_K": 633.15,
-    "offset_K": 22.0,
-    "T_sigma_K": 11.0,
-    "T_sigma_basis": "sigma_effective of the uncertainty budget (method class unknown, calibrated)",
-    "x0": 0.666667,
-    "hyperplane_delta": 0.01,
-    "reaction_printed": "LaMg2 -> LaMg3+LaMg",
-    "reaction_type": "eutectoid",
-    "phases_above": [
-     "LAMG2_C15"
-    ],
-    "phases_below": [
-     "LAMG3_D03",
-     "LAMG_B2"
-    ]
-   },
-   {
     "source_observation": "ORC-SXBHQQ3OJ7",
     "side": "above",
     "T_invariant_K": 1008.15,
@@ -401,38 +292,6 @@
    },
    {
     "source_observation": "ORC-DJIRV53JTS",
-    "temperature_K": {
-     "sigma_printed": null,
-     "sigma_reading": null,
-     "sigma_method": null,
-     "sigma_composition": null,
-     "sigma_scatter": null,
-     "sigma_conversion": null,
-     "sigma_effective": null,
-     "source_invariant_sigma_effective": 11.0,
-     "source_invariant_sigma_basis": "sigma_effective of the uncertainty budget (method class unknown, calibrated)",
-     "offset_K": 22.0,
-     "sigma_effective_reason": "derived constraint, not a measurement"
-    }
-   },
-   {
-    "source_observation": "ORC-77YIGMQWPM",
-    "temperature_K": {
-     "sigma_printed": null,
-     "sigma_reading": null,
-     "sigma_method": null,
-     "sigma_composition": null,
-     "sigma_scatter": null,
-     "sigma_conversion": null,
-     "sigma_effective": null,
-     "source_invariant_sigma_effective": 11.0,
-     "source_invariant_sigma_basis": "sigma_effective of the uncertainty budget (method class unknown, calibrated)",
-     "offset_K": 22.0,
-     "sigma_effective_reason": "derived constraint, not a measurement"
-    }
-   },
-   {
-    "source_observation": "ORC-77YIGMQWPM",
     "temperature_K": {
      "sigma_printed": null,
      "sigma_reading": null,

@@ -47,6 +47,7 @@
       "temperature_printed",
       "temperature_range_K",
       "temperature_range_K_stored",
+      "uncertainty_budget",
       "value",
       "value_range",
       "value_stored"
@@ -73,6 +74,7 @@
       "temperature_K_stored",
       "temperature_bound",
       "temperature_printed",
+      "uncertainty_budget",
       "value",
       "value_stored"
     ]
@@ -88,6 +90,7 @@
       "temperature_K_stored",
       "temperature_bound",
       "temperature_printed",
+      "uncertainty_budget",
       "value",
       "value_stored"
     ]
@@ -103,6 +106,7 @@
       "temperature_K_stored",
       "temperature_bound",
       "temperature_printed",
+      "uncertainty_budget",
       "value",
       "value_stored"
     ]
@@ -117,6 +121,7 @@
       "temperature_K",
       "temperature_K_stored",
       "temperature_range_K",
+      "uncertainty_budget",
       "value",
       "value_range",
       "value_stored"

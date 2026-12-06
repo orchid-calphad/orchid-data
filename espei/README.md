@@ -6,7 +6,7 @@ ESPEI-format datasets built from the ORCHID literature values (Version 1, machin
 |---|---:|---:|---:|---|
 | experimental | 1116 | 2380 | 185 | experimental thermochemical tables and phase-composition (ZPF) tables |
 | model | 504 | 782 | 82 | values the papers calculated with a CALPHAD model, TDB (SHA-256) named where known |
-| invariants | 1546 | 5061 | 464 | ZPF datasets from experimental invariant-reaction tables |
+| invariants | 1545 | 5051 | 464 | ZPF datasets from experimental invariant-reaction tables |
 | dft/literature | 783 | 1781 | 91 | literature DFT formation enthalpies, HM_FORM endmember datasets (`solver`) |
 | dft/mp | 1251 | 1251 | 381 | Materials Project on-hull formation energies, HM_FORM endmember datasets |
 | dft/oqmd | 1251 | 1251 | 381 | OQMD on-hull formation energies, HM_FORM endmember datasets |

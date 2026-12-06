@@ -25,8 +25,8 @@
   }
  },
  "totals": {
-  "datasets": 6451,
-  "values": 12506,
+  "datasets": 6450,
+  "values": 12496,
   "by_folder": {
    "experimental": {
     "datasets": 1116,
@@ -39,8 +39,8 @@
     "systems": 82
    },
    "invariants": {
-    "datasets": 1546,
-    "values": 5061,
+    "datasets": 1545,
+    "values": 5051,
     "systems": 464
    },
    "dft/literature": {
@@ -82,7 +82,7 @@
    "experimental/SMR": 5,
    "experimental/SM_FORM": 42,
    "experimental/ZPF": 192,
-   "invariants/ZPF": 1546,
+   "invariants/ZPF": 1545,
    "model/ACR_CU": 21,
    "model/ACR_MO": 11,
    "model/ACR_ZR": 21,
@@ -128,7 +128,7 @@
    "model_phase_rejected_by_label_check": 66,
    "model_phase_rejected_by_label_check;not_espei_ready:literature_gate;zpf_region_inert": 2,
    "model_phase_rejected_by_label_check;zpf_region_inert": 41,
-   "not_accepted": 9,
+   "not_accepted": 10,
    "not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped": 1,
    "not_accepted;temperature_differs_from_release": 1,
    "not_accepted;value_differs_from_release": 2,
@@ -184,7 +184,7 @@
    "formation_magnitude_implausible": 2,
    "gas_without_printed_pressure": 23,
    "model_phase_rejected_by_label_check": 417,
-   "not_accepted": 46,
+   "not_accepted": 47,
    "not_espei_ready:literature_gate": 1246,
    "phase_not_in_target_tdb": 104,
    "phase_rule:compound_property_not_fittable": 701,
@@ -208,7 +208,7 @@
    "experimental/multi_reader": 2324,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
-   "invariants/multi_reader": 5517,
+   "invariants/multi_reader": 5507,
    "invariants/single_reader_text_layer": 32,
    "model/multi_reader": 767,
    "model/single_reader": 7,
@@ -70620,13 +70620,11 @@
     "HCP_A3",
     "LAMG12_D2B",
     "LAMG2_C15",
-    "LAMG3_D03",
-    "LAMG_B2",
     "LIQUID"
    ],
-   "n_values": 6,
+   "n_values": 4,
    "n_values_dropped": 0,
-   "T_min_K": 611.15,
+   "T_min_K": 861.15,
    "T_max_K": 1030.15,
    "evidence_class": "derived",
    "reference": "Zhang 2016, doi:10.1016/j.jallcom.2015.12.105",
@@ -73349,61 +73347,6 @@
    "model_link_basis": null,
    "espei_median_abs_driving_force_J": null,
    "source_dataset": "invariants/MG-PR/MgPr-05Guo.zpf-00.json"
-  },
-  {
-   "path": "derived/invariant-brackets/MG-PR/MgPr-15Wan.zpf-00.json",
-   "folder": "derived/invariant-brackets",
-   "system": "MG-PR",
-   "components": [
-    "MG",
-    "PR",
-    "VA"
-   ],
-   "output": "ZPF",
-   "phases": [
-    "LIQUID",
-    "MG2PR_C15",
-    "MG3PR_D03",
-    "MGPR_B2"
-   ],
-   "n_values": 7,
-   "n_values_dropped": 0,
-   "T_min_K": 887.15,
-   "T_max_K": 1115.15,
-   "evidence_class": "derived",
-   "reference": "Saccone 1993, doi:10.1016/0966-9795(93)90010-s",
-   "bibtex": "saccone1993_81e75f",
-   "dois": [
-    "10.1016/0966-9795(93)90010-s",
-    "10.1016/j.commatsci.2014.11.050"
-   ],
-   "papers": [
-    "doi:10.1016/0966-9795(93)90010-s",
-    "doi:10.1016/j.commatsci.2014.11.050"
-   ],
-   "observation_ids": [],
-   "reader_agreement": {},
-   "reader_agreement_source": null,
-   "caveats": [],
-   "tags": [
-    "derived",
-    "derived_bracket",
-    "orchid",
-    "via_assessment"
-   ],
-   "weight": null,
-   "sigma_unit": null,
-   "sigma_min": null,
-   "sigma_median": null,
-   "sigma_max": null,
-   "sigma_effective_median": null,
-   "sigma_basis_counts": {},
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "invariants/MG-PR/MgPr-15Wan.zpf-00.json"
   },
   {
    "path": "derived/invariant-brackets/MG-PR/MgPr-15Wan.zpf-01.json",
@@ -286372,9 +286315,7 @@
     "multi_reader": 40
    },
    "reader_agreement_source": "release",
-   "caveats": [
-    "Unvalidated ternary data."
-   ],
+   "caveats": [],
    "tags": [
     "experimental",
     "phase_compositions_table",
@@ -332745,9 +332686,7 @@
     "multi_reader": 3
    },
    "reader_agreement_source": "release",
-   "caveats": [
-    "Unvalidated ternary data."
-   ],
+   "caveats": [],
    "tags": [
     "experimental",
     "phase_compositions_table",
@@ -357915,9 +357854,7 @@
     "multi_reader": 1
    },
    "reader_agreement_source": "release",
-   "caveats": [
-    "Unvalidated ternary data."
-   ],
+   "caveats": [],
    "tags": [
     "experimental",
     "invariant_table",
@@ -357979,9 +357916,7 @@
     "multi_reader": 2
    },
    "reader_agreement_source": "release",
-   "caveats": [
-    "Unvalidated ternary data."
-   ],
+   "caveats": [],
    "tags": [
     "experimental",
     "invariant_table",
@@ -413533,9 +413468,9 @@
     "LAMG_B2",
     "LIQUID"
    ],
-   "n_values": 7,
-   "n_values_dropped": 0,
-   "T_min_K": 633.15,
+   "n_values": 6,
+   "n_values_dropped": 1,
+   "T_min_K": 883.15,
    "T_max_K": 1035.15,
    "evidence_class": "experimental",
    "reference": "Zhang 2016, doi:10.1016/j.jallcom.2015.12.105",
@@ -413552,11 +413487,10 @@
     "ORC-EDTYATA6Z5",
     "ORC-EOUY6RPVOW",
     "ORC-XRES74LVWG",
-    "ORC-77YIGMQWPM",
     "ORC-SXBHQQ3OJ7"
    ],
    "reader_agreement": {
-    "multi_reader": 7
+    "multi_reader": 6
    },
    "reader_agreement_source": "release",
    "caveats": [],
@@ -413573,7 +413507,7 @@
    "sigma_max": null,
    "sigma_effective_median": null,
    "sigma_basis_counts": {
-    "zpf": 7
+    "zpf (ESPEI weighs ZPF data by a driving-force tolerance, not a value sigma; no weight set)": 6
    },
    "dft_calibration_stratum": null,
    "tdb": null,
@@ -417529,79 +417463,6 @@
    "model_link_basis": null,
    "espei_median_abs_driving_force_J": null,
    "source_dataset": "db-v2.1/invariants/espei/MgPr-05Guo/zpf-00.json"
-  },
-  {
-   "path": "invariants/MG-PR/MgPr-15Wan.zpf-00.json",
-   "folder": "invariants",
-   "system": "MG-PR",
-   "components": [
-    "MG",
-    "PR",
-    "VA"
-   ],
-   "output": "ZPF",
-   "phases": [
-    "BCC_A2",
-    "DHCP",
-    "LIQUID",
-    "MG12PR_D2B",
-    "MG2PR_C15",
-    "MG3PR_D03",
-    "MG41PR5",
-    "MGPR_B2"
-   ],
-   "n_values": 9,
-   "n_values_dropped": 1,
-   "T_min_K": 773.15,
-   "T_max_K": 1093.15,
-   "evidence_class": "experimental",
-   "reference": "Saccone 1993, doi:10.1016/0966-9795(93)90010-s",
-   "bibtex": "saccone1993_81e75f",
-   "dois": [
-    "10.1016/0966-9795(93)90010-s",
-    "10.1016/j.commatsci.2014.11.050"
-   ],
-   "papers": [
-    "doi:10.1016/0966-9795(93)90010-s",
-    "doi:10.1016/j.commatsci.2014.11.050"
-   ],
-   "observation_ids": [
-    "ORC-H23CRMUAGR",
-    "ORC-2ITE5JPES3",
-    "ORC-633HMZSPJZ",
-    "ORC-XQ7V7UXGOU",
-    "ORC-LCVN4YE7Z7",
-    "ORC-DBEUGDS56C",
-    "ORC-ERNH72RJGY",
-    "ORC-WTLQ63DOVD",
-    "ORC-ZBYV5GVHVC"
-   ],
-   "reader_agreement": {
-    "multi_reader": 9
-   },
-   "reader_agreement_source": "release",
-   "caveats": [],
-   "tags": [
-    "experimental",
-    "invariant_table",
-    "via_assessment",
-    "orchid"
-   ],
-   "weight": null,
-   "sigma_unit": "K (temperature), mole fraction (composition)",
-   "sigma_min": null,
-   "sigma_median": null,
-   "sigma_max": null,
-   "sigma_effective_median": null,
-   "sigma_basis_counts": {
-    "zpf": 9
-   },
-   "dft_calibration_stratum": null,
-   "tdb": null,
-   "tdb_sha256": null,
-   "model_link_basis": null,
-   "espei_median_abs_driving_force_J": null,
-   "source_dataset": "db-v2.1/invariants/espei/MgPr-15Wan/zpf-00.json"
   },
   {
    "path": "invariants/MG-PR/MgPr-15Wan.zpf-01.json",

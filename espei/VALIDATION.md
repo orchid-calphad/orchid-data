@@ -10,12 +10,12 @@ Every file was checked with `espei.datasets.check_dataset` and `clean_dataset` (
 |---|---:|---:|---|
 | experimental | 1116 | 1116 | ok |
 | model | 504 | 504 | ok |
-| invariants | 1546 | 1546 | ok |
+| invariants | 1545 | 1545 | ok |
 | dft/literature | 783 | 783 | ok |
 | dft/mp | 1251 | 1251 | ok |
 | dft/oqmd | 1251 | 1251 | ok |
 | assessed | 643 | 643 | ok |
-| derived/invariant-brackets | 1072 | 1072 | ok |
+| derived/invariant-brackets | 1071 | 1071 | ok |
 | derived/liquid-stability | 421 | 421 | ok |
 
 Invalid files in the final bundle: **0**.
@@ -497,7 +497,7 @@ Liquid-stability systems: above_a_boiling_point 82, element_not_a_condensed_liqu
 | formation_magnitude_implausible: formation enthalpy / Gibbs energy outside [-450, +100] kJ/mol-atom (per-formula value or unit error) | 2 |
 | gas_without_printed_pressure: ZPF region with a gas phase and no printed pressure | 23 |
 | model_phase_rejected_by_label_check: the record's model phase was rejected by the printed-label check (tools/phase_label_check.py; audit round 2, A2 class 1) | 417 |
-| not_accepted: published with extraction_accepted = false | 46 |
+| not_accepted: published with extraction_accepted = false | 47 |
 | not_espei_ready:literature_gate: a literature-level gate (tools/literature_gates.py) marks the published value not_espei_ready or not accepted (e.g. G6 reaction phase / liquid count, a temperature range stored as a point); every such value is excluded | 1246 |
 | phase_not_in_target_tdb: the value's phase has no model in the target TDB (the assessment folder) | 104 |
 | phase_rule:compound_property_not_fittable: physical phase rule: a property of a stoichiometric compound that ESPEI 0.9.1 cannot fit (only HM_FORM / SM_FORM of endmembers) | 701 |
@@ -545,7 +545,7 @@ Datasets dropped (listed in `validation.json`, `dropped_datasets`):
 - `model_phase_rejected_by_label_check`: 66
 - `model_phase_rejected_by_label_check;not_espei_ready:literature_gate;zpf_region_inert`: 2
 - `model_phase_rejected_by_label_check;zpf_region_inert`: 41
-- `not_accepted`: 9
+- `not_accepted`: 10
 - `not_accepted;phase_rule:phase_label_ambiguous;phase_rule:phase_label_not_mapped`: 1
 - `not_accepted;temperature_differs_from_release`: 1
 - `not_accepted;value_differs_from_release`: 2
@@ -655,7 +655,7 @@ Values per folder and output (sigma_effective in ESPEI units):
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |
 | experimental | SM_FORM | 42 | 19 | 23 | 0 | 0 | 0 | 0 | 42 | 7 | 30 | J/mol-atom/K | 0.5 | 1.0 | 1.0 | 1.55 | 5.4 |
 | experimental | ZPF | 1054 | 0 | 0 | 0 | 0 | 1054 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
-| invariants | ZPF | 5549 | 0 | 0 | 0 | 0 | 5549 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
+| invariants | ZPF | 5533 | 0 | 0 | 0 | 0 | 5533 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |
 | model | ACR_CU | 21 | 0 | 0 | 21 | 0 | 0 | 0 | 21 | 0 | 21 | 1 (activity) | 999.9072 | 999.9634 | 1000.0181 | 1000.0375 | 1000.2979 |
 | model | ACR_MO | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 11 | 0 | 11 | 1 (activity) | 999.8504 | 999.9157 | 1000.019 | 1000.082 | 1000.1402 |
 | model | ACR_ZR | 21 | 0 | 0 | 21 | 0 | 0 | 0 | 21 | 0 | 21 | 1 (activity) | 999.724 | 999.9108 | 999.9586 | 1000.0229 | 1000.2174 |
