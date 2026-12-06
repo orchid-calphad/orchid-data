@@ -19,17 +19,17 @@
   "phases/pages/**"
  ],
  "n_files": 1267,
- "total_bytes": 124882874,
+ "total_bytes": 125056712,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 49715,
-   "sha256": "189555e94dcaf4aa20afbd59a44232e3214a9c870a0583c2afd6110cb77be10c"
+   "bytes": 49939,
+   "sha256": "0138c623ce56bb563892f4d68fe81ff16cf4ff8301e9785679929a27ebbe9d88"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13147624,
-   "sha256": "6639bb8f312aaef46adae27710daca9ca36f090bc26beab6808f6cc37862c83b"
+   "bytes": 13321237,
+   "sha256": "09d98bd2daf80e0c50dd7caa222bdd115f83dfb2827a505ebc290bea21d3c479"
   },
   {
    "path": "CITATIONS.json",
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9413,
-   "sha256": "e173a0fba2f276a11d1a6a595ef2ba5508c6581eb537e2bd542a574711aa423f"
+   "bytes": 9414,
+   "sha256": "846aff38bf217c4bbc1e024d06105e5d9f30a5ea7ea201ee127789393366a158"
   },
   {
    "path": "phases/CITATION.cff",
@@ -104,7 +104,7 @@
   {
    "path": "phases/registry.json",
    "bytes": 7814482,
-   "sha256": "58ac2d82fd167dbb48210b2da8a54878362252c7fa156b1f1b12afa9388cf695"
+   "sha256": "ae19a903187d36df99a55d3dbed0109510f0f6e93d5bc94ef62b58b37e20e1ec"
   },
   {
    "path": "phases/registry.jsonld",
@@ -129,7 +129,7 @@
   {
    "path": "phases/structure_types.json",
    "bytes": 915849,
-   "sha256": "3d4488166fe189f8564357598de09701bfb186fa42553074451ae638c11efa43"
+   "sha256": "714235672d461c10d3b7f0edae085b49aba6b0a37fbc6c0304907007044a0993"
   },
   {
    "path": "phases/structure_types.parquet",

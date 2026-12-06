@@ -102,7 +102,7 @@
    "source": "espei/index.json"
   },
   "es_datasets": {
-   "value": 6450,
+   "value": 6665,
    "source": "espei/index.json"
   },
   "es_derived": {
@@ -114,7 +114,7 @@
    "source": "espei/index.json (datasets by folder)"
   },
   "es_experimental": {
-   "value": 1116,
+   "value": 1324,
    "source": "espei/index.json (datasets by folder)"
   },
   "es_invariants": {
@@ -122,15 +122,15 @@
    "source": "espei/index.json (datasets by folder)"
   },
   "es_model": {
-   "value": 504,
+   "value": 511,
    "source": "espei/index.json (datasets by folder)"
   },
   "es_systems": {
-   "value": 690,
+   "value": 691,
    "source": "espei/index.json"
   },
   "es_values": {
-   "value": 12496,
+   "value": 12757,
    "source": "espei/index.json"
   },
   "es_version": {

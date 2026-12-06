@@ -420,7 +420,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 73542
-  download_size: 8330567
+  download_size: 8330209
 - config_name: papers
   features:
   - name: id
@@ -1074,7 +1074,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 9570
-  download_size: 1539769
+  download_size: 1539777
 - config_name: bibliography_edges
   features:
   - name: id
@@ -1605,4 +1605,5 @@ WHERE v.system = 'CU-ZN' LIMIT 20;
 
 
 
-This is the local December correction review package for v2026.10. It contains 73,542 literature observations, 66,260 accepted, 11,143 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,585 datasets and 29,025 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.
+
+This is the local December correction review package for v2026.10. It contains 73,542 literature observations, 66,260 accepted, 11,397 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,800 datasets and 29,286 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.

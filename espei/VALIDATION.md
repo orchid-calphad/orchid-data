@@ -8,7 +8,7 @@ Every file was checked with `espei.datasets.check_dataset` and `clean_dataset` (
 
 | folder | files | loaded by load_datasets | result |
 |---|---:|---:|---|
-| experimental | 1348 | 1348 | ok |
+| experimental | 1324 | 1324 | ok |
 | model | 511 | 511 | ok |
 | invariants | 1545 | 1545 | ok |
 | dft/literature | 783 | 783 | ok |
@@ -650,7 +650,7 @@ Values per folder and output (sigma_effective in ESPEI units):
 | experimental | ACR_ZR | 21 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 21 | 1 (activity) | 2899.1879 | 2899.9849 | 2900.1625 | 2900.3215 | 2900.9534 |
 | experimental | CPM | 357 | 0 | 357 | 0 | 0 | 0 | 0 | 0 | 0 | 357 | J/mol-atom/K | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 |
 | experimental | GMR | 40 | 8 | 32 | 0 | 0 | 0 | 14 | 9 | 8 | 8 | J/mol-atom | 1000.0 | 1200.0 | 1200.0 | 1400.0 | 2000.0 |
-| experimental | HMR | 539 | 302 | 237 | 0 | 0 | 0 | 93 | 427 | 243 | 394 | J/mol-atom | 500.0 | 500.0 | 757.0 | 1000.0 | 10000.0 |
+| experimental | HMR | 515 | 278 | 237 | 0 | 0 | 0 | 93 | 403 | 219 | 374 | J/mol-atom | 500.0 | 500.0 | 1000.0 | 1000.0 | 10000.0 |
 | experimental | HM_FORM | 432 | 238 | 194 | 0 | 0 | 0 | 322 | 13 | 180 | 374 | J/mol-atom | 1000.0 | 3200.0 | 3500.0 | 4200.0 | 13200.0 |
 | experimental | SM | 11 | 0 | 11 | 0 | 0 | 0 | 9 | 0 | 0 | 11 | J/mol-atom/K | 0.7 | 0.7 | 0.7 | 0.7 | 1.0 |
 | experimental | SMR | 15 | 1 | 14 | 0 | 0 | 0 | 0 | 15 | 0 | 14 | J/mol-atom/K | 1.0 | 1.0 | 1.0 | 1.0 | 2.0 |

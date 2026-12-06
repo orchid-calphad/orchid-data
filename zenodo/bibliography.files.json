@@ -19,17 +19,17 @@
   "bibliography/pages/**"
  ],
  "n_files": 13751,
- "total_bytes": 231526320,
+ "total_bytes": 231722615,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 49715,
-   "sha256": "189555e94dcaf4aa20afbd59a44232e3214a9c870a0583c2afd6110cb77be10c"
+   "bytes": 49939,
+   "sha256": "0138c623ce56bb563892f4d68fe81ff16cf4ff8301e9785679929a27ebbe9d88"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13147624,
-   "sha256": "6639bb8f312aaef46adae27710daca9ca36f090bc26beab6808f6cc37862c83b"
+   "bytes": 13321237,
+   "sha256": "09d98bd2daf80e0c50dd7caa222bdd115f83dfb2827a505ebc290bea21d3c479"
   },
   {
    "path": "CITATIONS.json",
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9413,
-   "sha256": "e173a0fba2f276a11d1a6a595ef2ba5508c6581eb537e2bd542a574711aa423f"
+   "bytes": 9414,
+   "sha256": "846aff38bf217c4bbc1e024d06105e5d9f30a5ea7ea201ee127789393366a158"
   },
   {
    "path": "bibliography/CITATION.cff",
@@ -109,7 +109,7 @@
   {
    "path": "bibliography/index.json",
    "bytes": 2881338,
-   "sha256": "8dbf239bc04cf4c805c9ba800fddc0e56d4ef44a3de417e34de9def9092afa86"
+   "sha256": "a8720021c6a382d51f4d92ff9489ab7328f6c41317c8dbaef84a37e7632d6a83"
   },
   {
    "path": "bibliography/orchid-bibliography.bib",
@@ -123,13 +123,13 @@
   },
   {
    "path": "bibliography/papers.csv",
-   "bytes": 7503394,
-   "sha256": "db891da39b87b9d7d262d594f088650277039a422f0d565b8b4473562565434c"
+   "bytes": 7503397,
+   "sha256": "aa46e3b6fc207fc0cae0f9bad8cf4a0e4cad5b40dad43fb28e47c2981ebc22e2"
   },
   {
    "path": "bibliography/papers.jsonl",
-   "bytes": 25048571,
-   "sha256": "8d9a2edf6b11efe0bb8d537b088832c88a936935ee995548aa842c82451459f9"
+   "bytes": 25059794,
+   "sha256": "e34f33a235c2a6ec89076f8d88ac552f996db22ed4233dbe0df1968265f3141e"
   },
   {
    "path": "bibliography/papers.jsonld",
@@ -138,8 +138,8 @@
   },
   {
    "path": "bibliography/papers.parquet",
-   "bytes": 1539769,
-   "sha256": "d1cb90de20a0fb81cd3ab492d5d07da7c3567fabe385afcc3edfd060b65eba2f"
+   "bytes": 1539777,
+   "sha256": "ed3ff3b338253f7dc9d31199312c1425e1ff1330c332e37a2268cdfddf08e82b"
   },
   {
    "path": "bibliography/papers/p0007b4855b697acf.json",
@@ -9053,8 +9053,8 @@
   },
   {
    "path": "bibliography/papers/p2fa6c9afdb88500e.json",
-   "bytes": 8253,
-   "sha256": "ed65cbd9cee5065fd2aad72215b3091ca3c619d34f43a4d9204445d206879d17"
+   "bytes": 8748,
+   "sha256": "a9f0237c3fbb03bc30870b2361ac92af552ed493e0921954be16ea3d7cf9dc23"
   },
   {
    "path": "bibliography/papers/p2fabe9c4240d35ab.json",
@@ -15553,8 +15553,8 @@
   },
   {
    "path": "bibliography/papers/p5295742041cc4d1b.json",
-   "bytes": 16991,
-   "sha256": "dab296ffc96985c4bd99f135c3389a34f54501f070362473434bfd310a550628"
+   "bytes": 17052,
+   "sha256": "1acfe7d036d14fc8669f9286706d3f7f35ef2e9b5ba68342d19e4de242c80679"
   },
   {
    "path": "bibliography/papers/p5295a6d33d455da4.json",
@@ -20618,8 +20618,8 @@
   },
   {
    "path": "bibliography/papers/p6d06f168356b298a.json",
-   "bytes": 19959,
-   "sha256": "542192f14cdb1a577ba8d4c1180e7077d84179919fd0a49ae11581900cf67ccb"
+   "bytes": 20904,
+   "sha256": "63d2a876648de9857b5e8d3c8135310d2d399055548035d0d23f1f67cc45957f"
   },
   {
    "path": "bibliography/papers/p6d0b809af07b785b.json",
@@ -20903,8 +20903,8 @@
   },
   {
    "path": "bibliography/papers/p6ebdda662832ea5b.json",
-   "bytes": 18101,
-   "sha256": "bd9347c66a3e06f43126b8959b4cceae6e4ca22324396471a9deb86bae723e28"
+   "bytes": 25696,
+   "sha256": "cb6e4e5ab94c9b26bb12e4b6a9c805117cfa7709e3c7390e8744286bc64a32cb"
   },
   {
    "path": "bibliography/papers/p6ec5419647b041db.json",
@@ -38543,8 +38543,8 @@
   },
   {
    "path": "bibliography/papers/pce3e9b0ba21a9b92.json",
-   "bytes": 15481,
-   "sha256": "8d76143493a3504d3c09fe24696c2c7a1b0b0ac4045990029c4d8cbb656899fb"
+   "bytes": 17608,
+   "sha256": "6321934d794f08b9f78bebeaf6db90734486a3ac86f816dbd53be664e4866173"
   },
   {
    "path": "bibliography/papers/pce3f8ea2cb2a644a.json",
@@ -47994,7 +47994,7 @@
   {
    "path": "bibliography/parquet.json",
    "bytes": 10365,
-   "sha256": "a3d3892f6492d338015ef9f1087a58188904210b016f04159be9d170a1d81a52"
+   "sha256": "ba1680d9b7a88175dd59f581377cd2f8e0ec14af109462a8ffbbe58d9b4026e0"
   },
   {
    "path": "bibliography/systems/AC-B.json",

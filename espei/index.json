@@ -25,12 +25,12 @@
   }
  },
  "totals": {
-  "datasets": 6689,
-  "values": 12781,
+  "datasets": 6665,
+  "values": 12757,
   "by_folder": {
    "experimental": {
-    "datasets": 1348,
-    "values": 2658,
+    "datasets": 1324,
+    "values": 2634,
     "systems": 187
    },
    "model": {
@@ -77,7 +77,7 @@
    "experimental/ACR_ZR": 21,
    "experimental/CPM": 233,
    "experimental/GMR": 26,
-   "experimental/HMR": 231,
+   "experimental/HMR": 207,
    "experimental/HM_FORM": 421,
    "experimental/SM": 11,
    "experimental/SMR": 5,
@@ -207,7 +207,7 @@
    "zpf_region_inert": 1339
   },
   "reader_agreement": {
-   "experimental/multi_reader": 2602,
+   "experimental/multi_reader": 2578,
    "experimental/single_reader": 9,
    "experimental/single_reader_text_layer": 66,
    "invariants/multi_reader": 5507,
