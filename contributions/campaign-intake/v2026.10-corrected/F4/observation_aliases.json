@@ -1,0 +1,38 @@
+[
+  {
+    "old_id": "ORC-YGA7IGDSYT.4883a2",
+    "new_id": "ORC-YGA7IGDSYT.54cbe0",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contributors",
+      "corrections",
+      "origin",
+      "temperature_K",
+      "temperature_basis"
+    ]
+  },
+  {
+    "old_id": "ORC-DMAPRTZ5PN.8e7adf",
+    "new_id": "ORC-DMAPRTZ5PN.68f0b9",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contributors",
+      "corrections",
+      "origin",
+      "temperature_K",
+      "temperature_basis"
+    ]
+  },
+  {
+    "old_id": "ORC-2LSCEO6CFI.699584",
+    "new_id": "ORC-2LSCEO6CFI.6e3d17",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contributors",
+      "corrections",
+      "origin",
+      "temperature_K",
+      "temperature_basis"
+    ]
+  }
+]
