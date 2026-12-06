@@ -16,18 +16,18 @@
   "CHANGES_v2026.10-corrected.csv"
  ],
  "exclude": [],
- "n_files": 8617,
- "total_bytes": 86546406,
+ "n_files": 8615,
+ "total_bytes": 86259233,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 48814,
-   "sha256": "7f925026a779f8dd9d1e81fe97cf08713207fe9fdc06a33e3616aee67bd0c634"
+   "bytes": 49388,
+   "sha256": "05bf08161c0f19039784a3c966cda329a1c9e778ed85253e497059f8de92dc6a"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 12994198,
-   "sha256": "c6d2e6f1dd2819b4bdd0ef903118a19787b445e58485091ede0199bc0b7ec46f"
+   "bytes": 12742450,
+   "sha256": "82695f5897ca6f4cf903a5c77424acae5e584c3c371f7883728e2ad92ec6dbf4"
   },
   {
    "path": "CITATIONS.json",
@@ -56,8 +56,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9406,
-   "sha256": "fdaf0b62342d3d6f678eeb8079306b6a2163a841e9fc1e9ac2567f31bc413eed"
+   "bytes": 9412,
+   "sha256": "d1f817a27b1de99b8c14fc7ea3fa6db0f125e4641fe00a6414117128c1803202"
   },
   {
    "path": "espei/BORIDE_EVIDENCE_REVIEW.json",
@@ -87,7 +87,7 @@
   {
    "path": "espei/README.md",
    "bytes": 31380,
-   "sha256": "7ca0bfb2299f9617f3e3e85b40088cc84bf94f6d2130bad14a86af099556d7b4"
+   "sha256": "d33913b831bc969cdf2f132c634782a754aba66c22630660985247f0a3750da1"
   },
   {
    "path": "espei/SCHEMA.md",
@@ -102,7 +102,7 @@
   {
    "path": "espei/UNCERTAINTY_SUMMARY.md",
    "bytes": 5413,
-   "sha256": "49508a2a448bd609d8d13d53bfc8f20ddf97d6c9ae6f78c18d5b8dfa3bcf9ec0"
+   "sha256": "587632b07681cbbb4bae17a0920ef6b4b3c30526df55a126e77817aa597dd65e"
   },
   {
    "path": "espei/UPSTREAM_CORRECTIONS.md",
@@ -111,8 +111,8 @@
   },
   {
    "path": "espei/VALIDATION.md",
-   "bytes": 65354,
-   "sha256": "071956518383f0f74f3c05917315129a25783ac9258248a7b017c6d3b85c6eb6"
+   "bytes": 65355,
+   "sha256": "341b5eec7f854456a5e0e5da5b953c2d55b55947a5db60f4985bc8a14b350146"
   },
   {
    "path": "espei/assessed/AG-AL/AgAl-04Wit.AG-AL-p46.json",
@@ -6891,8 +6891,8 @@
   },
   {
    "path": "espei/derived/invariant-brackets/LA-MG/LaMg-16Zha.zpf-03.json",
-   "bytes": 10924,
-   "sha256": "19b12fd43cb7f2c7dcdf589a42fbd7bec8cf3bdfd94b0b6f3085581544133be8"
+   "bytes": 8243,
+   "sha256": "c7bcb29d1674d4776fa6410ac6f3f087b7e9b0de6ecf72403d9cf35e6cfe69f8"
   },
   {
    "path": "espei/derived/invariant-brackets/LA-MG/LaMg-16Zha.zpf-05.json",
@@ -7138,11 +7138,6 @@
    "path": "espei/derived/invariant-brackets/MG-PR/MgPr-05Guo.zpf-00.json",
    "bytes": 13897,
    "sha256": "e7c3d5a71a43ed4a33dc5343b625920c296486dd077db9657c67947beccbbf17"
-  },
-  {
-   "path": "espei/derived/invariant-brackets/MG-PR/MgPr-15Wan.zpf-00.json",
-   "bytes": 12114,
-   "sha256": "fc8913f2274e0125cea21c082d32e1ac03c991c21ba664496a388a45cac2498b"
   },
   {
    "path": "espei/derived/invariant-brackets/MG-PR/MgPr-15Wan.zpf-01.json",
@@ -32831,13 +32826,13 @@
   },
   {
    "path": "espei/index.csv",
-   "bytes": 4587881,
-   "sha256": "ce8d86e51c69cd70d144869483166914fc75c5b3c24464ec60959fd66a44700d"
+   "bytes": 4586762,
+   "sha256": "edcc87f4ecb8da96b90928ec5eb3d413111c1d4fd43062048581220627ed734e"
   },
   {
    "path": "espei/index.json",
-   "bytes": 11579241,
-   "sha256": "e7668ff8bd6a28295e7fc27714ccbe284e8e8171adebeab8086410914397be85"
+   "bytes": 11576329,
+   "sha256": "87724191fcaaf3ff37e12bfc85e0d5017a624e462ea5cce5ff01584ddaf320f2"
   },
   {
    "path": "espei/invariants/AG-AL/AgAl-04Wit.zpf-00.json",
@@ -37951,8 +37946,8 @@
   },
   {
    "path": "espei/invariants/LA-MG/LaMg-16Zha.zpf-03.json",
-   "bytes": 13153,
-   "sha256": "51121930a5e917dde604ffd893771eb3d881dcaaa6a83863bd612d67b47c2276"
+   "bytes": 11555,
+   "sha256": "a214a3d7b8dd063e42780d3fa8be60165ca57b3cbd80a2ab331a00960b011d47"
   },
   {
    "path": "espei/invariants/LA-MG/LaMg-16Zha.zpf-05.json",
@@ -38258,11 +38253,6 @@
    "path": "espei/invariants/MG-PR/MgPr-05Guo.zpf-00.json",
    "bytes": 17742,
    "sha256": "ad81322ea04579b5598efe98ac318086d6cccd21d65b01e97572a98046edbc55"
-  },
-  {
-   "path": "espei/invariants/MG-PR/MgPr-15Wan.zpf-00.json",
-   "bytes": 15845,
-   "sha256": "052fb24205b12d4e0f95b054b31092fc2852afc7f762cbb859e0a21d91bf51ce"
   },
   {
    "path": "espei/invariants/MG-PR/MgPr-15Wan.zpf-01.json",
@@ -43096,13 +43086,13 @@
   },
   {
    "path": "espei/validation.json",
-   "bytes": 4372757,
-   "sha256": "36d2a0fac7553e4313e167ba800bf1fc6720ec2d30126ac572edaf360ee84a8f"
+   "bytes": 4373020,
+   "sha256": "665a70781129d8eba8d422abf416968320f6edf8c7e13698a087a9b3319fb291"
   },
   {
    "path": "zenodo/espei.metadata.json",
    "bytes": 14484,
-   "sha256": "ecad3e8877304118411d31ea0efa7642cac1f39d0631ff19c9042c4b7a1cd6e5"
+   "sha256": "f4e9895bbaf08e3f604fad3e53eb33af26c45bb2363e33198eb7c96479cd9d04"
   }
  ]
 }

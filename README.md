@@ -1,6 +1,7 @@
 # ORCHID data
 
-This is the incomplete December correction review package for v2026.10. It contains 73,542 literature observations, 66,261 accepted, 11,154 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,587 datasets and 29,044 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the applied and pending corrections.
+This is the local December correction review package for v2026.10. It contains 73,542 literature observations, 65,365 accepted, 11,143 ESPEI-ready and 1,892 certified; the full ESPEI index has 8,585 datasets and 29,025 values. See CHANGELOG.md and CHANGES_v2026.10-corrected.csv for the corrections and retained source conflicts.
+
 
 Open data of the **ORCHID** project (Open Repository for CALPHAD Hypotheses, Intelligence, and Discovery),
 served at <https://data.orchid-project.org> and browsable at <https://orchid-project.org>.

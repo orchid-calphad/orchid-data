@@ -25,17 +25,17 @@
   "literature/kim2017_crosscheck.*"
  ],
  "n_files": 1517,
- "total_bytes": 330231089,
+ "total_bytes": 324541866,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 48814,
-   "sha256": "7f925026a779f8dd9d1e81fe97cf08713207fe9fdc06a33e3616aee67bd0c634"
+   "bytes": 49388,
+   "sha256": "05bf08161c0f19039784a3c966cda329a1c9e778ed85253e497059f8de92dc6a"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 12994198,
-   "sha256": "c6d2e6f1dd2819b4bdd0ef903118a19787b445e58485091ede0199bc0b7ec46f"
+   "bytes": 12742450,
+   "sha256": "82695f5897ca6f4cf903a5c77424acae5e584c3c371f7883728e2ad92ec6dbf4"
   },
   {
    "path": "CITATIONS.json",
@@ -49,8 +49,8 @@
   },
   {
    "path": "DATASET_CARD.md",
-   "bytes": 61985,
-   "sha256": "eb3affab362b616140adb2357a3455b1159f6e5b1cb9751dd6e167ab1cb40c06"
+   "bytes": 61991,
+   "sha256": "5d7264ed2d1e94432e13477c8b0b9312dbb5e0b6da2feffd2a07661b92215b61"
   },
   {
    "path": "LICENSE",
@@ -69,8 +69,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 9406,
-   "sha256": "fdaf0b62342d3d6f678eeb8079306b6a2163a841e9fc1e9ac2567f31bc413eed"
+   "bytes": 9412,
+   "sha256": "d1f817a27b1de99b8c14fc7ea3fa6db0f125e4641fe00a6414117128c1803202"
   },
   {
    "path": "literature/BORIDE_EVIDENCE_REVIEW.json",
@@ -134,18 +134,18 @@
   },
   {
    "path": "literature/index.json",
-   "bytes": 448006,
-   "sha256": "f56e7133930d28f5aefb7506de3fc64aac1e32cacb8c700cdfe6606ae952b621"
+   "bytes": 447971,
+   "sha256": "475187ed46d5f8225c9d25790a9a7713c6ddd9786cb9ab2c306c3d82fe073c70"
   },
   {
    "path": "literature/orchid-literature.csv.gz",
-   "bytes": 11189126,
-   "sha256": "6933c5b49fc88485c4ac8d0bf95825271f59f95490836a3dd96125e1b2074f36"
+   "bytes": 11093733,
+   "sha256": "e7502f92cdf3c71a41d67e9448dd0cdfced78f2d8dbe4324811b9eb37c7e8038"
   },
   {
    "path": "literature/orchid-literature.jsonl.gz",
-   "bytes": 10941563,
-   "sha256": "7224d44b600e6d84585ebdd46c06b770f04b9ce81d015e6b1641d97759ae3fd7"
+   "bytes": 10836037,
+   "sha256": "262eac818fb5b77a3097ba6a55e3ed72cdddb331696ad5221d0eea34466d006a"
   },
   {
    "path": "literature/papers.json",
@@ -155,7 +155,7 @@
   {
    "path": "literature/quality_fixes.json",
    "bytes": 6171176,
-   "sha256": "69317baa0fa0d5a30865094805fc31e1e713d1ac47309a395f1c692ba3fab37b"
+   "sha256": "ebce9f27ddf3c03b1509d929f25621c727e7975598ed37c28365901271dc5b47"
   },
   {
    "path": "literature/systems/AG-AL-CU.json",
@@ -164,8 +164,8 @@
   },
   {
    "path": "literature/systems/AG-AL.json",
-   "bytes": 367019,
-   "sha256": "1592ae3c29514d8712bc949db543776d1187a99685cf476b41442236a0c8c56d"
+   "bytes": 367186,
+   "sha256": "246d68160321d9bcce601acd6d5eddea1cc5f790a922fedce4566a8668c40550"
   },
   {
    "path": "literature/systems/AG-AU-GE.json",
@@ -184,8 +184,8 @@
   },
   {
    "path": "literature/systems/AG-AU-SN.json",
-   "bytes": 401448,
-   "sha256": "ec9152e275cd111334b0b25bc08e0b0727ebbc101b6548172d5010aa9bb71ad5"
+   "bytes": 248263,
+   "sha256": "55ec0c1b2d96caf634a89ee0966723d600236efc2cb999d658f169496c8f5d11"
   },
   {
    "path": "literature/systems/AG-AU.json",
@@ -219,8 +219,8 @@
   },
   {
    "path": "literature/systems/AG-CA.json",
-   "bytes": 570518,
-   "sha256": "2d0ba9ebc4c632bd76ffb29fbc1c47452e6da5577c6d1979296e21995c78401b"
+   "bytes": 324398,
+   "sha256": "81a7587b80f6681e5aed5ff462fa64ace0d558325bf7586f8b4de758f0191096"
   },
   {
    "path": "literature/systems/AG-CD-IN.json",
@@ -249,8 +249,8 @@
   },
   {
    "path": "literature/systems/AG-CR-ZR.json",
-   "bytes": 525042,
-   "sha256": "52cb605eb4ffa10a39b394d091e9fca5a1716f27fbeae9ac4e2ce05b3eecc94f"
+   "bytes": 254288,
+   "sha256": "e1bca408e9efbf066a79be5916e35bd3f31d20335e9ce3dadb8b26b08a1d3bde"
   },
   {
    "path": "literature/systems/AG-CR.json",
@@ -314,8 +314,8 @@
   },
   {
    "path": "literature/systems/AG-GD.json",
-   "bytes": 153717,
-   "sha256": "e04b8ced5e9e63ebe2cb67c18f423c68fc432e07a715f920d73f12672f108192"
+   "bytes": 153884,
+   "sha256": "c5d89203a5e675b1c53527e9207aacbb06a4b11b860164d97812637eba729933"
   },
   {
    "path": "literature/systems/AG-GE-NI.json",
@@ -374,18 +374,18 @@
   },
   {
    "path": "literature/systems/AG-ND.json",
-   "bytes": 296776,
-   "sha256": "e265fb1fa6fdf722cf8c654b9495c76d2b1ea2299bf6ab796d02cf5c80804853"
+   "bytes": 296943,
+   "sha256": "44ca9db9cd1e2180a7db4c9d958fd6a04a72c6026ef421df65e4ab372c4598be"
   },
   {
    "path": "literature/systems/AG-NI.json",
-   "bytes": 83241,
-   "sha256": "37ba54a79196f0b340875181e4af52009df5d1cd42ec2653939a12e57906a65e"
+   "bytes": 83575,
+   "sha256": "9a29748a7ebdfc184028ea02cbf8aa07771410267ff229055d42093076c636a9"
   },
   {
    "path": "literature/systems/AG-O.json",
-   "bytes": 285424,
-   "sha256": "96edf83709d2bdd5ac3d2fcaaf48e52aa5fec93493037eea2eddbe8e8967aa8c"
+   "bytes": 285758,
+   "sha256": "2d2a7a34b8f8b549d806539f5aa9aff375efc85d6c80f85fe5f487bc7b4098eb"
   },
   {
    "path": "literature/systems/AG-OS.json",
@@ -404,8 +404,8 @@
   },
   {
    "path": "literature/systems/AG-PB.json",
-   "bytes": 1701238,
-   "sha256": "7ec9efde05b2f8794291d8e2c43dcf42fd1bacd5e726fa19f0d5fe788f6f6c45"
+   "bytes": 1701572,
+   "sha256": "734f3c30c8d163324cae8c48c46b8e1a7fd0cadc0d047962a13ef387ccf4ab2b"
   },
   {
    "path": "literature/systems/AG-PD.json",
@@ -454,8 +454,8 @@
   },
   {
    "path": "literature/systems/AG-SE.json",
-   "bytes": 457513,
-   "sha256": "7dbcb42b8f4830f20ee21793f5cb4ac289623da14e74af5c834b851f61281f1b"
+   "bytes": 457680,
+   "sha256": "ca80c2a1b3035eb9d5358dec45fded06b0a5d3b4a5308c0805c5c2302fb27f27"
   },
   {
    "path": "literature/systems/AG-SI.json",
@@ -549,8 +549,8 @@
   },
   {
    "path": "literature/systems/AL-B.json",
-   "bytes": 169634,
-   "sha256": "9f75c50a517aa4b9042622cf383c37f61f60253adf95a0fe2068e5c2f05d1f6f"
+   "bytes": 169968,
+   "sha256": "077884eb13fda6de11b980d05bc0a97dc559af13ec11df5ac0417b25379bde3c"
   },
   {
    "path": "literature/systems/AL-BA.json",
@@ -559,8 +559,8 @@
   },
   {
    "path": "literature/systems/AL-BE.json",
-   "bytes": 20581,
-   "sha256": "97b3b8c9d67a6d8346037b011e12d32562fb63ee64ce3a97c46354f84fa1dd58"
+   "bytes": 21082,
+   "sha256": "a031078b490d8878512a090393ec7e57e922255c3d3a58bc3a02aca52c646d4a"
   },
   {
    "path": "literature/systems/AL-BI.json",
@@ -589,8 +589,8 @@
   },
   {
    "path": "literature/systems/AL-C.json",
-   "bytes": 267619,
-   "sha256": "e816cc12f163b429360b36d0c142f46ca285aca0549e54c36891dfa400fc34a0"
+   "bytes": 268621,
+   "sha256": "5a78fc06f2dec0db4fef66a2ad564b0ec83b5960fb42bb73c366259b5274896d"
   },
   {
    "path": "literature/systems/AL-CA-MG.json",
@@ -614,8 +614,8 @@
   },
   {
    "path": "literature/systems/AL-CD.json",
-   "bytes": 218109,
-   "sha256": "b6d49bada4703089a1c70337b6588c400397a4b6027184092d8ec034cefe0da7"
+   "bytes": 218276,
+   "sha256": "16dbda3eab2e51717a4eada05b3b758aa64eaa5e396ac92a97ad4440eaa900fb"
   },
   {
    "path": "literature/systems/AL-CE-CU.json",
@@ -804,8 +804,8 @@
   },
   {
    "path": "literature/systems/AL-FE.json",
-   "bytes": 1000803,
-   "sha256": "86bcb20c422edce1433c9054bf96fcd4fa325df5985602d11002590c3f9ad250"
+   "bytes": 1000970,
+   "sha256": "ba81505249af16f20b4698cd7e236f532ea59dd2a7018d7d0f67d19a575746c0"
   },
   {
    "path": "literature/systems/AL-GA-GE.json",
@@ -829,8 +829,8 @@
   },
   {
    "path": "literature/systems/AL-GD-LA-NI.json",
-   "bytes": 83415,
-   "sha256": "4b390642526514657bf48771e8a8dd4aac4a70e99681db207a945d93a2c70e63"
+   "bytes": 28989,
+   "sha256": "94660e23a6f445c16ec9d9e8c388d2b599e6551014d4908da0113c5bbec6f475"
   },
   {
    "path": "literature/systems/AL-GD.json",
@@ -859,8 +859,8 @@
   },
   {
    "path": "literature/systems/AL-H.json",
-   "bytes": 53933,
-   "sha256": "5fb420df84a29cd1927ba45371ef04f54882ebf369294756bc5093100b935df4"
+   "bytes": 54100,
+   "sha256": "0a4795683c0502d5e7b9faa5e73badf09284b7ee73053dc08561db6343c50715"
   },
   {
    "path": "literature/systems/AL-HF-NI.json",
@@ -949,8 +949,8 @@
   },
   {
    "path": "literature/systems/AL-MG-ZN.json",
-   "bytes": 643438,
-   "sha256": "11131963c310e293434e179e42c805e62114c6573c8e5b233ed11e898eeae742"
+   "bytes": 604930,
+   "sha256": "94f8ed476ca751b40c4ad8eec63f65dd4e32015f5e37fe78667d6a78eb344b77"
   },
   {
    "path": "literature/systems/AL-MG.json",
@@ -989,8 +989,8 @@
   },
   {
    "path": "literature/systems/AL-N.json",
-   "bytes": 161551,
-   "sha256": "75e70e56ccef93734618e4c04a6c9de8164f6d582011cb41bf07de8338bac2fc"
+   "bytes": 161885,
+   "sha256": "78d41a3569e09f9faa46e9a3f6ef55674d95379976fdae2308060ce073a4d7ca"
   },
   {
    "path": "literature/systems/AL-NA.json",
@@ -1014,18 +1014,18 @@
   },
   {
    "path": "literature/systems/AL-NB-TI.json",
-   "bytes": 1342232,
-   "sha256": "7f111c64a2b924c07e43aab7a1c39890dc365aebcc368a86fcd18e3a84fdbd39"
+   "bytes": 1318678,
+   "sha256": "a6667004ae4e57f36e0d780a3a5596e35e3e69074e26ecd0fa39b3e31192edff"
   },
   {
    "path": "literature/systems/AL-NB.json",
-   "bytes": 406715,
-   "sha256": "eeac04214ec98170bd141fa727fad7e51121b9d5ae8f1004b794e1a7ca02dcee"
+   "bytes": 407049,
+   "sha256": "7a19dd4df79e5bfc79d3419f24c283e2b441d4d71d5ead02ab4c132aabba0a04"
   },
   {
    "path": "literature/systems/AL-ND.json",
-   "bytes": 104902,
-   "sha256": "c962e7f9a69659e4e46ce35ad02c84d514dbac439e95c8bccf2471b6845e8a4c"
+   "bytes": 105570,
+   "sha256": "3f761aecf5e7deedb5281d9dd19d07ac99db994e838a1de7ba382037b7b79e6a"
   },
   {
    "path": "literature/systems/AL-NI-PR.json",
@@ -1124,8 +1124,8 @@
   },
   {
    "path": "literature/systems/AL-RE.json",
-   "bytes": 163549,
-   "sha256": "e4e7ecc64b460d6c2a53d31596517644a1898702283aebdf3324f6f47f594004"
+   "bytes": 164217,
+   "sha256": "092b360e7d47698ca793b36bc06f83118ac7ab7c6a0708b100659cbc3a3407ef"
   },
   {
    "path": "literature/systems/AL-RU.json",
@@ -1164,8 +1164,8 @@
   },
   {
    "path": "literature/systems/AL-SC.json",
-   "bytes": 454507,
-   "sha256": "3d632aeea441b654896ca9053170a2579516c0641bf522ec4a7af13e0b7a02e0"
+   "bytes": 410523,
+   "sha256": "e4b34292248d52e047398a7656625dc2c27200b110bcc182d5667273589b634e"
   },
   {
    "path": "literature/systems/AL-SE.json",
@@ -1194,13 +1194,13 @@
   },
   {
    "path": "literature/systems/AL-SR.json",
-   "bytes": 461025,
-   "sha256": "661dd66f03d51d77f92f65b20eb1b39fd638dd506c51ba71a67889dbc40f263c"
+   "bytes": 461192,
+   "sha256": "1a86aceeba1771fb26d33604e98601ad75d16ab2875924eacc10c837c743ec71"
   },
   {
    "path": "literature/systems/AL-TA.json",
-   "bytes": 925942,
-   "sha256": "c8e5a8a2f2cd0a470ba4d2a435dc9ef63f1df10dfb050fe2877ec41e947b7444"
+   "bytes": 926276,
+   "sha256": "96e41ff916c40c59ca1a98b7e8a7fafcce37ce5942f4c581557e7f438b97631e"
   },
   {
    "path": "literature/systems/AL-TE.json",
@@ -1214,8 +1214,8 @@
   },
   {
    "path": "literature/systems/AL-TI.json",
-   "bytes": 1542993,
-   "sha256": "982e7bce7411b81eb1cd9ae66278842454d6460ef5b4da0946eabad9b7aa50bf"
+   "bytes": 1543327,
+   "sha256": "331890eb2482578a066b1ed26fa31346835a1085dfe4b618f624f603125a5035"
   },
   {
    "path": "literature/systems/AL-TL.json",
@@ -1259,13 +1259,13 @@
   },
   {
    "path": "literature/systems/AL-ZR.json",
-   "bytes": 1827595,
-   "sha256": "d7947381333511f99881d547816e376510765a62b2f10e1d929e4d5b28a09f25"
+   "bytes": 1821533,
+   "sha256": "bfde297db284d3c3dbf84eeefec7e8105ef367a6b2a24d5b248eee131025970d"
   },
   {
    "path": "literature/systems/AL-ZR.part2.json",
-   "bytes": 1164480,
-   "sha256": "23adf76901d569204178674a8ec341ccbb101e3f8902539507095b3bb6259c13"
+   "bytes": 969940,
+   "sha256": "2780f33cad3108be90a08e0ecfa275ed803c29d692f00d7233fad3c63a3d7686"
   },
   {
    "path": "literature/systems/AL.json",
@@ -1319,8 +1319,8 @@
   },
   {
    "path": "literature/systems/AS-GA-GE.json",
-   "bytes": 425873,
-   "sha256": "608cbff6a5aa3ce66fe50ae8bebe614e81b9e10d5478127120ad270f179032e8"
+   "bytes": 128173,
+   "sha256": "6fc1b38041a3c44bc1e55d48eadee12d1484c0990ce9bd4c7f25135b255c12c1"
   },
   {
    "path": "literature/systems/AS-GA.json",
@@ -1379,8 +1379,8 @@
   },
   {
    "path": "literature/systems/AU-BI-SN.json",
-   "bytes": 292025,
-   "sha256": "3967fc89528bbe1bfb07894c87aa9a3300032a46f364ac32b66ff2ab4dab326c"
+   "bytes": 191382,
+   "sha256": "fcafa807f0468bdb65e66a8e87f2a925cb0eabba0129cad5936e9c05e6ef1b14"
   },
   {
    "path": "literature/systems/AU-BI.json",
@@ -1429,8 +1429,8 @@
   },
   {
    "path": "literature/systems/AU-FE.json",
-   "bytes": 35448,
-   "sha256": "b1a42c1e41e705afbfd45ed1431e4e09fb50bc38c04d251d6433c8d774b53778"
+   "bytes": 37703,
+   "sha256": "7d804d29d1db7a3be9356d60ce4ed0b02c8a8228fc4eb9a28915576223eef300"
   },
   {
    "path": "literature/systems/AU-GA-IN.json",
@@ -1534,8 +1534,8 @@
   },
   {
    "path": "literature/systems/AU-RU.json",
-   "bytes": 90121,
-   "sha256": "cbae4ace5ba5ee4d7136404815537b2257dbe7b34ae1bcd5e32e518ed3f1d071"
+   "bytes": 95609,
+   "sha256": "163c985ad898e9b67127fcdd2082457ad96248d0b53273ae910dbf2a0c23f082"
   },
   {
    "path": "literature/systems/AU-SB-SI.json",
@@ -1574,8 +1574,8 @@
   },
   {
    "path": "literature/systems/AU-TE.json",
-   "bytes": 161424,
-   "sha256": "f0772fef4b04dc2f0acbaae91716a980c373400332ea586af607d8d51f0812a4"
+   "bytes": 161591,
+   "sha256": "8286fdd38736ec3c82c7daf87609b1f5d16f5a6ed93a68a8a8a0b24f2b764800"
   },
   {
    "path": "literature/systems/AU-TH.json",
@@ -1939,8 +1939,8 @@
   },
   {
    "path": "literature/systems/BA-BI.json",
-   "bytes": 253032,
-   "sha256": "672dd353c440a0e1367ad67459037f276467f5a23cef39c0bee2f72e9bba61aa"
+   "bytes": 253294,
+   "sha256": "116122bf4ab54dee5026026acb27902ede1068d198e38a8322c1ebf0c7358e63"
   },
   {
    "path": "literature/systems/BA-CA.json",
@@ -1969,8 +1969,8 @@
   },
   {
    "path": "literature/systems/BA-O.json",
-   "bytes": 352246,
-   "sha256": "be9a4234159ad11dbd1c992a26f49e96e059ae871cf2a4380da7e53a2c3529fa"
+   "bytes": 352580,
+   "sha256": "2ca6842229334e54990b0ffd2862866a92805d19fe7b2a57992cc47b14f13589"
   },
   {
    "path": "literature/systems/BA-PB.json",
@@ -2089,8 +2089,8 @@
   },
   {
    "path": "literature/systems/BI-FE-SB.json",
-   "bytes": 235161,
-   "sha256": "efff5585f8519971db45a278eb717952d9e597b4d447b9bef31a61415c9890dc"
+   "bytes": 124568,
+   "sha256": "61bcb9efb5a7dac4b7b821bf2b73f7a9ee60ff21835383369cd4ed6a19e561ed"
   },
   {
    "path": "literature/systems/BI-FE-SN.json",
@@ -2104,8 +2104,8 @@
   },
   {
    "path": "literature/systems/BI-FE.json",
-   "bytes": 61743,
-   "sha256": "a993a02d7ef1e416812ae9171b52330d1dae84859a1431a92ee88d946274b488"
+   "bytes": 57426,
+   "sha256": "45d2ebf0c3d64e77b8a46926cb85704d4c78e051a241b733488a52cfd28e3628"
   },
   {
    "path": "literature/systems/BI-GD.json",
@@ -2154,8 +2154,8 @@
   },
   {
    "path": "literature/systems/BI-IN.json",
-   "bytes": 81198,
-   "sha256": "9c47ee4373255f18363b19b35875566a0e1b23330963de5db1f10e15f7de9ecb"
+   "bytes": 81329,
+   "sha256": "84a49db9a9343fa68d363e3e45a36be36c8853f7c831e962e9a568eb9cc49c10"
   },
   {
    "path": "literature/systems/BI-K.json",
@@ -2179,8 +2179,8 @@
   },
   {
    "path": "literature/systems/BI-MG-SB.json",
-   "bytes": 272834,
-   "sha256": "d01809e4b54ca54f7a0e6b38956c9b43953f0ff176fad972892b8c970c93da92"
+   "bytes": 148345,
+   "sha256": "d21d0ce984588850036122688eabefa3e9f95184372070cbc8c7fea37d940a8b"
   },
   {
    "path": "literature/systems/BI-MG.json",
@@ -2189,8 +2189,8 @@
   },
   {
    "path": "literature/systems/BI-MN.json",
-   "bytes": 115329,
-   "sha256": "eba05a4990f2a3ad05d2f414ffa34799a7261757fbad5e856d318c48b826184e"
+   "bytes": 115496,
+   "sha256": "8831e5b7a12e61245bfa60318288d44f5f296c6c5646e4d480bc84209bdd7ba3"
   },
   {
    "path": "literature/systems/BI-NA.json",
@@ -2199,8 +2199,8 @@
   },
   {
    "path": "literature/systems/BI-ND.json",
-   "bytes": 98131,
-   "sha256": "f498546004baae5509c2702e419d865088db3f7e3b80388319574acccddfc000"
+   "bytes": 98262,
+   "sha256": "bb8f245ccf6d6fb029fc03160ced6526f0db2794b3165ca3a7b8cf3c5f267a36"
   },
   {
    "path": "literature/systems/BI-NI-SN.json",
@@ -2269,8 +2269,8 @@
   },
   {
    "path": "literature/systems/BI-SB.json",
-   "bytes": 12463,
-   "sha256": "02c537ad3238ed23fda9e05ed774510c0ca020df4db16a313278880d3c5b4cda"
+   "bytes": 12797,
+   "sha256": "7d40d80ff51a795edc27bdc4416935348729972a0bd937162334c3fbfbe69adc"
   },
   {
    "path": "literature/systems/BI-SE-TE.json",
@@ -2304,8 +2304,8 @@
   },
   {
    "path": "literature/systems/BI-TE.json",
-   "bytes": 996395,
-   "sha256": "f61cd8f06cfe58c7747c33895435a119eb1710b19bdfbfb9fd6b7f0bce2793f6"
+   "bytes": 627865,
+   "sha256": "fc66d92e6855e22c4dd366bb6d4c7ba8f5f53d6ceb4a0794d91d2d9791d91ea4"
   },
   {
    "path": "literature/systems/BI-TI.json",
@@ -2394,8 +2394,8 @@
   },
   {
    "path": "literature/systems/C-CR.json",
-   "bytes": 497967,
-   "sha256": "a368ef47e7a5c3c2aaa8316002603fc2c6a1661a2166e1e0b39f192a038ad5a6"
+   "bytes": 498134,
+   "sha256": "85cb4a71d0aa21a10f63e04873379122baf8bcea6885ce05e0aca738026783b4"
   },
   {
    "path": "literature/systems/C-CU-FE-H-NI-O.json",
@@ -2449,8 +2449,8 @@
   },
   {
    "path": "literature/systems/C-LI-SI.json",
-   "bytes": 155793,
-   "sha256": "433b4dc5a23adf61700fa36435ef1e6260eba66af190b23bbb7c2fde2323ae78"
+   "bytes": 84697,
+   "sha256": "4aa96418260dd0ea1595d998ad2233b8bdfdf155d93e9cc80b5c462eb7ff5588"
   },
   {
    "path": "literature/systems/C-LI.json",
@@ -2589,8 +2589,8 @@
   },
   {
    "path": "literature/systems/CA-CE-MG.json",
-   "bytes": 268568,
-   "sha256": "fd1fc1850beb67ea779ea39e7b15e6721643c47eef9d37aaedc7f5e24c2949b1"
+   "bytes": 213012,
+   "sha256": "16ed6d76eae88947d611d35ba105e63a62e9b4003a219e7e5cb92bec4d08a5ec"
   },
   {
    "path": "literature/systems/CA-CE.json",
@@ -2609,8 +2609,8 @@
   },
   {
    "path": "literature/systems/CA-FE.json",
-   "bytes": 15150,
-   "sha256": "a42beebed571560c9ce7a0fa877ae7244cbe968395eec8b7d52b73e47193a1c5"
+   "bytes": 15651,
+   "sha256": "e9c57a2a72fdbc4354ac707061896e918103c43c98422b5c0acef4b9b73b3780"
   },
   {
    "path": "literature/systems/CA-GA.json",
@@ -2674,8 +2674,8 @@
   },
   {
    "path": "literature/systems/CA-MG-SI.json",
-   "bytes": 484275,
-   "sha256": "6d51e8d53e3666ae53ea9678f459c6aad58d577e2bf713406d8b157cb459fba5"
+   "bytes": 332487,
+   "sha256": "634f33a5361f829b328485c59473371b37269d1da042f9eb014b59cdf712f6e6"
   },
   {
    "path": "literature/systems/CA-MG-SN.json",
@@ -2704,8 +2704,8 @@
   },
   {
    "path": "literature/systems/CA-O-SI.json",
-   "bytes": 446517,
-   "sha256": "18c5b1c9a63c4a96d96fa82f367850da715b08d6140bcc003cfbc1786fe920fb"
+   "bytes": 426641,
+   "sha256": "59becd6f1922dbded3f70a6979884fc5cc2f38ecf225058c313f527dbf11487f"
   },
   {
    "path": "literature/systems/CA-O.json",
@@ -2784,8 +2784,8 @@
   },
   {
    "path": "literature/systems/CD-GD.json",
-   "bytes": 398790,
-   "sha256": "80d50368a9c4d7a29ed0eafa11f31c20edb4b0870a4df031b0c32810ddf262b3"
+   "bytes": 399458,
+   "sha256": "997780a486401f0b284d7daf3248448b3dbfdc036c467477ef6960d48f744943"
   },
   {
    "path": "literature/systems/CD-HG.json",
@@ -2999,8 +2999,8 @@
   },
   {
    "path": "literature/systems/CE-NI.json",
-   "bytes": 661889,
-   "sha256": "1f75d2b1c03d3612b9a77cc032dce520327724e51a0e1c6869ef3773be040bce"
+   "bytes": 662056,
+   "sha256": "c4048adb1c9733e49557bd7617c475de0b4f70ed878113396ebc566c6d08122b"
   },
   {
    "path": "literature/systems/CE-O.json",
@@ -3124,8 +3124,8 @@
   },
   {
    "path": "literature/systems/CO-CU.json",
-   "bytes": 269833,
-   "sha256": "87ca6ce269636cb760a34ab8ce31a8e6580ab4bda70286e2d0e6bc3008b48a82"
+   "bytes": 270000,
+   "sha256": "3cccbc84af24bc61fd48d4cc8faf6f75b8f27596a883718993bb5fa2d2632618"
   },
   {
    "path": "literature/systems/CO-ER.json",
@@ -3159,8 +3159,8 @@
   },
   {
    "path": "literature/systems/CO-GD.json",
-   "bytes": 154045,
-   "sha256": "55f33320edd165ac743006de6bdc3284abde915b8366c153825ed963d726e31c"
+   "bytes": 154212,
+   "sha256": "6b7383a75964cbc6ffc2d85b4b11607e307d2caf13d9f47d716d9b8de0187d5e"
   },
   {
    "path": "literature/systems/CO-GE.json",
@@ -3169,23 +3169,23 @@
   },
   {
    "path": "literature/systems/CO-H.json",
-   "bytes": 7115,
-   "sha256": "3f1fb893f558ee5262f3b9c399947bb379ec5eae78ffb9eb7303316e563b25e4"
+   "bytes": 7282,
+   "sha256": "892753ceafa3e83f9b3b73ba32da9f54e558c03b7ff1b882722b46e1bbbd5867"
   },
   {
    "path": "literature/systems/CO-HF.json",
-   "bytes": 238588,
-   "sha256": "a08e4b2f443003d00d14b954cceaf9001e2c5329e8586abbd0dcdbf9d17770f2"
+   "bytes": 238755,
+   "sha256": "fadcfd91f10e4f68afecee0642d8d9ce24f96ff2003c66458e03d0e2312e10cb"
   },
   {
    "path": "literature/systems/CO-HO.json",
-   "bytes": 127653,
-   "sha256": "ababfee5cd6d991f8664629418d67b3c37b0847345811788821b26490d1f8c90"
+   "bytes": 127987,
+   "sha256": "3e0ed55d5e37bcee3bf8fcc17f3ca2cbc8ec5dcf971467739e9a9c88e76b61e0"
   },
   {
    "path": "literature/systems/CO-IN-SB.json",
-   "bytes": 147948,
-   "sha256": "6ae5b628d887020fd5152d4e53b57ad5bf4219d20cd461bf6f0f16eb2f0ee9e5"
+   "bytes": 148286,
+   "sha256": "a2d9b08590278e9cf0206fd2d305a74e43827bcae5d66d1b162592166e2478f0"
   },
   {
    "path": "literature/systems/CO-IN.json",
@@ -3209,13 +3209,13 @@
   },
   {
    "path": "literature/systems/CO-MO.json",
-   "bytes": 131091,
-   "sha256": "6979848d350e412cf58aed8d3aa1eff62b923fdaa4cc5bf554f874a08e67db63"
+   "bytes": 131258,
+   "sha256": "e3892717ff072d9f17a043ea89b57683abdeeb5a652dab88d562d11e7cff57a9"
   },
   {
    "path": "literature/systems/CO-NB-NI.json",
-   "bytes": 345145,
-   "sha256": "feabd67f9045dd196315e657634535c737225af688868276b64189aad2045395"
+   "bytes": 267013,
+   "sha256": "38217c563ac52ec106007d94603503e7046a67d25c363bba4b42b1e699c8d43a"
   },
   {
    "path": "literature/systems/CO-NB-SB.json",
@@ -3279,8 +3279,8 @@
   },
   {
    "path": "literature/systems/CO-SI.json",
-   "bytes": 337667,
-   "sha256": "4f702d7f515cd810d2b5b2f6ce666aba96f487eb31cc4c35a823d4c7f31154e9"
+   "bytes": 337834,
+   "sha256": "f94769166f13b9cd940954e78d03906d34d0c1ecc645f8a5bbd9eede4d0bc2d4"
   },
   {
    "path": "literature/systems/CO-SM.json",
@@ -3289,8 +3289,8 @@
   },
   {
    "path": "literature/systems/CO-SN.json",
-   "bytes": 420139,
-   "sha256": "6bf344bf2170a822786ba94f5d0bdf77a157002621fd2fea8f6f922b2cd8d79f"
+   "bytes": 420640,
+   "sha256": "037aeaf7d10519f0c1f65c4dbfe150d63c5f2e26092c736a0ff6d3832641b274"
   },
   {
    "path": "literature/systems/CO-TA.json",
@@ -3304,8 +3304,8 @@
   },
   {
    "path": "literature/systems/CO-TI.json",
-   "bytes": 983694,
-   "sha256": "90a3093c05bdbd1d829b06e542566d9ccf0a55c184435a4d61a1d29129d35c20"
+   "bytes": 984028,
+   "sha256": "7230780c1efaafad2417eddb11234f15e83230f480591be608475403d2ed734d"
   },
   {
    "path": "literature/systems/CO-U.json",
@@ -3349,8 +3349,8 @@
   },
   {
    "path": "literature/systems/CR-CU.json",
-   "bytes": 92186,
-   "sha256": "3a1482b5251bc051b18e4afccabbaad1669e63ccf3e5c2fe94b60ffa9cb428be"
+   "bytes": 92520,
+   "sha256": "37f13bb34c9eaafe4835d0f0c553bfb078e86b37c3b02bd7fb42791e699fb2b5"
   },
   {
    "path": "literature/systems/CR-FE-MN-NI.json",
@@ -3389,8 +3389,8 @@
   },
   {
    "path": "literature/systems/CR-GA.json",
-   "bytes": 259675,
-   "sha256": "2cf5e486a8ef8a7777b8ec835922f2ae9e0e2aab3321d4b686b12b10312fd070"
+   "bytes": 266225,
+   "sha256": "17bd78124af25bbb0dcffd04942dd08e2720b1599bb52184647b221f1368cfe6"
   },
   {
    "path": "literature/systems/CR-GD-MO-SC-W-ZR.json",
@@ -3434,13 +3434,13 @@
   },
   {
    "path": "literature/systems/CR-LA-O.json",
-   "bytes": 239513,
-   "sha256": "f8d0d2315719b4e9172793af7f33277c3ffad3f080c74383e3c52c2987be7ad3"
+   "bytes": 184402,
+   "sha256": "04a627e325ba408a5c561418e71293e30d43593ce194c4eb03761156c8499dbb"
   },
   {
    "path": "literature/systems/CR-LA.json",
-   "bytes": 114066,
-   "sha256": "a37e03d4ca13bb250f92f19de9493563e2a5dacad3bf93f65dbf5afe00471443"
+   "bytes": 114233,
+   "sha256": "54e2e98ab6f6a290e5e950c39f5d682d640729c12bed4853240943be94d4c957"
   },
   {
    "path": "literature/systems/CR-MN-O.json",
@@ -3449,8 +3449,8 @@
   },
   {
    "path": "literature/systems/CR-MN.json",
-   "bytes": 78943,
-   "sha256": "a39310bd8b7386dc0bd37d0daf3938962096e02cf6338149980848897e940f32"
+   "bytes": 79778,
+   "sha256": "e3a18c89d34f49468c390a652ed87c204219972fd7b6583a00a0ca953d19670f"
   },
   {
    "path": "literature/systems/CR-MO-N.json",
@@ -3484,8 +3484,8 @@
   },
   {
    "path": "literature/systems/CR-NB.json",
-   "bytes": 779961,
-   "sha256": "6d1665c46cea1c0ded0d20d14b095516513e84ddb52744a75dbacece368839ab"
+   "bytes": 774566,
+   "sha256": "656624b836722526c80c149c7a2136280240af3326dd744dce39f978271ecd1f"
   },
   {
    "path": "literature/systems/CR-NI-TI.json",
@@ -3689,8 +3689,8 @@
   },
   {
    "path": "literature/systems/CU-FE.json",
-   "bytes": 360671,
-   "sha256": "e887fe5647f9571cde0356a7a8f3591a135ee8ce6ce41b42fa336b568b2f774f"
+   "bytes": 361506,
+   "sha256": "7ad124d9155f94f4b3662441375db81ce19a016479665584fc968719a4386909"
   },
   {
    "path": "literature/systems/CU-GA.json",
@@ -3734,13 +3734,13 @@
   },
   {
    "path": "literature/systems/CU-IN.json",
-   "bytes": 491239,
-   "sha256": "225d78290fb2ce2570a2152f24f251917b96ba6ce861db6da86b253015cb6158"
+   "bytes": 491406,
+   "sha256": "e85d077ae227ace52bd77ca4dcbff19d03154d2cdedf85605ec266b3528f8ebc"
   },
   {
    "path": "literature/systems/CU-IR.json",
-   "bytes": 100972,
-   "sha256": "c63c47c0e79a4c78518a57fd0bdf3105be23db9660cfead567118ff132b17469"
+   "bytes": 101139,
+   "sha256": "4727ba81ba53c8413992753ea4725978b6918ed2ab356e1be2ae22c9cd3e3ffa"
   },
   {
    "path": "literature/systems/CU-LA-NI.json",
@@ -3759,8 +3759,8 @@
   },
   {
    "path": "literature/systems/CU-LI.json",
-   "bytes": 260450,
-   "sha256": "6ac2b37ef22cc29a2785fe53e57fac61d9641ff76becb466d5233ca7fcfcf563"
+   "bytes": 260784,
+   "sha256": "3c8c1418189af9fdf23a3e10b6306621d8cae70536fc8e2168ba3cfea47fe567"
   },
   {
    "path": "literature/systems/CU-MG-SN.json",
@@ -3799,8 +3799,8 @@
   },
   {
    "path": "literature/systems/CU-NI.json",
-   "bytes": 131061,
-   "sha256": "c7ce607e8a66bfaf8a96b9b883754b82495c0a7f18f401bbb0db9384eca52550"
+   "bytes": 131693,
+   "sha256": "9534a281f47718e8e33672f4a5344011a03b320b37edbbf712cf69c512d887c0"
   },
   {
    "path": "literature/systems/CU-O.json",
@@ -3924,13 +3924,13 @@
   },
   {
    "path": "literature/systems/CU-TA.json",
-   "bytes": 17579,
-   "sha256": "1917d3ccd452e4d90675ebb6d9c42eb5aba0d24432d245bd7841f42bbb9e16b6"
+   "bytes": 17746,
+   "sha256": "5a9065bbca60a2f8b962890b6ca9e6e830cc54439a5573cbf8fb2eb101ee7f5a"
   },
   {
    "path": "literature/systems/CU-TE.json",
-   "bytes": 709781,
-   "sha256": "99ffa2a6ede6b89e9e3b367e2cc842c1c3e766964ef6660b2f1bea2d56f669df"
+   "bytes": 710449,
+   "sha256": "5ddf40baa37bf3a25e5b2a5f7bbb3d0ea0bc6814d96e3adfd7b8c8c47b38c1b7"
   },
   {
    "path": "literature/systems/CU-TH.json",
@@ -3954,8 +3954,8 @@
   },
   {
    "path": "literature/systems/CU-V.json",
-   "bytes": 38326,
-   "sha256": "886d812510edfba7e72177a643d6c076f33a6a8349d0b0afa97baee2355dc30d"
+   "bytes": 38588,
+   "sha256": "b96226a4c69d69c2f5bc43c4aad6f9f849d802cf7b77ef70f3da23ac6e789287"
   },
   {
    "path": "literature/systems/CU-Y-ZR.json",
@@ -3974,8 +3974,8 @@
   },
   {
    "path": "literature/systems/CU-ZN.json",
-   "bytes": 1333242,
-   "sha256": "c543806e8be6bd2ad39dc6814f11e94011f8557f20003b7e3474f4f95988c44c"
+   "bytes": 1333409,
+   "sha256": "1bcc93a3326bcaea76af13b55f976060c45d016af77bd938e31ed84b0e92cf3e"
   },
   {
    "path": "literature/systems/CU-ZR.json",
@@ -4139,8 +4139,8 @@
   },
   {
    "path": "literature/systems/ER-SB.json",
-   "bytes": 165992,
-   "sha256": "0228080189098069ee67029daf259188898d30319ab7b4595f0b3f155083400c"
+   "bytes": 166159,
+   "sha256": "3c2c542f142ec9f0682df00ab0470d82ee4f54f6f6971c621bbb5bdc1297d1e0"
   },
   {
    "path": "literature/systems/ER-TE.json",
@@ -4234,8 +4234,8 @@
   },
   {
    "path": "literature/systems/F-NB.json",
-   "bytes": 208472,
-   "sha256": "3d59f15886a3430745fa9ce7900dde784e9b172f35d1ee6c73cc8329c3ff49ff"
+   "bytes": 208639,
+   "sha256": "5b52504b98eedbadd371fdfae70586e628b8533e5a688e6f93ec134c62be0a7e"
   },
   {
    "path": "literature/systems/FE-GD-MO.json",
@@ -4254,8 +4254,8 @@
   },
   {
    "path": "literature/systems/FE-HF.json",
-   "bytes": 119170,
-   "sha256": "8a351c0038e6b9045b9bab46fa01d400323a39b0908685585ce689c757f51e72"
+   "bytes": 119337,
+   "sha256": "1b2ab0214d125fcd21c8b7c96df9ff811a9cecb7d31863e670110eeee8986bb1"
   },
   {
    "path": "literature/systems/FE-HO.json",
@@ -4269,8 +4269,8 @@
   },
   {
    "path": "literature/systems/FE-LA-O.json",
-   "bytes": 116561,
-   "sha256": "b28892d3c20d3db202fd7e815f05440d6b52ef98fb4a2e96312b89318d03a560"
+   "bytes": 110041,
+   "sha256": "c0e5831441a2e741c02411ba2d68d371be84646125cbddb19c141f89d81b6c20"
   },
   {
    "path": "literature/systems/FE-LA.json",
@@ -4309,8 +4309,8 @@
   },
   {
    "path": "literature/systems/FE-MN.json",
-   "bytes": 122167,
-   "sha256": "70bd8cd44b3d106a58d2b5c87c318200a470e2c2d8382f6be670265be7f6b19f"
+   "bytes": 122465,
+   "sha256": "5c25feb2741dde2c7ed9070837311752cf5e9ca227f5aedf75e070872ee5e8e9"
   },
   {
    "path": "literature/systems/FE-MO-P.json",
@@ -4484,8 +4484,8 @@
   },
   {
    "path": "literature/systems/FE-TA.json",
-   "bytes": 1023230,
-   "sha256": "2a168bb70ef77a8a9b1c12b3686d8acb6888981302b667769595dc9a53c21625"
+   "bytes": 1032817,
+   "sha256": "1601c64f03d72c775a38b1cc75abc3bb2dde9d50e1348038121290abd11d3630"
   },
   {
    "path": "literature/systems/FE-TB.json",
@@ -4514,8 +4514,8 @@
   },
   {
    "path": "literature/systems/FE-TI.json",
-   "bytes": 1804955,
-   "sha256": "b203a444c2dae50030c95f6ef496abf6bb74dfefcfdb685b2ad3cb7625187ff6"
+   "bytes": 1807877,
+   "sha256": "ce56aad1413a868c1331dd2232697a46356955987acf1d7945960ee8796c4a4b"
   },
   {
    "path": "literature/systems/FE-TI.part2.json",
@@ -4529,8 +4529,8 @@
   },
   {
    "path": "literature/systems/FE-U.json",
-   "bytes": 282737,
-   "sha256": "42d507b1ce912e1ef722599cf47e7206a8a11c22345fae38a532468833feb155"
+   "bytes": 283071,
+   "sha256": "f54c4f6a1113ed18d2cb05973a2c611804458574e3706242dddcb3a11760bc91"
   },
   {
    "path": "literature/systems/FE-V.json",
@@ -4544,23 +4544,23 @@
   },
   {
    "path": "literature/systems/FE-Y.json",
-   "bytes": 1757109,
-   "sha256": "81f374ef6a8ce4454bde093790638e918e0ec5e65353d907c4ec9b8940e9647c"
+   "bytes": 1753388,
+   "sha256": "8775624b4d9810cdcd4bdac335cf38d3b8721c1ee1e81fd9d33912f67b2992f5"
   },
   {
    "path": "literature/systems/FE-Y.part2.json",
-   "bytes": 56264,
-   "sha256": "e0939b5003b3173eae1e3911f1624826b72531ad773ca4eec87394f089f990db"
+   "bytes": 60653,
+   "sha256": "fbf4924b6ddb86c0046abedff5a021454ba7ed9af5774e06ee53d6fb516d5d65"
   },
   {
    "path": "literature/systems/FE-ZN.json",
-   "bytes": 501721,
-   "sha256": "0b7a3af0baed53a84ad07d3efdd7cd8bbab9b41cdeb97be91c94a32b4bc65033"
+   "bytes": 501888,
+   "sha256": "aa633289cb2cc79dfcd3afc4ece5e891816b683af0e4d850c5191607bad4959e"
   },
   {
    "path": "literature/systems/FE-ZR.json",
-   "bytes": 1259606,
-   "sha256": "f7adb86e344c034fdcd4735b982f94ecdb7086a3d83024beb8bf08b8ccee6435"
+   "bytes": 1259773,
+   "sha256": "240f512cd6f8e9982e31b7b79e24d19600f61abc9af96da0f395f2b7d5c2db61"
   },
   {
    "path": "literature/systems/FE.json",
@@ -4649,8 +4649,8 @@
   },
   {
    "path": "literature/systems/GA-PB.part2.json",
-   "bytes": 1372905,
-   "sha256": "b91242632d96645b0c2b8169c89f54fad8479633a804180d62ea39b55eb7842f"
+   "bytes": 1373036,
+   "sha256": "19fbca5c178754da26ac1b7a0c37f029a30477d21dc639ded14da6acbe109de8"
   },
   {
    "path": "literature/systems/GA-PD.json",
@@ -4684,8 +4684,8 @@
   },
   {
    "path": "literature/systems/GA-SN.json",
-   "bytes": 1145647,
-   "sha256": "1477ac767940a9e7fa1e3c59e09f2565647f44421e327306499196ccaab2406e"
+   "bytes": 1107557,
+   "sha256": "fda3b0452d2b379c50479e2fb17af06e374689975459f44db792e356a455dc96"
   },
   {
    "path": "literature/systems/GA-SR.json",
@@ -4699,8 +4699,8 @@
   },
   {
    "path": "literature/systems/GA-TE.json",
-   "bytes": 236347,
-   "sha256": "44936f1813f1480d31ca8c8ef8d42625038fa4788149cf68d93631bc8cda86a7"
+   "bytes": 236848,
+   "sha256": "c265418666615345a4b529e80ef31d5dabb32baea060a9b74c9ba54905893dba"
   },
   {
    "path": "literature/systems/GA-TI.json",
@@ -4719,8 +4719,8 @@
   },
   {
    "path": "literature/systems/GA-Y.json",
-   "bytes": 198672,
-   "sha256": "a99f32b21e10eb231c6226ab535966a85059ee3d16df7be5c9b131f7d3d5609b"
+   "bytes": 199173,
+   "sha256": "44888d4da4047064671c80e267ae821fa6cfe1f1f47926adab9acda9a50e3e64"
   },
   {
    "path": "literature/systems/GA-ZN.json",
@@ -4769,8 +4769,8 @@
   },
   {
    "path": "literature/systems/GD-MG-ZN.json",
-   "bytes": 966515,
-   "sha256": "e5b00db52428bd968071a19bcbd70890f63e5b34e64a22323613d1a334f43968"
+   "bytes": 783354,
+   "sha256": "87af8042718d263e37afb4af5174b2c5fdf254957d9797aa224a1b88ab6db653"
   },
   {
    "path": "literature/systems/GD-MG.json",
@@ -4784,8 +4784,8 @@
   },
   {
    "path": "literature/systems/GD-MN.json",
-   "bytes": 341678,
-   "sha256": "d87e90a351fdb478094224d9f6f8b72010359be84b20a2ba7f4938cc8f5234bc"
+   "bytes": 243350,
+   "sha256": "e237d36e8febec7acdf9950c4682b8f6741d640424667be35c04a7dbff2cb787"
   },
   {
    "path": "literature/systems/GD-MO.json",
@@ -4824,8 +4824,8 @@
   },
   {
    "path": "literature/systems/GD-SC.json",
-   "bytes": 24259,
-   "sha256": "1c30cc4dc24cc13bbfd4746018babacb0b7ca0e418094d39702a1f93bdfdc8dc"
+   "bytes": 24593,
+   "sha256": "1692a6905e84aada405323d51886ae13fe447ed94b1507e3d6dfbd82f76566a8"
   },
   {
    "path": "literature/systems/GD-SI.json",
@@ -4884,8 +4884,8 @@
   },
   {
    "path": "literature/systems/GE-LI.json",
-   "bytes": 1060933,
-   "sha256": "f9ee3dbad420b88f08435f70785fcecac98b93b3a616fb2f9dc08b6451ad6e3a"
+   "bytes": 1002709,
+   "sha256": "93221e841180dbf2f86e06a009bd74bd5c5917b6cfcf7a3067109f544623c6ee"
   },
   {
    "path": "literature/systems/GE-MG.json",
@@ -4919,8 +4919,8 @@
   },
   {
    "path": "literature/systems/GE-O.json",
-   "bytes": 126674,
-   "sha256": "a248e05b48829565a397c04fcb266f8aca3871305e43030cecdbcab31af1154e"
+   "bytes": 126841,
+   "sha256": "a5985803bfaa1e7532fc7a27ced9f862620c8745c477899f909f06dd56391002"
   },
   {
    "path": "literature/systems/GE-P-SI.json",
@@ -4984,13 +4984,13 @@
   },
   {
    "path": "literature/systems/GE-SI.json",
-   "bytes": 408751,
-   "sha256": "5d71ca6533039871032e261fc7cea8132ac9b33795857929a012eca53a7c3d72"
+   "bytes": 408918,
+   "sha256": "75942377e317d8bd5872c943630d8a070d706ab876e3d3a6b605915fca6c009b"
   },
   {
    "path": "literature/systems/GE-SN.json",
-   "bytes": 45278,
-   "sha256": "488bde649c8419085efe5a2c18d470b445a493cbb677fa3e3d5de029e6dce9ff"
+   "bytes": 45445,
+   "sha256": "bf692204183c1ebaa4437647645d12455c63fc1e2a399b26446e8482930bda77"
   },
   {
    "path": "literature/systems/GE-SR.json",
@@ -5009,8 +5009,8 @@
   },
   {
    "path": "literature/systems/GE-TL.json",
-   "bytes": 6333,
-   "sha256": "2f32d7b867af07cd7507bca86c5dfb57de37aeaaba69f673bb6e9c729c1b0254"
+   "bytes": 6500,
+   "sha256": "ca73f824c264b3c3d4b911c9abcb7bbe47a085b413bee3d4cd26a8a93023f270"
   },
   {
    "path": "literature/systems/GE-TM.json",
@@ -5029,8 +5029,8 @@
   },
   {
    "path": "literature/systems/GE-YB.json",
-   "bytes": 480026,
-   "sha256": "14a5dc2e3be77aec1c8fc0b1806fdd6577444d23c60c9a8cca46526b376a53d8"
+   "bytes": 480360,
+   "sha256": "f09dc26a781fc5736afe8750b70b06e18f3867f74f71af3b43a17ff72cf6f203"
   },
   {
    "path": "literature/systems/GE-ZN.json",
@@ -5099,8 +5099,8 @@
   },
   {
    "path": "literature/systems/H-RH.json",
-   "bytes": 6168,
-   "sha256": "74de2b4e4871c98d8608d535031c66b36f7785e5d92674042c69ab5351bb5a87"
+   "bytes": 6335,
+   "sha256": "8852b8b01b84fad51986a516b4cff9901dfc6d01a46519f433e15927d6cdbc0b"
   },
   {
    "path": "literature/systems/H-SM.json",
@@ -5264,8 +5264,8 @@
   },
   {
    "path": "literature/systems/HG-IN.json",
-   "bytes": 50400,
-   "sha256": "30332d35233632cae4c356d8440990f0b784eb546cff978f9d2b2652e00a7102"
+   "bytes": 50567,
+   "sha256": "89e40d913cb2ce99abdb66ea13256c47105e655dea1193b42221faa3bc53f563"
   },
   {
    "path": "literature/systems/HG-MG.json",
@@ -5279,8 +5279,8 @@
   },
   {
    "path": "literature/systems/HG-SN.json",
-   "bytes": 212419,
-   "sha256": "50de0291a91c12a93a4e571134d94a5c2bcf5eebfc94bb5dca7cab379677c971"
+   "bytes": 212920,
+   "sha256": "4f25b7fc56b8c0093de4f294f1ca00ef826fc2764596899914d4657c8850a3c0"
   },
   {
    "path": "literature/systems/HG-TE.json",
@@ -5539,8 +5539,8 @@
   },
   {
    "path": "literature/systems/LA-MG.json",
-   "bytes": 653232,
-   "sha256": "7f4d4f684f9f082245d17593f68321a273d799955ef22b888792ebfb0a6f8982"
+   "bytes": 668022,
+   "sha256": "d7333c6a0ec34c54ec8bff8b8bd8f6d366dfb84f4989fbd9a3bd81c12a79eb39"
   },
   {
    "path": "literature/systems/LA-MN.json",
@@ -5559,8 +5559,8 @@
   },
   {
    "path": "literature/systems/LA-NI.json",
-   "bytes": 1723134,
-   "sha256": "9384357b5a8ac24abed36e3c26faff125b971ccf4aa81bfda3546e12c570c6da"
+   "bytes": 1016790,
+   "sha256": "478c1a1e0df0ce39ecb8f2340e3bfa4d5b19976cdebf9a7c3185a4d77f1d5c16"
   },
   {
    "path": "literature/systems/LA-NP-O-Y.json",
@@ -5579,8 +5579,8 @@
   },
   {
    "path": "literature/systems/LA-PT.json",
-   "bytes": 717798,
-   "sha256": "32c923bcb573f35af602770eb6fe0260a67e831d89bcfeb00ff077f9f9d7fd49"
+   "bytes": 494497,
+   "sha256": "19cbc3c29d4b6bd458114e4ad988a14dfb97ce8e9b74932e42056425c20bdd44"
   },
   {
    "path": "literature/systems/LA-PU.json",
@@ -5609,8 +5609,8 @@
   },
   {
    "path": "literature/systems/LA-SN.json",
-   "bytes": 895065,
-   "sha256": "60e93d68bc0efa9223804163d3e2ea640175b3aa98e077651fb0c1bc3d5bbe3e"
+   "bytes": 861229,
+   "sha256": "3e40d4fa6ca22acd5121da5868e0eb227e6212d7db9bbc65ca97d88c67996a1f"
   },
   {
    "path": "literature/systems/LA-V.json",
@@ -5629,8 +5629,8 @@
   },
   {
    "path": "literature/systems/LI-MG-SI.json",
-   "bytes": 588462,
-   "sha256": "16e4bcdf03eece336f0cf728858abef7f8d1b88b04420fd10c0be98c7f73abb7"
+   "bytes": 507897,
+   "sha256": "77d1429d2b729d4059f6a034ebacb466c5622603e7b3c1787b532c1bff9eb12b"
   },
   {
    "path": "literature/systems/LI-MG.json",
@@ -5659,8 +5659,8 @@
   },
   {
    "path": "literature/systems/LI-SB.json",
-   "bytes": 1835904,
-   "sha256": "1476676202c91e82747671b77637e3ef95046d85f17b5c8cdfe06e82ea2215ad"
+   "bytes": 1441543,
+   "sha256": "7fb61ece8b114f77b358dea6d5863899e62b05ee0b96d03e4faeaf8201877bfc"
   },
   {
    "path": "literature/systems/LI-SB.part2.json",
@@ -5779,8 +5779,8 @@
   },
   {
    "path": "literature/systems/MG-PR.json",
-   "bytes": 407141,
-   "sha256": "b30e6434a21d924dccd50ddc4b2ba25bed0575237059d82dcbc96e525ebb171f"
+   "bytes": 443479,
+   "sha256": "0c99afbf919100f75103e273558adeeb5e3d3aadcede1fa124dcd39f2efa70c1"
   },
   {
    "path": "literature/systems/MG-PU.json",
@@ -5794,13 +5794,13 @@
   },
   {
    "path": "literature/systems/MG-SI.json",
-   "bytes": 850752,
-   "sha256": "883b08b9e039e56b2fe512f15503fb9aca7da9e2c1dbeeb9f2f3e27950624000"
+   "bytes": 846793,
+   "sha256": "d378093d17e59e4c133971b43d18355307b74dacc52c0308c65e52ced8b47bcc"
   },
   {
    "path": "literature/systems/MG-SM.json",
-   "bytes": 365463,
-   "sha256": "1f5ac9fc201d47a80dc824ac60f4a7feadae65dcbcdf9ab2621990409adfbb44"
+   "bytes": 365630,
+   "sha256": "5106a5f169112bc353a820c7b86eaf9f7ca710f2c03ddd60839650426d2b84d7"
   },
   {
    "path": "literature/systems/MG-SN-SR.json",
@@ -5929,8 +5929,8 @@
   },
   {
    "path": "literature/systems/MN-SI.json",
-   "bytes": 508544,
-   "sha256": "dd3cfed307a3306d884e2c53816c7af07038bb6152a7f8b6d1dd2f0509104fcb"
+   "bytes": 509212,
+   "sha256": "0aed9ecbbc5be37ddedd77d7bead91c0a6cc3d9ab76c4fff546e7998d42c48c7"
   },
   {
    "path": "literature/systems/MN-SM.json",
@@ -6064,8 +6064,8 @@
   },
   {
    "path": "literature/systems/MO-RU.json",
-   "bytes": 52820,
-   "sha256": "7884a0dae262405e4e169a01de2ce61af37c4d2c5025eec89ddc2d47dc9f4606"
+   "bytes": 52987,
+   "sha256": "a2ab6d62fba381f4f0b28b343f10b4f90d3c67e5f68b3ac4671d7a892eaa63a2"
   },
   {
    "path": "literature/systems/MO-S.json",
@@ -6124,8 +6124,8 @@
   },
   {
    "path": "literature/systems/N-NB.json",
-   "bytes": 48496,
-   "sha256": "6b4fbb8594df34c0ffae3d7e1a62cd39cb10ed3bc9dc9b8616c51b1a25b66d58"
+   "bytes": 49331,
+   "sha256": "e71514184c39d0269ba665656d17b29a7302e84cbcd4f5a29bc0047dfe9630be"
   },
   {
    "path": "literature/systems/N-NI.json",
@@ -6144,8 +6144,8 @@
   },
   {
    "path": "literature/systems/N-TI.json",
-   "bytes": 81190,
-   "sha256": "076f4007b66e5254ff5d864de4374ccfe9aa6e2e7efd6e0b7b1dd27214127cfa"
+   "bytes": 81321,
+   "sha256": "4d35249dd6640a7ae3a424f3e77e9c097742f56f314cab100c41ec9889010aca"
   },
   {
    "path": "literature/systems/N-U.json",
@@ -6174,8 +6174,8 @@
   },
   {
    "path": "literature/systems/NA-O.json",
-   "bytes": 228414,
-   "sha256": "d297b190ed9cea460f17d94098841bf296bfb21974dadb7664b33b1197f82c62"
+   "bytes": 228581,
+   "sha256": "433f087874062f828dbdcc07fe9c0d3d5fc177dfb34ae8f2151a30c86e18d718"
   },
   {
    "path": "literature/systems/NA-SB-SN.json",
@@ -6214,8 +6214,8 @@
   },
   {
    "path": "literature/systems/NB-NI-TI.json",
-   "bytes": 254027,
-   "sha256": "d09e8bfd33f1613fafcd99b4f5e01f3f5d9cf36f7cc8ee63db499a554ef2b82a"
+   "bytes": 171423,
+   "sha256": "eb3c0aa7af4329dfc11122a4d91948a8c3e020cb2b9d35ed9993a609c765c02a"
   },
   {
    "path": "literature/systems/NB-NI-Y.json",
@@ -6224,8 +6224,8 @@
   },
   {
    "path": "literature/systems/NB-NI-ZR.json",
-   "bytes": 213366,
-   "sha256": "0bdafd150435775325dd8c630cd97acb69184077368f0716c546be6d14fe593e"
+   "bytes": 128522,
+   "sha256": "9ed8001bee9529f82703ecd892f74dbd2db8bd66de4ff2eeed50196550962e5f"
   },
   {
    "path": "literature/systems/NB-NI.json",
@@ -6434,8 +6434,8 @@
   },
   {
    "path": "literature/systems/NI-SI.json",
-   "bytes": 837695,
-   "sha256": "262914b97d62a720823ee332ef2b1e0e461cd0f8516e4f80d6d538e2d35d01d1"
+   "bytes": 838697,
+   "sha256": "39ef220dfb9a5a292aab3400d85ec7aaa9db7ec67df5d735d0ef36968d6f1407"
   },
   {
    "path": "literature/systems/NI-SM.json",
@@ -6464,8 +6464,8 @@
   },
   {
    "path": "literature/systems/NI-TB.json",
-   "bytes": 1683470,
-   "sha256": "047a999905df51d6dd2145b9999134726bda944f77d85cafc4bc921a89c13d3a"
+   "bytes": 1067764,
+   "sha256": "0e53d3001f40089abf73b0a62656bdeb5cb940ac1a6bc9c618f1858aee816174"
   },
   {
    "path": "literature/systems/NI-TE.json",
@@ -6524,8 +6524,8 @@
   },
   {
    "path": "literature/systems/NP-O.json",
-   "bytes": 169363,
-   "sha256": "3d04a7dad84baae9a357c9d38a9d94472bcd129ddd2c7c3fde72ebb43cbe7f79"
+   "bytes": 169697,
+   "sha256": "8d5092518d4ae1e7365b75ad51cb070667c838f59e144e06d1b788778885e1ad"
   },
   {
    "path": "literature/systems/NP-U-ZR.json",
@@ -6544,8 +6544,8 @@
   },
   {
    "path": "literature/systems/O-PB.json",
-   "bytes": 947739,
-   "sha256": "72a6a86adf974fd22fff0b0eab74adb07d9ff94be0f73d9c006ba523f2332fda"
+   "bytes": 948240,
+   "sha256": "5ad766f8c836482ae46f405faf7374a75e5fb009675c195ed25eed5f62d45f85"
   },
   {
    "path": "literature/systems/O-PD.json",
@@ -6594,8 +6594,8 @@
   },
   {
    "path": "literature/systems/O-SI.json",
-   "bytes": 128710,
-   "sha256": "77ed0d86b8b977556e932cb1923e8793e3f480d10f530547ed2ee0fdd51bbcb1"
+   "bytes": 128877,
+   "sha256": "aaa0aa40251a66d19bdae72cff150e5be137b6125b548e4c6632cc14c26fc33f"
   },
   {
    "path": "literature/systems/O-SM.json",
@@ -6649,8 +6649,8 @@
   },
   {
    "path": "literature/systems/O-U.part2.json",
-   "bytes": 999502,
-   "sha256": "9bbc64bea479de9426082327edd60474e795c640b89398a41623eb2fe1e350f5"
+   "bytes": 999669,
+   "sha256": "b65da702f45de0d017dd67a7b2ba580d916d280635f20e60cac2ccb2607774f4"
   },
   {
    "path": "literature/systems/O-Y-ZR.json",
@@ -6659,8 +6659,8 @@
   },
   {
    "path": "literature/systems/O-Y.json",
-   "bytes": 179463,
-   "sha256": "0d1f669ad168e9cbec314a6345884bad8e128cdc3a8c37accfab56a8932c0595"
+   "bytes": 179630,
+   "sha256": "17234b7606e40211b79d43616a5cbbc62591dd01777cfb624087540abe7c28c2"
   },
   {
    "path": "literature/systems/O-YB.json",
@@ -6669,8 +6669,8 @@
   },
   {
    "path": "literature/systems/O-ZR.json",
-   "bytes": 697048,
-   "sha256": "812b28ffb30b501e67d79fb8d256710d916d2ba7ad4c218c1f55805aecfa3739"
+   "bytes": 698217,
+   "sha256": "fb3e5d44f915c23ebce8414c4d74dfd9e631af38f857ae48cd0f001bf0789411"
   },
   {
    "path": "literature/systems/OS-PT.json",
@@ -6694,8 +6694,8 @@
   },
   {
    "path": "literature/systems/P-SI.json",
-   "bytes": 284382,
-   "sha256": "9e9ee5a459f541b8192da1476097963d236efa46aed7dbfcaa09a3a37903c055"
+   "bytes": 285217,
+   "sha256": "c7ea081a06ccd574aa0c6ebc29600f12547bfd9c642afd2de79044c9310818ed"
   },
   {
    "path": "literature/systems/P-SN.json",
@@ -6824,8 +6824,8 @@
   },
   {
    "path": "literature/systems/PD-RU.json",
-   "bytes": 78189,
-   "sha256": "3e7041cab27ddbc1ae4a6a5ef0d0a6d823ac690f2869a2c7219f3fbe20ebf98a"
+   "bytes": 78523,
+   "sha256": "f187873d69896ce508d253b89a23e0a27b2b5464dd352726324c69e8b0ed08db"
   },
   {
    "path": "literature/systems/PD-S.json",
@@ -6919,8 +6919,8 @@
   },
   {
    "path": "literature/systems/PT-SN.json",
-   "bytes": 678099,
-   "sha256": "c5098230329e24c70593c5d0e07ed88a4561e45e9949b2ba8f2e2e872f5c2c91"
+   "bytes": 678266,
+   "sha256": "aba4917e74b1ec0d1ae8df0427df966a1a4e891a267698560481662a437410bb"
   },
   {
    "path": "literature/systems/PT-TE.json",
@@ -6929,8 +6929,8 @@
   },
   {
    "path": "literature/systems/PT-TI.json",
-   "bytes": 192667,
-   "sha256": "44dfab46454ba64206abc670a884f923ae80f7143bf9985f26a607949c9e23d9"
+   "bytes": 192834,
+   "sha256": "8739162e53d2112df6fef2ec02ece3b8b670bf2112c5d460edea5ee08e755b28"
   },
   {
    "path": "literature/systems/PT-V.json",
@@ -7324,8 +7324,8 @@
   },
   {
    "path": "literature/systems/SN-TI-ZN.json",
-   "bytes": 325593,
-   "sha256": "3d8e9f6666eb8e205a15e031c2fe364bb1a0c2c6c9ea6982fb648469405216fd"
+   "bytes": 185358,
+   "sha256": "6470a824a5b04681cebf497e44c7158d6e23ae13e4809d7a78cdaad06bc35fcb"
   },
   {
    "path": "literature/systems/SN-TI.json",
@@ -7364,8 +7364,8 @@
   },
   {
    "path": "literature/systems/SN-ZR.json",
-   "bytes": 258942,
-   "sha256": "9434fe6c7a32b005d32f888a73be31ccd4da6141128d4623b1dcc5c9deeebb1b"
+   "bytes": 259276,
+   "sha256": "1b0db604ef959b277da852b56f15042f46ce050bf20d03382b18f6538bb836ba"
   },
   {
    "path": "literature/systems/SN.json",
@@ -7424,8 +7424,8 @@
   },
   {
    "path": "literature/systems/TE-ZN.json",
-   "bytes": 73688,
-   "sha256": "b3ac17ce61c15e78c95d43f7809e7143bd2586c3ca7dbdf0ee2fb985321e32e5"
+   "bytes": 73855,
+   "sha256": "8f38871ec2dda314e9ff3da2758c65197e33f7a27aac36de86c8d29ee6be2837"
   },
   {
    "path": "literature/systems/TE.json",
@@ -7459,8 +7459,8 @@
   },
   {
    "path": "literature/systems/TI-U.json",
-   "bytes": 540536,
-   "sha256": "e3bfeec0f7d59f1199868f1d0ae23a90b7b05301ad434e2ff32b33c812797401"
+   "bytes": 540703,
+   "sha256": "28a78cf8e31f41de513414eae6068e6981c3fafc1c9de9385d086df39bc7985d"
   },
   {
    "path": "literature/systems/TI-V.json",
@@ -7514,8 +7514,8 @@
   },
   {
    "path": "literature/systems/U-ZR.json",
-   "bytes": 284447,
-   "sha256": "5ff968802120dce1d1a474638c555f6de930f6d78137efb02d24f3bf4528e6e0"
+   "bytes": 274553,
+   "sha256": "e5b5146b87807e3f0cf10b0c58393d98a814a72412462bda06b4b6eb031847d2"
   },
   {
    "path": "literature/systems/U.json",
@@ -7559,8 +7559,8 @@
   },
   {
    "path": "literature/systems/Y-ZR.json",
-   "bytes": 211140,
-   "sha256": "f44866809adeecc0f6ae076e5eb1d660f4bfca360c47a67cfc07d4d53df7ebc3"
+   "bytes": 155809,
+   "sha256": "e833caa7375b3960d397321cc4c210752728c45d371fad44ad271252c055d1f9"
   },
   {
    "path": "literature/systems/Y.json",
@@ -7590,7 +7590,7 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "c8bed83dd6a8116e96d68b37cba140f0f11c4044731ff8f6a4cfde7e72ceccfd"
+   "sha256": "f034d49e3a77097c62e78b0de31a11422b703d8f3768dfb79b366b2321a5c01b"
   },
   {
    "path": "parquet/experimental_context.parquet",
@@ -7599,8 +7599,8 @@
   },
   {
    "path": "parquet/literature_values.parquet",
-   "bytes": 8323158,
-   "sha256": "8d66938819f787781250ea373a92cec3d410906861d2e3ff4b433a1156592cc8"
+   "bytes": 8267411,
+   "sha256": "f824b394a00ba1c734f68c690e252c3ee9211fe4e5db6ba37e8572f063d5afd7"
   },
   {
    "path": "parquet/papers.parquet",
@@ -7610,7 +7610,7 @@
   {
    "path": "zenodo/literature.metadata.json",
    "bytes": 14939,
-   "sha256": "5c94bdddc0d31bfa44b8a0bacc07877e949cc532a3969763ce2106b0dcd4cba3"
+   "sha256": "d16352f9afedf8b37dafc9e0cf90e5ee52245207bbb4045259213a46068a4b5e"
   }
  ]
 }

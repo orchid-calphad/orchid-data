@@ -2,7 +2,7 @@
  "_comment": "Every number in the descriptions of zenodo/*.metadata.json (except ORCHID-Assemblages, written by tools/build_assessed_assemblages.py) with the release file it was read from. Written by tools/build_zenodo_metadata.py.",
  "numbers": {
   "accepted": {
-   "value": 66261,
+   "value": 65365,
    "source": "parquet/literature_values.parquet"
   },
   "asm_diagrams": {
@@ -102,11 +102,11 @@
    "source": "espei/index.json"
   },
   "es_datasets": {
-   "value": 6451,
+   "value": 6450,
    "source": "espei/index.json"
   },
   "es_derived": {
-   "value": 1493,
+   "value": 1492,
    "source": "espei/index.json"
   },
   "es_dft": {
@@ -118,7 +118,7 @@
    "source": "espei/index.json (datasets by folder)"
   },
   "es_invariants": {
-   "value": 1546,
+   "value": 1545,
    "source": "espei/index.json (datasets by folder)"
   },
   "es_model": {
@@ -130,7 +130,7 @@
    "source": "espei/index.json"
   },
   "es_values": {
-   "value": 12506,
+   "value": 12496,
    "source": "espei/index.json"
   },
   "es_version": {
@@ -258,11 +258,11 @@
    "source": "parquet/literature_values.parquet"
   },
   "par_compounds": {
-   "value": 966,
+   "value": 964,
    "source": "literature/dft_parity.json"
   },
   "par_mp": {
-   "value": 3681,
+   "value": 3678,
    "source": "literature/dft_parity.json"
   },
   "par_mp_mae": {
@@ -270,7 +270,7 @@
    "source": "literature/dft_parity.json"
   },
   "par_mp_n": {
-   "value": 1070,
+   "value": 1067,
    "source": "literature/dft_parity.json"
   },
   "par_mp_spearman": {
@@ -278,15 +278,15 @@
    "source": "literature/dft_parity.json"
   },
   "par_oqmd": {
-   "value": 3969,
+   "value": 3966,
    "source": "literature/dft_parity.json"
   },
   "par_oqmd_mae": {
-   "value": 8.2,
+   "value": 8.3,
    "source": "literature/dft_parity.json"
   },
   "par_oqmd_n": {
-   "value": 1107,
+   "value": 1104,
    "source": "literature/dft_parity.json"
   },
   "par_oqmd_spearman": {
@@ -294,11 +294,11 @@
    "source": "literature/dft_parity.json"
   },
   "par_points": {
-   "value": 7650,
+   "value": 7644,
    "source": "literature/dft_parity.json"
   },
   "par_records": {
-   "value": 4069,
+   "value": 4066,
    "source": "literature/dft_parity.json"
   },
   "pd_engine": {

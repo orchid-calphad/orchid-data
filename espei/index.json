@@ -286315,7 +286315,9 @@
     "multi_reader": 40
    },
    "reader_agreement_source": "release",
-   "caveats": [],
+   "caveats": [
+    "Unvalidated ternary data."
+   ],
    "tags": [
     "experimental",
     "phase_compositions_table",
@@ -332686,7 +332688,9 @@
     "multi_reader": 3
    },
    "reader_agreement_source": "release",
-   "caveats": [],
+   "caveats": [
+    "Unvalidated ternary data."
+   ],
    "tags": [
     "experimental",
     "phase_compositions_table",
@@ -357854,7 +357858,9 @@
     "multi_reader": 1
    },
    "reader_agreement_source": "release",
-   "caveats": [],
+   "caveats": [
+    "Unvalidated ternary data."
+   ],
    "tags": [
     "experimental",
     "invariant_table",
@@ -357916,7 +357922,9 @@
     "multi_reader": 2
    },
    "reader_agreement_source": "release",
-   "caveats": [],
+   "caveats": [
+    "Unvalidated ternary data."
+   ],
    "tags": [
     "experimental",
     "invariant_table",
