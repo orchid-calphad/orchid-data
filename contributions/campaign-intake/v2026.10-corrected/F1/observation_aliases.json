@@ -135,15 +135,6 @@
     ]
   },
   {
-    "old_id": "ORC-GFPG3CVGQO",
-    "new_id": "ORC-GFPG3CVGQO.01bab2",
-    "relation": "superseded_by",
-    "changed_fields": [
-      "phases",
-      "phase_compositions"
-    ]
-  },
-  {
     "old_id": "ORC-DJOJ3QWWTV",
     "new_id": "ORC-DJOJ3QWWTV.8ac4d5",
     "relation": "superseded_by",
@@ -218,15 +209,6 @@
   {
     "old_id": "ORC-UWBJQOX6MG",
     "new_id": "ORC-UWBJQOX6MG.c39f0d",
-    "relation": "superseded_by",
-    "changed_fields": [
-      "phases",
-      "phase_compositions"
-    ]
-  },
-  {
-    "old_id": "ORC-VYAEM2EQUM",
-    "new_id": "ORC-VYAEM2EQUM.4db560",
     "relation": "superseded_by",
     "changed_fields": [
       "phases",
