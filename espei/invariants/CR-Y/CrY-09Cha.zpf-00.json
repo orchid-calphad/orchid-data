@@ -84,7 +84,7 @@
   "via_assessment",
   "orchid"
  ],
- "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ETJESYUL5C ORC-CU4GS335HG",
+ "comment": "ORCHID literature values, Version 1, machine-extracted. Evidence class: experimental. ORCHID observation ids (orchid-literature `id`, one per value, in value order): ORC-ETJESYUL5C ORC-CU4GS335HG.900f3b",
  "bibtex": "chan2009_a3e961",
  "orchid": {
   "status": "Version 1, machine-extracted",
@@ -96,7 +96,7 @@
     "paper": "doi:10.1007/s11669-009-9581-3"
    },
    {
-    "id": "ORC-CU4GS335HG",
+    "id": "ORC-CU4GS335HG.900f3b",
     "reader_agreement": "multi_reader",
     "paper": "doi:10.1007/s11669-009-9581-3"
    }
@@ -192,7 +192,7 @@
     "calphad_check": "not_available"
    },
    {
-    "id": "ORC-CU4GS335HG",
+    "id": "ORC-CU4GS335HG.900f3b",
     "espei_certified": false,
     "calphad_check": "not_available"
    }

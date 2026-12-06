@@ -22,17 +22,17 @@
  ],
  "exclude": [],
  "n_files": 15,
- "total_bytes": 20494842,
+ "total_bytes": 20509739,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 54895,
-   "sha256": "885426c44b626b371fa94e5ea66606960ece2891527e79fc1ed31c25ab9fd579"
+   "bytes": 55707,
+   "sha256": "21f88da5eab0a5818d3a4e4e76c4f54a5dbd204d64909c7ecc2ca7e8a64d3dad"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13688224,
-   "sha256": "f3a192c7647f98e823a4bbc2e28ee50e03cff4d265744d33ac1233b95ec07e50"
+   "bytes": 13702399,
+   "sha256": "b70d42463c8a61a7d6baf1d2ec7b404dfd80dae514a6464f11192388ba13c72e"
   },
   {
    "path": "CITATIONS.json",
@@ -71,13 +71,13 @@
   },
   {
    "path": "literature/dft_parity.json",
-   "bytes": 6100350,
-   "sha256": "f94a54ecd312db540d4cbb735efdc595383cf048622ba0d0cfb0f6abada84c65"
+   "bytes": 6100259,
+   "sha256": "56431faeb2b37528f0e75e6d87621dd2059640fd6ac1985c1640211e464bff84"
   },
   {
    "path": "literature/kim2017_crosscheck.json",
    "bytes": 6954,
-   "sha256": "cc06ae863cd0b46aef0080ccad2d05488ec6f8d818f7ed81185cb3016a53c683"
+   "sha256": "46b9049e35d8f28d15e796a541f21e7d7cb5e7a9ff6cfa7f8e7bfcc4beb5584e"
   },
   {
    "path": "literature/kim2017_crosscheck.md",
@@ -87,12 +87,12 @@
   {
    "path": "parquet/MANIFEST.json",
    "bytes": 26761,
-   "sha256": "86df4d1c2d74ecb4da0f62db5d9460a32bde1c413f7185d480d29ad4728e0335"
+   "sha256": "af8033123b1e53d9956f3496f6fee55afbcd03a1fec1ca7d4b86864afbf78d8e"
   },
   {
    "path": "parquet/dft_parity.parquet",
-   "bytes": 299693,
-   "sha256": "1365514b6953f5e20694e5193658bdeb0966c0ec1c6b62e0a4aaecefbaec9adc"
+   "bytes": 299694,
+   "sha256": "f6135e120530fe040f4adac7dc430b2ace52757fc065558b3e65dc3e5e9ced53"
   },
   {
    "path": "zenodo/dft-benchmark.metadata.json",

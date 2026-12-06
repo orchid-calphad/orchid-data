@@ -420,7 +420,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 73543
-  download_size: 8333397
+  download_size: 8333412
 - config_name: papers
   features:
   - name: id
@@ -648,7 +648,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 7656
-  download_size: 299693
+  download_size: 299694
 - config_name: phase_diagram_invariants
   features:
   - name: system
@@ -1074,7 +1074,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 9570
-  download_size: 1539781
+  download_size: 1539783
 - config_name: bibliography_edges
   features:
   - name: id
@@ -1104,7 +1104,7 @@ dataset_info:
   splits:
   - name: full
     num_examples: 60235
-  download_size: 1085204
+  download_size: 1085198
 ---
 
 # ORCHID data: analysis-ready tables

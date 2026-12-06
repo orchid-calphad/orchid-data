@@ -17,17 +17,17 @@
  ],
  "exclude": [],
  "n_files": 2162,
- "total_bytes": 54832367,
+ "total_bytes": 54847354,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 54895,
-   "sha256": "885426c44b626b371fa94e5ea66606960ece2891527e79fc1ed31c25ab9fd579"
+   "bytes": 55707,
+   "sha256": "21f88da5eab0a5818d3a4e4e76c4f54a5dbd204d64909c7ecc2ca7e8a64d3dad"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13688224,
-   "sha256": "f3a192c7647f98e823a4bbc2e28ee50e03cff4d265744d33ac1233b95ec07e50"
+   "bytes": 13702399,
+   "sha256": "b70d42463c8a61a7d6baf1d2ec7b404dfd80dae514a6464f11192388ba13c72e"
   },
   {
    "path": "CITATIONS.json",

@@ -19,17 +19,17 @@
   "phases/pages/**"
  ],
  "n_files": 1267,
- "total_bytes": 125429336,
+ "total_bytes": 125444323,
  "files": [
   {
    "path": "CHANGELOG.md",
-   "bytes": 54895,
-   "sha256": "885426c44b626b371fa94e5ea66606960ece2891527e79fc1ed31c25ab9fd579"
+   "bytes": 55707,
+   "sha256": "21f88da5eab0a5818d3a4e4e76c4f54a5dbd204d64909c7ecc2ca7e8a64d3dad"
   },
   {
    "path": "CHANGES_v2026.10-corrected.csv",
-   "bytes": 13688224,
-   "sha256": "f3a192c7647f98e823a4bbc2e28ee50e03cff4d265744d33ac1233b95ec07e50"
+   "bytes": 13702399,
+   "sha256": "b70d42463c8a61a7d6baf1d2ec7b404dfd80dae514a6464f11192388ba13c72e"
   },
   {
    "path": "CITATIONS.json",
@@ -104,7 +104,7 @@
   {
    "path": "phases/registry.json",
    "bytes": 7814520,
-   "sha256": "2727cfd2da2ac382e0c8a46fc94d51dbffeebe6ec5098e41b7b1bebd7e062234"
+   "sha256": "4cdd13cf69b026bbfc355a08845ae7f37e9c18f01dfb8aa3c3c205e947a10ea7"
   },
   {
    "path": "phases/registry.jsonld",
@@ -129,7 +129,7 @@
   {
    "path": "phases/structure_types.json",
    "bytes": 915849,
-   "sha256": "da93ad91f856add020325f6d749ac13395341e5325350c3cbe32e22280711004"
+   "sha256": "7cc56e8284a7ca04fc67b5fbdaf800b5c197424cfca91cf11d7338f0cad895f3"
   },
   {
    "path": "phases/structure_types.parquet",
