@@ -194,14 +194,6 @@
     "grid": true,
     "citation": "P.-Y. Chevalier unpublished, Thermodata, 2004.",
     "doi": null
-   },
-   {
-    "file": "AgCd-19Fis.json",
-    "tdb": "AgCd-19Fis.tdb",
-    "sha256": "34c2dd35b1690188de48291cea5d3a1df40e4f3bcc1281427ece28188b190392",
-    "grid": true,
-    "citation": "E. Fischer, K. Gajavalli, G. Mikaelian, P. Benigni, J. Rogez, A. Decreton, M. Barrachin, Calphad, 64, 292-305(2019).",
-    "doi": "10.1016/j.calphad.2019.01.001"
    }
   ],
   "AG-CE": [
@@ -2106,22 +2098,6 @@
   ],
   "AL-LA": [
    {
-    "file": "AlLa-00Yin.json",
-    "tdb": "AlLa-00Yin.tdb",
-    "sha256": "d5ccc26b4706bcb504419826a6388cdaf9f9ae1bc00e58d4495a97492ad2e0c5",
-    "grid": true,
-    "citation": "F. Yin, X. Su, Z. Li, M. Huang, Y. Shi, J. Alloys Compd., 302, 169-72(2000)",
-    "doi": "10.1016/S0925-8388(00)00679-4"
-   },
-   {
-    "file": "AlLa-01Cac.json",
-    "tdb": "AlLa-01Cac.tdb",
-    "sha256": "0a52fd62c246e10d397186e0714e8c653a9c820d6c5c12292899d2ed89c480a3",
-    "grid": true,
-    "citation": "G. Cacciamani, R. Ferro, Calphad, 25, 583-97(2001).",
-    "doi": "10.1016/S0364-5916(02)00009-3"
-   },
-   {
     "file": "AlLa-06Zho.json",
     "tdb": "AlLa-06Zho.tdb",
     "sha256": "7e9d80b541dbeca9df28a5c4b268a9398772fdd909c018c9461c3528201edfcd",
@@ -2785,14 +2761,6 @@
    }
   ],
   "AL-PT": [
-   {
-    "file": "AlPt-00Wu.json",
-    "tdb": "AlPt-00Wu.tdb",
-    "sha256": "ff7e2a521050dadbd49c60beb539c345c2e43ccec440c7dfb4d82f331b890d40",
-    "grid": true,
-    "citation": "K. Wu, Z. Jin, J. Phase Equilib., 21, 221-26(2000).",
-    "doi": "10.1361/105497100770340011"
-   },
    {
     "file": "AlPt-16Liu.json",
     "tdb": "AlPt-16Liu.tdb",
@@ -6647,14 +6615,6 @@
    }
   ],
   "CE-O": [
-   {
-    "file": "CeO-06Zin.json",
-    "tdb": "CeO-06Zin.tdb",
-    "sha256": "3e9afdf3d632ed92a545cdbb44b9053159e64a22da8fab0f8874e7119e0742f4",
-    "grid": false,
-    "citation": "M. Zinkevich, D. Djurovic, F. Aldinger, Solid State Ionics, 177, 989-1001(2006).",
-    "doi": "10.1016/j.ssi.2006.02.044"
-   },
    {
     "file": "CeO-08Dju.json",
     "tdb": "CeO-08Dju.tdb",
@@ -16802,14 +16762,6 @@
     "doi": "10.1515/HTMP.2000.19.3-4.197"
    },
    {
-    "file": "MnS-15Dil.json",
-    "tdb": "MnS-15Dil.tdb",
-    "sha256": "1bae6a84eb44ebb458c32ab26e979e7f55744d2fc27ad30dc5d43d7d942da1e3",
-    "grid": true,
-    "citation": "D. Dilner, H. Mao, M. Selleby, Calphad, 48, 95-105(2015).",
-    "doi": "10.1016/j.calphad.2014.11.004"
-   },
-   {
     "file": "MnS-98Mie.json",
     "tdb": "MnS-98Mie.tdb",
     "sha256": "345407844111fa7def86ff4c462f96782891aae174813cc448670541cf04bea5",
@@ -17366,6 +17318,22 @@
     "grid": true,
     "citation": "S. Yen, S. Wu, M.A. Makhraja, K. Lo, A. Yeh, K. Yoshimi, C. Zhang, S. Lin, Calphad, 70, 101797(2020).",
     "doi": "10.1016/j.calphad.2020.101797"
+   },
+   {
+    "file": "MoRe-13Mat-edited.json",
+    "tdb": "MoRe-13Mat-edited.tdb",
+    "sha256": "3b1f735389437e5b429f455014a9901780c2c19d883d558da94b0971a2fd74a2",
+    "grid": true,
+    "citation": "R. Mathieu, N. Dupin, J.-C. Crivello, K. Yaqoob, A. Breidi, J.-M. Fiorani, N. David, J.-M. Joubert, Calphad, 43, 18-31(2013).",
+    "doi": "10.1016/j.calphad.2013.08.002"
+   },
+   {
+    "file": "MoRe-13Mat-orig.json",
+    "tdb": "MoRe-13Mat-orig.tdb",
+    "sha256": "8f43073fb6804dab938e6ca77f5afecbf2bc890dbc69084caa5c6f0e6e3bf2f2",
+    "grid": true,
+    "citation": "R. Mathieu, N. Dupin, J.-C. Crivello, K. Yaqoob, A. Breidi, J.-M. Fiorani, N. David, J.-M. Joubert, Calphad, 43, 18-31(2013).",
+    "doi": "10.1016/j.calphad.2013.08.002"
    }
   ],
   "MO-RU": [
@@ -21560,16 +21528,7 @@
     "doi": "10.1016/j.jallcom.2008.09.053"
    }
   ],
-  "SC-ZN": [
-   {
-    "file": "ScZn-12Tan.json",
-    "tdb": "ScZn-12Tan.tdb",
-    "sha256": "7b51650bade528a18c6277bf9418ec8a6084ce0c86cd5c23f6f00158ef5b3aae",
-    "grid": true,
-    "citation": "C. Tang, P. Zhou, D.D. Zhao, X.M. Yuan, Y. Tang, P.S. Wang, B. Hu, Y. Du, H.H. Xu, J. Mining Metall. B, 48, 123-30(2012).",
-    "doi": "10.2298/JMMB110909017T"
-   }
-  ],
+  "SC-ZN": [],
   "SC-ZR": [
    {
     "file": "ScZr-08GTT.json",
@@ -24276,6 +24235,26 @@
     "grid": true,
     "citation": "C. Dong, J. Wang, B. Hu, L. Zhu, Q. Wu, Y. Du, Calphad, 74, 102281(2021).",
     "doi": "10.1016/j.calphad.2021.102281"
+   }
+  ],
+  "MG-S": [
+   {
+    "file": "MgS-16Dil.json",
+    "tdb": "MgS-16Dil.tdb",
+    "sha256": "d52b8ac82d16b6a6cba168469ee472e8ed63283781163970c94e9025fe99139a",
+    "grid": false,
+    "citation": "D. Dilner, L. Kjellqvist, M. Selleby, J. Phase Equilib. Diffus., 37, 277-92(2016).",
+    "doi": "10.1007/s11669-016-0454-2"
+   }
+  ],
+  "ZN-S": [
+   {
+    "file": "ZnS-17Gua.json",
+    "tdb": "ZnS-17Gua.tdb",
+    "sha256": "d2ec903c3b000caed8935d4e5a47985ad62ff2bd70028c98097ffba3aa9560c9",
+    "grid": true,
+    "citation": "P.-W. Guan, S.-L. Shang, G. Lindwall, T. Anderson, Z.-K. Liu, Calphad, 59, 171-81(2017).",
+    "doi": "10.1016/j.calphad.2017.10.006"
    }
   ]
  }
