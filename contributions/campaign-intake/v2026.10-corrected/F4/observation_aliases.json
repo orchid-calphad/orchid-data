@@ -34,5 +34,41 @@
       "temperature_K",
       "temperature_basis"
     ]
+  },
+  {
+    "old_id": "ORC-QKSWTRNKAC.3f5f7b",
+    "new_id": "ORC-QKSWTRNKAC.024598",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contributors",
+      "corrections",
+      "origin",
+      "temperature_K",
+      "temperature_basis"
+    ]
+  },
+  {
+    "old_id": "ORC-ZXJAILDJIL.88cfab",
+    "new_id": "ORC-ZXJAILDJIL.23ad80",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contributors",
+      "corrections",
+      "origin",
+      "temperature_K",
+      "temperature_basis"
+    ]
+  },
+  {
+    "old_id": "ORC-JDWJ6L5EI5.28f947",
+    "new_id": "ORC-JDWJ6L5EI5.9b9951",
+    "relation": "superseded_by",
+    "changed_fields": [
+      "contributors",
+      "corrections",
+      "origin",
+      "temperature_K",
+      "temperature_basis"
+    ]
   }
 ]
