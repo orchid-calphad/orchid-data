@@ -149,6 +149,21 @@ Two optional fields:
   or an earlier version of the database.
 
 The DOI of the release that publishes the database goes in `assessment_doi`, not in a second field.
+
+Four optional author statements. ORCHID shows them as the author's own account of the database; it checks their
+shape only and does not use them as data.
+
+- `calculation_domain`: where the author considers the database valid, as an object. Keys that start with
+  `temperature_K` (for example `temperature_K_fitted_data`, `temperature_K_recommended`) are `[lower, upper]` in
+  kelvin; every other key (for example `composition`, `pressure`) is text. It is the author's statement of validity,
+  not the range over which ORCHID calculated a diagram.
+- `provenance`: `{file, note (optional), release_copies (optional)}`. `file` is a note next to `metadata.json` that
+  says where the parameters come from. `release_copies` lists copies of that note as published elsewhere, each
+  `{file, sha256, release_path (optional), url (optional)}`, present next to `metadata.json` and matching its hash.
+- `phases`: one entry per phase, `{phase, model, end_member_gibbs_energies, parameters, data}`; `phase` is the name
+  in the file, `data` a list of the sources used, the rest text. The phase registry remains what ORCHID derives from
+  the file itself.
+- `caveats`: known shortcomings of the database, as a list of short statements.
 The contribution CI installs `pycalphad==0.12.0`; the other contribution types use the standard library.
 These checks do not establish equilibrium accuracy, calculation domains, or equivalence of companion formats.
 
