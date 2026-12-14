@@ -136,7 +136,7 @@ Accepted contributors are added by the maintainers to `contributors.json`:
 `{name, orcid, github, affiliation, credit_opt_in (true/false), roles [corrections, reviews, data, assessments,
 code, papers], contributions [pull request numbers], since}`. `orchid_contrib.py credit` writes the table in
 `CONTRIBUTORS.md` and, for opted-in contributors only, the `contributors` of the Zenodo metadata (`.zenodo.json`,
-`zenodo/*.metadata.json`; DataCurator for corrections and reviews, DataCollector for data); with the policy
+`zenodo/*.metadata.json`; DataCurator for corrections and reviews, DataCollector for data, Other for a paper suggestion alone); with the policy
 `cff_authors: true` (PI decision) they are also listed in `CITATION.cff` after the maintainers. `credit --check`
 runs in CI and before every release (`tools/zenodo_release.py credit` in orchid-project.org). Records whose
 correction or verification was accepted carry the contributor in their own `contributors` field.

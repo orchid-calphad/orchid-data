@@ -1099,9 +1099,20 @@ def contributors_md(contribs):
     return "\n".join(lines)
 
 
+def zenodo_contributor_type(roles):
+    """Zenodo contributor type from the roles: Other for paper suggestions alone, DataCurator for corrections and
+    reviews, DataCollector as soon as data, assessments or code were contributed."""
+    roles = set(roles or [])
+    if roles and roles <= {"papers"}:
+        return "Other"
+    if roles <= {"corrections", "reviews", "papers"}:
+        return "DataCurator"
+    return "DataCollector"
+
+
 def zenodo_contributor(c):
     e = {"name": ", ".join(reversed(c["name"].rsplit(" ", 1))) if " " in c["name"] else c["name"],
-         "type": "DataCurator" if set(c.get("roles") or []) <= {"corrections", "reviews"} else "DataCollector"}
+         "type": zenodo_contributor_type(c.get("roles"))}
     if c.get("affiliation"):
         e["affiliation"] = c["affiliation"]
     if orcid_bare(c.get("orcid")):
@@ -1112,8 +1123,8 @@ def zenodo_contributor(c):
 def credit_outputs(data):
     """{relative path: new text} for CONTRIBUTORS.md, CITATION.cff and the Zenodo metadata files.
 
-    Opt-in only (credit_opt_in: true). Zenodo: `contributors` (DataCurator for corrections / reviews, DataCollector
-    otherwise). CITATION.cff (CFF 1.2 has no contributor role): opted-in contributors are listed after the
+    Opt-in only (credit_opt_in: true). Zenodo: `contributors` (Other for paper suggestions alone, DataCurator for
+    corrections / reviews, DataCollector otherwise). CITATION.cff (CFF 1.2 has no contributor role): opted-in contributors are listed after the
     maintainers as authors only when the PI policy `cff_authors` in contributors.json is true; otherwise CITATION.cff
     is left unchanged and credit is given in Zenodo and CONTRIBUTORS.md.
     """
