@@ -3,6 +3,21 @@
   "cff_authors": false,
   "contributors": [
     {
+      "name": "Michael Bustamante",
+      "orcid": "",
+      "github": "bustamantem12",
+      "affiliation": "",
+      "credit_opt_in": false,
+      "roles": [
+        "data"
+      ],
+      "contributions": [
+        7,
+        8
+      ],
+      "since": "2026-11-28"
+    },
+    {
       "name": "Daniel Adam Siwecki",
       "orcid": "0009-0009-6345-7458",
       "github": "DanielSiwecki",

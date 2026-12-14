@@ -10,5 +10,6 @@ written from `contributors.json` by `contributions/tools/orchid_contrib.py credi
 | Name | ORCID | Contributions |
 |---|---|---|
 | Daniel Adam Siwecki | [0009-0009-6345-7458](https://orcid.org/0009-0009-6345-7458) | papers |
+| Michael Bustamante |  | data |
 
 <!-- contributors:end -->
