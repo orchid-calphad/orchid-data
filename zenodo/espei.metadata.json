@@ -156,6 +156,13 @@
     "scheme": "url"
    }
   ],
-  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344. Version 1, machine-extracted: values were read by language-model readers constrained to quote their source and checked automatically, and the release was then audited on the printed pages by adversarial audits, an independent second review of fit-facing records and a preliminary human review of a frozen sample. Flags such as accepted and ESPEI-ready record screening results, not certification; known issues are listed in the release notes."
+  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344. Version 1, machine-extracted: values were read by language-model readers constrained to quote their source and checked automatically, and the release was then audited on the printed pages by adversarial audits, an independent second review of fit-facing records and a preliminary human review of a frozen sample. Flags such as accepted and ESPEI-ready record screening results, not certification; known issues are listed in the release notes.",
+  "contributors": [
+   {
+    "name": "Siwecki, Daniel Adam",
+    "type": "DataCollector",
+    "orcid": "0009-0009-6345-7458"
+   }
+  ]
  }
 }

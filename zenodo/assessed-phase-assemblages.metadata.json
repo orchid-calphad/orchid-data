@@ -149,6 +149,13 @@
     "scheme": "url"
    }
   ],
-  "notes": "Status: Version 1, machine-extracted. This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344."
+  "notes": "Status: Version 1, machine-extracted. This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344.",
+  "contributors": [
+   {
+    "name": "Siwecki, Daniel Adam",
+    "type": "DataCollector",
+    "orcid": "0009-0009-6345-7458"
+   }
+  ]
  }
 }

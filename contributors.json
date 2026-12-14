@@ -22,7 +22,7 @@
       "orcid": "0009-0009-6345-7458",
       "github": "DanielSiwecki",
       "affiliation": "",
-      "credit_opt_in": false,
+      "credit_opt_in": true,
       "roles": [
         "papers"
       ],
