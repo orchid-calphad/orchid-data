@@ -142,6 +142,13 @@
     "scheme": "url"
    }
   ],
-  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344."
+  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344.",
+  "contributors": [
+   {
+    "name": "Siwecki, Daniel Adam",
+    "type": "Other",
+    "orcid": "0009-0009-6345-7458"
+   }
+  ]
  }
 }

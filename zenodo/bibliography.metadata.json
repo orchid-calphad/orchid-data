@@ -150,6 +150,13 @@
     "scheme": "url"
    }
   ],
-  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344. Version 1, machine-extracted: roles and evidence counts derive from machine-extracted literature values and link tables; bibliographic fields are Crossref metadata as deposited (DOIs matched from printed references checked against Crossref: doi_match; mismatches dropped)."
+  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 and 2534344. Version 1, machine-extracted: roles and evidence counts derive from machine-extracted literature values and link tables; bibliographic fields are Crossref metadata as deposited (DOIs matched from printed references checked against Crossref: doi_match; mismatches dropped).",
+  "contributors": [
+   {
+    "name": "Siwecki, Daniel Adam",
+    "type": "Other",
+    "orcid": "0009-0009-6345-7458"
+   }
+  ]
  }
 }

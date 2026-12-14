@@ -41,5 +41,12 @@
       "scheme": "url"
     }
   ],
-  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 (CSSI Elements: PhaseForge) and 2534344 (Autonomous Robotic Metallurgist: An NSF Materials Innovation Platform, ARM-MIP)."
+  "notes": "This work was supported by the U.S. National Science Foundation under awards OAC-2608825 (CSSI Elements: PhaseForge) and 2534344 (Autonomous Robotic Metallurgist: An NSF Materials Innovation Platform, ARM-MIP).",
+  "contributors": [
+    {
+      "name": "Siwecki, Daniel Adam",
+      "type": "Other",
+      "orcid": "0009-0009-6345-7458"
+    }
+  ]
 }
