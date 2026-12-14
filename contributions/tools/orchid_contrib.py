@@ -916,6 +916,7 @@ def validate_tdb(path, rel, rep, seen):
     if sha in seen:
         rep.error(f, None, "the same TDB file is already contributed (%s)" % seen[sha])
     seen[sha] = f
+    check_tdb_optional(m, os.path.dirname(path), rep, f)
     if fmt == "dat":
         validate_dat(tdbf, system, rep, f)
         return
@@ -926,6 +927,45 @@ def validate_tdb(path, rel, rep, seen):
         rep.info(f, None, "pycalphad not installed: TDB parsed for ELEMENT / PHASE statements only")
     except Exception as exc:
         rep.error(f, None, "pycalphad cannot read the TDB file: %s" % str(exc)[:200])
+
+
+def check_tdb_optional(m, folder, rep, f):
+    """Optional type E fields: assessed_by and companion_files."""
+    if "assessed_by" in m and not (isinstance(m["assessed_by"], str) and m["assessed_by"].strip()):
+        rep.error(f, None, "assessed_by: the person or organisation that made the assessment, as text")
+    if "companion_files" not in m:
+        return
+    comp = m["companion_files"]
+    if not isinstance(comp, list) or not comp:
+        rep.error(f, None, "companion_files: a non-empty list of {file, format, sha256, note (optional)}")
+        return
+    names = set()
+    for i, c in enumerate(comp):
+        where = "companion_files[%d]" % i
+        if not isinstance(c, dict):
+            rep.error(f, None, "%s: an object {file, format, sha256, note (optional)}" % where)
+            continue
+        extra = set(c) - {"file", "format", "sha256", "note"}
+        if extra:
+            rep.error(f, None, "%s: unexpected field(s) %s" % (where, sorted(extra)))
+        name = c.get("file")
+        if not isinstance(name, str) or not name or os.path.basename(name) != name:
+            rep.error(f, None, "%s: file is the name of a file next to metadata.json" % where)
+            continue
+        if name == m.get("tdb_file") or name in names:
+            rep.error(f, None, "%s: %r is listed more than once (tdb_file is not a companion)" % (where, name))
+        names.add(name)
+        if not isinstance(c.get("format"), str) or not c["format"].strip():
+            rep.error(f, None, "%s: format is required (what the file is)" % where)
+        cpath = os.path.join(folder, name)
+        if not os.path.isfile(cpath):
+            rep.error(f, None, "%s: file %r not found next to metadata.json" % (where, name))
+            continue
+        if os.path.getsize(cpath) > 20 * 1024 * 1024:
+            rep.error(f, None, "%s: the file is larger than 20 MB" % where)
+        csha = hashlib.sha256(open(cpath, "rb").read()).hexdigest()
+        if c.get("sha256") != csha:
+            rep.error(f, None, "%s: sha256 is required and must match the file (%s)" % (where, csha))
 
 
 def validate_dat(path, system, rep, f):

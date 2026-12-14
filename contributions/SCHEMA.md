@@ -138,6 +138,17 @@ Shared checks: the file exists, is at most 20 MB, has a matching `sha256` when s
 contributed. TDB checks retain the ELEMENT/PHASE text checks and optional native pycalphad parse.
 ChemSage DAT checks require pycalphad's `cs_dat` reader: the parsed database must have phases and define every
 element of `system`. A missing reader or parse failure is an error, not a successful partial check.
+
+Two optional fields:
+
+- `assessed_by`: the person or organisation that made the assessment, as text. It is a different role from
+  `contributor` (who submits the file) and `licence_holder` (who holds the rights); it is never inferred from them.
+- `companion_files`: the same database in other serialisations, as a list of
+  `{file, format, sha256, note (optional)}`. Each `file` sits next to `metadata.json`, is at most 20 MB and matches
+  its `sha256`. `tdb_file` stays the file ORCHID checks and reads; a companion is not parsed, and is not a parent
+  or an earlier version of the database.
+
+The DOI of the release that publishes the database goes in `assessment_doi`, not in a second field.
 The contribution CI installs `pycalphad==0.12.0`; the other contribution types use the standard library.
 These checks do not establish equilibrium accuracy, calculation domains, or equivalence of companion formats.
 
