@@ -1,5 +1,33 @@
 {
   "description": "Accepted ORCHID contributors (contributions/SCHEMA.md, Credit). Maintainers add a contributor when a contribution is accepted; credit_opt_in records the contributor's choice to be listed in the Zenodo metadata (and, with cff_authors, in CITATION.cff). CONTRIBUTORS.md is written from this file by contributions/tools/orchid_contrib.py credit.",
   "cff_authors": false,
-  "contributors": []
+  "contributors": [
+    {
+      "name": "Michael Bustamante",
+      "orcid": "",
+      "github": "bustamantem12",
+      "affiliation": "",
+      "credit_opt_in": false,
+      "roles": [
+        "data"
+      ],
+      "contributions": [
+        7,
+        8
+      ],
+      "since": "2026-11-28"
+    },
+    {
+      "name": "Daniel Adam Siwecki",
+      "orcid": "0009-0009-6345-7458",
+      "github": "DanielSiwecki",
+      "affiliation": "",
+      "credit_opt_in": false,
+      "roles": [
+        "papers"
+      ],
+      "contributions": [],
+      "since": "2026-12-12"
+    }
+  ]
 }
