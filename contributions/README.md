@@ -26,7 +26,8 @@ python3 contributions/tools/orchid_contrib.py validate contributions/data/my-val
 ```
 
 The same check runs on every pull request. Field reference, all checks and the maintainers' acceptance procedure:
-[SCHEMA.md](SCHEMA.md). Contributions are released under CC BY 4.0 with credit to you; see
+[SCHEMA.md](SCHEMA.md). Values and corrections are released under CC BY 4.0 with credit to you; assessment files
+follow the [third-party licensing rule](../LICENSES.md). See
 [CONTRIBUTING.md](../CONTRIBUTING.md) for credit, licences and the code of conduct.
 
 `examples/` holds three synthetic pull-request payloads used by the tests (one valid correction, one invalid, one

@@ -1,11 +1,12 @@
 # ORCHID contributions: file formats, checks and acceptance
 
 How to contribute, in plain words: [README.md](README.md) and [CONTRIBUTING.md](../CONTRIBUTING.md). This page is
-the field reference. All checks are in `contributions/tools/orchid_contrib.py` (standard library only) and run on
+the field reference. All checks are in `contributions/tools/orchid_contrib.py` and run on
 every pull request (`.github/workflows/contributions.yml`).
 
-Licence: every contribution to this repository is released under **CC BY 4.0** with credit to the contributor
-(`licence_consent: "CC-BY-4.0"` on every line or value). Code under `contributions/tools/` is MIT, like the ORCHID
+Licence: contributed values and corrections use **CC BY 4.0** with credit to the contributor
+(`licence_consent: "CC-BY-4.0"` on every line or value). Assessment files follow the
+[third-party licensing rule](../LICENSES.md). Code under `contributions/tools/` is MIT, like the ORCHID
 tools; commits carry a DCO sign-off (`git commit -s`).
 
 Personal data: the only personal fields are `contributor.name` (a GitHub handle is fine), the optional
@@ -20,7 +21,7 @@ the checks reject unknown contributor fields.
 | B | values you read from a published paper | `contributions/data/*.json` or `*.csv` | DOI, printed page, quote (at most 240 characters) |
 | C | new measurements | `contributions/data/` | a citable DOI: the paper, or the deposited dataset (unpublished data are first deposited, e.g. on Zenodo) |
 | D | calculated data (DFT, CALPHAD model, ...) | `contributions/data/` | DOI + method metadata; own evidence class (`dft` or `model`), never mixed with experiment |
-| E | a new assessment / TDB file | `contributions/tdb/<name>/` (`metadata.json` + the `.tdb`) | assessment DOI, an open licence, rights confirmed |
+| E | a new assessment / database file | `contributions/tdb/<name>/` (`metadata.json` + the TDB or ChemSage DAT file) | assessment DOI, an open licence, rights confirmed |
 | correction | an error in a released value | `contributions/corrections/*.jsonl` (or the issue form) | printed page + quote |
 
 ## Corrections (`contributions/corrections/*.jsonl`, one JSON object per line)
@@ -127,8 +128,21 @@ is read by the extraction pipeline (orchid-pipeline); suggestions from the issue
 
 `metadata.json`: `{contribution_type: "E", system, tdb_file, assessment_doi, licence (SPDX: CC-BY-4.0, CC0-1.0, MIT,
 BSD-3-Clause, ODbL-1.0, CC-BY-SA-4.0), licence_holder, rights_confirmed: true, contributor, sha256 (optional)}`.
-Checks: the file exists, defines every element of the system and has PHASE statements, is at most 20 MB, is not
-already contributed; it must load in pycalphad when pycalphad is installed.
+`tdb_file` is the existing filename field for either supported database format.
+The declared `format` selects the parser: `tdb`, `dat` (the native pycalphad reader names), or the submitted
+description `ChemSage .dat (MQMQA liquid as SUBQ)`. Reader names are case-insensitive; that description is exact.
+An omitted `format` retains the existing TDB contract. An explicitly empty, null or unsupported declaration is an
+error; the checker does not infer a different reader from the filename extension.
+
+Shared checks: the file exists, is at most 20 MB, has a matching `sha256` when supplied, and is not already
+contributed. TDB checks retain the ELEMENT/PHASE text checks and optional native pycalphad parse.
+ChemSage DAT checks require pycalphad's `cs_dat` reader: the parsed database must have phases and define every
+element of `system`. A missing reader or parse failure is an error, not a successful partial check.
+The contribution CI installs `pycalphad==0.12.0`; the other contribution types use the standard library.
+These checks do not establish equilibrium accuracy, calculation domains, or equivalence of companion formats.
+
+The type-E checker does not enforce an allowlist for additional metadata. Acceptance by this checker therefore
+does not establish that an enrichment field has an approved schema definition.
 
 ## Credit (`contributors.json`, `CONTRIBUTORS.md`)
 

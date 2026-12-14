@@ -258,6 +258,87 @@ def test_tdb_contribution(repo):
     assert "licence is required" in m and "does not define element(s) ['AL']" in m
 
 
+# These DATs are synthetic parser inputs, not assessed thermodynamics. Their
+# zero coefficients and encoded interval are test literals, not validity claims.
+# No publisher or Hephaestus database is copied into the test suite.
+SYNTHETIC_DAT = ("Synthetic Cu-Zr parser fixture\n2 1 0 2\nCU ZR\n63.546 91.224\n"
+                 "1 1\n1 1\nCU_SOLID\n1 1 1 0\n6000 0\n"
+                 "ZR_SOLID\n1 1 0 1\n6000 0\n")
+EMPTY_DAT = "Synthetic empty phase fixture\n2 1 0 0\nCU ZR\n63.546 91.224\n1 1\n1 1\n"
+
+
+def dat_contribution(repo, content=SYNTHETIC_DAT, filename="example.dat", **kw):
+    folder = repo / "contributions/tdb/dat-example"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / filename).write_text(content, encoding="utf-8")
+    meta = {"contribution_type": "E", "system": "CU-ZR", "tdb_file": filename,
+            "format": "ChemSage .dat (MQMQA liquid as SUBQ)", "assessment_doi": "10.1000/assess",
+            "licence": "CC-BY-4.0", "licence_holder": "the authors", "rights_confirmed": True,
+            "contributor": dict(WHO)}
+    meta.update(kw)
+    return run(repo, "contributions/tdb/dat-example/metadata.json", meta)
+
+
+@pytest.mark.parametrize("fmt", ["dat", "ChemSage .dat (MQMQA liquid as SUBQ)"])
+def test_dat_native_reader_uses_declaration(repo, fmt):
+    pytest.importorskip("pycalphad.io.cs_dat")
+    # A misleading suffix must not send a declared DAT through the TDB reader.
+    rep, _ = dat_contribution(repo, filename="example.tdb", format=fmt)
+    assert not rep.errors, msgs(rep)
+    assert "cs_dat: 2 phase(s), elements ['CU', 'ZR']" in msgs(rep, "notice")
+
+
+@pytest.mark.parametrize("content,system,needle", [
+    (SYNTHETIC_DAT, "AL-CU", "does not define element(s) ['AL']"),
+    (EMPTY_DAT, "CU-ZR", "has no phases"),
+    ("not a ChemSage database\n", "CU-ZR", "cannot read the ChemSage DAT file"),
+])
+def test_dat_native_validation_errors(repo, content, system, needle):
+    pytest.importorskip("pycalphad.io.cs_dat")
+    rep, _ = dat_contribution(repo, content=content, system=system)
+    assert needle in msgs(rep)
+    assert "PHASE statements" not in msgs(rep)
+
+
+def test_dat_requires_native_reader(repo, monkeypatch):
+    import builtins
+    original = builtins.__import__
+
+    def without_reader(name, *args, **kwargs):
+        if name == "pycalphad.io.cs_dat":
+            raise ImportError("reader unavailable in this test")
+        return original(name, *args, **kwargs)
+
+    monkeypatch.setattr(builtins, "__import__", without_reader)
+    rep, _ = dat_contribution(repo)
+    assert "DAT file was not validated" in msgs(rep)
+
+
+@pytest.mark.parametrize("fmt", [None, "", "uTDB (TDB grammar with MQ* parameters)", {}])
+def test_unknown_format_does_not_fall_back(repo, fmt):
+    rep, _ = dat_contribution(repo, format=fmt)
+    assert "unsupported format" in msgs(rep)
+
+
+def test_dat_hash_and_duplicate_checks(repo):
+    pytest.importorskip("pycalphad.io.cs_dat")
+    rep, _ = dat_contribution(repo, sha256="incorrect test digest")
+    assert "sha256 in metadata.json does not match" in msgs(rep)
+    path = repo / "contributions/tdb/dat-example/metadata.json"
+    rep = oc.Report()
+    rel = oc.Release(str(repo), None)
+    oc.validate([str(path), str(path)], rel, rep)
+    assert "already contributed" in msgs(rep)
+
+
+def test_declared_tdb_uses_tdb_reader(repo):
+    pytest.importorskip("pycalphad")
+    content = ("ELEMENT CU FCC_A1 63.546 0 0 !\nELEMENT ZR HCP_A3 91.224 0 0 !\n"
+               "PHASE LIQUID % 1 1.0 !\nCONSTITUENT LIQUID :CU,ZR: !\n")
+    rep, _ = dat_contribution(repo, content=content, format="tdb")
+    assert not rep.errors, msgs(rep)
+
+
 # ------------------------------------------------------------------------ acceptance and credit --
 def test_apply_corrections(repo):
     recs = {r["id"]: json.loads(json.dumps(r)) for r in RECORDS}

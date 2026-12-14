@@ -888,14 +888,26 @@ def validate_tdb(path, rel, rep, seen):
     if not m.get("tdb_file") or not os.path.isfile(tdbf):
         rep.error(f, None, "tdb_file %r not found next to metadata.json" % m.get("tdb_file"))
         return
+    # Missing format retains the pre-existing TDB contract. Explicit declarations
+    # select the reader, even when the filename has a different suffix.
+    declared_format = m.get("format", "tdb")
+    if declared_format == "ChemSage .dat (MQMQA liquid as SUBQ)":
+        fmt = "dat"
+    elif isinstance(declared_format, str) and declared_format.lower() in ("tdb", "dat"):
+        fmt = declared_format.lower()
+    else:
+        rep.error(f, None, "unsupported format %r; use tdb, dat, or ChemSage .dat (MQMQA liquid as SUBQ)"
+                  % declared_format)
+        return
     text = open(tdbf, encoding="utf-8", errors="replace").read()
-    els = {x.upper() for x in re.findall(r"(?im)^\s*ELEM(?:ENT)?\s+(\S+)", text)} - {"/-", "VA"}
-    phases = re.findall(r"(?im)^\s*PHASE\s+(\S+)", text)
-    if not phases:
-        rep.error(f, None, "the TDB file has no PHASE statements")
-    missing = set(system_elements(system)) - els
-    if missing:
-        rep.error(f, None, "the TDB file does not define element(s) %s of the system" % sorted(missing))
+    if fmt == "tdb":
+        els = {x.upper() for x in re.findall(r"(?im)^\s*ELEM(?:ENT)?\s+(\S+)", text)} - {"/-", "VA"}
+        phases = re.findall(r"(?im)^\s*PHASE\s+(\S+)", text)
+        if not phases:
+            rep.error(f, None, "the TDB file has no PHASE statements")
+        missing = set(system_elements(system)) - els
+        if missing:
+            rep.error(f, None, "the TDB file does not define element(s) %s of the system" % sorted(missing))
     if len(text.encode()) > 20 * 1024 * 1024:
         rep.error(f, None, "the TDB file is larger than 20 MB")
     sha = hashlib.sha256(open(tdbf, "rb").read()).hexdigest()
@@ -904,13 +916,41 @@ def validate_tdb(path, rel, rep, seen):
     if sha in seen:
         rep.error(f, None, "the same TDB file is already contributed (%s)" % seen[sha])
     seen[sha] = f
+    if fmt == "dat":
+        validate_dat(tdbf, system, rep, f)
+        return
     try:   # optional: the TDB must load in pycalphad when pycalphad is installed
         from pycalphad import Database  # type: ignore
-        Database(tdbf)
+        Database.from_file(tdbf, fmt="tdb")
     except ImportError:
         rep.info(f, None, "pycalphad not installed: TDB parsed for ELEMENT / PHASE statements only")
     except Exception as exc:
         rep.error(f, None, "pycalphad cannot read the TDB file: %s" % str(exc)[:200])
+
+
+def validate_dat(path, system, rep, f):
+    """Check native ChemSage phases/elements; never substitute TDB text checks."""
+    try:
+        from pycalphad import Database  # type: ignore
+        from pycalphad.io.cs_dat import read_cs_dat  # type: ignore
+    except ImportError:
+        rep.error(f, None, "ChemSage DAT validation requires pycalphad with its cs_dat reader; "
+                          "the DAT file was not validated")
+        return
+    try:
+        db = Database()
+        with open(path, encoding="utf-8") as handle:
+            read_cs_dat(db, handle)
+    except Exception as exc:
+        rep.error(f, None, "pycalphad cannot read the ChemSage DAT file: %s" % str(exc)[:200])
+        return
+    if not db.phases:
+        rep.error(f, None, "the ChemSage DAT file has no phases")
+    missing = set(system_elements(system)) - set(db.elements)
+    if missing:
+        rep.error(f, None, "the ChemSage DAT file does not define element(s) %s of the system" % sorted(missing))
+    rep.info(f, None, "ChemSage DAT parsed with pycalphad cs_dat: %d phase(s), elements %s"
+             % (len(db.phases), sorted(db.elements)))
 
 
 # --------------------------------------------------------------------------------- contributors --

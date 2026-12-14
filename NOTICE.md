@@ -13,6 +13,23 @@ project. Cite the ORCHID release (`CITATION.cff`, DOIs in `zenodo/dois.json`) an
 paper (`paper_citation`, `paper_doi`) and, for values the paper re-lists from earlier work, the cited original
 (`cited_dois`, `cited_sources`).
 
+## Hephaestus v0.8.1 assessment contribution (CC BY-SA 4.0)
+
+Source: Hephaestus v0.8.1, <https://doi.org/10.5281/zenodo.24353451>, contributed by Michael E. Bustamante
+in orchid-data pull request #10. The contribution declares Odinzen LLC as the licence holder for the nine
+ChemSage DAT databases and their uTDB companions. The source release's notice is:
+
+> Copyright (C) 2026 Michael E. Bustamante (Odinzen LLC).
+
+The databases are licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0,
+<https://creativecommons.org/licenses/by-sa/4.0/>), as stated in the source release's `data/LICENSE` and README.
+The third-party licensing rule is in `LICENSES.md`. Cite the release and retain the assessment references,
+phase-specific provenance and caveats supplied with each contribution.
+
+Statement of changes for this maintainer update: the submitted DAT, uTDB and metadata files are unchanged.
+The contribution checker now reads declared ChemSage DAT files natively. Tests use synthetic parser inputs;
+no Hephaestus or publisher files were copied into the test fixtures.
+
 ## Quotations from published papers (publishers' copyright; not relicensed)
 
 Each literature value carries a short verbatim excerpt of its source (the passage of running text that states it,
