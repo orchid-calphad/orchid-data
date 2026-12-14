@@ -258,6 +258,34 @@ def test_tdb_contribution(repo):
     assert "licence is required" in m and "does not define element(s) ['AL']" in m
 
 
+def test_tdb_optional_fields(repo):
+    import hashlib
+    d = repo / "contributions/tdb/cu-zr-example"
+    d.mkdir(parents=True)
+    (d / "CuZr-example.tdb").write_text("ELEMENT CU FCC_A1 63.546 0 0 !\nELEMENT ZR HCP_A3 91.224 0 0 !\n"
+                                         "PHASE LIQUID % 1 1.0 !\nCONSTITUENT LIQUID :CU,ZR: !\n")
+    (d / "CuZr-example.other").write_text("same model, other serialisation\n")
+    sha = hashlib.sha256((d / "CuZr-example.other").read_bytes()).hexdigest()
+    meta = {"contribution_type": "E", "system": "CU-ZR", "tdb_file": "CuZr-example.tdb", "assessment_doi": "10.1000/assess",
+            "licence": "CC-BY-4.0", "licence_holder": "the authors", "rights_confirmed": True, "contributor": dict(WHO),
+            "assessed_by": "An Assessor",
+            "companion_files": [{"file": "CuZr-example.other", "format": "other", "sha256": sha, "note": "n"}]}
+    target = "contributions/tdb/cu-zr-example/metadata.json"
+    rep, _ = run(repo, target, meta)
+    assert not [e for e in rep.errors], msgs(rep)
+    bad = [{"file": "CuZr-example.other", "format": "other", "sha256": "0" * 64, "role": "x"},
+           {"file": "missing.other", "format": "other", "sha256": sha},
+           {"file": "CuZr-example.tdb", "format": "", "sha256": sha},
+           {"file": "../x", "format": "other", "sha256": sha}]
+    rep, _ = run(repo, target, {**meta, "assessed_by": "", "companion_files": bad})
+    m = msgs(rep)
+    for needle in ("assessed_by:", "unexpected field(s) ['role']", "must match the file", "'missing.other' not found",
+                   "tdb_file is not a companion", "format is required", "next to metadata.json"):
+        assert needle in m, (needle, m)
+    rep, _ = run(repo, target, {**meta, "companion_files": []})
+    assert "non-empty list" in msgs(rep)
+
+
 # These DATs are synthetic parser inputs, not assessed thermodynamics. Their
 # zero coefficients and encoded interval are test literals, not validity claims.
 # No publisher or Hephaestus database is copied into the test suite.
