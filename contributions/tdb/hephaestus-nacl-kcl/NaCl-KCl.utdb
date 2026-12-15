@@ -1,0 +1,58 @@
+$ Converted to uTDB by Hephaestus 0.8.1 from NaCl-KCl.dat.
+$ Converting a database does not change its license; the license of the source data applies.
+$ Source header:
+$   System NaCl-KCl  open oxide-slag database v0.1 (provenance: H_K 1965 mixing enthalpy (liquid) + evaluated solvus consolute (halite); liquidus minimum is validation only; see PROVENANCE.md)
+$ MQMQA liquids use the uTDB statements of docs/UNIFIED_TDB_SPEC.md.
+$ Functions of the source appear expanded, one polynomial per interval.
+$ A lower limit of 0.01 K marks one the source did not give.
+$ A last limit below 1E+12 is where the source's data end; above it the last
+$ range is carried on, and Hephaestus flags the use.
+$ Ions named by element alone carry their charge here (O -> O-2).
+$
+ ELEMENT /-   ELECTRON_GAS  0  0  0 !
+ ELEMENT VA   VACUUM  0  0  0 !
+ ELEMENT NA   BLANK  22.99  0  0 !
+ ELEMENT K    BLANK  39.098  0  0 !
+ ELEMENT CL   BLANK  35.453  0  0 !
+
+ SPECIES NA+1  NA1/+1 !
+ SPECIES K+1  K1/+1 !
+ SPECIES CL-1  CL1/-1 !
+
+ TYPE_DEFINITION % SEQ * !
+ FUNCTION R  0.01  8.3145;  1E+12 N !
+
+ PHASE NACL-KCL-LIQUID:Q %  2  1  1 !
+ CONSTITUENT NACL-KCL-LIQUID:Q : NA+1,K+1 : CL-1 : !
+ $ pair NACL
+ PARAMETER MQG(NACL-KCL-LIQUID,NA+1:CL-1;0)  0.01
+    -395680.9949185+182.9407355175*T-41.1961*T*LN(T)-0.011400595*T**2
+    -123294*T**(-1);  6000 N !
+ PARAMETER MQZETA(NACL-KCL-LIQUID,NA+1:CL-1)  0.01  1.3774438;  1000000000000 N !
+ PARAMETER MQSTOI(NACL-KCL-LIQUID,NA+1:CL-1)  0.01  1 1 0 0 0;  1000000000000 N !
+ $ pair KCL
+ PARAMETER MQG(NACL-KCL-LIQUID,K+1:CL-1;0)  0.01
+    -422433.4810225+169.4367694345*T-40.5254*T*LN(T)-0.01249404*T**2
+    -149195*T**(-1);  6000 N !
+ PARAMETER MQZETA(NACL-KCL-LIQUID,K+1:CL-1)  0.01  1.3774438;  1000000000000 N !
+ PARAMETER MQSTOI(NACL-KCL-LIQUID,K+1:CL-1)  0.01  1 1 0 0 0;  1000000000000 N !
+ PARAMETER MQZ(NACL-KCL-LIQUID,NA+1,NA+1:CL-1,CL-1)  0.01  6 6 6 6;  1000000000000 N !
+ PARAMETER MQZ(NACL-KCL-LIQUID,K+1,K+1:CL-1,CL-1)  0.01  6 6 6 6;  1000000000000 N !
+ PARAMETER MQXQ(NACL-KCL-LIQUID,NA+1,K+1:CL-1,CL-1;0,0)  0.01
+    -715.1;  1000000000000 N !
+ PARAMETER MQGRP(NACL-KCL-LIQUID,NA+1)  0.01  1;  1000000000000 N !
+ PARAMETER MQGRP(NACL-KCL-LIQUID,K+1)  0.01  1;  1000000000000 N !
+ PARAMETER MQGRP(NACL-KCL-LIQUID,CL-1)  0.01  1;  1000000000000 N !
+
+ PHASE HALITE %  2  1 1 !
+ CONSTITUENT HALITE : K,NA : CL : !
+ $ KCL_S
+ PARAMETER G(HALITE,K:CL;0)  0.01
+    -448750.48102+194.64462384*T-40.5254*T*LN(T)-0.01249404*T**2
+    -149195*T**(-1);  6000 N !
+ $ NACL_S
+ PARAMETER G(HALITE,NA:CL;0)  0.01
+    -423880.99492+209.19405209*T-41.1961*T*LN(T)-0.011400595*T**2
+    -123294*T**(-1);  6000 N !
+ PARAMETER G(HALITE,K,NA:CL;0)  0.01
+    +12773.56635;  1000000000000 N !

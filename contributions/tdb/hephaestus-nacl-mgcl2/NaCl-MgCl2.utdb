@@ -1,0 +1,59 @@
+$ Converted to uTDB by Hephaestus 0.8.1 from NaCl-MgCl2.dat.
+$ Converting a database does not change its license; the license of the source data applies.
+$ Source header:
+$   System NaCl-MgCl2  open molten-salt database v0.1 (provenance: TKV endmembers + DLR 2021 eutectic; simple-eutectic (no double salt); see PROVENANCE.md)
+$ MQMQA liquids use the uTDB statements of docs/UNIFIED_TDB_SPEC.md.
+$ Functions of the source appear expanded, one polynomial per interval.
+$ A lower limit of 0.01 K marks one the source did not give.
+$ A last limit below 1E+12 is where the source's data end; above it the last
+$ range is carried on, and Hephaestus flags the use.
+$ Ions named by element alone carry their charge here (O -> O-2).
+$
+ ELEMENT /-   ELECTRON_GAS  0  0  0 !
+ ELEMENT VA   VACUUM  0  0  0 !
+ ELEMENT NA   BLANK  22.99  0  0 !
+ ELEMENT MG   BLANK  24.305  0  0 !
+ ELEMENT CL   BLANK  35.453  0  0 !
+
+ SPECIES NA+1  NA1/+1 !
+ SPECIES MG+2  MG1/+2 !
+ SPECIES CL-1  CL1/-1 !
+
+ TYPE_DEFINITION % SEQ * !
+ FUNCTION R  0.01  8.3145;  1E+12 N !
+
+ PHASE NACL-MGCL2-LIQUID:Q %  2  1  1 !
+ CONSTITUENT NACL-MGCL2-LIQUID:Q : NA+1,MG+2 : CL-1 : !
+ $ pair NACL
+ PARAMETER MQG(NACL-MGCL2-LIQUID,NA+1:CL-1;0)  0.01
+    -395680.9949185+182.9407355175*T-41.1961*T*LN(T)-0.011400595*T**2
+    -123294*T**(-1);  6000 N !
+ PARAMETER MQZETA(NACL-MGCL2-LIQUID,NA+1:CL-1)  0.01  1.3774438;  1000000000000 N !
+ PARAMETER MQSTOI(NACL-MGCL2-LIQUID,NA+1:CL-1)  0.01  1 1 0 0 0;  1000000000000 N !
+ $ pair MGCL2
+ PARAMETER MQG(NACL-MGCL2-LIQUID,MG+2:CL-1;0)  0.01
+    -627509.456724+388.5763792485*T-76.9*T*LN(T)-0.004248*T**2
+    +373150*T**(-1);  6000 N !
+ PARAMETER MQZETA(NACL-MGCL2-LIQUID,MG+2:CL-1)  0.01  1.3774438;  1000000000000 N !
+ PARAMETER MQSTOI(NACL-MGCL2-LIQUID,MG+2:CL-1)  0.01  1 2 0 0 0;  1000000000000 N !
+ PARAMETER MQZ(NACL-MGCL2-LIQUID,NA+1,NA+1:CL-1,CL-1)  0.01  6 6 6 6;  1000000000000 N !
+ PARAMETER MQZ(NACL-MGCL2-LIQUID,MG+2,MG+2:CL-1,CL-1)  0.01  6 6 3 3;  1000000000000 N !
+ PARAMETER MQXQ(NACL-MGCL2-LIQUID,NA+1,MG+2:CL-1,CL-1;0,0)  0.01
+    -4749.5;  1000000000000 N !
+ PARAMETER MQXQ(NACL-MGCL2-LIQUID,NA+1,MG+2:CL-1,CL-1;1,0)  0.01
+    -4732.3;  1000000000000 N !
+ PARAMETER MQGRP(NACL-MGCL2-LIQUID,NA+1)  0.01  1;  1000000000000 N !
+ PARAMETER MQGRP(NACL-MGCL2-LIQUID,MG+2)  0.01  1;  1000000000000 N !
+ PARAMETER MQGRP(NACL-MGCL2-LIQUID,CL-1)  0.01  1;  1000000000000 N !
+
+ PHASE NACL_SOLID %  2  1 1 !
+ CONSTITUENT NACL_SOLID : NA : CL : !
+ PARAMETER G(NACL_SOLID,NA:CL;0)  0.01
+    -423880.9949185+209.1940520934*T-41.1961*T*LN(T)-0.011400595*T**2
+    -123294*T**(-1);  6000 N !
+
+ PHASE MGCL2_SOLID %  2  1 2 !
+ CONSTITUENT MGCL2_SOLID : MG : CL : !
+ PARAMETER G(MGCL2_SOLID,MG:CL;0)  0.01
+    -670604.456724+432.2389932303*T-76.9*T*LN(T)-0.004248*T**2
+    +373150*T**(-1);  6000 N !
