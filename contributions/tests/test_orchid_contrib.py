@@ -286,6 +286,41 @@ def test_tdb_optional_fields(repo):
     assert "non-empty list" in msgs(rep)
 
 
+def test_tdb_author_statements(repo):
+    import hashlib
+    d = repo / "contributions/tdb/cu-zr-example"
+    d.mkdir(parents=True)
+    (d / "CuZr-example.tdb").write_text("ELEMENT CU FCC_A1 63.546 0 0 !\nELEMENT ZR HCP_A3 91.224 0 0 !\n"
+                                         "PHASE LIQUID % 1 1.0 !\nCONSTITUENT LIQUID :CU,ZR: !\n")
+    (d / "PROVENANCE.md").write_text("where the parameters come from\n")
+    (d / "PROVENANCE_copy.md").write_text("released copy\n")
+    sha = hashlib.sha256((d / "PROVENANCE_copy.md").read_bytes()).hexdigest()
+    meta = {"contribution_type": "E", "system": "CU-ZR", "tdb_file": "CuZr-example.tdb", "assessment_doi": "10.1000/assess",
+            "licence": "CC-BY-4.0", "licence_holder": "the authors", "rights_confirmed": True, "contributor": dict(WHO),
+            "calculation_domain": {"temperature_K_fitted_data": [900, 1500], "temperature_K_recommended": [298.15, 2000],
+                                   "composition": "whole range", "pressure": "1 bar"},
+            "provenance": {"file": "PROVENANCE.md", "note": "n",
+                           "release_copies": [{"file": "PROVENANCE_copy.md", "sha256": sha, "release_path": "a/b.md"}]},
+            "phases": [{"phase": "LIQUID", "model": "substitutional", "parameters": "two", "data": ["a source"]},
+                       {"phase": "FCC_A1", "model": "substitutional"}],
+            "caveats": ["a known shortcoming"]}
+    target = "contributions/tdb/cu-zr-example/metadata.json"
+    rep, _ = run(repo, target, meta)
+    assert not [e for e in rep.errors], msgs(rep)
+    bad = {**meta,
+           "calculation_domain": {"temperature_K_fitted_data": [1500, 900], "temperature_K_recommended": "wide", "pressure": 1},
+           "provenance": {"file": "missing.md", "release_copies": [{"file": "PROVENANCE_copy.md", "sha256": "0" * 64, "x": 1}]},
+           "phases": [{"model": "no name"}, {"phase": "LIQUID", "data": [], "extra": 1}],
+           "caveats": []}
+    rep, _ = run(repo, target, bad)
+    m = msgs(rep)
+    for needle in ("calculation_domain.temperature_K_fitted_data", "calculation_domain.temperature_K_recommended",
+                   "calculation_domain.pressure: text", "'missing.md' not found", "unexpected field(s) ['x']",
+                   "must match the file", "phases[0]:", "phases[1]: unexpected field(s) ['extra']", "phases[1].data",
+                   "caveats: a non-empty list"):
+        assert needle in m, (needle, m)
+
+
 # These DATs are synthetic parser inputs, not assessed thermodynamics. Their
 # zero coefficients and encoded interval are test literals, not validity claims.
 # No publisher or Hephaestus database is copied into the test suite.

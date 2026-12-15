@@ -917,6 +917,7 @@ def validate_tdb(path, rel, rep, seen):
         rep.error(f, None, "the same TDB file is already contributed (%s)" % seen[sha])
     seen[sha] = f
     check_tdb_optional(m, os.path.dirname(path), rep, f)
+    check_tdb_author_statements(m, os.path.dirname(path), rep, f)
     if fmt == "dat":
         validate_dat(tdbf, system, rep, f)
         return
@@ -966,6 +967,79 @@ def check_tdb_optional(m, folder, rep, f):
         csha = hashlib.sha256(open(cpath, "rb").read()).hexdigest()
         if c.get("sha256") != csha:
             rep.error(f, None, "%s: sha256 is required and must match the file (%s)" % (where, csha))
+
+
+def _is_text(x):
+    return isinstance(x, str) and bool(x.strip())
+
+
+def check_tdb_author_statements(m, folder, rep, f):
+    """Optional type E author statements: calculation_domain, provenance, phases, caveats. Shape only."""
+    cd = m.get("calculation_domain")
+    if "calculation_domain" in m:
+        if not isinstance(cd, dict) or not cd:
+            rep.error(f, None, "calculation_domain: an object stating where the author considers the database valid")
+        else:
+            for k, v in cd.items():
+                if k.startswith("temperature_K"):
+                    ok = (isinstance(v, list) and len(v) == 2
+                          and all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in v) and v[0] <= v[1])
+                    if not ok:
+                        rep.error(f, None, "calculation_domain.%s: [lower, upper] in kelvin" % k)
+                elif not _is_text(v):
+                    rep.error(f, None, "calculation_domain.%s: text" % k)
+    if "provenance" in m:
+        pv = m["provenance"]
+        if not isinstance(pv, dict) or not _is_text(pv.get("file")) or os.path.basename(str(pv.get("file"))) != pv.get("file"):
+            rep.error(f, None, "provenance: an object {file, note (optional), release_copies (optional)}; file is the "
+                               "name of a file next to metadata.json")
+        else:
+            extra = set(pv) - {"file", "note", "release_copies"}
+            if extra:
+                rep.error(f, None, "provenance: unexpected field(s) %s" % sorted(extra))
+            if not os.path.isfile(os.path.join(folder, pv["file"])):
+                rep.error(f, None, "provenance: file %r not found next to metadata.json" % pv["file"])
+            copies = pv.get("release_copies", [])
+            if not isinstance(copies, list):
+                rep.error(f, None, "provenance.release_copies: a list of {file, sha256, release_path, url}")
+                copies = []
+            for i, c in enumerate(copies):
+                where = "provenance.release_copies[%d]" % i
+                if not isinstance(c, dict) or not _is_text(c.get("file")) or os.path.basename(str(c.get("file"))) != c.get("file"):
+                    rep.error(f, None, "%s: an object {file, sha256, release_path (optional), url (optional)}" % where)
+                    continue
+                extra = set(c) - {"file", "sha256", "release_path", "url"}
+                if extra:
+                    rep.error(f, None, "%s: unexpected field(s) %s" % (where, sorted(extra)))
+                cpath = os.path.join(folder, c["file"])
+                if not os.path.isfile(cpath):
+                    rep.error(f, None, "%s: file %r not found next to metadata.json" % (where, c["file"]))
+                    continue
+                csha = hashlib.sha256(open(cpath, "rb").read()).hexdigest()
+                if c.get("sha256") != csha:
+                    rep.error(f, None, "%s: sha256 is required and must match the file (%s)" % (where, csha))
+    if "phases" in m:
+        ph = m["phases"]
+        if not isinstance(ph, list) or not ph:
+            rep.error(f, None, "phases: a non-empty list of {phase, model, end_member_gibbs_energies, parameters, data}")
+        else:
+            for i, p in enumerate(ph):
+                where = "phases[%d]" % i
+                if not isinstance(p, dict) or not _is_text(p.get("phase")):
+                    rep.error(f, None, "%s: an object with at least phase (the phase name in the file)" % where)
+                    continue
+                extra = set(p) - {"phase", "model", "end_member_gibbs_energies", "parameters", "data"}
+                if extra:
+                    rep.error(f, None, "%s: unexpected field(s) %s" % (where, sorted(extra)))
+                for k in ("model", "end_member_gibbs_energies", "parameters"):
+                    if k in p and not _is_text(p[k]):
+                        rep.error(f, None, "%s.%s: text" % (where, k))
+                if "data" in p and not (isinstance(p["data"], list) and p["data"] and all(_is_text(x) for x in p["data"])):
+                    rep.error(f, None, "%s.data: a non-empty list of text" % where)
+    if "caveats" in m:
+        cv = m["caveats"]
+        if not (isinstance(cv, list) and cv and all(_is_text(x) for x in cv)):
+            rep.error(f, None, "caveats: a non-empty list of text")
 
 
 def validate_dat(path, system, rep, f):
